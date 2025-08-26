@@ -2,8 +2,13 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/no-credit-history-how-lenders-are-opening-doors-for-new-borrowers-2777127-2025-08-26",
+      "headline": "No credit history? How lenders are opening doors for new borrowersFor decades, a blank credit history meant a closed door to loans. Now, fintechs and banks are rewriting the rules\u2014using digital footprints and alternative data to bring first-time borrowers into the fold."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/pmo-holds-high-level-meet-on-us-tariff-impact-explores-relief-for-exporters-2777081-2025-08-26",
-      "headline": "PM holds high-level meet on US tariff impact, explores relief for exportersThe PMO on Tuesday held a high-level meeting with senior ministers, including Amit Shah, and officials from the Finance and Commerce Ministries to frame India's response to the US decision to double tariffs on Indian goods to 50% from Wednesday."
+      "headline": "PM holds high-level meet on US tariff impact, explores relief for exportersThe PMO on Tuesday held a high-level meeting with senior ministers and officials from the Finance and Commerce Ministries to frame India's response to the US decision to double tariffs on Indian goods to 50% from Wednesday."
     },
     {
       "sentiment": "positive",
@@ -54,14 +59,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-crash-down-why-us-tariff-august-27-pharma-financial-shares-decline-pmo-meet-modi-2776775-2025-08-26",
       "headline": "Sensex crashes 900 points: Why is stock market down today?The BSE Sensex showed a negative start as trading commenced today, with most stocks tanking at the opening bell. Sensex and Nifty fell nearly 1% a few minutes after opening for trading. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-tumbles-over-400-points-nifty-falls-below-24900-as-us-tariff-concerns-hit-d-street-2776765-2025-08-26",
-      "headline": "Sensex, Nifty tank nearly 1% as US tariff fears spook D-Street investorsThe Sensex fell over 500 points, while the Nifty slipped below the psychological 24,900 mark in early trade, mirroring global risk-off cues."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/harry-styles-and-zoe-kravitz-dating-rome-walk-2777019-2025-08-26",
+      "headline": "Are Harry Styles and Zoe Kravitz dating? Their Rome walk has fans guessingSinger Harry Styles and actor Zoe Kravitz were seen holding hands in Rome, setting off dating rumours after a paparazzi video made the rounds on social media."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/baahubali-the-epic-teaser-ss-rajamouli-prabhas-rana-daggubati-anushka-shetty-tamannaah-bhatia-2777108-2025-08-26",
+      "headline": "Baahubali The Epic teaser: Prabhas-starrer is a trip down memory laneThe teaser for 'Baahubali: The Epic', starring Prabhas, Rana Daggubati, Anushka Shetty and Tamannaah Bhatia, was released on Tuesday. Directed by SS Rajamouli, the film is set for a release on October 31. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/hridayapoorvam-trailer-mohanlal-next-is-a-festive-mix-of-comedy-love-and-emotion-2777146-2025-08-26",
+      "headline": "Hridayapoorvam trailer: Mohanlal's next is a festive mix of comedy, love and emotionMohanlal's latest film 'Hridayapoorvam' promises a feel-good narrative, releasing on August 28 during Onam festivities. The trailer hints at a humorous yet touching journey post heart surgery."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/why-bollywood-couples-arent-waiting-too-long-to-start-families-anymore-2777010-2025-08-26",
@@ -141,21 +156,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/simran-30-years-cinema-bollywood-challenges-tamil-successes-2776919-2025-08-26",
       "headline": "Simran on work in Bollywood: Still asked for test reels, paid far less than South'Tourist Family' actor Simran recently expressed discontent with her treatment in Bollywood despite having an extensive body of work and a career spanning over 30 years across various film industries in India."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/suniel-shetty-scolds-artist-for-ghatiya-mimicry-on-stage-video-goes-viral-2776828-2025-08-26",
-      "headline": "Suniel Shetty scolds artiste for ghatiya mimicry on stage, video goes\u00a0viralA video of Suniel Shetty losing his cool at a mimicry artist has gone viral, with the actor calling the act \"ghatiya\" and advising the youngster not to imitate him poorly."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-amaal-mallik-family-rift-depression-viral-post-armaan-malik-2776876-2025-08-26",
-      "headline": "Bigg Boss 19: Amaal Mallik opens up on family rift, battling depression on Day 1Singer-composer Amaal Mallik opened up about his family issues and depression on Bigg Boss 19. He highlighted the emotional struggles he had to go through at that time."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/twelve-review-park-hyung-sik-fantasy-k-drama-is-off-to-a-thrilling-start-2776939-2025-08-26",
-      "headline": "Twelve review: Park Hyung-sik's fantasy K drama is off to a thrilling startRelease Date:Tue Aug 26, 2025Twelve brings a fresh take on fantasy with zodiac angels living secretly in Seoul. The series promises thrilling action and complex characters amid a rising dark threat."
     }
   ],
   "general news": [
@@ -171,8 +171,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/manali-kulli-flood-leh-highway-roads-beas-hotel-houses-dextroyed-himachal-2777025-2025-08-26",
-      "headline": "Flood fury in Manali: Leh highway washes away, buildings collapse,\u00a0Beas\u00a0in\u00a0spateHeavy rain in Manali caused the Beas River to overflow, triggering floods and landslides that swept away homes, shops, and a hotel, while cutting off highways and inundating several residential areas."
+      "url": "https://www.indiatoday.in/india/story/4-dead-vaishno-devi-yatra-suspended-as-heavy-rains-landslides-hit-india-2777109-2025-08-26",
+      "headline": "Floods ravage Himachal, landslides in J&K, Arunachal amid heavy rain; 9 dead\u00a0Over the past 48 hours, nature's fury has been particularly unforgiving in the hill states of Jammu & Kashmir and Himachal Pradesh, where rivers have surged past danger marks, homes have been swept away, roads washed out, and entire communities cut off. "
     },
     {
       "sentiment": "positive",
@@ -185,29 +185,9 @@
       "headline": "What's wrong with Africa's map? Does it concern India too?The African Union has intensified a campaign for the use of the \"right map of Africa\". In the widely used Mercator map, Africa appears smaller than it is. In a bid to depict the continent's relative size accurately, African leaders are challenging the outdated colonial perspectives for fairer perceptions in education, media, and policy. Should India, which is also depicted smaller than it is, take it up?"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/4-dead-vaishno-devi-yatra-suspended-as-heavy-rains-landslides-hit-india-2777109-2025-08-26",
-      "headline": "Floods ravage Himachal, landslides in J&K, Arunachal amid heavy rain; 9 dead\u00a0Over the past 48 hours, nature's fury has been particularly unforgiving in the hill states of Jammu & Kashmir and Himachal Pradesh, where rivers have surged past danger marks, homes have been swept away, roads washed out, and entire communities cut off. "
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/why-donald-trump-silently-switched-laws-in-india-tariff-case-ieepa-us-court-ruling-tax-rate-duties-russia-war-oil-2768888-2025-08-26",
       "headline": "Why Trump was forced to silently switch laws in India tariff caseIn April, US President Trump used a national emergency law from 1977 to impose tariffs against India and other countries. However, a legal challenge, which is ongoing, forced him to silently switch to a 1962 law to enforce the tariffs. Can the case against the use of the 1977 law have bearings on Trump's tariffs?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/justice-sharad-kumar-sharma-recuses-nclat-case-judicial-influence-insolvency-2777006-2025-08-26",
-      "headline": "Tribunal judge opts out of insolvency case, cites 'higher judiciary' pressureJustice Sharad Kumar Sharma of the National Company Law Appellate Tribunal recused himself from a case after receiving a request for a favourable order from a senior judiciary member, prompting procedural changes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/congundrum-why-dk-shivakumar-cant-wont-jump-ship-2777017-2025-08-26",
-      "headline": "Cong-undrum: Why DK Shivakumar can't, won't jump shipWhat makes DK Shivakumar stand apart is his identity as a fighter. He is deeply invested in the Congress and involved in its struggles, but his singing of the RSS anthem in the Karnataka Assembly has spawned a tsunami of speculation. Calling the Gandhi family his \"God\", Shivakumar said he was ready to apologise if the recital hurt anyone, while reaffirming his loyalty to the Congress."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/cheteshwar-pujara-exclusive-regrets-selection-saurashtra-2777107-2025-08-26",
-      "headline": "No regrets over last 2 years, proud to have played 100 Tests for India: PujaraIn an exclusive interview, Cheteshwar Pujara said he took the decision to retire a week after contemplating the big call. The Test specialist added that he has no regrets about his career, including the last two years when he was not selected for the senior national team."
     },
     {
       "sentiment": "positive",
@@ -216,13 +196,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/indian-navy-commissions-multi-mission-stealth-frigates-ins-udaygiri-and-ins-himgiri-in-visakhapatnam-2777002-2025-08-26",
-      "headline": "Navy commissions two advanced stealth frigates in major boost to defence capabilitiesThe event at the Eastern Naval Command marks the first time that two frontline surface combatants, built at two different Indian shipyards, have been commissioned simultaneously. "
+      "url": "https://www.indiatoday.in/india-today-insight/story/rss-red-flag-harassment-of-bengali-migrants-a-self-goal-against-mamata-2777138-2025-08-26",
+      "headline": "RSS red-flag: Harassment of Bengali migrants a self-goal against MamataFor the RSS, in the run-up to Bengal polls, it is as important to reinforce its ideology on Bangladeshi infiltration as to project sensitivity towards Bengali cultural pride"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/congundrum-why-dk-shivakumar-cant-wont-jump-ship-2777017-2025-08-26",
+      "headline": "Cong-undrum: Why DK Shivakumar can't, won't jump shipWhat makes DK Shivakumar stand apart is his identity as a fighter. He is deeply invested in the Congress and involved in its struggles, but his singing of the RSS anthem in the Karnataka Assembly has spawned a tsunami of speculation. Calling the Gandhi family his \"God\", Shivakumar said he was ready to apologise if the recital hurt anyone, while reaffirming his loyalty to the Congress."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/manali-kulli-flood-leh-highway-roads-beas-hotel-houses-dextroyed-himachal-2777025-2025-08-26",
+      "headline": "Flood fury in Manali, raging Beas waters wash away portion of Leh highwayHeavy rain in Manali caused the Beas River to overflow, triggering floods and landslides that swept away homes, shops, and a hotel, while cutting off highways and inundating several residential areas."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/cheteshwar-pujara-exclusive-regrets-selection-saurashtra-2777107-2025-08-26",
+      "headline": "No regrets over last 2 years, proud to have played 100 Tests for India: PujaraIn an exclusive interview, Cheteshwar Pujara said he took the decision to retire a week after contemplating the big call. The Test specialist added that he has no regrets about his career, including the last two years when he was not selected for the senior national team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/justice-sharad-kumar-sharma-recuses-nclat-case-judicial-influence-insolvency-2777006-2025-08-26",
+      "headline": "Tribunal judge opts out of insolvency case, cites 'higher judiciary' pressureJustice Sharad Kumar Sharma of the National Company Law Appellate Tribunal recused himself from a case after receiving a request for a favourable order from a senior judiciary member, prompting procedural changes."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/health/story/stevia-monk-fruit-jaggery-sugar-sucrose-which-sweetener-belongs-in-your-diet-2777029-2025-08-26",
       "headline": "Stevia, monk fruit, jaggery: Which sugar belongs in your diet?The first thing to understand is that there's no such thing as \"healthy\" sugar. Honey and jaggery are still considered free sugars, which your body processes just like table sugar."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/indian-navy-commissions-multi-mission-stealth-frigates-ins-udaygiri-and-ins-himgiri-in-visakhapatnam-2777002-2025-08-26",
+      "headline": "Navy commissions two advanced stealth frigates in major boost to defence capabilitiesThe event at the Eastern Naval Command marks the first time that two frontline surface combatants, built at two different Indian shipyards, have been commissioned simultaneously. "
     },
     {
       "sentiment": "negative",
@@ -236,18 +241,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/information/story/mosquito-terminator-train-launched-in-delhi-to-curb-vector-borne-diseases-key-details-2777088-2025-08-26",
-      "headline": "Mosquito terminator train launched in Delhi to curb vector-borne diseases. Key detailsNorthern Railway and MCD have launched the 'Mosquito Terminator Train' to curb mosquito breeding along Delhi's railway tracks. Covering 50 km per trip with anti-larval sprays, the drive aims to reduce dengue and malaria cases during peak breeding season."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/why-bollywood-couples-arent-waiting-too-long-to-start-families-anymore-2777010-2025-08-26",
       "headline": "Why Bollywood couples aren't waiting too long to start families anymoreParineeti Chopra-Raghav Chadha joining the new wave of Bollywood couples embracing early parenthood reflects a broader shift in attitudes towards balancing career and family life. This change, influenced by evolving societal norms and post-pandemic perspectives, celebrates openness and the choice to prioritise love and legacy without delay."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/micro-dramas-india-fast-growing-mobile-entertainment-5-billion-market-2776893-2025-08-26",
-      "headline": "Are micro-dramas India's next big craze? Your cheat sheet on the new OTT formatMicro-dramas are transforming mobile entertainment in India with short, engaging episodes. This format offers new revenue models and production advantages, reshaping content consumption."
     },
     {
       "sentiment": "positive",
@@ -258,6 +253,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/information/story/viral-video-links-amul-girl-to-shobha-tharoor-srinivasan-but-heres-what-the-brand-says-2776963-2025-08-26",
       "headline": "The real story behind Amul's utterly butterly girlA viral rumour claimed the Amul Girl was modelled after Shobha Tharoor Srinivasan, the sister of politician Shashi Tharoor. But Amul confirmed that she was the unique creation of Sylvester daCunha and his team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india-today-insight/story/a-pet-for-your-lonely-soul-must-dos-before-adopting-one-2777126-2025-08-26",
+      "headline": "A pet for your lonely soul? Must-dos before adopting oneA study says most Indians feel pets boost mental wellbeing, but experts caution that an unprepared pet parent might end up more stressed than happy"
     },
     {
       "sentiment": "positive",
@@ -281,6 +281,26 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sarfaraz-khan-buchi-babu-back-to-back-centuries-india-selectors-comeback-2777172-2025-08-26",
+      "headline": "Sarfaraz sends message to India selectors with successive Buchi Babu 100s\fBack-to-back centuries in the Buchi Babu Tournament have reignited Sarfaraz Khan's push for an India Test comeback. The Mumbai batter is seizing opportunities amid middle-order vacancies ahead of the home series against the West Indies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/pv-sindhu-beats-kaloyana-nalbantova-second-round-bwf-world-championships-2025-2777171-2025-08-26",
+      "headline": "PV Sindhu shakes off slow start to ease into second roundPV Sindhu came up with a solid show in the opening round of BWF World Championships 2025. After a sluggish start, the 2019 champion outclassed Bulgaria's Kaloyana Nalbantova 23-21, 21-6 to ease into the second round."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-world-cup-goa-india-host-schedule-2777165-2025-08-26",
+      "headline": "Goa to host Chess World Cup as showpiece event returns to India after 23 yearsThe Chess World Cup has returned to India after 23 years with Goa set to host the upcoming event later this year from October 30 to November 27. 206 participants are set to battle for a massive USD 2,000,000 prize money. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/formula-one/story/cadillac-2026-bottas-perez-lineup-horner-rumours-2777139-2025-08-26",
+      "headline": "F1: Cadillac ropes in Bottas and Perez for 2026, squash Horner rumoursCadillac F1 have confirmed Valtteri Bottas and Sergio Perez as their drivers for their maiden Formula One campaign in 2026. The team also denied Christian Horner links, as they decided to back Graeme Lowdon."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-real-money-gaming-ban-usman-khawaja-australia-government-push-2777122-2025-08-26",
@@ -318,48 +338,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-order-of-play-schedule-sinner-swiatek-2777007-2025-08-26",
-      "headline": "US Open, Day 3 Order of Play: Sinner, Swiatek set to be in actionJannik Sinner and Iga Swiatek are set to take the stage on Tuesday evening in the US Open 2025. Here's a list of all the important matches on August 26 and 27 in the tournament."
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-on-england-vs-india-test-series-oval-test-2777084-2025-08-26",
+      "headline": "Could've played another game in England, can do anything for Test cricket: SirajIndia fast bowler Mohammed Siraj revealed the secret behind his hunger to bowl tireless long spells in Tests and spoke about his love for Test cricket."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/jatinder-singh-oman-squad-asia-cup-india-born-2777003-2025-08-26",
-      "headline": "Who is Jatinder Singh? Oman's Punjab-born captain set for Asia Cup debutJatinder Singh will lead Oman in the upcoming Asia Cup to be held in the United Arab Emirates from September 9. Oman will begin their campaign against Pakistan on September 12. \r\n"
+      "url": "https://www.indiatoday.in/sports/football/story/premier-league-anthony-gordon-red-card-liverpool-virgil-van-djik-newcastle-united-2777085-2025-08-26",
+      "headline": "Anthony Gordon apologises after reckless tackle on Virgil Van DjikAnthony Gordon took to social media to apologise for his horrendous tackle on Virgil van Djik, which resulted in him being sent off. He admitted that he got caught up at the moment."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-haris-raufs-bold-claim-for-india-vs-pakistan-clash-2776991-2025-08-26",
-      "headline": "Haris Rauf makes bold claim for India vs Pakistan clash: We'll win both matchesPakistan fast bowler Haris Rauf has made a bold claim that they will win both of their matches against India in the Asia Cup 2025. India and Paksitan are scheduled to clash on September 14 in Dubai. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-dhruv-jurel-asia-cup-2777083-2025-08-26",
+      "headline": "Gautam Gambhir's aura makes everyone feel pumped up: Dhruv JurelDhruv Jurel has praised Gautam Gambhir for the way he motivates players in the dressing room. He also values Gambhir's personal support and advice, which gives him confidence and keeps him determined to make the most of future opportunities."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/cheteshwar-pujara-r-ashwin-tribute-instagram-reels-virat-kohli-2776983-2025-08-26",
-      "headline": "Pujara's defence deserves reels like Virat Kohli's cover drives: R AshwinFormer India off-spinner R Ashwin has called for greater recognition of Cheteshwar Pujara's cricketing achievements. Pujara retired from international cricket on Sunday, bringing the curtains down on a decorated Test career."
+      "url": "https://www.indiatoday.in/sports/cricket/story/muhammad-imran-asia-cup-shoaib-akhtar-2777059-2025-08-26",
+      "headline": "Meet Muhammad Imran: Oman's 'Shoaib Akhtar' gears up for Asia Cup 2025Fast bowler Mumhammad Imran, who went viral for his Shoaib Akhtar-like action and nuance, will play for Oman in the Asia Cup 2025 to be held from September 9 in the UAE. \r\n"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-india-preparation-t20-world-cup-virender-sehwag-2777056-2025-08-26",
       "headline": "Asia Cup, a good opportunity to prepare for T20 World Cup: Virender SehwagFormer India cricketer, Virender Sehwag, believes that the upcoming Asia Cup will serve as the perfect testing ground for the Indian team to build their team for the T20 World Cup, slated to take place next year. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-order-of-play-schedule-sinner-swiatek-2777007-2025-08-26",
-      "headline": "US Open, Day 3 Order of Play: Sinner, Swiatek set to be in actionJannik Sinner and Iga Swiatek are set to take the stage on Tuesday evening in the US Open 2025. Here's a list of all the important matches on August 26 and 27 in the tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/jatinder-singh-oman-squad-asia-cup-india-born-2777003-2025-08-26",
-      "headline": "Who is Jatinder Singh? Oman's Punjab-born captain set for Asia Cup debutJatinder Singh will lead Oman in the upcoming Asia Cup to be held in the United Arab Emirates from September 9. Oman will begin their campaign against Pakistan on September 12. \r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-haris-raufs-bold-claim-for-india-vs-pakistan-clash-2776991-2025-08-26",
-      "headline": "Haris Rauf makes bold claim for India vs Pakistan clash: We'll win both matchesPakistan fast bowler Haris Rauf has made a bold claim that they will win both of their matches against India in the Asia Cup 2025. India and Paksitan are scheduled to clash on September 14 in Dubai. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/cheteshwar-pujara-r-ashwin-tribute-instagram-reels-virat-kohli-2776983-2025-08-26",
-      "headline": "Pujara's defence deserves reels like Virat Kohli's cover drives: R AshwinFormer India off-spinner R Ashwin has called for greater recognition of Cheteshwar Pujara's cricketing achievements. Pujara retired from international cricket on Sunday, bringing the curtains down on a decorated Test career."
     }
   ],
   "education": [
