@@ -1,9 +1,19 @@
 {
   "business": [
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/more-taxes-coming-from-people-than-companies-finds-report-2778219-2025-08-28",
+      "headline": "More taxes coming from people than companies, finds reportFor the first time, personal income tax collections in India have overtaken corporate tax, signalling a major shift in the country's tax landscape."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/gst-2-0-tax-slabs-reduction-state-revenue-loss-decoded-2778191-2025-08-28",
+      "headline": "GST 2.0: Which states will take the biggest hit if taxes drop?GST 2.0 promises lower taxes and cheaper goods, but the real challenge looms for revenue-dependent states. The question is, who absorbs the shortfall when the proposals come into effect?"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-closing-sensex-closes-706-points-lower-nifty-below-24600-hcltech-down-3-percent-2778184-2025-08-28",
-      "headline": "Sensex closes 706 points lower; Nifty below 24,600; HCLTech down 3%Sensex closes 706 points lower; Nifty below 24,600; HCLTech down 3%"
+      "headline": "Sensex closes 706 points lower; Nifty below 24,600; HCLTech down 3%The S&P BSE Sensex was down by 706 points to close at\u00a080,080.57, while the NSE Nifty50 lost 211.15 points to end at\u00a024,500.90.\u00a0"
     },
     {
       "sentiment": "positive",
@@ -59,9 +69,159 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/condensed-milk-dates-jams-mushrooms-namkeens-to-get-cheaper-under-gst-2-0-2777830-2025-08-27",
       "headline": "Condensed milk, dates, jams, mushrooms, namkeens to get cheaper under GST 2.0The fitment committee has proposed that products such as butter, condensed milk, jams, mushrooms, dates, nuts, and namkeens move from the current 12 per cent GST slab to just 5 per cent."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/pm-svanidhi-scheme-extended-till-2030-higher-loans-and-credit-cards-for-vendors-2777686-2025-08-27",
+      "headline": "PM SVANidhi scheme extended till 2030, higher loans and credit cards for vendorsThe move is expected to benefit 1.15 crore street vendors, including 50 lakh new beneficiaries. The scheme will continue to be implemented jointly by the Ministry of Housing & Urban Affairs (MoHUA) and the Department of Financial Services (DFS)."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/us-tariff-response-india-eyes-new-markets-export-textiles-jewellery-gems-outreach-program-trade-2777643-2025-08-27",
+      "headline": "India eyes new markets amid US tariffs, aims to boost textile, jewellery exportsPlans are being drawn up to explore new markets, increase outreach, and give special attention to sectors such as textiles and gems and jewellery, which are likely to be among the hardest hit by the tariff."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/can-a-rs-10000-monthly-sip-make-you-a-crorepati-heres-the-timeline-2777633-2025-08-27",
+      "headline": "Can a Rs 10,000 monthly SIP make you a crorepati? Here's the timelineCan Rs 10,000 a month really make you a crorepati? The maths of SIPs shows that with discipline and time, the answer is yes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/these-3-banks-offer-special-fds-with-higher-interest-rates-till-september-2025-indian-bank-idbi-state-bank-of-india-sbi-2777597-2025-08-27",
+      "headline": "These 3 banks offer special FDs with higher interest rates till September 2025For those planning to invest in FDs, three banks are running special schemes with better interest rates valid up to September 2025."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-economy-impact-gdp-us-tariff-50-percent-donald-trump-fastest-growing-economy-pm-modi-rbi-projection-2777572-2025-08-27",
+      "headline": "How will Trump's 50% tariff impact India's growth?The 50% tariff by the US comes at a time when India has reported strong growth of 6.5% in 2024\u201325 and has been projected to remain the fastest-growing major economy. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/itr-filing-documents-ais-form-16-capital-gains-26-ad-pan-card-aadhar-tax-returns-fy25-2777547-2025-08-27",
+      "headline": "Filing ITR for FY 2024-25? Keep these 6 documents handyKeeping your documents in order is the first step to a smooth filing process. Not having the documents in place not only delays the process but also increases the chance of errors in the return. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/indian-crypto-platforms-boom-in-grey-zone-says-zerodhas-nithin-kamath-2777489-2025-08-27",
+      "headline": "Indian crypto platforms boom in grey zone, says Zerodha's Nithin KamathTraders are increasingly drawn to futures and options (F&O) products in digital assets, lured by high leverage and lower tax costs compared to traditional markets."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/us-tariff-50-percent-india-exporters-impact-gdp-trade-key-sectors-way-out-pm-modi-donald-trump-2777450-2025-08-27",
+      "headline": "Trump's 50% tariff shock: How can exporters shield themselvesThe tariff was announced as a response to India's continued trade with Russia, and it now places Indian products at a disadvantage in the American market."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/new-to-itr-filing-here-is-how-to-create-your-account-on-the-e-filing-portal-2777447-2025-08-27",
+      "headline": "New to ITR filing? Here's how to create your account on the e-filing portalNew taxpayers often wonder how to start their ITR journey, and the answer is simple: create your account on the e-filing portal to access all tax-related services."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/us-tariff-indian-leather-footwear-exports-impact-trade-cle-russia-africa-markets-kanpur-piyush-goyal-2777387-2025-08-27",
+      "headline": "Indian leather industry eyes expansion in Russian, African markets amid US tariffsTrade delegations are set to visit Russia and Africa soon, with Commerce Minister Piyush Goyal expected to lead the mission in Russia. Buyer-seller meets are also planned in African countries."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-holiday-ganesh-chaturthi-2025-nse-bse-close-derivatives-trading-details-us-tariff-2777143-2025-08-27",
+      "headline": "Ganesh Chaturthi 2025: Is stock market open for trading today?The stock market holiday list for 2025 is available on the official BSE (Bombay Stock Exchange) website. Earlier, markets were closed on August 15 for Independence Day."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/video/how-will-trumps-50-tariff-impact-indian-economy-and-its-exports-2777315-2025-08-27",
+      "headline": "How will Trump's 50% tariff impact Indian economy and its exports?The United States has escalated its trade dispute with India, imposing new tariffs that bring the total rate to 50% on certain goods. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/video/what-impact-will-trumps-50-tariff-have-on-the-indian-economy-experts-weigh-in-2777272-2025-08-26",
+      "headline": "How will Trump's 50% tariff impact Indian economy? Experts weigh inThe discussion centres on the implications of a 50% tariff threatened by Donald Trump on Indian goods. Experts analyse the potential impact on India's economy, particularly labour-intensive sectors such as textiles, leather, gems and jewellery. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/papa-johns-pizza-returns-to-india-with-first-outlet-in-bengaluru-plans-650-stores-by-2035-2777192-2025-08-26",
+      "headline": "Papa John's to return to India with Bengaluru outlet, plans 650 stores by 2035US-based Papa John's will re-enter India this October, opening its first store in Bengaluru and targeting 650 outlets by 2035. The pizza chain, which exited in 2017 due to poor performance, has partnered with Pulsar Capital and UAE's PJP Investments Group as master franchisees."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/tcs-appoints-amit-kapur-to-lead-new-ai-and-services-transformation-unit-2777191-2025-08-26",
+      "headline": "TCS appoints Amit Kapur to lead new AI and services transformation unitIn a bid to deepen its AI capabilities, TCS has named Amit Kapur as the head of its newly formed AI and services transformation unit, effective September."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/no-credit-history-how-lenders-are-opening-doors-for-new-borrowers-2777127-2025-08-26",
+      "headline": "No credit history? How lenders are opening doors for new borrowersFor decades, a blank credit history meant a closed door to loans. Now, fintechs and banks are rewriting the rules\u2014using digital footprints and alternative data to bring first-time borrowers into the fold."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/pmo-holds-high-level-meet-on-us-tariff-impact-explores-relief-for-exporters-2777081-2025-08-26",
+      "headline": "PM holds high-level meet on US tariff impact, explores relief for exportersThe PMO on Tuesday held a high-level meeting with senior ministers and officials from the Finance and Commerce Ministries to frame India's response to the US decision to double tariffs on Indian goods to 50% from Wednesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/new-income-tax-acts-password-override-privacy-threat-or-necessary-power-2777086-2025-08-26",
+      "headline": "New Income Tax Act's password override: Privacy threat or necessary power?India's new tax law brings a digital twist; officials can now override passwords during raids. Supporters say it's just enforcement in the digital age, but privacy advocates worry about unchecked surveillance."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-closing-bell-us-tariff-sensex-loses-849-points-nifty-below-24750-tata-steel-down-3-percent-2777012-2025-08-26",
+      "headline": "Sensex slumps 849 points, Nifty below 24,750; Tata Steel down 3%The S&P BSE Sensex tanked 849.37 points to close at 80,786.54, while the NSE Nifty50 lost 255.70 points to end at 24,712.05."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/tax-notice-rs-258-crore-recuced-to-zero-money-saving-section-54-land-sell-property-buy-2776992-2025-08-26",
+      "headline": "Woman got tax notice of Rs 2.58 crore. Here's how she reduced it to Rs 0Seema found herself staring at a tax notice of Rs 2.58 crore after selling a piece of land in Patna. The confusion arose due to a simple error in her tax return."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/trump-tariff-25-percent-august-27-impact-economy-export-pmo-meeting-modi-government-textile-gems-pharma-2776931-2025-08-26",
+      "headline": "Trump's 50% tariff takes effect tomorrow: Who wins, who losesThe United States government has issued a draft notification confirming the step, which will be applied through a supplementary 25% duty on top of existing tariffs."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/what-india-really-needs-to-become-viksit-bharat-by-2047-2776887-2025-08-26",
+      "headline": "What India really needs to become 'Viksit Bharat' by 2047IndiaToday.in reached out to leading economists to understand what India must do over the next two decades to achieve its 'Viksit Bharat' vision. Here's what they had to say."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/hdfc-bank-shares-crash-over-50-percent-why-bonus-issue-did-it-really-fall-2776872-2025-08-26",
+      "headline": "HDFC Bank share crash explained: Did it actually fall over 50%?HDFC Bank's shares appeared to have tanked over 50% compared to the previous close on Dalal Street in early trade. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/switching-from-ups-unified-pension-scheme-to-nps-national-pension-scheme-here-is-what-employees-must-know-2776864-2025-08-26",
+      "headline": "Switching from UPS to NPS? Here's what employees must knowCentral government employees now have a one-time chance to switch from the Unified Pension Scheme (UPS) to the National Pension System (NPS). But the move comes with strict rules, deadlines, and conditions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/simplified-new-tax-rules-and-formswhat-you-need-to-know-2776823-2025-08-26",
+      "headline": "Simplified, new tax rules and forms: What you need to knowThe Income Tax department is working on new rules and forms under the Income-tax Act, 2025, which will be notified by December-end to ensure a smoother, simpler process for taxpayers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/gold-farming-crisis-india-farmers-low-prices-production-fall-pest-msp-govt-prices-yield-2776817-2025-08-26",
+      "headline": "Once 'white gold', cotton turns into burden for India's farmersAt present, cotton cultivation area, production, and productivity are all going down. In just two years, the cotton cultivation area has fallen by 14.8 lakh hectares, while production has dropped by 42.35 lakh bales. "
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/mohanlal-hridayapoorvam-heartfelt-drama-grief-second-chances-2778187-2025-08-28",
+      "headline": "Hridayapoorvam review: Mohanlal film is heartfelt take on grief and second chancesRelease Date:Thu Aug 28, 2025Hridayapoorvam movie review: Director Sathyan Anthikad's 'Hridayapoorvam' starring Mohanlal, Malavika Mohanan and Sangeeth Prathap, tells a touching story of loss and renewal. The film combines humour and emotion to explore family bonds and second chances."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/soha-ali-khan-says-dancing-with-shahid-kapoor-kunal-kemmu-was-stressful-for-her-2778182-2025-08-28",
+      "headline": "Exclusive: Soha Ali Khan says dancing with Shahid, Kunal was stressful for herActor Soha Ali Khan, in an exclusive interview with India Today, spoke about the struggles of grooving to 'Gustakh Dil' alongside Shahid Kapoor. She is currently waiting for her podcast, 'All About Her,' to launch. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/hansal-mehta-seeks-canada-visa-help-gandhi-premiere-toronto-film-festival-pratik-gandhi-2778201-2025-08-28",
+      "headline": "Hansal Mehta seeks help for Canadian visa for Gandhi premiere in TorontoDirector Hansal Mehta shared a post on X and expressed his ordeal of not getting a Canada visa before his upcoming series 'Gandhi' premiere at the Toronto International Film Festival. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/guru-randhawa-summoned-court-controverdial-song-newborns-2778173-2025-08-28",
+      "headline": "Court summons Guru Randhawa over controversial song about newbornsSinger Guru Randhawa has been summoned by the Samrala court for controversial lyrics referencing opium given to newborns. The summons on September 2 raises questions about artistic freedom and cultural sensitivities in music."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/salman-khan-aamir-khan-kajol-twinkle-khanna-chat-show-two-much-launch-exclusive-2778176-2025-08-28",
@@ -136,26 +296,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/kaun-banega-crorepati-17-bihar-contestant-fails-to-answer-rs-50-lakh-question-on-red-fort-can-you-2778015-2025-08-28",
       "headline": "KBC 17: Bihar contestant fails to answer Rs 50 lakh question on Red Fort. Can you?In the latest episode of 'Kaun Banega Crorepati 17', a contestant from Bihar failed to answer a Rs 50 lakh question on Delhi's Red Fort. He walked off with Rs 25 lakh from the show. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ssunita-ahuja-denies-comparing-yash-and-ahaan-panday-2778000-2025-08-28",
-      "headline": "Ssunita Ahuja denies comparing Yash and Ahaan Panday, says don't\u00a0spread\u00a0rumoursSsunita Ahuja clarified that she never compared her son Yash's debut with Ahaan Panday's 'Saiyaara', praising the young actor and urging fans not to spread rumours. She also wished success to all newcomers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoor-sidharth-malhotra-visit-shirdi-param-sundari-release-watch-2777999-2025-08-28",
-      "headline": "Janhvi Kapoor, Sidharth Malhotra visit Shirdi ahead of Param Sundari release. WatchAhead of 'Param Sundari' release, Janhvi Kapoor and Sidharth Malhotra offered prayers at Shirdi. Video of the two stars seeking blessings has gone viral. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sushmita-sen-celebrates-daughter-alisah-sweet-16-birthday-with-emotional-note-2777941-2025-08-28",
-      "headline": "Proud Maa Sushmita Sen rings in daughter Alisah's sweet 16 with\u00a0emotional\u00a0noteSushmita Sen celebrated her younger daughter Alisah's 16th birthday with a heartfelt Instagram post, sharing pictures and a loving note. She called herself a proud mother in the post."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-performs-aarti-ganesh-chaturthi-celebration-family-parents-salim-khan-salma-khan-arpita-khan-sharma-2777939-2025-08-28",
-      "headline": "Video: 3 generations of Khan-daan come together for Ganesh aartiSalman Khan and his family celebrated Ganesh Chaturthi 2025 with devotion at Arpita Khan Sharma's Mumbai residence. Joined by parents Salim and Salma Khan, the actor performed the aarti, and the video has gone viral. \r\n "
     }
   ],
   "general news": [
@@ -196,8 +336,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-aide-warns-india-on-china-russia-amid-tariff-tensions-getting-in-bed-with-authoritarians-2778020-2025-08-28",
-      "headline": "Indians are so arrogant: US tariff hawk Peter Navarro as New Delhi stands firmThe outburst came on Wednesday, just hours after the United States imposed sweeping 50 per cent tariffs on Indian goods. Peter Navarro said India's continued purchase of discounted Russian crude was directly fuelling Moscow's war in Ukraine, which he repeatedly labelled \"Modi's war\"."
+      "url": "https://www.indiatoday.in/business/story/gst-2-0-tax-slabs-reduction-state-revenue-loss-decoded-2778191-2025-08-28",
+      "headline": "GST 2.0: Which states will take the biggest hit if taxes drop?GST 2.0 promises lower taxes and cheaper goods, but the real challenge looms for revenue-dependent states. The question is, who absorbs the shortfall when the proposals come into effect?"
     },
     {
       "sentiment": "positive",
@@ -206,18 +346,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/trump-tariffs-on-india-50-percent-us-trade-war-economist-richard-wolff-brics-russia-2778158-2025-08-28",
+      "headline": "US economist blasts Trump over tariffs on India: Playing with different adversaryAmerican economist Richard Wolff cautioned President Trump that steep US tariffs on India could backfire, driving New Delhi closer to the Brics and strengthening alternative economic blocs."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/argentina-relaxes-visa-rules-welcomes-indian-tourists-holding-valid-us-visas-glbs-2777905-2025-08-28",
+      "headline": "Argentina relaxes visa rules, welcomes Indian tourists holding valid US visasArgentina has eased entry for Indian citizens holding valid US visas, allowing visa-free travel and aiming to boost tourism and strengthen bilateral cultural and economic ties."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/india-on-track-to-become-2nd-largest-economy-by-2038-report-2778125-2025-08-28",
       "headline": "India on track to become 2nd largest economy by 2038: ReportWith a combination of a young population, rising domestic consumption, fiscal discipline, and structural reforms, India appears well-positioned to climb the global economic ladder in the coming decades."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/mexican-senate-erupts-into-violence-punching-pushing-and-shouting-video-surfaces-2778134-2025-08-28",
-      "headline": "Punching, pushing and shouting: Mexican Senate erupts into violence. Video The confrontation broke out when Alejandro 'Alito' Moreno, head of the opposition Institutional Revolutionary Party (PRI), confronted Senate president Gerardo Fernandez Norona of the ruling Morena party as the day's session was ending."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/minnesota-catholic-school-shooting-suspect-wrote-nuke-india-mashallah-on-guns-robin-westman-2777913-2025-08-28",
-      "headline": "Minneapolis shooter scrawled 'Nuke India', 'Mashallah' on guns used in attackThe Minneapolis school shooting left two children dead and 17 injured, with authorities confirming the gunman's weapons carried antisemitic, anti-India and anti-Israel slogans."
     },
     {
       "sentiment": "positive",
@@ -231,13 +371,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/last-image-of-solar-system-taken-by-voyager-2-it-was-over-47-billion-km-away-2778188-2025-08-28",
-      "headline": "Goodbye, Solar System! Voyager-2's last photo before it left foreverThis iconic image marks the final visual record sent back by Voyager 2 before its optical cameras were permanently shut off to conserve the probe's shrinking power supply. "
+      "url": "https://www.indiatoday.in/world/story/massive-russian-drone-missile-attack-kyiv-kills-14-injures-stalls-peace-talks-eu-2778178-2025-08-28",
+      "headline": "Russian missile strike in Kyiv kills 14; world leaders condemn 'senseless' attackPowerful Russian missile strikes rocked Kyiv, lighting up the sky and leaving behind columns of smoke as an overnight attack damaged and destroyed buildings in several districts of the city. The Russian Defence Ministry said it deployed hypersonic 'Kinzhal' missiles, drones and high-precision air-launched munitions in the operation."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education-today/news/story/ncert-head-michel-danino-calls-propaganda-charge-on-textbook-changes-stupid-2778179-2025-08-28",
-      "headline": "NCERT textbook chief defends Mughal-era changes, denies RSS or govt influenceNCERT textbook committee head Michel Danino has defended NCERT textbook revisions against bias allegations, saying that the syllabus changes are not influenced by politics or ideology, and adding that the books showed \"history as it happened\"."
+      "url": "https://www.indiatoday.in/world/story/mexican-senate-erupts-into-violence-punching-pushing-and-shouting-video-surfaces-2778134-2025-08-28",
+      "headline": "Punching, pushing and shouting: Mexican Senate erupts into violence. Video The confrontation broke out when Alejandro 'Alito' Moreno, head of the opposition Institutional Revolutionary Party (PRI), confronted Senate president Gerardo Fernandez Norona of the ruling Morena party as the day's session was ending."
     },
     {
       "sentiment": "positive",
@@ -246,13 +386,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/uk-news/story/grooming-gangs-uk-ruper-lowe-private-investigation-pakistani-rape-gangs-children-abuse-negligence-2778027-2025-08-28",
-      "headline": "Pakistani rape gangs exploited children in 85 areas in UK, MP's probe findsA British MP-led probe has uncovered child sexual exploitation by grooming gangs made up mostly of Pakistani men in 85 UK areas. The investigation alleges decades of targeted abuse and calls out official failures to protect victims."
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-aide-warns-india-on-china-russia-amid-tariff-tensions-getting-in-bed-with-authoritarians-2778020-2025-08-28",
+      "headline": "Indians are so arrogant: US tariff hawk Peter Navarro as New Delhi stands firmThe outburst came on Wednesday, just hours after the United States imposed sweeping 50 per cent tariffs on Indian goods. Peter Navarro said India's continued purchase of discounted Russian crude was directly fuelling Moscow's war in Ukraine, which he repeatedly labelled \"Modi's war\"."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-air-force-f35-crash-frozen-hydraulics-water-contamination-alaska-2778120-2025-08-28",
-      "headline": "F-35 pilot's 50-minute call with engineers mid-air. Then jet fell out of the skyThe F-35 pilot spent nearly an hour on a conference call with engineers from Lockheed Martin to troubleshoot the issue with the jet. But they were unable to rectify the issue, and the aircraft went into freefall."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/last-image-of-solar-system-taken-by-voyager-2-it-was-over-47-billion-km-away-2778188-2025-08-28",
+      "headline": "Goodbye, Solar System! Voyager-2's last photo before it left foreverThis iconic image marks the final visual record sent back by Voyager 2 before its optical cameras were permanently shut off to conserve the probe's shrinking power supply. "
     },
     {
       "sentiment": "positive",
@@ -265,22 +405,32 @@
       "headline": "Video: 3 generations of Khan-daan come together for Ganesh aartiSalman Khan and his family celebrated Ganesh Chaturthi 2025 with devotion at Arpita Khan Sharma's Mumbai residence. Joined by parents Salim and Salma Khan, the actor performed the aarti, and the video has gone viral. \r\n "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/arvind-kejriwal-demands-100-percent-tariffs-on-us-imports-to-protect-indian-farmers-modi-2778154-2025-08-28",
-      "headline": "Impose 100% tariffs on US: Arvind Kejriwal says PM Modi bowing to pressureKejriwal argued that India should retaliate against US tariffs by imposing even higher duties, suggesting a 100% tariff in response to a 50% US tariff, to safeguard national interests."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/education-today/news/story/ncert-head-michel-danino-calls-propaganda-charge-on-textbook-changes-stupid-2778179-2025-08-28",
+      "headline": "NCERT textbook chief defends Mughal-era changes, denies RSS or govt influenceNCERT textbook committee head Michel Danino has defended NCERT textbook revisions against bias allegations, saying that the syllabus changes are not influenced by politics or ideology, and adding that the books showed \"history as it happened\"."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/us-news/story/minnesota-catholic-school-shooting-suspect-wrote-nuke-india-mashallah-on-guns-robin-westman-2777913-2025-08-28",
+      "headline": "Minneapolis shooter scrawled 'Nuke India', 'Mashallah' on guns used in attackThe Minneapolis school shooting left two children dead and 17 injured, with authorities confirming the gunman's weapons carried antisemitic, anti-India and anti-Israel slogans."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/gaming-company-challenges-law-banning-online-money-games-in-karnataka-high-court-hearing-on-aug-30-2778144-2025-08-28",
       "headline": "Online gaming bill faces legal challenge, hearing in Karnataka High Court on Aug 30The Karnataka High Court on August 30 will hear a petition by online gaming company A23 challenging the new law banning all forms of online money gaming across India."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bihar-police-high-alert-pakistan-jaish-terrorists-enter-india-nepal-border-2778002-2025-08-28",
-      "headline": "Intel warns of 3 Jaish terrorists entering Bihar via Nepal, state on high alertThe Bihar Police Headquarters said three suspected members of the Pakistan-based terror outfit Jaish-e-Mohammed infiltrated Bihar through the Nepal border."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virender-sehwag-names-abhishek-bumrah-chakravarthy-asia-cup-2778209-2025-08-28",
+      "headline": "Asia Cup: Sehwag picks Abhishek, Bumrah and Chakravarthy as India's match-winnersFormer India opener Virendra Sehwag has picked his three game-changers for India in the upcoming Asia Cup 2025. He has picked left-hander Abhishek Sharma, pacer Jasprit Bumrah and mystery spinner Varun Chakaravarthy for the same."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/r-ashwin-aakash-chopra-ipl-t20-leagues-2778202-2025-08-28",
+      "headline": "Could Ashwin set a trend of Indians skipping IPL for foreign T20s? Aakash Chopra opinesFormer India cricketer Aakash Chopra is of the opinion that Ashwin's IPL retirement decision could pave a new way for other Indian cricketers too. He has said that it is a massive decision from Ashwin's end to let go of a Rs. 9.75 crore contract."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-afghanistan-vs-uae-t20i-tri-series-schedule-squads-streaming-2778185-2025-08-28",
@@ -328,13 +478,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-day-5-schedule-iga-swiatek-jannik-sinner-coco-gauff-2778060-2025-08-28",
-      "headline": "US Open 2025, Day 5, Order of Play: Swiatek, Sinner, Gauff aim for Round 3 berthsUS Open 2025: Day 5 promises high-intensity action with top seeds Iga Swiatek, Jannik Sinner, Coco Gauff, and Alexander Zverev headlining the singles schedule. \r\n"
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-shami-dismisses-retirement-rumours-asia-cup-2025-2778138-2025-08-28",
+      "headline": "Why do you want me to retire? Shami says fire burning despite selection snubsMohammed Shami has dismissed retirement rumours, reaffirming his commitment to competitive cricket. The 34-year-old fast bowler returned to action for the first time since the IPL 2025, representing East Zone in the Duleep Trophy quarter-final, which began on 28 August."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-inter-miami-leagues-cup-final-win-orlando-city-2778040-2025-08-28",
-      "headline": "Lionel Messi powers Inter Miami past Orlando City to Leagues Cup finalLionel Messi delivered another masterclass as Inter Miami stormed into the Leagues Cup final with a 3-1 victory over 10-man Orlando City in Fort Lauderdale on Wednesday night. The Argentine superstar struck twice and provided an assist in a decisive 15-minute spell that turned the semi-final on its head."
+      "url": "https://www.indiatoday.in/sports/cricket/story/wanindu-hasaranga-zimbabwe-vs-sri-lanka-t20is-asia-cup-2778127-2025-08-28",
+      "headline": "Wanindu Hasaranga out of Zimbabwe T20Is, Sri Lanka face injury scare before Asia CupSri Lanka's Asia Cup preparations have been hit with Wanindu Hasaranga sidelined due to a hamstring injury, ruling him out of the Zimbabwe T20I series. With key fixtures in Harare from August 29 to September 7, the team will rely on youngsters to fill the all-rounder's void.\r\n"
     },
     {
       "sentiment": "negative",
@@ -393,13 +543,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-jelena-ostapenko-taylor-townsend-controversy-2777953-2025-08-28",
-      "headline": "'No class, no education': Townsend, Ostapenko in ugly exchange at US OpenTaylor Townsend's stunning 7-5, 6-1 win over Jelena Ostapenko at the 2025 US Open was overshadowed by a heated post-match spat, where Ostapenko accused her of lacking \"class\" and \"education.\"\r\n"
+      "url": "https://www.indiatoday.in/sports/badminton/story/hs-prannoy-loss-anders-antonsen-world-championships-badminton-paris-2778001-2025-08-28",
+      "headline": "Valiant HS Prannoy goes down in thriller against world No. 2 AntonsenHS Prannoy came agonisingly close to pulling off another famous upset at the World Championships in Paris before bowing out against world No. 2 Anders Antonsen in a dramatic second-round battle on Wednesday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/grimsby-town-vs-manchester-united-carabao-cup-amorim-reaction-2777942-2025-08-28",
-      "headline": "Man United's historic humiliation at Grimsby: Under-fire Amorim apologises to fansCarabao Cup 2025: Manchester United slipped to a new low when they lost 11-12 on penalties to Grimsby Town, suffering their first-ever defeat to a fourth-tier club. Manager Ruben Amorim was visibly shaken as he apologised to fans after the humiliation at Blundell Park."
+      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-jelena-ostapenko-taylor-townsend-racist-reaction-2777998-2025-08-28",
+      "headline": "Jelena Ostapenko reacts to racial slurs after Taylor Townsend saga: Never a racistUS Open: Jelena Ostapenko defended herself against accusations of racism after her heated clash with Taylor Townsend, insisting her remarks were about sportsmanship and not race. "
     },
     {
       "sentiment": "positive",
@@ -470,16 +620,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-sanju-samson-flexible-india-batting-order-raiphi-gomez-2777787-2025-08-27",
       "headline": "Sanju Samson flexible enough to drop down batting order, says mentor Raiphi GomezFormer Kerala cricketer, Raiphi Gomez, suggested that Sanju Samson is more than flexible to bat lower down the order if the team needs it considering the return of Shubman Gill in the Asia Cup 2025 squad. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-2025-day-4-updates-novak-djokovic-carlos-alcaraz-aryna-sabalenka-2777783-2025-08-27",
-      "headline": "Day 4 Highlights: Sabalenka beats Kudermetova Alcaraz, Djokovic storm into Round 3US Open 2025 Day 4 Live Updates: Calos Alcaraz has made light work of his Italian opponent Mattia Bellucci to storm into the third round. Novak Djokovic and Taylor Fritz were made to work hard for their victories. Aryna Sabalenka also advanced to the third round. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/dharambir-preeti-pal-lead-indian-para-athletics-team-world-championships-new-delhi-2777765-2025-08-27",
-      "headline": "Dharambir and Preeti Pal lead India at World Para Athletics in New DelhiDharambir and Preeti Pal were named India's flag bearers for the World Para Athletics Championships. The showpiece event will be held in New Delhi from September 27 to October 5."
     }
   ],
   "education": [
