@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/earnings-from-online-gaming-here-is-how-to-file-itr-2780517-2025-09-02",
+      "headline": "Earnings from online gaming? Here's how to file ITRThe September 15 ITR deadline is around the corner, and if you earned money from online games like fantasy cricket, rummy, or poker in FY25, it's time to report your winnings to the tax department."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sebi-issues-new-rules-for-intraday-derivatives-trading-check-details-2780496-2025-09-02",
+      "headline": "Sebi sets new intraday limits for equity derivatives from October 1. Details hereThe move comes after Sebi's action against US-based high-frequency trading firm Jane Street for using strategies deemed manipulative and harmful to retail investors."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/top-real-estate-developers-eye-big-sales-as-debt-hits-historic-low-2780470-2025-09-02",
       "headline": "Top real estate developers eye Rs 1.5 lakh crore sales as debt hits historic lowFresh data from ANAROCK Research shows that the top 10 listed players have already achieved nearly 30% (Rs 44,317 crore) of their combined Rs 1.49 lakh crore pre-sales target for FY26 in just the first quarter.\u00a0\r\n"
     },
@@ -49,19 +59,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/can-india-rely-on-china-for-trade-amid-trumps-50-tariff-tsunami-2780065-2025-09-01",
       "headline": "Can India rely on China to counter Trump's 50% tariff shock?With US tariffs hitting 50% and Indian exporters scrambling, turning to China may seem tempting. But the strategic and economic risks are real. But can India really rely on China as trade tensions escalate with the US after Donald Trump's tariff tsunami?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/hardeep-singh-puri-russia-oil-profit-india-us-tariff-sco-meet-pm-modi-vladimir-putin-china-2780079-2025-09-01",
-      "headline": "Is India profiting from Russian oil? Union Minister Hardeep Singh Puri explainsUS President Donald Trump recently announced new tariffs on exports in an effort to discourage India's oil imports from Russia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/how-to-avoid-a-defective-itr-filing-explains-tax-expert-2780060-2025-09-01",
-      "headline": "How to avoid a 'defective' ITR filing, explains tax expertFiling your income tax return is more than just declaring income and paying taxes. Missing key disclosures can make your ITR \"defective\" and even attract steep penalties, warns tax expert. "
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/jon-batiste-india-debut-mumbai-and-delhi-november-2780507-2025-09-02",
+      "headline": "Jon Batiste to make India debut in Mumbai and Delhi this NovemberJon Batiste, the globally acclaimed musician and multiple award winner, is set to perform live in India for the first time. Fans in Delhi-NCR and Mumbai can look forward to his concerts this November."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/anupam-kher-visits-lalbaugcha-raja-without-vip-praises-organisers-devotees-2780490-2025-09-02",
+      "headline": "Anupam Kher visits Lalbaugcha Raja without VIP treatment, fans seem unconvincedAnupam Kher's visit to Lalbaugcha Raja without VIP privileges raises questions about equal access for common devotees as he shares his experiences on social media."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-satyamev-jayate-helped-me-come-out-trans-actor-trinetra-haldar-2780469-2025-09-02",
@@ -146,28 +156,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/tanya-mittal-wants-to-be-next-kartik-aaryan-says-enough-of-playing-strong-woman-2780250-2025-09-01",
       "headline": "Tanya Mittal wants to be next Kartik Aaryan, says enough of playing strong woman'Bigg Boss 19' contestant Tanya Mittal, an entrepreneur-turned-influencer from Gwalior, is already making waves in Salman Khan's reality show. In an interview with us, she promises fearless opinions, viral moments, and a clear dream of becoming the next superstar after Kartik Aaryan. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/ozzy-osbourne-wife-sharon-osbourne-reacts-to-husband-death-2780219-2025-09-01",
-      "headline": "Don't wanna say goodbye: Sharon Osbourne reacts to husband Ozzy's deathSharon Osbourne has publicly acknowledged the death of her husband Ozzy Osbourne, reacting to a heartfelt tribute posted on his official Instagram. The legendary singer died after battling Parkinson's disease. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/riddhima-kapoor-debut-bollywood-film-neetu-kapoor-kapil-sharma-exclusive-interview-meant-to-be-2775251-2025-09-01",
-      "headline": "Riddhima Kapoor on debut film with Neetu Kapoor, Kapil Sharma: Happened so suddenlyRiddhima Kapoor makes her acting debut alongside mother Neetu Kapoor in a heartfelt family film. The project highlights rare mother-daughter chemistry and a close-knit cast experience in Shimla."
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/flood-fears-grip-delhi-as-yamuna-swells-gurugram-shuts-schools-offices-2780415-2025-09-02",
-      "headline": "Floodwaters enter Delhi homes as Yamuna swells; Gurugram shuts schools, officesDelhi faces a deepening flood threat as the Yamuna river crossed the danger mark of 205.33 metres early Tuesday, with officials warning levels could touch 206.50 metres by evening. Meanwhile, Gurugram was pounded by over 100 mm of rain in just four hours on Monday, leaving key stretches such as Hero Honda Chowk and the Dwarka Expressway waterlogged."
+      "url": "https://www.indiatoday.in/india/story/north-india-heavy-rain-waterlogging-flood-warning-yamuna-danger-mark-forecast-deaths-flights-punjab-delhi-uttarakhand-jammu-kashmir-2780502-2025-09-02",
+      "headline": "Rain paralyses\u00a0north\u00a0India, several dead, key roads flooded, houses washed awayThe water level of the River Yamuna breached the danger mark on Tuesday morning as Delhi-NCR tackled the aftermath of relentless rain with floodwaters entering people's homes. In Punjab, meanwhile, 29 people lost their lives in the \"worst flood in recent history\"."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/scott-bessent-backs-us-india-ties-hits-russian-oil-trade-glbs-2780400-2025-09-02",
-      "headline": "India a bad actor: Trump aide fumes over oil buys, calls SCO meet 'performative'Treasury Secretary Scott Bessent, addressing the state of bilateral ties, downplayed concerns about Prime Minister Narendra Modi's participation in a recent meeting with Russian President\u00a0Vladimir Putin and Chinese President Xi Jinping."
+      "url": "https://www.indiatoday.in/india/story/aap-mla-harmeet-pathanmajra-escapes-punjab-police-custody-rape-charges-open-fire-on-cops-2780516-2025-09-02",
+      "headline": "Punjab AAP MLA, arrested for rape, flees from custody after opening\u00a0fire on copsAAP MLA Harmeet Singh Pathanmajra, arrested on rape and cheating charges, escaped police custody in Karnal after allegedly firing at officers and running over a policeman with a vehicle. A manhunt is underway, as Pathanmajra was scheduled to be produced before a Patiala court."
     },
     {
       "sentiment": "negative",
@@ -175,19 +175,39 @@
       "headline": "Clean-up begins at Manoj Jarange's quota stir site in Mumbai after clear-out orderThe Bombay High Court ordered Maratha quota protestors to vacate Mumbai streets by Tuesday noon. Following this, the civic body said it conducted a deep cleaning drive at Azad Maidan."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/pawan-khera-dual-epic-numbers-voter-ids-delhi-amit-malviya-vote-chori-charge-2780460-2025-09-02",
-      "headline": "Quintessential vote chor: Amit Malviya claims Pawan Khera holds 2 voter IDsThe EPIC details shared by Amit Malviya on X show that Congress spokesperson Pawan Khera is registered as a voter in two Assembly constituencies in Delhi."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/scott-bessent-backs-us-india-ties-hits-russian-oil-trade-glbs-2780400-2025-09-02",
+      "headline": "India a bad actor: Trump aide fumes over oil buys, calls SCO meet 'performative'Treasury Secretary Scott Bessent, addressing the state of bilateral ties, downplayed concerns about Prime Minister Narendra Modi's participation in a recent meeting with Russian President\u00a0Vladimir Putin and Chinese President Xi Jinping."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-modi-sco-summit-china-president-xi-russia-vladimir-putin-multipolarism-trump-tariff-unipolar-stance-explained-2779993-2025-09-02",
-      "headline": "Is this the new world order you're looking at?PM Modi's jovial photo with Russian President Vladimir Putin and Chinese leader Xi Jinping at the SCO summit signals a deeper geopolitical shift. India's assertion of its strategic autonomy amid Trump tariffs finds resonance in China and Russia pushing back against US bullying. This is possibly leading to a new world order."
+      "headline": "Is Trump chaos giving birth to a new world order?PM Modi's jovial photo with Russian President Vladimir Putin and Chinese leader Xi Jinping at the SCO summit signals a deeper geopolitical shift. India's assertion of its strategic autonomy amid Trump tariffs finds resonance in China and Russia pushing back against US bullying. This is possibly leading to a new world order."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/flood-fears-grip-delhi-as-yamuna-swells-gurugram-shuts-schools-offices-2780415-2025-09-02",
+      "headline": "Floodwaters enter Delhi homes as Yamuna swells; Gurugram shuts schools, officesDelhi faces a deepening flood threat as the Yamuna river crossed the danger mark of 205.33 metres early Tuesday, with officials warning levels could touch 206.50 metres by evening. Meanwhile, Gurugram was pounded by over 100 mm of rain in just four hours on Monday, leaving key stretches such as Hero Honda Chowk and the Dwarka Expressway waterlogged."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/pawan-khera-dual-epic-numbers-voter-ids-delhi-amit-malviya-vote-chori-charge-2780460-2025-09-02",
+      "headline": "BJP's big claim against Pawan Khera after Rahul Gandhi's 'hydrogen bomb' remarkThe EPIC details shared by Amit Malviya on X show that Congress spokesperson Pawan Khera is registered as a voter in two Assembly constituencies in Delhi."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/punjab-floods-rain-hoshiarpur-aap-bhagwant-mann-pm-modi-relief-rescue-funds-2780436-2025-09-02",
       "headline": "Punjab floods may worsen: Bhagwant Mann as 29 dead, thousands lose homes in a weekPunjab Flood: Fresh rains on Monday worsened flooding in already affected areas in Punjab. Such was the severity of the crisis that PM Modi, on his return from China, called up Bhagwant Mann to take stock of the situation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/earth-hit-by-solar-storm-blowing-at-21-lakh-kmph-from-the-sun-power-grids-on-alert-2780513-2025-09-02",
+      "headline": "Solar storm blowing at 21 lakh kmph hits Earth, power grids on alertThe drama began on August 30 when solar active region AR 4199 unleashed a long-duration M2.7-class solar flare. This was quickly followed by multiple CMEs erupting in succession."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/gurugram/video/video-people-stuck-for-hours-as-massive-traffic-jam-grips-gurugram-after-heavy-rain-2780376-2025-09-01",
+      "headline": "Video: People stuck for hours in '20-km' traffic jam in Gurugram after heavy rainMotorists were stuck for hours as vehicular movement came to a grinding halt on National Highway \u2013 8 in Haryana's Gurugram on Monday evening following a heavy downpour which lashed the Millenium City for about four hours."
     },
     {
       "sentiment": "positive",
@@ -201,18 +221,33 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/gurugram/video/video-people-stuck-for-hours-as-massive-traffic-jam-grips-gurugram-after-heavy-rain-2780376-2025-09-01",
-      "headline": "Video: People stuck for hours in '20-km' traffic jam in Gurugram after heavy rainMotorists were stuck for hours as vehicular movement came to a grinding halt on National Highway \u2013 8 in Haryana's Gurugram on Monday evening following a heavy downpour which lashed the Millenium City for about four hours."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/punjab-floods-diljit-dosanjh-ammy-virk-sonam-bajwa-relief-support-2780450-2025-09-02",
+      "headline": "Punjab floods: Diljit Dosanjh, Ammy adopt villages, Sonam supports relief groupsActors Diljit Dosanjh, Ammy Virk and Sonam Bajwa have extended support to flood victims in Punjab. Dosanjh has adopted 10 villages, while Virk is supporting 200 families. Bajwa has donated to organisations who are actively working on the ground as rescue teams."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-vote-chori-pm-modi-hydrogen-bomb-china-bjp-congress-bihar-sir-2780182-2025-09-01",
-      "headline": "Rahul Gandhi says will drop 'vote chori hydrogen bomb', BJP calls it dudRahul Gandhi said Prime Minister Modi will not be able to face the people after the Congress party's 'hydrogen bomb' on vote chori. "
+      "url": "https://www.indiatoday.in/india/story/pm-modi-manipur-visit-september-13-ethnic-violence-mizoram-trip-bjp-2780464-2025-09-02",
+      "headline": "PM likely to visit Mizoram, violence-hit Manipur in second week of SeptemberThe Prime Minister will inaugurate development projects in Mizoram and will then be visiting Manipur for the first time since the ethnic violence in 2023. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/up-woman-spots-missing-husband-on-instagram-reel-finds-out-he-has-another-wife-2780437-2025-09-02",
+      "headline": "UP woman spots missing husband on Instagram reel, finds out he has\u00a0another\u00a0wifeA woman in UP found her husband, who had been missing for 7 years, in an Instagram reel with another woman. The man had staged his disappearance and married someone else."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/education-today/news/story/schools-closed-in-punjab-gurugram-jammu-chandigarh-up-amid-heavy-rain-2780474-2025-09-02",
       "headline": "Schools closed in Punjab, Gurugram, Jammu, Chandigarh, UP amid heavy rainHeavy rains and flooding have forced multiple states and cities across North India to shut schools today, September 2, 2025. While Delhi NCR remains under an orange alert, the capital has not yet announced any holiday for students.\r\n"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/gurugram-sikanderpur-rapid-metro-passenger-video-chaos-suffocating-crowd-after-heavy-rain-delhi-2780522-2025-09-02",
+      "headline": "Suffocating crowd at Gurugram Rapid Metro after heavy rain, passenger shares videoThe video showed massive queues and commotion as passengers struggled to board trains at Gurugram's Sikanderpur Rapid Metro station."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-sacrificed-india-ties-for-family-pakistan-deals-former-biden-era-us-nsa-jake-sullivan-2780258-2025-09-01",
+      "headline": "Trump sacrificed India ties for family's Pak deals: Ex-US NSA Jake SullivanUS President Donald Trump has sacrificed India ties for his family's business deals with Pakistan, said Biden-era NSA Jake Sullivan. In an outright conflict of interest, the Trump family is involved in a crypto venture in Pakistan even as the US President mollycoddles Pakistani army chief Asim Munir. The US should have boosted technology, talent and economic ties with India, said Sullivan."
     },
     {
       "sentiment": "positive",
@@ -221,18 +256,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/punjab-floods-diljit-dosanjh-ammy-virk-sonam-bajwa-relief-support-2780450-2025-09-02",
-      "headline": "Punjab floods: Diljit Dosanjh, Ammy adopt villages, Sonam supports relief groupsActors Diljit Dosanjh, Ammy Virk and Sonam Bajwa have extended support to flood victims in Punjab. Dosanjh has adopted 10 villages, while Virk is supporting 200 families. Bajwa has donated to organisations who are actively working on the ground as rescue teams."
+      "url": "https://www.indiatoday.in/india/story/kanpur-uttar-pradesh-man-kidnapped-thrashed-tied-up-beheaded-friend-sister-recently-came-out-of-jail-recorded-video-2780443-2025-09-02",
+      "headline": "UP man kidnapped, tied up, beheaded over relationship with friend's sisterRishikesh was in a relationship with key accused Pawan and Bobby's sister. Pawan learnt about the same after he came out of jail recently, and plotted the murder soon after as he was angered by their relationship."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-sacrificed-india-ties-for-family-pakistan-deals-former-biden-era-us-nsa-jake-sullivan-2780258-2025-09-01",
-      "headline": "Trump sacrificed India ties for family's Pak deals: Ex-US NSA Jake SullivanUS President Donald Trump has sacrificed India ties for his family's business deals with Pakistan, said Biden-era NSA Jake Sullivan. In an outright conflict of interest, the Trump family is involved in a crypto venture in Pakistan even as the US President mollycoddles Pakistani army chief Asim Munir. The US should have boosted technology, talent and economic ties with India, said Sullivan."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kanpur-uttar-pradesh-man-kidnapped-thrashed-tied-up-beheaded-friend-sister-recently-came-out-of-jail-recorded-video-2780443-2025-09-02",
-      "headline": "UP man kidnapped, tied up, beheaded over relationship with friend's sisterRishikesh was in a relationship with key accused Pawan and Bobby's sister. Pawan learnt about the same after he came out of jail recently, and plotted the murder soon after as he was angered by their relationship."
+      "url": "https://www.indiatoday.in/information/story/besan-chilla-protein-fibre-benefits-weight-loss-suji-chilla-2780483-2025-09-02",
+      "headline": "Besan chilla is better for weight loss than suji chillaBoth suji (semolina) and besan (gram flour) chillas are popular healthy breakfast choices in Indian homes. But when it comes to weight loss, which one should you pick? Here's a detailed comparison to help you decide."
     },
     {
       "sentiment": "positive",
@@ -245,42 +275,22 @@
       "headline": "Is Trump trying to sow chaos in India?There is a definite pattern to the terms being used by Trump administration functionaries, including Peter Navarro, to attack India and PM Modi. Trump cronies are directly addressing Indians and trying to exploit the country's caste and class fault lines. This after the US injected chaos into Bangladesh."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/openai-plans-giant-1-gw-ai-data-centre-in-india-sam-altman-may-reveal-details-soon-2780453-2025-09-02",
-      "headline": "OpenAI plans giant 1 GW AI data centre in India, Sam Altman may reveal details soonOpenAI, the creator of ChatGPT, is preparing for a big move in India with plans to build one of the country's largest artificial intelligence data centres. The facility is expected to have at least 1 gigawatt of capacity, making it a project of huge scale."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/dwayne-johnson-the-smashing-machine-venice-film-festival-emotional-ovation-2780414-2025-09-02",
-      "headline": "Dwayne Johnson in tears over 15-min ovation for The Smashing Machine at Venice FestDwayne Johnson's portrayal of Mark Kerr in 'The Smashing Machine' received a 15-minute standing ovation at the Venice Film Festival, fuelling Oscar buzz. The actor and the entire team werre visibly emotional. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/up-woman-spots-missing-husband-on-instagram-reel-finds-out-he-has-another-wife-2780437-2025-09-02",
-      "headline": "UP woman spots missing husband on Instagram reel, finds out he has\u00a0another\u00a0wifeA woman in UP found her husband, who had been missing for 7 years, in an Instagram reel with another woman. The man had staged his disappearance and married someone else."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india-today-insight/story/why-param-sundari-is-all-show-and-little-soul-2780218-2025-09-01",
-      "headline": "Why 'Param Sundari' is all show and little soulParam Sundari's narrative, set in stereotyped Kerala, doesn't quite make hearts flicker; the Janhvi Kapoor-Sidharth Malhotra jodi isn't a fun opposites-attract story either\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/iga-swiatek-felix-auger-aliassime-andrey-rublev-us-open-2025-quarterfinals-wins-2780393-2025-09-02",
-      "headline": "Iga Swiatek marches into quarters, Felix Auger Aliassime stuns Andrey RublevWorld No.2 Iga Swiatek and Canada's Felix Auger-Aliassime have reached the US Open 2025 quarterfinals with impressive wins against Ekaterina Alexandrova and Andrey Rublev respectively. "
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/karnataka-woman-burnt-alive-in-bengaluru-by-former-live-in-partner-over-alleged-relationship-2780338-2025-09-01",
-      "headline": "Woman burnt alive in Bengaluru by ex-partner over alleged relationshipThe incident took place on August 30 under the jurisdiction of the Electronic City police station. The woman has been identified as Vanajakshi. The accused, Vithal (52), a cab driver, has been arrested in connection with the case, police said."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/sri-lankan-president-anura-kumara-dissanayake-visits-katchatheevu-days-after-tamilaga-vettri-kazhagam-leader-vijay-remarks-tn-india-colombo-2780434-2025-09-02",
-      "headline": "Sri Lankan President visits Katchatheevu after Tamil leader's call for retrievalSri Lankan President Anura Kumara Dissanayake's sudden visit to Katchatheevu follows Tamilaga Vettri Kazhagam leader Vijay's remarks on retrieving the island, with Colombo firmly asserting its sovereignty amid renewed political debate in Tamil Nadu."
+      "url": "https://www.indiatoday.in/india/story/ghaziabad-man-accused-of-rape-blackmail-under-fake-name-hindu-groups-allege-love-jihad-2780492-2025-09-02",
+      "headline": "Ghaziabad man accused of rape, blackmail under fake name; 'love jihad' row eruptsA woman in Ghaziabad has accused a man of luring her with a job promise, raping and blackmailing her under a false identity. The accused, identified as Zubair Ali, allegedly extorted valuables and threatened to attack her family if she went to the police."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/maninder-singh-on-kuldeep-yadav-shreyas-iyer-shubman-gill-asia-cup-2780294-2025-09-02",
+      "headline": "Kuldeep's absence felt in England, may get benched again in Asia Cup: ManinderFormer India spinner Maninder Singh feels Kuldeep Yadav is likely to be benched again by the team management in the Asia Cup 2025. The 60-year-old backed Varun Chakravarthy to be India's X-factor in the tournament, starting September 9. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/iga-swiatek-sweaty-towels-us-open-souvenir-2780500-2025-09-02",
+      "headline": "People want your sweaty towels? Iga Swiatek handles 'dumb' question at US OpenUS Open 2025: As she spoke about the furore over a Polish CEO snatching a signed cap from a child at Flushing Meadows, Iga Swiatek was asked by a reporter if she thought it odd that fans might want her sweaty towels as souvenirs."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pat-cummins-out-india-new-zealand-series-virat-rohit-back-injury-2780484-2025-09-02",
@@ -328,13 +338,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/antony-real-betis-transfer-manchester-united-permanent-move-deadline-day-2780396-2025-09-02",
-      "headline": "Antony seals permanent move to Real Betis after forgetful Manchester United spellAntony ends a turbulent Manchester United spell, sealing a permanent \u20ac25 million move to Real Betis. The Brazilian winger aims to revive his career in Spain after a successful loan, ready to make an impact in LaLiga."
+      "url": "https://www.indiatoday.in/sports/hockey/story/asia-cup-2025-india-pool-stage-review-harmanpreet-singh-craig-fulton-2780424-2025-09-02",
+      "headline": "India ace pool stage test, but bigger battles await in Asia Cup Super 4sIndia made it three out of three with a rampant win over Kazakhstan to head into the Super 4s with a lot of momentum. However, the hosts have a lot of things to sort out ahead of the crucial ties in the Asia Cup 2025. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/iga-swiatek-felix-auger-aliassime-andrey-rublev-us-open-2025-quarterfinals-wins-2780393-2025-09-02",
-      "headline": "Iga Swiatek marches into quarters, Felix Auger Aliassime stuns Andrey RublevWorld No.2 Iga Swiatek and Canada's Felix Auger-Aliassime have reached the US Open 2025 quarterfinals with impressive wins against Ekaterina Alexandrova and Andrey Rublev respectively. "
+      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-jannik-sinner-ai-quarter-finals-win-alexander-bublik-2780417-2025-09-02",
+      "headline": "AI-like Sinner decimates Alexander Bublik; Kazakh left stunned: This is insaneDefending US Open champion Jannik Sinner extended his dominant run at hardcourt Grand Slams with a commanding 6-1, 6-1, 6-1 victory over Kazakhstan's 23rd seed Alexander Bublik on Tuesday to reach the quarter-finals at Flushing Meadows."
     },
     {
       "sentiment": "positive",
@@ -350,16 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/us-open-2025-coco-gauff-naomi-osaka-quarterfinals-2780397-2025-09-02",
       "headline": "Naomi Osaka stuns Coco Gauff, returns to Grand Slam quarters after 1658 daysUS Open 2025: Naomi Osaka stunned Coco Gauff, beating her American opponent in straight sets in the Round of 16 clash to qualify for the quarter-finals of the hard-court major. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/antony-real-betis-transfer-manchester-united-permanent-move-deadline-day-2780396-2025-09-02",
-      "headline": "Antony seals permanent move to Real Betis after forgetful Manchester United spellAntony ends a turbulent Manchester United spell, sealing a permanent \u20ac25 million move to Real Betis. The Brazilian winger aims to revive his career in Spain after a successful loan, ready to make an impact in LaLiga."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/iga-swiatek-felix-auger-aliassime-andrey-rublev-us-open-2025-quarterfinals-wins-2780393-2025-09-02",
-      "headline": "Iga Swiatek marches into quarters, Felix Auger Aliassime stuns Andrey RublevWorld No.2 Iga Swiatek and Canada's Felix Auger-Aliassime have reached the US Open 2025 quarterfinals with impressive wins against Ekaterina Alexandrova and Andrey Rublev respectively. "
     }
   ],
   "education": [
