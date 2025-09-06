@@ -64,6 +64,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-tanya-mittal-family-reacts-criticism-requests-kindness-humanity-2782961-2025-09-06",
+      "headline": "Bigg Boss 19: Tanya Mittal's family reacts to criticism, requests people to be kind'Bigg Boss 19' contestant Tanya Mittal is currently at the centre of social media debates. Her parents have now appealed for fairness and asked viewers to reserve judgment until the show ends."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/die-my-love-trailer-robert-pattinson-jennifer-lawrence-play-chaotic-couple-2782937-2025-09-06",
       "headline": "Die My Love trailer: Robert Pattinson, Jennifer Lawrence play a chaotic coupleLynne Ramsay has returned to direction with her new film 'Die My Love', featuring Jennifer Lawrence and Robert Pattinson. The movie shows a chaotic life of a couple living in rural Montana."
     },
@@ -151,11 +156,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/showbuzz/reviews/story/the-bengal-files-movie-review-vivek-agnihotri-ruthless-hard-hitting-political-film-but-stretched-thin-2782426-2025-09-05",
       "headline": "The Bengal Files review: Ruthless, hard-hitting but stretched thinRelease Date:Fri Sep 05, 2025The Bengal Files review: Director Vivek Agnihotri's political-thriller 'The Bengal Files' is based on the 1946 Calcutta Killings and the Noakhali riots. Is the film able to do justice to a sensitive subject involving communal tensions and democracy? Here is our review."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/how-korean-dramas-use-time-travel-to-explore-love-regret-and-second-chances-2782367-2025-09-05",
-      "headline": "How Korean dramas use time travel to explore love, regret and second chancesIn this week's K-fix we will discover how Korean dramas like 'A Time Called You', 'Moon Lovers: Scarlet Heart Ryeo', and 'Couple on the Backtrack' use time travel to explore love, regret, and second chances."
     }
   ],
   "general news": [
@@ -170,14 +170,14 @@
       "headline": "Khalistani terror groups operate, raise funds, Canada admits in new risk reportCanada has long ignored India's repeated concerns about Khalistani elements' anti-India activities on Canadian soil, an issue that has soured relations between the two countries."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/amity-university-law-student-lucknow-slapped-assaulted-classmates-viral-video-2782960-2025-09-06",
+      "headline": "'Move hand from your face': Amity student slapped 26 times in viral videoThe video shows two people, including a woman, repeatedly raining blows on the law student of Lucknow's Amity University. The student was slapped as many as '25-30' times over 90 seconds."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/opinion/story/next-generation-gst-reform-and-relief-by-narendra-modi-government-2782929-2025-09-06",
       "headline": "Next-generation GST: Reform and relief by Narendra Modi governmentThe Modi government's GST rationalisation introduced a dual-rate structure, reduced taxes on essentials, healthcare, and agriculture, and simplified compliance, aiming to ease household budgets, boost consumption, and strengthen India's taxation system."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/amity-university-law-student-lucknow-slapped-assaulted-classmates-viral-video-2782960-2025-09-06",
-      "headline": "Viral video: Lucknow Amity student slapped 25-30 times by classmatesThe video shows two people, including a woman, repeatedly raining blows on the law student of Lucknow's Amity University. The student was slapped as many as '25-30' times over 90 seconds."
     },
     {
       "sentiment": "positive",
@@ -191,13 +191,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-team-new-jersey-dream11-sponsor-2782967-2025-09-06",
-      "headline": "Looks much better: Fans give thumbs to India training kit minus Dream11 logoThe Indian Cricket Board is without a lead jersey sponsor in the Asia Cup. As the photos of new 'sponsorless' jersey emerged, the fans gave it a thumbs up for aesthetics.\r\n"
+      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-named-india-a-captain-for-australia-a-tour-2782973-2025-09-06",
+      "headline": "After Asia Cup snub, Shreyas Iyer named India A captain for Australia A tourShreyas Iyer has been named the India A captain for the upcoming two multi-day matches against Australia A, beginning on September 16. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/jammu-kashmir-waqf-board-case-against-hazratbal-shrine-plaque-vandals-2782740-2025-09-05",
-      "headline": "Ashoka Emblem at J&K's Hazratbal shrine vandalised, Omar Abdullah backs moveA political and religious controversy erupted over the engraving of the national emblem on the renovation plaque at Hazratbal Shrine in Jammu and Kashmir. "
+      "headline": "Ashoka Emblem at J&K's Hazratbal shrine vandalised, Omar Abdullah defends itA political and religious controversy erupted over the engraving of the national emblem on the renovation plaque at Hazratbal Shrine in Jammu and Kashmir. "
     },
     {
       "sentiment": "positive",
@@ -211,33 +211,13 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-team-new-jersey-dream11-sponsor-2782967-2025-09-06",
+      "headline": "Looks much better: Fans give thumbs to India training kit minus Dream11 logoThe Indian Cricket Board is without a lead jersey sponsor in the Asia Cup. As the photos of new 'sponsorless' jersey emerged, the fans gave it a thumbs up for aesthetics.\r\n"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/ka-sengottaiyan-who-called-for-re-induction-of-expelled-leaders-for-unity-sacked-from-aiadmk-2782916-2025-09-06",
       "headline": "AIADMK sacks ex-minister who called for re-induction of expelled leaders for unityAIADMK sacked ex-minister and senior party leader KA Sengottaiyan, a day after he called for re-induction of expelled leaders for unity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/diamond-ruby-emerald-studded-urn-worth-rs-1-crore-stolen-from-red-fort-delhi-jain-ritual-2782886-2025-09-06",
-      "headline": "Man poses as Jain priest, steals Rs 1 crore gem-studded urn from Red Fort parkA jewelled urn studded with diamonds, rubies, and emeralds worth nearly Rs 1 crore was stolen from the Red Fort park during a Jain religious ritual. Police have identified the suspect through CCTV footage and an FIR has been registered."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/nostalgia-save-theatres-bollywood-hollywood-bet-cinema-icons-meena-kumari-biopic-rocky-2782582-2025-09-06",
-      "headline": "Can nostalgia save theatres? Bollywood-Hollywood bet on cinema icons and memoriesPop culture icons are the new flavour of the season in Indian cinema and Hollywood. Where is cinema headings with the announcement of Sourav Ganguly and Meena Kumari biopics, 'Rambo' origins story, 'I Play Rocky' and 'The Smashing Machine'? On Cinematic Saturday, we reflect on the future of storytelling as filmmakers recreate nostalgia to evoke audience emotions. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/mark-zuckerberg-caught-on-hot-mic-donald-trump-white-house-dinner-tech-ceos-2782922-2025-09-06",
-      "headline": "Wasn't sure...: Zuckerberg's blunt investment apology to Trump caught on hot micDuring a White House dinner, Trump asked the tech CEOs about how much they were planning on spending in the US. Zuckerberg appeared to have been caught off guard and blurted out that Meta would invest $600 billion in the coming years."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/british-cps-inspects-tihar-jail-for-safe-extradition-of-vijay-mallya-nirav-modi-2782954-2025-09-06",
-      "headline": "UK team inspects Tihar Jail conditions as India seeks extradition of fugitivesThe primary purpose of the British team's visit was to reassure courts that any individual extradited to India would be accommodated in Tihar Jail under secure, humane, and suitable conditions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/tesla-will-give-elon-musk-1-trillion-salary-but-conditions-apply-and-he-has-to-achieve-all-this-2782868-2025-09-06",
-      "headline": "Tesla will give Elon Musk $1 trillion salary, but conditions applyBillionaire Elon Musk could take home a $1 trillion salary if Tesla manages to hit audacious targets spanning car sales, robotaxis, and AI-powered humanoid bots over the next decade."
     },
     {
       "sentiment": "positive",
@@ -246,13 +226,33 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/mark-zuckerberg-caught-on-hot-mic-donald-trump-white-house-dinner-tech-ceos-2782922-2025-09-06",
+      "headline": "Wasn't sure...: Zuckerberg's blunt investment apology to Trump caught on hot micDuring a White House dinner, Trump asked the tech CEOs about how much they were planning on spending in the US. Zuckerberg appeared to have been caught off guard and blurted out that Meta would invest $600 billion in the coming years."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/diamond-ruby-emerald-studded-urn-worth-rs-1-crore-stolen-from-red-fort-delhi-jain-ritual-2782886-2025-09-06",
+      "headline": "Man poses as Jain priest, steals Rs 1 crore gem-studded urn from Red Fort parkA jewelled urn studded with diamonds, rubies, and emeralds worth nearly Rs 1 crore was stolen from the Red Fort park during a Jain religious ritual. Police have identified the suspect through CCTV footage and an FIR has been registered."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/british-cps-inspects-tihar-jail-for-safe-extradition-of-vijay-mallya-nirav-modi-2782954-2025-09-06",
+      "headline": "UK team inspects Tihar Jail conditions as India seeks extradition of fugitivesThe primary purpose of the British team's visit was to reassure courts that any individual extradited to India would be accommodated in Tihar Jail under secure, humane, and suitable conditions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/nostalgia-save-theatres-bollywood-hollywood-bet-cinema-icons-meena-kumari-biopic-rocky-2782582-2025-09-06",
+      "headline": "Can nostalgia save theatres? Bollywood-Hollywood bet on cinema icons and memoriesPop culture icons are the new flavour of the season in Indian cinema and Hollywood. Where is cinema headings with the announcement of Sourav Ganguly and Meena Kumari biopics, 'Rambo' origins story, 'I Play Rocky' and 'The Smashing Machine'? On Cinematic Saturday, we reflect on the future of storytelling as filmmakers recreate nostalgia to evoke audience emotions. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-520-05-09-2025",
       "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-to-skip-un-session-in-us-this-month-will-be-replaced-by-s-jaishankar-trump-is-set-to-address-event-2782837-2025-09-06",
-      "headline": "PM to skip general debate at UN session in US, S Jaishankar to represent IndiaPrime Minister Narendra Modi will not address the UN General Assembly's high-level General Debate later this month, with External Affairs Minister S Jaishankar scheduled to speak for India on September 27. The 80th UNGA session, opening September 9, will focus on global conflicts and mark the UN's 80th anniversary."
+      "url": "https://www.indiatoday.in/technology/news/story/tesla-will-give-elon-musk-1-trillion-salary-but-conditions-apply-and-he-has-to-achieve-all-this-2782868-2025-09-06",
+      "headline": "Tesla will give Elon Musk $1 trillion salary, but conditions applyBillionaire Elon Musk could take home a $1 trillion salary if Tesla manages to hit audacious targets spanning car sales, robotaxis, and AI-powered humanoid bots over the next decade."
     },
     {
       "sentiment": "positive",
@@ -266,6 +266,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pm-modi-to-skip-un-session-in-us-this-month-will-be-replaced-by-s-jaishankar-trump-is-set-to-address-event-2782837-2025-09-06",
+      "headline": "PM to skip general debate at UN session in US, S Jaishankar to represent IndiaPrime Minister Narendra Modi will not address the UN General Assembly's high-level General Debate later this month, with External Affairs Minister S Jaishankar scheduled to speak for India on September 27. The 80th UNGA session, opening September 9, will focus on global conflicts and mark the UN's 80th anniversary."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/s-jaishankar-says-pm-modi-values-us-partnership-notes-personal-ties-with-trump-india-us-relations-video-2782906-2025-09-06",
       "headline": "PM values our partnership with US, has very good equation with Trump: JaishankarExternal Affairs Minister S Jaishankar on Saturday said Prime Minister Narendra Modi places enormous importance on India's partnership with the US and has always shared a strong personal rapport with President Donald Trump. His remarks came hours after Modi said he \"deeply appreciates and fully reciprocates\" Trump's positive assessment of bilateral ties."
     },
@@ -273,14 +278,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/missing-for-months-womans-body-found-in-mine-killed-by-partner-over-infidelity-2782947-2025-09-06",
       "headline": "Woman killed by boyfriend for infidelity, her decomposed body found\u00a0months\u00a0laterThe decomposed body of Nirupama Parida, a 22-year-old caretaker, was recovered from a deep mine in Kalinga Mundia. Police have arrested one Debasis Bisoi, who has confessed to murdering her over suspicions of infidelity."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-launched-covert-operation-to-intercept-kim-jong-un-calls-before-2019-nuke-talks-it-failed-2782671-2025-09-05",
-      "headline": "How US Seal team's attempt to intercept Kim's call before 2019 N-talks fell apartIn early 2019, US Navy SEAL Team 6 launched a covert mission on North Korean soil, authorised by Donald Trump, with the objective of installing an electronic device designed to intercept communications from Kim Jong-un."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-named-india-a-captain-for-australia-a-tour-2782973-2025-09-06",
+      "headline": "After Asia Cup snub, Shreyas Iyer named India A captain for Australia A tourShreyas Iyer has been named the India A captain for the upcoming two multi-day matches against Australia A, beginning on September 16. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-team-new-jersey-dream11-sponsor-2782967-2025-09-06",
@@ -333,8 +338,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/fide-grand-swiss-d-gukesh-draw-14-year-old-erdogmus-vaishali-joint-lead-women-section-2782826-2025-09-06",
-      "headline": "FIDE Grand Swiss: Gukesh held by 14-year-old Erdogmus; Vaishali in joint leadWorld Champion D. Gukesh was held to a draw by the 14-year-old Turkish prodigy Yagiz Khan Erdogmus while Vaishali impressed with consecutive wins, strengthening her lead in the women's section."
+      "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-carlos-alcaraz-grand-slam-history-us-open-final-open-era-djokovic-2782892-2025-09-06",
+      "headline": "Sinner, Alcaraz reach US Open final, end Big Three's 23-year-old Slam streakThe Jannik Sinner-Carlos Alcaraz era in men's tennis has taken full flight after a sensational Grand Slam season in 2025. For the first time since 2003, a season has passed without Novak Djokovic, Roger Federer or Rafael Nadal featuring in a Grand Slam final."
     },
     {
       "sentiment": "positive",
@@ -355,131 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/us-open-sinner-semifinal-match-report-2782846-2025-09-06",
       "headline": "Jannik Sinner sets up grand Sincaraz final after 4-set battle vs Auger AliassimeWorld No.1 Jannik Sinner set up a grand US Open final against Carlos Alcaraz. On Saturday, Sinner beat Canada's Felix Auger Aliassime with mechanical precision in a 4-set battle."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/fide-grand-swiss-d-gukesh-draw-14-year-old-erdogmus-vaishali-joint-lead-women-section-2782826-2025-09-06",
-      "headline": "FIDE Grand Swiss: Gukesh held by 14-year-old Erdogmus; Vaishali in joint leadWorld Champion D. Gukesh was held to a draw by the 14-year-old Turkish prodigy Yagiz Khan Erdogmus while Vaishali impressed with consecutive wins, strengthening her lead in the women's section."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/luis-suarez-spitting-ban-inter-miami-2782825-2025-09-06",
-      "headline": "Luis Suarez banned for 6 games after spitting saga in Leagues Cup finalInter Miami's Luis Suarez has been handed a 6-game ban for his antics in the Leagues Cup final against Seattle Sounders. Suarez had spit on the face of one of the opposition staff."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/rajgir-sports-complex-bihar-sporting-revival-hockey-asia-cup-2782820-2025-09-06",
-      "headline": "Inside Rajgir sports complex: Cradle of Bihar's sporting culture revival, dreamsWith world-class facilities and an international cricket stadium on the way, the Rajgir Sports Complex is leading a revolution in Bihar by reviving the state's sporting culture and laying out new dreams. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-tim-henman-novak-djokovic-retirement-prediction-alcaraz-defeat-2782822-2025-09-06",
-      "headline": "Tim Henman makes Novak Djokovic retirement prediction after US Open lossFormer British No.1 Tim Henman has tipped Novak Djokovic to make one final push at the Australian Open before considering retirement, after the Serbian great's US Open exit at the hands of Carlos Alcaraz."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-vs-amanda-anisimova-2025-us-open-womens-final-preview-2782811-2025-09-06",
-      "headline": "Sabalenka vs Anisimova Live Streaming: All you need to know about finalUS Open 2025: World No.1 Aryna Sabalenka and Amanda Anisimova of the United States will be up against each other in the women's singles final at Flushing Meadows on Saturday, September 6."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovc-us-open-defeat-carlos-alcaraz-jannik-sinner-analysis-2782813-2025-09-06",
-      "headline": "Once ageless, now 38, Djokovic just can't stop the Sincaraz partyAt 38, Novak Djokovic still chases a record-breaking 25th Grand Slam, but the Sincaraz party shows no mercy. Even the GOAT may need something extraordinary to crash it. And whether he can is anyone's guess as the young guns keep raising the bar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovic-targets-2026-grand-slam-season-after-us-open-2025-exit-2782809-2025-09-06",
-      "headline": "Djokovic quashes retirement buzz after US Open exit: Want to play majors in 2026Novak Djokovic confirmed he is not retiring after his US Open 2025 loss to Carlos Alcaraz. He plans to compete in the 2026 Grand Slam season despite physical challenges in longer matches."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-defeats-novak-djokovic-us-open-2025-semifinal-2782805-2025-09-06",
-      "headline": "Novak Djokovic no match for ruthless Carlos Alcaraz in one-sided semisCarlos Alcaraz defeated Novak Djokovic to reach the US Open 2025 men's singles final. Alcaraz took two hours and 23 minutes to register a 6-4, 7-6 (4), 6-2 victory at Arthur Ashe Stadium.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/luis-enrique-collarbone-fracture-surgery-psg-coach-cycling-accident-2782803-2025-09-06",
-      "headline": "PSG coach Luis Enrique sidelined after cycling accident and surgery setbackParis Saint-Germain boss Luis Enrique faces surgery after a cycling accident left him with a fractured collarbone. The setback comes as PSG chase another strong season in Ligue 1 and Europe."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovc-us-open-defeat-carlos-alcaraz-jannik-sinner-analysis-2782813-2025-09-06",
-      "headline": "Once ageless, now 38, Djokovic just can't stop the Sincaraz partyAt 38, Novak Djokovic still chases a record-breaking 25th Grand Slam, but the Sincaraz party shows no mercy. Even the GOAT may need something extraordinary to crash it. And whether he can is anyone's guess as the young guns keep raising the bar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovic-targets-2026-grand-slam-season-after-us-open-2025-exit-2782809-2025-09-06",
-      "headline": "Djokovic quashes retirement buzz after US Open exit: Want to play majors in 2026Novak Djokovic confirmed he is not retiring after his US Open 2025 loss to Carlos Alcaraz. He plans to compete in the 2026 Grand Slam season despite physical challenges in longer matches."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-defeats-novak-djokovic-us-open-2025-semifinal-2782805-2025-09-06",
-      "headline": "Novak Djokovic no match for ruthless Carlos Alcaraz in one-sided semisCarlos Alcaraz defeated Novak Djokovic to reach the US Open 2025 men's singles final. Alcaraz took two hours and 23 minutes to register a 6-4, 7-6 (4), 6-2 victory at Arthur Ashe Stadium.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/luis-enrique-collarbone-fracture-surgery-psg-coach-cycling-accident-2782803-2025-09-06",
-      "headline": "PSG coach Luis Enrique sidelined after cycling accident and surgery setbackParis Saint-Germain boss Luis Enrique faces surgery after a cycling accident left him with a fractured collarbone. The setback comes as PSG chase another strong season in Ligue 1 and Europe."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/afghanistan-win-uae-sharjah-tri-series-close-finish-2782794-2025-09-06",
-      "headline": "Afghanistan survive late UAE charge to secure narrow win in tri-seriesAfghanistan secured a thrilling 4-run victory over UAE in the Sharjah tri-series, giving them more momentum before the grand finale against Pakistan on September 7."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-india-preparations-training-dubai-jasprit-bumrah-hardik-pandya-sanju-samson-2782792-2025-09-06",
-      "headline": "Asia Cup: India begin training in Dubai, spotlight on Jasprit Bumrah and Sanju SamsonAsia Cup 2025: India completed their first full practice session ahead of the Asia Cup, which starts on September 10. The team focusses on key players' fitness and acclimatisation ahead of crucial matches."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/gabriela-dabrowski-erin-routliffe-katerina-siniakova-taylor-townsend-us-open-doubles-2782791-2025-09-06",
-      "headline": "Dabrowski, Routliffe stun Siniakova, Townsend to win women's doubles titleGabriela Dabrowski and Erin Routliffe triumphed in the 2025 US Open women's doubles final. Dabrowski's victory is especially poignant as it follows her breast cancer treatment, while Taylor Townsend faced heartbreak in both singles and doubles."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-2025-semi-final-live-updates-carlos-alcaraz-novak-djokovic-new-york-2782727-2025-09-05",
-      "headline": "US Open Highlights: Sinner beats Aliassime, sets up final vs Carlos AlcarazUS Open 2025 Semifinal Highlights: World No1. Jannik Sinner sets up the grand final against Carlos Alcaraz. He beats Canada's Felix Auger Aliassime in a 4-set battle that lasted for nearly three hours and thirty minutes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sam-curran-recalled-england-t20i-squad-south-africa-ireland-2024-world-cup-2782760-2025-09-05",
-      "headline": "England call-up Sam Curran for upcoming T20I games vs South Africa, IrelandSam Curran has been recalled to England's T20I squad for upcoming series against South Africa and Ireland. The all-rounder looks to strengthen England's white-ball team after two tough defeats to South Africa at home."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sunil-gavaskar-backs-sanju-samson-india-xi-asia-cup-2025-uae-2782743-2025-09-05",
-      "headline": "Asia Cup: Sunil Gavaskar believes India's Sanju Samson cannot be left in reservesSunil Gavaskar emphasises Sanju Samson's importance in India's playing XI for Asia Cup 2025. The former captain highlights Samson's versatility amid Shubman Gill's return, signalling a selection challenge ahead."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/shilanand-lakra-injury-comeback-asia-cup-goal-odisha-striker-resilience-2782732-2025-09-05",
-      "headline": "Shilanand Lakra's journey of resilience: From personal tragedy to Asia Cup heroicsShilanand Lakra returns to Indian hockey after battling severe injuries and personal loss. His goal in the Asia Cup marks a hopeful new chapter in his career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/dan-burn-reacts-to-alexander-isak-liverpool-transfer-newcastle-fans-frustration-2782686-2025-09-05",
-      "headline": "No animosity to Alexander Isak: Dan Burn reveals players' stance amid Liverpool moveDan Burn expressed no hard feelings towards Alexander Isak after his record-breaking move to Liverpool. Burn understands Isak's ambitions despite disappointment amongst Newcastle fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/narayan-jagadeesan-197-powers-south-zone-to-536-in-duleep-trophy-semifinals-2782649-2025-09-05",
-      "headline": "Duleep Trophy: Jagadeesan's 197 powers South Zone to 536, Central Zone in controlNarayan Jagadeesan's near double century helps South Zone build a huge total against North Zone in the Duleep Trophy semifinals. The day saw strong batting performances and a tight contest as Central Zone began their reply to West Zone's big score."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-meeting-election-president-vice-president-candidates-agm-rajeev-sukla-2782655-2025-09-05",
-      "headline": "BCCI to hold high-level meet before AGM to decide President, VP candidates: SourcesBCCI prepares for high-stakes elections as leadership meeting set to finalise candidates. Rajeev Shukla, IPL chair prospects, and vice-president roles dominate discussions ahead of AGM in Mumbai later this month."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sourav-ganguly-pretoria-capitals-head-coach-sa20-auction-graeme-smith-2782576-2025-09-05",
-      "headline": "SA20: Sourav Ganguly's debut as head coach sparks buzz in South AfricaSourav Ganguly will take on the role of head coach of Pretoria Capitals in the upcoming SA20 season. Speaking to the media on Friday, League Commissioner Graeme Smith welcomed Dada to South Africa and explained why no Indian players are part of this year's auction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-jersey-sponsor-dream-11-new-rates-asia-cup-bcci-online-gaming-act-2782577-2025-09-05",
-      "headline": "BCCI hikes Team India jersey sponsorship rates after Dream11's exitThe BCCI has increased Team India's jersey sponsorship rates, making it costlier for brands to associate with the national team. The revision follows Dream11's exit after the government's Online Gaming Act 2025 came into effect."
     }
   ],
   "education": [
@@ -542,21 +422,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/the-power-of-knowledge-educations-influence-on-real-estate-market-trends-2516316-2024-03-18",
       "headline": "The power of knowledge: Education's influence on real estate market trendsIn a dynamic sector like real estate, investing in continuing education is not simply an option; it is a requirement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jnu-students-body-election-on-march-22-after-4-years-2513140-2024-03-11",
-      "headline": "JNU students' body election on March 22 after 4 yearsThe Jawaharlal Nehru University Students' Union (JNUSU) polls will take place on March 22, more than four years after the last elections were held in September 2019."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/up-12th-board-exam-math-biology-question-papers-leaked-on-whatsapp-uttar-pradesh-2508890-2024-03-01",
-      "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
-      "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     }
   ]
 }
