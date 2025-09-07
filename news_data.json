@@ -64,6 +64,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/akshay-kumar-leads-beach-clean-up-drive-in-mumbai-amruta-fadnavis-champions-public-responsibility-2783265-2025-09-07",
+      "headline": "Akshay Kumar leads beach clean-up drive in Mumbai, champions public responsibilityAkshay Kumar actively participated in a beach clean-up drive at Mumbai's Juhu Beach, joining hands with Amruta Fadnavis and BMC officials to promote environmental responsibility. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/baaghi-4-vs-bengal-files-box-office-day-2-tiger-shroffs-action-hits-high-gear-2783262-2025-09-07",
+      "headline": "Baaghi 4 vs Bengal Files box office Day 2: Tiger Shroff's action hits high gearThe box office clash between 'Baaghi 4' and 'The Bengal Files' reflects audiences' stronger pull towards action, as the Tiger Shroff-starrer leads while the political drama gains attention for its historical narrative."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/arijit-singh-stuns-london-crowd-with-surprise-saiyaara-rendition-2783242-2025-09-07",
       "headline": "Arijit Singh stuns London crowd with surprise Saiyaara renditionArijit Singh mesmerised fans at London's Tottenham Hotspur Stadium with a soulful and retro-infused performance of 'Saiyaara'. The unexpected choice of this hit track had the entire stadium singing along. "
     },
@@ -146,28 +156,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/jonathan-bailey-announces-break-from-acting-2782902-2025-09-06",
       "headline": "Jonathan Bailey announces break from actingJonathan Bailey is taking a break from acting next year to focus on The Shameless Fund, an LGBTQ+ charity he founded. He was last seen in 'Jurassic World Rebirth'. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/madharaasi-vs-ghaati-box-office-day-1-sivakarthikeyan-film-races-ahead-anushka-shetty-film-2782874-2025-09-06",
-      "headline": "Madharaasi vs Ghaati box office Day 1: Sivakarthikeyan-Murugadoss film races aheadSivakarthikeyan's 'Madharaasi' has opened to a strong box office response, overshadowing Anushka Shetty's 'Ghaati' on its first day. Both films received mixed reviews. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/baaghi-4-vs-bengal-files-box-office-day-1-tiger-shroff-actioner-dominates-vivek-agnihotri-film-lags-2782858-2025-09-06",
-      "headline": "Baaghi 4 vs Bengal Files box office Day 1: Tiger Shroff's actioner dominates'Baaghi 4' and 'The Bengal Files' clashed at the box office with contrasting opening performances. While Tiger Shroff's action-packed 'Baaghi 4' impressed with strong collections, Vivek Agnihotri's complex drama struggled to make an impact amid stiff competition."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/ukraine-government-building-in-kyiv-catches-fire-in-russian-attack-several-structures-destroyed-2783218-2025-09-07",
-      "headline": "Key Ukraine government building gutted in fire in fresh wave of Russian attacksThree people, including an infant, were killed in Russia's overnight attacks on Kyiv, while 18 others were injured, Ukrainian officials said. Scores of buildings in the capital, including the seat of the government, were set ablaze. "
+      "headline": "Russian strikes damage cabinet building in Kyiv; Ukraine attacks oil pipelineUkraine launched a counter-offensive targeting Russian energy infrastructure, striking the Druzhba oil pipeline in Bryansk region, which inflicted \"comprehensive fire damage\", according to Robert Brovdi, commander of Ukraine's drone forces."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/pm-narendra-modi-to-visit-flood-hit-punjab-gurdaspur-on-september-9-to-meet-families-review-relief-operations-2783221-2025-09-07",
       "headline": "PM Modi to visit flood-hit Punjab's Gurdaspur on September 9, to meet familiesSources said the Prime Minister is likely to stress the urgent need to strengthen embankments along the Sutlej, Beas, Ravi, and Ghaggar rivers, which have weakened over the years due to illegal mining and lack of maintenance, during his visit."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/japanese-pm-shigeru-ishiba-to-resign-to-prevent-split-within-ruling-liberal-democratic-party-report-2783263-2025-09-07",
+      "headline": "Japanese PM Shigeru Ishiba to quit to avert split in party over poll lossJapanese PM Shigeru Ishiba will resign after his party's major election loss, aiming to prevent a split within the ruling LDP. His decision comes ahead of a key party meeting on early leadership polls."
     },
     {
       "sentiment": "positive",
@@ -176,23 +181,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-amanda-anisimova-womens-singles-final-us-open-2783159-2025-09-07",
-      "headline": "Aryna Sabalenka emulates Serena Williams to defend US Open crownUS Open 2025: World No.1 Aryna Sabalenka won the women's singles title after beating Amanda Anisimova of the United States in straight sets at the Arthur Ashe Stadium. With her defeat, Anisimova also lost back-to-back Grand Slam finals. "
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sunday-special/story/prized-h1b-visa-us-donald-trump-ashes-indians-relations-india-immigrant-america-work-visas-rejected-2783066-2025-09-07",
       "headline": "The prized H-1B visa is nothing but ashesOnce the ultimate ticket to the American Dream, the H-1B visa stands vilified now. As the Trump administration cracks down, Indians with H-1B and jobs are scared to go to the US."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-expected-in-south-korea-next-month-meeting-with-xi-jinping-on-the-cards-glbs-2783172-2025-09-07",
-      "headline": "Trump may meet China's Xi in South Korea next month, key talks on cards: ReportAccording to CNN, the White House is considering a bilateral meeting between Donald Trump and Xi Jinping on the sidelines of APEC, though no firm plans have been finalised. The talks are seen as potentially pivotal for trade and security relations. "
+      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-asia-cup-2025-final-india-vs-korea-preview-world-cup-spot-2783177-2025-09-07",
+      "headline": "Red-hot India eye WC spot and 4th Asia Cup title, but Korea stands in their wayThe Indian team have found form at the right time as they chase down a spot in next year's World Cup and aim for their fourth Asia Cup title on Sunday, September 7. But standing in their way will be defending champions, Korea, who have delivered the goods on big occasions. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-asia-cup-india-vs-china-2783229-2025-09-07",
-      "headline": "Back in form: India's clinical domination of ChinaIndia men's hockey team delivered a stunning 7-0 victory over China to reach the Asia Cup final. The dominant performance restored confidence ahead of a potentially tough final against Korea."
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-expected-in-south-korea-next-month-meeting-with-xi-jinping-on-the-cards-glbs-2783172-2025-09-07",
+      "headline": "Trump may meet China's Xi in South Korea next month, key talks on cards: ReportAccording to CNN, the White House is considering a bilateral meeting between Donald Trump and Xi Jinping on the sidelines of APEC, though no firm plans have been finalised. The talks are seen as potentially pivotal for trade and security relations. "
     },
     {
       "sentiment": "positive",
@@ -206,18 +206,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-asia-cup-india-vs-china-2783229-2025-09-07",
+      "headline": "Back in form: India's clinical domination of ChinaIndia men's hockey team delivered a stunning 7-0 victory over China to reach the Asia Cup final. The dominant performance restored confidence ahead of a potentially tough final against Korea."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-modi-donald-trump-friends-india-us-relationship-thaw-amid-tariffs-trade-deal-2783022-2025-09-06",
       "headline": "India-US thaw incoming? Trump lowers offensive, PM 'deeply appreciates'Donald Trump appeared to break the ice amid the strain in India-US ties, harping on the strong personal bond between him and PM Modi. PM Modi was quick to respond. Is a thaw between India and the US incoming?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-asia-cup-2025-final-india-vs-korea-preview-world-cup-spot-2783177-2025-09-07",
-      "headline": "Red-hot India eye WC spot and 4th Asia Cup title, but Korea stands in their wayThe Indian team have found form at the right time as they chase down a spot in next year's World Cup and aim for their fourth Asia Cup title on Sunday, September 7. But standing in their way will be defending champions, Korea, who have delivered the goods on big occasions. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-lalbaugcha-raja-ganesh-visarjan-anant-ambani-reliance-maharashtra-2783193-2025-09-07",
-      "headline": "Devotees bid farewell to Mumbai's Lalbaugcha Raja, grand immersion shortlyMumbai witnessed a sea of devotees braving rains on Sunday as they bid farewell to Lalbaugcha Raja during the grand Ganesh immersion. "
+      "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-amanda-anisimova-womens-singles-final-us-open-2783159-2025-09-07",
+      "headline": "Aryna Sabalenka emulates Serena Williams to defend US Open crownUS Open 2025: World No.1 Aryna Sabalenka won the women's singles title after beating Amanda Anisimova of the United States in straight sets at the Arthur Ashe Stadium. With her defeat, Anisimova also lost back-to-back Grand Slam finals. "
     },
     {
       "sentiment": "positive",
@@ -231,13 +231,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/comedian-zakir-khan-announces-break-from-tour-says-been-unwell-for-an-year-2783217-2025-09-07",
-      "headline": "Comedian Zakir Khan announces break, says been unwell for a yearStand-up comedian Zakir Khan has decided to take a break from his touring schedule to prioritise his health after a decade of rigorous performances across India. He will continue with a limited 'Papa Yaar India' tour starting October 2025, followed by a much-needed long break."
+      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-lalbaugcha-raja-ganesh-visarjan-anant-ambani-reliance-maharashtra-2783193-2025-09-07",
+      "headline": "Devotees bid farewell to Mumbai's Lalbaugcha Raja, grand immersion shortlyMumbai witnessed a sea of devotees braving rains on Sunday as they bid farewell to Lalbaugcha Raja during the grand Ganesh immersion. "
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/thieves-attempt-robbery-madhya-pradesh-congress-president-home-indore-jitu-patwari-2783173-2025-09-07",
-      "headline": "Caught on CCTV: Thieves break into Madhya Pradesh Congress chief's home, ransackMasked men allegedly attempted a robbery at Madhya Pradesh Congress chief Jitu Patwari's Indore residence, with the party slamming the BJP government over deteriorating law and order."
+      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-woman-raped-by-two-acquaintances-on-her-birthday-in-regent-park-flat-accused-on-the-run-2783266-2025-09-07",
+      "headline": "Woman gangraped by acquaintances on her birthday in Kolkata, accused on the runA 20-year-old woman from Haridevpur has accused two acquaintances of gang-raping her during her birthday celebration in Kolkata's Regent's Park area. The suspects are at large, while police have registered a case and launched an investigation."
     },
     {
       "sentiment": "positive",
@@ -250,9 +250,9 @@
       "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-yamuna-recedes-but-stays-above-danger-mark-flood-alert-continues-2783240-2025-09-07",
-      "headline": "Yamuna recedes, but stays above danger mark; flood alert continuesThe Yamuna in Delhi was recorded at 205.56 metres on Sunday morning, below the evacuation mark but still above the danger level. Low-lying areas remain inundated, with relief camps set up as fresh discharges from upstream barrages keep the city on alert."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/why-are-fresh-graduates-struggling-to-match-ai-industry-job-needs-2783273-2025-09-07",
+      "headline": "Why are fresh graduates struggling to match AI industry job needs?India produces lakhs of engineering graduates each year, but only a small fraction are equipped for emerging fields like AI, data science, and machine learning. As technology evolves rapidly, the gap between classroom learning and industry needs is becoming more visible.\r\n"
     },
     {
       "sentiment": "negative",
@@ -266,21 +266,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/punjab-lieutenant-parul-dhadwal-becomes-first-woman-officer-to-join-army-from-5th-generation-army-family-2783006-2025-09-06",
-      "headline": "Lt Parul Dhadwal etches history, becomes 5th-gen officer from family to join ArmyLt Parul Dhadwal has become the first woman officer from a five-generation military family, commissioned into the Army Ordnance Corps and awarded the President's Gold Medal for topping her course at Officers Training Academy Chennai. "
+      "url": "https://www.indiatoday.in/entertainment/ott/story/comedian-zakir-khan-announces-break-from-tour-says-been-unwell-for-an-year-2783217-2025-09-07",
+      "headline": "Comedian Zakir Khan announces break, says been unwell for a yearStand-up comedian Zakir Khan has decided to take a break from his touring schedule to prioritise his health after a decade of rigorous performances across India. He will continue with a limited 'Papa Yaar India' tour starting October 2025, followed by a much-needed long break."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/dust-of-bihar-politics-too-much-bjp-ridicules-rahul-gandhis-malaysia-trip-2783141-2025-09-06",
-      "headline": "Dust of Bihar politics too much? BJP ridicules Rahul Gandhi's Malaysia tripTime and again, the BJP has targeted Rahul Gandhi's foreign trips, particularly during Parliament sessions or amid election campaigns."
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-yamuna-recedes-but-stays-above-danger-mark-flood-alert-continues-2783240-2025-09-07",
+      "headline": "Yamuna recedes, but stays above danger mark; flood alert continuesThe Yamuna in Delhi was recorded at 205.56 metres on Sunday morning, below the evacuation mark but still above the danger level. Low-lying areas remain inundated, with relief camps set up as fresh discharges from upstream barrages keep the city on alert."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-sent-me-his-fitness-test-scores-from-london-sunil-chhetri-2783251-2025-09-07",
-      "headline": "Virat Kohli sent me his fitness test scores from London: Sunil ChhetriSunil Chhetri revealed that Virat Kohli shared his fitness test scores from London. Recently, reports claimed that Kohli underwent his pre-season mandatory fitness test in London, unlike other players who gave it at the BCCI Centre of Excellence in Bengaluru."
+      "url": "https://www.indiatoday.in/india/story/punjab-lieutenant-parul-dhadwal-becomes-first-woman-officer-to-join-army-from-5th-generation-army-family-2783006-2025-09-06",
+      "headline": "Lt Parul Dhadwal etches history, becomes 5th-gen officer from family to join ArmyLt Parul Dhadwal has become the first woman officer from a five-generation military family, commissioned into the Army Ordnance Corps and awarded the President's Gold Medal for topping her course at Officers Training Academy Chennai. "
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-south-africa-wtc-2025-27-tests-t20is-odis-faisalabad-odi-return-2783256-2025-09-07",
+      "headline": "Pakistan to start WTC 2025-27 cycle with two-match series against South AfricaPakistan will host South Africa in their opening series of the World Test Championship (WTC)2025-27. Faisalabad is set to host its first ODI in 17 years, marking a significant return of international cricket to the city."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/us-open-aryna-sabalenka-champagne-war-2783252-2025-09-07",
@@ -333,8 +338,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-wins-second-consecutive-us-open-title-2025-stats-2783169-2025-09-07",
-      "headline": "Aryna Sabalenka storms to 100 Grand Slam wins with US Open triumph: In StatsAryna Sabalenka clinched her second straight US Open title by defeating Amanda Anisimova in the final. She took only an hour and 34 minutes to secure victory in the final in straight sets."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-jasprit-bumrah-return-t20i-2783220-2025-09-07",
+      "headline": "Reinvigorated Jasprit Bumrah ready for some T20I action after over 1 yearIndia pace spearhead Jasprit Bumrah has not play a T20I game in over an year. He speaks about his return and how a short break after the England series has helped him rest."
     },
     {
       "sentiment": "positive",
@@ -355,11 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-asia-cup-2025-final-india-vs-korea-preview-world-cup-spot-2783177-2025-09-07",
       "headline": "Red-hot India eye WC spot and 4th Asia Cup title, but Korea stands in their wayThe Indian team have found form at the right time as they chase down a spot in next year's World Cup and aim for their fourth Asia Cup title on Sunday, September 7. But standing in their way will be defending champions, Korea, who have delivered the goods on big occasions. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-wins-second-consecutive-us-open-title-2025-stats-2783169-2025-09-07",
-      "headline": "Aryna Sabalenka storms to 100 Grand Slam wins with US Open triumph: In StatsAryna Sabalenka clinched her second straight US Open title by defeating Amanda Anisimova in the final. She took only an hour and 34 minutes to secure victory in the final in straight sets."
     }
   ],
   "education": [
