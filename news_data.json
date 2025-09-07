@@ -64,6 +64,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/trisha-krishnan-cheers-loudest-for-thalapathy-vijay-wishes-him-well-for-his-next-chapter-siima-2025-2783375-2025-09-07",
+      "headline": "Trisha cheers for Thalapathy Vijay, wishes him succrss in his next chapterAt the 2025 SIIMA awards in Dubai, Trisha Krishnan was honoured for her 25-year journey in South Indian cinema and warmly wished co-star Vijay success in his new ventures. She also praised Ajith Kumar's humility and kindness. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/shahid-kapoors-emotional-birthday-note-for-wife-mira-rajput-my-love-you-complete-me-2783338-2025-09-07",
       "headline": "My love, you complete me: Shahid Kapoor's emotional birthday note for wife Mira RajputMira Rajput Kapoor turned 31 on Sunday, September 7. On the occasion, her actor-husband Shahid Kapoor had the sweetest birthday note. "
     },
@@ -151,23 +156,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/die-my-love-trailer-robert-pattinson-jennifer-lawrence-play-chaotic-couple-2782937-2025-09-06",
       "headline": "Die My Love trailer: Robert Pattinson, Jennifer Lawrence play a chaotic coupleLynne Ramsay has returned to direction with her new film 'Die My Love', featuring Jennifer Lawrence and Robert Pattinson. The movie shows a chaotic life of a couple living in rural Montana."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mohanlal-reacts-to-stepping-down-from-malayalam-film-body-it-was-time-to-move-on-2782968-2025-09-06",
-      "headline": "Mohanlal reacts to stepping down from Malayalam film body: It was time to move onMohanlal resigned as AMMA president following criticism over the handling of sexual abuse complaints, clarifying his decision was a timely conclusion rather than a response to public pressure. "
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kejriwal-urges-modi-impose-75-percent-tariff-us-imports-protect-indian-farmers-2783363-2025-09-07",
-      "headline": "Show courage, slap 75% tariffs on US goods: Arvind Kejriwal's dare to PMArvind Kejriwal also criticised the Narendra Modi government's decision to exempt an 11 per cent duty on US cotton imports until December 31, 2025, warning that such a move would disadvantage local farmers while enriching American agriculturists."
+      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-woman-raped-by-two-acquaintances-on-her-birthday-in-regent-park-flat-accused-on-the-run-2783266-2025-09-07",
+      "headline": "20-year-old gang-raped by acquaintances during birthday celebration in KolkataA 20-year-old woman from Haridevpur has accused two acquaintances of gang-raping her during her birthday celebration in Kolkata's Regent's Park area. The suspects are at large, while police have registered a case and launched an investigation."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-woman-raped-by-two-acquaintances-on-her-birthday-in-regent-park-flat-accused-on-the-run-2783266-2025-09-07",
-      "headline": "20-year-old gang-raped by 2 acquaintances during birthday celebration in KolkataA 20-year-old woman from Haridevpur has accused two acquaintances of gang-raping her during her birthday celebration in Kolkata's Regent's Park area. The suspects are at large, while police have registered a case and launched an investigation."
+      "url": "https://www.indiatoday.in/india/story/kejriwal-urges-modi-impose-75-percent-tariff-us-imports-protect-indian-farmers-2783363-2025-09-07",
+      "headline": "Show courage, slap 75% tariffs on US goods: Arvind Kejriwal's dare to PMArvind Kejriwal also criticised the Narendra Modi government's decision to exempt an 11 per cent duty on US cotton imports until December 31, 2025, warning that such a move would disadvantage local farmers while enriching American agriculturists."
     },
     {
       "sentiment": "positive",
@@ -177,7 +177,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-vs-jannik-sinner-us-open-final-no-1-ranking-battle-2783294-2025-09-07",
-      "headline": "When unpredictability meets intensity: US Open set for blockbuster finalJannik Sinner and Carlos Alcaraz are meeting for the 3rd time in a Grand Slam final. Whoever wins the match will be crowned No.1 in the world."
+      "headline": "When unpredictability meets intensity: US Open set for SinCaraz finalJannik Sinner and Carlos Alcaraz are meeting for the 3rd time in a Grand Slam final. Whoever wins the match will be crowned No.1 in the world."
     },
     {
       "sentiment": "positive",
@@ -190,9 +190,9 @@
       "headline": "Russian strikes damage cabinet building in Kyiv; Ukraine attacks oil pipelineUkrainian Prime Minister Yulia Svyrydenko said that a government building was attacked in strikes for the first time and urged Kyiv's allies to respond with actions, not just by words. "
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/yemen-launches-drone-strike-on-israel-two-intercepted-before-entry-sirens-sounded-2783362-2025-09-07",
-      "headline": "Yemen launches drone strike on Israel, two intercepted before entry, sirens soundedThe IDF claimed to have intercepted three Unmanned Aerial Vehicles (UAVs), saying two of them were shot down before they could cross into Israeli territory."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/prime-minister-narendra-modi-sits-last-row-bjp-mp-workshop-vice-president-poll-2783315-2025-09-07",
+      "headline": "In rare gesture, PM Modi sits in last row at BJP MPs' workshop for Veep pollPrime Minister Narendra Modi attended the BJP MPs' workshop at the GMC Balayogi Auditorium, choosing to sit in the last row among parliamentarians. "
     },
     {
       "sentiment": "positive",
@@ -210,14 +210,14 @@
       "headline": "Ukrainian woman seeking safety in US stabbed to death by ex-conman in trainA 23-year-old Ukrainian refugee, Iryna Zarutska, was fatally stabbed on a Charlotte light rail train in a random attack by homeless ex-convict Decarlos Brown Jr. The incident has raised concerns over transit safety in the city."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-aide-peter-navarro-tears-into-elon-musk-as-x-debunks-his-india-russia-post-on-oil-2783178-2025-09-07",
-      "headline": "X fact checks Peter Navarro's India rants, he rants even morePeter Navarro, the White House trade adviser, who has for days targeted New Delhi over its energy purchases from Moscow, alleged that India was buying Russian oil \"purely to profit\" and to feed the Russian \"war machine\" in Ukraine."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/yemen-launches-drone-strike-on-israel-two-intercepted-before-entry-sirens-sounded-2783362-2025-09-07",
+      "headline": "Yemen launches drone strike on Israel, two intercepted before entry, sirens soundedThe IDF claimed to have intercepted three Unmanned Aerial Vehicles (UAVs), saying two of them were shot down before they could cross into Israeli territory."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/prime-minister-narendra-modi-sits-last-row-bjp-mp-workshop-vice-president-poll-2783315-2025-09-07",
-      "headline": "In rare gesture, PM Modi sits in last row at BJP MPs' workshop for Veep pollPrime Minister Narendra Modi attended the BJP MPs' workshop at the GMC Balayogi Auditorium, choosing to sit in the last row among parliamentarians. "
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-aide-peter-navarro-tears-into-elon-musk-as-x-debunks-his-india-russia-post-on-oil-2783178-2025-09-07",
+      "headline": "X fact checks Peter Navarro's India rants, he rants even morePeter Navarro, the White House trade adviser, who has for days targeted New Delhi over its energy purchases from Moscow, alleged that India was buying Russian oil \"purely to profit\" and to feed the Russian \"war machine\" in Ukraine."
     },
     {
       "sentiment": "positive",
@@ -266,6 +266,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-r-madhavan-action-movie-teaser-chase-thala-2783330-2025-09-07",
+      "headline": "MS Dhoni in an action flick? Thala goes guns blazing with R Madhavan in new teaserMS Dhoni has stunned fans with a high-octane action teaser alongside R Madhavan in Vasan Bala's The Chase. The cricket legend turned task-force officer has left the internet buzzing over his unexpected on-screen avatar."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-lalbaugcha-raja-ganesh-visarjan-anant-ambani-reliance-maharashtra-2783193-2025-09-07",
       "headline": "High tide delays Lalbaugcha Raja immersion in Mumbai for the first timeThe idol was taken to Girgaon Chowpatty earlier in the day but it coincided with a strong high tide. The immersion will now take place once the tide recedes and the water reaches a safer level, according to local officals."
     },
@@ -273,11 +278,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/wellness/story/how-pms-is-changing-for-gen-z-and-millennial-women-hustle-culture-2782571-2025-09-07",
       "headline": "Is hustle culture making your PMS worse?Hustle culture impacts women's bodies like a domino effect: more stress, more lifestyle issues, irregular menstrual cycles, and more intense PMS. Believe it or not, it's true. Experts decode the layers."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/planned-an-islamic-india-by-2047-chargesheet-in-chhangur-religious-conversion-case-2783320-2025-09-07",
-      "headline": "Planned an Islamic India by 2047: Chargesheet in Chhangur religious conversion caseThe ATS cracked down on Chhangur Baba, who allegedly received Rs 500 crore from Muslim countries to operate a conversion racket that systematically targeted poor, widowed, and vulnerable women."
     }
   ],
   "sports": [
@@ -324,7 +324,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-vs-jannik-sinner-us-open-final-no-1-ranking-battle-2783294-2025-09-07",
-      "headline": "When unpredictability meets intensity: US Open set for blockbuster finalJannik Sinner and Carlos Alcaraz are meeting for the 3rd time in a Grand Slam final. Whoever wins the match will be crowned No.1 in the world."
+      "headline": "When unpredictability meets intensity: US Open set for SinCaraz finalJannik Sinner and Carlos Alcaraz are meeting for the 3rd time in a Grand Slam final. Whoever wins the match will be crowned No.1 in the world."
     },
     {
       "sentiment": "positive",
@@ -344,7 +344,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-vs-jannik-sinner-us-open-final-no-1-ranking-battle-2783294-2025-09-07",
-      "headline": "When unpredictability meets intensity: US Open set for blockbuster finalJannik Sinner and Carlos Alcaraz are meeting for the 3rd time in a Grand Slam final. Whoever wins the match will be crowned No.1 in the world."
+      "headline": "When unpredictability meets intensity: US Open set for SinCaraz finalJannik Sinner and Carlos Alcaraz are meeting for the 3rd time in a Grand Slam final. Whoever wins the match will be crowned No.1 in the world."
     }
   ],
   "education": [
@@ -407,21 +407,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/the-power-of-knowledge-educations-influence-on-real-estate-market-trends-2516316-2024-03-18",
       "headline": "The power of knowledge: Education's influence on real estate market trendsIn a dynamic sector like real estate, investing in continuing education is not simply an option; it is a requirement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jnu-students-body-election-on-march-22-after-4-years-2513140-2024-03-11",
-      "headline": "JNU students' body election on March 22 after 4 yearsThe Jawaharlal Nehru University Students' Union (JNUSU) polls will take place on March 22, more than four years after the last elections were held in September 2019."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/up-12th-board-exam-math-biology-question-papers-leaked-on-whatsapp-uttar-pradesh-2508890-2024-03-01",
-      "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
-      "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     }
   ]
 }
