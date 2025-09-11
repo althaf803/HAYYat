@@ -64,6 +64,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-battle-of-galwan-ladakh-shoot-colonel-b-santosh-babu-2785434-2025-09-11",
+      "headline": "Salman Khan looks ripped in military uniform at Battle of Galwan shoot. See picA new picture of Salman Khan from the 'Battle of Galwan' shoot in Ladakh has emerged, showcasing his physical transformation for the role of Colonel B Santosh Babu. The film is directed by Apoorva Lakhia."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sunita-ahuja-recalls-govinda-flirted-with-co-stars-only-sonali-bendre-was-spared-2785231-2025-09-10",
       "headline": "Sunita Ahuja recalls Govinda flirted with co-stars: Only Sonali Bendre was sparedSunita Ahuja appeared as a guest judge on 'Pati Patni Aur Panga' and shared fun insights about her actor-husband Govinda. She revealed Govinda flirted with many co-actors but never with Sonali Bendre, adding a nostalgic touch to the show."
     },
@@ -151,11 +156,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoor-ishaan-khatter-vishal-jethwa-bijuriya-viral-dance-video-sunny-sanskari-ki-tulsi-kumari-2784972-2025-09-10",
       "headline": "Viral: Janhvi Kapoor dances to Bijuria with Ishaan Khatter and Vishal JethwaActors Janhvi Kapoor, Ishaan Khatter, and Vishal Jethwa's dance to the 'Bijuria' song is going viral. In less than 24 hours, the video has garnered more than 17 million views. The song is from the upcoming film 'Sunny Sanskari Ki Tulsi Kumari'. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kiss-trailer-kavin-preethi-asrani-headline-quirky-romance-comedy-with-a-twist-2785072-2025-09-10",
-      "headline": "Kiss trailer: Kavin, Preethi Asrani headline quirky romance comedy with a twistThe trailer of the upcoming Tamil film 'Kiss', featuring Kavin and Preethi Asrani, was recently released, and it seems to be much more than just a simple rom-com. The film will release in theatres on September 19."
     }
   ],
   "general news": [
@@ -166,13 +166,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-gen-z-stir-toll-rises-to-30-sushila-karki-poised-to-head-interim-government-glbs-2785400-2025-09-11",
-      "headline": "Nepal Gen Z stir toll rises to 30, Sushila Karki poised to head interim governmentNepal protests left 30 dead and over 1,000 injured. Gen Z backed ex-Chief Justice Sushila Karki to lead an interim government. Army enforced curfew, flights resumed, and global leaders urged restraint."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/india-condemns-violation-of-brotherly-states-sovereignty-pm-tells-qatari-emir-slams-israeli-attack-on-doha-2785288-2025-09-10",
-      "headline": "Violation of sovereignty: PM calls Qatar Emir, condemns Israeli strikes on DohaQatar is a key US ally and a mediator in the Gaza peace talks. The attack took place at a time when several Hamas leaders were in Doha to participate in the US-backed ceasefire talks. "
+      "url": "https://www.indiatoday.in/world/us-news/story/charlie-kirk-assassination-donald-trump-mourns-beloved-conservative-leader-2785426-2025-09-11",
+      "headline": "Will find each and every one: Trump after close ally Charlie Kirk assassinatedUS President Donald Trump mourned Charlie Kirk's death, calling him a true patriot. Flags across the nation are ordered to half-mast in his honour. "
     },
     {
       "sentiment": "positive",
@@ -181,18 +176,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/new-iphone-is-here-and-it-is-time-again-for-the-holy-war-android-iphone-17-iphone-air-apple-google-pixel-2785192-2025-09-10",
-      "headline": "iPhone 17 is here and its time to discuss the great smartphone scamWhether you're Team Apple or Team Android, you're all suckers in this grand smartphone scam. These devices promise connection but deliver isolation: one notification at a time. So next time you pull out your precious gadget, remember: it's not a status symbol, it's a shiny leash."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-fastest-t20-chase-58-runs-kuldeep-yadav-asia-cup-2025-uae-win-2785325-2025-09-10",
-      "headline": "Asia Cup: Kuldeep Yadav, Shivam Dube bowl India to record-breaking win over UAEAsia Cup 2025: India began their campaign in Dubai with a thumping nine-wicket win over the UAE. By chasing 58 in just 4.3 overs, India registered their fastest chase in men's T20I cricket on Wednesday in Dubai."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/oracle-larry-ellison-surpasses-elon-musk-to-become-worlds-richest-person-2785281-2025-09-10",
       "headline": "Oracle's Larry Ellison surpasses Elon Musk to become world's richest personEllison's net worth jumped by an unprecedented $101 billion in a single day after Oracle Corp. delivered blowout quarterly results, sparking a record surge in its stock.\u00a0"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/new-iphone-is-here-and-it-is-time-again-for-the-holy-war-android-iphone-17-iphone-air-apple-google-pixel-2785192-2025-09-10",
+      "headline": "iPhone 17 is here and it's time to discuss the great smartphone scamWhether you're Team Apple or Team Android, you're all suckers in this grand smartphone scam. These devices promise connection but deliver isolation: one notification at a time. So next time you pull out your precious gadget, remember: it's not a status symbol, it's a shiny leash."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nepal-gen-z-stir-toll-rises-to-30-sushila-karki-poised-to-head-interim-government-glbs-2785400-2025-09-11",
+      "headline": "Nepal Gen Z stir toll rises to 30, Sushila Karki poised to head interim governmentNepal protests left 30 dead and over 1,000 injured. Gen Z backed ex-Chief Justice Sushila Karki to lead an interim government. Army enforced curfew, flights resumed, and global leaders urged restraint."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/air-india-singapore-plane-passengers-deboard-faulty-air-conditioning-delhi-airport-2785438-2025-09-11",
+      "headline": "Seated for 2 hours, passengers deplaned from Air India flight due to faulty ACThe Boeing 787-9 Dreamliner aircraft was scheduled to depart from Delhi at 11 pm on Wednesday night. The passengers were seated for almost two hours before being asked to deboard the plane."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/kamala-harris-calls-joe-biden-2024-re-election-bid-an-act-of-recklessness-glbs-2785401-2025-09-11",
+      "headline": "Biden was driven by ego for 2024 re-election bid: Kamala Harris's bombshellJoe Biden ended his campaign on July 21, 2024, following a lacklustre debate performance against Republican nominee Donald Trump, which intensified questions about his ability to endure a full campaign or serve a second term."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/charlie-kirk-shot-dead-utah-campus-event-turning-point-usa-founder-2785433-2025-09-11",
+      "headline": "Charlie Kirk: Proud dropout, political provocateur and Trump confidanteCharlie Kirk made his name sparring with college students in open-air debates on issues ranging from transgender rights to climate policy. Trump valued the popular podcaster as an adviser with a strong feel for the Republican youth base."
     },
     {
       "sentiment": "negative",
@@ -200,29 +210,19 @@
       "headline": "Why Nepal legitimacy crisis begs shuffling beyond power chairsNepal's young, for whom corruption is no abstraction, have realised collective power and refuse to return to the margins. Yet, de-escalation is the immediate imperative"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/india-us-trade-talks-pm-modi-trump-very-good-friend-tariff-marry-millben-2785054-2025-09-10",
-      "headline": "This is how friends negotiate: US singer on Trump, PM Modi's posts on trade talksEarlier today, Trump called PM Modi his \"very good friend\", while the Prime Minister framed the talks as a way to unlock the \"limitless potential\" of the India-US trade and strategic partnership."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/former-nepal-pm-jhala-nath-khanal-wife-health-improving-says-khanal-aide-2784558-2025-09-10",
-      "headline": "Ex-Nepal PM's wife injured after protesters set house ablaze, health improvingAccording to family members, a group of protesters allegedly forced her inside the residence before igniting the blaze. She was rushed to Kirtipur Burn Hospital in critical condition where she is now undergoing treatment."
+      "url": "https://www.indiatoday.in/india/story/india-condemns-violation-of-brotherly-states-sovereignty-pm-tells-qatari-emir-slams-israeli-attack-on-doha-2785288-2025-09-10",
+      "headline": "Violation of sovereignty: PM calls Qatar Emir, condemns Israeli strikes on DohaQatar is a key US ally and a mediator in the Gaza peace talks. The attack took place at a time when several Hamas leaders were in Doha to participate in the US-backed ceasefire talks. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/nasa-says-perseverance-rover-discovered-potential-signs-of-life-on-mars-in-2024-2785303-2025-09-10",
-      "headline": "Nasa says Perseverance Rover discovered potential signs of life on Mars in 2024Scientists say the sample contains potential biosignatures, substances or structures that might have a biological origin but require rigorous testing before any claims about life on Mars can be made."
+      "url": "https://www.indiatoday.in/india/law-news/story/sunjay-kapur-estate-dispute-priya-kapur-karisma-kapoor-children-1900-crore-trust-2785348-2025-09-10",
+      "headline": "Karisma Kapoor's children got Rs 1,900 crore: Late Sunjay Kapur's wife to courtThe late businessman Sunjay Kapur's widow Priya Kapur told the Delhi High Court that Karisma Kapoor's children had already received Rs 1,900 crore from a family trust before filing their inheritance suit. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/sushila-karki-chief-justice-supreme-court-nepal-gen-z-reach-consensus-head-of-government-bhu-trained-2785181-2025-09-10",
-      "headline": "Who's Nepal's Sushila Karki? Tough ex-jurist, nostalgic about BHUSushila Karki is likely to be Nepal's next Prime Minister. Karki, who was Nepal's first woman chief justice, studied at India's Banaras Hindu University (BHU). She is known for zero-tolerance on corruption, and was hit by an impeachment motion in 2017 over alleged judicial activism."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/log-kya-lahenge-how-middle-class-shame-drives-student-suicides-in-india-2785204-2025-09-10",
-      "headline": "Log kya kahenge? How middle-class shame drives student suicides in IndiaMiddle-class shame turns exam failure, relationship taboos and family silence into life-threatening crises for Indian youth. In 2022, India recorded 1.7 lakh suicides. A third of them were in the 18\u201330 age band. On World Suicide Prevention Day, here's why we need to cut shame and \"log kya kahenge\" from our vocabulary if we want to save young lives."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-kuleep-yadav-artistry-uae-india-no-1-spinner-2785431-2025-09-11",
+      "headline": "Never complains, always delivers: Kuldeep Yadav reminds why he's India's No.1 spinnerAsia Cup: After months on the sidelines, Kuldeep Yadav unleashed a flawless spin masterclass, leaving a clueless UAE in tatters and proving once again why he's India's deadliest spinner."
     },
     {
       "sentiment": "positive",
@@ -231,28 +231,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/physiotherapists-not-doctors-cant-use-dr-prefix-governments-health-authority-2785380-2025-09-10",
-      "headline": "Physiotherapists not doctors, can't use 'Dr' prefix: Government's health authorityThe Directorate General of Health Services said that physiotherapists are not trained as medical doctors and should not present themselves as such."
+      "url": "https://www.indiatoday.in/world/us-news/story/prince-harry-and-king-charles-reunite-in-london-after-year-of-tensions-glbs-2785404-2025-09-11",
+      "headline": "Prince Harry and King Charles reunite in London after year of tensions Prince Harry and King Charles III reunited for tea at Clarence House, their first meeting in over a year, sparking speculation about reconciliation amid strained ties, security disputes, and past family divisions."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india-today-insight/story/what-india-should-make-of-chinas-post-sco-military-spectacle-2785152-2025-09-10",
-      "headline": "What India should make of China's post-SCO military spectacleIndian military planners believe that for New Delhi, the key lesson is that China's military grandstanding should not be mistaken for invulnerability"
+      "url": "https://www.indiatoday.in/india/story/have-very-good-impression-of-modi-ji-says-nepals-ex-chief-justice-sushila-karki-glbs-2785403-2025-09-11",
+      "headline": "Have very good impression of Modi Ji, says Nepal's ex-Chief Justice Sushila KarkiFormer Chief Justice Sushila Karki accepted Nepal's interim PM role after Gen-Z protests ousted the government, vowing to honor slain youth, rebuild Nepal, and strengthen India ties while praising PM Modi."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/iphone-17-launch-at-steve-jobs-theatre-was-full-of-stars-brightest-turned-out-to-be-latest-apple-gadgets-2785177-2025-09-10",
-      "headline": "iPhone 17 launch at Steve Jobs Theatre was full of stars, brightest turned out to be latest Apple gadgetsLike every year, this time too at the Steve Jobs Theatre, the biggest tech launch of the year involved rushing from one demo area to another, selfies, and trying out the latest iPhones and other gadgets that Apple launched in its Awe Dropping event on September 9.\u00a0"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-double-game-betrayal-qatar-israel-attack-hamas-leaders-doha-2784914-2025-09-10",
-      "headline": "Donald Trump's return gift to Qatar: $400 million betrayalA White House official said that the US was informed well in advance of Israel's strike in Qatar to target Hamas leaders. The fact the strikes occurred in Qatar, a close ally of the US that has worked to cultivate Trump, only contributed to the sense of betrayal.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/sunjay-kapur-estate-dispute-priya-kapur-karisma-kapoor-children-1900-crore-trust-2785348-2025-09-10",
-      "headline": "Karisma Kapoor's children got Rs 19,000 crore: Late Sunjay Kapur's wife to courtThe late businessman Sunjay Kapur's widow Priya Kapur told the Delhi High Court that Karisma Kapoor's children had already received Rs 1,900 crore from a family trust before filing their inheritance suit. "
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-battle-of-galwan-ladakh-shoot-colonel-b-santosh-babu-2785434-2025-09-11",
+      "headline": "Salman Khan looks ripped in military uniform at Battle of Galwan shoot. See picA new picture of Salman Khan from the 'Battle of Galwan' shoot in Ladakh has emerged, showcasing his physical transformation for the role of Colonel B Santosh Babu. The film is directed by Apoorva Lakhia."
     },
     {
       "sentiment": "positive",
@@ -261,26 +251,51 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/nasa-says-perseverance-rover-discovered-potential-signs-of-life-on-mars-in-2024-2785303-2025-09-10",
+      "headline": "Nasa says Perseverance Rover discovered potential signs of life on Mars in 2024Scientists say the sample contains potential biosignatures, substances or structures that might have a biological origin but require rigorous testing before any claims about life on Mars can be made."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/94-gen-z-prefer-visual-first-workplaces-but-companies-lag-behind-study-2785235-2025-09-11",
+      "headline": "94% Gen Z prefer visual-first workplaces, but companies lag behind: StudyGen Z professionals say 94% of their best work happens visually, yet only 22% of companies worldwide describe themselves as design-led, exposing a growing gap that slows productivity and weakens engagement."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/law-news/story/why-law-steps-in-if-a-celebs-face-is-on-t-shirts-being-sold-by-fans-explainers-2785383-2025-09-10",
       "headline": "Explainer: Why law steps in if a celeb's face is on T-shirts being sold by fansThe use of a person's name, image, likeness, voice, and even signature\u2013 a particular dialogue or manner of behaviour associated with the person, without their authorisation, for commercial use."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/special-investigation-team-probing-gaurav-gogois-alleged-pak-links-hands-over-report-to-himanta-sarma-2785390-2025-09-11",
-      "headline": "SIT probing Gaurav Gogoi's alleged Pak links hands over report to Himanta SarmaHimanta Biswa Sarma had asked whether Gogoi's family members were Indian citizens and alleged that the Congress MP's wife had business and property connections in Pakistan."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/physiotherapists-not-doctors-cant-use-dr-prefix-governments-health-authority-2785380-2025-09-10",
+      "headline": "Physiotherapists not doctors, can't use 'Dr' prefix: Government's health authorityThe Directorate General of Health Services said that physiotherapists are not trained as medical doctors and should not present themselves as such."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/voter-roll-revision-across-country-to-begin-by-october-preparations-discussed-during-poll-body-meet-sources-2785128-2025-09-10",
-      "headline": "Nationwide voter roll revision SIR likely to begin by OctoberThe announcement for a nationwide Special Intensive Revision (SIR) of the electoral roll could come even before the Bihar Assembly election concludes, sources said."
+      "url": "https://www.indiatoday.in/world/story/3-fired-fbi-officials-sue-kash-patel-allege-he-caved-to-trumps-pressure-glbs-2785421-2025-09-11",
+      "headline": "3 fired FBI officials sue Kash Patel, allege he caved to Trump's pressureThree ex-FBI officials sued, alleging Director Kash Patel fired them under Trump's pressure in an illegal purge that politicised the bureau and weakened national security."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/proud-of-our-constitution-supreme-court-cites-nepal-bangladesh-turmoil-2785138-2025-09-10",
-      "headline": "Look at neighbours, proud of our Constitution: Chief Justice Gavai cites Nepal turmoilChief Justice of India BR Gavai cited turmoil in Nepal and Bangladesh turmoils to underline the strength of the Indian Constitution."
+      "url": "https://www.indiatoday.in/india/story/up-woman-places-newborn-in-refrigerator-goes-to-sleep-baby-safe-2785066-2025-09-10",
+      "headline": "Woman puts baby in fridge; family blames 'evil forces,' doctor diagnoses psychosisThe incident took place last Friday when the woman, who had recently given birth to a baby boy, reportedly put the infant in the refrigerator and went to sleep."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-vs-hong-kong-asia-cup-2024-group-b-clash-abu-dhabi-preview-2784980-2025-09-11",
+      "headline": "Riding on hat-trick win, Bangladesh look for clinical start vs Hong KongBangladesh face Hong Kong in a crucial Asia Cup Group B clash in Abu Dhabi. Hong Kong will be looking to bounce back from their defeat to Afghanistan, while the Tigers aim for a winning start at the Sheikh Zayed Stadium."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-kuleep-yadav-artistry-uae-india-no-1-spinner-2785431-2025-09-11",
+      "headline": "Never complains, always delivers: Kuldeep Yadav reminds why he's India's No.1 spinnerAsia Cup: After months on the sidelines, Kuldeep Yadav unleashed a flawless spin masterclass, leaving a clueless UAE in tatters and proving once again why he's India's deadliest spinner."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-kuldeep-yadav-aggressive-bowler-shane-warne-conversation-vs-uae-2785394-2025-09-11",
+      "headline": "How Shane Warne's advice turned Kuldeep Yadav into an aggressive bowlerKuldeep Yadav's four-wicket burst against UAE was more than a comeback, it was a statement. Guided by Shane Warne's wisdom, the left-arm wrist-spinner showcased aggression, control, and the resilience of his reinvention."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/other-sports/story/draymond-green-defends-sabonis-incident-lebron-james-nba-controversy-2784777-2025-09-11",
@@ -323,13 +338,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-back-sanju-samson-harshit-rana-varun-chakaravarthy-2785214-2025-09-10",
-      "headline": "From KKR to Team India: How Gautam Gambhir backs players when they themselves don'tGautam Gambhir's greatest strength as a coach lies beyond tactics \u2014 it's his unwavering faith in players. From Harshit Rana to Sanju Samson and Varun Chakravarthy, he backs them when they doubt themselves, turning belief into performance."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-uae-kluldeep-yadav-does-not-mince-words-heroic-bowling-comeback-2785349-2025-09-10",
+      "headline": "Kuldeep Yadav doesn't mince words on recent snubs after Asia Cup heroicsKuldeep Yadav bounced back in style after missing India's Test series in England, with a sensational sepll in India's Asia Cujp opener. His four-wicket haul against UAE underlined that he remains a key match-winner in the shortest format."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-tickets-sale-india-pakistan-package-dubai-abu-dhabi-2785194-2025-09-10",
-      "headline": "Asia Cup 2025 Tickets Online: India vs Pakistan match booking and price guideTickets for Asia Cup 2025 are now available for purchase online and at stadium box offices. Fans can choose from various pricing tiers and special packages ahead of the September tournament."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-fastest-t20-chase-58-runs-kuldeep-yadav-asia-cup-2025-uae-win-2785325-2025-09-10",
+      "headline": "Asia Cup: Kuldeep Yadav, Shivam Dube bowl India to record-breaking win over UAEAsia Cup 2025: India began their campaign in Dubai with a thumping nine-wicket win over the UAE. By chasing 58 in just 4.3 overs, India registered their fastest chase in men's T20I cricket on Wednesday in Dubai."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-suryakumar-withdraws-appeal-ind-vs-uae-spirit-of-cricket-2785313-2025-09-10",
+      "headline": "Spirit of Cricket award for Suryakumar? India withdraw appeal vs UAE in Asia CupAsia Cup 2025: Suryakumar Yadav showed true sportsmanship by withdrawing an appeal against a UAE batter whose stumping came after a momentary distraction. India, meanwhile, were clinical with the ball, dismissing the hosts for just 57 in 13.1 overs."
     },
     {
       "sentiment": "positive",
@@ -350,6 +370,111 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-tickets-sale-india-pakistan-package-dubai-abu-dhabi-2785194-2025-09-10",
       "headline": "Asia Cup 2025 Tickets Online: India vs Pakistan match booking and price guideTickets for Asia Cup 2025 are now available for purchase online and at stadium box offices. Fans can choose from various pricing tiers and special packages ahead of the September tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jofra-archer-icc-odi-ranking-third-career-best-south-africa-heroics-2785196-2025-09-10",
+      "headline": "Jofra Archer rises to career-best ICC ODI rankings after South Africa heroicsJofra Archer's searing performance against South Africa has propelled him to a career-best No.3 in the ICC ODI Rankings, marking a milestone comeback as he eyes England's next assignment against New Zealand in October."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/arshdeep-singh-icc-t20i-bowling-rankings-ravi-bishnoi-2785179-2025-09-10",
+      "headline": "Arshdeep Singh moves up in ICC rankings for bowlers in T20IsIndian spinner Ravi Bishnoi and left-arm seamer Arshdeep Singh moved up to the sixth and 10th spots respectively in the latest ICC T20 rankings released on Wednesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-uae-live-score-asia-cup-group-a-match-today-updates-dubai-2785184-2025-09-10",
+      "headline": "India vs UAE highlights: India hammer UAE to complete record winIndia (IND) vs United Arab Emirates (UAE) highlights: India made a strong statement, wrapping up the game in less than 2 hours. UAE struggled throughout, with only an opening stand of 26 giving them any hope. India completely dominated, finishing the match in just four and a half overs. Abhishek and Gill played brilliant shots. In the bowling, Kuldeep Yadav took four wickets, and Shivam Dube picked up three, as the UAE were bowled out for just 57 in Dubai."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/pv-sindhu-early-exit-hong-kong-open-indian-men-advance-2785165-2025-09-10",
+      "headline": "After World Championships high, PV Sindhu exits Hong Kong Open in first roundHong Kong Open 205: India's top-ranked women's singles star PV Sindhu exited the Super 500 tournament in the first round after losing to lower-ranked Line Christophersen. Lakshya Sen and HS Prannoy, however, progressed to the second round with contrasting wins on Wednesday, September 10. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-platinum-blonde-hair-us-open-2025-win-2785136-2025-09-10",
+      "headline": "After US Open disaster, Alcaraz breaks the internet with refreshing blonde lookCarlos Alcaraz's platinum blonde hairstyle is making waves after his US Open 2025 triumph. His confident new look reflects his bold personality as he reclaims the World No. 1 ranking."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/arshdeep-singh-icc-t20i-bowling-rankings-ravi-bishnoi-2785179-2025-09-10",
+      "headline": "Arshdeep Singh moves up in ICC rankings for bowlers in T20IsIndian spinner Ravi Bishnoi and left-arm seamer Arshdeep Singh moved up to the sixth and 10th spots respectively in the latest ICC T20 rankings released on Wednesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-uae-live-score-asia-cup-group-a-match-today-updates-dubai-2785184-2025-09-10",
+      "headline": "India vs UAE highlights: India hammer UAE to complete record winIndia (IND) vs United Arab Emirates (UAE) highlights: India made a strong statement, wrapping up the game in less than 2 hours. UAE struggled throughout, with only an opening stand of 26 giving them any hope. India completely dominated, finishing the match in just four and a half overs. Abhishek and Gill played brilliant shots. In the bowling, Kuldeep Yadav took four wickets, and Shivam Dube picked up three, as the UAE were bowled out for just 57 in Dubai."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/pv-sindhu-early-exit-hong-kong-open-indian-men-advance-2785165-2025-09-10",
+      "headline": "After World Championships high, PV Sindhu exits Hong Kong Open in first roundHong Kong Open 205: India's top-ranked women's singles star PV Sindhu exited the Super 500 tournament in the first round after losing to lower-ranked Line Christophersen. Lakshya Sen and HS Prannoy, however, progressed to the second round with contrasting wins on Wednesday, September 10. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-platinum-blonde-hair-us-open-2025-win-2785136-2025-09-10",
+      "headline": "After US Open disaster, Alcaraz breaks the internet with refreshing blonde lookCarlos Alcaraz's platinum blonde hairstyle is making waves after his US Open 2025 triumph. His confident new look reflects his bold personality as he reclaims the World No. 1 ranking."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-tickets-dubai-businessman-buys-employees-2785125-2025-09-10",
+      "headline": "Dubai businessman buy 700 tickets, distributes for free to blue-collar workersAsia Cup is being hosted in the United Arab Emirates. A Dubai businessman has decided to sponsor tickets for 700 of his employees. Here's why."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-womens-world-cup-2025-squad-announced-chamari-athapaththu-leads-2785095-2025-09-10",
+      "headline": "Chamari Athapaththu to lead Sri Lanka 15-member squad for Women's World CupSri Lanka has announced a strong 15-member squad for the Women's World Cup 2025. Chamari Athapaththu, their most experienced cricketer, will lead them in the upcoming mega event to start from September 30. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/chicago-bulls-re-sign-josh-giddey-after-breakout-season-2784766-2025-09-10",
+      "headline": "Bulls re-sign Josh Giddey after record-breaking debut seasonChicago Bulls have re-signed guard Josh Giddey following his impressive debut season. This deal secures a rising star who matched historic NBA milestones and promises a bright future for the team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-womens-odi-third-match-moved-to-hobart-floodlight-delays-2785028-2025-09-10",
+      "headline": "India vs Australia 3rd Women's ODI shifted to Hobart from MelbourneThe third women's ODI between India and Australia has been moved from Melbourne to Hobart due to floodlight installation delays. India will play three ODIs, three T20Is and one Test on the tour of Australia in 2026."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-sanju-samson-bcci-video-shubman-gill-speculations-2785029-2025-09-10",
+      "headline": "Asia Cup: BCCI's latest clip of Sanju Samson leaves fans scratching their heads amidst selection dramaFans were left scratching their head after a bizarre ending to their latest video showing Sanju Samson ahead of their Asia Cup 2025 opener against the UAE. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/e-sports/story/bgms-season-4-playoffs-top-eight-teams-qualify-semi-finals-2025-2784773-2025-09-10",
+      "headline": "BGMS season 4 playoffs end with top eight teams in semi-finalsThe BGMS Season 4 playoffs concluded with the top eight teams advancing to the semi-finals. Intense matches are expected as seasoned teams compete for the championship title."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-shaheen-afridi-form-2784983-2025-09-10",
+      "headline": "Shaheen Afridi is back in his rhythm: Wasim AkramFormer cricketer Wasim Akram is excited to see Shaheen Shah Afridi in the Asia Cup. The star fast bowler is slowly gaining form after months of poor performance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ashes-2025-pat-cummins-comeback-plan-back-injury-concerns-2784985-2025-09-10",
+      "headline": "Pat Cummins sets Ashes comeback plan amidst back injury concernsPat Cummins is aiming for a swift recovery from his lumbar bone stress injury to return in time for the home Ashes. Confident about Australia's bowling depth, the skipper is determined to push himself to be fit for the first Test against England in Perth.  \r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/wrestlepalooza-2024-john-cena-vs-brock-lesnar-aj-lee-return-mixed-tag-match-2784768-2025-09-10",
+      "headline": "Updated WWE Wrestlepalooza Card revealed: 2 new matches confirmedWrestlepalooza 2024 features star-studded matches including Cena vs Lesnar. AJ Lee's return and new rivalries promise unforgettable moments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-uae-match-details-2784935-2025-09-10",
+      "headline": "UAE captain Muhammad Waseem hoping to give India a run for their moneyUAE captain Muhammad Waseem has expressed confidence ahead of Asia Cup 2025 opener against India. The team aims to leverage home conditions and challenge favourites India in the tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/fide-grand-swiss-gukesh-defeat-nikolas-theoduru-vaishali-2784939-2025-09-10",
+      "headline": "FIDE Grand Swiss: Gukesh suffers second loss, Erigaisi, Vaishali stay in huntWorld champion D Gukesh suffers defeat in the World Cup Swiss tournament, impacting his chances for Candidates 2026. Meanwhile, Arjun Erigaisi and R Vaishali maintain strong positions, setting up a tense final phase."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/valorant-champions-2025-group-c-preview-team-liquid-edward-gaming-nrg-drx-2784772-2025-09-10",
+      "headline": "VALORANT Champions 2025: Group C stacked with Liquid, EDG, NRG, and DRXGroup C at Valorant Champions 2025 promises intense competition among top teams. The battle will test legacies, strategy adaptations, and resilience on the global stage."
     }
   ],
   "education": [
