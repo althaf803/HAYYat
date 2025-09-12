@@ -2,8 +2,18 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/retail-inflation-rises-marginally-to-207-in-august-from-155-in-july-2786334-2025-09-12",
+      "headline": "Retail inflation rises marginally to 2.07% in August from 1.55% in JulyDespite edging up in August, inflation remains very low compared to recent years and well within the RBI's target range of 2\u20136%. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/video/markets-rally-for-8th-straight-session-all-eyes-on-crucial-sebi-board-meet-2786322-2025-09-12",
+      "headline": "Sebi board meeting decisions in focus as markets rally for eighth straight sessionBut the bigger story now is what comes next from Sebi. The regulator's crucial board meeting is expected to decide on sweeping changes to futures and options trading."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-closing-bell-sensex-closes-356-points-higher-nifty-above-25100-bel-gains-4-percent-2786308-2025-09-12",
-      "headline": "Sensex closes 356 points higher, Nifty above 25,100; BEL gains 4%Sensex closes 356 points higher, Nifty above 25,100; BEL gains 4%"
+      "headline": "Sensex closes 356 points higher, Nifty above 25,100; BEL gains 4%The S&P BSE Sensex added 356 points to close at 81,904.70, while the NSE Nifty50 gained 108.50 points to end at\u00a025,114.00.\u00a0"
     },
     {
       "sentiment": "positive",
@@ -49,19 +59,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/vacation-loans-india-gen-z-tier-2-cities-travel-debt-2786055-2025-09-12",
       "headline": "Thinking of borrowing for your next foreign trip? Here's why you shouldn'tA surge in Indians borrowing for foreign trips raises financial concerns. CoinSwitch's founder offers insights into prudent financial practices to prevent potential debt accumulation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-rises-200-points-nifty-above-25000-infosys-jumps-2-2786047-2025-09-12",
-      "headline": "Markets open higher on Fed rate cut optimism; Infosys leads gainsThe S&P BSE Sensex was up 211.13 points to 81,759.86 at 9:16 am, while the NSE Nifty50 rose 66.665 points to trade at 25,072.15."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/mutual-fund-xirr-investment-metric-true-portfolio-returns-timing-impact-2786038-2025-09-12",
-      "headline": "Explained: Why SIP investors on trading apps must check XIRR, not just returnsIn SIPs, investments enter the market at different times. Some stay for years, others only months. Absolute returns treat them alike, distorting the picture. XIRR offers a more accurate measure."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/kim-namjoon-aka-rm-birthday-of-bts-a-leader-who-leads-by-example-not-domination-2786338-2025-09-12",
+      "headline": "Kim Namjoon of BTS: A leader who leads by example, not dominationKim Namjoon, the leader of BTS, exemplifies true leadership with humility and emotional intelligence that resonates deeply with fans. His journey inspires many, showing how genuine reflection and growth can shape both art and people in today's world."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/71st-national-film-awards-shah-rukh-khan-rani-mukerji-to-attend-ceremony-in-new-delhi-2786316-2025-09-12",
+      "headline": "71st National Film Awards: SRK, Rani Mukerji to attend ceremony in New DelhiThe 71st National Film Awards are all set to roll out the red carpet for India's finest, with Shah Rukh Khan finally clinching his first National Award, and how! Alongside him, stars like Vikrant Massey and Rani Mukerji are ready to dazzle as the big night descends upon Vigyan Bhawan, New Delhi."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/kunickaas-old-video-on-sexual-abuse-in-film-industry-goes-viral-kumar-sanus-son-reacts-2786254-2025-09-12",
+      "headline": "Kunickaa's old video on sexual abuse in industry goes viral, Kumar Sanu's son reactsSinger Kumar Sanu's son Jaan condemned 'Bigg Boss 19' contestant and actor Kunickaa Sadanand's remarks on rape in the film industry. A clip from an old interview is going viral, in which she suggested women give 'hints' to men. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/drishyam-3-director-jeethu-joseph-warns-fans-not-to-expect-mind-game-2786317-2025-09-12",
+      "headline": "Drishyam 3 director Jeethu Joseph warns fans not to expect another mind gameDirector Jeethu Joseph, in a recent interview, revealed that 'Drishyam 3' script has been completed. The filmmaker cautioned viewers against anticipating a complex thriller like previous instalments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/turkish-adaptation-queen-of-tears-ask-ve-gozyasi-hande-ercel-september-2025-2786283-2025-09-12",
+      "headline": "Turkish remake of Queen of Tears to premiere in SeptemberTurkish remake of 'Queen of Tears' titled 'Ask ve Gozyasi' stars Hande Ercel and Baris Arduc. The series is scheduled to premiere on ATV in September 2025."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ashneer-grover-indirectly-targets-salman-khan-bigg-boss-criticises-host-centric-reality-shows-2786306-2025-09-12",
+      "headline": "Big show with superstar: Ashneer Grover's veiled jibe at Salman Khan and Bigg BossAshneer Grover calls for reality shows to prioritise contestants over hosts. His comments seemed like a veiled jibe at Salman Khan and 'Bigg Boss', which is hosted by the superstar."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/shah-rukh-khan-thanks-diljit-dosanjh-supporting-aryan-khan-singing-debut-the-bads-of-bollywood-tenu-ki-pata-2786318-2025-09-12",
+      "headline": "Big jhappi to you: SRK thanks Diljit Dosanjh for supporting Aryan in singing debutShah Rukh Khan recently shared a heartwarming note for Diljit Dosanjh and expressed his gratitude for supporting his son Aryan Khan with his singing debut. Diljit and Aryan collaborated for the track 'Tenu Ki Pata' from 'The Ba***ds of Bollywood'."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/mirai-x-reviews-teja-sajja-film-gets-thumbs-up-for-divine-cinematic-experience-2786270-2025-09-12",
@@ -121,53 +156,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/chinese-actor-alan-yu-menglong-dies-37-fatal-fall-beijing-building-2786149-2025-09-12",
       "headline": "Chinese actor Alan Yu Menglong dies at 37 after fatal fallChinese actor and singer Alan Yu Menglong died at the age of 37 after falling from a building on Thursday, 11 September. This marks the loss of a notable figure in the entertainment industry."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-episode-19-day-18-written-update-baseer-ali-abhishek-bajaj-nehal-chudasama-2786167-2025-09-12",
-      "headline": "Bigg Boss 19 episode 19: Baseer-Abhishek clash, Nehal accuses Amaal of misconductThe 19th episode of 'Bigg Boss 19' witnessed one of the rockiest episodes of the season with explosive fights breaking out in the house. While Baseer Ali clashed with Abhishek Bajaj and Awez Darbar, Nehal Chudasama broke down after a task with Amaal Mallik. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/bts-rm-goes-blonde-for-his-31st-birthday-and-fans-cant-get-enough-2786166-2025-09-12",
-      "headline": "BTS RM goes blonde for his 31st birthday and fans can't get enoughBTS leader RM rang in his 31st birthday with a splash of blonde flair, showering fans with gratitude and sharing fun moments with his bandmate J-Hope. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/jugnuma-the-fable-review-manoj-bajpayees-film-is-magic-but-not-for-everyone-2786172-2025-09-12",
-      "headline": "Jugnuma The Fable review: Manoj Bajpayee's film is magic, but not for everyoneRelease Date:Fri Sep 12, 2025Jugnuma The Fable review: Manoj Bajpayee and Deepak Dobriyal headline Raam Reddy's 'Jugnuma: The Fable', a slow-burn mystery that ties magic, realism, and metaphor. It lingers long after viewing, but its meditative pace may not appeal to everyone."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-nick-jonas-share-intimate-moment-ralph-lauren-show-new-york-2786133-2025-09-12",
-      "headline": "Priyanka Chopra, Nick Jonas steal a kiss before Ralph Lauren showPriyanka Chopra and Nick Jonas shared an intimate moment ahead of the Ralph and Lauren show. The global icon shared pictures of the couple on social media, which are just dripping love. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/demon-slayer-infinity-castle-box-office-collection-prediction-day-1-update-biggest-anime-loading-in-india-2786094-2025-09-12",
-      "headline": "Demon Slayer Infinity Castle box office prediction: Biggest anime loading in India\u00a0'Demon Slayer: Infinity Castle' has stormed the Indian box office with record-breaking advance bookings, eyeing a Rs 20 crore opening and historic anime milestones. Here's all about it. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/blackmail-movie-review-gv-prakash-thriller-weak-screenplay-2785785-2025-09-12",
-      "headline": "Blackmail review: GV Prakash's thriller is lesson 101 in convenient writingRelease Date:Thu Sep 11, 2025Blackmail movie review: Director Mu Maran's 'Blackmail', starring GV Prakash, Srikanth, and Bindu Madhavi, is a thriller about a bunch of characters who blackmail each other to get out of trouble. However, the film is a lesson in how convenient screenplay writing can be."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/karan-johar-draws-parallels-between-the-summer-i-turned-pretty-and-student-of-the-year-2786064-2025-09-12",
-      "headline": "KJo jokes about The Summer I Turned Pretty, says Student of the Year did it firstKaran Johar recently drew comparisons between 'The Summer I Turned Pretty' and 'Student of the Year'. He shared a post on Instagram and stated how his directorial did it first. "
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-modi-to-visit-manipur-tomorrow-first-visit-since-2022-violence-2786292-2025-09-12",
-      "headline": "PM Modi to visit Manipur tomorrow, first time since 2023 violenceBesides Manipur, the PM will also visit other northeastern states, including Mizoram and Assam. He will then head to West Bengal and poll-bound Bihar."
+      "headline": "PM Modi to visit Manipur tomorrow, first time since 2023 violenceTwo years after ethnic clashes rocked Manipur, Prime Minister Narendra Modi is all set to visit the northeastern state to inaugurate development projects. The visit will pave the way for peace, normalcy, and growth in the state, said state Chief Secretary."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/pakistan-roasted-state-sponsor-terrorism-united-nations-hillel-neuer-viral-video-2786293-2025-09-12",
-      "headline": "Pak's worst 4 seconds at UN: Interrupted, lawyer roasts country over terrorismPakistan was called a state sponsor of terror by Hillel Neuer, a human rights lawyer, while the UN was discussing the recent Israeli attack in Qatar targeting Hamas leaders."
+      "headline": "Mic drop. Watch how lawyer destroyed Pakistan in 4 seconds at UNPakistan was called a state sponsor of terror by Hillel Neuer, a human rights lawyer, while the UN was discussing the recent Israeli attack in Qatar targeting Hamas leaders."
     },
     {
       "sentiment": "negative",
@@ -176,8 +176,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-makhana-from-pond-to-plate-the-journey-of-india-global-superfood-2786222-2025-09-12",
-      "headline": "Bihar's Makhana: From Pond to Plate, the Journey of India's Global SuperfoodMakhana (Foxnut or Gorgon Nut), cultivated across Mithilanchal and Seemanchal regions of Bihar, has emerged as India's most valued superfood. "
+      "url": "https://www.indiatoday.in/india/law-news/story/sunjay-kapur-inheritance-case-delhi-high-court-lawyers-heated-exchange-2786263-2025-09-12",
+      "headline": "Don't shout at me: Lawyers clash during Sunjay Kapur inheritence case hearingKarisma Kapur's children, Samaira and Kiaan, have filed a lawsuit seeking a share in their late father, Sunjay Kapur's estate, while accusing his widow Priya Sachdeva of withholding documents and critical details about his will."
     },
     {
       "sentiment": "positive",
@@ -186,28 +186,23 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/rss-chief-mohan-bhagwat-veiled-jibe-us-over-trump-tariffs-people-afraid-of-indias-growth-2786332-2025-09-12",
+      "headline": "People afraid of India's growth: Mohan Bhagwat's veiled dig at US over tariffsIndia has termed US tariffs \"unfair, unjustified and unreasonable\", and stressed it wouldn't bow down to any pressure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/immersive/from-pond-to-plate-the-journey-of-indias-global-superfood",
+      "headline": "Bihar's Makhana: From Pond to Plate, the Journey of India's Global SuperfoodMakhana (Foxnut or Gorgon Nut), cultivated across Mithilanchal and Seemanchal regions of Bihar, has emerged as India's most valued superfood. "
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/nepal-gen-z-protests-uneasy-calm-sushila-karki-kul-man-ghising-interim-prime-minister-2786124-2025-09-12",
       "headline": "Indian woman among 51 dead in Nepal unrest; Sushila Karki likely interim PM Live UpdatesAfter days of violent anti-corruption protests led by Nepalese youth that have left over 34 dead, an uneasy calm prevailed in Nepal on Friday. Today, all eyes will be on a key meeting on the formation of an interim government.\r\n"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/just-ahead-charlie-kirk-murder-wife-spoke-divine-help-trouble-erica-kirk-jd-vance-usha-vance-bible-trump-2786131-2025-09-12",
-      "headline": "Just ahead of Charlie Kirk's murder, wife spoke of divine help in troubleErika Kirk, wife of conservative activist Charlie Kirk, posted a text from the Bible on 'help in trouble' just three hours before his death. Erika, a former beauty queen and mother of two, regularly posts texts from the Bible and on matters of faith. \u00a0 \u00a0 \u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/sunjay-kapur-inheritance-case-delhi-high-court-lawyers-heated-exchange-2786263-2025-09-12",
-      "headline": "Don't shout at me: Lawyers clash during Sunjay Kapur inheritence case hearingKarisma Kapur's children, Samaira and Kiaan, have filed a lawsuit seeking a share in their late father, Sunjay Kapur's estate, while accusing his widow Priya Sachdeva of withholding documents and critical details about his will."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/reviews/story/jugnuma-the-fable-review-manoj-bajpayees-film-is-magic-but-not-for-everyone-2786172-2025-09-12",
       "headline": "Jugnuma The Fable review: Manoj Bajpayee's film is magic, but not for everyoneRelease Date:Fri Sep 12, 2025Jugnuma The Fable review: Manoj Bajpayee and Deepak Dobriyal headline Raam Reddy's 'Jugnuma: The Fable', a slow-burn mystery that ties magic, realism, and metaphor. It lingers long after viewing, but its meditative pace may not appeal to everyone."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/chief-justice-calls-for-nationwide-firecracker-ban-cant-have-policy-just-for-delhi-as-theyre-elite-citizens-2786232-2025-09-12",
-      "headline": "Can't be just for Delhi's elite: Chief Justice seeks all-India firecracker banThe Supreme Court has questioned why firecracker bans apply only to Delhi-NCR, observing that citizens across India are entitled to clean air. The hearing comes ahead of the festival season, when firecracker pollution typically worsens air quality."
     },
     {
       "sentiment": "negative",
@@ -216,28 +211,33 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/chief-justice-calls-for-nationwide-firecracker-ban-cant-have-policy-just-for-delhi-as-theyre-elite-citizens-2786232-2025-09-12",
+      "headline": "Can't be just for Delhi's elite: Chief Justice seeks all-India firecracker banThe Supreme Court has questioned why firecracker bans apply only to Delhi-NCR, observing that citizens across India are entitled to clean air. The hearing comes ahead of the festival season, when firecracker pollution typically worsens air quality."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/technology/talking-points/story/iphone-17-buying-guide-17-pro-to-iphone-air-which-one-should-you-get-2786192-2025-09-12",
       "headline": "iPhone 17 Buying Guide: 17 Pro to iPhone Air, which one should you get?Like every other year, we again have four new iPhones \u2014 the iPhone 17, the iPhone 17 Pro, the iPhone Air and the iPhone 17 Pro Max. But unlike previous years, this time choosing between one over another is not easy because each seems to be meant for a specific set of users.\u00a0"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/what-is-bronco-test-indian-cricket-team-asia-cup-2786143-2025-09-12",
-      "headline": "Why are India using Bronco Test? A deep dive into cutting-edge fitness drillsAdrian Le Roux, Indian men's cricket team's strength and conditioning coach reportedly proposed to BCCI that they should move on from the Yo-Yo Test. Le Roux in the latest BCCI video, speaks in details about the team's fitness and how it is achieved."
+      "url": "https://www.indiatoday.in/education-today/how-i-made-it/story/bihar-teen-adarsh-kumar-only-indian-finalist-for-global-student-prize-2025-2785827-2025-09-12",
+      "headline": "Bihar teen who left home at 14 is only Indian finalist for Global Student Prize 2025From leaving home at 14 in Champaran, Bihar, to serving as a Google Youth Advisor and mentoring global competitions, Adarsh Kumar has transformed his journey into one that builds opportunities for countless students through fellowships, startups, and grassroots change. He is now the only Indian finalist (chosen from over 11,000 candidates) in the Global Student Prize 2025, the 'student Nobel Prize' which comes with Rs 87 lakh ($100,000)."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/gen-z-vs-ai-who-gets-the-last-laugh-in-the-job-apocalypse-2786264-2025-09-12",
-      "headline": "Gen Z vs AI: Who gets the last laugh in the job apocalypse?Gen Zs are not running -- they are sprinting in the race of AI, and by using the X factor they have, they are staying ahead of Millennials. AI is not a fear for them but a tool -- a servant that can serve as required. We have spoken to multiple Gen Z individuals to understand their perspective on AI and the so-called AI job apocalypse."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bihar-congress-posts-ai-video-mocking-pm-modis-mother-hiraben-bjp-leaders-condemn-seek-action-2786044-2025-09-12",
-      "headline": "Bihar Congress posts AI video mocking PM Modi's mother; BJP leaders seek actionBihar Congress posted an AI-generated video on X that stages a dreamlike exchange between a PM Modi lookalike and an elderly woman presented as his late mother, Heeraben."
+      "url": "https://www.indiatoday.in/business/story/retail-inflation-rises-marginally-to-207-in-august-from-155-in-july-2786334-2025-09-12",
+      "headline": "Retail inflation rises marginally to 2.07% in August from 1.55% in JulyDespite edging up in August, inflation remains very low compared to recent years and well within the RBI's target range of 2\u20136%. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/will-charlie-kirk-killing-deepen-chaos-us-universities-colleges-utah-valley-donald-trump-ally-turning-point-usa-2785915-2025-09-12",
-      "headline": "How Charlie Kirk killing will impact chaos-hit US campusesUS college and university campuses, once known for high-quality education and a culture of inclusivity, have in recent years been in the news for growing cancel culture and incidents of violence. Conservative activist Charlie Kirk's killing at Utah Valley University could plunge American university campuses into a deeper crisis."
+      "url": "https://www.indiatoday.in/science/story/butterfly-shaped-coronal-hole-solar-wind-earth-geomagnetic-storms-2786309-2025-09-12",
+      "headline": "5,00,000-km-wide butterfly-shaped hole pops up on the SunNasa's Solar Dynamics Observatory has photographed a massive butterfly-shaped coronal hole on the Sun. Solar wind from the hole is set to reach Earth by 14 September, possibly causing geomagnetic storms."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/giorgio-armanis-will-outlines-gradual-sale-or-ipo-of-fashion-empire-2786214-2025-09-12",
+      "headline": "Giorgio Armani's will outlines gradual sale or IPO of fashion empireThe late Giorgio Armani has left behind more than just a fashion empire. His will reveals a carefully crafted plan for the future of his company. Here's what it says."
     },
     {
       "sentiment": "positive",
@@ -245,14 +245,14 @@
       "headline": "India woke up at 5 am for Demon Slayer - inside anime's new box office era'Demon Slayer: Infinity Castle' is redefining India's box office with 5 am shows, record-breaking screens, and an anime fandom rivalling Bollywood blockbusters."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/supreme-court-dismisses-kangana-ranaut-defamation-case-plea-added-spice-tweet-farmers-protest-2786213-2025-09-12",
-      "headline": "You added spice: Top court rejects Kangana Ranaut's plea to dismiss defamation caseThe case against Kangana Ranaut, was filed by 73-year-old Mahinder Kaur from Punjab's Bathinda district, alleging that the BJP MP defamed her in a tweet by wrongly identifying her as \"Shaheen Bagh dadi\"."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/gen-z-vs-ai-who-gets-the-last-laugh-in-the-job-apocalypse-2786264-2025-09-12",
+      "headline": "Gen Z vs AI: Who gets the last laugh in the job apocalypse?Gen Zs are not running -- they are sprinting in the race of AI, and by using the X factor they have, they are staying ahead of Millennials. AI is not a fear for them but a tool -- a servant that can serve as required. We have spoken to multiple Gen Z individuals to understand their perspective on AI and the so-called AI job apocalypse."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-motel-murder-department-of-homeland-security-joe-biden-administration-cuban-suspect-yordanis-cobos-martinez-2786051-2025-09-12",
-      "headline": "Cuban who beheaded Indian in US is a criminal, was freed by Biden administrationThe attack took place on Wednesday at the\u00a0Downtown Suites motel in Dallas where the 50-year-old victim, Chandra Nagamallaiah and murder accused,\u00a0Yordanis Cobos-Martinez (37) worked. The two were involved in an argument about a broken washing machine."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/just-ahead-charlie-kirk-murder-wife-spoke-divine-help-trouble-erica-kirk-jd-vance-usha-vance-bible-trump-2786131-2025-09-12",
+      "headline": "Just ahead of Charlie Kirk's murder, wife spoke of divine help in troubleErika Kirk, wife of conservative activist Charlie Kirk, posted a text from the Bible on 'help in trouble' just three hours before his death. Erika, a former beauty queen and mother of two, regularly posts texts from the Bible and on matters of faith. \u00a0 \u00a0 \u00a0"
     },
     {
       "sentiment": "positive",
@@ -265,9 +265,9 @@
       "headline": "Vintage rings to sunflower decor: What's hot in Indian weddings 2025Pinterest has unveiled the 2025 Indian Wedding Trends Report. We think it could be a shortcut to wedding planning."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-india-ambassador-nominee-touts-warm-us-india-ties-sees-tariff-deal-soon-glbs-2785988-2025-09-12",
-      "headline": "Trump's envoy pick cites India's middle class, says want New Delhi\u00a0to\u00a0buy\u00a0our\u00a0oilSergio Gor, a close Trump aide and director of the White House Presidential Personnel Office, said that despite recent disagreements over tariffs and India's purchases of Russian oil, the US-India relationship continues to be \"warm and strategically important.\""
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/bihar-congress-posts-ai-video-mocking-pm-modis-mother-hiraben-bjp-leaders-condemn-seek-action-2786044-2025-09-12",
+      "headline": "Bihar Congress posts AI video mocking PM Modi's mother; BJP leaders seek actionBihar Congress posted an AI-generated video on X that stages a dreamlike exchange between a PM Modi lookalike and an elderly woman presented as his late mother, Heeraben."
     },
     {
       "sentiment": "positive",
@@ -276,11 +276,16 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/asia-cup-2025-india-pakistan-uae-dubai-indians-boycott-match-unsold-tickets-operation-sindoor-pahalgam-terror-attack-2763720-2025-09-12",
-      "headline": "Calls to boycott India-Pak match reach fever pitch. But why is India playing Pak?The India-Pakistan Asia Cup fixture on Sunday in Dubai has irked Indians, who feel playing with Pakistan soon after Operation Sindoor and a four-day war undermines national sentiment. Boycott calls have peaked, coupled with unsold tickets and sponsor withdrawals. But why is India playing against Pakistan at all?"
+      "url": "https://www.indiatoday.in/sports/cricket/story/what-is-bronco-test-indian-cricket-team-asia-cup-2786143-2025-09-12",
+      "headline": "Why are India using Bronco Test? A deep dive into cutting-edge fitness drillsAdrian Le Roux, Indian men's cricket team's strength and conditioning coach reportedly proposed to BCCI that they should move on from the Yo-Yo Test. Le Roux in the latest BCCI video, speaks in details about the team's fitness and how it is achieved."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/punjab-kings-omit-pakistan-logo-asia-cup-2025-india-clash-2786329-2025-09-12",
+      "headline": "Punjab Kings' social media post before India vs Pakistan goes viralPunjab Kings drew attention for posting an Asia Cup 2025 promo for India vs Pakistan that omitted Pakistan's name and logo ahead of their clash in Dubai. India, meanwhile, started their campaign with a win over the UAE, topping Group A with a +10.483 net run rate."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/dewald-brevis-highest-t20i-score-south-africa-fearless-batting-ab-de-villiers-comparison-2786304-2025-09-12",
@@ -328,8 +333,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/world-athletics-championships-india-athletes-full-schedule-timings-results-2786062-2025-09-12",
-      "headline": "World Athletics 2025: All you need to know about Neeraj Chopra-led Indian squadWorld Athletics Championships 2025: Neeraj Chopra leads India's 19-member squad in Tokyo from September 13. Here's all you need to know about the athletes, their schedule, and recent form."
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-india-visit-fc-goal-afc-champions-league-2786110-2025-09-12",
+      "headline": "Ronaldo to play in India in October? Al Nasr register star for FC Goa clashLegendary Cristiano Ronaldo might come to India in October to play Al Nasr's AFC Champions League fixture against FC Goa. The club has registered multiple stars alongside Ronaldo for the fixture."
     },
     {
       "sentiment": "positive",
@@ -345,131 +350,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-asia-cup-2025-win-smart-cricket-towhid-hridoy-partnership-hong-kong-2786096-2025-09-12",
       "headline": "Towhid Hridoy defends Bangladesh's slow approach in Hong Kong winTowhid Hridoy defended Bangladesh's measured approach in their Asia Cup 2025 opener, emphasising smart cricket and partnership-building over rushing the chase. His unbeaten 35, alongside Litton Das' 59, helped Bangladesh secure a seven-wicket win over Hong Kong."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/world-athletics-championships-india-athletes-full-schedule-timings-results-2786062-2025-09-12",
-      "headline": "World Athletics 2025: All you need to know about Neeraj Chopra-led Indian squadWorld Athletics Championships 2025: Neeraj Chopra leads India's 19-member squad in Tokyo from September 13. Here's all you need to know about the athletes, their schedule, and recent form."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-abhishek-sharma-2786058-2025-09-12",
-      "headline": "Abhishek Sharma's father reacts to son's batting ahead of India vs PakistanAbhishek Sharma kicked off his Asia Cup campaign in style with a rapid 30 off 16 balls. His father Rajkumar reacts to his batting ahead of the much-anticipated India vs Pakistan clash."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/what-is-the-problem-with-indian-football-isl-armando-colaco-2786050-2025-09-12",
-      "headline": "No ISL promotion or relegation hurts football standards: Former India coach ColacoIndia's CAFA Nations Cup bronze under Khalid Jamil offered hope in tough times. Yet former coach Armando Colaco insists Indian football cannot progress without a proper promotion and relegation system in the ISL and I-League."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-asia-cup-2025-reinvents-team-without-babar-azam-mohammad-rizwan-2786046-2025-09-12",
-      "headline": "Have Pakistan been up to the mark without Babar Azam, Mohammad Rizwan?Pakistan enter the Asia Cup 2025 without Babar Azam and Mohammad Rizwan, testing if their new-look batting can match the reliability of the past. With mixed results this year but growing momentum, the tournament will reveal whether Pakistan's bold reinvention can finally end a 13-year wait."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-asia-cup-2025-squad-changes-oman-debut-salman-ali-agha-captaincy-2785564-2025-09-12",
-      "headline": "After tri-series win, Pakistan aim for clinical start against depleted OmanPakistan head into Asia Cup 2025 with momentum after winning the UAE tri-series. Oman, on the other hand, are making their debut in the tournament under Jatinder Singh's captaincy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/how-have-pakistan-done-without-babar-rizwan-salman-agha-2786027-2025-09-12",
-      "headline": "With Babar-Rizwan gone, can Pakistan finally reset at Asia Cup 2025?The Pakistan cricket team head into the Asia Cup 2025 without the services of Babar Azam and Mohammad Rizwan. Could this be the cleanslate that Pakistan need in T20Is?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/d-gukesh-chess-loss-grand-swiss-tournament-2786018-2025-09-12",
-      "headline": "Gukesh faces hattrick of losses at Grand Swiss, sparks concernsIndia's D Gukesh's struggles at the FIDE Grand Swiss continued on Thursday. The Indian Grandmaster lost his third match in a row, sparking major concerns in the chess community."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wood-brothers-backyard-cricket-youtube-drs-red-bull-showdown-community-2784763-2025-09-12",
-      "headline": "Backyard cricket goes viral: Wood brothers blend nostalgia and competitionMark and Jacob Wood transformed backyard cricket into a viral YouTube sensation during the COVID lockdown. Their backyard cricket content has helped them build a community."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-shubman-gill-sachin-tendulkar-virat-kohli-cricket-idols-2785990-2025-09-12",
-      "headline": "Shubman Gill on idols: Tendulkar shaped him first, Kohli's hunger drove him onShubman Gill reveals his two cricketing idols are Sachin Tendulkar and Virat Kohli. The India Test captain says Tendulkar inspired him early, while Kohli's passion and hunger shaped his approach as a maturing player."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/how-have-pakistan-done-without-babar-rizwan-salman-agha-2786027-2025-09-12",
-      "headline": "With Babar-Rizwan gone, can Pakistan finally reset at Asia Cup 2025?The Pakistan cricket team head into the Asia Cup 2025 without the services of Babar Azam and Mohammad Rizwan. Could this be the cleanslate that Pakistan need in T20Is?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/d-gukesh-chess-loss-grand-swiss-tournament-2786018-2025-09-12",
-      "headline": "Gukesh faces hattrick of losses at Grand Swiss, sparks concernsIndia's D Gukesh's struggles at the FIDE Grand Swiss continued on Thursday. The Indian Grandmaster lost his third match in a row, sparking major concerns in the chess community."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wood-brothers-backyard-cricket-youtube-drs-red-bull-showdown-community-2784763-2025-09-12",
-      "headline": "Backyard cricket goes viral: Wood brothers blend nostalgia and competitionMark and Jacob Wood transformed backyard cricket into a viral YouTube sensation during the COVID lockdown. Their backyard cricket content has helped them build a community."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-shubman-gill-sachin-tendulkar-virat-kohli-cricket-idols-2785990-2025-09-12",
-      "headline": "Shubman Gill on idols: Tendulkar shaped him first, Kohli's hunger drove him onShubman Gill reveals his two cricketing idols are Sachin Tendulkar and Virat Kohli. The India Test captain says Tendulkar inspired him early, while Kohli's passion and hunger shaped his approach as a maturing player."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/indian-football-team-cafa-nations-cup-khalid-jamil-consistency-bhaichung-bhutia-2785983-2025-09-11",
-      "headline": "CAFA bronze a start, but coach Khalid Jamil must build consistency: Bhaichung BhutiaIndia's CAFA Nations Cup bronze under Khalid Jamil brought promise, but Bhaichung Bhutia has warned that inconsistency could derail bigger ambitions. With AFC Asian Cup 2027 qualifiers ahead, India must show maturity and stability against stronger opposition."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-ticket-sale-update-slow-2785966-2025-09-11",
-      "headline": "India vs Pakistan tickets yet to sell out, premium seats at Rs 4 lakhAsia Cup 2025: Tickets for the highly anticipated India vs Pakistan clash remain unsold, contrary to expectations. In an unprecedentedly slow uptake, seats are still available in nearly half the stands of the 25,000-capacity Dubai International Cricket Stadium for Sunday's game."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-litton-das-fifty-bangladesh-beat-hong-kong-2785980-2025-09-11",
-      "headline": "Litton helps Bangladesh kickstart campaign with easy win over Hong KongAsia Cup: Litton Das played a captain's knock to help Bangladesh gun down the 144-run target against Hong Kong without any hiccups and secure a seven-wicket win in their campaign opener."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/harbhajan-singh-india-pakistan-cricket-ties-relations-asia-cup-2785967-2025-09-11",
-      "headline": "No cricket between India and Pakistan until bilateral relations improve: HarbhajanFormer India spinner Harbhajan Singh said India and Pakistan should improve their relations before playing cricket against each other. India will take on Pakistan in their second group clash of the ongoing Asia Cup T20."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/uefa-champions-league-2027-finals-madrid-estadio-metropolitano-warsaw-national-stadium-2785944-2025-09-11",
-      "headline": "Madrid and Warsaw to host men's and women's Champions League finals in 2027UEFA has designated Madrid's Estadio Metropolitano for the 2027 men's Champions League final, while the women's competition will conclude at Warsaw's National Stadium. Both selections signify UEFA's strategy to broaden event sites and further both men's and women's tournaments across Europe."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-net-practice-video-return-bcci-logo-fit-india-vs-australia-odi-2785931-2025-09-11",
-      "headline": "Watch: Rohit Sharma flaunts BCCI logo on helmet, looks crisp in training videoRohit Sharma looked sharp and focused in a recent training video, proudly flaunting the BCCI logo on his helmet. The India ODI captain is gearing up for his return against Australia after nearly eight months."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-mike-hesson-comment-mohammad-nawaz-spinner-2785908-2025-09-11",
-      "headline": "Mind games begin: Before India clash, Pakistan coach brands Nawaz World No. 1 spinnerAsia Cup 2025: Pakistan head coach Mike Hesson branded Mohammad Nawaz as the world's best spinner ahead of their clash with India. The unfounded claim carried the air of a psychological ploy ahead of the big-ticket contest in Dubai. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/ange-postecoglou-tottenham-sacking-fan-support-nottingham-forest-manager-2785888-2025-09-11",
-      "headline": "Ange Postecoglou admits he knew Spurs would sack him before Europa League winAnge Postecoglou said he knew Tottenham would sack him before their Europa League win in Bilbao, but the fact that Spurs fans wanted to \"hug me and take me home for dinner\" showed he had succeeded."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/balwan-punia-father-of-olympian-wrestler-bajrang-punia-dies-2785891-2025-09-11",
-      "headline": "Bajrang Punia's father, Balwan Punia, dies after prolonged lung illnessBalwan Punia, father of Olympian wrestler Bajrang Punia, has died after battling lung complications. Bajrang shared the news on social media, expressing his grief and the profound impact of his father's demise. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/afc-womens-champions-league-east-bengal-group-draw-wuhan-jiganda-2785890-2025-09-11",
-      "headline": "East Bengal drawn with defending champions Wuhan Jiangda in AFC Women's CLEast Bengal FC face a challenging debut in the AFC Women's Champions League, drawn with defending champions Wuhan Jiangda, Bam Khatoon, and PFC Nasaf. The Group B clash promises high-stakes action and a tough test for India's champions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/arshad-nadeem-neeraj-chopra-javelin-rivalry-tokyo-world-athletics-championships-2785884-2025-09-11",
-      "headline": "Arshad Naadeem plays down hype over Neeraj Chopra clash at World ChampionshipsOlympic champion Arshad Nadeem is set to face his arch-rival Neeraj Chopra for the first time since the Paris Games. Nadeem said he is focused on improving his own performance in what promises to be a highly competitive field."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-south-africa-harry-brook-explains-jofra-archer-rested-1st-t20i-2785854-2025-09-11",
-      "headline": "England's Harry Brook explains why Jofra Archer was not risked in 1st T20IEngland captain Harry Brook said it would have been 'stupid' to play Jofra Archer in the rain-affected first T20I against South Africa, with the Ashes coming up this winter."
     }
   ],
   "education": [
