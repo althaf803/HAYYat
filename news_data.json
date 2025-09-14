@@ -63,6 +63,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/morgan-wallen-dedicates-song-to-late-charlie-kirks-family-at-edmonton-concert-glbs-2787309-2025-09-15",
+      "headline": "Morgan Wallen dedicates song to late Charlie Kirk's family at Edmonton concertCountry singer Morgan Wallen paid tribute to Erika Kirk, widow of activist Charlie Kirk, during his Edmonton concert, dedicating a song just days after the tragedy."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-double-eviction-nagma-mirajkar-natalia-janoszek-exit-wild-card-entries-2787279-2025-09-14",
       "headline": "Bigg Boss 19: Nagma Mirajkar, Natalia Janoszek out in first double evictionBigg Boss 19 sees its first elimination this season as Nagma Mirajkar and Natalia Janoszek leave the house in a double eviction. After their  new wild-card entries are expected in the Bigg Boss house. "
@@ -151,18 +156,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/zayed-khan-backs-india-unbeatable-ahead-asia-cup-2025-match-pakistan-2786871-2025-09-13",
       "headline": "Zayed Khan backs India as unbeatable ahead of Asia Cup 2025 clash with PakistanActor Zayed Khan voiced his support for India ahead of the Asia Cup 2025, calling the team unbeatable and highlighting the value of India-Pakistan clashes in fostering sportsmanship."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/ankita-lokhande-husband-vicky-jain-injured-accident-gets-45-stitches-2786847-2025-09-13",
-      "headline": "Ankita Lokhande's husband Vicky Jain injured in accident, gets 45 stitchesActor Ankita Lokhande's husband Vicky Jain was hospitalised after a glass injury left him with 45 stitches. Ankita stayed by his side as he recovered in Mumbai.\r\n"
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/india-russia-strategic-partnership-grows-despite-us-tariffs-2787283-2025-09-14",
-      "headline": "Attempts to break India-Russia ties destined to fail: Moscow amid Trump pressureThe Russian Foreign Ministry praised India for standing firm against constant pressure from the US and Nato to break ties with Russia, and for continuing its commitments despite threats, warning that any attempt to disturb the ties is \"destined to fail.\""
+      "headline": "Attempts to break India-Russia ties destined to fail: Moscow amid Trump pressureThe Russian Foreign Ministry praised India for standing firm against constant pressure from the US and Nato to stop purchasing oil from Russia, and for continuing its commitments despite threats, warning that any attempt to disturb the ties is \"destined to fail.\""
     },
     {
       "sentiment": "positive",
@@ -256,13 +256,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nitin-gadkari-denies-corruption-claims-ethanol-policy-honest-earnings-200-crore-brain-transport-minister-nagpur-2787095-2025-09-14",
-      "headline": "My brain worth Rs 200 crore, I earn honestly: Nitin Gadkari amid\u00a0E20\u00a0petrol\u00a0rowUnion Minister Nitin Gadkari, seemingly brushing aside allegations of personal gain from the government's ethanol initiative, asserted that he earns honestly and claimed his intellect is worth Rs 200 crore a month."
+      "url": "https://www.indiatoday.in/world/story/zelenskyy-praises-ukrainian-strikes-on-russian-oil-sites-and-border-areas-glbs-2787289-2025-09-15",
+      "headline": "Zelenskyy praises Ukrainian strikes on Russian oil sites and border areasUkrainian President Volodymyr Zelensky praised forces for inflicting major losses on Russia through frontline, border and long-range strikes, highlighting successful drone attacks on oil terminals and stressing energy infrastructure as key to weakening Moscow's war effort."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-double-eviction-nagma-mirajkar-natalia-janoszek-exit-wild-card-entries-2787279-2025-09-14",
       "headline": "Bigg Boss 19: Nagma Mirajkar, Natalia Janoszek out in first double evictionBigg Boss 19 sees its first elimination this season as Nagma Mirajkar and Natalia Janoszek leave the house in a double eviction. After their  new wild-card entries are expected in the Bigg Boss house. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/nitin-gadkari-denies-corruption-claims-ethanol-policy-honest-earnings-200-crore-brain-transport-minister-nagpur-2787095-2025-09-14",
+      "headline": "My brain worth Rs 200 crore, I earn honestly: Nitin Gadkari amid\u00a0E20\u00a0petrol\u00a0rowUnion Minister Nitin Gadkari, seemingly brushing aside allegations of personal gain from the government's ethanol initiative, asserted that he earns honestly and claimed his intellect is worth Rs 200 crore a month."
     },
     {
       "sentiment": "positive",
@@ -273,23 +278,33 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india-today-insight/story/why-navi-mumbai-airport-could-be-model-for-indias-200-plus-airport-revolution-2786262-2025-09-12",
       "headline": "Why Navi Mumbai Airport could be model for India's 200-plus airport revolutionSet for a September 30 inauguration by PM Narendra Modi, the Adani Group-built airport holds the key to maintaining Mumbai's heft as a key financial capital of the world"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/israel-says-top-hamas-commanders-among-20-terrorists-killed-by-it-in-a-month-2787208-2025-09-14",
-      "headline": "Top Hamas commanders among 20 terrorists killed in Gaza in a month: IsraelIsrael has said it intends to seize Gaza City, describing it as the last major bastion of Hamas fighters."
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/video/harbhajan-singh-calls-pakistan-clueless-india-vs-pakistan-asia-cup-2025-2787307-2025-09-15",
+      "headline": "India showed how to play T20, clueless Pakistan no match for us: Harbhajan SinghFormer India spinner Harbhajan Singh feels Pakistan is no match for India after their crushing seven-wicket defeat against the Men in Blue in the Asia Cup 2025. India chased down the target of 129 in 15.5 overs against the arch-rivals and dedicated their resounding victory to the victims of the Pahalgam terrorist attack and the Indian armed forces,"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-asia-cup-suryakumar-journalist-handshake-snub-dubai-2787305-2025-09-15",
+      "headline": "Few things bigger than sportsman spirit: Suryakumar defends handshake snubAsia Cup 2025: India captain Suryakumar Yadav defended his decision not to shake hands with Pakistan players during their group-stage match in Dubai. He was responding to a journalist who asked whether refusing the gesture was against sportsman's spirit."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-kuldeep-yadav-on-bowling-performance-vs-pakistan-2787299-2025-09-15",
+      "headline": "Kuldeep reveals secret behind dominance over Pakistan after match-winning spellKuldeep Yadav delivered a match-winning spell against Pakistan in Asia Cup 2025. He registered figures of 3/18 in four overs to restrict Pakistan to 127/9 in 20 overs."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/manchester-united-vs-manchester-city-ruben-amorim-back-philosophy-change-manager-premier-league-2787297-2025-09-15",
       "headline": "Ruben Amorim backs philosophy despite Manchester United's 3-0 thrashing to CityRuben Amorim stood firm on his football philosophy despite Manchester United's disastrous start, including a 3-0 derby defeat to City. As results worsen, pressure mounts on INEOS to decide whether to back or sack him."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-captain-salman-agha-skips-post-match-ceremony-after-india-captain-handshake-snub-2787286-2025-09-15",
-      "headline": "After handshake snub, Pakistan captain skips post-match presentation ceremonyAsia Cup 2025: Pakistan captain Salman Agha skipped the post-match presentation after his team's loss to India, after Indian captain Suryakumar Yadav avoided the customary pre-match handshake."
+      "headline": "After handshake snub, Pakistan captain skips post-match presentation ceremonyAsia Cup 2025: Pakistan captain Salman Agha skipped the post-match presentation following his team's loss to India in Dubai on Sunday, after Indian captain Suryakumar Yadav avoided the customary pre-match handshake."
     },
     {
       "sentiment": "positive",
@@ -318,38 +333,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ellyse-perry-retires-hurt-australia-women-odi-india-women-injury-concern-2787225-2025-09-14",
-      "headline": "Australia suffer injury scare before World Cup after Ellyse Perry retires hurtEllyse Perry retired hurt during the first ODI against India, causing concern for Australia's World Cup plans. Her injury could affect Australia's middle order strength in the upcoming tournament."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-match-report-today-score-suryakumar-shaheen-2787282-2025-09-14",
+      "headline": "Same old story: India crush listless Pakistan in clash of unequals at Asia CupAsoa Cup: India hammered Pakistan by seven wickets in an one-sided affair in Dubai on Sunday. Pakistan lacked tactical nous as Indian spinners ran riot, exposing the gulf in class between the two teams."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-unchanged-playing-xi-pakistan-asia-cup-2025-arshdeep-singh-misses-2787229-2025-09-14",
-      "headline": "Arshdeep Singh misses out again as India name unchanged XI vs PakistanIndia have named an unchanged playing XI for their crucial Asia Cup 2025 clash against Pakistan. The omission of top wicket-taker Arshdeep Singh has sparked debate ahead of the match at Dubai."
+      "url": "https://www.indiatoday.in/sports/cricket/story/wasim-akram-criticises-pakistan-batting-collapse-kuldeep-yadav-asia-cup-2025-2787277-2025-09-14",
+      "headline": "They can't read Kuldeep: Wasim Akram blasts Pakistan batters over flop show\u00a0Former Pakistan pacer Wasim Akram criticised his team's batting failure against India in Asia Cup 2025. Pakistan scored 127/9 in their 20 overs as Kuldeep Yadav ran through their batting with a three-wicket haul."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/suryakumar-yadav-avoids-handshake-pakistan-captain-asia-cup-2025-toss-2787227-2025-09-14",
-      "headline": "Suryakumar Yadav snubs handshake with Pakistan captain at tossIndia captain Suryakumar Yadav avoided the customary handshake with Pakistan captain Salman Ali Agha during the Asia Cup toss in Dubai on Sunday, September 14. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/australia-women-beat-india-eight-wickets-first-odi-new-chandigarh-2787243-2025-09-14",
+      "headline": "India make poor start to World Cup preps as Australia dominate ODI series openerAustralia Women dominated India in the first ODI, winning by eight wickets and extending India's losing streak against them in ODIs. Phoebe Litchfield starred with 88 runs, while India's strong start was let down by their middle order and ineffective bowling, raising concerns ahead of the Women's World Cup."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/saim-ayub-golden-duck-asia-cup-2025-india-pakistan-t20-2787236-2025-09-14",
       "headline": "Saim Ayub does a Babar Azam with golden duck against IndiaSaim Ayub became the second Pakistani opener after Babar Azam to be dismissed for a golden duck against India in T20Is, falling to Hardik Pandya in the 2025 Asia Cup clash. Struggling with form, Ayub also registered a golden duck against Oman, highlighting a rough patch in his T20I career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ellyse-perry-retires-hurt-australia-women-odi-india-women-injury-concern-2787225-2025-09-14",
-      "headline": "Australia suffer injury scare before World Cup after Ellyse Perry retires hurtEllyse Perry retired hurt during the first ODI against India, causing concern for Australia's World Cup plans. Her injury could affect Australia's middle order strength in the upcoming tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-unchanged-playing-xi-pakistan-asia-cup-2025-arshdeep-singh-misses-2787229-2025-09-14",
-      "headline": "Arshdeep Singh misses out again as India name unchanged XI vs PakistanIndia have named an unchanged playing XI for their crucial Asia Cup 2025 clash against Pakistan. The omission of top wicket-taker Arshdeep Singh has sparked debate ahead of the match at Dubai."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/suryakumar-yadav-avoids-handshake-pakistan-captain-asia-cup-2025-toss-2787227-2025-09-14",
-      "headline": "Suryakumar Yadav snubs handshake with Pakistan captain at tossIndia captain Suryakumar Yadav avoided the customary handshake with Pakistan captain Salman Ali Agha during the Asia Cup toss in Dubai on Sunday, September 14. "
     }
   ],
   "education": [
