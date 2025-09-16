@@ -64,6 +64,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/photo/margot-robbie-stuns-in-vintage-mugler-at-a-big-bold-beautiful-journey-premiere-2788455-2025-09-17",
+      "headline": "Margot Robbie stuns in vintage Mugler at A Big Bold Beautiful journey premiereActors Margot Robbie and Colin Farrell made a stylish appearance at the premiere of their upcoming film 'A Big Bold Beautiful Journey' in New York. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/us-consul-general-meets-jr-ntr-stresses-on-bilateral-relations-job-creation-2788367-2025-09-16",
       "headline": "US Consul General meets Jr NTR, stresses on bilateral relations, job creationActor Jr NTR met US Consul General Laura Williams in Hyderabad. Williams shared a social media post highlighting the growing collaboration and stronger ties between India and the United States."
     },
@@ -151,11 +156,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/gen-v-season-2-release-date-plot-cast-prime-video-2788195-2025-09-16",
       "headline": "Gen V Season 2 review: It's funnier, bloodier and paradoxically more tender'Gen V' season 2 review: The show arrives with sharper storytelling and a more hopeful tone. It honours the late Chance Perdomo while deepening its emotional and action-packed narrative. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/abir-gulaal-first-reviews-out-critics-call-fawad-khan-vaani-kapoor-film-frustrating-2788190-2025-09-16",
-      "headline": "Abir Gulaal first reviews out: Critics call Fawad Khan-Vaani's film frustratingFawad Khan and Vaani Kapoor's film 'Abir Gulaal' is barred from Indian release following the Pahalgam terror attack. It has drawn negative responses from critics worldwide, citing incoherent storytelling and lacklustre performances."
     }
   ],
   "general news": [
@@ -170,14 +170,14 @@
       "headline": "India refused third-party role in truce talks: Pak minister busts Trump claimPakistan's Foreign Minister Ishaq Dar has admitted that India never accepted any third-party mediation in ceasefire talks. He said a ceasefire offer had come via the US, but India insisted the issue remain bilateral."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/masood-azhar-family-killed-bahawalpur-operation-sindoor-jaish-commander-admits-2788096-2025-09-16",
-      "headline": "Masood Azhar's family 'torn into pieces' by India: Jaish admits Op Sindoor impactThis is the first public confirmation from within the Jaish-e-Mohammad regarding the fate of Masood Azhar's family after India hit the terror outfit's headquarters in Bahwalpur."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pakistan-vs-uae-confirmed-boycott-threat-u-turn-handshake-2788462-2025-09-17",
+      "headline": "Pakistan make U-turn on boycott threat, will go ahead with UAE match: SourcesPakistan's dramatic boycott threat has ended in a U-turn. Despite the ICC rejecting their demand to remove match referee Andy Pycroft, sources told India Today that Pakistan will face the UAE on Wednesday in Dubai. The decision followed consultations between PCB chief Mohsin Naqvi and Prime Minister Shehbaz Sharif."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-says-trade-talks-with-us-positive-forward-looking-ground-set-for-6th-round-2788398-2025-09-16",
-      "headline": "India says trade talks with US positive, forward-looking; ground set for 6th roundThe Commerce Ministry said the discussions with the US trade officials were \"positive and forward-looking\" and covered various aspects of the proposed trade deal."
+      "url": "https://www.indiatoday.in/world/story/masood-azhar-family-killed-bahawalpur-operation-sindoor-jaish-commander-admits-2788096-2025-09-16",
+      "headline": "Masood Azhar's family 'torn into pieces' by India: Jaish admits Op Sindoor impactThis is the first public confirmation from within the Jaish-e-Mohammad regarding the fate of Masood Azhar's family after India hit the terror outfit's headquarters in Bahwalpur."
     },
     {
       "sentiment": "positive",
@@ -186,18 +186,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/dont-know-how-accident-happened-bmw-crash-case-accuseds-husband-tells-police-2788423-2025-09-16",
-      "headline": "Took different cabs: Delhi crash accused's husband, who was in same BMW, to copsParikshit claimed he did not know how the accident happened and said Gaganpreet took the victims to a hospital by taxi while he followed separately. Police are verifying his version with call detail records and location data."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pakistan-pre-match-press-conference-uae-clash-handshake-row-2788300-2025-09-16",
-      "headline": "After boycott threat, sulking Pakistan cancel pre-match presser ahead of UAE clashPakistan have cancelled their pre-match press conference ahead of their Asia Cup 2025 clash against the UAE, sparking speculation of a boycott amid tensions with the ICC and ACC."
+      "url": "https://www.indiatoday.in/world/us-news/story/man-falsely-confessed-to-shooting-charlie-kirk-glbs-2788461-2025-09-17",
+      "headline": "I shot him, now shoot me: Man falsely confessed to shooting Charlie KirkThe man, identified as George Zinn, shouted at officers in the chaotic aftermath of the shooting, \"I shot him, now shoot me.\" According to newly released documents, Zinn's actions caused confusion among police, leading to his arrest on charges of obstruction of justice."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-talks-trump-blinks-cheese-corn-agriculture-dairy-sectors-2788074-2025-09-16",
-      "headline": "Say cheese: Trump blinks on trade as talks resume with IndiaIndia-US trade negotiations have resumed, weeks after Trump imposed steep 50% tariffs last month. The US, now, doesn't want sweeping access to India's agricultural and dairy markets. \r\n"
+      "url": "https://www.indiatoday.in/india/story/india-says-trade-talks-with-us-positive-forward-looking-ground-set-for-6th-round-2788398-2025-09-16",
+      "headline": "India says trade talks with US positive, forward-looking; ground set for 6th roundThe Commerce Ministry said the discussions with the US trade officials were \"positive and forward-looking\" and covered various aspects of the proposed trade deal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/dont-know-how-accident-happened-bmw-crash-case-accuseds-husband-tells-police-2788423-2025-09-16",
+      "headline": "Took different cabs: Delhi crash accused's husband, who was in same BMW, to copsParikshit claimed he did not know how the accident happened and said Gaganpreet took the victims to a hospital by taxi while he followed separately. Police are verifying his version with call detail records and location data."
     },
     {
       "sentiment": "negative",
@@ -211,13 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-mohammad-yousuf-slur-suryakumar-yadav-pig-comment-explanation-2788422-2025-09-16",
-      "headline": "After pig jibe against Suryakumar, ex-Pakistan cricketer offers bizarre explanationFormer Pakistan cricketer Mohammad Yousuf sparked outrage by calling India's Suryakumar Yadav a 'pig' during a heated TV debate, a slur that has further escalated tensions following the handshake row. Suryakumar refused to shake hands with Pakistan players during India's Asia Cup match on Sunday."
+      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-talks-trump-blinks-cheese-corn-agriculture-dairy-sectors-2788074-2025-09-16",
+      "headline": "Say cheese: Trump blinks on trade as talks resume with IndiaIndia-US trade negotiations have resumed, weeks after Trump imposed steep 50% tariffs last month. The US, now, doesn't want sweeping access to India's agricultural and dairy markets. \r\n"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/uk-news/story/sexual-predator-indian-origin-surgeon-amal-bose-united-kingdom-jailed-for-groping-female-colleagues-england-crime-lancashire-2788375-2025-09-16",
-      "headline": "Grabbed breasts, groped staff: Indian-origin surgeon jailed in UK for sexual assaultA 55-year-old Indian-origin surgeon in the UK has been sentenced to six years in jail for sexually assaulting five staff members and also branded \"a sexual predator hiding in plain sight\" by the judge. All the victims were staff members at Blackpool Victoria Hospital, where he served as head of the cardiovascular surgery department."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-mohammad-yousuf-slur-suryakumar-yadav-pig-comment-explanation-2788422-2025-09-16",
+      "headline": "After pig jibe against Suryakumar, ex-Pakistan cricketer offers bizarre explanationFormer Pakistan cricketer Mohammad Yousuf sparked outrage by calling India's Suryakumar Yadav a 'pig' during a heated TV debate, a slur that has further escalated tensions following the handshake row. Suryakumar refused to shake hands with Pakistan players during India's Asia Cup match on Sunday."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/commonwealth-leaked-report-2024-pakistan-general-election-rigging-shehbaz-sharif-asim-munir-army-pti-imran-khan-2788344-2025-09-16",
-      "headline": "Pakistan rigged election, Commonwealth panel buried it: Leaked reportThe Commonwealth is facing criticism for allegedly suppressing its observer report on Pakistan's 2024 general election. A leaked document accuses the military-backed Shehbaz Sharif government of widespread rigging and curbing political freedoms. Despite protocol, the Commonwealth failed to publish the findings for the first time in 70 years."
+      "url": "https://www.indiatoday.in/world/uk-news/story/sexual-predator-indian-origin-surgeon-amal-bose-united-kingdom-jailed-for-groping-female-colleagues-england-crime-lancashire-2788375-2025-09-16",
+      "headline": "Grabbed breasts, groped staff: Indian-origin surgeon jailed in UK for sexual assaultA 55-year-old Indian-origin surgeon in the UK has been sentenced to six years in jail for sexually assaulting five staff members and also branded \"a sexual predator hiding in plain sight\" by the judge. All the victims were staff members at Blackpool Victoria Hospital, where he served as head of the cardiovascular surgery department."
     },
     {
       "sentiment": "negative",
@@ -236,8 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/uk-news/story/anti-immigrant-uk-unite-the-kingdom-rally-leader-tommy-robinson-surprising-take-on-indians-hindus-allies-britain-2788130-2025-09-16",
-      "headline": "Anti-immigrant UK leader Tommy Robinson has surprising take on IndiansDespite his hardline anti-immigrant stance, UK leader Tommy Robinson has repeatedly praised Indians, particularly Hindus, calling them allies who integrate into British life. Robinson, who recently led a massive rally through the heart of London, had pledged street muscle for Hindus, who he saw as distinctly different from other immigrants."
+      "url": "https://www.indiatoday.in/world/story/commonwealth-leaked-report-2024-pakistan-general-election-rigging-shehbaz-sharif-asim-munir-army-pti-imran-khan-2788344-2025-09-16",
+      "headline": "Pakistan rigged election, Commonwealth panel buried it: Leaked reportThe Commonwealth is facing criticism for allegedly suppressing its observer report on Pakistan's 2024 general election. A leaked document accuses the military-backed Shehbaz Sharif government of widespread rigging and curbing political freedoms. Despite protocol, the Commonwealth failed to publish the findings for the first time in 70 years."
     },
     {
       "sentiment": "positive",
@@ -251,8 +251,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-bangladesh-beat-afghanistan-alive-super-4-race-2788456-2025-09-17",
-      "headline": "Asia Cup: Bangladesh stay alive in Super 4 race with 8-run win vs AfghanistanAsia Cup: Bangladesh fought hard to claim an 8-run victory over Afghanistan in a must-win Group B clash, keeping their Super Four hopes alive in the Asia Cup 2025.\r\n"
+      "url": "https://www.indiatoday.in/world/uk-news/story/anti-immigrant-uk-unite-the-kingdom-rally-leader-tommy-robinson-surprising-take-on-indians-hindus-allies-britain-2788130-2025-09-16",
+      "headline": "Anti-immigrant UK leader Tommy Robinson has surprising take on IndiansDespite his hardline anti-immigrant stance, UK leader Tommy Robinson has repeatedly praised Indians, particularly Hindus, calling them allies who integrate into British life. Robinson, who recently led a massive rally through the heart of London, had pledged street muscle for Hindus, who he saw as distinctly different from other immigrants."
     },
     {
       "sentiment": "positive",
@@ -271,16 +271,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ex-nepal-minister-np-saud-admits-failures-after-gen-z-protests-2788336-2025-09-16",
-      "headline": "We didn't deliver good governance: Ex-Nepal minister admits failures after protestsIn a candid interview with India Today TV, Former Foreign Minister Narayan Prakash Saud reflects on Nepali youths' disillusionment, corruption, and the challenges facing the interim government."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-bangladesh-beat-afghanistan-alive-super-4-race-2788456-2025-09-17",
+      "headline": "Asia Cup: Bangladesh stay alive in Super 4 race with 8-run win vs AfghanistanAsia Cup: Bangladesh fought hard to claim an 8-run victory over Afghanistan in a must-win Group B clash, keeping their Super Four hopes alive in the Asia Cup 2025.\r\n"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/red-rain-alert-in-dehradun-heavy-rainfall-likely-after-cloudburst-leaves-13-dead-2788397-2025-09-16",
-      "headline": "Red rain alert in Dehradun, heavy rainfall likely after cloudburst\u00a0leaves\u00a013\u00a0deadThe state government has issued a red alert for Dehradun, Champawat, and Udham Singh Nagar, warning of extremely heavy rain and the risk of further fatalities, landslides, and infrastructure collapse through September 20."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/ex-nepal-minister-np-saud-admits-failures-after-gen-z-protests-2788336-2025-09-16",
+      "headline": "We didn't deliver good governance: Ex-Nepal minister admits failures after protestsIn a candid interview with India Today TV, Former Foreign Minister Narayan Prakash Saud reflects on Nepali youths' disillusionment, corruption, and the challenges facing the interim government."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-bangladesh-afghanistan-sri-lanka-super-4-qualification-scenario-2788463-2025-09-17",
+      "headline": "Asia Cup 2025: Bangladesh's Super 4 hopes rest on 'Naagin' rivals, Sri LankaBangladesh's Super 4 hopes hinge on Sri Lanka's clash against Afghanistan. The final Group B match could trigger a three-way tie decided by net run rate."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pakistan-vs-uae-confirmed-boycott-threat-u-turn-handshake-2788462-2025-09-17",
+      "headline": "Pakistan make U-turn on boycott threat, will go ahead with UAE match: SourcesPakistan's dramatic boycott threat has ended in a U-turn. Despite the ICC rejecting their demand to remove match referee Andy Pycroft, sources told India Today that Pakistan will face the UAE on Wednesday in Dubai. The decision followed consultations between PCB chief Mohsin Naqvi and Prime Minister Shehbaz Sharif."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-pakistan-resume-training-boycott-threat-uae-clash-2788457-2025-09-17",
@@ -328,8 +338,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/sarvesh-kushare-lifetime-best-high-jump-world-championships-top-six-2788355-2025-09-16",
-      "headline": "Sarvesh Kushare records lifetime best in high jump, finishes 6thWorld Athletics Championships 2025: Sarvesh Kushare scripted history by becoming only the fourth Indian athlete to finish in the top six in a world meet. The 30-year-old from Maharashtra produced his personal best of 2.28m in the men's high jump final in Tokyo on Tuesday. "
+      "url": "https://www.indiatoday.in/sports/football/story/mohun-bagan-lose-afc-champions-league-2-opener-to-ahal-fk-late-goal-2788432-2025-09-16",
+      "headline": "Mohun Bagan stunned at home: Late Ahal strike hands 1-0 home defeat in ACL2 openerMohun Bagan started their AFC Champions League 2 campaign with a 1-0 defeat to Ahal FK at Salt Lake Stadium. The loss highlights defensive issues and raises concerns about their qualification hopes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-mohammad-yousuf-slur-suryakumar-yadav-pig-comment-explanation-2788422-2025-09-16",
+      "headline": "After pig jibe against Suryakumar, ex-Pakistan cricketer offers bizarre explanationFormer Pakistan cricketer Mohammad Yousuf sparked outrage by calling India's Suryakumar Yadav a 'pig' during a heated TV debate, a slur that has further escalated tensions following the handshake row. Suryakumar refused to shake hands with Pakistan players during India's Asia Cup match on Sunday."
     },
     {
       "sentiment": "positive",
@@ -345,11 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-set-to-rest-jasprit-bumrah-oman-asia-cup-arshdeep-singh-2788399-2025-09-16",
       "headline": "Asia Cup: India likely to rest Jasprit Bumrah against OmanIndia are unlikely to make changes to their XI for Friday's final Asia Cup group game against Oman, apart from resting pace spearhead Jasprit Bumrah."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/sarvesh-kushare-lifetime-best-high-jump-world-championships-top-six-2788355-2025-09-16",
-      "headline": "Sarvesh Kushare records lifetime best in high jump, finishes 6thWorld Athletics Championships 2025: Sarvesh Kushare scripted history by becoming only the fourth Indian athlete to finish in the top six in a world meet. The 30-year-old from Maharashtra produced his personal best of 2.28m in the men's high jump final in Tokyo on Tuesday. "
     }
   ],
   "education": [
@@ -412,6 +422,21 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/the-power-of-knowledge-educations-influence-on-real-estate-market-trends-2516316-2024-03-18",
       "headline": "The power of knowledge: Education's influence on real estate market trendsIn a dynamic sector like real estate, investing in continuing education is not simply an option; it is a requirement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/jnu-students-body-election-on-march-22-after-4-years-2513140-2024-03-11",
+      "headline": "JNU students' body election on March 22 after 4 yearsThe Jawaharlal Nehru University Students' Union (JNUSU) polls will take place on March 22, more than four years after the last elections were held in September 2019."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/up-12th-board-exam-math-biology-question-papers-leaked-on-whatsapp-uttar-pradesh-2508890-2024-03-01",
+      "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
+      "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     }
   ]
 }
