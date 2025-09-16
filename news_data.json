@@ -170,7 +170,7 @@
       "headline": "India refused third-party role in truce talks: Pak minister busts Trump claimPakistan's Foreign Minister Ishaq Dar has admitted that India never accepted any third-party mediation in ceasefire talks. He said a ceasefire offer had come via the US, but India insisted the issue remain bilateral."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pakistan-vs-uae-confirmed-boycott-threat-u-turn-handshake-2788462-2025-09-17",
       "headline": "Pakistan make U-turn on boycott threat, will go ahead with UAE match: SourcesPakistan's dramatic boycott threat has ended in a U-turn. Despite the ICC rejecting their demand to remove match referee Andy Pycroft, sources told India Today that Pakistan will face the UAE on Wednesday in Dubai. The decision followed consultations between PCB chief Mohsin Naqvi and Prime Minister Shehbaz Sharif."
     },
@@ -283,11 +283,16 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-litton-das-silent-support-rivals-sri-lanka-super-4-race-2788467-2025-09-17",
+      "headline": "Asia Cup: Litton Das stays coy on backing Sri Lanka for Bangladesh's Super 4s raceBangladesh captain Litton Das remains coy on supporting Sri Lanka in Asia Cup Super 4s race. The Tigers' tournament fate now hinges on the Sri Lanka-Afghanistan match outcome."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-bangladesh-afghanistan-sri-lanka-super-4-qualification-scenario-2788463-2025-09-17",
       "headline": "Asia Cup 2025: Bangladesh's Super 4 hopes rest on 'Naagin' rivals, Sri LankaBangladesh's Super 4 hopes hinge on Sri Lanka's clash against Afghanistan. The final Group B match could trigger a three-way tie decided by net run rate."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pakistan-vs-uae-confirmed-boycott-threat-u-turn-handshake-2788462-2025-09-17",
       "headline": "Pakistan make U-turn on boycott threat, will go ahead with UAE match: SourcesPakistan's dramatic boycott threat has ended in a U-turn. Despite the ICC rejecting their demand to remove match referee Andy Pycroft, sources told India Today that Pakistan will face the UAE on Wednesday in Dubai. The decision followed consultations between PCB chief Mohsin Naqvi and Prime Minister Shehbaz Sharif."
     },
@@ -333,8 +338,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-set-to-rest-jasprit-bumrah-oman-asia-cup-arshdeep-singh-2788399-2025-09-16",
-      "headline": "Asia Cup: India likely to rest Jasprit Bumrah against OmanIndia are unlikely to make changes to their XI for Friday's final Asia Cup group game against Oman, apart from resting pace spearhead Jasprit Bumrah."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-wi-west-indies-announce-squad-for-india-tests-ahmedabad-delhi-2788433-2025-09-16",
+      "headline": "IND vs WI: West Indies name squad for India Tests, Chanderpaul returnsCricket West Indies has named a 15-member squad for the upcoming two-Test series against India. The selection features recalls and a maiden spinner call-up, aiming to tackle challenging Indian conditions."
     },
     {
       "sentiment": "positive",
@@ -355,11 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-abhishek-sharma-fearless-hitting-yuvraj-singh-mentorship-2788402-2025-09-16",
       "headline": "Decoding Abhishek Sharma's fearlessness: Facing 150 kph, Yuvraj Singh's mentorshipAbhishek Sharma has quickly become a key batsman for India in T20Is through hard work and mentorship. His fearless style and family support have shaped his rise, with hopes high for Asia Cup success."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-set-to-rest-jasprit-bumrah-oman-asia-cup-arshdeep-singh-2788399-2025-09-16",
-      "headline": "Asia Cup: India likely to rest Jasprit Bumrah against OmanIndia are unlikely to make changes to their XI for Friday's final Asia Cup group game against Oman, apart from resting pace spearhead Jasprit Bumrah."
     }
   ],
   "education": [
@@ -422,21 +422,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/the-power-of-knowledge-educations-influence-on-real-estate-market-trends-2516316-2024-03-18",
       "headline": "The power of knowledge: Education's influence on real estate market trendsIn a dynamic sector like real estate, investing in continuing education is not simply an option; it is a requirement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jnu-students-body-election-on-march-22-after-4-years-2513140-2024-03-11",
-      "headline": "JNU students' body election on March 22 after 4 yearsThe Jawaharlal Nehru University Students' Union (JNUSU) polls will take place on March 22, more than four years after the last elections were held in September 2019."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/up-12th-board-exam-math-biology-question-papers-leaked-on-whatsapp-uttar-pradesh-2508890-2024-03-01",
-      "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
-      "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     }
   ]
 }
