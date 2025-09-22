@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/nvidia-invest-100-billion-dollars-openai-next-gen-ai-growth-glbs-2791630-2025-09-22",
+      "headline": "Nvidia to invest $100 billion in OpenAI for next-gen AI infrastructureThe companies unveiled a letter of intent for a landmark strategic partnership to deploy at least 10 gigawatts of Nvidia chips for OpenAI's AI infrastructure."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/why-noida-is-emerging-as-indias-next-hotspot-for-branded-residences-2791571-2025-09-22",
       "headline": "Why Noida is emerging as India's next hotspot for branded residencesNoida is shedding its image as just a satellite city of Delhi. With luxury developers entering the market, it's fast becoming India's go-to destination for branded residences that promise prestige, comfort, and modern living."
@@ -54,11 +59,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/video/stock-market-tip-still-bet-on-it-stocks-h-1b-visa-worries-information-technology-shares-2791227-2025-09-22",
       "headline": "Should you still bet on IT stocks as H-1B visa worries resurface?The US move on H-1B visa has stirred fears of rising costs and tighter restrictions on tech firms that rely on sending skilled workers to client locations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/video/gst-20-rate-cut-groceries-electronic-items-get-cheaper-this-festive-season-2791141-2025-09-22",
-      "headline": "GST 2.0 rate cut: Groceries, electronic items get cheaper this festive seasonThis report examines the impact of GST rate changes on household budgets, focusing on groceries and electronics. Items like chocolates and shampoos are now cheaper, with shampoos moving from an 18% to a 5% tax bracket. In contrast, aerated drinks are subject to a 'sin tax'. The report highlights significant savings, noting, \"an average saving of 10% will mean 5000 rupees per month saving\" for a consumer with a monthly income of one lakh rupees. The changes are presented as a \"festive gift from the Modi government,\" with major electronics also seeing price drops. Televisions over 32 inches, previously in a 28% slab, are now taxed at 18%, resulting in substantial savings for consumers looking to upgrade. Washing machines, refrigerators, and dishwashers also benefit from a 10% tax reduction."
     }
   ],
   "entertainment": [
@@ -195,9 +195,9 @@
       "headline": "HPV tests can be scary, but a positive result doesn't mean cervical\u00a0cancerWhile HPV is linked to cervical cancer, not every infection is dangerous, and with regular screening and vaccination, most cases of the disease can be prevented."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/30-killed-as-pakistan-air-force-drops-eight-bombs-during-airstrikes-on-village-in-khyber-pakhtunkhwa-2791285-2025-09-22",
-      "headline": "30 killed as Pakistan Air Force bombs village in Khyber PakhtunkhwaAround 2 am today, the Pakistan Air Force dropped eight LS-6 bombs from JF-17 fighter jets on the Matre Dara village in Khyber Pakhtunkhwa province."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india-today-insight/story/post-operation-sindoor-why-pakistans-air-defence-hype-stands-crushed-2791424-2025-09-22",
+      "headline": "Post-Operation Sindoor, why Pakistan's air defence hype stands crushedThe outcomes point to critical Pakistani operational lapses and limitations of its Chinese HQ-9 system against India's S-400 air defence and supersonic missiles like BrahMos"
     },
     {
       "sentiment": "positive",
@@ -216,8 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/russias-putin-offers-one-year-extension-of-nuclear-arms-treaty-with-us-if-trump-does-the-same-2791499-2025-09-22",
-      "headline": "Russia offers to abide by expiring nuclear treaty for 1 year if US does the samePutin said an extension would serve the interests of global non-proliferation and open the door for talks with Washington on a potential successor agreement."
+      "url": "https://www.indiatoday.in/india/story/afghan-boy-hides-in-landing-gear-kabul-delhi-flight-caught-at-igi-airport-2791628-2025-09-22",
+      "headline": "13-year-old Afghan boy hides in plane's landing gear for 2 hours, lands in DelhiThe boy was apprehended by the airline personnel and handed over to the Central Industrial Security Force personnel, who brought him to Terminal 3 of the airport for questioning."
     },
     {
       "sentiment": "negative",
@@ -226,8 +226,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/air-india-express-bengaluru-to-varanasi-flight-passenger-tries-to-enter-cockpit-while-looking-for-toilet-2791378-2025-09-22",
-      "headline": "Air India Express passenger tries to enter cockpit while looking for toiletWhile confirming the incident on board flight\u00a0IX1086, Air India Express said security protocols were not compromised and the matter has been reported to the concerned authorities."
+      "url": "https://www.indiatoday.in/world/story/russias-putin-offers-one-year-extension-of-nuclear-arms-treaty-with-us-if-trump-does-the-same-2791499-2025-09-22",
+      "headline": "Russia offers to abide by expiring nuclear treaty for 1 year if US does the samePutin said an extension would serve the interests of global non-proliferation and open the door for talks with Washington on a potential successor agreement."
     },
     {
       "sentiment": "positive",
@@ -235,9 +235,9 @@
       "headline": "What is 'I Love Muhammad' row and why did it spark protests across India?The 'I Love Muhammad' slogan, first contested during a Barawafat procession in Kanpur, has triggered protests and processions by Muslims across several states. Clashes with police, FIRs, and social media debates have intensified the controversy, drawing attention from political leaders and religious organisations."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/retired-delhi-banker-defrauded-23-crore-digital-arrest-scam-2791522-2025-09-22",
-      "headline": "Ex-banker duped of Rs 23 crore, held in digital arrest for 47 days in his Delhi homeCybercriminals posed as officials and kept the retired banker under 'digital arrest' for over a month, warning him not to speak to anyone and claiming he was under 24/7 surveillance."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/air-india-express-bengaluru-to-varanasi-flight-passenger-tries-to-enter-cockpit-while-looking-for-toilet-2791378-2025-09-22",
+      "headline": "Air India Express passenger tries to enter cockpit while looking for toiletWhile confirming the incident on board flight\u00a0IX1086, Air India Express said security protocols were not compromised and the matter has been reported to the concerned authorities."
     },
     {
       "sentiment": "positive",
@@ -245,9 +245,24 @@
       "headline": "Mahishasur, demon or hero? Navratra reminds us of India's contested pastStanding tall atop Chamundi Hill, the granite statue of Mahishasur embodies a paradox: vilified as a demon in Mysore's Dussehra, yet revered as a hero by India's indigenous communities. He embodies India's dynamic history and conflicting myths."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/retired-delhi-banker-defrauded-23-crore-digital-arrest-scam-2791522-2025-09-22",
+      "headline": "Ex-banker duped of Rs 23 crore, held in digital arrest for 47 days in his Delhi homeCybercriminals posed as officials and kept the retired banker under 'digital arrest' for over a month, warning him not to speak to anyone and claiming he was under 24/7 surveillance."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/30-killed-as-pakistan-air-force-drops-eight-bombs-during-airstrikes-on-village-in-khyber-pakhtunkhwa-2791285-2025-09-22",
+      "headline": "30 killed as Pakistan Air Force bombs village in Khyber PakhtunkhwaAround 2 am today, the Pakistan Air Force dropped eight LS-6 bombs from JF-17 fighter jets on the Matre Dara village in Khyber Pakhtunkhwa province."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/relationship/story/modern-couples-open-up-about-their-biggest-money-fights-2791437-2025-09-22",
       "headline": "Modern couples open up about their biggest money fightsIt's not unusual for couples to have big fights over money. We bring you stories from six couples who share what sparked their biggest money battles."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/zubeen-garg-funeral-song-mayabini-ratir-bukut-song-anthem-procession-guwahati-fans-grief-2791423-2025-09-22",
+      "headline": "A phenomenon called Zubeen Garg and how Mayabini became an anthemAssam has been plunged into an unprecedented mourning after Zubeen Garg's death, with lakhs singing and humming Zubeen's song 'Mayabini Ratir Bukut' into a collective anthem of grief. From Guwahati to cities across India, the outpouring has revealed the true scale of Zubeen Da's cultural and emotional enigma in his fans."
     },
     {
       "sentiment": "negative",
@@ -261,26 +276,16 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/zubeen-garg-funeral-song-mayabini-ratir-bukut-song-anthem-procession-guwahati-fans-grief-2791423-2025-09-22",
-      "headline": "A phenomenon called Zubeen Garg and how Mayabini became an anthemAssam has been plunged into an unprecedented mourning after Zubeen Garg's death, with lakhs singing and humming Zubeen's song 'Mayabini Ratir Bukut' into a collective anthem of grief. From Guwahati to cities across India, the outpouring has revealed the true scale of Zubeen Da's cultural and emotional enigma in his fans."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/shehbaz-sharif-warns-delays-cpec-2-projects-8-billion-chinese-investment-2791113-2025-09-22",
       "headline": "China our great friend, but CPEC is last opportunity, says cash-strapped Pak PMPrime Minister Shehbaz Sharif cautions against delays in executing CPEC 2 projects worth over $8 billion. He stresses this is Pakistan's last opportunity to benefit from Chinese expertise and investment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/terminated-tcs-employee-claims-hr-assaulted-him-when-he-asked-for-severance-pay-2791286-2025-09-22",
-      "headline": "Terminated TCS employee claims HR assaulted him when he asked for severance payA terminated Tata Consultancy Services (TCS) employee claimed that Human Resources (HR) personnel assaulted him when he asked for severance pay in a now-viral post on Reddit."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/help-isnt-around-shubhanshu-shukla-shares-what-happens-if-you-get-sick-in-space-2791526-2025-09-22",
-      "headline": "Help isn't around: Shux reveals how astronauts perform CPR in spaceMedical emergencies tops the list of scenarios astronauts prepare for extensively. Shukla explained that the crew spends countless hours practicing medical drills with mannequins simulating cardiac arrest."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/england-pacer-freya-davies-retires-cricket-becomes-trainee-solicitor-2791607-2025-09-22",
+      "headline": "England fast bowler announces retirement at 29 to become a solicitorEngland fast bowler Freya Davies has retired from professional cricket at 29. She will now pursue a career in law as a trainee solicitor, marking a new chapter after a notable cricket career."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/charith-asalanka-confident-sri-lanka-asia-cup-super-4-final-pakistan-2791579-2025-09-22",
@@ -333,8 +338,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ricky-ponting-suggests-travis-head-no3-ashes-series-australia-cricket-2791374-2025-09-22",
-      "headline": "Travis Head to play at No.3? Ricky Ponting backs promotion ahead of Ashes seriesRicky Ponting has suggested promoting Travis Head to No.3 in the batting order for the Ashes series. This move aims to challenge England's pace attack and strengthen Australia's middle order balance."
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-asia-cup-super-4-match-confidence-farhan-key-batting-focus-against-sri-lanka-2791502-2025-09-22",
+      "headline": "Pakistan confident of reaching final for 3rd possible clash vs India: FarhanPakistan opener Sahibzada Farhan said the team is confident ahead of their Super 4 clash against Sri Lanka, aiming for the Asia Cup final and a potential third meeting with India."
     },
     {
       "sentiment": "positive",
@@ -360,6 +365,121 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ricky-ponting-suggests-travis-head-no3-ashes-series-australia-cricket-2791374-2025-09-22",
       "headline": "Travis Head to play at No.3? Ricky Ponting backs promotion ahead of Ashes seriesRicky Ponting has suggested promoting Travis Head to No.3 in the batting order for the Ashes series. This move aims to challenge England's pace attack and strengthen Australia's middle order balance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/how-pakistan-brought-mujahid-mentality-to-cricket-pitch-sahibzada-farhan-haris-rauf-asia-cup-super-fours-match-india-2791303-2025-09-22",
+      "headline": "How Pakistan brought mujahid mentality to the cricket pitchPakistani cricketers' provocative gestures, like Sahibzada Farhan's AK-47 gunfire mimicry and Haris Rauf's plane-shooting taunt, have exposed their \"mujahid\" mentality. Their antics, seen as militant symbolism on the pitch, have exposed the jihad rot that has percolated every strata of Pakistani society. It has bolstered the case for a boycott of the Pakistani team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/quinton-de-kock-odi-return-south-africa-pakistan-tour-2025-2791358-2025-09-22",
+      "headline": "De Kock reverses ODI retirement, named in South Africa squad for PAK tourAccording to reports from South Africa, Quinton de Kock has reversed his ODI retirement and has been selected in the white-ball squads for the upcoming Pakistan tour. De Kock retired from ODIs after World Cup 2023. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/ballon-dor-livestreaming-where-to-watch-in-india-favourites-lamine-yamal-raphinha-dembele-2791343-2025-09-22",
+      "headline": "Yamal, Raphinha and Dembele race for Ballon d'Or: How to watch Paris ceremony liveThe 2025 Ballon d'Or showdown in Paris features Dembele, Yamal, and Raphinha as frontrunners, while Mohamed Salah remains a notable contender. PSG and Real Madrid players may miss the ceremony, adding intrigue to the awards night."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-abhishek-sharma-praise-misbah-ul-haq-nets-practice-2791316-2025-09-22",
+      "headline": "Abhishek Sharma's batting hailed by Misbah-ul-Haq, says it looked like nets practiceAbhishek Sharma's blistering 74 runs guided India to a six-wicket victory over Pakistan in the Asia Cup 2025. His composed innings earned praise from former Pakistan captain Misbah-ul-Haq, highlighting a shift in the high-pressure rivalry."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/psg-ballon-dor-miss-ceremony-ousmane-dembele-marseille-match-real-madrid-2791311-2025-09-22",
+      "headline": "PSG set to miss Ballon d'Or ceremony in Paris, but it's not a boycottParis Saint-Germain stars will miss Monday's 2025 Ballon d'Or ceremony due to their rescheduled Ligue 1 clash against Marseille. Dembele remains favourite for the award, while Luis Enrique, Desire Doue, and other PSG nominees may also be absent."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shoaib-akhtar-slams-salman-ali-agha-captaincy-asia-cup-2025-2791304-2025-09-22",
+      "headline": "Salman Agha is Pakistan's weakest link: Akhtar slams captain after India lossShoaib Akhtar slammed Salman Ali Agha's captaincy and questioned his spot in the team by calling him the weak link of the side after their humbling defeat to India. Agha failed to inspire his side as India ran away with the game in the end. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-pressure-win-in-style-sunil-gavaskar-exclusive-2791250-2025-09-22",
+      "headline": "India had to win in style: Sunil Gavaskar on dominant Asia Cup win vs PakistanSunil Gavaskar believes India's dominant win over Pakistan in the Asia Cup Super 4 was fueled by pressure to make a statement after the previous match drama, with Abhishek Sharma and Shubman Gill leading the charge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-abhishek-sharma-praise-misbah-ul-haq-nets-practice-2791316-2025-09-22",
+      "headline": "Abhishek Sharma's batting hailed by Misbah-ul-Haq, says it looked like nets practiceAbhishek Sharma's blistering 74 runs guided India to a six-wicket victory over Pakistan in the Asia Cup 2025. His composed innings earned praise from former Pakistan captain Misbah-ul-Haq, highlighting a shift in the high-pressure rivalry."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/psg-ballon-dor-miss-ceremony-ousmane-dembele-marseille-match-real-madrid-2791311-2025-09-22",
+      "headline": "PSG set to miss Ballon d'Or ceremony in Paris, but it's not a boycottParis Saint-Germain stars will miss Monday's 2025 Ballon d'Or ceremony due to their rescheduled Ligue 1 clash against Marseille. Dembele remains favourite for the award, while Luis Enrique, Desire Doue, and other PSG nominees may also be absent."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shoaib-akhtar-slams-salman-ali-agha-captaincy-asia-cup-2025-2791304-2025-09-22",
+      "headline": "Salman Agha is Pakistan's weakest link: Akhtar slams captain after India lossShoaib Akhtar slammed Salman Ali Agha's captaincy and questioned his spot in the team by calling him the weak link of the side after their humbling defeat to India. Agha failed to inspire his side as India ran away with the game in the end. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-pressure-win-in-style-sunil-gavaskar-exclusive-2791250-2025-09-22",
+      "headline": "India had to win in style: Sunil Gavaskar on dominant Asia Cup win vs PakistanSunil Gavaskar believes India's dominant win over Pakistan in the Asia Cup Super 4 was fueled by pressure to make a statement after the previous match drama, with Abhishek Sharma and Shubman Gill leading the charge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-legends-slammed-new-cricketing-talents-yuvraj-singh-abhishek-sharma-2791235-2025-09-22",
+      "headline": "Pakistan legends slammed for not building new names after Yuvraj-Abhishek successFormer pacer Tanveer Ahmed criticised Pakistan cricket legends for failing to groom future stars. His remarks came after Abhishek Sharma's outstanding performance against Pakistan in the Asia Cup 2025."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/asia-cup-2025-india-vs-pakistan-salman-ali-agha-press-conference-dubai-2791238-2025-09-22",
+      "headline": "Give us good pitches: Salman Agha slams Pakistan's flat tracks after India lossPakistan captain Salman Ali Agha has asked for better tracks in the country after their humbling loss to India in Dubai on Sunday, September 21. Despite a brilliant start to their innings, Pakistan lost control of the game and allowed India to win the game. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-cricket-crisis-asia-cup-2025-loss-to-india-pcb-issues-2791221-2025-09-22",
+      "headline": "The botched surgery: Pakistan keep faltering after yet another India defeatAsia Cup: Pakistan slumped to a six-wicket defeat to India on Sunday following their group stage loss to Suryakumar Yadav's men. The loss has put them in a tricky position ahead of their clash against Sri Lanka and Bangladesh."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-gautam-gambhir-message-india-players-handshake-umpires-2791208-2025-09-22",
+      "headline": "Gambhir's message to players after crushing win vs Pakistan: Meet the umpires at leastAfter India's Super 4 win over Pakistan, coach Gautam Gambhir asked players to shake hands with the umpires. Abhishek Sharma starred with 74 off 39 balls, while India's openers dominated the chase to secure a six-wicket victory in Dubai."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-virender-sehwag-advice-abhishek-sharma-convert-70s-into-hundreds-asia-cup-2025-2791191-2025-09-22",
+      "headline": "Abhishek Sharma gets priceless advice from Virender Sehwag after Pakistan demolitionVirender Sehwag provided some priceless advice to Abhishek Sharma after his blitz against Pakistan in the Super 4s fixture during the Asia Cup 2025. Abhishek continued his rich run of form in the tournament with 74. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-rashid-latiff-slams-middle-order-mohammed-nawaz-2791151-2025-09-22",
+      "headline": "Pakistan middle-order gave up vs India: Former skipper slams batting display in DubaiFormer Pakistan skipper Rashid Latiff slammed his team's middle-order collapse as India cruised to victory in Dubai. Abhishek Sharma and Shubman Gill's 105-run opening stand left Pakistan's bowlers chasing shadows."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-shaheen-afridi-bowling-disaster-india-priyank-panchal-2791125-2025-09-22",
+      "headline": "India's first-class bowlers do better: Shaheen Afridi slammed for bowling horror showShaheen Afridi came under heavy criticism after his expensive spell against India in the Asia Cup Super 4 clash. Former Gujarat captain Priyank Panchal slammed the pacer, saying India's first-class bowlers could deliver better, as Abhishek Sharma starred in a 74-run knock."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-abhishek-sharma-shubman-gill-decimate-ice-in-bat-fire-in-voice-2791122-2025-09-22",
+      "headline": "Ice in the bat, fire in the voice: How Abhishek Sharma, Shubman Gill decimated PakistanAsia Cup, Super 4, India vs Pakistan:\u00a0Abhishek Sharma (74) and Shubman Gill (47) blunted Pakistan's bowling plans and brushed aside verbal exchanges with an exquisite display of batting on a humid Dubai night. Abhishek-Gill's record 105-run opening stand helped India extend their imposing record against Pakistan in T20Is."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-pak-asia-cup-2025-shubman-gill-instagram-post-game-speaks-not-words-2791114-2025-09-22",
+      "headline": "Shubman Gill's Insta post goes viral after IND vs PAK: Game speaks, not wordsShubman Gill's Instagram post after India's Super 4 win over Pakistan has gone viral. His 47-run knock and the caption \"Game speaks, not words\" reflected his form and the heated moments that defined the intense Asia Cup clash in Dubai."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-salman-ali-agha-fakhar-zaman-dismissal-umpires-mistake-2791112-2025-09-22",
+      "headline": "Salman Agha's subtly protests Fakhar Zaman's India dismissal: Umpires can make mistakesPakistan skipper Salman Agha questioned Fakhar Zaman's early dismissal against India in the Asia Cup Super 4. While acknowledging umpiring mistakes happen, he stressed the wicket could have shifted momentum in Pakistan's favor."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-abhishek-sharma-man-of-the-match-mom-sister-reaction-2791086-2025-09-22",
+      "headline": "Abhishek Sharma's mom and sister elated after Pakistan demolition: Waiting for his 100Abhishek Sharma lit up Dubai with a blistering 74 as India humbled Pakistan once again in the Asia Cup. While his batting thrilled fans, his mother and sister stole hearts with their emotional, pride-filled reactions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-pak-asia-cup-you-talk-we-win-super-4-volatile-analysis-2791084-2025-09-22",
+      "headline": "You talk, we win: India deliver, Pakistan flop in volatile Super 4 clashAsia Cup, IND vs PAK: The Super 4 clash was loaded with drama and theatrics, but India let their cricket do the talking. Pakistan's posturing fizzled against Abhishek Sharma and Shubman Gill, who led a ruthless chase, before captain Suryakumar added insult to injury."
     }
   ],
   "education": [
