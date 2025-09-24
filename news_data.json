@@ -2,6 +2,21 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sbi-shares-state-bank-of-india-stock-price-rise-hit-record-52-week-high-should-you-buy-2792379-2025-09-24",
+      "headline": "SBI shares gain 1% to hit 52-week high. Should you buy?SBI shares have seen an uptick in the past few days. This has been a reaction to the country's largest lender completing the sale of a part of its stake in YES Bank."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-falls-over-200-points-nifty-below-25100-sbi-gains-1-2792371-2025-09-24",
+      "headline": "Sensex falls 300 points, Nifty below 25,100 as profit booking continuesAt 9:22 am, the S&P BSE Sensex declined 309 points to 81,792.86, and the NSE Nifty50 slipped 100 points to 25,069.45. Broader market indices also witnessed early losses, led by persistent selling pressure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/ipo/story/epack-prefab-bmw-ventures-jain-resource-recycling-ipo-highest-returns-gmp-listing-gains-2792361-2025-09-24",
+      "headline": "Epack Prefab, BMW Ventures, Jain Resource IPOs open today: Where should you bet?Three IPOs will open for bidding today. Epack Prefab Technologies, BMW Ventures, and Jain Resource Recycling begin their public subscriptions today."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/gold-or-silver-better-investment-sips-etf-festive-season-buying-stock-market-yellow-metal-price-2792347-2025-09-24",
       "headline": "What is silver SIP and is it better than gold this festive season?With gold already at peak levels, many investors are asking whether silver, especially through systematic investment plans (SIPs) in exchange traded funds (ETFs), could be a smarter choice this festive season."
     },
@@ -44,24 +59,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/sip-vs-swp-how-to-turn-your-retirement-corpus-into-reliable-income-2791903-2025-09-23",
       "headline": "SIP vs SWP: How to turn your retirement corpus into reliable incomeAccumulating wealth through SIPs is just the beginning of retirement planning. The real challenge is turning that corpus into a steady income. Here's how you can do it."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-withdrawal-rule-change-relaxation-government-housing-marriage-education-report-2791915-2025-09-23",
-      "headline": "PF pre-retirement withdrawal rules likely to be relaxed: ReportAt present, EPFO members can withdraw their entire corpus only after reaching the retirement age of 58, or if they remain unemployed for more than two months."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/launching-a-startup-this-government-scheme-simplifies-early-funding-2791851-2025-09-23",
-      "headline": "Launching a startup? This government scheme simplifies early fundingStarting a startup is exciting but securing funds at the initial stage is often a hurdle. This government scheme provides seed funding through incubators, giving you the financial boost to test, prototype, and launch your product."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/itr-5-and-itr-7-filing-opens-online-who-can-file-and-by-when-2791813-2025-09-23",
-      "headline": "ITR-5 and ITR-7 filing opens online. Who can file and by when?The Income Tax Department has opened online filing for ITR-5 and ITR-7 forms for AY 2025\u201326. These forms are not meant for individuals but for specific entities. Here's a quick look at who needs to file and the deadlines."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-fixes-rani-mukerji-hair-saree-at-national-awards-fans-call-it-rahul-tina-moment-2792362-2025-09-24",
+      "headline": "SRK fixes Rani's hair, saree at National Awards, fans call it Rahul-Tina momentShah Rukh Khan and Rani Mukerji received National Awards in New Delhi for their films 'Jawan' and 'Mrs Chatterjee vs Norway'. Amid all the viral videos from the ceremony, a clip of SRK helping Rani with her hair and saree has caught the attention of all. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-alpha-film-release-milan-fashion-week-female-led-yrf-spy-thriller-2792336-2025-09-24",
@@ -151,11 +156,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/nana-patekar-extend-support-to-pakistan-shelling-victims-in-jammu-and-kashmir-2791844-2025-09-23",
       "headline": "Nana Patekar offers support to Pak shelling victims, provides Rs 42 lakh aidActor Nana Patekar's Nirmala Gajanan Foundation, in collaboration with the Indian Army, distributed Rs 42 lakh rehabilitation aid to 117 families affected by cross-border shelling in Rajouri and Poonch in the aftermath of Operation Sindoor. Patekar called it a collective responsibility of citizens."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kumar-sanu-ex-wife-rita-bhattacharya-alleges-abuse-during-pregnancy-2791932-2025-09-23",
-      "headline": "Kumar Sanu's ex-wife Rita alleges abuse during pregnancy: They locked kitchenKumar Sanu's ex-wife, Rita Bhattacharya, alleged that she faced abuse from the singer and his family while pregnant with their son, Jaan Kumar Sanu. She also claimed his behaviour changed after he gained fame with 'Aashiqui', and highlighted instances of mistreatment and neglect during their marriage."
     }
   ],
   "general news": [
@@ -167,7 +167,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/us-news/story/indian-diplomat-kshitij-tyagi-blasts-pakistan-at-un-accuses-it-of-exporting-terror-glbs-2792307-2025-09-24",
-      "headline": "Bombing own people: India mocks Pak at UN over Khyber Pakhtunkhwa strikesIndian diplomat Kshitij Tyagi slammed Pakistan at UNHRC, accusing it of exporting terror, illegally occupying J&K, and \"bombing their own people,\" after deadly airstrikes killed civilians in Khyber Pakhtunkhwa."
+      "headline": "Bombing own people: India mocks Pak at UN over Khyber Pakhtunkhwa strikesIndian diplomat Kshitij Tyagi slammed Pakistan at UNHRC, accusing it of exporting terror, illegally occupying J&K, and \"bombing their own people\", after deadly airstrikes killed civilians in Khyber Pakhtunkhwa."
     },
     {
       "sentiment": "negative",
@@ -177,7 +177,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/white-house-demands-probe-after-trump-melania-stuck-on-un-escalator-ride-glbs-2792309-2025-09-24",
-      "headline": "White House demands probe after Trump, Melania stuck on UN escalator rideA stalled UN escalator carrying President Trump and First Lady Melania sparked White House outrage, with Press Secretary Karoline Leavitt demanding an investigation amid suspicions staff intentionally triggered the mishap."
+      "headline": "Melania, Trump step on escalator, it stops. Fuming White House demands probeA stalled UN escalator carrying President Trump and First Lady Melania sparked White House outrage, with Press Secretary Karoline Leavitt demanding an investigation amid suspicions staff intentionally triggered the mishap."
     },
     {
       "sentiment": "positive",
@@ -196,13 +196,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-donald-trump-plans-h1b-visa-overhaul-prioritise-higher-salaries-advanced-skills-workers-india-economy-techies-maga-2792157-2025-09-23",
-      "headline": "US govt proposes new H-1B visa system, favours high-skilled, high-waged workersThe Trump administration's H-1B visa overhaul, prioritising high-skilled, well-paid workers, follows a hefty $100,000 fee hike. Aimed at curbing the visa programme's alleged misuse, the move has sparked a debate about whether it would really protect American jobs or drive talent abroad."
+      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-reels-from-record-rain-in-40-years-more-in-store-as-durga-puja-nears-2792335-2025-09-24",
+      "headline": "Kolkata reels from record rain in 40 years, more in store as Durga Puja nearsThe wet spell that submerged Kolkata on Monday and Tuesday is expected to persist till September 25, clouding the run-up to Durga Puja."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-predicted-playing-xi-asia-cup-super-4-clash-vs-bangladesh-2792229-2025-09-24",
-      "headline": "India predicted XI for Super 4 clash vs Bangladesh: Will Jasprit Bumrah be rested?Asia Cup, India vs Bangladesh Super 4 predicted XI: During the opening round, India experimented with their line-up only once their place in the Super Four had been secured. Now, with the business end of the tournament approaching, the management are expected to retain the same combination for the clash against Bangladesh."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-viral-struggle-wear-national-award-medal-71st-national-film-awards-2792316-2025-09-24",
+      "headline": "SRK's struggle to wear National Award medal goes viral. Rani-Vikrant come to rescueShah Rukh Khan struggled to wear his medal at the 71st National Film Awards 2025. The cute moment was captured on video and quickly went viral among fans online."
     },
     {
       "sentiment": "positive",
@@ -216,18 +216,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-jeffrey-epstein-statue-national-mall-friendship-month-glbs-2792297-2025-09-24",
-      "headline": "Trump and Epstein statue appears on National Mall sparking controversyA 12-foot statue of Donald Trump and Jeffrey Epstein holding hands has been installed on the National Mall. The display has drawn responses from officials and continues to fuel discussion on their past association."
+      "url": "https://www.indiatoday.in/world/story/indonesia-president-prabowo-subianto-signs-off-un-general-assembly-speech-om-shanti-shalom-2792367-2025-09-24",
+      "headline": "Watch: Indonesia President signs off UN General Assembly speech with Om ShantiThe Indonesian President concluded his 19-minute speech at the 80th UN General Assembly with the Sanskrit mantra \"Om Shanti, Shanti Om\", invoking a message of harmony amid global uncertainties."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-viral-struggle-wear-national-award-medal-71st-national-film-awards-2792316-2025-09-24",
-      "headline": "SRK's struggle to wear National Award medal goes viral. Rani-Vikrant come to rescueShah Rukh Khan struggled to wear his medal at the 71st National Film Awards 2025. The cute moment was captured on video and quickly went viral among fans online."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-predicted-playing-xi-asia-cup-super-4-clash-vs-bangladesh-2792229-2025-09-24",
+      "headline": "India predicted XI for Super 4 clash vs Bangladesh: Will Jasprit Bumrah be rested?Asia Cup, India vs Bangladesh Super 4 predicted XI: During the opening round, India experimented with their line-up only once their place in the Super Four had been secured. Now, with the business end of the tournament approaching, the management are expected to retain the same combination for the clash against Bangladesh."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/allow-limited-vehicle-movement-through-bengaluru-wipro-campus-to-ease-congestion-siddaramaiah-to-azim-premji-2791925-2025-09-23",
-      "headline": "Karnataka CM to Azim Premji: Lend me a road, I've a traffic problem to solveKarnataka Chief Minister Siddaramaiah wrote to Wipro founder Azim Premji to allow limited vehicular movement through the campus, aiming to ease traffic on Bengaluru's Outer Ring Road. "
+      "url": "https://www.indiatoday.in/world/us-news/story/us-donald-trump-plans-h1b-visa-overhaul-prioritise-higher-salaries-advanced-skills-workers-india-economy-techies-maga-2792157-2025-09-23",
+      "headline": "US govt proposes new H-1B visa system, favours high-skilled, high-waged workersThe Trump administration's H-1B visa overhaul, prioritising high-skilled, well-paid workers, follows a hefty $100,000 fee hike. Aimed at curbing the visa programme's alleged misuse, the move has sparked a debate about whether it would really protect American jobs or drive talent abroad."
     },
     {
       "sentiment": "positive",
@@ -236,8 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-can-win-nobel-only-if-macron-on-us-presidents-ambitions-after-un-address-glbs-2792298-2025-09-24",
-      "headline": "Trump can win Nobel only if...: Macron on US President's ambitions after UN addressEmmanuel Macron said that Donald Trump could only win the Nobel Peace Prize if he ends the Gaza conflict, stressing that only Washington has the leverage to pressure Israel. Macron also warned France is prepared for possible Israeli retaliation over its recognition of a Palestinian state.\r\n"
+      "url": "https://www.indiatoday.in/india/story/allow-limited-vehicle-movement-through-bengaluru-wipro-campus-to-ease-congestion-siddaramaiah-to-azim-premji-2791925-2025-09-23",
+      "headline": "Karnataka CM to Azim Premji: Lend me a road, I've a traffic problem to solveKarnataka Chief Minister Siddaramaiah wrote to Wipro founder Azim Premji to allow limited vehicular movement through the campus, aiming to ease traffic on Bengaluru's Outer Ring Road. "
     },
     {
       "sentiment": "positive",
@@ -246,13 +246,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/gold-or-silver-better-investment-sips-etf-festive-season-buying-stock-market-yellow-metal-price-2792347-2025-09-24",
-      "headline": "What is silver SIP and is it better than gold this festive season?With gold already at peak levels, many investors are asking whether silver, especially through systematic investment plans (SIPs) in exchange traded funds (ETFs), could be a smarter choice this festive season."
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-jeffrey-epstein-statue-national-mall-friendship-month-glbs-2792297-2025-09-24",
+      "headline": "Trump and Epstein statue appears on National Mall sparking controversyThe 12-foot artwork depicts Trump and Epstein smiling at each other while standing on one leg, holding hands, and seemingly walking toward the Washington Monument."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/kolkata/story/kolkata-reels-from-record-rain-in-40-years-more-in-store-as-durga-puja-nears-2792335-2025-09-24",
-      "headline": "Kolkata reels from record rain in 40 years, more in store as Durga Puja nearsThe wet spell that submerged Kolkata on Monday and Tuesday is expected to persist till September 25, clouding the run-up to Durga Puja."
+      "url": "https://www.indiatoday.in/world/story/trump-can-win-nobel-only-if-macron-on-us-presidents-ambitions-after-un-address-glbs-2792298-2025-09-24",
+      "headline": "Trump can win Nobel only if...: Macron on US President's ambitions after UN addressEmmanuel Macron said that Donald Trump could only win the Nobel Peace Prize if he ends the Gaza conflict, stressing that only Washington has the leverage to pressure Israel. Macron also warned France is prepared for possible Israeli retaliation over its recognition of a Palestinian state.\r\n"
     },
     {
       "sentiment": "positive",
@@ -266,6 +266,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/gold-or-silver-better-investment-sips-etf-festive-season-buying-stock-market-yellow-metal-price-2792347-2025-09-24",
+      "headline": "What is silver SIP and is it better than gold this festive season?With gold already at peak levels, many investors are asking whether silver, especially through systematic investment plans (SIPs) in exchange traded funds (ETFs), could be a smarter choice this festive season."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/zelenskyy-putting-one-hell-of-a-fight-trump-praises-ukraines-president-during-meet-in-new-york-2792261-2025-09-23",
       "headline": "He is putting one hell of a fight: Trump praises Zelenskyy during New York meetThis marked the fourth meeting between the two leaders since Trump returned to office in January. Their discussions come as tensions rise between Nato and Moscow following a string of Russian aerial incursions into allied airspace."
     },
@@ -273,14 +278,19 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/law-news/story/chief-justice-br-gavai-bulldozer-verdict-gave-immense-satisfaction-2792247-2025-09-23",
       "headline": "Bulldozer verdict gave immense satisfaction: Chief Justice BR GavaiThe ruling, delivered last year by a bench of Justices BR Gavai and KV Viswanathan, condemned the practice of arbitrary demolitions as it delivered a verdict on petitions challenging bulldozer action."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-man-files-assault-complaint-wife-demands-rs-crore-compensation-unconsummated-marriage-no-sexual-relations-2792136-2025-09-23",
-      "headline": "Husband fails to consummate marriage, wife seeks Rs 2 crore compensationA marital dispute escalated in Bengaluru after a wife allegedly demanded Rs 2 crore over unconsummated relations, with the husband claiming assault by her family and filing a police complaint."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-bangladesh-should-perform-well-super-4-aakash-chopra-2792374-2025-09-24",
+      "headline": "Bangladesh should perform well vs India, they deserve better: Chopra on Super 4 clashBangladesh's resurgence in the Asia Cup 2025 sets up a fascinating Super 4 showdown against unbeaten India. With Aakash Chopra and coach Phil Simmons backing them, Litton Das's men enter the clash with renewed confidence and passionate support."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/nashra-sandhu-6-gesture-haris-rauf-controversy-explained-2792370-2025-09-24",
+      "headline": "Did another Pakistan bowler, Nashra Sandhu copy Haris Rauf's 6-0 gesture: ExplainedPakistan spinner Nashra Sandhu celebrated her six-wicket haul and 100th ODI wicket with a six-finger gesture. The pose has sparked debate about whether it was a celebratory act or a political statement amid India-Pakistan tensions."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/aisa-cup-india-vs-bangladesh-super-4-preview-qualification-2792346-2025-09-24",
@@ -328,13 +338,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-request-break-test-cricket-fitness-concerns-west-indies-report-2792243-2025-09-23",
-      "headline": "Shreyas Iyer requests break from red-ball cricket ahead of West Indies Tests: ReportShreyas Iyer has reportedly requested a break from red-ball cricket, writing to the Board of Control for Cricket in India (BCCI) to ask that he not be considered for Test matches for the time being, according to news agency PTI."
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-hussain-talat-asia-cup-win-sri-lanka-key-performance-press-conference-2792300-2025-09-24",
+      "headline": "Hussain Talat eyes title after PAK beat SL: Two matches, trophy is oursPakistan all-rounder Hussain Talat hailed his team's five-wicket win over Sri Lanka in the Asia Cup Super Four, emphasising that players are regaining form and aiming for the title. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abrar-ahmed-wanindu-hasaranga-bowling-restricts-sri-lanka-asia-cup-2025-2792228-2025-09-23",
-      "headline": "Watch: Pakistan's Abrar Ahmed gives Wanindu Hasaranga a dose of own medicineAsia Cup 2025, PAK vs SL: Pakistan spinner Abrar Ahmed added a fun twist to the Super 4 clash against Sri Lanka by imitating Wanindu Hasaranga's signature celebration after dismissing him."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pakistan-alive-final-race-sri-lanka-knocked-out-2792296-2025-09-24",
+      "headline": "Pakistan bounce back to hammer Sri Lanka, stay alive in final raceAsia Cup 2025: Pakistan overcame Sri Lanka in a tense and nervy chase to secure valuable points in the Super Four stage of the Asia Cup. After a disciplined bowling show, Pakistan chased down a 133-run target in just 18 overs in Dubai on Tuesday, September 23. "
     },
     {
       "sentiment": "negative",
@@ -350,16 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jasprit-bumrah-india-vs-west-indies-test-squad-asia-cup-rest-2792260-2025-09-23",
       "headline": "No rest in Asia Cup, Jasprit Bumrah likely to be picked for West Indies TestsAsia Cup 2025: On the eve of India's Super Four match against Bangladesh in Dubai, assistant coach Ryan ten Doeschate hinted that Jasprit Bumrah will be included in the Test squad for the upcoming two-match series against the West Indies, starting on 2 October in Ahmedabad."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-request-break-test-cricket-fitness-concerns-west-indies-report-2792243-2025-09-23",
-      "headline": "Shreyas Iyer requests break from red-ball cricket ahead of West Indies Tests: ReportShreyas Iyer has reportedly requested a break from red-ball cricket, writing to the Board of Control for Cricket in India (BCCI) to ask that he not be considered for Test matches for the time being, according to news agency PTI."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abrar-ahmed-wanindu-hasaranga-bowling-restricts-sri-lanka-asia-cup-2025-2792228-2025-09-23",
-      "headline": "Watch: Pakistan's Abrar Ahmed gives Wanindu Hasaranga a dose of own medicineAsia Cup 2025, PAK vs SL: Pakistan spinner Abrar Ahmed added a fun twist to the Super 4 clash against Sri Lanka by imitating Wanindu Hasaranga's signature celebration after dismissing him."
     }
   ],
   "education": [
