@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/world-second-richest-man-pledges-to-give-away-95-percent-of-his-373-billion-fortune-2793200-2025-09-25",
+      "headline": "World's second-richest man pledges to give away 95% of his $373 billion fortuneMuch of his philanthropy is channelled through the Ellison Institute of Technology (EIT), a for-profit organisation based at the University of Oxford. EIT works on global challenges such as healthcare, climate change, food insecurity, and AI research."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/where-are-indians-heading-this-festive-season-top-destinations-revealed-2793133-2025-09-25",
       "headline": "Where are Indians heading this festive season? Top destinations revealedCurious where Indians are planning to travel this festive season? From bustling international cities to iconic domestic spots, these are the destinations topping the list."
     },
@@ -54,18 +59,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/video/investors-cautious-of-it-stocks-h-1b-visa-changes-psu-consumption-banking-gold-vs-equities-2792662-2025-09-24",
       "headline": "Should investors be cautious of IT stocks amid H-1B visa changes?With ongoing changes in visa fees and policies, analysts say the outlook for the sector has turned uncertain in the short run."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/npci-rs-500-crore-profit-half-of-world-digital-payment-upi-transactions-2792595-2025-09-24",
-      "headline": "How NPCI powers half the world's digital payments on just Rs 500 croreNational Payments Corporation of India handles 46% of the world's digital transactions. UPI alone processes 3,729 transactions per second. "
     }
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/they-call-him-og-x-reviews-pawan-kalyan-shines-film-struggles-in-second-half-2793124-2025-09-25",
+      "headline": "They Call Him OG X reviews: Pawan Kalyan shines, but film struggles in second half Actor Pawan Kalyan's action-drama 'They Call Him OG' opened to mixed reviews on September 25, 2025. While fans praised the action, many found the story predictable and the second half disappointing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dostana-2-vikrant-massey-dharma-productions-teases-stylish-avatar-2793125-2025-09-25",
+      "headline": "Dostana 2 brings Vikrant Massey to Dharma, actor teases his most stylish avatar yet Actor Vikrant Massey is set to break away from his common man image with 'Dostana 2'. The actor confirmed that he is doing his first film with Dharma Productions. 'Dostana 2' would also star 'The Ba***ds of Bollywood' actor Lakshya. "
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-takes-a-dig-at-india-pak-matches-after-sardaarji-3-controversy-2793160-2025-09-25",
-      "headline": "Diljit Dosanjh takes a dig at India-Pak matches after Sardaarji 3 controversy Diljit Dosanjh took a dig at the India vs Pakistan matches after his 'Sardaarji 3' controversy, where he was criticised for being paired alongside Pakistani actor Hania Aamir. "
+      "headline": "Diljit Dosanjh takes a dig at India-Pak matches after Sardaarji 3 controversy Diljit Dosanjh addressed the controversy surrounding his film 'Sardaarji 3' and the India-Pakistan cricket matches amid national tensions following the Pahalgam terror attack."
     },
     {
       "sentiment": "positive",
@@ -146,48 +156,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/zubeen-garg-last-film-roi-roi-binale-musical-love-story-fans-will-love-it-says-wife-garima-saikia-garg-2792759-2025-09-24",
       "headline": "Zubeen Garg's last film is a musical love story and fans will love it, says wife Late singer Zubeen Garg's wife, Garima, shared her resolve to complete his last film 'Roi Roi Binale'. Despite the sadness of his death, she is dedicated to honouring his legacy and fulfilling his unfinished work for his fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/standpoint/story/shah-rukh-khans-national-award-for-jawan-three-decades-too-late-2792721-2025-09-24",
-      "headline": "Shah Rukh Khan's National Award for Jawan: Three decades too late? Shah Rukh Khan wins his first National Award in 2025 for 'Jawan'. More than a single performance, the honour marks a long-overdue recognition of SRK's three-decade legacy, iconic films, and unmatched cultural impact."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/sunny-leone-reacts-to-anurag-kashyap-vikramaditya-motwanes-ai-criticism-2792722-2025-09-24",
-      "headline": "Sunny Leone reacts to Anurag Kashyap, Vikramaditya Motwane's AI criticism Actor Sunny Leone recently addressed the concerns around the use of artificial intelligence (AI) in cinema. She also highlighted the relevance of AI-driven cinema in the entertainment industry. "
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/cannot-let-out-timing-of-vote-chori-surgical-strike-aaditya-thackeray-promises-rahul-gandhi-like-expose-mumbai-conclave-2025-2793057-2025-09-25",
-      "headline": "Aaditya Thackeray teases 'vote chori' surgical strike after Rahul\u00a0Gandhi's\u00a0expose\"We have already written to the EC before the elections last year over the sudden spike in voters, about missing voters and why the booths have been mismanaged,\" Aaditya Thackeray said while promising a Rahul Gandhi-like expose on the poll body soon."
+      "headline": "Rahul Gandhi promised vote chori H-bomb, Aaditya Thackeray teases surgical strike\"We have already written to the EC before the elections last year over the sudden spike in voters, about missing voters and why the booths have been mismanaged,\" Aaditya Thackeray said while promising a Rahul Gandhi-like expose on the poll body soon."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/got-couch-what-cm-devendra-fadnavis-says-maharashtra-coalition-scope-of-adding-allies-shiv-sena-ncp-eknath-shinde-ajit-pawar-2793045-2025-09-25",
-      "headline": "Got a couch: What Fadnavis says on Maharashtra partners, scope of adding alliesMaharashtra CM Devendra Fadnavis has projected confidence over his current coalition government with the Shiv Sena and the NCP even as he acknowledged the personal ambitions of respective political leaders. He emphasised that the BJP remains the central pole in the government in the state, and they don't have a \"kursi\" but a couch."
+      "headline": "Got a couch, not chairs: Fadnavis on Eknath Shinde, Ajit Pawar ambitionsMaharashtra CM Devendra Fadnavis has projected confidence over his current coalition government with the Shiv Sena and the NCP even as he acknowledged the personal ambitions of respective political leaders. He emphasised that the BJP remains the central pole in the government in the state, and they don't have a \"kursi\" but a couch."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/deal-worth-rs-66500-crore-for-97-tejas-mark-1a-jets-with-state-owned-hal-likely-to-be-signed-today-sources-2793135-2025-09-25",
-      "headline": "Deal for 97 Tejas Mark-1A jets worth Rs 66,500 crore likely to\u00a0be\u00a0signed\u00a0todayThe mega deal worth Rs 66,500 crore is expected to be officially announced on today, notably just one day before the retirement of the Indian Air Force's last two squadrons of MiG-21 fighter jets."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-test-series-ravindra-jadeja-vice-captain-squad-2793141-2025-09-25",
-      "headline": "After stellar England Tests, Ravindra Jadeja made vice-captain for West Indies seriesIND vs WI: After a stupendous Test series against England where he scored over 500 runs, Ravindra Jadeja has been made the vice-captain for the Test series against the West Indies in the absence of Rishabh Pant. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-breaks-silence-on-sardaarji-3-row-hania-aamir-pahalgham-attack-india-pak-match-2792968-2025-09-25",
-      "headline": "A Punjabi and Sardar can never go against country: Diljit Dosanjh breaks silenceDiljit Dosanjh recently broke the silence on the 'Sardaarji 3' controversy. He stated that Sikhs can never go against the nation and explained the reason behind his silence over the past few months.\r\n"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-ashram-swami-chaitanyananda-saraswati-molesation-scandal-indian-air-force-letter-students-abuse-2793130-2025-09-25",
-      "headline": "Delhi ashram molestation scandal: Air Force letter alleging abuse adds new twistThe Delhi Police have intensified efforts to arrest Swami Chaitanyananda Saraswati, the former head of a management institute who is currently on the run after he was accused by more than 15 women of molestation, blackmail and intimidation."
+      "headline": "Government signs deal for 97 Tejas Mark-1A jets worth Rs\u00a062,370\u00a0croreThe mega deal worth Rs 62,370 crore has been officially signed today, notably just one day before the retirement of the Indian Air Force's last two squadrons of MiG-21 fighter jets."
     },
     {
       "sentiment": "positive",
@@ -196,8 +181,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/reviews/story/iphone-17-pro-max-review-phenomenally-good-2793127-2025-09-25",
-      "headline": "iPhone 17 Pro Max review: Phenomenally goodApple launched the iPhone 17 Pro Max, along with other new iPhones, a couple of weeks ago. This is an expensive phone, but also the one that is arguably the best you can get. Or so we find in this iPhone 17 Pro Max review.\u00a0"
+      "url": "https://www.indiatoday.in/science/story/drdo-agni-prime-test-launch-train-rail-based-launcher-defence-army-2793162-2025-09-25",
+      "headline": "Did DRDO launch the Agni missile from a train? Yes and noDRDO described the development as a \"game changer,\" stating that the road-cum-rail missile system would act as a force multiplier for the nation's strategic forces."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-breaks-silence-on-sardaarji-3-row-hania-aamir-pahalgham-attack-india-pak-match-2792968-2025-09-25",
+      "headline": "A Punjabi and Sardar can never go against country: Diljit Dosanjh breaks silenceDiljit Dosanjh recently broke the silence on the 'Sardaarji 3' controversy. He stated that Sikhs can never go against the nation and explained the reason behind his silence over the past few months.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-test-series-ravindra-jadeja-vice-captain-squad-2793141-2025-09-25",
+      "headline": "After stellar England Tests, Ravindra Jadeja made vice-captain for West Indies seriesIND vs WI: After a stupendous Test series against England where he scored over 500 runs, Ravindra Jadeja has been made the vice-captain for the Test series against the West Indies in the absence of Rishabh Pant. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-ashram-swami-chaitanyananda-saraswati-molesation-scandal-indian-air-force-letter-students-abuse-2793130-2025-09-25",
+      "headline": "Delhi ashram molestation scandal: Air Force letter alleging abuse adds new twistThe Delhi Police have intensified efforts to arrest Swami Chaitanyananda Saraswati, the former head of a management institute who is currently on the run after he was accused by more than 15 women of molestation, blackmail and intimidation."
     },
     {
       "sentiment": "positive",
@@ -206,8 +206,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/kerala-government-pinarayi-vijayan-class-10-social-science-textbook-governor-nominal-head-powers-tussle-raj-bhavan-2793020-2025-09-25",
-      "headline": "Governor not the boss: Kerala govt's textbook reply amid power tussleThe Pinarayi Vijayan-led LDF government in Kerala has been in a long-running feud with governors. The Kerala government has now added a module to the Class 10 social science textbook, explaining the governor's powers and limits, calling them a \"nominal head\". "
+      "url": "https://www.indiatoday.in/technology/reviews/story/iphone-17-pro-max-review-phenomenally-good-2793127-2025-09-25",
+      "headline": "iPhone 17 Pro Max review: Phenomenally goodApple launched the iPhone 17 Pro Max, along with other new iPhones, a couple of weeks ago. This is an expensive phone, but also the one that is arguably the best you can get. Or so we find in this iPhone 17 Pro Max review.\u00a0"
     },
     {
       "sentiment": "positive",
@@ -216,13 +216,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/drdo-agni-prime-test-launch-train-rail-based-launcher-defence-army-2793162-2025-09-25",
-      "headline": "Did DRDO launch the Agni missile from a train? Yes and noDRDO described the development as a \"game changer,\" stating that the road-cum-rail missile system would act as a force multiplier for the nation's strategic forces."
+      "url": "https://www.indiatoday.in/india/story/kerala-government-pinarayi-vijayan-class-10-social-science-textbook-governor-nominal-head-powers-tussle-raj-bhavan-2793020-2025-09-25",
+      "headline": "Governor not the boss: Kerala govt's textbook reply amid power tussleThe Pinarayi Vijayan-led LDF government in Kerala has been in a long-running feud with governors. The Kerala government has now added a module to the Class 10 social science textbook, explaining the governor's powers and limits, calling them a \"nominal head\". "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/pawan-kalyan-they-call-him-og-review-gangster-drama-sujeeth-thaman-2792870-2025-09-25",
-      "headline": "They Call Him OG review: Pawan Kalyan lifts predictable film with unmatched auraRelease Date:Thu Sep 25, 2025They Call Him OG movie review: Director Sujeeth's 'They Call Him OG' is a fan-service to Power Star Pawan Kalyan. The gangster drama, with a Japanese connection, has redundant ideas but is lifted by rousing elevation sequences."
+      "url": "https://www.indiatoday.in/health/story/world-lung-health-day-lancelot-pinto-on-health-airborne-diseases-respiratory-illnesses-cough-tuberculosis-copd-2792624-2025-09-25",
+      "headline": "I am a pulmonologist, I believe breathing clean air is not a privilege, but a RightOn World Lung Day, I would like to address the burning issue of how bad air affects our lungs and how small lifestyle changes can prevent major lung impairments. "
     },
     {
       "sentiment": "positive",
@@ -240,14 +240,14 @@
       "headline": "BCCI complains to ICC against Pak players' gestures. PCB protests against SuryaThe BCCI has launched a complaint against Haris Rauf and Sahibzada Farhan for their provocative gestures during the India vs Pakistan Super 4s clash in the Asia Cup 2025. PCB have also lodged a protest against India captain Suryakumar Yadav for his remark on the Pahalgam attack. "
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/pawan-kalyan-they-call-him-og-review-gangster-drama-sujeeth-thaman-2792870-2025-09-25",
+      "headline": "They Call Him OG review: Pawan Kalyan lifts predictable film with unmatched auraRelease Date:Thu Sep 25, 2025They Call Him OG movie review: Director Sujeeth's 'They Call Him OG' is a fan-service to Power Star Pawan Kalyan. The gangster drama, with a Japanese connection, has redundant ideas but is lifted by rousing elevation sequences."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/entertainment/ott/story/slow-horses-5-review-an-engaging-spy-series-on-online-hate-radicalisation-2792874-2025-09-25",
       "headline": "Slow Horses 5 review: An engaging spy thriller on online hate, radicalisationRelease Date:Wed Sep 24, 2025Slow Horses Season 5 series review: The fifth season of 'Slow Horses' on Apple TV + depicts Jackson Lamb and his team investigating shocking attacks in London. Is the espionage series worth your time? Here is our review."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/gurugram-founder-reaction-to-colleague-refusing-9pm-work-call-for-household-chores-viral-work-culture-empathy-2792407-2025-09-24",
-      "headline": "Gurugram founder's reaction to colleague refusing 9pm work call for chores is viralKrittika Marwaha, the founder of a Gurugram-based company, addressed how the relentless drive to build a company often pushes leaders to expect the same level of sacrifice from their teams.   "
     },
     {
       "sentiment": "positive",
@@ -283,8 +283,18 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jasprit-bumrah-available-west-indies-tests-ajit-agarkar-india-squad-2793170-2025-09-25",
+      "headline": "No workload management: Jasprit Bumrah available for both West Indies Tests IND vs WI: India's chief selector Ajit Agarkar confirmed that Jasprit Bumrah is fully fit and available for both Tests against the West Indies, having had sufficient rest after missing the fifth England Test."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-india-a-captaincy-odi-leader-no-confirmation-potential-leader-ajit-agarkar-2793173-2025-09-25",
+      "headline": "Shreyas Iyer's India A captaincy not a confirmation of ODI leadership: Ajit Agarkar Shreyas Iyer's appointment as the India A captain for the unofficial one-day series vs Australia A fuelled talks of him being in line for ODI leadership. Ajit Agarkar, however, dismissed captaincy speculation, clarifying Iyer's India A role doesn't guarantee him the ODI leadership mantle."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-wi-karun-nair-exclusion-west-indies-test-squad-devdutt-padikkal-ajit-agarkar-2793159-2025-09-25",
-      "headline": "Expected more from Karun Nair in England: Ajit Agarkar explains batter's snub Karun Nair's exclusion from the India squad for the West Indies series was explained by Chief selector Ajit Agarkar. Karun failed to make his mark during the England tour, where he played four out of five Tests. "
+      "headline": "End of the road for Karun Nair in Tests? Agarkar explains West Indies squad snub Karun Nair's exclusion from the India squad for the West Indies series was explained by Chief selector Ajit Agarkar. Karun failed to make his mark during the England tour, where he played four out of five Tests. "
     },
     {
       "sentiment": "positive",
@@ -328,13 +338,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-sanju-samson-wild-2025-opener-to-number-8-batting-order-t20i-shubman-gill-2792949-2025-09-25",
-      "headline": "Sanju Samson's wild 2025: No.1 in January, No.8 in September After thriving as India's opener in January, Sanju Samson has seen his fortunes turn dramatically. Despite three hundreds in his last 12 T20Is, he is now struggling to even find a place in India's batting order."
+      "url": "https://www.indiatoday.in/sports/cricket/story/kris-srikkanth-rohit-sharma-virat-kohli-australia-odi-domestic-cricket-2793041-2025-09-25",
+      "headline": "Rohit and Kohli automatic choices for ODIs, but domestic cricket a must: Kris Srikkanth Kris Srikkanth has said that both Rohit Sharma and Virat Kohli are automatic choices for him in the ODI team. However, the former selector said that the duo needs to play domestic cricket inorder to get rhythm. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-test-squad-announcement-live-updates-press-conference-ajit-agarkar-shubman-gill-2792923-2025-09-25",
-      "headline": "IND vs WI Test Squad Live: Bumrah in, Karun Nair dropped India vs West Indies Test Squad Live Updates:  India announced their 15-member squad for their upcoming Test series against West Indies at home. Shubman Gill will lead the side in his first home assignment as Test captain, with Axar Patel returning to the mix and Jasprit Bumrah also in. Karun Nair has been dropped from the side after his underwhelming show in England. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/litton-das-recovery-bangladesh-asia-cup-pakistan-match-2793035-2025-09-25",
+      "headline": "Litton Das to miss Pakistan clash? Jaker Ali shares update on Bangladesh captain Asia Cup 2025, PAK vs BAN: Jaker Ali Anik said Bangladesh will wait until match day to decide on Litton Das' availability against Pakistan, with the skipper still recovering from a rib injury. "
     },
     {
       "sentiment": "positive",
@@ -350,131 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-pakistan-vs-bangladesh-knockout-preview-final-india-2792964-2025-09-25",
       "headline": "Knockout fight! Pakistan, Bangladesh battle for another India clash in Asia Cup final Pakistan and Bangladesh will battle it out in a virtual semi-final to get a spot in the Asia Cup 2025 final and set up another clash with India. Can the inconsistent Pakistan side finally get into rhythm or will Bangladesh pull off a big win?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-sanju-samson-wild-2025-opener-to-number-8-batting-order-t20i-shubman-gill-2792949-2025-09-25",
-      "headline": "Sanju Samson's wild 2025: No.1 in January, No.8 in September After thriving as India's opener in January, Sanju Samson has seen his fortunes turn dramatically. Despite three hundreds in his last 12 T20Is, he is now struggling to even find a place in India's batting order."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-test-squad-announcement-live-updates-press-conference-ajit-agarkar-shubman-gill-2792923-2025-09-25",
-      "headline": "IND vs WI Test Squad Live: Bumrah in, Karun Nair dropped India vs West Indies Test Squad Live Updates:  India announced their 15-member squad for their upcoming Test series against West Indies at home. Shubman Gill will lead the side in his first home assignment as Test captain, with Axar Patel returning to the mix and Jasprit Bumrah also in. Karun Nair has been dropped from the side after his underwhelming show in England. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-suryakumar-yadav-bat-higher-india-vs-bangladesh-sunil-gavaskar-suggests-2792921-2025-09-25",
-      "headline": "Suryakumar Yadav should have batted higher, needed runs vs Bangladesh: Sunil GavaskarSunil Gavaskar has urged Suryakumar Yadav to prioritise runs over experiments after India's Super 4 clash against Bangladesh. While India's unbeaten streak continued, the captain's batting struggles have raised concerns ahead of the Asia Cup final."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-india-fielding-woes-t-dilip-under-fire-2792916-2025-09-25",
-      "headline": "Pressure on fielding coach T Dilip as India become worst catching side in Asia CupIndia may have stormed into the Asia Cup final, but their sloppy fielding has left a cloud over their campaign. With 12 dropped catches already, the pressure is firmly on fielding coach T Dilip to sharpen standards before mistakes cost India dearly in bigger, high-stakes contests ahead."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-bcci-pcb-icc-complaint-haris-rauf-sahibzada-farhan-suryakumar-yadav-2792902-2025-09-25",
-      "headline": "BCCI complains to ICC against Pak players' gestures. PCB protests against SuryaThe BCCI has launched a complaint against Haris Rauf and Sahibzada Farhan for their provocative gestures during the India vs Pakistan Super 4s clash in the Asia Cup 2025. PCB have also lodged a protest against India captain Suryakumar Yadav for his remark on the Pahalgam attack. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-india-final-suryakumar-yadav-form-struggles-2792890-2025-09-25",
-      "headline": "Captaincy weighing down Suryakumar Yadav? Pressure rises after mediocre Asia CupAsia Cup, India vs Bangladesh: Captain Suryakumar Yadav has marshalled his troops admirably, guiding India into the final, but he has struggled for consistency with the bat in the ongoing tournament.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-sanju-samson-mohanlal-sanjay-manjrekar-interview-2792860-2025-09-25",
-      "headline": "Watch: Sanju Samson turns to Mohanlal analogy to answer tough batting questionAsia Cup 2025: Sanju Samson drew inspiration from Malayalam superstar Mohanlal to explain the importance of versatility in India's ever-competitive set-up. Speaking during the Asia Cup, Samson cleverly used the actor's ability to play varied roles as an analogy for adapting to batting order changes."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/video/asia-cup-sunil-gavaskar-india-batting-order-experiments-suryakumar-shot-selection-2792858-2025-09-25",
-      "headline": "IND vs BAN: Sunil Gavaskar questions India's batting order experimentsLegendary Indian batter Sunil Gavaskar, speaking to India Today from Dubai, questioned the team management's decision to send Shivam Dube ahead of captain Suryakumar Yadav in the Super 4 clash against Bangladesh. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-bangladesh-match-report-abhishek-sharma-bumrah-2792844-2025-09-24",
-      "headline": "Sluggish India still too strong for Bangladesh in Super 4, storm into finalIndia might not have been at their best, but still proved too strong for Bangladesh in the Super 4 for Asia Cup 2025. The result forced Bangladesh into a virtual knockout against Pakistan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-mohsin-naqvi-fighter-jet-2792836-2025-09-24",
-      "headline": "After Haris Rauf, PCB chief uses Ronaldo video to signal jet-downing gesturePakistan Cricket Board chief Mohsin Naqvi took to X to mock India just days after the India vs Pakistan clash in Asia Cup. Naqvi shared a video of Cristiano Ronaldo which insinuated the controversial fighter-jet gesture."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-sanju-samson-mohanlal-sanjay-manjrekar-interview-2792860-2025-09-25",
-      "headline": "Watch: Sanju Samson turns to Mohanlal analogy to answer tough batting questionAsia Cup 2025: Sanju Samson drew inspiration from Malayalam superstar Mohanlal to explain the importance of versatility in India's ever-competitive set-up. Speaking during the Asia Cup, Samson cleverly used the actor's ability to play varied roles as an analogy for adapting to batting order changes."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/video/asia-cup-sunil-gavaskar-india-batting-order-experiments-suryakumar-shot-selection-2792858-2025-09-25",
-      "headline": "IND vs BAN: Sunil Gavaskar questions India's batting order experimentsLegendary Indian batter Sunil Gavaskar, speaking to India Today from Dubai, questioned the team management's decision to send Shivam Dube ahead of captain Suryakumar Yadav in the Super 4 clash against Bangladesh. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-bangladesh-match-report-abhishek-sharma-bumrah-2792844-2025-09-24",
-      "headline": "Sluggish India still too strong for Bangladesh in Super 4, storm into finalIndia might not have been at their best, but still proved too strong for Bangladesh in the Super 4 for Asia Cup 2025. The result forced Bangladesh into a virtual knockout against Pakistan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-india-vs-pakistan-mohsin-naqvi-fighter-jet-2792836-2025-09-24",
-      "headline": "After Haris Rauf, PCB chief uses Ronaldo video to signal jet-downing gesturePakistan Cricket Board chief Mohsin Naqvi took to X to mock India just days after the India vs Pakistan clash in Asia Cup. Naqvi shared a video of Cristiano Ronaldo which insinuated the controversial fighter-jet gesture."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-second-successive-fifty-asia-cup-india-bangladesh-super-4-2792820-2025-09-24",
-      "headline": "Abhishek Sharma smashes 37-ball 75, goes past mentor Yuvraj Singh in elite listSuper 4: Abhishek Sharma smashed his second consecutive fifty in the Asia Cup against Bangladesh. He scored a fifty in 25 balls or fewer for the fifth time in his nascent career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/after-gill-abhishek-yuvraj-singh-trains-prabhsimran-singh-priyansh-arya-2792793-2025-09-24",
-      "headline": "After Gill-Abhishek's success, Yuvraj trains Prabhsimran Singh, Priyansh AryaLegendary India all-rounder Yuvraj Singh was spotted training Punjab Kings batters Priyansh Arya and Prabhsimran Singh. Yuvraj earlier trained Shubman Gill and Abhishek Sharma."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-taking-time-with-tactical-tweaks-to-tackle-carlos-alcaraz-2792779-2025-09-24",
-      "headline": "Jannik Sinner taking time with tactical tweaks to tackle Carlos AlcarazWorld number two Jannik Sinner said he is making small adjustments to his game following his defeat to Carlos Alcaraz in the U.S. Open final earlier this month, adding that he is confident it is only a matter of time before these changes translate into match play."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-loses-10kg-ahead-odi-return-australia-2792772-2025-09-24",
-      "headline": "Rohit Sharma sheds 10kg: Abhishek Nayar reveals stunning ODI comeback lookAhead of his return to international cricket, Rohit Sharma has been working hard on his fitness. Training under former India assistant coach Abhishek Nayar, the 38-year-old has shed around 10 kilograms through intensive sessions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/mohun-bagan-afc-champions-league-venue-change-foreign-player-visa-issues-2792764-2025-09-24",
-      "headline": "Mohun Bagan seek venue change for ACL match in Iran, citing player safetyMohun Bagan Super Giant, reigning Indian Super League champions, have formally requested the Asian Football Confederation to move their September 30 AFC Champions League 2 clash against Sepahan SC out of Iran, citing safety concerns."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-second-string-team-asia-cup-super-4-clash-india-litton-das-injury-2792746-2025-09-24",
-      "headline": "Asia Cup: Why are Bangladesh playing second-string team vs India?Bangladesh field a second string team against India after Litton Das injury. The team makes four changes aiming to challenge India in a crucial Super 4 Asia Cup match."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-collapse-australia-a-226-run-lead-second-unofficial-test-2792738-2025-09-24",
-      "headline": "KL Rahul flops as India A 194-all out, concede big lead to Australia AIndia A struggled with the bat on Day 2 of the second unofficial Test against Australia A, failing to capitalise after an expensive bowling performance on Day 1. B Sai Sudharsan's 75 was the lone bright spot as big guns, including KL Rahul and captain Dhruv Jurel, failed in Lucknow. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-under-19-beat-australia-under-19-by-51-runs-youth-odi-suryavanshi-sixes-record-2792736-2025-09-24",
-      "headline": "IND U19 vs AUS U19: Suryavanshi, Mhatre help India seal series with 51-run winIndia Under 19 defeated Australia Under 19 by 51 runs in the second youth ODI at Brisbane. Suryavanshi's record sixes and Mhatre's bowling spell secured India's unassailable 2-0 lead in the series."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/indian-football-team-asian-games-selection-criteria-2792734-2025-09-24",
-      "headline": "Indian football team unlikely to get government nod for Asian Games 2026The Indian sports ministry will only send athletes who have real chance of winning a medal at the Asian Games. The directive means that the Indian football team might not be allowed to play in the continental tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/prasidh-krishna-concussion-injury-india-squad-test-west-indies-2792730-2025-09-24",
-      "headline": "Hours before Test squad announcement, Prasidh retires hurt vs Australia APacer Prasidh Krishna was forced to leave the field on Wednesday after sustaining a concussion from a blow to his helmet while batting for India A against Australia A on day two of the second unofficial Test."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-super-4-ind-vs-ban-live-score-suryakumar-yadav-litton-das-2792720-2025-09-24",
-      "headline": "IND vs BAN Highlights: India hammer Bangladesh to storm into finalIndia (IND) vs Bangladesh (BAN) Highlights, Asia Cup Super 4: India have secured a comprehensive 41-run win over Bangladesh in their second Super 4 match to storm into the final of the Asia Cup. Earlier, Abhishek Sharma played a fantastic 75-run knock, but poor support from the other batters limited India to 168 for six in their Super 4 Asia Cup match on Wednesday."
     }
   ],
   "education": [
