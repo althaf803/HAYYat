@@ -1,6 +1,21 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/donald-trump-tariff-branded-pharma-drug-imports-impact-on-india-generic-medicines-explained-2793646-2025-09-26",
+      "headline": "Trump's 100% tariff on branded pharma drug imports: Should India worry?For now, experts say that India's generic drug exports remain largely safe, though any future extension of US tariffs to generics could disrupt the sector and investor sentiment."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/video/dalal-street-outlook-is-market-entering-a-consolidation-phase-2793640-2025-09-26",
+      "headline": "Dalal Street outlook: Is market entering a consolidation phase?"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/pharma-stocks-fall-donald-trump-100-percent-tariff-drugs-explained-2793635-2025-09-26",
+      "headline": "Cipla, Dr. Reddy's, Sun Pharma: Why pharma stocks are falling todayAt 9:39 am, Sun Pharma fell 2.94% to Rs 1,548, Cipla dropped 1.92% to Rs 1,475, and Dr. Reddy's Laboratories slipped 1.17% to Rs 1,275. The sector's decline added to the broader weakness in equity markets."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/sensex-falls-200-points-nifty-below-24900-pharma-stocks-tumble-2793620-2025-09-26",
       "headline": "Pharma stocks drag stock markets lower after Trump's 100% drug tariff threatAt 9:24 am, the S&P BSE Sensex was down 240.39 points at 80,919.29, while the NSE Nifty50 slipped 86.30 points to 24,804.55. Broader market indices also mirrored the weakness."
@@ -44,24 +59,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/world-second-richest-man-pledges-to-give-away-95-percent-of-his-373-billion-fortune-2793200-2025-09-25",
       "headline": "World's second-richest man pledges to give away 95% of his $373 billion fortuneMuch of his philanthropy is channelled through the Ellison Institute of Technology (EIT), a for-profit organisation based at the University of Oxford. EIT works on global challenges such as healthcare, climate change, food insecurity, and AI research."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/where-are-indians-heading-this-festive-season-top-destinations-revealed-2793133-2025-09-25",
-      "headline": "Where are Indians heading this festive season? Top destinations revealedCurious where Indians are planning to travel this festive season? From bustling international cities to iconic domestic spots, these are the destinations topping the list."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/physical-gold-vs-stocks-buying-jewellery-shares-dalal-street-choose-market-expert-view-manappuram-muthoot-2793138-2025-09-25",
-      "headline": "Festive gold rush: Should you buy jewellery or gold stocks this season?Indians love buying gold, especially in the festive season. However, Dalal Street has also seen an upward trend, with positive domestic developments such as GST rate cuts and income tax reforms earlier in the year.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/delhi-high-court-denies-priya-kapur-plea-to-file-sanjay-kapur-asset-list-in-sealed-cover-2793054-2025-09-25",
-      "headline": "Court questions Priya Kapur's plea to disclose Sunjay Kapur assets in sealed coverThe application was filed in the ongoing inheritance dispute involving Karisma Kapoor's children, who are claiming a share in their late father's personal assets."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/case-against-pawan-kalyan-fans-for-creating-ruckus-at-og-screening-in-bengaluru-2793651-2025-09-26",
+      "headline": "Case against Pawan Kalyan fans for creating ruckus at OG screening in Bengaluru Trouble has mounted for Pawan Kalyan fans after they created a ruckus at a Bengaluru theatre. The film released in theatres on September 25. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/homebound-cleared-by-censor-board-11-cuts-certain-dialogues-muted-cricket-scene-trimmed-neeraj-ghaywan-janhvi-kapoor-2793626-2025-09-26",
+      "headline": "Homebound cleared with 11 cuts, cricket scene trimmed, certain dialogues muted Filmmaker Neeraj Ghaywan's 'Homebound' was cleared by the censor board with 11 cuts. The film's runtime was also shortened by 77 seconds. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/they-call-him-og-box-office-collection-day-1-rs-100-crore-opening-pawan-kalyan-2793612-2025-09-26",
@@ -146,23 +156,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/emma-watson-hollywood-broke-her-explains-break-from-acting-2793390-2025-09-25",
       "headline": "Emma Watson says Hollywood broke her, explains break from acting Hollywood actor Emma Watson shared her reasons for taking a step back from acting in a recent podcast. She opened up about the lack of connection after 'Harry Potter' and how competition, envy and hierarchy affected her experiences on set."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pawan-kalyan-they-call-him-og-release-turns-chaotic-in-bengaluru-as-fans-damage-screen-2793384-2025-09-25",
-      "headline": "Fans slash screen at Pawan Kalyan's OG screening in Bengaluru, premiere halts 'They Call Him OG' drew massive fan excitement after its release on September 25. However, the celebrations turned chaotic in Bengaluru when some fans vandalised the cinema screen, causing a temporary halt to the screening."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/naseeruddin-shah-jim-sarbh-made-in-india-a-titan-story-first-look-2793344-2025-09-25",
-      "headline": "Naseeruddin Shah, Jim Sarbh bring Titan's story to OTT with Made in India Actors Naseeruddin Shah and Jim Sarbh are set to star in a series on how the brand Titan came about and the men who played a key role in building it. Here's when you will be able to watch 'Made In India-A Titan Story' on OTT."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trumps-new-tariffs-100-on-drugs-50-on-kitchen-cabinets-30-on-furniture-glbs-2793580-2025-09-26",
-      "headline": "Trump announces 100% tariff on drugs, puts India pharma exports at riskTrump announced sweeping new tariffs, including 100 per cent on drugs and 50 per cent on kitchen cabinets, insisting manufacturers must \"build here or pay up.\" Economists warn the tariffs could fuel inflation and economic uncertainty.\r\n"
+      "url": "https://www.indiatoday.in/india/story/hit-by-us-tariffs-modi-asking-putin-to-explain-ukraine-strategy-nato-chief-big-claim-trump-tariffs-russia-ukraine-war-2793645-2025-09-26",
+      "headline": "Hit by US tariffs, Modi asking Putin to explain Ukraine plan: Nato chief's big claimNATO Secretary-General Mark Rutte said US President Donald Trump's tariffs on India are indirectly impacting Russia."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/donald-trump-tariff-branded-pharma-drug-imports-impact-on-india-generic-medicines-explained-2793646-2025-09-26",
+      "headline": "Trump's 100% tariff on branded pharma drug imports: Should India worry?For now, experts say that India's generic drug exports remain largely safe, though any future extension of US tariffs to generics could disrupt the sector and investor sentiment."
     },
     {
       "sentiment": "positive",
@@ -176,23 +181,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/no-shame-just-science-ektaa-kapoor-talks-weight-inflammation-and-ozempic-2793490-2025-09-25",
-      "headline": "No shame, just science: Ektaa Kapoor talks weight, inflammation and OzempicAt the India Today Conclave in Mumbai, media maven Ektaa Kapoor, in a refreshingly honest exchange, dismantled myths, embraced vulnerability, and opened up about the realities of weight loss in an industry that often equates size with success."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/opinion/story/why-indian-elections-are-mostly-free-but-rarely-fair-2793441-2025-09-26",
       "headline": "Why Indian elections are mostly free but rarely fairWhile Indian elections have become freer, they are much less fairer. At the heart of electoral democracy is the belief in a 'Level Playing Field' (LPL): every candidate and party who contests should begin from the same starting point. Instead, now we have a totally skewed race where those in power have a massive advantage over their rivals."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/world-requires-global-workforce-cant-escape-this-reality-eam-takes-a-shot-at-trump-glbs-2793562-2025-09-26",
-      "headline": "Global workforce a reality: S Jaishankar's message amid H-1B\u00a0fee\u00a0chaosSpeaking at an ORF event during the UN General Assembly, External Affairs Minister S Jaishankar highlighted the global need for a distributed workforce, noting that many countries cannot meet labour demands from their own populations."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/indian-air-force-retire-mig-21-fighter-jet-after-62-years-in-service-with-grand-farewell-ceremony-2793589-2025-09-26",
       "headline": "MiG-21 to be retired after 62 years in service with grand farewell ceremony todayAt a grand farewell ceremony in Chandigarh, Defence Minister Rajnath Singh, top military leaders, veterans, and families will gather to mark the end of the iconic fighter jet's 62 years of distinguished service."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/conclave-mumbai-2025/video/u-didnt-get-bail-dy-chandrachud-was-told-are-you-aware-of-p-he-retorted-2793622-2025-09-26",
+      "headline": "'U' didn't get bail, DY Chandrachud was told. Are you aware of 'P', he retortedFormer Chief Justice of India DY Chandrachud dismissed allegations that he deliberately assigned bail matters to Justice Bela Trivedi, perceived as less likely to grant relief. Speaking at the India Today Conclave in Mumbai, he called such claims \"unsubstantiated\" and contrary to court records, adding that Supreme Court cases are randomly allocated by a computer.\r\n\r\nDY Chandrachud said that they had granted bail in over 21,000 cases and that when it was said a particular individual didn't get bail, in his court every individual who deserved bail had received it.\r\n\r\nWhen he was questioned about U (Umar Khalid) not getting bail, he said, \"If U didn't get bail, it was not my courtroom. Are you aware of a P (Pawan Khera)? Pawan Khera was sought to be arrested as he was boarding a flight...his lawyer comes to the Supreme Court at lunch time and says my client is being arrested because he said something distasteful...Who protected him? The Supreme Court protected him,\" he said at the India Today Conclave."
     },
     {
       "sentiment": "positive",
@@ -201,18 +201,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-in-asia-cup-final-for-first-time-pakistan-beat-bangladesh-2793560-2025-09-26",
-      "headline": "41 years, 17 Asia Cups later, it's an India vs Pakistan finalIndia and Pakistan will meet in the Asia Cup 2025 final for the first time ever. Pakistan qualified for the final with an 11-run victory over Bangladesh in their last Super 4 clash."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/homebound-cleared-by-censor-board-11-cuts-certain-dialogues-muted-cricket-scene-trimmed-neeraj-ghaywan-janhvi-kapoor-2793626-2025-09-26",
+      "headline": "Homebound cleared with 11 cuts, cricket scene trimmed, certain dialogues mutedFilmmaker Neeraj Ghaywan's 'Homebound' was cleared by the censor board with 11 cuts. The film's runtime was also shortened by 77 seconds. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/conclave-mumbai-2025/story/former-chief-justice-of-india-cji-dy-chandrachud-nepo-kid-allegations-nepotism-indian-judiciary-2793480-2025-09-25",
-      "headline": "What Ex-CJI Chandrachud said on nepo-kid allegationsFormer Chief Justice of India (CJI) DY Chandrachud said there needs to be standard system to recruit judges. On the charges of being a product of nepotism, he said that people need to be judged by the quality of their work. Chandrachud's father was also a CJI."
+      "url": "https://www.indiatoday.in/world/us-news/story/trumps-new-tariffs-100-on-drugs-50-on-kitchen-cabinets-30-on-furniture-glbs-2793580-2025-09-26",
+      "headline": "Trump announces 100% tariff on drugs, puts India pharma exports at riskTrump announced sweeping new tariffs, including 100 per cent on drugs and 50 per cent on kitchen cabinets, insisting manufacturers must \"build here or pay up.\" Economists warn the tariffs could fuel inflation and economic uncertainty.\r\n"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-approves-tiktok-deal-through-executive-order-vance-says-business-valued-at-usd-14-billion-glbs-2793569-2025-09-26",
-      "headline": "Trump signs order bringing TikTok under US ownership, says China on boardUS President Donald Trump signed an executive order approving a US-led takeover of TikTok's American business, with Oracle and other investors set to control a majority stake.\r\n"
+      "url": "https://www.indiatoday.in/health/story/no-shame-just-science-ektaa-kapoor-talks-weight-inflammation-and-ozempic-2793490-2025-09-25",
+      "headline": "No shame, just science: Ektaa Kapoor talks weight, inflammation and OzempicAt the India Today Conclave in Mumbai, media maven Ektaa Kapoor, in a refreshingly honest exchange, dismantled myths, embraced vulnerability, and opened up about the realities of weight loss in an industry that often equates size with success."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/amazon-to-pay-25-billion-for-tricking-users-into-unwanted-prime-sign-ups-2793617-2025-09-26",
+      "headline": "Amazon to pay $2.5 billion for tricking users into unwanted Prime sign-upsAmazon will pay $2.5 billion to settle claims over misleading Prime subscription tactics. The deal aims to improve cancellation processes but leaves Prime's dominance largely intact."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/the-gucci-glow-up-alia-bhatts-boldest-fashion-era-yet-2793174-2025-09-26",
+      "headline": "The Gucci glow-up: Alia Bhatt's boldest fashion era yetWith over a decade in the film industry, Alia's style has always been a source of inspiration - especially with her ethnic looks and effortlessly relatable choices. But ever since her Gucci contract, she's been pushing the envelope like never before, radiating a true global fashion appeal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/diljit-dosanjh-his-film-chamkila-nominated-for-best-performance-category-at-international-emmy-awards-2793507-2025-09-25",
+      "headline": "Diljit Dosanjh, Amar Singh Chamkila nominated for International EmmysDiljit Dosanjh has earned an International Emmy nomination for Best Actor for his role in 'Amar Singh Chamkila', which is also competing for Best TV Movie, marking a global recognition of the legendary singer's story."
     },
     {
       "sentiment": "negative",
@@ -221,38 +236,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/diljit-dosanjh-his-film-chamkila-nominated-for-best-performance-category-at-international-emmy-awards-2793507-2025-09-25",
-      "headline": "Diljit Dosanjh, Amar Singh Chamkila nominated for International EmmysDiljit Dosanjh has earned an International Emmy nomination for Best Actor for his role in 'Amar Singh Chamkila', which is also competing for Best TV Movie, marking a global recognition of the legendary singer's story."
+      "url": "https://www.indiatoday.in/conclave-mumbai-2025/story/former-chief-justice-of-india-cji-dy-chandrachud-nepo-kid-allegations-nepotism-indian-judiciary-2793480-2025-09-25",
+      "headline": "What Ex-CJI Chandrachud said on nepo-kid allegationsFormer Chief Justice of India (CJI) DY Chandrachud said there needs to be standard system to recruit judges. On the charges of being a product of nepotism, he said that people need to be judged by the quality of their work. Chandrachud's father was also a CJI."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/sikh-woman-harjit-kaur-deported-to-india-after-30-years-in-us-punjab-ice-deepak-ahluwalia-grandmother-california-indian-origin-2793446-2025-09-25",
-      "headline": "Grandmother, 73, deported to India after 30 years in US, didn't get to say goodbyeA 73-year-old Sikh woman who lived in the US for over 30 years was deported to India by the US Immigration and Customs Enforcement (ICE). Harjit Kaur, originally from Punjab, was not even allowed to say goodbye to her family before being deported to India. She was handcuffed as she was taken to the ICE centre in Los Angeles."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-in-asia-cup-final-for-first-time-pakistan-beat-bangladesh-2793560-2025-09-26",
+      "headline": "41 years, 17 Asia Cups later, it's an India vs Pakistan finalIndia and Pakistan will meet in the Asia Cup 2025 final for the first time ever. Pakistan qualified for the final with an 11-run victory over Bangladesh in their last Super 4 clash."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/world-requires-global-workforce-cant-escape-this-reality-eam-takes-a-shot-at-trump-glbs-2793562-2025-09-26",
+      "headline": "Global workforce a reality: S Jaishankar's message amid H-1B\u00a0fee\u00a0chaosSpeaking at an ORF event during the UN General Assembly, External Affairs Minister S Jaishankar highlighted the global need for a distributed workforce, noting that many countries cannot meet labour demands from their own populations."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/us-news/story/video-about-25-suspects-ransack-california-jewellery-store-in-usd-1-million-heist-san-ramon-jeweler-store-theft-2793585-2025-09-26",
       "headline": "Video: About 25 suspects ransack California jewellery store in USD 1 million heistPolice said the mob smashed display cases, fired shots at the entrance, and briefly became trapped inside before forcing their way out."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/musician-shekhar-jyoti-goswami-who-was-present-during-zubeen-gargs-yacht-trip-arrested-by-probe-team-2793476-2025-09-25",
-      "headline": "Musician present during Zubeen Garg's yacht trip arrested by probe teamMusician Shekhar Jyoti Goswami has been taken into custody for questioning, though officials have not yet disclosed the nature of allegations against him or whether formal charges will follow."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/they-call-him-og-box-office-collection-day-1-rs-100-crore-opening-pawan-kalyan-2793612-2025-09-26",
-      "headline": "OG box office Day 1: Pawan Kalyan's film explodes to massive Rs 100-crore haulPawan Kalyan's 'They Call Him OG' smashed Rs 100 crore on its opening day, including paid premieres. The gangster drama, directed by Sujeeth, has received glowing reviews from fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/india-today-conclave-mumbai-2025-top-pollsters-advantage-nda-bihar-women-votes-muslim-yadav-factor-2793386-2025-09-25",
-      "headline": "Advantage NDA in Bihar, women votes may trump Muslim-Yadav factor: Top pollstersThe 243-member Bihar Legislative Assembly is slated to go to polls in late October or early November with the NDA and the Mahagathbandhan being the top contenders."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/devendra-fadnavis-reveals-how-brahmin-caste-identity-irrelevant-2-maharashtra-maratha-protest-jarange-patil-pm-modi-2793175-2025-09-25",
-      "headline": "Deva Bhau reveals how a Brahmin came to lead Maratha-dominated MaharashtraMaharashtra Chief Minister Devendra Fadnavis, who belongs to the Brahmin community, revealed how he overcame caste-based political hurdles to lead the Maratha-dominated state where his community makes up just 2% of the population."
     },
     {
       "sentiment": "negative",
@@ -261,26 +261,41 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/conclave-mumbai-2025/story/varun-dhawan-on-forgiveness-commitment-in-relationship-2793503-2025-09-25",
-      "headline": "Marriage is unbreakable: Varun Dhawan on forgiveness, commitment in relationshipVarun Dhawan, at the India Today Mumbai Conclave, emphasised that marriage requires giving multiple chances, patience, and unwavering commitment. He stressed that love endures despite mistakes, calling marriage \"unbreakable\"."
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-approves-tiktok-deal-through-executive-order-vance-says-business-valued-at-usd-14-billion-glbs-2793569-2025-09-26",
+      "headline": "Trump signs order bringing TikTok under US ownership, says China on boardUS President Donald Trump signed an executive order approving a US-led takeover of TikTok's American business, with Oracle and other investors set to control a majority stake.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/sikh-woman-harjit-kaur-deported-to-india-after-30-years-in-us-punjab-ice-deepak-ahluwalia-grandmother-california-indian-origin-2793446-2025-09-25",
+      "headline": "Grandmother, 73, deported to India after 30 years in US, didn't get to say goodbyeA 73-year-old Sikh woman who lived in the US for over 30 years was deported to India by the US Immigration and Customs Enforcement (ICE). Harjit Kaur, originally from Punjab, was not even allowed to say goodbye to her family before being deported to India. She was handcuffed as she was taken to the ICE centre in Los Angeles."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/india-today-conclave-mumbai-2025-top-pollsters-advantage-nda-bihar-women-votes-muslim-yadav-factor-2793386-2025-09-25",
+      "headline": "Advantage NDA in Bihar, women votes may trump Muslim-Yadav factor: Top pollstersThe 243-member Bihar Legislative Assembly is slated to go to polls in late October or early November with the NDA and the Mahagathbandhan being the top contenders."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/trending-news/story/gurugram-founder-reaction-to-colleague-refusing-9pm-work-call-for-household-chores-viral-work-culture-empathy-2792407-2025-09-24",
       "headline": "You can refuse a 9 pm work call...if your boss is Krittika MarwahaKrittika Marwaha, the founder of a Gurugram-based company, addressed how the relentless drive to build a company often pushes leaders to expect the same level of sacrifice from their teams.   "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/kashi-i-love-mahadev-campaign-varanasi-tattoo-trend-religious-display-uttar-pradesh-i-love-muhammad-2793581-2025-09-26",
-      "headline": "Amid 'I Love Muhammad' row, 'I Love Mahadev' tattoo trend picks up in UPIn Varanasi, the 'I Love Mahadev' campaign has moved beyond slogans and saints, with Shiva devotees now choosing to permanently express their faith by getting 'I Love Mahadev' tattoos. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/amazon-to-pay-25-billion-for-tricking-users-into-unwanted-prime-sign-ups-2793617-2025-09-26",
-      "headline": "Amazon to pay $2.5 billion for tricking users into unwanted Prime sign-upsAmazon will pay $2.5 billion to settle claims over misleading Prime subscription tactics. The deal aims to improve cancellation processes but leaves Prime's dominance largely intact."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-india-vs-sri-lanka-super-4-preview-team-news-pitch-prediction-dubai-2793648-2025-09-26",
+      "headline": "IND v SL preview: India face dead rubber dilemma ahead of Pakistan final Asia Cup, IND vs SL Super 4 preview: With the final against Pakistan looming, India find themselves caught in the classic dead rubber dilemma \u2014 to experiment or to consolidate. Friday's clash with Sri Lanka may not alter the standings, but it offers India a chance to settle questions over form, sharpen their fielding, and build the rhythm they need for the big showdown."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-fastest-century-womens-odi-records-milestones-world-cup-2025-2793315-2025-09-26",
+      "headline": "Smriti Mandhana eyes more records after stellar Australia series: Stats Preview Smriti Mandhana has delivered a stunning ODI series against Australia, breaking records with her explosive batting. She now aims for historic milestones at the upcoming Women's World Cup, raising expectations and excitement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/pr-sreejesh-life-after-retirement-strict-coach-india-hockey-2793629-2025-09-26",
+      "headline": "The Wall gets tougher: Sreejesh trades easygoing charm for coaching discipline From being a chill goalkeeper on the field to being a strict taskmaster on the halfway line, PR Sreejesh tells India Today about his coaching style, mentor role with SG Pipers and his ultimate goal as the senior team coach. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pakistan-fielding-error-vs-bangladesh-missed-run-out-social-media-reaction-memes-2793618-2025-09-26",
@@ -323,18 +338,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/india-hosts-world-para-athletics-championships-2025-largest-para-athlete-team-2793524-2025-09-25",
-      "headline": "World Para Athletics Champs underway in Delhi with PM Modi's motivational message India proudly hosts the World Para Athletics Championships 2025 with over 2,200 athletes from 100 countries. They become the fourth Asian nation to host the World Para Athletics Championships, following Qatar (2015), the UAE (2019), and Japan (2024)."
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-final-ind-vs-pak-mike-hesson-plans-mental-block-2793584-2025-09-26",
+      "headline": "Mike Hesson's blueprint: How Pakistan plan to challenge India in Asia Cup final Asia Cup 2025: Head coach Mike Hesson said Pakistan are capable of toppling India in Sunday's final. However, the New Zealand tactician cautioned his players that there are no shortcuts against the world's No. 1 side, stressing that being \"good enough for long enough\" is the only path to success."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/india-para-archery-medals-all-india-final-sheetal-devi-womens-compound-final-gwangju-2024-2793521-2025-09-25",
-      "headline": "Archery: Sheetal targets gold at Para Worlds; historic all-Indian men's final India has guaranteed at least three medals at the Para Archery World Championships 2025 with an all-India men's final and Sheetal Devi reaching the women's final in the compound category. 18-year-old Sheetal, who shoots with her legs, is bidding to win her maiden gold at the world meet."
+      "url": "https://www.indiatoday.in/sports/cricket/story/nat-sciver-brunt-century-england-beat-india-world-cup-2-025-warm-up-2793566-2025-09-26",
+      "headline": "England rout India by 153 runs in Women's World Cup warm-up fixture in Bengaluru Nat Sciver-Brunt scored a sparkling century as England defeated India by 153 runs in their warm-up match. India suffered a setback with Arundhati Reddy's injury ahead of the World Cup."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/irfan-pathan-bumrah-test-selection-missed-chance-groom-young-fast-bowlers-2793513-2025-09-25",
-      "headline": "Bumrah playing vs WI a missed opportunity to groom young fast bowler: Pathan Irfan Pathan believes playing Jasprit Bumrah in both Tests against West Indies is a missed opportunity to develop young pacers. India and West Indies will play in a two-match Test series from October 2- October 14."
+      "url": "https://www.indiatoday.in/sports/cricket/story/salman-agha-confident-of-beating-india-in-asia-cup-2025-final-2793564-2025-09-26",
+      "headline": "Salman Agha confident of avenging previous defeats vs India in Asia Cup final Pakistan captain Salman Agha expresses confidence in his men to beat India in the Asia Cup 2025 final. India have beaten Pakistan in both matches of the Asia Cup 2025 so far."
     },
     {
       "sentiment": "positive",
@@ -345,131 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-pak-vs-ban-super-4-score-india-final-showdown-2793558-2025-09-26",
       "headline": "Sloppy Pakistan survive sloppier Bangladesh to book final date vs India Asia Cup 2025: Pakistan were far from their best with the bat in the virtual semi-final against Bangladesh, but their bowling came to the rescue. For the first time in Asia Cup history, India and Pakistan will meet in the final on Sunday, 28 September."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/india-hosts-world-para-athletics-championships-2025-largest-para-athlete-team-2793524-2025-09-25",
-      "headline": "World Para Athletics Champs underway in Delhi with PM Modi's motivational message India proudly hosts the World Para Athletics Championships 2025 with over 2,200 athletes from 100 countries. They become the fourth Asian nation to host the World Para Athletics Championships, following Qatar (2015), the UAE (2019), and Japan (2024)."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/india-para-archery-medals-all-india-final-sheetal-devi-womens-compound-final-gwangju-2024-2793521-2025-09-25",
-      "headline": "Archery: Sheetal targets gold at Para Worlds; historic all-Indian men's final India has guaranteed at least three medals at the Para Archery World Championships 2025 with an all-India men's final and Sheetal Devi reaching the women's final in the compound category. 18-year-old Sheetal, who shoots with her legs, is bidding to win her maiden gold at the world meet."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/irfan-pathan-bumrah-test-selection-missed-chance-groom-young-fast-bowlers-2793513-2025-09-25",
-      "headline": "Bumrah playing vs WI a missed opportunity to groom young fast bowler: Pathan Irfan Pathan believes playing Jasprit Bumrah in both Tests against West Indies is a missed opportunity to develop young pacers. India and West Indies will play in a two-match Test series from October 2- October 14."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-wi-karun-nair-selection-test-squad-snub-reaction-2793489-2025-09-25",
-      "headline": "No words: Karun Nair reacts to India vs West Indies Test selection snubIND vs WI: Karun Nair expressed his disappointment after being omitted from India's Test squad for the West Indies tour. The Karnataka batter, who returned to the Test squad after eight years during the England series, struggled for consistency in the Anderson-Tendulkar Trophy. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kumar-sangakkara-coach-rajasthan-royals-rahul-dravid-2793485-2025-09-25",
-      "headline": "Kumar Sangakkara set to replace Rahul Dravid as head coach at Rajasthan RoyalsIPL 206: Kumar Sangakkara is set to Rajasthan Royals as head coach following Rahul Dravid's departure. The former Sri Lankan captain has been associated with the franchise as its Director of Cricket."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-bangladesh-saim-ayub-duck-2793482-2025-09-25",
-      "headline": "Duckayub: Pakistan youngster cops fans' wrath after 4th duck in 6 gamesYoung Pakistan batter Saim Ayub fell for his fourth duck in the Asia Cup on Thursday. Batting against Pakistan Ayub once again failed at the top of the batting order."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-ind-vs-pak-suryakumar-yadav-icc-hearing-haris-rauf-sahibzada-farhan-2793455-2025-09-25",
-      "headline": "Suryakumar completes ICC hearing over Pakistan's complaint, decision on FridayThe PCB lodged a complaint against Suryakumar Yadav for dedicating India's 14 September win to the Armed Forces and the victims of the Pahalgam attack. It came in response to the BCCI's complaint to the ICC over Haris Rauf and Sahibzada Farhan's provocative gestures on 21 September."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-skipper-litton-das-injury-asia-cup-pakistan-clash-2793450-2025-09-25",
-      "headline": "Litton Das fails to recover for Pakistan clash, stars return for BangladeshAsia Cup, PAK vs BAN: Bangladesh will be without skipper Litton Das due to a rib injury, with Jaker Ali continuing as stand-in, and have made three changes to their XI after losing to India.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-jasprit-bumrah-injury-mohammad-kaif-2793449-2025-09-25",
-      "headline": "Jasprit Bumrah avoiding death overs? Pacer rejects Mohammad Kaif's takeIndia pacer Jasprit Bumrah called out Mohammad Kaif on X for inaccurate assessment of his fitness. Kaif had speculated that Bumrah is avoiding bowling in the death overs due to chances of injury."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-a-vs-aus-a-kl-rahul-sai-sudharsan-nathan-mcsweeney-chase-ekana-stadium-2793439-2025-09-25",
-      "headline": "IND A vs AUS A: Rahul, Sudharsan keep India in hunt for massive 412-run targetKL Rahul and Sai Sudharsan have kept India A in contention of chasing a massive target against Australia A. Rahul battled fever to score a sublime 74. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-ind-vs-pak-suryakumar-yadav-icc-hearing-haris-rauf-sahibzada-farhan-2793455-2025-09-25",
-      "headline": "Suryakumar completes ICC hearing over Pakistan's complaint, decision on FridayThe PCB lodged a complaint against Suryakumar Yadav for dedicating India's 14 September win to the Armed Forces and the victims of the Pahalgam attack. It came in response to the BCCI's complaint to the ICC over Haris Rauf and Sahibzada Farhan's provocative gestures on 21 September."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-skipper-litton-das-injury-asia-cup-pakistan-clash-2793450-2025-09-25",
-      "headline": "Litton Das fails to recover for Pakistan clash, stars return for BangladeshAsia Cup, PAK vs BAN: Bangladesh will be without skipper Litton Das due to a rib injury, with Jaker Ali continuing as stand-in, and have made three changes to their XI after losing to India.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-jasprit-bumrah-injury-mohammad-kaif-2793449-2025-09-25",
-      "headline": "Jasprit Bumrah avoiding death overs? Pacer rejects Mohammad Kaif's takeIndia pacer Jasprit Bumrah called out Mohammad Kaif on X for inaccurate assessment of his fitness. Kaif had speculated that Bumrah is avoiding bowling in the death overs due to chances of injury."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-a-vs-aus-a-kl-rahul-sai-sudharsan-nathan-mcsweeney-chase-ekana-stadium-2793439-2025-09-25",
-      "headline": "IND A vs AUS A: Rahul, Sudharsan keep India in hunt for massive 412-run targetKL Rahul and Sai Sudharsan have kept India A in contention of chasing a massive target against Australia A. Rahul battled fever to score a sublime 74. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-women-win-womens-world-cup-warm-up-over-new-zealand-2793417-2025-09-25",
-      "headline": "India A Women stun New Zealand after Shafali Verma heroics in warmupWomen's World Cup: India A Women edged out New Zealand Women in a thrilling warm-up match at Bengaluru, chasing 224 under the DLS method and winning by four wickets with three balls to spare."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-super-4-pak-vs-ban-live-score-salman-agha-litton-das-2793404-2025-09-25",
-      "headline": "Highlights: Pakistan set up final vs India with glorious win vs BangladeshPakistan (PAK) vs Bangladesh (BAN) Highlights, Asia Cup Super 4: Pakistan have set up Asia Cup final vs India with a riveting bowling performance against Bangladesh. Haris Rauf and Shaheen Shah Afridi have led their struggling team to the final of the continental tournament. Chasing 136, Bangladesh only managed 124/9 in their 20 overs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-r-praggnanandhaa-relaxes-jenga-2793389-2025-09-25",
-      "headline": "R Praggnanandhaa plays jenga at home, hilarious video goes viralIndia's top ranked chess player R Praggnanandhaa posted a hilarious video of him playing jenga at home. Amidst a hectic schedule, the chess star found his happy place in a friendly board game."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/arundhati-reddy-injury-india-england-warm-up-match-womens-world-cup-2793368-2025-09-25",
-      "headline": "Arundhati Reddy suffers freak accident in injury scare for IndiaWomen's World Cup: India suffered a major injury scare as pacer Arundhati Reddy was stretchered off after a freak on-field accident during the warm-up game against England in Bengaluru."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/isl-player-release-delays-impact-indian-football-team-asian-cup-preparations-2793328-2025-09-25",
-      "headline": "Khalid Jamil urges AIFF-ISL clubs to solve players release issues: Need to work togetherIndian head coach Khalid Jamil urges the All India Football Federation and ISL clubs to address delayed player releases, which have disrupted national team preparations for crucial Asian Cup qualifiers, highlighting the ongoing club-country conflict."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/india-vs-west-indies-squad-announcement-performance-driven-selection-ajit-agarkar-2793298-2025-09-25",
-      "headline": "Performance dictates selection: Agarkar clears air on big calls in WI series squadIndia chief selector Ajit Agarkar announced the Test squad for their upcoming Test series against West Indies, and fans have raised concerns over some key omissions from the side. However, Agarkar reasoned that every selection for the Indian team is strictly performance-driven."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-squad-announcement-justice-for-abhimanyu-easwaran-snub-ajit-agarkar-2793286-2025-09-25",
-      "headline": "Justice for Abhimanyu Easwaran: Fans criticise WI series snub, Agarkar explains callFans have labelled Abhimanyu Easwaran's omission from the India squad for West indies Tests as pure \"injustice\" to the batter. Ajit Agarkar explained the call, citing no need for an extra opener."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/video/asia-cup-2025-varun-chakravarthy-ring-of-fire-dubai-drop-catches-press-conference-2793276-2025-09-25",
-      "headline": "Varun Chakravarthy blames Ring of Fire in Dubai for India's drop catchesAsia Cup 2025, IND vs BAN: Varun Chakravarthy said that the Ring of Fire in Dubai has made it tough for the Indian fielders to take catches in the ongoing tournament. On Wednesday, India beat Bangladesh by 41 runs to qualify for the final. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/r-ashwin-joins-sydney-thunder-bbl-15-david-warner-influence-2793251-2025-09-25",
-      "headline": "Clarity on role, David Warner mindset: R Ashwin on Thunder moveR Ashwin explained why he decided to make the move to join Sydney Thunder as he created history with his move to join the Big Bash League franchise. Ashwin became the first player to represent India to play in the franchise. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-squad-announcement-key-takeaways-ajit-agarkar-rishabh-pant-jasprit-bumrah-2793234-2025-09-25",
-      "headline": "IND vs WI: 10 key takeaways from Ajit Agarkar's Test squad announcementAjit Agarkar confirmed during the squad announcement Rishabh Pant will return as India's vice-captain once fit. Jasprit Bumrah is available for both Tests against West Indies, while Mohammed Shami misses out due to limited recent match practice."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-mohammed-shami-test-snub-agarkar-pace-bowling-future-2793235-2025-09-25",
-      "headline": "Shami snub, India's fast-bowling roadmap: Agarkar explains big squad callsAjit Agarkar explained why Mohammed Shami was snubbed from the squad for the upcoming series against the West Indies. Agarkar also revealed India's pace bowling roadmap going forward. "
     }
   ],
   "education": [
@@ -532,21 +422,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/the-power-of-knowledge-educations-influence-on-real-estate-market-trends-2516316-2024-03-18",
       "headline": "The power of knowledge: Education's influence on real estate market trendsIn a dynamic sector like real estate, investing in continuing education is not simply an option; it is a requirement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jnu-students-body-election-on-march-22-after-4-years-2513140-2024-03-11",
-      "headline": "JNU students' body election on March 22 after 4 yearsThe Jawaharlal Nehru University Students' Union (JNUSU) polls will take place on March 22, more than four years after the last elections were held in September 2019."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/up-12th-board-exam-math-biology-question-papers-leaked-on-whatsapp-uttar-pradesh-2508890-2024-03-01",
-      "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
-      "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     }
   ]
 }
