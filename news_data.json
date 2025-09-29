@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-new-rules-claim-settlement-of-deceased-account-holders-will-nominee-15-days-penalty-2795362-2025-09-29",
+      "headline": "RBI simplifies process for claim settlement of deceased account holdersThe new framework by the Reserve Bank of India (RBI) has been introduced to remove the confusion caused by different practices followed by banks earlier."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/personal-finance/story/when-will-the-8th-pay-commission-be-implemented-here-is-what-you-should-know-2795162-2025-09-29",
       "headline": "When will the 8th Pay Commission be implemented? Here's what you should knowThe Pay Commission affects much more than basic salaries. It influences allowances, pensions, and long-term financial security. In times of rising inflation, employees and pensioners are especially keen for the Commission's work to begin."
@@ -54,14 +59,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-opens-142-points-higher-nifty-above-24500-bel-gains-2-percent-2794982-2025-09-29",
       "headline": "Sensex opens 142 points higher, Nifty above 24,500; BEL gains 2%The S&P BSE Sensex added 114.15 points to\u00a080,540.61, while the NSE Nifty50 gained 36.45 points to\u00a024,691.15 as of 9:24 am.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/arattai-zoho-ipo-stock-market-debut-founder-sridhar-vembu-says-listing-clash-company-vision-bharat-2794978-2025-09-29",
-      "headline": "Arattai success proves why Zoho won't rush going public, says Sridhar VembuIn a post on X, Zoho founder Sridhar Vembu said that some of Zoho's key projects, such as its messaging app Arattai, would have never been built under the financial pressures faced by public companies."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/allu-arjun-wishes-cutie-wife-sneha-reddy-with-vacation-pics-2795332-2025-09-29",
+      "headline": "Allu Arjun wishes cutie wife Sneha Reddy with vacation pics Actor Allu Arjun celebrated wife Sneha Reddy's birthday with a heartfelt social media wish. The actor shared scenic pictures from their vacation."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/saad-bilgrami-several-dhadak-2-scenes-left-him-emotional-crying-after-shoot-2795323-2025-09-29",
@@ -151,23 +156,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranbir-kapoor-to-commence-shoot-for-sandeep-reddy-vanga-animal-park-in-2027-2795151-2025-09-29",
       "headline": "Ranbir Kapoor to commence shoot for Sandeep Reddy Vanga's Animal Park in 2027 Actor Ranbir Kapoor announced that the shoot for Animal Park will begin in 2027. This update comes as he prepares for two major film releases in 2026, signalling a busy schedule ahead."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-kannada-12-kichcha-sudeep-onti-vs-jenti-twist-audience-voting-2795121-2025-09-29",
-      "headline": "Bigg Boss Kannada 12 goes on air, Kichcha Sudeep introduces nineteen contestants Bigg Boss Kannada 12 returns with Kichcha Sudeep as the host and a new 'Onti vs Janti' twist, pitting solo and duo contestants against each other. "
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-to-impose-100-tariff-on-films-made-outside-country-trump-says-movie-making-business-has-been-stolen-2795322-2025-09-29",
       "headline": "Trump slaps 100% tariff on non-US made films, says other countries 'stole' businessTrump said he will be imposing a 100% tariff on any and all movies that are made outside the United States."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/health/story/ozempic-approved-in-india-novo-nordisk-india-head-calls-it-much-needed-2795317-2025-09-29",
-      "headline": "Ozempic approved in India: Novo Nordisk India head calls it 'much needed'As India grapples with a surge in lifestyle-related illnesses, the approval of Ozempic marks more than just a new diabetes drug; it signals a shift toward modernising chronic disease care. Calling it a \"much needed move,\" Novo Nordisk India's managing director welcomed the decision as a timely intervention. "
+      "headline": "Ozempic approved in India, Novo Nordisk India head says 'much needed'As India grapples with a surge in lifestyle-related illnesses, the approval of Ozempic marks more than just a new diabetes drug; it signals a shift toward modernising chronic disease care. Calling it a \"much needed move,\" Novo Nordisk India's managing director welcomed the decision as a timely intervention. "
     },
     {
       "sentiment": "positive",
@@ -216,53 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-pakistan-asia-cup-defeat-pak-fans-journalist-former-cricketers-blast-haris-rauf-salman-ali-agha-trophy-mohsin-naqvi-2795247-2025-09-29",
-      "headline": "India humare baap hai: Pakistanis roast cricket team after Asia Cup lossFrom fans to former cricketers to journalists, Pakistanis are blasting their team and players, left, right and centre, after the team's loss to India in the Asia Cup final. There's a storm of anger, memes, and soul-searching that is laying bare the deep crisis in Pakistan cricket."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/food-delivery-worker-escapes-after-immigration-agents-chase-him-viral-video-2795278-2025-09-29",
-      "headline": "Viral video: Food delivery worker's daring escape as US immigration agents chase himA video of nearly 10 Immigration agents chasing a food delivery worker in Chicago went viral, sparking debate over enforcement methods."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rishab-shetty-kantara-chapter-1-chennai-event-cancelled-after-stampede-at-vijays-rally-2795314-2025-09-29",
-      "headline": "Rishab Shetty's Kantara Chennai event cancelled after stampede at Vijay's rallyRishab Shetty's 'Kantara Chapter 1' promotional event was cancelled in Chennai after a stampede at Vijay's rally left 41 dead. The production house shared a statement and condemned the tragic incident. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-supreme-leader-khamenei-adviser-yahya-rahim-safavi-says-tehran-should-join-saudi-pakistani-defense-pact-israel-us-trump-2795255-2025-09-29",
-      "headline": "Iran should join Pak-Saudi defence pact, says Khamenei's top aideA senior adviser to Iran's Supreme Leader, Ayatollah Ali Khamenei, urged Tehran to join the new Saudi-Pakistani defence pact, calling it a positive step for regional security. Major General Yahya Rahim Safavi suggested Iran, Iraq, and other nations form a broader Islamic alliance amid the US' shifting focus to Asia-Pacific."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/what-the-us-wants-the-pakistan-dictator-playbook-asim-munir-donald-trump-2795132-2025-09-29",
-      "headline": "What the US wants \u2013 The Pakistan dictator playbookFrom Yahya Khan to Pervez Musharraf, Pakistan's army chiefs have played Washington's game with precision. Their true loyalty, it seems, has always been to the US playbook, not the people they rule."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kantara-chapter-1-tribal-pact-land-conflict-rishab-shetty-kannada-film-2795246-2025-09-29",
-      "headline": "Before Kantara Chapter 1, here's a recap and guide to world of Rishab Shetty's film'Kantara: Chapter 1', written, directed and starring Rishab Shetty, is slated for a grand release on October 2. Ahead of the film's release, here is a recap of 'Kantara', which took Kannada cinema to global stardom."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/an-og-love-letter-when-pawan-kalyan-delivered-fans-said-thank-you-2795148-2025-09-29",
-      "headline": "An OG love letter: When Pawan Kalyan delivered, fans said thank youThe release of 'They Call Him OG' marks the triumphant return of Pawan Kalyan, rekindling the passion of his devoted fans across India with a powerful blend of style and emotion. This gangster epic is not just a film but a heartfelt celebration of a two-decade-long bond between the star and his unwavering audience."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india-today-insight/story/karur-stampede-how-the-deaths-in-karur-stain-tvk-chief-vijays-prospects-2795159-2025-09-29",
-      "headline": "How the deaths in Karur stain TVK chief Vijay's prospectsThe stampede deaths during filmstar Vijay's Karur rally cast a shadow on his political ambitions, besides raising uncomfortable questions on the priorities of celebrity-politicians during their rallies in Tamil Nadu."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/one-man-many-trades-who-is-mohsin-naqvi-pcb-acc-chairman-sidestepped-indian-cricket-team-asim-munir-shehbaz-sharif-aide-us-visit-2795208-2025-09-29",
-      "headline": "Who is Mohsin Naqvi? A trophy chor with many chairs in PakistanThe victorious Indian cricket team had to celebrate without the Asia Cup trophy as Asian Cricket Council (ACC) Chairman Mohsin Naqvi left the ground with the prize. Naqvi isn't just ACC Chairman, he is also the head of the Pakistan Cricket Board (PCB) and Pakistani Interior Minister. Here's all about trophy chor Naqvi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/arattai-app-explodes-100x-in-3-days-as-sign-ups-soar-from-3000-to-350000-daily-story-in-5-points-2795057-2025-09-29",
-      "headline": "Arattai app explodes 100x in 3 days as sign-ups soar from 3,000 to 350,000 dailyArattai, from Zoho is seeing a massive boost in popularity. The app has recorded a jump in daily sign-ups from 3,000 to 350,000 in just three days. Some users are also calling it a potential WhatsApp killer."
+      "url": "https://www.indiatoday.in/lifestyle/food/story/why-tea-shop-culture-kolkata-kerala-still-matters-in-india-and-beyond-2795250-2025-09-29",
+      "headline": "Why tea shop culture still matters in India and beyondAs urban India embraces slick, air-conditioned tea cafes, and even highbrow tea lounges, the old-school tea shop raises a question: Is the humble tea shop still relevant in today's India?"
     },
     {
       "sentiment": "positive",
@@ -271,16 +226,71 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/food-delivery-worker-escapes-after-immigration-agents-chase-him-viral-video-2795278-2025-09-29",
+      "headline": "Viral video: Food delivery worker's daring escape as US immigration agents chase himA video of nearly 10 Immigration agents chasing a food delivery worker in Chicago went viral, sparking debate over enforcement methods."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-pakistan-asia-cup-defeat-pak-fans-journalist-former-cricketers-blast-haris-rauf-salman-ali-agha-trophy-mohsin-naqvi-2795247-2025-09-29",
+      "headline": "India humare baap hai: Pakistanis roast cricket team after Asia Cup lossFrom fans to former cricketers to journalists, Pakistanis are blasting their team and players, left, right and centre, after the team's loss to India in the Asia Cup final. There's a storm of anger, memes, and soul-searching that is laying bare the deep crisis in Pakistan cricket."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/gut-health-is-the-first-step-to-weight-management-or-detox-nutritionists-2795248-2025-09-29",
+      "headline": "Gut health is the first step to weight management, not detox: NutritionistsAt the AajTak Health Summit, experts emphasised returning to basics for true wellness. They warned against common diet myths and highlighted the vital role of gut health and balanced nutrition."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kantara-chapter-1-tribal-pact-land-conflict-rishab-shetty-kannada-film-2795246-2025-09-29",
+      "headline": "Before Kantara Chapter 1, here's a recap and guide to world of Rishab Shetty's film'Kantara: Chapter 1', written, directed and starring Rishab Shetty, is slated for a grand release on October 2. Ahead of the film's release, here is a recap of 'Kantara', which took Kannada cinema to global stardom."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india-today-insight/story/karur-stampede-how-the-deaths-in-karur-stain-tvk-chief-vijays-prospects-2795159-2025-09-29",
+      "headline": "How the deaths in Karur stain TVK chief Vijay's prospectsThe stampede deaths during filmstar Vijay's Karur rally cast a shadow on his political ambitions, besides raising uncomfortable questions on the priorities of celebrity-politicians during their rallies in Tamil Nadu."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rishab-shetty-kantara-chapter-1-chennai-event-cancelled-after-stampede-at-vijays-rally-2795314-2025-09-29",
+      "headline": "Rishab Shetty's Kantara Chennai event cancelled after stampede at Vijay's rallyRishab Shetty's 'Kantara Chapter 1' promotional event was cancelled in Chennai after a stampede at Vijay's rally left 41 dead. The production house shared a statement and condemned the tragic incident. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/an-og-love-letter-when-pawan-kalyan-delivered-fans-said-thank-you-2795148-2025-09-29",
+      "headline": "An OG love letter: When Pawan Kalyan delivered, fans said thank youThe release of 'They Call Him OG' marks the triumphant return of Pawan Kalyan, rekindling the passion of his devoted fans across India with a powerful blend of style and emotion. This gangster epic is not just a film but a heartfelt celebration of a two-decade-long bond between the star and his unwavering audience."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/bodoland-territorial-region-election-assam-bjp-loses-10-year-winning-streak-hagrama-mohilary-bpf-sweeps-2025-btc-elections-2795099-2025-09-29",
       "headline": "Who disrupted BJP's 10-year winning streak in Assam?Assam, where the BJP has of late enjoyed an uninterrupted electoral run since 2016, has faced the first defeat as Hagrama Mohilary's Bodo People's Front (BPF) swept the 2025 Bodoland Territorial Council (BTC) elections. The sweep by Mohilary's BPF has disrupted the BJP's dominance, just ahead of the Assam Assembly election."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-suryakumar-yadav-hails-pm-narendra-modi-operation-sindoor-tweet-2795216-2025-09-29",
-      "headline": "Suryakumar praises PM Modi's Op Sindoor post after Asia Cup win: He bats on front footIndian captain Suryakumar Yadav expressed gratitude for PM Modi's encouraging words after India's Asia Cup triumph. The praise has boosted the team's morale ahead of future challenges."
+      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-tenant-recovers-rs-2-6-lakh-security-deposit-after-dispute-with-landlord-shares-how-on-reddit-2795307-2025-09-29",
+      "headline": "Bengaluru tenant recovers Rs 2.6 lakh deposit after dispute with landlord, shares howIn the post shared on r/Bangalorerentals, the tenant said that he had rented a 3.5 BHK apartment for Rs 55,000 a month during the Covid-19 period, but later found himself in conflict with the flat owner, a retired Army officer.  "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-supreme-leader-khamenei-adviser-yahya-rahim-safavi-says-tehran-should-join-saudi-pakistani-defense-pact-israel-us-trump-2795255-2025-09-29",
+      "headline": "Iran should join Pak-Saudi defence pact, says Khamenei's top aideA senior adviser to Iran's Supreme Leader, Ayatollah Ali Khamenei, urged Tehran to join the new Saudi-Pakistani defence pact, calling it a positive step for regional security. Major General Yahya Rahim Safavi suggested Iran, Iraq, and other nations form a broader Islamic alliance amid the US' shifting focus to Asia-Pacific."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/rinku-hooda-sundar-singh-gurjar-gold-silver-mens-javelin-f46-world-para-athletics-2795361-2025-09-29",
+      "headline": "World Para Athletics Championships: Javelin star Rinku Hooda bags India's 2nd gold Rinku Hooda and Sundar Singh Gurjar produced a historic one-two finish in the men's javelin throw F46 at the World Para Athletics Championships."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-final-india-beat-pakistan-tilak-varma-shivam-dube-conversation-2795348-2025-09-29",
+      "headline": "Pakistan players were saying lot of things, I wanted my bat to respond: Tilak Varma Pakistan players had \"a lot to say\" to Tilak Varma as he walked out to bat in the Asia Cup final, spurring the young Indian batter to play one of the most defining innings of his career so far in the Asia Cup final."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohammad-amir-emotional-after-pakistan-asia-cup-final-loss-india-2795346-2025-09-29",
+      "headline": "Watch: Mohammad Amir nearly brought to tears after Pakistan's Asia Cup final loss Mohammad Amir was nearly brought to tears after Pakistan lost the Asia Cup final to India. His reflections highlight Pakistan's batting failures and praise India's Tilak Varma's composure."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-chamari-athapaththu-womens-world-cup-asia-team-trophy-2795331-2025-09-29",
@@ -318,18 +328,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kapil-dev-interview-focus-on-cricket-not-politics-after-india-pakistan-asia-cup-final-2795230-2025-09-29",
-      "headline": "Stick to sports: Kapil Dev opens up on India-Pakistan controversy in Asia Cup In an interview with India Today, legendary India captain Kapil Dev urged that cricket remain free from political interference after India's five-wicket win over Pakistan in the Asia Cup final.\r\n"
+      "url": "https://www.indiatoday.in/sports/cricket/video/india-played-great-cricket-and-played-like-champions-now-move-on-kapil-dev-2795287-2025-09-29",
+      "headline": "India played great cricket and played like champions, now move on: Kapil Dev Former India captain, Kapil Dev wants cricket to move on following the controversial Asia Cup 2025 campaign, which saw many off-field matters take the spotlight as India went on to beat Pakistan in the final. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-suryakumar-yadav-hails-pm-narendra-modi-operation-sindoor-tweet-2795216-2025-09-29",
-      "headline": "Suryakumar praises PM Modi's Op Sindoor post after Asia Cup win: He bats on front foot Indian captain Suryakumar Yadav expressed gratitude for PM Modi's encouraging words after India's Asia Cup triumph. The praise has boosted the team's morale ahead of future challenges."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-denied-asia-cup-trophy-mohsin-naqvi-celebration-2795157-2025-09-29",
-      "headline": "Silver stolen but spirit of gold: Champions India glitter despite Mohsin Naqvi heist After being denied of their moment in the spotlight by a lame attempt from PCB chief Mohsin Naqvi, the Indian team showed, through humour and passion, that their spirit will not be dimmed by any underhand tactics and celebrated their Asia Cup win. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-pakistan-asia-cup-defeat-pak-fans-journalist-former-cricketers-blast-haris-rauf-salman-ali-agha-trophy-mohsin-naqvi-2795247-2025-09-29",
+      "headline": "India humare baap hai: Pakistanis roast cricket team after Asia Cup loss From fans to former cricketers to journalists, Pakistanis are blasting their team and players, left, right and centre, after the team's loss to India in the Asia Cup final. There's a storm of anger, memes, and soul-searching that is laying bare the deep crisis in Pakistan cricket."
     },
     {
       "sentiment": "positive",
@@ -340,21 +345,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-tilak-varma-gifts-autographed-cap-lokesh-nara-chandrababu-naidu-2795256-2025-09-29",
       "headline": "Watch: After Asia Cup win, Tilak Varma gifts signed cap to Andhra Pradesh minister Tilak Varma made a heartfelt gesture, giving away an autographed cap to the Andhra Pradesh cabinet minister, Lokesh Nara following his heroic knock at the Asia Cup."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kapil-dev-interview-focus-on-cricket-not-politics-after-india-pakistan-asia-cup-final-2795230-2025-09-29",
-      "headline": "Stick to sports: Kapil Dev opens up on India-Pakistan controversy in Asia Cup In an interview with India Today, legendary India captain Kapil Dev urged that cricket remain free from political interference after India's five-wicket win over Pakistan in the Asia Cup final.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-2025-suryakumar-yadav-hails-pm-narendra-modi-operation-sindoor-tweet-2795216-2025-09-29",
-      "headline": "Suryakumar praises PM Modi's Op Sindoor post after Asia Cup win: He bats on front foot Indian captain Suryakumar Yadav expressed gratitude for PM Modi's encouraging words after India's Asia Cup triumph. The praise has boosted the team's morale ahead of future challenges."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-denied-asia-cup-trophy-mohsin-naqvi-celebration-2795157-2025-09-29",
-      "headline": "Silver stolen but spirit of gold: Champions India glitter despite Mohsin Naqvi heist After being denied of their moment in the spotlight by a lame attempt from PCB chief Mohsin Naqvi, the Indian team showed, through humour and passion, that their spirit will not be dimmed by any underhand tactics and celebrated their Asia Cup win. "
     }
   ],
   "education": [
