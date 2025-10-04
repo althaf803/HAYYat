@@ -64,6 +64,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/sunny-sanskari-ki-tulsi-kumari-box-office-varun-dhawan-janhvi-kapoor-rom-com-faces-kantara-chapter-1-clash-2797537-2025-10-04",
+      "headline": "Sunny Sanskari box office Day 2: Varun, Janhvi rom-com faces Kantara Chapter 1 clash Varun Dhawan's 'Sunny Sanskari Ki Tulsi Kumari' earned Rs 9.25 crore on Day 1 and Rs 5.25 crore on Day 2, bringing its total to Rs 14.50 crore. However, the rom-com struggled against Rishab Shetty's 'Kantara: Chapter 1'."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/actors-vijay-deverakonda-and-rashmika-mandanna-get-engaged-wedding-set-for-february-2026-2797479-2025-10-03",
       "headline": "Vijay Deverakonda, Rashmika Mandanna are engaged, wedding in February: Reports Actors Vijay Deverakonda and Rashmika Mandanna got engaged in a private ceremony attended only by family members, according to reports. Their wedding is reportedly set for February 2026."
     },
@@ -151,11 +156,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/bollywood/story/akshay-kumar-says-his-daughter-was-asked-for-nude-photos-during-video-game-2797227-2025-10-03",
       "headline": "Daughter was asked for nudes during video game: Akshay Kumar recalls cyber horror Akshay Kumar has recalled an incident when his daughter was asked to send nude photos while playing video game a few months back. He urged mandatory cyber period in schools at a recent event."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/bhagwat-chapter-one-raakshas-trailer-jitendra-kumar-new-role-crime-thriller-zee5-2797194-2025-10-03",
-      "headline": "Bhagwat Chapter One trailer: Jitendra Kumar sheds good guy image in crime thriller The trailer of Bhagwat Chapter One Raakshas starring Arshad Warsi and Jitendra Kumar is released ahead of its Zee5 premiere on October 17. The film delves into crime and psychological drama set in Uttar Pradesh, promising a gripping narrative."
     }
   ],
   "general news": [
@@ -255,9 +255,9 @@
       "headline": "Grammy winner Tyla to make her India debut in MumbaiKnown for her hit single Water and energetic performances, Tyla will headline the festival, which also features Lil Yachty, Charlotte de Witte, and Alok. The Mumbai edition is expected to draw over 60,000 attendees."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/children-under-2-years-should-not-be-given-cough-syrup-centres-reminder-amid-deaths-in-2-states-2797339-2025-10-03",
-      "headline": "No cough syrup for children under 2, Centre warns after deaths in 2 statesAt least 11 children have died in Madhya Pradesh and Maharashtra amid fears of contaminated cough syrups, but Union Health Ministry testing found no toxic chemicals in the samples. "
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-treasury-considers-1-coin-featuring-trump-for-americas-250th-anniversary-glbs-2797522-2025-10-04",
+      "headline": "US treasury considers $1 coin featuring Trump for America's 250th anniversaryThe US Treasury is considering making a $1 coin featuring President Donald Trump to commemorate 250 years since the declaration of American independence in 2026. "
     },
     {
       "sentiment": "positive",
@@ -266,21 +266,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-treasury-considers-1-coin-featuring-trump-for-americas-250th-anniversary-glbs-2797522-2025-10-04",
-      "headline": "US treasury considers $1 coin featuring Trump for America's 250th anniversaryThe US Treasury is considering making a $1 coin featuring President Donald Trump to commemorate 250 years since the declaration of American independence in 2026. "
+      "url": "https://www.indiatoday.in/sports/athletics/story/world-para-athletics-championships-stray-dog-bites-coaches-jln-stadium-delhi-2797528-2025-10-04",
+      "headline": "Stray dogs bite foreign coaches at World Para Athletics Championships in DelhiTwo coaches from Kenya and Japan were bitten by stray dogs in separate incidents at the World Para Athletics Championships in Delhi. Both received hospital treatment and are out of danger, as organisers scrambled to reinforce safety measures at the venue."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/pm-modi-unveils-pm-setu-skill-labs-student-schemes-education-reforms-worth-rs-62000-crore-2797453-2025-10-03",
-      "headline": "PM Modi to launch Rs 62,000 crore youth-focused projects in BiharPrime Minister Narendra Modi has unveiled youth-focused initiatives worth more than Rs 62,000 crore. The programmes include skilling, education loans, innovation hubs and scholarships, with Bihar at the centre of these efforts."
+      "url": "https://www.indiatoday.in/health/story/child-deaths-cough-syrup-safety-madhya-pradesh-rajasthan-tests-no-toxic-chemicals-2797364-2025-10-04",
+      "headline": "What are DEG and EG, the cough syrup contaminants linked to child deaths in MP?Recent child deaths in Madhya Pradesh and Rajasthan raised concerns over cough syrup safety. Health authorities found no toxic contaminants, but experts warn against irrational syrup use in young children."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/why-are-cars-heavier-than-bikes-rahul-gandhis-analogy-draws-bjps-gibberish-jibe-2797338-2025-10-03",
-      "headline": "Why are cars heavier than bikes? Rahul Gandhi's analogy draws BJP's 'gibberish'\u00a0jibeCongress leader Rahul Gandhi's explanation on why cars are heavier than motorcycles during a talk has sparked a political row. Linking vehicle weight to engine safety and electric mobility, Gandhi's remarks were mocked by BJP IT chief Amit Malviya, who called them \"gibberish\"."
+      "url": "https://www.indiatoday.in/sports/cricket/story/renuka-singh-return-india-womens-world-cup-pakistan-match-2797507-2025-10-04",
+      "headline": "Renuka Singh to return against Pakistan? Saba Karim opens up on India's key pacerFormer wicketkeeper Saba Karim suggested India might bring back Renuka Singh for Sunday's Women's World Cup clash against Pakistan, with young Kranti Gaud potentially making way. "
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-beat-afghanistan-sharjah-t20i-rashid-khan-four-wickets-2797536-2025-10-04",
+      "headline": "AFG vs BAN: Rashid Khan rattles Bangladesh, but Nurul, Rishad seal tense chase Bangladesh managed to pull through after a dramatic middle-order collapse caused by Rashid Khan to take the lead in the three-match series against Afghanistan."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/renuka-singh-return-india-womens-world-cup-pakistan-match-2797507-2025-10-04",
@@ -333,8 +338,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/england-spinner-linsey-smith-three-wickets-womens-world-cup-win-south-africa-2797460-2025-10-03",
-      "headline": "Linsey Smith after wrecking South Africa in Guwahati: Opening the bowling suits me Women's World Cup 2025: England spinner Linsey Smith took 3 wickets for 7 runs to help bowl out South Africa for 69 and guide England to a 10-wicket win in Guwahati. "
+      "url": "https://www.indiatoday.in/sports/athletics/video/usain-bolt-india-visit-cricket-connection-virat-kohli-2797491-2025-10-03",
+      "headline": "Usain Bolt's cricket connection: Would have been a cricketer if not for sprinting Usain Bolt said, in an exclusive interaction with India Today, that he would have been a cricketer if he hadn't taken up sprinting. Bolt spoke about his experience being in India and much more during the interaction. "
     },
     {
       "sentiment": "positive",
@@ -359,7 +364,112 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-spinner-linsey-smith-three-wickets-womens-world-cup-win-south-africa-2797460-2025-10-03",
-      "headline": "Linsey Smith after wrecking South Africa in Guwahati: Opening the bowling suits me Women's World Cup 2025: England spinner Linsey Smith took 3 wickets for 7 runs to help bowl out South Africa for 69 and guide England to a 10-wicket win in Guwahati. "
+      "headline": "Linsey Smith after wrecking South Africa in Guwahati: Opening the bowling suits meWomen's World Cup 2025: England spinner Linsey Smith took 3 wickets for 7 runs to help bowl out South Africa for 69 and guide England to a 10-wicket win in Guwahati. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/indian-womens-cricket-team-snake-sighting-world-cup-training-colombo-2797437-2025-10-03",
+      "headline": "Snake grabs spotlight at India women's training before Pakistan gameIndia's training ahead of their Women's World Cup clash against Pakistan saw an unusual interruption when a harmless rat snake appeared at the R Premadasa Stadium, briefly sparking amusement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-dhruv-jurel-india-good-soldier-test-batter-ahmedabad-2797439-2025-10-03",
+      "headline": "Ready for battle: Good soldier Dhruv Jurel shows why he deserves India Test spotBeing a good soldier for his side, Dhruv Jurel has made sure he is always battle ready for his team when the opportunity is presented to him. Now, with his hundred in Ahmedabad, Jurel has staked his claim to be in the Indian team as a pure batter. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/india-vs-west-indies-dhruv-jurel-privileged-squad-place-playing-xi-no-focus-press-conference-2797436-2025-10-03",
+      "headline": "Privilege to even be in India Test squad, not focused on place in XI: Dhruv JurelIND vs WI: India wicketkeeper-batter and Ahmedabad Test century hero Dhruv Jurel emphasised that he considers getting a spot inj the India Test squad as a privilege in itself, and emphasised that he is not simply focused on getting a spot in the Playing XI."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-kl-rahul-test-century-mental-switch-abhishek-nayar-overseas-form-2797429-2025-10-03",
+      "headline": "Feeling at home: KL Rahul reflects on mental switch after Ahmedabad Test tonKL Rahul ended an eight-year wait for a home Test century with a composed 100 in Ahmedabad, reflecting on his mental switch in batting approach that finally made him feel at ease in Indian conditions again."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vidarbha-dominate-irani-cup-yash-thakur-four-wicket-haul-lead-2797431-2025-10-03",
+      "headline": "Vidarbha in command vs Rest of India after Yash Thakur 4-wicket haulVidarbha are firmly in control of the Irani Cup clash against Rest of India, holding a commanding 224-run lead after bowling out their opponents for 214 in the first innings. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-women-cricket-heavy-defeat-england-womens-world-cup-2025-2797412-2025-10-03",
+      "headline": "South Africa much better than 69: Wolvaardt wants to forget horror day vs EnglandSouth Africa suffered a heavy 10-wicket loss to England in their Women's World Cup 2025 opener, being bowled out for just 69. Captain Laura Wolvaardt urged her team to forget the defeat quickly and bounce back against New Zealand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-kl-rahul-test-century-mental-switch-abhishek-nayar-overseas-form-2797429-2025-10-03",
+      "headline": "Feeling at home: KL Rahul reflects on mental switch after Ahmedabad Test tonKL Rahul ended an eight-year wait for a home Test century with a composed 100 in Ahmedabad, reflecting on his mental switch in batting approach that finally made him feel at ease in Indian conditions again."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vidarbha-dominate-irani-cup-yash-thakur-four-wicket-haul-lead-2797431-2025-10-03",
+      "headline": "Vidarbha in command vs Rest of India after Yash Thakur 4-wicket haulVidarbha are firmly in control of the Irani Cup clash against Rest of India, holding a commanding 224-run lead after bowling out their opponents for 214 in the first innings. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-women-cricket-heavy-defeat-england-womens-world-cup-2025-2797412-2025-10-03",
+      "headline": "South Africa much better than 69: Wolvaardt wants to forget horror day vs EnglandSouth Africa suffered a heavy 10-wicket loss to England in their Women's World Cup 2025 opener, being bowled out for just 69. Captain Laura Wolvaardt urged her team to forget the defeat quickly and bounce back against New Zealand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/australia-vs-india-virat-kohli-rohit-sharma-selection-bcci-2797401-2025-10-03",
+      "headline": "Kohli, Rohit likely for Australia tour; squads to be picked on October 4: ReportVirat Kohli and Rohit Sharma are likely to be part of the ODI squad for the upcoming Australia tour. The selectors are set to sitdown on Saturday, October 4 for selecting the squads for the upcoming tours with some key decisions set to be made. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/marufa-akter-lasith-malinga-bangladesh-womens-world-cup-2025-pakistan-defeat-2797386-2025-10-03",
+      "headline": "Best ball of the Women's World Cup? Malinga hails Marufa Akter's beauty vs PakistanBangladesh pacer Marufa Akter stole the spotlight in the Women's World Cup 2025, claiming key early wickets against Pakistan and earning praise from legends Lasith Malinga and Mithali Raj. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rajasthan-royals-revamp-rahul-dravid-exit-sangakkara-head-coach-2797359-2025-10-03",
+      "headline": "After Rahul Dravid's exit, RR continue revamp as bowling coach exits: ReportFollowing Rahul Dravid's exit, Rajasthan Royals have initiated sweeping changes, with Sairaj Bahutule and Dishant Yagnik set to leave the franchise. RR finished 9th on the points table last season in the IPL. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/england-women-dominate-south-africa-10-wicket-win-womens-world-cup-guwahati-2797341-2025-10-03",
+      "headline": "England make a mockery of South Africa in Guwahati to become table toppersFour-time champions England began their Women's World Cup campaign in style, dismantling South Africa for 69 and cruising to a 10-wicket win with 215 balls to spare. The victory, England's third-biggest in World Cup history by balls remaining,"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/dhruv-jurel-maiden-test-hundred-dedication-indian-army-ahmedabad-vs-west-indies-2797336-2025-10-03",
+      "headline": "Fifty celebration for dad, hundred for army: Jurel after Ahmedabad centuryDhruv Jurel revealed that he dedicated his maiden Test hundred to the Indian army after he pulled off a unique celebration after reaching the landmark. Jurel helped India maintain control over West Indies on Day 2 of the Ahmedabad Test. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-1st-test-day-2-score-dhruv-jurel-kl-rahul-ravindra-jadeja-2797307-2025-10-03",
+      "headline": "1st Test: Rahul, Jurel and Jadeja centuries bury toothless West IndiesIndia vs West Indies, 1st Test: KL Rahul, Dhruv Jurel and Ravindra Jadeja hit hundreds as West Indies paid the price for not being proactive on the field. India reached Stumps on Friday at 448 for 5, leading the visitors by 286 runs in the first innings. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/kl-rahul-daughter-celebration-hundred-vs-west-indies-ahmedabad-test-2797315-2025-10-03",
+      "headline": "Was for my daughter: Rahul explains new hundred celebration during 1st TestKL Rahul revealed that his new celebration was dedicated to his daughter after getting a well-made hundred during the Ahmedabad Test against West Indies. Rahul continued his fine run with the bat with his hundred. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/dhruv-jurel-century-india-vs-west-indies-pure-batter-role-parthiv-patel-second-wicketkeeper-batter-2797302-2025-10-03",
+      "headline": "Dhruv Jurel strengthened claim for pure batter spot with century vs WI: Parthiv PatelFormer India wicketkeeper Parthiv Patel lauded Dhruv Jurel's maiden Test century against West Indies. He said the 125-run innings strengthens Jurel's case for a regular spot as a specialist batter in India's Test XI."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/dhruv-jurel-maiden-test-hundred-army-tribute-ahmedabad-west-indies-2797286-2025-10-03",
+      "headline": "Watch: Dhruv Jurel's guard of honour tribute for armyman father after maiden Test tonDhruv Jurel scored his maiden Test hundred against West Indies in Ahmedabad on Friday. His emotional guard-of-honour salute paid tribute to his father, a retired army Havildar, who fought in the Kargil War. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ravindra-jadeja-sixth-test-century-300-wickets-elite-cricket-club-2797288-2025-10-03",
+      "headline": "Ravindra Jadeja emulates Kapil Dev, Imran Khan with sixth Test hundredRavindra Jadeja joined the legendary duo of Kapil Dev and Imran Khan after racking up his sixth ODI hundred in the opening Test against the West Indies at the Narendra Modi Stadium in Ahmedabad."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/dhruv-jurel-maiden-test-century-india-vs-west-indies-ahmedabad-pure-batter-role-audition-2797265-2025-10-03",
+      "headline": "Dhruv Jurel hits first Test century vs WI, auditions for specialist batter roleDhruv Jurel strengthened his claim for a regular India Test spot with a composed maiden century against West Indies. His 190-ball effort showcased his skill, temperament, and ability to perform as a top or middle-order batter."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/west-indies-delay-second-new-ball-vs-india-ahmedabad-test-2797248-2025-10-03",
+      "headline": "Playing into hands of India: West Indies slammed for delaying 2nd new ballWest Indies' decision to delay the use of the second new ball was slammed by Abhishek Nayar, Aakash Chopra and Daren Ganga, who questioned the mentality of the visitors during the Ahmedabad Test. "
     }
   ],
   "education": [
