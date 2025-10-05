@@ -64,6 +64,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mohanlal-dadasaheb-phalke-award-kerala-felicitation-malayalam-cinema-2797959-2025-10-05",
+      "headline": "Kerala government honours Mohanlal after Dadasaheb Phalke win Kerala government honoured veteran actor Mohanlal for receiving the Dadasaheb Phalke Award. The ceremony, held in Thiruvananthapuram, was attended by Chief Minister Pinarayi Vijayan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/samay-rana-sugar-daddy-post-debate-yuzvendra-chahal-dhanashree-verma-split-divorce-2797950-2025-10-05",
+      "headline": "Dhanashree Verma shares cryptic post after Samay Raina, Yuzvendra Chahal's banter Stand-up comic Samay Rana's post referencing Yuzvendra Chahal sparked debate online. Soon after his video, Dhanshree Verma shared a cryptic post which is believed to be a dig at Raina. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-elvish-yadav-hosts-new-task-eight-nominees-eviction-weekend-ka-vaar-2797944-2025-10-05",
       "headline": "Bigg Boss 19 ep 42: Salman Khan jokes with Elvish Yadav as he appears on show Internet personality Elvish Yadav appeared on 'Bigg Boss 19' for a Weekend Ka Vaar episode. Salman Khan greeted Elvish with his catchphrase and introduced a task for contestants."
     },
@@ -146,16 +156,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/rashmika-mandanna-vijay-deverakonda-engagement-hyderabad-2025-2797681-2025-10-04",
       "headline": "Vijay Deverakonda, Rashmika Mandanna engagement: A look at their timeline Actors Rashmika Mandanna and Vijay Deverakonda got engaged at a private ceremony in Hyderabad. The couple's relationship timeline has included years of speculation and subtle public hints."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-turns-heartbreak-into-happily-ever-after-from-glitch-wish-list-2797658-2025-10-04",
-      "headline": "Taylor Swift turns heartbreak into happily ever after from Glitch to Wi$h Li$t From 'Glitch' to 'Wi$h Li$t', Taylor Swift turns heartbreak into a fairytale in 'The Life of a Showgirl', marking her most romantic era yet.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sandhya-shantaram-dies-age-of-94-2797661-2025-10-04",
-      "headline": "Veteran actor Sandhya Shantaram dies at 94 Veteran actor Sandhya Shantaram has passed away at the age of 94. She was known for her roles in films like 'Jhanak Jhanak Payal Baaje', 'Do Aankhen Barah Haath', 'Navrang', and the Marathi film 'Pinjara'."
     }
   ],
   "general news": [
@@ -167,17 +167,17 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/deaths-roads-cut-off-bridge-collapse-landslides-bengal-darjeeling-mirik-kurseong-2797872-2025-10-05",
-      "headline": "6 dead in bridge collapse in Darjeeling; heavy rain, landslides cut off roadsThe North Bengal region has been under red alert as the weather body predicted extremely heavy rain in the sub-Himalayan districts of Darjeeling, Kalimpong, Cooch Behar, Jalpaiguri, and Alipurduar until Sunday morning. "
+      "headline": "9 dead as heavy rain, landslides hit Darjeeling; roads blocked, bridges collapseThe North Bengal region has been under red alert as the weather body predicted extremely heavy rain in the sub-Himalayan districts of Darjeeling, Kalimpong, Cooch Behar, Jalpaiguri, and Alipurduar until Sunday morning. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-live-score-icc-womens-world-cup-updates-colombo-rain-2797930-2025-10-05",
+      "headline": "IND vs PAK Live: Pakistan opt to bowl, no handshakes at tossIndia (INDW) vs Pakistan (PAKW) LIVE, Women's World Cup: Pakistan win the toss and opt to bowl first in Colombo. The two captains do not shake hands at the toss."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/great-thunberg-mistreated-detention-israel-gaza-aid-flotilla-activists-deported-2797928-2025-10-05",
       "headline": "Dragged by hair, forced to kiss Israel flag: Greta Thunberg 'abused' in detentionTwo activists who took part in a flotilla seeking to deliver aid to Gaza alleged that detainees were denied clean food and water, while their belongings and medicines were seized by Israeli forces."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/operation-sindoor-20-warning-india-pakistan-conflict-pahalgam-terror-attack-asim-munir-2797842-2025-10-05",
-      "headline": "The Operation Sindoor 2.0 warningIndia's security establishment warns Field Marshal Asim Munir against adventurism. "
     },
     {
       "sentiment": "negative",
@@ -186,8 +186,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/doctor-arrested-for-prescribing-toxic-cough-syrup-linked-to-10-childrens-deaths-in-madhya-pradesh-2797849-2025-10-05",
-      "headline": "Doctor arrested after 11 children die in Madhya Pradesh from toxic cough syrupThe police have arrested Dr Praveen Soni, who prescribed the cough syrup to children, and registered a case against him and Sresun Pharmaceuticals, Tamil Nadu-based manufacturer of the 'Coldrif' syrup."
+      "url": "https://www.indiatoday.in/india/story/operation-sindoor-20-warning-india-pakistan-conflict-pahalgam-terror-attack-asim-munir-2797842-2025-10-05",
+      "headline": "The Operation Sindoor 2.0 warningIndia's security establishment warns Field Marshal Asim Munir against adventurism. "
     },
     {
       "sentiment": "positive",
@@ -216,13 +216,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/tennis-courts-slower-zverev-federer-explains-alcaraz-vs-sinner-2797945-2025-10-05",
-      "headline": "Tennis rigged for Alcaraz and Sinner? Zverev makes shocking allegationsGermany's Alexander Zverev has accused tennis tournaments of making courts that favour Jannik Sinner and Carlos Alcaraz. Zverev's allegations come only days after Roger Federer spoke about the issue."
+      "url": "https://www.indiatoday.in/india/story/doctor-arrested-for-prescribing-toxic-cough-syrup-linked-to-10-childrens-deaths-in-madhya-pradesh-2797849-2025-10-05",
+      "headline": "Doctor arrested after 11 children die in Madhya Pradesh from toxic cough syrupThe police have arrested Dr Praveen Soni, who prescribed the cough syrup to children, and registered a case against him and Sresun Pharmaceuticals, Tamil Nadu-based manufacturer of the 'Coldrif' syrup."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/ozempic-in-india-but-its-genesis-lies-in-a-1970s-experiment-how-it-was-made-2797296-2025-10-05",
       "headline": "Ozempic in India. It's genesis lies in a 1970s experimentIts origin is rooted in decades of careful research and innovative science that transformed a naturally occurring hormone into a powerful medicine."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/tennis-courts-slower-zverev-federer-explains-alcaraz-vs-sinner-2797945-2025-10-05",
+      "headline": "Tennis rigged for Alcaraz and Sinner? Zverev makes shocking allegationsGermany's Alexander Zverev has accused tennis tournaments of making courts that favour Jannik Sinner and Carlos Alcaraz. Zverev's allegations come only days after Roger Federer spoke about the issue."
     },
     {
       "sentiment": "positive",
@@ -236,11 +241,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-orange-door-campaign-ai-videos-12-cities-fan-puzzle-2797927-2025-10-05",
-      "headline": "Taylor Swift's The Life of a Showgirl sparks global orange door huntTaylor Swift launched an international promotional puzzle for her new album. Orange doors with QR codes have appeared in cities such as London and Berlin."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/story/indian-cinema-mythology-folklore-cinematic-universes-baahubali-stree-hanu-man-2797217-2025-10-05",
       "headline": "Of Gods and ghosts: How mythology and folklore power India's cinematic universesIndian filmmakers are increasingly creating cinematic universes inspired by mythology and folklore, blending traditional stories with modern narratives. This trend is reshaping Indian cinema with ambitious projects spanning films, animation, and more."
     },
@@ -251,18 +251,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-pakistan-womens-cricket-world-cup-clash-political-tensions-preview-2025-2797790-2025-10-05",
-      "headline": "Will the Asia Cup row overshadow the India-Pakistan Colombo blockbuster?Women's World Cup: India's group clash with Pakistan in Colombo goes beyond cricket, unfolding amid political tension and the lingering shadow of recent men's team controversies. While both camps are keen to keep politics out of the contest, India will look to extend their dominant record over their arch-rivals."
+      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-orange-door-campaign-ai-videos-12-cities-fan-puzzle-2797927-2025-10-05",
+      "headline": "Taylor Swift's The Life of a Showgirl sparks global orange door huntTaylor Swift launched an international promotional puzzle for her new album. Orange doors with QR codes have appeared in cities such as London and Berlin."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/cold-syrup-deaths-drug-watchdog-cdsco-action-against-coldrif-under-most-serious-offences-2797890-2025-10-05",
-      "headline": "Drug watchdog wants action against Coldrif makers under serious offences: ReportThe action has been taken in the wake of suspicion linking the death of 11 children in Madhya Pradesh and Rajasthan with this Coldrif cough syrup."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-pakistan-womens-cricket-world-cup-clash-political-tensions-preview-2025-2797790-2025-10-05",
+      "headline": "Will the Asia Cup row overshadow the India-Pakistan Colombo blockbuster?Women's World Cup: India's group clash with Pakistan in Colombo goes beyond cricket, unfolding amid political tension and the lingering shadow of recent men's team controversies. While both camps are keen to keep politics out of the contest, India will look to extend their dominant record over their arch-rivals."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education-today/featurephilia/story/dropouts-may-beat-an-iit-degree-in-the-startup-world-2797941-2025-10-05",
       "headline": "Are dropouts becoming the preferred hires over top IIT graduates?Dropping out of elite institutions like IIT is emerging as a new credential in India's startup ecosystem. Frontier tech founders are increasingly valuing curiosity, courage, and self-direction over conventional degrees, rewarding those willing to leave safe paths and forge their own way."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/cold-syrup-deaths-drug-watchdog-cdsco-action-against-coldrif-under-most-serious-offences-2797890-2025-10-05",
+      "headline": "Drug watchdog wants action against Coldrif makers under serious offences: ReportThe action has been taken in the wake of suspicion linking the death of 11 children in Madhya Pradesh and Rajasthan with this Coldrif cough syrup."
     },
     {
       "sentiment": "positive",
@@ -273,14 +278,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/israel-agreed-to-withdrawal-line-hamas-confirmation-would-trigger-ceasefire-trump-2797831-2025-10-05",
       "headline": "Israel agreed to withdrawal line, Hamas confirmation would trigger ceasefire: TrumpTrump said that as soon as Hamas gives its confirmation, a ceasefire will be effective immediately, and a prisoner exchange will begin. He also urged Hamas to \"move quickly\" to accept his peace plan for war-torn Gaza."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-man-children-jump-yamuna-wife-elopes-lover-shamli-2797885-2025-10-05",
-      "headline": "Left with no hope: UP man jumps into river with 4 children after wife elopesA man named Salman allegedly jumped into the Yamuna River with his four children after his wife eloped with another man in Shamli. Police have launched a rescue operation and begun an investigation into the tragic incident."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-womens-world-cup-no-handshake-harmanpreet-kaur-colombo-2797967-2025-10-05",
+      "headline": "India continue no-handshake policy in group clash vs Pakistan Harmanpreet Kaur's India continued their no-handshake policy during the toss ceremony ahead of their ICC Women's World Cup group-stage clash against Pakistan in Colombo on Sunday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/indian-chess-team-loses-0-5-to-usa-in-checkmate-live-arena-event-arlington-2797951-2025-10-05",
+      "headline": "India's chess stars ft Gukesh, Deshmukh stunned by Team USA in all-new live spectacle The Indian chess team suffered a surprising 0-5 loss to Team USA in the first leg of the Checkmate event. The defeat sets the stage for a dramatic second leg in India where the home team will seek redemption."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/tennis-courts-slower-zverev-federer-explains-alcaraz-vs-sinner-2797945-2025-10-05",
@@ -289,7 +299,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-live-score-icc-womens-world-cup-updates-colombo-rain-2797930-2025-10-05",
-      "headline": "India vs Pakistan Live Score: Will rain play spoilsport in Colombo? India (INDW) vs Pakistan (PAKW) LIVE, Women's World Cup: With their eyes firmly set on the Colombo skies, Harmanpreet Kaur's India will look to build on a strong start to the marquee 50-over tournament as they face Fatima Sana's Pakistan in their second match today."
+      "headline": "IND vs PAK Live: Pakistan opt to bowl, no handshakes at toss India (INDW) vs Pakistan (PAKW) LIVE, Women's World Cup: Pakistan win the toss and opt to bowl first in Colombo. The two captains do not shake hands at the toss."
     },
     {
       "sentiment": "positive",
@@ -328,13 +338,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/aakash-chopra-questions-rohit-sharma-odi-future-shubman-gill-india-captain-2797858-2025-10-05",
-      "headline": "Rohit Sharma's World Cup spot uncertain after losing India captaincy: Chopra Former Indian cricketer Aakash Chopra has raised doubts over Rohit Sharma's participation in the 2027 ODI World Cup following his removal as India's ODI captain. Shubman Gill replaced Rohit as India's new ODI captain."
+      "url": "https://www.indiatoday.in/sports/other-sports/story/heinrich-popow-interview-ewings-sarcoma-london-2012-paralympics-2796940-2025-10-05",
+      "headline": "From cancer to gold medals: Heinrich Popow's inspiring journey to greatness Heinrich Popow was diagnosed with cancer at a young age, which led to the amputation of his left leg. However, the German didn't let his condition become his weakness and etched his name in history books with his inspiring journey as a para-athlete."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/four-australia-a-players-ill-stomach-infection-india-a-kanpur-2797852-2025-10-05",
-      "headline": "Health scare in Australia A camp as four players fall ill in Kanpur The Australia A team in Kanpur faced a health setback as four players, including their captain, were affected by stomach infections during the unofficial one-day series against India A."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-squad-australia-harshit-rana-odi-t20i-2797898-2025-10-05",
+      "headline": "Gambhir's favourite: Srikkanth's dig at player after Australia tour selection Former India cricketer Kris Srikkanth has taken a dig at Harshit Rana after the pacer's selection in the tour of Australia. Srikkanth joked that Rana was Gambhir's favourite."
     },
     {
       "sentiment": "positive",
@@ -350,16 +360,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-pak-women-world-cup-colombo-weather-report-rain-toss-2797857-2025-10-05",
       "headline": "IND vs PAK, Colombo weather report: Will rain threaten much awaited clash? Women's World Cup: India are playing Pakistan in Colombo in their group-stage fixture. The match is set to be massively affected by rain."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/aakash-chopra-questions-rohit-sharma-odi-future-shubman-gill-india-captain-2797858-2025-10-05",
-      "headline": "Rohit Sharma's World Cup spot uncertain after losing India captaincy: Chopra Former Indian cricketer Aakash Chopra has raised doubts over Rohit Sharma's participation in the 2027 ODI World Cup following his removal as India's ODI captain. Shubman Gill replaced Rohit as India's new ODI captain."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/four-australia-a-players-ill-stomach-infection-india-a-kanpur-2797852-2025-10-05",
-      "headline": "Health scare in Australia A camp as four players fall ill in Kanpur The Australia A team in Kanpur faced a health setback as four players, including their captain, were affected by stomach infections during the unofficial one-day series against India A."
     }
   ],
   "education": [
