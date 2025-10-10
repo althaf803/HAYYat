@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-prabhas-kalki-2898-ad-sequel-deepika-padukone-exit-2801278-2025-10-10",
+      "headline": "Alia likely to join Prabhas's Kalki 2898 AD sequel after Deepika's exit: Report Actor Alia Bhatt is reportedly in advanced discussions to join the sequel of 'Kalki 2898 AD'. The makers had earlier cited creative and commitment differences for actor Deepika Padukone's exit from the film. "
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/varinder-ghuman-suffered-cardiac-arrest-after-routine-surgery-hospital-statement-2801238-2025-10-10",
       "headline": "Varinder Ghuman suffered cardiac arrest after routine surgery, says hospital Punjabi actor and well-known bodybuilder Varinder Singh Ghuman died following a sudden cardiac arrest after a routine shoulder surgery in Amritsar. An official statement issued by the hospital confirmed Ghuman had no prior health issues."
@@ -186,11 +191,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/bradley-cooper-margot-robbie-oceans-eleven-prequel-1960s-europe-heist-2801106-2025-10-10",
       "headline": "Bradley Cooper to join Margot Robbie for Ocean's Eleven prequel Bradley Cooper is set to star alongside Margot Robbie in a new prequel to the iconic 'Oceans Eleven'. Directed by Lee Isaac Chung, it is set in 1960s Europe. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/francia-raisa-fallout-selena-gomez-wedding-kidney-donation-2801062-2025-10-10",
-      "headline": "Francia Raisa saved Selena Gomez's life, yet missed her wedding. Here's why Actor Francia Raisa has spoken about long-standing rumours of a fallout with singer-actor Selena Gomez. In a recent interview, she commented on speculation about her missing Gomez's wedding despite saving her life in 2017. "
     }
   ],
   "general news": [
@@ -198,6 +198,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/i-dedicate-nobel-peace-prize-to-trump-for-his-support-for-our-cause-says-venezuelas-maria-corina-machado-2801223-2025-10-10",
       "headline": "I dedicate Nobel to Trump for backing our cause: Venezuela's Maria\u00a0Corina\u00a0MachadoVenezuelan opposition leader Maria Corina Machado who won the Nobel Peace Prize 2025 and ended Donald Trump's dream of winning the prize, praised the US President for supporting the Venezuelans working to establish democracy and end President Nicolas Maduro's dictatorship."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/video-how-nobel-panel-broke-news-to-maria-corina-machado-and-what-she-said-2801282-2025-10-10",
+      "headline": "Watch: How Nobel panel broke news to Maria Corina Machado and what she saidCatch the moment Maria Corina Machado learned she had won the Nobel Peace Prize\u00a0\u2014 she was stunned, but all grace and humility."
     },
     {
       "sentiment": "negative",
@@ -210,24 +215,19 @@
       "headline": "They place politics over peace: White House after Trump snubbed for Nobel 2025US President Donald Trump has been vying for the Nobel Peace Prize and has long argued that he deserved one for \"ending eight wars\"."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/india-helps-build-pakistan-destroys-afghanistan-2801225-2025-10-10",
+      "headline": "India helps build, Pakistan destroys AfghanistanIndia is giving MRI machines, CT scan machines, vaccines and \u00a0cancer medicines to help the people of Afghanistan. Pakistan has carried out air strikes across several provinces in Afghanistan."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/pakistan-cranks-up-lie-machine-claims-india-using-afghanistan-as-terror-base-2801250-2025-10-10",
       "headline": "India using Afghanistan as terror base: Rattled Pak cranks up lie machineIslamabad's military once again blames India and Afghanistan for Pakistan's own terror crisis, even as its ties with the Taliban regime reach breaking point."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/india-helps-build-pakistan-destroys-afghanistan-2801225-2025-10-10",
-      "headline": "India helps build, Pakistan destroys AfghanistanIndia is giving MRI machines, CT scan machines, vaccines and \u00a0cancer medicines to help the people of Afghanistan. Pakistan has carried out air strikes across several provinces in Afghanistan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/many-failures-on-air-india-aircraft-pilots-body-calls-for-grounding-of-all-boeing-787-lists-3-demands-2801228-2025-10-10",
-      "headline": "Failures on Air India planes: Pilots' body calls for grounding of all Boeing-787sThe Federation of Indian Pilots has cited the continuous electrical problems and a special DGCA audit for Air India aircraft for maintenance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/marco-rubio-letter-backing-maria-corina-machado-resurfaces-after-her-nobel-win-2801259-2025-10-10",
-      "headline": "Marco Rubio's letter backing Maria Corina Machado surfaces after her Nobel winThe letter\u00a0praised Maria Corina Machado for \"risking everything to rally the previously flagging spirits of the Venezuelan people.\""
+      "url": "https://www.indiatoday.in/world/story/japan-gripped-by-massive-flu-outbreak-hospitals-struggle-schools-shut-2801296-2025-10-10",
+      "headline": "Japan gripped by massive flu outbreak: Hospitals struggle,\u00a0schools\u00a0shutWith flu cases expected to peak sooner than usual, authorities are urging people, especially the elderly, young children, and those with pre-existing conditions, to get vaccinated immediately."
     },
     {
       "sentiment": "positive",
@@ -236,8 +236,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/varinder-singh-ghuman-cardiac-arrest-heart-screening-awareness-2801023-2025-10-10",
+      "headline": "World's first veg bodybuilder's death sparks calls for heart screeningsEven the fittest young adults aren't immune to heart risks. Regular check-ups, awareness of warning signs, and responsible training are essential. Fitness alone doesn't guarantee a healthy heart; prioritise cardiac health alongside workouts."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/many-failures-on-air-india-aircraft-pilots-body-calls-for-grounding-of-all-boeing-787-lists-3-demands-2801228-2025-10-10",
+      "headline": "Ground Boeing 787s: Pilots' body demands citing technical glitches, Air India reactsThe Federation of Indian Pilots has cited the continuous electrical problems and a special DGCA audit for Air India aircraft for maintenance."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/nobel-peace-prize-2025-snub-to-donald-trump-loudest-funniest-spectacle-2801165-2025-10-10",
       "headline": "Nobel Peace Prize snubs Trump, ends year's loudest, funniest spectacleThe self-proclaimed peacemaker's quest befuddled and amused the world, but the Nobel Committee didn't pay any attention."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-claims-china-wants-to-hold-whole-world-captive-rare-earth-export-controls-us-tariff-threat-2801297-2025-10-10",
+      "headline": "China wants to hold whole world captive with rare earth export controls: TrumpUS President Donald Trump described China's move on export controls as a \"sinister and hostile\" effort to gain an economic monopoly,"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-prabhas-kalki-2898-ad-sequel-deepika-padukone-exit-2801278-2025-10-10",
+      "headline": "Alia likely to join Prabhas's Kalki 2898 AD sequel after Deepika's exit: ReportActor Alia Bhatt is reportedly in advanced discussions to join the sequel of 'Kalki 2898 AD'. The makers had earlier cited creative and commitment differences for actor Deepika Padukone's exit from the film. "
     },
     {
       "sentiment": "positive",
@@ -246,8 +266,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ceasefire-agreement-in-gaza-started-announces-israeli-military-troops-being-relocated-2801068-2025-10-10",
-      "headline": "Gaza ceasefire in effect, announces Israeli military; troops being relocatedThe ceasefire came into effect at noon Israel time (2.30 pm IST). The initial de-escalation is part of a 20-point peace plan proposed by US President Donald Trump."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-appointed-india-first-mental-health-ambassador-2801185-2025-10-10",
+      "headline": "Deepika Padukone appointed as India's first Mental Health AmbassadorOn World Mental Health Day, actor Deepika Padukone has been selected as the first mental health ambassador of India. Her appointment will help widely disseminate awareness about mental health issues in India. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/marco-rubio-letter-backing-maria-corina-machado-resurfaces-after-her-nobel-win-2801259-2025-10-10",
+      "headline": "Marco Rubio's letter backing Maria Corina Machado surfaces after her Nobel winThe letter\u00a0praised Maria Corina Machado for \"risking everything to rally the previously flagging spirits of the Venezuelan people.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/aryan-khan-the-bads-of-bollywood-respectful-satire-netflix-india-top-2801216-2025-10-10",
+      "headline": "Wanted to be self-deprecating, not disrespectful: Aryan Khan on Ba***ds of BollywoodAryan Khan's directorial debut, 'The Ba***ds of Bollywood', delivered a sharp yet respectful satire on the Hindi film industry. Speaking about the show's tone, the young filmmaker said the team was careful to keep the humour self-deprecating without ever crossing into disrespect."
     },
     {
       "sentiment": "positive",
@@ -256,13 +286,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/varinder-singh-ghuman-cardiac-arrest-heart-screening-awareness-2801023-2025-10-10",
-      "headline": "World's first veg bodybuilder's death sparks calls for heart screeningsEven the fittest young adults aren't immune to heart risks. Regular check-ups, awareness of warning signs, and responsible training are essential. Fitness alone doesn't guarantee a healthy heart; prioritise cardiac health alongside workouts."
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/period-leave-is-official-in-karnataka-but-are-men-on-board-2801117-2025-10-10",
+      "headline": "Period leave is official in Karnataka. But are men on board?Karnataka has made menstrual leave official, a move hailed as a step toward gender-sensitive workplaces. But how do men really feel about it?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-appointed-india-first-mental-health-ambassador-2801185-2025-10-10",
-      "headline": "Deepika Padukone appointed as India's first Mental Health AmbassadorOn World Mental Health Day, actor Deepika Padukone has been selected as the first mental health ambassador of India. Her appointment will help widely disseminate awareness about mental health issues in India. "
+      "url": "https://www.indiatoday.in/world/story/ceasefire-agreement-in-gaza-started-announces-israeli-military-troops-being-relocated-2801068-2025-10-10",
+      "headline": "Gaza ceasefire in effect, announces Israeli military; troops being relocatedThe ceasefire came into effect at noon Israel time (2.30 pm IST). The initial de-escalation is part of a 20-point peace plan proposed by US President Donald Trump."
     },
     {
       "sentiment": "positive",
@@ -275,19 +305,9 @@
       "headline": "Was Aurangzeb India's true unifier?Pakistan minister Khawaja Asif said India was \"never truly united except under Aurangzeb\". Did the sixth Mughal emperor, under whom the dynasty reached the zenith of territorial dominance, indeed unify India? What's the historical fact?"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/aryan-khan-the-bads-of-bollywood-respectful-satire-netflix-india-top-2801216-2025-10-10",
-      "headline": "Wanted to be self-deprecating, not disrespectful: Aryan Khan on Ba***ds of BollywoodAryan Khan's directorial debut, 'The Ba***ds of Bollywood', delivered a sharp yet respectful satire on the Hindi film industry. Speaking about the show's tone, the young filmmaker said the team was careful to keep the humour self-deprecating without ever crossing into disrespect."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/islamabad-on-edge-tehreek-e-labbaik-clashes-leave-2-dead-dozens-hurt-amid-crackdown-gaza-pakistan-protest-2800928-2025-10-10",
       "headline": "Islamabad turns fortress amid Labbaik's US embassy march, 2 killed in violencePakistan's capital, Islamabad, remains tense after security personnel clashed with members of far-right outfit, Tehreek-e-Labbaik Pakistan's (TLP) in Lahore. Lakhs of TLP men attempted to march to the US Embassy in Islamabad. Containers and barricades have been put up, and the internet has been shut. The violence in the protest-march for Palestine, which will continue on Friday, left two dead and dozens injured."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/period-leave-is-official-in-karnataka-but-are-men-on-board-2801117-2025-10-10",
-      "headline": "Period leave is official in Karnataka. But are men on board?Karnataka has made menstrual leave official, a move hailed as a step toward gender-sensitive workplaces. But how do men really feel about it?"
     },
     {
       "sentiment": "positive",
@@ -296,36 +316,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-airstrikes-kabul-tehreek-e-taliban-pakistan-taliban-muttaqi-india-visit-afghanistan-pak-tensions-2800876-2025-10-10",
-      "headline": "Field Marshal Munir's tetra-crisisTwin threats from India and Afghanistan and twin insurgencies raging within, why Field Marshal Munir has his hands full. \r\n\r\n"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/kolkata-woman-pepper-spray-passengers-seat-dispute-sealdah-local-train-hauled-up-video-viral-2801046-2025-10-10",
-      "headline": "Kolkata woman sprays pepper on passengers after seat dispute, hauled up. Video viralWhen a woman was unable to secure a seat on a local train in Kolkata, she pulled out a can of pepper spray and attempted to spray it in the other passengers' faces."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/yesterday-today-and-tomorrow-pak-minister-says-afghans-have-always-backed-india-2800804-2025-10-10",
-      "headline": "Yesterday, today and tomorrow: Pak minister says Afghans have always backed IndiaKhawaja Asif's remarks come as Afghanistan Foreign Minister Amir Khan Muttaqi visits India, the first such high-level trip since the Taliban's 2021 takeover."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-2nd-test-day-1-yashasvi-jaiswal-sai-sudharsan-2801133-2025-10-10",
-      "headline": "Hungry Yashasvi Jaiswal feasts on West Indies as India post 318/2 on Day 1India vs West Indies, 2nd Test: Yashasvi Jaiswal hit another daddy hundred and remained unbeaten at stumps as India piled on 318 on the opening day. Sai Sudharsan missed out on a hundred by 13 runs, but India dominated the West Indies with the bat once again. "
+      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-prabhas-kalki-2898-ad-sequel-deepika-padukone-exit-2801278-2025-10-10",
+      "headline": "Alia likely to join Prabhas's Kalki 2898 AD sequel after Deepika's exit: ReportActor Alia Bhatt is reportedly in advanced discussions to join the sequel of 'Kalki 2898 AD'. The makers had earlier cited creative and commitment differences for actor Deepika Padukone's exit from the film. "
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/varinder-ghuman-suffered-cardiac-arrest-after-routine-surgery-hospital-statement-2801238-2025-10-10",
       "headline": "Varinder Ghuman suffered cardiac arrest after routine surgery, says hospitalPunjabi actor and well-known bodybuilder Varinder Singh Ghuman died following a sudden cardiac arrest after a routine shoulder surgery in Amritsar. An official statement issued by the hospital confirmed Ghuman had no prior health issues."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shilpa-shetty-star-studded-karwa-chauth-celebration-video-sunita-kapoor-home-2801227-2025-10-10",
-      "headline": "Shilpa Shetty gives glimpse into star-studded Karwa Chauth celebration. WatchActor Shilpa Shetty on Friday gave a glimpse into Karwa Chauth celebrations at Sunita Kapoor's home. Several well-known Bollywood personalities attended the festive event."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/kasparov-jokes-anand-chess-children-indian-chess-academy-gukesh-2801288-2025-10-10",
+      "headline": "Kasparov quips Anand's real challenge is managing India's chess children Garry Kasparov talked about Viswanathan Anand's influence on young Indian chess players. Anand's academy continues to nurture talent even as the rivalry heats up on the board."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-2025-bangladesh-vs-new-zealand-match-report-sophie-devine-2801281-2025-10-10",
+      "headline": "NZ vs BAN: New Zealand finally get off the mark as Bangladesh capitulate in Guwahati An all-round bowling performance from New Zealand helped them get off the mark and thrash Bangladesh by 100 runs in the Women's World Cup 2025 on Friday, October 10. Devine continued to be impressive with the bat for the White Ferns and found support from Brooke Halliday. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ravichandran-ashwin-full-big-bash-league-season-sydney-thunder-2801247-2025-10-10",
@@ -373,13 +383,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-2nd-test-day-1-yashasvi-jaiswal-sai-sudharsan-2801133-2025-10-10",
-      "headline": "Hungry Yashasvi Jaiswal feasts on West Indies as India post 318/2 on Day 1 India vs West Indies, 2nd Test: Yashasvi Jaiswal hit another daddy hundred and remained unbeaten at stumps as India piled on 318 on the opening day. Sai Sudharsan missed out on a hundred by 13 runs, but India dominated the West Indies with the bat once again. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-pacer-marufa-akter-cricket-journey-hardship-international-success-2801206-2025-10-10",
+      "headline": "Marufa Akter breaks down recalling dark times: Couldn't even afford new clothes Women's World Cup: Bangladesh pacer Marufa Akter said she overcame a childhood of financial struggles and social exclusion, and is now proud to make her mark on the international stage. \r\n"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shardul-thakur-mumbai-captain-ranji-trophy-opener-against-jammu-kashmir-2801108-2025-10-10",
-      "headline": "Shardul Thakur captain, Rahane and Sarfaraz in as Mumbai announce Ranji squad Shardul Thakur has been named as the new Mumbai captain as the record champions look to claim another title this season. Rahane and Sarfaraz remain as part of the squad, which includes some other big names. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-yashasvi-jaiswal-173-not-out-second-test-delhi-2025-2801210-2025-10-10",
+      "headline": "Won't play bad shots: Yashasvi Jaiswal's tea time message revealed by batting coach India batting coach Sithanshu Kothak heaped praise on Yashasvi Jaiswal and revealed the tea-time chat he had with the southpaw during Day one of the second Test against the West Indies. Jaiswal scored his 7th century on Friday, October 10. "
     },
     {
       "sentiment": "positive",
@@ -399,12 +409,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-2nd-test-day-1-yashasvi-jaiswal-sai-sudharsan-2801133-2025-10-10",
-      "headline": "Hungry Yashasvi Jaiswal feasts on West Indies as India post 318/2 on Day 1 India vs West Indies, 2nd Test: Yashasvi Jaiswal hit another daddy hundred and remained unbeaten at stumps as India piled on 318 on the opening day. Sai Sudharsan missed out on a hundred by 13 runs, but India dominated the West Indies with the bat once again. "
+      "headline": "Hungry Yashasvi Jaiswal feasts on West Indies as India post 318/2 on Day 1India vs West Indies, 2nd Test: Yashasvi Jaiswal hit another daddy hundred and remained unbeaten at stumps as India piled on 318 on the opening day. Sai Sudharsan missed out on a hundred by 13 runs, but India dominated the West Indies with the bat once again. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shardul-thakur-mumbai-captain-ranji-trophy-opener-against-jammu-kashmir-2801108-2025-10-10",
-      "headline": "Shardul Thakur captain, Rahane and Sarfaraz in as Mumbai announce Ranji squad Shardul Thakur has been named as the new Mumbai captain as the record champions look to claim another title this season. Rahane and Sarfaraz remain as part of the squad, which includes some other big names. "
+      "headline": "Shardul Thakur captain, Rahane and Sarfaraz in as Mumbai announce Ranji squadShardul Thakur has been named as the new Mumbai captain as the record champions look to claim another title this season. Rahane and Sarfaraz remain as part of the squad, which includes some other big names. "
     },
     {
       "sentiment": "positive",
@@ -438,8 +448,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wpl-2026-mega-auction-retention-rules-rtm-option-2801004-2025-10-10",
-      "headline": "WPL 2026 mega auction set for November, RTM to make debut: ReportsThe WPL 2026 mega auction, likely to be held in late November, will mark a major reset for the league, with teams allowed to retain up to five players under a new retention framework. For the first time, franchises will also have access to the RTM option."
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-training-shivaji-park-australia-odi-preparation-2801093-2025-10-10",
+      "headline": "Rohit trains at Mumbai's Shivaji Park, thousands of fans gather to watch starRohit Sharma hit the nets at Shivaji Park in Mumbai as the former India captain continued his preparations for the upcoming Australia tour. Rohit was seen playing an array of shots as fans cheered him on. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-sai-sudharsan-87-confident-silence-critics-new-delhi-test-2801065-2025-10-10",
+      "headline": "IND vs WI: Sai Sudharsan silences critics with confident 87 in Delhi TestSai Sudharsan silenced critics with a confident 87 in India's second Test against West Indies in New Delhi. His composed innings helped anchor a 193-run partnership with Yashasvi Jaiswal, easing pressure on his No. 3 spot."
     },
     {
       "sentiment": "positive",
@@ -485,16 +500,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pat-cummins-injury-australia-ashes-captaincy-andrew-mcdonald-2800914-2025-10-10",
       "headline": "Pat Cummins in tight spot: Australia wary of skipper's injury risk before AshesAustralia coach Andrew McDonald said the team is closely monitoring Pat Cummins' recovery from a lower-back injury ahead of the Ashes, with the skipper needing to start bowling at least a month before the series. \r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-madurai-stadium-inauguration-fan-touches-feet-viral-video-2800908-2025-10-10",
-      "headline": "Watch: Young fan touches MS Dhoni's feet at Madurai stadium inaugurationMS Dhoni inaugurated a new cricket stadium in Madurai on Thursday, and recieved a roaring welcome by fans. A young fan touching his feet became the highlight of the event, and the video has gone viral. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/womens-world-cup-india-vs-south-africa-richa-ghosh-defends-top-order-batters-2800870-2025-10-10",
-      "headline": "Richa Ghosh backs India's top-order despite SA loss: One match doesn't define themIndia batter Richa Ghosh emphasised that the side's top-order batters all have immense quality, and backed them amidst criticism for yet another let-down during their loss to South Africa in the Women's World Cup clash on October 9. "
     }
   ],
   "education": [
