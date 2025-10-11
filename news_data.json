@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/filmfare-awards-2025-winners-full-list-laapata-ladies-zeenat-aman-nitanshi-goel-lakshya-shah-rukh-khan-karan-johar-2801633-2025-10-11",
+      "headline": "Filmfare Awards 2025 winners: Who took home the big trophies? Full list inside 'Laapataa Ladies', starring Pratibha Ranta and Nitanshi Goel, clinched the majority of awards at the 71st Filmfare Awards 2025. The star-studded ceremony is being held in Ahmedabad."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-weekend-ka-vaar-written-updates-salman-khan-amaal-mallik-tanya-mittal-2801645-2025-10-11",
       "headline": "Bigg Boss 19 Weekend Ka Vaar: Salman denies favouring Amaal, exposes Tanya Actor Salman Khan addressed allegations of being partial towards singer Amaal Mallik in 'Bigg Boss 19' on Weekend Ka Vaar. He also exposed spiritual influencer Tanya Mittal's game to the rest of the contestants. "
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/standpoint/story/kantara-chapter-1-rishab-shetty-performance-devotion-cinematic-brilliance-review-2801274-2025-10-11",
       "headline": "A love letter to Kantara Chapter 1: An unforgettable theatrical experience 'Kantara Chapter 1' has grossed over Rs 500 crore at the worldwide box office. But for those who truly loved the film, it means more than just pride in the number \u2014 it's about the emotions the film leaves you with. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/decoding-karan-johar-homebound-question-what-is-theatre-worthy-anymore-2801176-2025-10-11",
-      "headline": "Decoding Karan Johar's Homebound question: What's theatre-worthy anymore? After 'Homebound's' critical acclaim but box office failure, Karan Johar reflected on whether passion-driven cinema still has space in theatres. IndiaToday.in spoke to trade experts who weighed in on the balance between art and commerce, the changing post-pandemic audience, and what makes a film \"theatre-worthy\" today."
     }
   ],
   "general news": [
@@ -235,14 +235,19 @@
       "headline": "Election body seeks clip of Mamata Banerjee 'threatening' state poll chief: SourcesThe Election Commission has sought video footage and translation of West Bengal Chief Minister Mamata Banerjee's alleged threatening remarks against the state's Chief Electoral Officer. The move follows a complaint by the BJP and comes ahead of next year's Assembly polls."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/slap-on-society-bhagwant-mann-meets-ips-y-puran-kumars-family-urges-haryana-to-act-against-blue-eyed-officers-2801632-2025-10-11",
-      "headline": "Slap on society: Bhagwant Mann meets Y Puran Kumar's family, urges\u00a0Haryana\u00a0to\u00a0actPunjab Chief Minister Bhagwant Mann on Saturday met the family of deceased Haryana IPS officer Y Puran Kumar in Chandigarh, calling his death \"a slap on the face of society.\""
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/crypto-crash-wipes-out-19-billion-after-trumps-100-china-tariffs-spark-sell-off-2801593-2025-10-11",
+      "headline": "Crypto crash wipes out $19 billion after Trump's 100% China tariffs\u00a0spark\u00a0sell-offThe cryptocurrency market suffered a historic crash after US President Donald Trump announced 100% tariffs on China and new export controls on software."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/atlee-calls-new-film-with-allu-arjun-addictive-hollywood-finds-it-challenging-2801445-2025-10-11",
       "headline": "Creating something with Allu Arjun, reveals AtleeDirector Atlee, said his upcoming film with Allu Arjun will be something very new, very intriguing, addictive to watch, promising a visually striking and innovative experience. The high-profile project, tentatively titled 'AA22 x A6', also stars Deepika Padukone, with speculation about other big names joining the cast."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/slap-on-society-bhagwant-mann-meets-ips-y-puran-kumars-family-urges-haryana-to-act-against-blue-eyed-officers-2801632-2025-10-11",
+      "headline": "Slap on society: Bhagwant Mann meets Y Puran Kumar's family, urges\u00a0Haryana\u00a0to\u00a0actPunjab Chief Minister Bhagwant Mann on Saturday met the family of deceased Haryana IPS officer Y Puran Kumar in Chandigarh, calling his death \"a slap on the face of society.\""
     },
     {
       "sentiment": "positive",
@@ -253,11 +258,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/bihar-voter-list-error-five-voters-wrongly-marked-dead-dhoraiya-sir-probe-2801637-2025-10-11",
       "headline": "5 voters marked 'dead' in Bihar voter list reach poll office for correctionThe poll panel released the final voter list for the Bihar Assembly elections on September 30. Nearly 47 lakh names were deleted from the list since the beginning of the SIR exercise in the state."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/crypto-crash-wipes-out-19-billion-after-trumps-100-china-tariffs-spark-sell-off-2801593-2025-10-11",
-      "headline": "Crypto crash wipes out $19 billion after Trump's 100% China tariffs\u00a0spark\u00a0sell-offThe cryptocurrency market suffered a historic crash after US President Donald Trump announced 100% tariffs on China and new export controls on software."
     },
     {
       "sentiment": "positive",
@@ -291,8 +291,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/india-needs-an-fda-style-drug-regulator-now-2801371-2025-10-11",
-      "headline": "India needs an FDA-style drug regulator \u2014 NowIndia's recurring drug scandals expose deep cracks in its regulatory framework. From contaminated syrups to inconsistent quality checks, the country urgently needs a strong, independent FDA-like body to ensure medicine safety and restore public trust."
+      "url": "https://www.indiatoday.in/india/story/coldrif-cough-syrup-banned-in-delhi-and-bengal-congress-demands-cbi-probe-2801654-2025-10-11",
+      "headline": "Coldrif cough syrup banned in Delhi and Bengal; Congress demands\u00a0CBI\u00a0probeThe deadly Coldrif cough syrup case has prompted swift action in multiple states and intensified calls for accountability, exposing regulatory lapses and sparking demands for a CBI probe and resignations at the highest levels."
     },
     {
       "sentiment": "positive",
@@ -321,13 +321,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/narendra-modi-ram-charan-upasana-kamineni-konidela-meeting-archery-legacy-2801616-2025-10-11",
-      "headline": "PM Modi's passion will boost archery legacy: Ram Charan after meetingActor Ram Charan and his wife Upasana Kamineni Konidela met Prime Minister Narendra Modi in the national capital on Saturday. The meeting focused on the Archery Premier League. "
+      "url": "https://www.indiatoday.in/movies/celebrities/story/filmfare-awards-2025-winners-full-list-laapata-ladies-zeenat-aman-nitanshi-goel-lakshya-shah-rukh-khan-karan-johar-2801633-2025-10-11",
+      "headline": "Filmfare Awards 2025 winners: Who took home the big trophies? Full list inside'Laapataa Ladies', starring Pratibha Ranta and Nitanshi Goel, clinched the majority of awards at the 71st Filmfare Awards 2025. The star-studded ceremony is being held in Ahmedabad."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ram-charans-daring-mountain-dance-peddi-song-viral-2801536-2025-10-11",
-      "headline": "Ram Charan's daring mountain dance for Peddi song goes viral. WatchA video of actor Ram Charan performing a dance sequence on a rocky cliff edge has gone viral. The behind-the-scenes clip is from the sets of his much-awaited film 'Peddi.'"
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/narendra-modi-ram-charan-upasana-kamineni-konidela-meeting-archery-legacy-2801616-2025-10-11",
+      "headline": "PM Modi's passion will boost archery legacy: Ram Charan after meetingActor Ram Charan and his wife Upasana Kamineni Konidela met Prime Minister Narendra Modi in the national capital on Saturday. The meeting focused on the Archery Premier League. "
     }
   ],
   "sports": [
