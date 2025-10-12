@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/varun-dhawan-exits-no-entry-2-after-diljit-dosanjh-search-for-new-leads-underway-report-2801973-2025-10-12",
+      "headline": "Varun exits No Entry 2 after Diljit, search for new leads underway: Report Actor Varun Dhawan has reportedly left 'No Entry 2' after Punjabi singer-actor Diljit Dosanjh's departure. While Arjun Kapoor is still a part of the cast, the makers are on the hunt for new lead actors."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/abhishek-bachchan-old-video-akshay-kumar-8-hour-work-day-viral-2801936-2025-10-12",
       "headline": "Akshay doesn't work for more than 8 hours: Abhishek's old clip goes viral A viral clip shows actor Abhishek Bachchan sharing his colleague Akshay Kumar's strict 8-hour workday policy. The clip is from the time the actors appeared on the Kapil Sharma show to promote their 'Housefull 3.' "
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/oscar-winning-actress-diane-keaton-dies-at-79-glbs-2801662-2025-10-12",
       "headline": "Oscar-winning actor Diane Keaton dies at 79 Oscar-winning actress Diane Keaton, famed for Annie Hall, The Godfather, and The First Wives Club, has died at 79 in California. Her family has requested privacy as they mourn."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/filmfare-awards-2025-winners-full-list-laapata-ladies-zeenat-aman-nitanshi-goel-lakshya-shah-rukh-khan-karan-johar-2801633-2025-10-11",
-      "headline": "Filmfare Awards 2025 winners: Who took home the big trophies? Full list inside 'Laapataa Ladies', starring Pratibha Ranta and Nitanshi Goel, clinched the majority of awards at the 71st Filmfare Awards 2025. The star-studded ceremony was held in Ahmedabad."
     }
   ],
   "general news": [
@@ -207,22 +207,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-womens-world-cup-live-score-visakhapatnam-weather-mandhana-healy-2801780-2025-10-12",
-      "headline": "IND vs AUS Live: Healy out! India gets a toe back in the gameINDW vs AUSW, Women's World Cup Live Score: Alyssa Healy has hit her sixth ODI hundred as Australia are still well and truly in hunt for a win in Vizag. Sree Charani has bowled well with others still trying to keep the opposition batters in check. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/at-least-12-injured-after-stampede-at-bengals-bardhaman-railway-station-moved-to-hospital-for-treatment-2801974-2025-10-12",
-      "headline": "At least 12 injured after stampede at Bengal's Bardhaman railway stationAccording to eyewitnesses, the incident took place when three trains were standing almost simultaneously on platforms 4, 6, and 7. In their hurry to catch trains, passengers began rushing up and down the stairs of the foot overbridge connecting platforms 4 and 6."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/afghanistan-foreign-minister-muttaqi-press-meet-women-journalist-taliban-2801760-2025-10-12",
-      "headline": "Not intentional snub: Taliban minister at press meet redo with women journalistsAfter facing sharp criticism for excluding women journalists from a press meet in New Delhi on Friday, visiting Afghan Foreign Minister Amir Khan Muttaqi on Sunday called another, \"inclusive\" press conference and offered a clarification for the earlier omission."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sunday-special/story/how-gujaratis-became-kings-killer-motel-dhandho-united-states-us-patel-hoteliers-hospitality-gujarat-gun-violence-racism-2801220-2025-10-12",
-      "headline": "Bullets and business: How Gujaratis run killer motel dhandho in USGujaratis own over 60% of motels in the US. But the killing of seven Gujaratis linked to the motel business this year reveals the occupational hazards. Motel owners from the US share how they have managed to run the dhandho successfully despite increasing gun violence and racism."
+      "headline": "IND vs AUS Highlights: Alyssa Healy's century blows away India in VizagINDW vs AUSW, Women's World Cup Live Score: Australia have handed India a 3-wicket defeat as they chased down the massive target of 331 in 49 overs. Ellyse Perry took her team over the line with a brilliant innings of 47* (52) after a sensational hundred from Alyssa Healy."
     },
     {
       "sentiment": "negative",
@@ -231,8 +216,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-womens-world-cup-alyssa-healy-smriti-mandhana-report-2801984-2025-10-12",
+      "headline": "Women's World Cup: Alyssa Healy storm hits Vizag, sinks India in record chaseCaptain Alyssa Healy smashed a jaw-dropping 142 as Australia pulled off the highest-ever chase in women's ODI history, hunting down 331 against hosts India in front of a roaring crowd at the ACA-VDCA Stadium on a Super Sunday to remember."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sunday-special/story/how-gujaratis-became-kings-killer-motel-dhandho-united-states-us-patel-hoteliers-hospitality-gujarat-gun-violence-racism-2801220-2025-10-12",
+      "headline": "Bullets and business: How Gujaratis run killer motel dhandho in USGujaratis own over 60% of motels in the US. But the killing of seven Gujaratis linked to the motel business this year reveals the occupational hazards. Motel owners from the US share how they have managed to run the dhandho successfully despite increasing gun violence and racism."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/bihar-doodh-paniya-village-disease-water-contamination-sdm-adopts-village-health-team-2801923-2025-10-12",
       "headline": "Bihar's village of early deaths shocks nation. Probe on, Delhi team to visitAfter India Today uncovered the health crisis crippling Bihar's Doodh Paniya village, officials rushed to the ground with medical inspections and announced its adoption."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/kerala/story/suresh-gopi-resignation-c-sadanandan-master-bjp-kerala-politics-kerala-minister-income-drop-2801896-2025-10-12",
+      "headline": "Union Minister Suresh Gopi offers to resign, cites drop in incomeUnion Minister Suresh Gopi expressed his wish to resign from his post, citing a decline in income and recommending BJP leader C Sadanandan Master as his replacement."
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/suresh-gopi-resignation-c-sadanandan-master-bjp-kerala-politics-kerala-minister-income-drop-2801896-2025-10-12",
-      "headline": "Union Minister Suresh Gopi offers to resign, cites drop in incomeUnion Minister Suresh Gopi expressed his wish to resign from his post, citing a decline in income and recommending BJP leader C Sadanandan Master as his replacement."
+      "url": "https://www.indiatoday.in/india/story/afghanistan-foreign-minister-muttaqi-press-meet-women-journalist-taliban-2801760-2025-10-12",
+      "headline": "Not intentional snub: Taliban minister at press meet redo with women journalistsAfter facing sharp criticism for excluding women journalists from a press meet in New Delhi on Friday, visiting Afghan Foreign Minister Amir Khan Muttaqi on Sunday called another, \"inclusive\" press conference and offered a clarification for the earlier omission."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/los-angeles-international-airport-flights-grounded-due-to-equipment-outage-2801981-2025-10-12",
+      "headline": "Los Angeles International Airport flights grounded due to equipment outageThe Los Angeles International Airport is one of the busiest in the US and the world."
     },
     {
       "sentiment": "negative",
@@ -256,23 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shaun-pollock-mistakes-shan-masood-india-captain-lahore-test-pak-vs-sa-2801911-2025-10-12",
-      "headline": "Shan Masood, captain of India: Shaun Pollock makes big blunder on commentaryDuring live coverage of the opening Test between Pakistan and South Africa at Lahore's Gaddafi Stadium, former South Africa all-rounder Shaun Pollock mistakenly described Shan Masood as the 'captain of India.' The clip of the incident has been going viral on social media."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education-today/featurephilia/story/supreme-court-says-teach-sex-education-early-in-school-but-is-india-even-ready-2801592-2025-10-12",
       "headline": "Supreme Court wants sex education early in school. But is India even ready?The Supreme Court recently urged starting sex education early in schools, before Class 9. But with deep-rooted taboos, overstretched teachers and uninformed parents, is India even ready to accept or implement it in schools?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-gets-invite-from-egypts-sisi-for-gaza-peace-meet-co-chaired-by-trump-2801785-2025-10-12",
-      "headline": "PM Modi gets invite from Egypt's Sisi for Gaza peace meet co-chaired\u00a0by\u00a0TrumpWhile Prime Minister Modi will not be attending in person, the Ministry of External Affairs has confirmed that Minister of State Kirti Vardhan Singh will represent India at the high-level summit."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-india-afghanistan-joint-statement-jammu-kashmir-taliban-amir-khan-muttaqi-2801680-2025-10-12",
-      "headline": "Pakistan fumes over India-Afghan statement, objects to Kashmir mentionPakistan also rejected Taliban leader Amir Khan Muttaqi's claim that terrorism is solely Pakistan's internal problem, insisting that terrorist elements operate from Afghan soil."
+      "url": "https://www.indiatoday.in/sports/cricket/story/shaun-pollock-mistakes-shan-masood-india-captain-lahore-test-pak-vs-sa-2801911-2025-10-12",
+      "headline": "Shan Masood, captain of India: Shaun Pollock makes big blunder on commentaryDuring live coverage of the opening Test between Pakistan and South Africa at Lahore's Gaddafi Stadium, former South Africa all-rounder Shaun Pollock mistakenly described Shan Masood as the 'captain of India.' The clip of the incident has been going viral on social media."
     },
     {
       "sentiment": "negative",
@@ -281,13 +276,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/google-meta-indian-tech-firms-zoho-arratai-stupid-argument-on-privacy-2801837-2025-10-12",
-      "headline": "You can share data with Google but not with Zoho? It's a stupid argument on privacyWhenever there is a debate around privacy in India, as it is happening now in the case of Arattai and Zoho, some people quickly move to whataboutery. What about data that you give to Google and Facebook, they ask. This is an illogical argument. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-532-11-10-2025",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/world/story/pakistan-india-afghanistan-joint-statement-jammu-kashmir-taliban-amir-khan-muttaqi-2801680-2025-10-12",
+      "headline": "Pakistan fumes over India-Afghan statement, objects to Kashmir mentionPakistan also rejected Taliban leader Amir Khan Muttaqi's claim that terrorism is solely Pakistan's internal problem, insisting that terrorist elements operate from Afghan soil."
     },
     {
       "sentiment": "negative",
@@ -296,13 +286,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-532-11-10-2025",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/abhishek-bachchan-old-video-akshay-kumar-8-hour-work-day-viral-2801936-2025-10-12",
+      "headline": "Akshay doesn't work for more than 8 hours: Abhishek's old clip goes viralA viral clip shows actor Abhishek Bachchan sharing his colleague Akshay Kumar's strict 8-hour workday policy. The clip is from the time the actors appeared on the Kapil Sharma show to promote their 'Housefull 3.' "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india-today-insight/story/is-artificial-intelligence-fading-human-memory-2801790-2025-10-12",
       "headline": "Is artificial intelligence fading human memory?Voice assistants remind us of birthdays; apps keep medical records organised. The conveniences of artificial intelligence make life easier but also raise a deeper concern\r\n"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/interviews/story/from-teen-bride-to-having-princess-diana-as-client-the-shahnaz-husain-story-2800862-2025-10-12",
-      "headline": "She began as a teen bride, and went on to make Princess Diana her clientFrom marrying at 15 to building a global beauty legacy and even counting Princess Diana as a client, we sit down with Shahnaz Husain to talk motherhood, family, Ayurveda, and giving back, basically, Anything But work."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kajol-shah-rukh-khan-nostalgic-throwback-photo-filmfare-awards-seventh-win-2801848-2025-10-12",
+      "headline": "Kajol wins Internet with 'most epic throwback ever' ft SRKActor Kajol shared a then-and-now picture with her 'Dilwale Dulhaniya Le Jayenge' co-star Shah Rukh Khan on Sunday. She celebrated their journey by posting a heartfelt message after receiving her seventh Filmfare award."
     },
     {
       "sentiment": "positive",
@@ -316,8 +316,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/p-chidambaram-on-operation-blue-star-indira-gandhi-congress-golden-temple-2801738-2025-10-12",
-      "headline": "Chidambaram calls Op Blue Star a mistake, Congress bristles: Under pressure?P Chidambaram also said the decision to launch Operation Blue Star was a collective one, involving the Army, police, intelligence, and civil service, and could not be blamed solely on Indira Gandhi."
+      "url": "https://www.indiatoday.in/world/story/madagascar-president-andry-rajoelina-claims-attempted-coup-by-soldiers-3-injured-in-clashes-2801924-2025-10-12",
+      "headline": "Madagascar President claims attempted coup, 3 injured in clashes with soldiersTroops from the elite CAPSAT unit urged fellow soldiers to disobey government orders and back the youth-led protests, calling on President Andry Rajoelina to resign."
     },
     {
       "sentiment": "positive",
@@ -331,6 +331,11 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-womens-world-cup-alyssa-healy-smriti-mandhana-report-2801984-2025-10-12",
+      "headline": "Women's World Cup: Alyssa Healy storm hits Vizag, sinks India in record chase Captain Alyssa Healy smashed a jaw-dropping 142 as Australia pulled off the highest-ever chase in women's ODI history, hunting down 331 against hosts India in front of a roaring crowd at the ACA-VDCA Stadium on a Super Sunday to remember."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/florian-wirtz-premier-league-adaptation-liverpool-record-signing-2801909-2025-10-12",
@@ -378,8 +383,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/valentin-vacherot-wins-shanghai-masters-beating-cousin-arthur-rinderknech-2801902-2025-10-12",
-      "headline": "Grandpa and Grandma would be proud: Vacherot in tears after beating cousin Rinderknech Valentin Vacherot claimed his maiden ATP Tour title at the 2025 Shanghai Masters, defeating cousin Arthur Rinderknech. His historic win as the lowest-ranked Masters 1000 champion highlights a remarkable journey filled with emotion and resilience."
+      "url": "https://www.indiatoday.in/sports/cricket/video/india-vs-west-indies-delhi-test-kuldeep-yadav-ryan-ten-doeschate-2801953-2025-10-12",
+      "headline": "Kuldeep Yadav's mystery spinner element makes him dangerous: Ryan ten Doeschate India assistant coach Ryan ten Doeschate has said that the mystery spinner element makes Kuldeep Yadav a dangerous bowler after his fine performance in the Delhi Test. Kuldeep picked up five wickets against West Indies on Sunday, October 12."
     },
     {
       "sentiment": "positive",
@@ -404,7 +409,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/valentin-vacherot-wins-shanghai-masters-beating-cousin-arthur-rinderknech-2801902-2025-10-12",
-      "headline": "Grandpa and Grandma would be proud: Vacherot in tears after beating cousin Rinderknech Valentin Vacherot claimed his maiden ATP Tour title at the 2025 Shanghai Masters, defeating cousin Arthur Rinderknech. His historic win as the lowest-ranked Masters 1000 champion highlights a remarkable journey filled with emotion and resilience."
+      "headline": "Grandpa and Grandma would be proud: Vacherot in tears after beating cousin RinderknechValentin Vacherot claimed his maiden ATP Tour title at the 2025 Shanghai Masters, defeating cousin Arthur Rinderknech. His historic win as the lowest-ranked Masters 1000 champion highlights a remarkable journey filled with emotion and resilience."
     },
     {
       "sentiment": "positive",
@@ -443,6 +448,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-pacer-ihsanullah-abhishek-sharma-bold-claim-video-2801883-2025-10-12",
+      "headline": "Abhishek Sharma won't last six balls: Pakistan pacer Ihsanullah makes bold claimPakistan pacer Ihsanullah believes that Abhishek Sharma would not last an over from him and would get him dismissed in just three balls. This comes after India's recent win over Pakistan in the Asia Cup 2025 tournament. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-wi-2nd-test-day-3-john-campbell-shai-hope-resistance-kuldeep-yadav-fifer-delhi-2801870-2025-10-12",
       "headline": "IND vs WI: West Indies batters show up too little too late as India remain in commandIND vs WI 2nd Test Day 3: The West Indies put up a rare fightback in the second innings. But it might prove to be futile considering the deficit left to go as India holds control in the Test."
     },
@@ -474,7 +484,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-womens-world-cup-live-score-visakhapatnam-weather-mandhana-healy-2801780-2025-10-12",
-      "headline": "IND vs AUS Live: Healy, Gardner dominating IndiaINDW vs AUSW, Women's World Cup Live Score: Alyssa Healy has hit her sixth ODI hundred as Australia are still well and truly in hunt for a win in Vizag. Sree Charani has bowled well with others still trying to keep the opposition batters in check. "
+      "headline": "IND vs AUS Live: Australia win by 7 wicketsINDW vs AUSW, Women's World Cup Live Score: India have managed to get three quick wickets in the form of Alyssa Healy, Tahlia McGrath and Ashleigh Gardner. However, Australia are still ahead in the chase and are running away with the game."
     },
     {
       "sentiment": "positive",
