@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-jumps-over-200-points-nifty-above-25300-hcltech-shares-up-2-percent-2802727-2025-10-14",
+      "headline": "Sensex jumps over 200 points, Nifty above 25,300; HCLTech up 2%The S&P BSE Sensex added 205.08 points to\u00a082,532.13, while the NSE Nifty50 gained 60.60 points to\u00a025,287.95 as of 9:30 am.\u00a0"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/lg-electronics-listing-today-latest-gmp-over-rs-400-how-much-investors-can-gain-market-debut-2802698-2025-10-14",
       "headline": "LG Electronics listing today: Investors eye big gains as GMP crosses Rs 400LG Electronics IPO opened for subscription on October 7 and closed on October 9. The price band for the issue was set between Rs 1,080 and Rs 1,140 per share."
     },
@@ -94,14 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/sensex-down-over-300-points-nifty-below-25200-indigo-airtel-among-top-gainers-2802084-2025-10-13",
       "headline": "Sensex, Nifty fall amid US-China tariff tensions; focus on Tata Capital listingThe S&P BSE Sensex fell over 300 points in early trade, while the NSE Nifty50 slipped around 100 points amid mild profit booking after last week's gains."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/ipo/story/tata-capital-ipo-share-price-listing-gmp-today-market-debut-profit-investors-gains-2802063-2025-10-13",
-      "headline": "Tata Capital share listing today: Will investors see profit from biggest IPO in 2025?The Rs 15,511.87 crore IPO, which opened for subscription on October 6 and closed on October 8, received bids for 65.33 crore shares against 33.34 crore shares on offer, subscribing 1.96 times overall."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/kbc-17-big-b-recites-agneepath-iconic-line-on-rishab-shetty-request-2802699-2025-10-14",
+      "headline": "KBC 17: Big B recites Agneepath's iconic line on Rishab Shetty's request Actor-director Rishab Shetty featured on 'Kaun Banega Crorepati 17' with Amitabh Bachchan. The duo recreated a memorable dialogue from 'Agneepath' (1990), adding nostalgia to the show."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/pakistan-muslim-nation-to-get-love-island-people-sink-it-in-quran-verses-lazawal-ishq-ott-series-reality-dating-tv-show-2802581-2025-10-14",
+      "headline": "Pakistan gets Love Island, people sink it in Quran verses Pakistani reality dating show, Lazawal Ishq, tried to channel Love Island but ended up delivering a cringe-fest of a series. Pakistanis used Quranic verses to brand it \"unIslamic\". There's awkward casting, archaic gender dynamics, and an experiment that goes wildly off the rails. But it seemingly shows aspects of Pakistani society that mainstream TV fails to highlight."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kantara-box-office-collection-crosses-rs-450-crore-in-12-days-2802714-2025-10-14",
+      "headline": "Kantara Chapter 1 box office Day 12: Rishab's film sees big drop on 2nd Monday 'Kantara: Chapter 1' witnessed a significant drop in box office collections on its second Monday. Despite this, the film crossed Rs 450 crore nett in 12 days and will continue its successful run till Diwali."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/ajith-kumar-asks-fans-to-stay-calm-during-spain-race-event-2802692-2025-10-14",
@@ -181,21 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/kantara-chapter-1-ending-bermes-fight-explained-is-the-3rd-film-loading-2802456-2025-10-13",
       "headline": "Kantara Chapter 1 ending, Berme's fight explained: Is the 3rd film loading? Rishab Shetty's 'Kantara: Chapter 1' ends on a powerful note, leaving fans curious about what's next. Here's the full ending explained -- from Berme's divine awakening to hints of what makes a third film in Shetty's mythological universe."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/anshula-kapoor-talks-about-body-image-and-self-acceptance-2802460-2025-10-13",
-      "headline": "Anshula Kapoor talks about body image and self-acceptance: I have been hypercritical Anshula Kapoor shared an Instagram post reflecting on her journey with body image and self-acceptance, encouraging self-compassion and positivity. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ahaan-panday-shares-unseen-coldplay-photos-celebrate-aneet-padda-23rd-birthday-2802417-2025-10-13",
-      "headline": "Aneet Padda enjoys Coldplay concert with Ahaan Panday ahead of 23rd birthday Aneet Padda had a great time at the Coldplay concert with Ahaan Panday ahead of her 23rd birthday. Several pictures of the duo enjoying themselves have emerged online. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/jungkook-surprises-mingyu-livestream-dance-challenge-kpop-2802423-2025-10-13",
-      "headline": "BTS' Jungkook surprises Mingyu's livestream, joins pretty woman dance challenge BTS' Jungkook joins SEVENTEEN's Mingyu's Instagram livestream for an impromptu interaction. The pair discuss plans for a joint dance challenge and future livestream together."
     }
   ],
   "general news": [
@@ -203,11 +203,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/trump-praises-pm-modi-egypt-gestures-shehbaz-sharif-behind-him-glbs-2802649-2025-10-14",
       "headline": "Trump praises 'good friend' Modi in Egypt, gestures to Shehbaz Sharif behind himDonald Trump, co-hosting the Gaza Peace Summit in Sharm el-Sheikh alongside Egyptian President Abdel Fattah al-Sisi, also praised the Pakistani Prime Minister and said regional peace \"depends on good friends doing good things\"."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/loc-tension-kupwara-firing-blasts-infiltration-machil-dudniyal-2802647-2025-10-14",
-      "headline": "Two terrorists killed in gunfight with security forces along LoC in J&K's KupwaraTwo terrorists have been killed along the Line of Control (LoC) near Machil and Dudniyal in Jammu and Kashmir's Kupwara as the Indian Army foiled a suspected infiltration attempt."
     },
     {
       "sentiment": "positive",
@@ -220,39 +215,19 @@
       "headline": "Why a young KBC contestant's behaviour has put his parents in the firing lineTen-year-old KBC contestant Ishit Bhatt has become the butt of memes and jokes on social media, and the reason is his overconfident demeanour. His parents, too, have been dragged into this, with strangers dissecting their \"parenting style\" based on a few televised minutes. Is that fair? "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-virat-kohli-return-gautam-gambhir-shubman-gill-test-2802688-2025-10-14",
-      "headline": "The Ro-Ko return: New leaders Gautam Gambhir and Shubman Gill in hot seatRohit Sharma and Virat Kohli return to international cricket this week, six months after their last outing. The spotlight now falls on Shubman Gill and Gautam Gambhir, who face a crucial test in ensuring a smooth transition on India's path to the 2027 World Cup."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/haryana-dgp-on-leave-after-ips-officer-suicide-harassment-allegations-glbs-2802650-2025-10-14",
-      "headline": "Haryana top cop Shatrujeet Kapur sent on leave amid IPS officer's suicide rowHaryana DGP Shatrujeet Kapur was sent on leave after a senior IPS officer's suicide note named him for alleged harassment. The 52-year-old Kumar allegedly shot himself dead at his Sector 11 residence on October 7.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-prime-minister-shehbaz-sharif-calls-us-president-donald-trump-peacemaker-italian-prime-minister-giorgia-melonis-expression-says-it-all-2802670-2025-10-14",
-      "headline": "Watch: Shehbaz Sharif calls Trump peacemaker, Meloni's expression says it allAt the Gaza Peace Summit, Pakistan Prime Minister Shehbaz Sharif took many by surprise by hailing US President Donald Trump for his \"outstanding contributions\" to stop the India-Pakistan conflict. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bihar-mahagathbandhan-seat-sharing-talks-stall-congress-rjd-clash-2802700-2025-10-14",
-      "headline": "Bihar Mahagathbandhan impasse deepens, Congress bargains hard, RJD irked by symbolsSeat-sharing talks between the Congress and RJD in Bihar have stalled after inconclusive meetings in New Delhi and Patna. Congress's firm bargaining stance and the RJD's withdrawal of candidate symbols have deepened uncertainty within the Mahagathbandhan."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/personal-finance/story/claim-denied-insurance-star-health-ombudsman-irdai-manipal-hospital-mudit-agarwal-poonam-singhal-2802351-2025-10-14",
       "headline": "Every claim is a fight: Inside a family's months-long health insurance battleIn India, buying health insurance is easy, but claiming it is another battle. Families like Mudit Agarwal's often end up fighting bureaucracy instead of focusing on illness. In this week's story from our ongoing 'Claim Denied' series, we reveal how one family's ordeal exposes the cracks in the system."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jain-political-party-mumbai-bmc-election-pigeon-feeding-ban-dadar-kabootarkhana-monk-threat-politicians-marathi-2802446-2025-10-14",
-      "headline": "How pigeons have given India its first Jain political partyMonths after a Jain monk's threat of \"taking up arms\" over a pigeon-feeding ban in Mumbai, the community has announced the launch of a political party, the Shanti Doot Jankalyan Party, with a pigeon as its symbol. The move, ahead of the long-delayed BMC polls, could shake up Mumbai's political landscape and split votes in key wards."
+      "url": "https://www.indiatoday.in/world/story/pakistan-prime-minister-shehbaz-sharif-calls-us-president-donald-trump-peacemaker-italian-prime-minister-giorgia-melonis-expression-says-it-all-2802670-2025-10-14",
+      "headline": "Watch: Another viral Meloni moment as Shehbaz Sharif praises TrumpAt the Gaza Peace Summit, Pakistan Prime Minister Shehbaz Sharif took many by surprise by hailing US President Donald Trump for his \"outstanding contributions\" to stop the India-Pakistan conflict. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-us-missile-shield-race-and-the-new-star-wars-2802537-2025-10-14",
-      "headline": "China-US missile shield race and the new Star WarsThe US and China are reigniting a Cold War-style arms race in space, each racing to build advanced missile defence shields capable of intercepting intercontinental nuclear missiles. While Washington's USD 175 billion Golden Dome aims for full capability by 2029, Beijing claims to have already deployed a prototype global defence network."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-2nd-test-day-5-live-score-shubman-gill-rahul-sai-delhi-2802696-2025-10-14",
+      "headline": "Day 5: Rahul and Sai Sudharsan cautious on final morningIndia (IND) vs West Indies (WI), 2nd Test Day 5 Live Score: India are just 50 runs away from completing a 2-0 series whitewash over the West Indies on Day 5 of the second Test in Delhi. KL Rahul and Sai Sudharsan will look to continue from where they left off and guide the hosts to victory with minimal fuss."
     },
     {
       "sentiment": "positive",
@@ -261,18 +236,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/jain-political-party-mumbai-bmc-election-pigeon-feeding-ban-dadar-kabootarkhana-monk-threat-politicians-marathi-2802446-2025-10-14",
+      "headline": "How pigeons have given India its first Jain political partyMonths after a Jain monk's threat of \"taking up arms\" over a pigeon-feeding ban in Mumbai, the community has announced the launch of a political party, the Shanti Doot Jankalyan Party, with a pigeon as its symbol. The move, ahead of the long-delayed BMC polls, could shake up Mumbai's political landscape and split votes in key wards."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/rishab-shetty-kantara-chapter-1-celebrates-women-as-both-soul-and-storm-of-film-2802617-2025-10-14",
       "headline": "The women of Kantara Chapter 1: Rishab Shetty turns feminine into cinematic powerRishab Shetty expands his cinematic universe in 'Kantara: Chapter 1', turning women into the story's driving force. From divine strength to human resilience, the prequel moves the gender conversation in the story with myth, strength, and power."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bengaluru-milk-parlour-owner-assaulted-bihar-man-rowdy-sheeter-kannadiga-migrant-debate-2802701-2025-10-14",
-      "headline": "Send him back: Bengaluru parking dispute reignites 'outsider vs Kannadiga' debateThe violent parking dispute involving a Bihar rowdy-sheeter in Bengaluru has set off a fresh \"outsider vs Kannadiga\" debate online, with sharp calls for action against migrants flooding Karnataka. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-virat-kohli-return-gautam-gambhir-shubman-gill-test-2802688-2025-10-14",
+      "headline": "The Ro-Ko return: New leaders Gautam Gambhir and Shubman Gill in hot seatRohit Sharma and Virat Kohli return to international cricket this week, six months after their last outing. The spotlight now falls on Shubman Gill and Gautam Gambhir, who face a crucial test in ensuring a smooth transition on India's path to the 2027 World Cup."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/elections/story/bihar-mahagathbandhan-seat-sharing-talks-stall-congress-rjd-clash-2802700-2025-10-14",
+      "headline": "Bihar Mahagathbandhan impasse deepens, Congress bargains hard, RJD irked by symbolsSeat-sharing talks between the Congress and RJD in Bihar have stalled after inconclusive meetings in New Delhi and Patna. Congress's firm bargaining stance and the RJD's withdrawal of candidate symbols have deepened uncertainty within the Mahagathbandhan."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/spacexs-starship-aces-indian-ocean-landing-crashes-exactly-where-elon-musk-wanted-it-2802661-2025-10-14",
-      "headline": "Starship crashes in Indian Ocean exactly where Elon Musk wanted itThe precision of the landing shows SpaceX's growing mastery in guidance and control systems, marking a major step toward future missions."
+      "url": "https://www.indiatoday.in/entertainment/story/pakistan-muslim-nation-to-get-love-island-people-sink-it-in-quran-verses-lazawal-ishq-ott-series-reality-dating-tv-show-2802581-2025-10-14",
+      "headline": "Pakistan gets Love Island, people sink it in Quran versesPakistani reality dating show, Lazawal Ishq, tried to channel Love Island but ended up delivering a cringe-fest of a series. Pakistanis used Quranic verses to brand it \"unIslamic\". There's awkward casting, archaic gender dynamics, and an experiment that goes wildly off the rails. But it seemingly shows aspects of Pakistani society that mainstream TV fails to highlight."
     },
     {
       "sentiment": "positive",
@@ -281,18 +266,53 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/china-us-missile-shield-race-and-the-new-star-wars-2802537-2025-10-14",
+      "headline": "China-US missile shield race and the new Star WarsThe US and China are reigniting a Cold War-style arms race in space, each racing to build advanced missile defence shields capable of intercepting intercontinental nuclear missiles. While Washington's USD 175 billion Golden Dome aims for full capability by 2029, Beijing claims to have already deployed a prototype global defence network."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bengaluru-milk-parlour-owner-assaulted-bihar-man-rowdy-sheeter-kannadiga-migrant-debate-2802701-2025-10-14",
+      "headline": "Send him back: Bengaluru parking dispute reignites 'outsider vs Kannadiga' debateThe violent parking dispute involving a Bihar rowdy-sheeter in Bengaluru has set off a fresh \"outsider vs Kannadiga\" debate online, with sharp calls for action against migrants flooding Karnataka. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/haryana-dgp-on-leave-after-ips-officer-suicide-harassment-allegations-glbs-2802650-2025-10-14",
+      "headline": "Haryana top cop Shatrujeet Kapur sent on leave amid IPS officer's suicide rowHaryana DGP Shatrujeet Kapur was sent on leave after a senior IPS officer's suicide note named him for alleged harassment. The 52-year-old Kumar allegedly shot himself dead at his Sector 11 residence on October 7.\r\n"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education-today/featurephilia/story/nobel-prize-2025-richard-robsons-mofs-trap-carbon-pull-water-from-air-2802378-2025-10-14",
       "headline": "How a classroom demo helped Richard Robson trap carbon and win a Nobel PrizeAt 88, Professor Richard Robson has won the 2025 Nobel Prize in Chemistry for helping create molecular scaffolds known as metal\u2013organic frameworks \u2014 crystal-like structures so advanced they can pull water from desert air, trap carbon emissions, and clean our planet's air and water. His discovery has opened new frontiers in sustainable chemistry."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/india-slams-pakistan-cross-border-terrorism-child-rights-violations-defends-operation-sindoor-glbs-2802665-2025-10-14",
-      "headline": "Op Sindoor balanced response to terrorism: India tears into Pak's narrative at UNIndia strongly criticised Pakistan at the UNGA for terrorism and child rights abuses. In a sharp counter to Pakistan's remarks at the UNGA, BJP MP Nishikant Dubey also accused Islamabad of targeting civilians."
+      "url": "https://www.indiatoday.in/india-today-insight/story/why-pilots-want-all-air-india-boeing-787-planes-grounded-2802706-2025-10-14",
+      "headline": "Why pilots want all Air India Boeing 787 planes groundedThe Federation of Indian Pilots has demanded an inquiry into the series of serious in-flight technical snags and a thorough examination of Boeing 787s operated by Air India\r\n"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/congress-to-contest-around-60-seats-in-bihar-as-negotiations-with-rjd-conclude-2802570-2025-10-13",
-      "headline": "Congress to contest around 60 seats in Bihar, Tejashwi to fight from RaghopurSeat-sharing negotiations between the RJD and the Congress have been settled for almost all seats, except a few where both parties have staked claim, as per sources. "
+      "url": "https://www.indiatoday.in/india/story/loc-tension-kupwara-firing-blasts-infiltration-machil-dudniyal-2802647-2025-10-14",
+      "headline": "Two terrorists killed in gunfight with security forces along LoC in J&K's KupwaraTwo terrorists have been killed along the Line of Control (LoC) near Machil and Dudniyal in Jammu and Kashmir's Kupwara as the Indian Army foiled a suspected infiltration attempt."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/spacexs-starship-aces-indian-ocean-landing-crashes-exactly-where-elon-musk-wanted-it-2802661-2025-10-14",
+      "headline": "Starship crashes in Indian Ocean exactly where Elon Musk wanted itThe precision of the landing shows SpaceX's growing mastery in guidance and control systems, marking a major step toward future missions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/homesick-stressed-or-celebrating-the-health-impact-of-festive-overeating-2802461-2025-10-14",
+      "headline": "Homesick, stressed, or celebrating? The health impact of festive overeatingAs emotions run high, people tend to overeat, sometimes out of celebration, sometimes out of stress or nostalgia. But what this does to the body is a bigger concern. Experts suggest ways to keep track of what you eat to stay mindful and balanced."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/is-mtv-music-channel-shutting-down-after-40-years-heres-whats-really-happening-2802671-2025-10-14",
+      "headline": "Is MTV music shutting down after 40 years? Here's what's really happeningMTV will end its iconic UK music channels by December 2025, focusing on reality TV, sparking nostalgia and disappointment among fans and former hosts."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/india-slams-pakistan-cross-border-terrorism-child-rights-violations-defends-operation-sindoor-glbs-2802665-2025-10-14",
+      "headline": "Op Sindoor balanced response to terrorism: India tears into Pak's narrative at UNIndia's statement at the UNGA firmly countered Pakistan's narrative, framing Operation Sindoor as a justified response to terrorism while criticising Islamabad for attacks on children and civilians."
     },
     {
       "sentiment": "positive",
@@ -301,33 +321,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/homesick-stressed-or-celebrating-the-health-impact-of-festive-overeating-2802461-2025-10-14",
-      "headline": "Homesick, stressed, or celebrating? The health impact of festive overeatingAs emotions run high, people tend to overeat, sometimes out of celebration, sometimes out of stress or nostalgia. But what this does to the body is a bigger concern. Experts suggest ways to keep track of what you eat to stay mindful and balanced."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/shashi-tharoor-questions-pm-skipping-gaza-meet-egypt-trump-israel-hamas-war-deal-2802518-2025-10-13",
-      "headline": "Strategic restraint or missed opportunity? Shashi Tharoor on PM skipping Gaza meetCongress leader Shashi Tharoor said that India's decision to send a Minister of State to the Gaza peace summit in Egypt \"stands in stark contrast to the heads of state gathered there\"."
+      "url": "https://www.indiatoday.in/entertainment/television/story/kbc-17-big-b-recites-agneepath-iconic-line-on-rishab-shetty-request-2802699-2025-10-14",
+      "headline": "KBC 17: Big B recites Agneepath's iconic line on Rishab Shetty's requestActor-director Rishab Shetty featured on 'Kaun Banega Crorepati 17' with Amitabh Bachchan. The duo recreated a memorable dialogue from 'Agneepath' (1990), adding nostalgia to the show."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/you-look-great-but-stop-smoking-erdogan-quips-to-meloni-at-egypt-summit-glbs-2802659-2025-10-14",
-      "headline": "You look great, but stop smoking: Erdogan quips to Meloni at Egypt summitIn the short video, which quickly went viral, Erdogan is seen greeting Meloni with a broad smile before quipping, \"I saw you coming down from the plane. You look great. But I have to make you stop smoking.\""
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/married-at-night-robbed-by-dawn-looteri-dulhans-haunt-ups-aligarh-2802642-2025-10-14",
-      "headline": "Married at night, robbed by dawn: Looteri Dulhans haunt UP's AligarhSeveral men in UP's Aligarh had allegedly been duped by a marriage racket that arranged their marriage with 'looteri dulhans (runaway brides).' The gang is infamous for spending one night with their grooms and then vanishing the next morning with cash and jewellery."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ajith-kumar-asks-fans-to-stay-calm-during-spain-race-event-2802692-2025-10-14",
-      "headline": "Ajith Kumar signals fans to remain calm at Spain race event, urging restraintActor Ajith Kumar gestured to his fans to control their excitement at a Spain racing event. The actor's calm gesture was met with immediate compliance from the crowd."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rishab-shetty-kantara-chapter-1-celebrates-women-as-both-soul-and-storm-of-film-2802617-2025-10-14",
-      "headline": "The women of Kantara Chapter 1: Rishab Shetty turns feminine into cinematic powerRishab Shetty expands his cinematic universe in 'Kantara: Chapter 1', turning women into the story's driving force. From divine strength to human resilience, the prequel moves the gender conversation in the story with myth, strength, and power."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kantara-box-office-collection-crosses-rs-450-crore-in-12-days-2802714-2025-10-14",
+      "headline": "Kantara Chapter 1 box office Day 12: Rishab's film sees big drop on 2nd Monday'Kantara: Chapter 1' witnessed a significant drop in box office collections on its second Monday. Despite this, the film crossed Rs 450 crore nett in 12 days and will continue its successful run till Diwali."
     }
   ],
   "sports": [
@@ -344,7 +344,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-2nd-test-day-5-live-score-shubman-gill-rahul-sai-delhi-2802696-2025-10-14",
-      "headline": "Day 5: India eye 2-0 series sweep over West Indies in Delhi India (IND) vs West Indies (WI), 2nd Test Day 5 Live Score: India are just 58 runs away from completing a 2-0 series whitewash over the West Indies on Day 5 of the second Test in Delhi. KL Rahul and Sai Sudharsan will look to continue from where they left off and guide the hosts to victory with minimal fuss."
+      "headline": "Day 5: India look to wrap up series sweep quickly India (IND) vs West Indies (WI), 2nd Test Day 5 Live Score: India are just 58 runs away from completing a 2-0 series whitewash over the West Indies on Day 5 of the second Test in Delhi. KL Rahul and Sai Sudharsan will look to continue from where they left off and guide the hosts to victory with minimal fuss."
     },
     {
       "sentiment": "positive",
