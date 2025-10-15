@@ -104,6 +104,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/siddhu-jonnalagadda-condemns-womaniser-question-film-event-calls-media-decorum-2803327-2025-10-15",
+      "headline": "Actor Siddhu Jonnalaggada condemns journalist's 'are you a womaniser' question Telugu actor Siddhu Jonnalagadda condemned a journalist's question about his personal life at a film event. The actor insisted on respect and responsibility during media engagements."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/hrithik-roshan-files-personality-rights-suit-delhi-high-court-unauthorised-use-2803335-2025-10-15",
+      "headline": "Hrithik Roshan seeks Delhi High Court's help to protect personality rights Hrithik Roshan has approached the Delhi High Court for protection of his personality rights. The actor seeks to prevent unauthorised use of his identity for commercial purposes."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/konkona-sen-sharma-feels-society-puts-onus-of-work-life-balance-entirely-on-women-2803302-2025-10-15",
       "headline": "Konkona Sen Sharma feels society puts onus of work-life balance entirely on women Actor Konkona Sen Sharma shared her views on women navigating through work-life balance. She highlighted the societal expectation placed on women to manage both roles effectively."
     },
@@ -186,19 +196,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/inside-photos-of-kyunki-kahaanii-reunion-go-viral-fans-celebrate-tulsi-parvati-2803061-2025-10-14",
       "headline": "Inside photos of Kyunki-Kahaanii reunion go viral, fans celebrate Tulsi-Parvati Sakshi Tanwar and Kiran Karmarkar reprised their roles as Parvati and Om for a special appearance in 'Kyunki Saas Bhi Kabhi Bahu Thi 2'. The reunion of Tulsi and Parvati sparked strong reactions from audiences on social media."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kpop-demon-hunters-maggie-kang-rejects-live-action-adaptation-2803032-2025-10-14",
-      "headline": "K-Pop Demon Hunters team rejects live-action plans as film breaks records KPop Demon Hunters' creators rule out a live-action version. Maggie Kang and Chris Appelhans cite animation's unique qualities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/fatima-sana-shaikh-thanks-manish-malhotra-for-family-like-diwali-bash-shares-pics-2803031-2025-10-14",
-      "headline": "Fatima Sana Shaikh thanks Manish Malhotra for family-like Diwali bash, shares pics Fatima Sana Shaikh shared unseen photos from Manish Malhotra's Diwali party, thanking the designer for his warmth and describing the celebration as \"family-like.\" "
     }
   ],
   "general news": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/supreme-court-allows-bursting-of-green-crackers-in-delhi-ncr-between-october-18-and-21-2803345-2025-10-15",
+      "headline": "Supreme Court allows bursting of green crackers in Delhi-NCR between October 18 and 21Supreme Court allows bursting of green crackers in Delhi-NCR between October 18 and 21"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/nda-bihar-seat-sharing-dispute-jdu-resists-ljp-claims-assembly-polls-2803300-2025-10-15",
+      "headline": "Cracks widen in NDA as seat tussle intensifies after BJP's first Bihar listThe NDA alliance in Bihar faces internal strains as seat-sharing disputes emerge ahead of assembly elections. Key leaders like JD(U) and RLM oppose allocations favouring Chirag Paswan's party, risking alliance unity."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/indian-origin-us-adviser-ashley-tellis-arrested-over-china-meetings-secrets-glbs-2803243-2025-10-15",
@@ -211,8 +221,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/nda-bihar-seat-sharing-dispute-jdu-resists-ljp-claims-assembly-polls-2803300-2025-10-15",
-      "headline": "Cracks widen in NDA as seat tussle intensifies after BJP's first Bihar listThe NDA alliance in Bihar faces internal strains as seat-sharing disputes emerge ahead of assembly elections. Key leaders like JD(U) and RLM oppose allocations favouring Chirag Paswan's party, risking alliance unity."
+      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-assembly-election-2025-muslim-factor-influence-mahagathbandhan-rjd-congress-owaisi-aimim-jan-suraaj-pk-2803093-2025-10-15",
+      "headline": "Will the Muslim factor swing Bihar election results?Bihar is heading to a high-stakes Assembly poll. Its 2.3-crore Muslim voters, who have traditionally sided with the RJD and Congress Mahagathbandhan, could shape the outcome of around 80 seats. Will Asaduddin Owaisi's AIMIM and Prashant Kishor's Jan Suraaj test the community's traditional loyalty to the Mahagathbandhan?"
     },
     {
       "sentiment": "positive",
@@ -221,18 +231,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-assembly-election-2025-muslim-factor-influence-mahagathbandhan-rjd-congress-owaisi-aimim-jan-suraaj-pk-2803093-2025-10-15",
-      "headline": "Will the Muslim factor swing Bihar election results?Bihar is heading to a high-stakes Assembly poll. Its 2.3-crore Muslim voters, who have traditionally sided with the RJD and Congress Mahagathbandhan, could shape the outcome of around 80 seats. Will Asaduddin Owaisi's AIMIM and Prashant Kishor's Jan Suraaj test the community's traditional loyalty to the Mahagathbandhan?"
+      "url": "https://www.indiatoday.in/india/story/bihar-election-live-protests-ticket-bjp-jdu-lalu-tejashwi-yadav-2802833-2025-10-14",
+      "headline": "Live: Prashant Kishor says won't contest Bihar polls, focusing on building partyAs the deadline for nominations nears, the NDA's seat-sharing arithmetic appears increasingly strained, with public unity masking deep internal dissatisfaction. JDU is set to release its first list todat. The BJP on Tuesday announced its first list of 71 candidates, including Deputy Chief Ministers Samrat Choudhary and Vijay Sinha. The 243-member Bihar Assembly polls are scheduled for November 6 and 11, with counting on November 14. Follow indiatoday.in for the latest updates."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-election-live-protests-ticket-bjp-jdu-lalu-tejashwi-yadav-2802833-2025-10-14",
-      "headline": "Live: JDU to release first list of candidates today amid NDA seat-sharing dramaAs the deadline for nominations nears, the NDA's seat-sharing arithmetic appears increasingly strained, with public unity masking deep internal dissatisfaction. JDU is set to release its first list todat. The BJP on Tuesday announced its first list of 71 candidates, including Deputy Chief Ministers Samrat Choudhary and Vijay Sinha. The 243-member Bihar Assembly polls are scheduled for November 6 and 11, with counting on November 14. Follow indiatoday.in for the latest updates."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/haryana-asi-suicide-family-refuse-cremation-demand-y-puran-kumar-wife-arrest-2803166-2025-10-14",
-      "headline": "Will cremate body only after late IPS officer's wife's arrest: Haryana cop's familyThe family of Assistant Sub-Inspector (ASI) Sandeep Kumar, who died by suicide, said they'll cremate his body only after late IPS officer Y Puran Kumar's wife, Amneet Puran Kumar, is put behind bars."
+      "url": "https://www.indiatoday.in/technology/news/story/amazon-plans-major-layoffs-up-to-15-per-cent-of-hr-staff-and-more-could-be-fired-2803305-2025-10-15",
+      "headline": "Amazon plans major layoffs, up to 15% of HR staff and more could be firedAmazon is preparing to cut up to 15 per cent of staff in its HR division as part of a broader AI-driven restructuring. While the exact number of jobs affected is unknown, the Fortune report says other departments are also in the radar. "
     },
     {
       "sentiment": "negative",
@@ -241,8 +246,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-resumes-postal-services-to-us-after-two-month-suspension-what-changes-2803330-2025-10-15",
+      "headline": "India resumes postal services to US after two-month suspension. What changesThe services had been suspended on August 22 following an Executive Order issued by the US Administration, which withdrew the de minimis treatment for postal shipments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/ex-muslim-sahil-india-returns-to-islam-activist-fulfills-mothers-wish-risk-life-controversy-2803183-2025-10-15",
+      "headline": "Ex-Muslim Sahil has returned to Islam. Here's whyTaking his fans and followers by surprise, Sahil, one of the most prominent faces of the Ex-Muslim Movement in India, returned to Islam. In a video posted before he deleted his main YouTube channel, Sahil explained the reason why he did so. He was acting as a duty-bound son, fulfilling the last wishes of his mother.\u00a0"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/society/story/how-modern-co-parents-are-doing-it-right-2802888-2025-10-15",
       "headline": "How modern co-parents are doing it rightModern relationships are reshaping traditional norms, with many separated couples choosing co-parenting and sharing responsibilities equally to support their child's well-being."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/six-pocket-syndrome-india-kbc-kid-confidence-parenting-entitlement-2802939-2025-10-14",
+      "headline": "KBC's viral kid and the six-pocket syndrome: A mirror to modern parentingA KBC contestant's confident interruption has ignited a debate on modern parenting styles in India. Experts link this behaviour to 'Six-Pocket Syndrome,' highlighting the risks of overindulgence and entitlement among children."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/haryana-asi-suicide-family-refuse-cremation-demand-y-puran-kumar-wife-arrest-2803166-2025-10-14",
+      "headline": "Will cremate body only after late IPS officer's wife's arrest: Haryana cop's familyThe family of Assistant Sub-Inspector (ASI) Sandeep Kumar, who died by suicide, said they'll cremate his body only after late IPS officer Y Puran Kumar's wife, Amneet Puran Kumar, is put behind bars."
     },
     {
       "sentiment": "positive",
@@ -256,18 +281,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/auto/cars/story/new-second-generation-hyundai-venue-spotted-india-launch-november-2803233-2025-10-15",
+      "headline": "New Hyundai Venue spotted and it looks drastically differentThe next-generation Hyundai Venue has been revealed undisguised, showcasing a bold new design, upgraded tech-rich interior, and advanced features ahead of its highly anticipated India debut next month."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-rohit-sharma-virat-kohli-india-vs-australia-odis-2803274-2025-10-15",
       "headline": "Have Rohit Sharma and Virat Kohli been put on notice?After India's win against West Indies, the focus has shifted straightaway to Rohit Sharma and Virat Kohli's return. Ahead of the ODI series against Australia, head coach Gautam Gambhir might have just sent a subtle warning to the veteran duo."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/six-pocket-syndrome-india-kbc-kid-confidence-parenting-entitlement-2802939-2025-10-14",
-      "headline": "KBC's viral kid and the six-pocket syndrome: A mirror to modern parentingA KBC contestant's confident interruption has ignited a debate on modern parenting styles in India. Experts link this behaviour to 'Six-Pocket Syndrome,' highlighting the risks of overindulgence and entitlement among children."
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-eases-withdrawal-rules-but-there-is-a-catch-details-here-100-percent-pf-withdrawal-2803041-2025-10-15",
+      "headline": "EPFO eases withdrawal rules, but there is a catch. Details HereThe EPFO has made a big change by allowing members to withdraw their entire provident fund balance. Still, the revised rules include a major catch that not everyone may find favourable."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-eases-withdrawal-rules-but-there-is-a-catch-details-here-100-percent-pf-withdrawal-2803041-2025-10-15",
-      "headline": "EPFO eases withdrawal rules, but there is a catch. Details HereThe EPFO has made a big change by allowing members to withdraw their entire provident fund balance. Still, the revised rules include a major catch that not everyone may find favourable."
+      "url": "https://www.indiatoday.in/india/story/trump-sharm-naak-gaza-circus-leaves-shehbaz-sharif-grinning-pm-modi-grinning-away-2803062-2025-10-14",
+      "headline": "PM Modi stays away from Trump's 'Sharm-naak' Gaza circus, Shehbaz stays stagedCongress MP Shashi Tharoor questioned whether PM Modi's absence from a historic global event was a missed opportunity for India. Yet, had Modi been pulled alongside Sharif on stage as Trump played peacemaker, it's Tharoor's party that would have been crying 'Sharm-naak'."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dhruv-vikram-bison-kaalamaadan-diwali-release-breakthrough-tamil-cinema-2802982-2025-10-15",
+      "headline": "How Dhruv Vikram's Bison could turn out to be what Sethu was for his dad VikramDhruv Vikram prepares to make his mark with the intense film 'Bison: Kaalamaadan' releasing this Diwali. The film could be his breakthrough, and help him step out of his father Vikram's shadow."
     },
     {
       "sentiment": "negative",
@@ -281,56 +316,31 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/trump-sharm-naak-gaza-circus-leaves-shehbaz-sharif-grinning-pm-modi-grinning-away-2803062-2025-10-14",
-      "headline": "PM Modi stays away from Trump's 'Sharm-naak' Gaza circus, Shehbaz stays stagedCongress MP Shashi Tharoor questioned whether PM Modi's absence from a historic global event was a missed opportunity for India. Yet, had Modi been pulled alongside Sharif on stage as Trump played peacemaker, it's Tharoor's party that would have been crying 'Sharm-naak'."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-showstopper-vikram-phadnis-vintage-india-fashion-celebration-2803252-2025-10-15",
       "headline": "Salman Khan brings royal charm to designer Vikram Phadnis' 35-year fashion galaSalman Khan made a rare and regal appearance on the ramp for Vikram Phadnis' 35th anniversary fashion show in Mumbai. The star-studded event celebrated 'Vintage India'. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/katy-perry-justin-trudeau-rumours-relationship-speculation-london-concert-comments-2803263-2025-10-15",
-      "headline": "Katy Perry's viral response to fan proposal fuels Justin Trudeau romance talkKaty Perry's recent remarks at a London concert and viral photos with Justin Trudeau have stirred speculation about her relationship status. The singer gave a cheeky response to a fan who proposed to her with a sign mid-concert. "
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kantara-box-office-day-13-detailed-report-rishab-shetty-film-roars-on-rs-500-crore-in-sight-2803339-2025-10-15",
+      "headline": "Kantara 2 box office Day 13: Rishab Shetty's film roars on, Rs 500 crore in sightRishab Shetty's 'Kantara: Chapter 1' continues its unstoppable box office streak, collecting Rs 465.25 crore nett in 13 days and crossing Rs 100 crore overseas. The mythological action epic is eyeing the Rs 500 crore milestone domestically and Rs 650 crore worldwide."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/durgapur-rape-case-sister-main-accused-helped-west-bengal-police-nab-him-five-arrested-mbbs-private-college-sexual-assault-2803115-2025-10-14",
-      "headline": "Durgapur rape case: Sister of accused planned meeting, led cops to himIn the Durgapur rape case, it was the sister of one of the accused who led police to his arrest. All five suspects are now in custody. It was initially considered a gangrape, however, police have now ruled that out and stated it was a case of rape involving a single perpetrator."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dhruv-vikram-bison-kaalamaadan-diwali-release-breakthrough-tamil-cinema-2802982-2025-10-15",
-      "headline": "How Dhruv Vikram's Bison could turn out to be what Sethu was for his dad VikramDhruv Vikram prepares to make his mark with the intense film 'Bison: Kaalamaadan' releasing this Diwali. The film could be his breakthrough, and help him step out of his father Vikram's shadow."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-tariffs-deter-nations-from-joining-brics-glbs-2803257-2025-10-15",
-      "headline": "Brics was attack on dollar: Trump claims tariffs made nations drop out of blocUS President Trump claims his tariff threats forced countries to drop out of Brics. According to Trump, his warning led countries to rethink their participation in the economic grouping led by Brazil, Russia, India, China, and South Africa."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-awards-presidential-medal-of-freedom-posthumously-to-charlie-kirk-watch-video-glbs-2803248-2025-10-15",
-      "headline": "Video: Trump awards Charlie Kirk posthumous Presidential Medal of FreedomPresident Donald Trump awarded the Presidential Medal of Freedom posthumously to slain conservative activist Charlie Kirk, praising him as a \"fearless warrior for liberty\" during a Rose Garden ceremony on Tuesday."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/hockey/story/india-vs-pakistan-hockey-sultan-of-johor-cup-handshake-malaysia-2803083-2025-10-14",
-      "headline": "After Asia Cup handshake snub, India-Pak's high-five at hockey tournamentIndia and Pakistan under-21 hockey players exchanged high-fives before their Sultan of Johor Cup match in Malaysia on Tuesday, October 14. The gesture came after cricket teams snubbed handshakes at the Women's World Cup and the Asia Cup.  "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/konkona-sen-sharma-feels-society-puts-onus-of-work-life-balance-entirely-on-women-2803302-2025-10-15",
-      "headline": "Konkona Sen Sharma feels society puts onus of work-life balance entirely on womenActor Konkona Sen Sharma shared her views on women navigating through work-life balance. She highlighted the societal expectation placed on women to manage both roles effectively."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/lokah-chapter-1-chandra-ott-debut-jiohotstar-anticipated-october-20-release-2803307-2025-10-15",
-      "headline": "Dulquer Salmaan's Lokah Chapter 1 OTT drop confirmed, release date to be out'Lokah Chapter 1: Chandra', starring Kalyani Priyadarshan, to stream on JioHotstar soon. The OTT release is expected around October 20 across multiple languages. "
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/siddhu-jonnalagadda-condemns-womaniser-question-film-event-calls-media-decorum-2803327-2025-10-15",
+      "headline": "Actor Siddhu Jonnalaggada condemns journalist's 'are you a womaniser' questionTelugu actor Siddhu Jonnalagadda condemned a journalist's question about his personal life at a film event. The actor insisted on respect and responsibility during media engagements."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/australia-ashes-worst-team-since-2010-england-great-stuart-broad-2803337-2025-10-15",
+      "headline": "Australia heading into Ashes with their worst team since 2010: Stuart Broad Former England pacer Stuart Broad believes Australia are heading into this winter's Ashes with its 'worst' team since 2010. Broad was responding to former Australia opener David Warner's prediction that England would lose the series 4-0 down under."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/messi-surpasses-neymar-become-player-most-assists-international-football-2803324-2025-10-15",
+      "headline": "Messi surpasses Neymar to become player with most assists in international football Lionel Messi broke Neymar's world record to become the player with the most assists in international football. Overall, Messi now has 397 assists across 1,129 matches."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-womens-cricket-team-mahakaleshwar-temple-world-cup-losses-2803319-2025-10-15",
@@ -378,13 +388,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-new-zealand-womens-world-cup-rain-washout-nilakshi-de-silva-fastest-fifty-2803179-2025-10-14",
-      "headline": "Women's World Cup: Colombo rain keeps SL winless, adds to New Zealand's woes Rain forced the abandonment of the Sri Lanka vs New Zealand Women's World Cup 2025 match in Colombo. Sri Lanka posted a good total of 258/6 in first innings before rain washed out the entire second innings."
+      "url": "https://www.indiatoday.in/sports/cricket/story/afghanistan-beat-bangladesh-3rd-odi-report-series-sweep-3-0-2803282-2025-10-15",
+      "headline": "Afghanistan thrash Bangladesh by 200 runs to sweep ODI series 3\u20130 Afghanistan completed their decimation of Bangladesh with a commanding 200-run victory in the third and final ODI in Abu Dhabi, sealing a 3\u20130 series sweep."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/atiqa-mir-wins-minimax-rmc-uae-championship-2803182-2025-10-14",
-      "headline": "10-year-old Atiqa Mir bosses male pack for memorable win in RMC UAE Championship Ten-year-old Atiqa Mir made history by becoming the first female winner in the Minimax category at the RMC UAE Championship. Her victory highlights rising talent from India and marks a significant milestone in a male-dominated sport."
+      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-rohit-sharma-virat-kohli-india-vs-australia-odis-2803274-2025-10-15",
+      "headline": "Have Rohit Sharma and Virat Kohli been put on notice? After India's win against West Indies, the focus has shifted straightaway to Rohit Sharma and Virat Kohli's return. Ahead of the ODI series against Australia, head coach Gautam Gambhir might have just sent a subtle warning to the veteran duo."
     },
     {
       "sentiment": "positive",
@@ -404,12 +414,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-new-zealand-womens-world-cup-rain-washout-nilakshi-de-silva-fastest-fifty-2803179-2025-10-14",
-      "headline": "Women's World Cup: Colombo rain keeps SL winless, adds to New Zealand's woes Rain forced the abandonment of the Sri Lanka vs New Zealand Women's World Cup 2025 match in Colombo. Sri Lanka posted a good total of 258/6 in first innings before rain washed out the entire second innings."
+      "headline": "Women's World Cup: Colombo rain keeps SL winless, adds to New Zealand's woesRain forced the abandonment of the Sri Lanka vs New Zealand Women's World Cup 2025 match in Colombo. Sri Lanka posted a good total of 258/6 in first innings before rain washed out the entire second innings."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/atiqa-mir-wins-minimax-rmc-uae-championship-2803182-2025-10-14",
-      "headline": "10-year-old Atiqa Mir bosses male pack for memorable win in RMC UAE Championship Ten-year-old Atiqa Mir made history by becoming the first female winner in the Minimax category at the RMC UAE Championship. Her victory highlights rising talent from India and marks a significant milestone in a male-dominated sport."
+      "headline": "10-year-old Atiqa Mir bosses male pack for memorable win in RMC UAE ChampionshipTen-year-old Atiqa Mir made history by becoming the first female winner in the Minimax category at the RMC UAE Championship. Her victory highlights rising talent from India and marks a significant milestone in a male-dominated sport."
     },
     {
       "sentiment": "positive",
@@ -443,13 +453,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-rajeev-shukla-supports-gautam-gambhir-harshit-rana-selection-controversy-2803105-2025-10-14",
-      "headline": "BCCI stands by Gautam Gambhir in support of Harshit Rana: Make comments responsiblyBCCI vice-president Rajeev Shukla has backed Gautam Gambhir amid criticism over Harshit Rana's selection for the India ODI squad. Both leaders emphasise responsible criticism to protect young players' morale and uphold team unity."
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-vice-president-rajiv-shukla-denies-rohit-kohlis-retirement-rumours-2803140-2025-10-14",
+      "headline": "Rajiv Shukla denies rumours of Rohit, Kohli's retirement during Australia tourBCCI Vice President Rajiv Shukla has denied rumours of Virat Kohli and Rohit Sharma's retirements after the upcoming tour of Australia, beginning on October 19 with a three-match ODI series."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-india-odi-captain-rohit-sharma-virat-kohli-mentors-2803092-2025-10-14",
-      "headline": "Shubman Gill will grow as a captain with Rohit and Kohli by his side: Ian BishopIan Bishop believes that Shubman Gill will be in safe hands as he embarks on his new journey as ODI captain alongwith the presence of Rohit Sharma and Virat Kohli. "
+      "url": "https://www.indiatoday.in/sports/cricket/video/rohit-sharma-lands-in-delhi-ahead-of-australia-tour-2803120-2025-10-14",
+      "headline": "Watch: Rohit Sharma lands in Delhi, set to depart with Team India for AustraliaStar India batter Rohit Sharma has landed in Delhi ahead of the three-match Test series against Australia set to begin on October 19. Rohit will link up with the rest of his teammates, who were already in the city for the second Test against West Indies. Team India will leave for Australia from Delhi in the wee hours of October 15.\r\nThe upcoming Australia series will mark the return of both Rohit and Virat Kohli to international cricket after the duo announced its Test retirement in May early this year It will also be the first series for Rohit after stepping down from captaincy and handing over the reins to Shubman Gill.\r\nThe star opener will be eager to return with a bang as he's set to play as a player for the first time since 2021. "
     },
     {
       "sentiment": "positive",
@@ -495,11 +505,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ian-botham-questions-england-ashes-preparations-australia-borderline-arrogance-2802961-2025-10-14",
       "headline": "Ian Botham slams England's lack of preparation for Ashes 2025: Borderline arroganceFormer England all-rounder Ian Botham has raised concerns over England's limited Ashes preparations, highlighting the risks of minimal warm-up matches and fitness management ahead of the Test series in Australia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/shami-vs-agarkar-pacer-slams-no-communication-over-aus-tour-snub-ytvd-2802931-2025-10-14",
-      "headline": "Shami vs Agarkar: Pacer Slams 'No Communication' Over Aus Tour SnubThis special report focuses on the escalating controversy between senior Indian pacer Mohammed Shami and the BCCI's selection committee, headed by chief selector Ajit Agarkar. Shami is quoted in the bulletin as saying, 'The Indian team did not communicate with me regarding fitness. I am not the one who should inform them about my fitness.' The pacer has publicly questioned his exclusion from the upcoming tour of Australia, stating that if he is fit enough to play four-day Ranji Trophy matches for Bengal, he should be considered for the 50-over format. This comes after Agarkar had reportedly raised concerns about Shami's lack of consistent match practice. Shami refutes any fitness concerns, asserting he is ready to play for the Indian team whenever called upon, creating a standoff between the veteran player and the national selectors."
     }
   ],
   "education": [
