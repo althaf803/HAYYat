@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-new-rules-myths-and-facts-about-pf-withdrawals-2803660-2025-10-15",
+      "headline": "EPFO new rules: Check myths and facts about PF withdrawalsAfter the announcement, social media was flooded with rumours that employees will no longer be able to withdraw their PF after leaving a job. This is not true. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/epfo-rules-change-oppn-claims-salaried-people-being-punished-for-govts-mishandling-of-economy-2803625-2025-10-15",
       "headline": "Opposition slams Centre's EPFO rules, says salaried employees being punishedThe opposition slammed the Modi government over new EPFO rules, accusing it of punishing salaried employees for \"economic mismanagement.\""
     },
@@ -94,14 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/digital-finance-is-not-foolproof-cautions-zerodha-founder-ceo-nithin-kamath-2802838-2025-10-14",
       "headline": "Digital finance isn't foolproof, cautions Zerodha's Nithin KamathFrom Aadhaar e-Sign to mobile apps, digital finance has transformed access to financial services in India. However, Nithin Kamath points out that system failures and delays still pose challenges for users."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/bira-91-beer-disappeared-wine-shops-bars-legal-name-change-leadership-change-failure-transparency-salary-delay-2802466-2025-10-14",
-      "headline": "Bira 91 went poof! And the name change was just the beer headWhile several news reports said that a change in the name of Indian beer Bira 91 spelt doom for the craft beer brand, it was just the tip of the iceberg. The company is facing a Rs 80-crore loss, supply-chain disruption, and most importantly, internal unrest, with employees demanding the ouster of founder Ankur Jain. This is what industry insiders have to say about the mess at Bira 91."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-becomes-the-new-voice-of-meta-ai-announces-with-a-video-2803676-2025-10-15",
+      "headline": "Deepika Padukone becomes the new voice of Meta AI, announces with a video Deepika Padukone is now the voice of Meta AI, available across six countries. The actor announced the news on Instagram, calling it \"pretty cool.\" \r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/extraction-tigo-lisa-ma-dong-seok-korean-action-franchise-2803576-2025-10-15",
+      "headline": "Blackpink's Lisa to star in Extraction: Tigo with Ma Dong Seok, Lee Jin Wook Lisa of BLACKPINK secures her second acting role in Extraction: Tigo, joining Ma Dong Seok and Lee Jin Wook. The film is a Korean spinoff of the Extraction franchise, extending the Netflix action series.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kannada-mispronunciation-gulshan-devaiah-inclusive-take-kantara-social-media-2803646-2025-10-15",
+      "headline": "Gulshan Devaiah on Kannada pronunciation criticism: Unity means acceptance Gulshan Devaiah addresses recent remarks about how reporters pronounce 'Kannada' and 'Kantara', encourages acceptance of minor language differences."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ahaan-panday-new-look-next-action-romantic-film-ali-abbas-zafar-sharvari-2803637-2025-10-15",
@@ -181,21 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/actor-pankaj-dheer-who-played-karn-in-br-chopras-mahabharat-dies-after-cancer-battle-2803437-2025-10-15",
       "headline": "Actor Pankaj Dheer, the iconic Karn of Mahabharat, dies after cancer battle Veteran actor Pankaj Dheer, best known for playing Karna in BR Chopra's iconic 'Mahabharat', died on October 15. The actor had reportedly been battling cancer, which relapsed a few months ago despite undergoing major surgery."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/music/story/kevin-federline-memoir-alleges-troubling-britney-spears-behaviour-family-concerns-2803432-2025-10-15",
-      "headline": "Britney Spears, Kevin Federline clash again as memoir and posts spark drama Kevin Federline's upcoming memoir contains allegations about Britney Spears' behaviour. Britney Spears and her representative respond to claims and media attention. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/abhinav-kashyap-questions-salman-khan-playing-a-war-hero-in-battle-of-galwan-2803414-2025-10-15",
-      "headline": "Abhinav Kashyap questions Salman Khan playing a war hero in Battle of Galwan Director Abhinav Kashyap reignited his feud with Salman Khan over the actor's role in 'Battle of Galwan'. The clash reflects on the deep personal and professional rifts within the entertainment industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/pakistan-youth-swipe-right-and-conservatives-lose-sleep-over-lazawal-ishq-2803376-2025-10-15",
-      "headline": "Pakistan's youth swipe right and conservatives lose sleep over Lazawal Ishq 'Lazawal Ishq', Pakistan's first online dating show, has sparked a culture clash, pitting a modern, digital generation against old-school morality."
     }
   ],
   "general news": [
@@ -207,7 +207,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/fir-against-late-officer-puran-kumars-wife-3-others-in-haryana-cop-sandeep-lathars-suicide-case-sources-2803655-2025-10-15",
-      "headline": "FIR filed against Puran Kumar's wife, 3 others in Sandeep Lathar suicide caseAn FIR has been lodged at Rohtak Sadar police station in the suicide case of Haryana cop Sandeep Lathar, naming IPS officer Puran Kumar's gunman, Kumar's wife Avneet Kaur, Bathinda MLA Amit Ratna, and another person."
+      "headline": "FIR filed against Puran Kumar's wife, 3 others in ASI suicide caseAn FIR has been lodged at Rohtak Sadar police station in the suicide case of Haryana cop Sandeep Kumar, naming IPS officer Puran Kumar's gunman, Kumar's wife Avneet Kaur, Bathinda MLA Amit Ratna, and another person."
     },
     {
       "sentiment": "positive",
@@ -272,7 +272,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/tamil-nadu-assembly-bill-hindi-movie-hoardings-ban-language-row-hindi-opposition-mk-stalin-dmk-2803404-2025-10-15",
-      "headline": "After backlash, Tamil Nadu to stall anti-Hindi bill banning hoardings, songs, moviesTamil Nadu has decided to stall the anti-Hindi bill following backlash, said sources. The proposed bill sought to ban Hindi  hoardings, movies, abd songs. BJP called it absurd and a political diversion.\r\n"
+      "headline": "After backlash, Tamil Nadu stalls anti-Hindi bill banning hoardings, songs, moviesTamil Nadu has decided to stall the anti-Hindi bill following backlash, said sources. The proposed bill sought to ban Hindi  hoardings, movies, abd songs. BJP called it absurd and a political diversion.\r\n"
     },
     {
       "sentiment": "positive",
@@ -307,7 +307,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/bihar-election-live-protests-ticket-bjp-jdu-lalu-tejashwi-yadav-2802833-2025-10-14",
-      "headline": "Live: Chirag Paswan's party announces 1st list of 14 candidates for upcoming pollsAs the deadline for nominations nears, the NDA's seat-sharing arithmetic appears increasingly strained, with public unity masking deep internal dissatisfaction. JDU releases the first candidate list today with 57 names. The BJP on Tuesday announced its first list of 71 candidates, including Deputy Chief Ministers Samrat Choudhary and Vijay Sinha. The 243-member Bihar Assembly polls are scheduled for November 6 and 11, with counting on November 14. Follow indiatoday.in for the latest updates."
+      "headline": "Live: Mahagathbandhan in final huddle to discuss seat-sharing formulaAs the deadline for nominations nears, the NDA's seat-sharing arithmetic appears increasingly strained, with public unity masking deep internal dissatisfaction. JDU released the first candidate list today with 57 names. The BJP on Wednesday released its second list of 12 candidates a day after it announced its first list of 71 candidates, including Deputy Chief Ministers Samrat Choudhary and Vijay Sinha. Later in the evening, Chirag Paswan's Lok Janshakti Party (Ramvilas) too announced 14 candidates. The 243-member Bihar Assembly polls are scheduled for November 6 and 11, with counting on November 14. Follow indiatoday.in for the latest updates."
     },
     {
       "sentiment": "positive",
@@ -321,16 +321,31 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ahaan-panday-new-look-next-action-romantic-film-ali-abbas-zafar-sharvari-2803637-2025-10-15",
-      "headline": "Ahaan Panday debuts fresh look for next action-romantic filmActor Ahaan Panday is taking social media by storm with his fresh look. His changed appearance is reportedly for his next action romantic film with filmmaker Ali Abbas Zafar. "
+      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-becomes-the-new-voice-of-meta-ai-announces-with-a-video-2803676-2025-10-15",
+      "headline": "Deepika Padukone becomes the new voice of Meta AI, announces with a videoDeepika Padukone is now the voice of Meta AI, available across six countries. The actor announced the news on Instagram, calling it \"pretty cool.\" \r\n"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ganesh-malvika-sharma-new-romantic-family-drama-mysuru-kerala-shoots-2803578-2025-10-15",
-      "headline": "Malvika Sharma set for Kannada debut with Ganesh's upcoming film: ReportsMalvika Sharma is reportedly set to make her Kannada debut opposite Ganesh in Srinivas Raju's upcoming romantic family drama, which is eyeing an early 2026 release.\r\n"
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/video/salman-khan-attends-pankaj-dheer-funeral-2803669-2025-10-15",
+      "headline": "Salman Khan attends Pankaj Dheer's funeralSalman Khan paid his last respects to late actor Pankaj Dheer. The Bollywood superstar attended the Mahabharat actor's funeral and was seen hugging his son, Nikitin Dheer. He also hugged with actor Firoz Khan, Arjun of BR Chopra's Mahabharat, who was in tears."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ishan-kishan-century-jharkhand-ranji-trophy-shami-wickets-bengal-2803666-2025-10-15",
+      "headline": "Ishan Kishan hits statement century in Ranji Trophy opener, Shami picks up the pace Ishan Kishan scored an unbeaten 125 in the Ranji Trophy opener helping Jharkhand recover from early setbacks. Mohammed Shami's late burst of wickets turned the match in Bengal's favour, creating a thrilling contest."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/r-ashwin-questions-nitish-kumar-reddy-role-axar-patel-ind-vs-wi-2803605-2025-10-15",
+      "headline": "Ashwin slams India's use of Nitish, suggests Axar Patel as better all-rounder Ravichandran Ashwin openly criticised India's decision-making regarding Nitish Kumar Reddy's involvement in the second Test against the West Indies, proposing that Axar Patel would have offered greater impact if Reddy was not to contribute with the ball. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/womens-world-cup-sobhana-mostary-press-conference-bangladesh-vs-sri-lanka-2803665-2025-10-15",
+      "headline": "Bangladesh have shown their capability, time to aim for victory: Sobhana Mostary Women's World Cup, AUS vs BAN: In the pre-match press conference, Bangladesh batter Sobhana Mostary said that the Tigresses have already shown their capability and will go into the Australia clash with a winning mindset. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-womens-world-cup-fielding-errors-sobhana-mostary-australia-press-conference-2803656-2025-10-15",
@@ -373,13 +388,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-meets-virat-kohli-rohit-sharma-depart-australia-white-ball-tour-2803522-2025-10-15",
-      "headline": "Shubman Gill hugs it out with Rohit Sharma as India travel to Australia: Watch Shubman Gill met Virat Kohli and Rohit Sharma as Team India departed for Australia for the upcoming white-ball tour starting later this month."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-valuation-drops-2025-media-rights-merger-gaming-ad-ban-2803600-2025-10-15",
+      "headline": "Has the Indian Premier League peaked? IPL ecosystem valuation falls for a second year IPL valuation has declined for the second year in a row, falling to INR 76,100 crore in 2025. The merger of media rights and ban on gaming ads have significantly impacted the league's revenue streams and growth prospects."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/sahaja-yamalapalli-stuns-sloane-stephens-wta-tampico-upset-us-open-2803518-2025-10-15",
-      "headline": "India's Sahaja Yamalapalli stuns ex-US Open champion in Abierto Tampico Open Sahaja Yamalapalli stunned former US Open champion Sloane Stephens 6-2, 6-2 in a commanding first-round win at the WTA 125K Abierto Tampico in Mexico. The 24-year-old took only an hour to win the match. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/ab-de-villiers-advice-on-suryakumar-yadav-poor-form-2803581-2025-10-15",
+      "headline": "Greedy Suryakumar needs mindset shift to come out of poor form: AB de Villiers AB de Villiers offers candid advice to India's Suryakumar Yadav, emphasising the need for a mental adjustment amid the batter's ongoing struggles in T20 internationals. Suryakumar Yadav's batting form has taken a major hit ever since he was appointed India's T20I captain."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-rohit-sharma-salute-team-bus-video-viral-reaction-ind-vs-aus-2803592-2025-10-15",
+      "headline": "Watch: Rohit Sharma greets Virat Kohli with salute, shares a hug in team bus India tour of Australia: Rohit Sharma was seen greeting Virat Kohli with a salute as the former captain boarded the team bus in New Delhi ahead of their flight to Australia. Rohit and Kohli will return to competitive action for the first time since the IPL 2025 season during the ODI series, which begins on 19 October in Perth."
     },
     {
       "sentiment": "positive",
@@ -394,12 +414,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-meets-virat-kohli-rohit-sharma-depart-australia-white-ball-tour-2803522-2025-10-15",
-      "headline": "Shubman Gill hugs it out with Rohit Sharma as India travel to Australia: Watch Shubman Gill met Virat Kohli and Rohit Sharma as Team India departed for Australia for the upcoming white-ball tour starting later this month."
+      "headline": "Shubman Gill hugs it out with Rohit Sharma as India travel to Australia: WatchShubman Gill met Virat Kohli and Rohit Sharma as Team India departed for Australia for the upcoming white-ball tour starting later this month."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/sahaja-yamalapalli-stuns-sloane-stephens-wta-tampico-upset-us-open-2803518-2025-10-15",
-      "headline": "India's Sahaja Yamalapalli stuns ex-US Open champion in Abierto Tampico Open Sahaja Yamalapalli stunned former US Open champion Sloane Stephens 6-2, 6-2 in a commanding first-round win at the WTA 125K Abierto Tampico in Mexico. The 24-year-old took only an hour to win the match. "
+      "headline": "India's Sahaja Yamalapalli stuns ex-US Open champion in Abierto Tampico OpenSahaja Yamalapalli stunned former US Open champion Sloane Stephens 6-2, 6-2 in a commanding first-round win at the WTA 125K Abierto Tampico in Mexico. The 24-year-old took only an hour to win the match. "
     },
     {
       "sentiment": "positive",
@@ -428,18 +448,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-tour-of-australia-no-handshake-troll-deleted-video-glen-maxwell-mitchell-marsh-2803463-2025-10-15",
-      "headline": "Watch: Aussie stars mock India's no-handshake stance vs Pakistan in promo videoIndia tour of Australia: A promotional video featuring Australian cricketers has been taken down following backlash over its content, which appeared to mock India's decision to avoid handshakes with Pakistani players during the Asia Cup and the Women's World Cup.\r\n"
+      "url": "https://www.indiatoday.in/sports/cricket/story/icc-fines-india-slow-over-rate-womens-world-cup-match-vs-australia-2803485-2025-10-15",
+      "headline": "Women's World Cup: India fined for slow over-rate against AustraliaIndia have been fined five percent of their match fee for maintaining a slow over-rate during their ICC Women's World Cup group-stage match against Australia in Visakhapatnam on Sunday (October 12)."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ranji-trophy-bcci-musheer-khan-sarfaraz-name-mix-jammu-and-kashmir-vs-mumbai-2803429-2025-10-15",
-      "headline": "BCCI slips as scorers mix up Musheer Khan with brother SarfarazRanji Trophy 2025-26: The BCCI reportedly mixed up Sarfaraz Khan and his brother Musheer's names on the opening day of Mumbai's away game against Jammu & Kashmir in Srinagar. The scorecard initially showed Sarfaraz as being dismissed for a duck after opening the batting, but it was actually his brother who fell early on Day 1 of the contest.\r\n"
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-impact-player-award-delhi-pitch-wickets-west-indies-series-2803475-2025-10-15",
+      "headline": "Every wicket felt like a five-wicket haul on difficult Delhi pitch: SirajMohammed Siraj revealed that every wicket he took during the second Test against West Indies in Delhi felt like a five-wicket haul due to the challenges of the surface. Siraj was adjudged Impact Player of the Series after taking ten wickets across two matches."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pat-cummins-india-vs-australia-last-chance-virat-kohli-rohit-aussie-public-2803418-2025-10-15",
-      "headline": "Might be the last chance for Australian public to see Rohit-Kohli: Pat CumminsAustralia captain Pat Cummins has called the upcoming ODI series against India a special occasion, suggesting it might be the last opportunity for fans in Australia to witness Virat Kohli and Rohit Sharma in action."
+      "url": "https://www.indiatoday.in/sports/cricket/story/rashid-khan-tops-icc-odi-bowling-rankings-bangladesh-whitewash-2803472-2025-10-15",
+      "headline": "Rashid Khan tops ICC ODI bowling rankings after Bangladesh whitewashAfghanistan leg-spinner Rashid Khan has reclaimed the No. 1 spot in the ICC Men's ODI Bowling Rankings after playing a pivotal role in his team's 3-0 series sweep over Bangladesh in Abu Dhabi."
     },
     {
       "sentiment": "negative",
@@ -480,21 +500,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/australia-ashes-worst-team-since-2010-england-great-stuart-broad-2803337-2025-10-15",
       "headline": "Australia heading into Ashes with their worst team since 2010: Stuart BroadFormer England pacer Stuart Broad believes Australia are heading into this winter's Ashes with its 'worst' team since 2010. Broad was responding to former Australia opener David Warner's prediction that England would lose the series 4-0 down under."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/messi-surpasses-neymar-become-player-most-assists-international-football-2803324-2025-10-15",
-      "headline": "Messi becomes player with most assists in international footballLionel Messi broke Neymar's world record to become the player with the most assists in international football. Overall, Messi now has 397 assists across 1,129 matches."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-womens-cricket-team-mahakaleshwar-temple-world-cup-losses-2803319-2025-10-15",
-      "headline": "India women's team visits Mahakaleshwar Temple after twin World Cup lossesThe Indian women's cricket team visited Ujjain's Mahakaleshwar Temple to seek blessings after consecutive three-wicket losses in their home World Cup campaign. India will aim to keep their semifinal hopes alive when they face England in Indore on October 19."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/virat-kohli-rohit-sharma-leave-for-australia-odis-with-indian-team-2803306-2025-10-15",
-      "headline": "Watch: Indian team leaves for Australia for white-ball seriesThe Indian cricket team left for Australia on October 15. Rohit Sharma and Virat Kohli accompanied the team at Delhi's IGI airport."
     }
   ],
   "education": [
