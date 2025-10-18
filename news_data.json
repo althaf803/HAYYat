@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ranveer-singh-headlines-150-crore-chings-action-ad-directed-by-atlee-with-sreeleela-and-bobby-deol-2805126-2025-10-18",
+      "headline": "Ranveer Singh, Sreeleela team up in Rs 150 crore ad; Jawan fame Atlee directs Actor Ranveer Singh returns in an action-themed Ching's advert directed by Atlee, co-starring Sreeleela and Bobby Deol. With a reported budget of Rs 150 crore, the campaign surpasses several Bollywood films in scale.   \r\n"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/arbaaz-khan-ssura-welcome-daughter-sipaara-celebrate-joyful-fatherhood-mumbai-2805098-2025-10-18",
       "headline": "She'll make you dance: Shabana Azmi's sweet warning to new father Arbaaz Khan Actor Arbaaz Khan and his wife Sshura welcomed their daughter, Sipaara, on October 5. Actor Shabana Azmi congratulated Arbaaz Khan and shared a good-natured warning about fatherhood."
     },
@@ -191,18 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/gauahar-khan-reacts-to-farrhanas-bigg-boss-19-gameplay-calls-it-fun-2804854-2025-10-17",
       "headline": "Gauahar Khan reacts to Farrhana's Bigg Boss 19 gameplay, calls it fun Farrhana's bold move to shred Neelam's letter in 'Bigg Boss 19' sparked outrage and emotional clashes among housemates. Actor Gauahar Khan called the episode dramatic yet hilarious, highlighting the intense emotions and chaos inside the house."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/why-is-india-watching-kantara-chapter-1-inside-rishab-shettys-ode-to-faith-fire-2804830-2025-10-17",
-      "headline": "Why is India watching Kantara Chapter 1: Inside Rishab Shetty's ode to faith, fire With 'Kantara: Chapter 1', Rishab Shetty shapes rooted cinema for a global audience. The film thrives on faith, community, and the language of emotion beyond words. It's grand, grounded, and glowing -- a reflection of India's enduring belief in home-grown stories."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/fire-breaks-out-at-mps-flat-delhi-br-marg-evacuation-injuries-fire-tenders-police-2805088-2025-10-18",
-      "headline": "Major fire breaks out at MPs' quarters near Parliament, blamegame eruptsA massive fire broke out at Brahmaputra Apartments on BD Marg in Delhi, which houses several Lok Sabha and Rajya Sabha MPs. Fire engines rushed to the spot while the cause of the blaze remains unknown."
+      "headline": "Major fire breaks out at MPs' quarters near Parliament, blame game eruptsA massive fire broke out at Brahmaputra Apartments on BD Marg in Delhi, which houses several Lok Sabha and Rajya Sabha MPs. Fire engines rushed to the spot while the cause of the blaze remains unknown."
     },
     {
       "sentiment": "positive",
@@ -241,8 +241,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/zaira-wasim-announces-marriage-intimate-nikaah-ceremony-photos-2804975-2025-10-18",
-      "headline": "Dangal actor Zaira Wasim gets married, shares post with husbandZaira Wasim, who left Bollywood in 2019 for religious reasons, announced her marriage with images from her nikaah ceremony.The former actor, known for her acclaimed roles in 'Dangal' and 'Secret Superstar', posted her first personal update in years.\r\n"
+      "url": "https://www.indiatoday.in/movies/bollywood/story/bhojpuri-music-is-back-in-hindi-films-but-is-bollywood-doing-it-dirty-2804824-2025-10-18",
+      "headline": "Bhojpuri music is back in Hindi films but is Bollywood doing it dirty?From Panwadi to Aayi Nai, Bhojpuri beats are back in Bollywood. In this week's Cinematic Saturday we discuss if it is a true celebration of regional music or just another catchy imitation.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aryan-khan-directorial-debut-praised-by-salman-khan-at-riyadh-joy-forum-2804988-2025-10-18",
+      "headline": "Salman praises Aryan Khan's debut, SRK's witty comeback steals the showSalman Khan commends Aryan Khan's directorial debut at Joy Forum in Riyadh. Shah Rukh Khan jokingly comments on Salman's potential future son.\r\n"
     },
     {
       "sentiment": "positive",
@@ -258,11 +263,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/pakistans-khawaja-asif-says-all-afghans-must-return-home-our-land-is-for-250-million-pakistanis-glbs-2804943-2025-10-18",
       "headline": "All Afghans must return home, our land is for 250 million Pakistanis: Khawaja AsifPakistan's Defence Minister Khawaja Asif said all Afghans must return home, declaring Pakistan's resources are for its own citizens, accusing Kabul of aiding terrorists and acting as a \"proxy\" for India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aryan-khan-directorial-debut-praised-by-salman-khan-at-riyadh-joy-forum-2804988-2025-10-18",
-      "headline": "Salman praises Aryan Khan's debut, SRK's witty comeback steals the showSalman Khan commends Aryan Khan's directorial debut at Joy Forum in Riyadh. Shah Rukh Khan jokingly comments on Salman's potential future son.\r\n"
     },
     {
       "sentiment": "positive",
@@ -301,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/bhojpuri-music-is-back-in-hindi-films-but-is-bollywood-doing-it-dirty-2804824-2025-10-18",
-      "headline": "Bhojpuri music is back in Hindi films but is Bollywood doing it dirty?From Panwadi to Aayi Nai, Bhojpuri beats are back in Bollywood. In this week's Cinematic Saturday we discuss if it is a true celebration of regional music or just another catchy imitation.\r\n"
+      "url": "https://www.indiatoday.in/movies/bollywood/story/zaira-wasim-announces-marriage-intimate-nikaah-ceremony-photos-2804975-2025-10-18",
+      "headline": "Dangal actor Zaira Wasim gets married, shares post with husbandZaira Wasim, who left Bollywood in 2019 for religious reasons, announced her marriage with images from her nikaah ceremony.The former actor, known for her acclaimed roles in 'Dangal' and 'Secret Superstar', posted her first personal update in years.\r\n"
     },
     {
       "sentiment": "positive",
@@ -321,16 +321,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/arbaaz-khan-ssura-welcome-daughter-sipaara-celebrate-joyful-fatherhood-mumbai-2805098-2025-10-18",
-      "headline": "She'll make you dance: Shabana Azmi's sweet warning to new father Arbaaz KhanActor Arbaaz Khan and his wife Sshura welcomed their daughter, Sipaara, on October 5. Actor Shabana Azmi congratulated Arbaaz Khan and shared a good-natured warning about fatherhood."
+      "url": "https://www.indiatoday.in/movies/reviews/story/kramp-review-kiran-abbavaram-comedy-forgets-sensitivity-logic-humour-2805132-2025-10-18",
+      "headline": "K-Ramp review: Kiran Abbavaram's comedy forgets sensitivity, logic, even humourRelease Date:Sat Oct 18, 2025'K-Ramp' aims to be a loud, full-on comedy with emotional undertones, but it ends up confused, insensitive, and tone-deaf."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/daytime-emmy-awards-general-hospital-seven-trophies-2805066-2025-10-18",
-      "headline": "52nd Daytime Emmys: David Attenborough becomes oldest winner, see full winners listThe 2025 edition of the Daytime Emmy Awards, hosted by Mario Lopez, was held at Pasadena Civic Auditorium, California. 'General Hospital' won seven trophies. "
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ranveer-singh-headlines-150-crore-chings-action-ad-directed-by-atlee-with-sreeleela-and-bobby-deol-2805126-2025-10-18",
+      "headline": "Ranveer Singh, Sreeleela team up in Rs 150 crore ad; Jawan fame Atlee directsActor Ranveer Singh returns in an action-themed Ching's advert directed by Atlee, co-starring Sreeleela and Bobby Deol. With a reported budget of Rs 150 crore, the campaign surpasses several Bollywood films in scale.   \r\n"
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-1st-odi-preview-virat-rohit-comeback-shubman-odi-captaincy-2805093-2025-10-18",
+      "headline": "Rohit, Virat back for final dash, ODI captain Gill eyes smooth take-off Australia vs India, 1st ODI: Virat Kohli and Rohit Sharma will return to Indian colours after seven months as Shubman Gill makes his debut as full-time ODI captain in the first match against Australia in Perth on Sunday."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-appoint-david-saker-as-fast-bowling-coach-ahead-of-ashes-2025-26-2805084-2025-10-18",
@@ -368,8 +373,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/jyothi-surekha-vennam-wins-bronze-archery-world-cup-final-2805024-2025-10-18",
-      "headline": "Jyothi Surekha Vennam scripts history with World Cup Final bronze medal Indian archer Jyothi Surekha Vennam made history by becoming the first Indian woman in compound archery to secure a medal at the World Cup Final, taking home the bronze with a perfect performance."
+      "url": "https://www.indiatoday.in/sports/cricket/story/aus-vs-ind-shubman-gill-new-india-odi-captain-thrives-under-pressure-2805059-2025-10-18",
+      "headline": "Added responsibility of being captain brings the best out of me: Shubman Gill Shubman Gill has been appointed India's new ODI captain ahead of the Australia series. He says leadership pressure brings out his best game as he's had a prolific record as skipper so far."
     },
     {
       "sentiment": "positive",
@@ -389,7 +394,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/jyothi-surekha-vennam-wins-bronze-archery-world-cup-final-2805024-2025-10-18",
-      "headline": "Jyothi Surekha Vennam scripts history with World Cup Final bronze medal Indian archer Jyothi Surekha Vennam made history by becoming the first Indian woman in compound archery to secure a medal at the World Cup Final, taking home the bronze with a perfect performance."
+      "headline": "Jyothi Surekha Vennam scripts history with World Cup Final bronze medalIndian archer Jyothi Surekha Vennam made history by becoming the first Indian woman in compound archery to secure a medal at the World Cup Final, taking home the bronze with a perfect performance."
     },
     {
       "sentiment": "positive",
@@ -428,8 +433,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rashid-khan-statement-afghanistan-cricketers-killed-pakistan-aerial-strikes-2804961-2025-10-18",
-      "headline": "Rashid Khan slams 'barbaric' Pakistan airstrikes killing 3 Afghan cricketersAfghanistan captain Rashid Khan has strongly condemned Pakistan's air strikes that killed three young cricketers on Afghan soil. The Afghanistan Cricket Board (ACB) has also announced its decision to withdraw from the upcoming tri-nation T20 series involving Pakistan and Sri Lanka."
+      "url": "https://www.indiatoday.in/sports/cricket/story/australia-vs-india-1st-odi-perth-weather-and-pitch-report-rain-prediction-2804977-2025-10-18",
+      "headline": "AUS vs IND, 1st ODI Perth weather, pitch report: Will rain spoil Ro-Ko's return?Rohit Sharma and Virat Kohli are set to make their international return in the India-Australia ODI series starting October 19. Rain threats and challenging pitch conditions may affect the match outcome and player performances."
     },
     {
       "sentiment": "positive",
@@ -485,11 +490,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/video/womens-world-cup-2025-new-zealand-vs-pakistan-ben-sawyer-press-conference-2804927-2025-10-17",
       "headline": "New Zealand played some good cricket, but missed out on few moments: Ben SawyerNew Zealand coach Ben Sawyer said that his side has played some good cricket but missed out on a few moments during the competition. New Zealand will face Pakistan and will need a win to keep their top four hopes alive. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/tanvi-sharma-historic-bwf-world-junior-championships-medal-badminton-2804902-2025-10-17",
-      "headline": "Tanvi Sharma first Indian woman since 2008 to bag World Junior Championships medalTanvi Sharma defeated Japan's Saki Matsumoto 13-15, 15-9, 15-10 in the quarterfinal and secured India's first medal in the BWF World Junior Championships since 2008. \r\n"
     }
   ],
   "education": [
