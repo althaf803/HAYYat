@@ -99,6 +99,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/varun-dhawan-shares-diwali-picture-with-daughter-lara-deletes-it-later-2806234-2025-10-21",
+      "headline": "Varun Dhawan reportedly shares Diwali picture with daughter Lara, deletes it later Actor Varun Dhawan reportedly shared a heartfelt Diwali photo with his daughter Lara on Instagram. The post was deleted soon after."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/how-thamma-makes-way-for-shakti-shalini-is-maddock-bringing-a-modern-day-kali-2806225-2025-10-21",
       "headline": "How Thamma makes way for Shakti Shalini: Is Maddock bringing a modern-day Kali? 'Thamma' sets the stage for 'Shakti Shalini', Maddock Films' next horror-comedy that could mark the rise of a divine feminine force. With hints of Goddess Kali's mythology and a powerful new heroine at its core, 'Shakti Shalini' might just be the universe's most intriguing chapter yet."
     },
@@ -145,7 +150,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/story/asrani-heartfelt-role-in-abhiman-beyond-comedy-2806154-2025-10-21",
-      "headline": "Beyond comedy: How Abhiman revealed Asrani's soulful side Asrani, known for his comic genius, gave a soulful performance in Abhiman. His role as Chandar Kripalani showcased his emotional depth beyond comedy and left a lasting impact."
+      "headline": "Beyond comedy: Asrani's soulful streak in Abhiman Asrani, known for his comic genius, gave a soulful performance in Abhiman. His role as Chandar Kripalani showcased his emotional depth beyond comedy and left a lasting impact."
     },
     {
       "sentiment": "negative",
@@ -186,23 +191,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/naga-chaitanya-sobhita-dhulipala-first-diwali-married-couple-festive-photos-2806083-2025-10-21",
       "headline": "Naga Chaitanya-Sobhita's first Diwali together is all about love and light Naga Chaitanya and Sobhita Dhulipala celebrated their first Diwali as a married couple with intimate, colourful festivities at home. Their Hyderabad wedding was a grand affair, and both stars are now busy with exciting new projects."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-mourns-asranis-death-a-timeless-artist-remembered-always-2806080-2025-10-21",
-      "headline": "Aamir Khan mourns Asrani's death: A timeless artist, remembered always Actor Aamir Khan on Tuesday condoled the death of veteran actor Govardhan Asrani on social media. Asrani, aged 84, died following a prolonged illness and was recently hospitalised."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/ties-with-india-independent-paks-accusations-illogical-afghan-defense-minister-2806241-2025-10-21",
-      "headline": "Ties with India independent: Afghanistan slams Pak's 'illogical' proxy\u00a0war\u00a0claimsAfghanistan's Defense Minister Mawlawi Mohammad Yaqoob Mujahid dismissed Pakistan's claims blaming India for tensions in the region as \"unfounded, illogical, and unacceptable.\""
+      "headline": "Ties with India independent: Afghanistan slams Pak's illogical proxy\u00a0war\u00a0claimsAfghanistan's Defense Minister Mawlawi Mohammad Yaqoob Mujahid dismissed Pakistan's claims blaming India for tensions in the region as \"unfounded, illogical, and unacceptable.\""
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/chandigarh-former-dgp-son-akeel-akhtar-murder-mohammad-mustafa-affair-daughter-in-law-punjab-police-2806037-2025-10-21",
-      "headline": "Death of Punjab ex-DGP's son gets more intriguing as second video emergesPolice have registered a case against former Punjab DGP Mohammad Mustafa, his wife, and family members after their late son alleged abuse and a murder conspiracy in a pre-recorded video. In another video that has surfaced, the son gave a clean chit to his family, dismissing his earlier allegations as a figment of his imagination caused by schizophrenia."
+      "url": "https://www.indiatoday.in/india/story/all-allegations-baseless-truth-will-come-out-soon-punjab-ex-dgp-after-being-named-in-fir-over-sons-death-2806249-2025-10-21",
+      "headline": "Baseless, truth will emerge: Ex-Punjab DGP dismisses allegations in son's deathThe Panchkula police have registered a case against Akil Akhtar's family following a complaint by a person whom the former IPS officer described as having \"dirty thoughts and petty political motives.\""
     },
     {
       "sentiment": "positive",
@@ -220,6 +220,11 @@
       "headline": "Not just fake paneer, India has an egg problem as wellIndia has an egg problem. It is also a problem that mirrors our problem of low-quality and adulterated food, particularly on quick commerce apps where prices are high and yet quality is missing. "
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/chandigarh-former-dgp-son-akeel-akhtar-murder-mohammad-mustafa-affair-daughter-in-law-punjab-police-2806037-2025-10-21",
+      "headline": "Death of Punjab ex-DGP's son gets more intriguing as second video emergesPolice have registered a case against former Punjab DGP Mohammad Mustafa, his wife, and family members after their late son alleged abuse and a murder conspiracy in a pre-recorded video. In another video that has surfaced, the son gave a clean chit to his family, dismissing his earlier allegations as a figment of his imagination caused by schizophrenia."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bcci-mohsin-naqvi-official-mail-asia-cup-trophy-handover-2806079-2025-10-21",
       "headline": "BCCI warns Mohsin Naqvi of escalation to ICC if Asia Cup not handed to IndiaThe BCCI have written an official email to ACC chief Mohsin Naqvi to hand over the Asia Cup title to the champions India immediately. The Indian team refused to collect the trophy after the final win against Pakistan from Naqvi, prompting him to tell the ACC officials to take it away. "
@@ -230,14 +235,14 @@
       "headline": "Damage control? Kiran Shaw, DK Shivakumar meet amid Bengaluru infra criticism rowKiran Mazumdar-Shaw met Karnataka Deputy Chief Minister DK Shivakumar at his residence. Sources said they discussed her criticism of Bengaluru's poor roads and garbage issues. Shivakumar reportedly assured her that the grievances would be addressed promptly"
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/asrani-heartfelt-role-in-abhiman-beyond-comedy-2806154-2025-10-21",
+      "headline": "Beyond comedy: Asrani's soulful streak in AbhimanAsrani, known for his comic genius, gave a soulful performance in Abhiman. His role as Chandar Kripalani showcased his emotional depth beyond comedy and left a lasting impact."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/iran-supreme-leader-ali-khamenei-aide-daughter-strapless-revealing-wedding-gown-hijab-crackdown-2806110-2025-10-21",
       "headline": "Revealing wedding dress of daughter of Iran's hijab enforcer sparks outrageThe video shows Ali Shamkhani \u2013 the senior adviser to the Iranian Supreme Leader \u2013 walking his daughter down the aisle. The bride is seen wearing a strapless white dress with a low neckline."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/asrani-heartfelt-role-in-abhiman-beyond-comedy-2806154-2025-10-21",
-      "headline": "Beyond comedy: How Abhiman revealed Asrani's soulful sideAsrani, known for his comic genius, gave a soulful performance in Abhiman. His role as Chandar Kripalani showcased his emotional depth beyond comedy and left a lasting impact."
     },
     {
       "sentiment": "positive",
@@ -250,14 +255,19 @@
       "headline": "A 5-day national holiday? Why India can have a long leave around DiwaliIndia celebrates together, yet it doesn't. Countries across the world pause for week-long holidays, but India's fragmented festival calendar does not allow a national breather. Diwali might be the one festival that could be our chance to pause, recharge, and celebrate together."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/blamegame-over-delhi-pollution-bjp-claims-aap-pushing-punjab-farmers-to-burn-stubble-2806120-2025-10-21",
-      "headline": "BJP claims AAP forcing Punjab farmers to burn stubble amid Delhi\u00a0pollutionDelhi Minister Manjinder Singh Sirsa launched a sharp attack on the Aam Aadmi Party, accusing it of deliberately making Punjab farmers burn stubble to worsen Delhi's pollution and defame Diwali."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/how-thamma-makes-way-for-shakti-shalini-is-maddock-bringing-a-modern-day-kali-2806225-2025-10-21",
       "headline": "How Thamma makes way for Shakti Shalini: Is Maddock bringing a modern-day Kali?'Thamma' sets the stage for 'Shakti Shalini', Maddock Films' next horror-comedy that could mark the rise of a divine feminine force. With hints of Goddess Kali's mythology and a powerful new heroine at its core, 'Shakti Shalini' might just be the universe's most intriguing chapter yet."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-h1b-visa-change-clarification-three-points-what-changes-for-indian-students-techies-uscis-immigration-donald-trump-2806233-2025-10-21",
+      "headline": "US H-1B visa change: 3 points on what changes for students, techiesThe Trump administration has clarified its $100,000 H-1B visa fee rules, offering relief to Indian students and tech professionals. No fee applies to status changes within the US, and current visa holders can travel freely. Here are three key updates you must know."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/prashant-kishor-alleges-bjp-forced-3-jan-suraaj-candidates-to-withdraw-from-polls-2806251-2025-10-21",
+      "headline": "Prashant Kishor alleges BJP forced 3 Jan Suraaj candidates to withdraw from pollsPrashant Kishor alleged that three of his party's candidates in the upcoming Bihar Assembly elections were forced to withdraw their nominations under pressure from the BJP.\u00a0"
     },
     {
       "sentiment": "positive",
@@ -266,28 +276,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/aus-vs-ind-2nd-odi-short-hazlewood-starc-test-virat-kohli-swing-adelaide-2806213-2025-10-21",
-      "headline": "Short expects Hazlewood, Starc to exploit Kohli's off stump weakness in AdelaideAustralia batter Matthew Short admitted he did not attend the fast bowlers' meetings but expects the veteran pacers to once again look to exploit Virat Kohli's weakness outside off stump when India take on Australia in the second ODI at the Adelaide Oval on Thursday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bmw-330-li-acquisition-tender-lokpal-luxury-vehicles-india-2805980-2025-10-21",
-      "headline": "Lokpal orders 7 BMW cars worth Rs 5 crore, sparks outrageLokpal's move to purchase seven BMW cars worth Rs 5 crore has sparked outrage with Opposition leaders asking the anti-corruption watchdog to rather opt for an Indian manufacturer like Mahindra."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/white-house-press-secretary-leavitt-attacks-reporter-trump-putin-summit-glbs-2805879-2025-10-21",
       "headline": "Your mom did: Karoline Leavitt snaps at reporter over question on Trump-Putin meetWhite House press secretary Karoline Leavitt criticised a Huffington Post reporter during a heated exchange over the Trump-Putin summit location. "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/food/story/too-many-diwali-sweets-and-no-clue-what-to-do-shake-them-into-cocktails-2806051-2025-10-21",
-      "headline": "Too many Diwali sweets and no clue what to do? Shake them into cocktailsAcross India's best bars and kitchens, chefs and mixologists are reimagining mithai as liquid inspiration. From Gulab Jamun Old Fashioneds to Kulfi Negronis, these drinks are sweet, nostalgic, and surprisingly sophisticated, if you do them right."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/blamegame-over-delhi-pollution-bjp-claims-aap-pushing-punjab-farmers-to-burn-stubble-2806120-2025-10-21",
+      "headline": "BJP claims AAP forcing Punjab farmers to burn stubble amid Delhi\u00a0pollutionDelhi Minister Manjinder Singh Sirsa launched a sharp attack on the Aam Aadmi Party, accusing it of deliberately making Punjab farmers burn stubble to worsen Delhi's pollution and defame Diwali."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/woman-screams-at-tte-ticket-dispute-loco-pilot-wife-video-viral-send-video-to-rail-minister-i-dont-care-2806151-2025-10-21",
-      "headline": "Send video to Rail Minister, I don't care: Woman screams at TTE during ticket disputeThe woman, who claimed to be a loco pilot's wife, became aggressive and told the TTE to record a video for the Railway Minister, insisting she was not afraid."
+      "url": "https://www.indiatoday.in/sports/cricket/story/aus-vs-ind-2nd-odi-short-hazlewood-starc-test-virat-kohli-swing-adelaide-2806213-2025-10-21",
+      "headline": "Short expects Hazlewood, Starc to exploit Kohli's off stump weakness in AdelaideAustralia batter Matthew Short admitted he did not attend the fast bowlers' meetings but expects the veteran pacers to once again look to exploit Virat Kohli's weakness outside off stump when India take on Australia in the second ODI at the Adelaide Oval on Thursday."
     },
     {
       "sentiment": "positive",
@@ -300,32 +300,42 @@
       "headline": "Vijay Deverakonda's Diwali post has fans convinced Rashmika Mandanna was thereVijay Deverakonda's Diwali celebration videos have fans convinced Rashmika Mandanna was present. The couple's engagement rumours and possible February wedding add excitement to the speculation."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/delhi-air-pollution-diwali-aqi-supreme-court-prioritised-right-to-burn-crackers-over-right-to-live-amitabh-kant-2806187-2025-10-21",
-      "headline": "Supreme Court prioritised right to burn crackers over right to live: Amitabh KantFormer CEO of the Centre's think tank NITI Aayog Amitabh Kant's strong observations came as Delhi woke up to a thick layer of poisonous air after a night of heavy firecracker burning. At the time of writing, the AQI in Delhi-NCR stood at 351, placing it in the 'very poor' category."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-brought-bulldozers-white-house-amid-government-shutdown-controversy-ballroom-project-demolition-2806237-2025-10-21",
+      "headline": "Why Trump has brought bulldozers to the White HouseBulldozers have begun tearing down a part of the White House's East Wing to make way for US President Donald Trump's controversial $250-million ballroom project. Critics are accusing Trump of prioritising lavish personal projects over urgent government needs with a government shutdown in its third week. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/would-you-marry-me-review-jung-so-min-choi-woo-shik-make-predictability-look-good-2806191-2025-10-21",
-      "headline": "Would You Marry Me review: Jung So-min, Choi Woo-shik make predictability look goodRelease Date:Fri Oct 10, 2025'Would You Marry Me' is a light-hearted K-drama starring Jung So-min and Choi Woo-shik that combines revenge, romance, and comedy with charm and sincerity. Despite its familiar tropes of fake marriage and second chances, the show's sharp humour, performances, and self-aware writing make it engaging."
+      "url": "https://www.indiatoday.in/india/story/punjab-police-foil-terror-plot-in-amritsar-nab-2-seize-rocket-propelled-grenade-2806209-2025-10-21",
+      "headline": "Punjab Police foil terror plot, arrest 2, seize rocket-propelled\u00a0grenadePunjab Police foiled a terror plot in Amritsar, arresting two operatives linked to Pakistan's ISI and seizing a rocket-propelled grenade intended for a targeted attack. Further investigation is underway to dismantle the network."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-assembly-elections-grand-alliance-direct-contests-seat-sharing-deal-congress-rjd-2805991-2025-10-21",
-      "headline": "Fireworks in Mahagathbandhan, allies to clash in 12 Bihar seatsBihar polls: The disarray in the opposition ranks, coming a fortnight before the first phase of the Bihar polls, has invited jabs from the NDA and Chirag Paswan."
+      "url": "https://www.indiatoday.in/trending-news/story/woman-screams-at-tte-ticket-dispute-loco-pilot-wife-video-viral-send-video-to-rail-minister-i-dont-care-2806151-2025-10-21",
+      "headline": "Send video to Rail Minister, I don't care: Woman screams at TTE during ticket disputeThe woman, who claimed to be a loco pilot's wife, became aggressive and told the TTE to record a video for the Railway Minister, insisting she was not afraid."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/varun-dhawan-shares-diwali-picture-with-daughter-lara-deletes-it-later-2806234-2025-10-21",
+      "headline": "Varun Dhawan reportedly shares Diwali picture with daughter Lara, deletes it laterActor Varun Dhawan reportedly shared a heartfelt Diwali photo with his daughter Lara on Instagram. The post was deleted soon after."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/how-thamma-makes-way-for-shakti-shalini-is-maddock-bringing-a-modern-day-kali-2806225-2025-10-21",
       "headline": "How Thamma makes way for Shakti Shalini: Is Maddock bringing a modern-day Kali?'Thamma' sets the stage for 'Shakti Shalini', Maddock Films' next horror-comedy that could mark the rise of a divine feminine force. With hints of Goddess Kali's mythology and a powerful new heroine at its core, 'Shakti Shalini' might just be the universe's most intriguing chapter yet."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/vaani-kapoor-shares-concern-about-toxic-air-while-celebrating-diwali-in-delhi-2806239-2025-10-21",
-      "headline": "Woke up to Delhi's AQI touching 447: Vaani Kapoor shares concern on toxic airAs Delhi-NCR celebrates Diwali under Stage 2 of the Graded Response Action Plan, residents face severe air pollution, with the city's AQI reaching hazardous levels. Actor Vaani Kapoor, in Delhi for the festival with her family, highlighted the worsening air quality on Instagram."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pak-vs-sa-2nd-test-keshav-maharaj-reaction-7-wicket-haul-babar-azam-rawalpindi-2806244-2025-10-21",
+      "headline": "PAK vs SA: Rawalpindi hero Keshav Maharaj reveals how he outsmarted Babar Azam South Africa left-arm spinner Keshav Maharaj revealed how he outfoxed star Pakistan batter Babar Azam during his seven-wicket haul in the first innings of the Rawalpindi Test."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/steve-smith-prioritises-test-cricket-mental-freshness-ashes-opener-perth-2806243-2025-10-21",
+      "headline": "Older and wiser, Steve Smith prioritises mental freshness for Ashes 2025 Smith reflects on career adjustments and mental strategies as he prepares to captain Australia in the Ashes opener, emphasising the importance of prioritisation and mental well-being."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-pakistan-2nd-test-score-day-2-rawalpindi-tristan-stubbs-keshav-maharaj-2806232-2025-10-21",
@@ -373,8 +383,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-batting-nets-adelaide-2806101-2025-10-21",
-      "headline": "Perth setback behind, Virat Kohli looks million dollars in Adelaide nets Virat Kohli trained hard in the Adelaide nets ahead of the team's second ODI against Australia. The batter looked a million bucks as the sound of the ball striking his bat reverberated in the arena."
+      "url": "https://www.indiatoday.in/sports/cricket/story/pak-vs-sa-2nd-test-keshav-mahraj-record-7-wickets-rawalpindi-2806182-2025-10-21",
+      "headline": "Keshav Maharaj scripts history with 7-wicket haul in Rawalpindi Test Pakistan vs South Africa, 2nd Test: Keshav Maharaj became the first visiting spinner to take seven wickets in an innings in Rawalpindi. The left-arm spinner triggered Pakistan's dramatic collapse on Tuesday morning. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/west-indies-spin-bowl-full-50-overs-2nd-odi-bangladesh-dhaka-2806172-2025-10-21",
+      "headline": "Spin storm in Dhaka: West Indies bowl full 50 overs of spin in historic feat West Indies made history by bowling only spin in their entire 50 overs in the 2nd ODI against Bangladesh in Dhaka. This bold strategy restricted Bangladesh to 213 for 7 and showcased the effectiveness of spin bowling on a slow, turning pitch."
     },
     {
       "sentiment": "positive",
@@ -394,7 +409,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-batting-nets-adelaide-2806101-2025-10-21",
-      "headline": "Perth setback behind, Virat Kohli looks million dollars in Adelaide nets Virat Kohli trained hard in the Adelaide nets ahead of the team's second ODI against Australia. The batter looked a million bucks as the sound of the ball striking his bat reverberated in the arena."
+      "headline": "Perth setback behind, Virat Kohli looks million dollars in Adelaide netsVirat Kohli trained hard in the Adelaide nets ahead of the team's second ODI against Australia. The batter looked a million bucks as the sound of the ball striking his bat reverberated in the arena."
     },
     {
       "sentiment": "positive",
@@ -423,13 +438,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/australia-vs-india-ravi-shastri-virat-kohli-rohit-sharma-legacy-2027-world-cup-2806041-2025-10-21",
-      "headline": "Ro-Ko legacy will remain regardless of when they retire from game: Ravi ShastriRavi Shastri said that Virat Kohli and Rohit Sharma's legacy will always remain irrespective of when they decide to retire from the game. Kohli and Rohit's future has been a question of debate with the 2027 ODI World Cup on the horizon. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/sarfaraz-khan-india-vs-south-africa-tests-2806081-2025-10-21",
+      "headline": "Where is Sarfaraz Khan? Batter's absence from India A squad baffles fansThe BCCI announced India A's squad against South Africa for the upcoming series in November. Mumbai batter Sarfaraz Khan did not make it to the squad, baffling fans."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-captian-india-a-south-africa-tests-sai-sudharsan-kl-rahul-2806027-2025-10-21",
-      "headline": "Pant back, to captain India A in four-day matches before South Africa TestsRishabh Pant will captain India A in two four-day matches against South Africa A before a Test series against the Proteas in November. Test specialists, including KL Rahul, Mohammed Siraj and Dhruv Jurel, will feature in the second four-day match, which will be played at BCCI Centre of Excellence in Bengaluru. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-mohsin-naqvi-official-mail-asia-cup-trophy-handover-2806079-2025-10-21",
+      "headline": "BCCI warns Mohsin Naqvi of escalation to ICC if Asia Cup not handed to IndiaThe BCCI have written an official email to ACC chief Mohsin Naqvi to hand over the Asia Cup title to the champions India immediately. The Indian team refused to collect the trophy after the final win against Pakistan from Naqvi, prompting him to tell the ACC officials to take it away. "
     },
     {
       "sentiment": "positive",
@@ -475,16 +490,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-odi-series-rohit-sharma-virat-kohli-2805909-2025-10-21",
       "headline": "India travel to Adelaide on Diwali, fans shower love with Rohit-Kohli chantsIndian cricket fans created a festive scene at Adelaide airport, singing chants for Rohit Sharma and Virat Kohli as the team arrived ahead of the second ODI. The team, led by Shubman Gill, looks to recover from their loss in Perth."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/indian-women-team-odi-world-cup-smriti-mandhana-harmanpreet-2805820-2025-10-21",
-      "headline": "Season of light and the problem of 80 per cent commitmentAs the country celebrates Diwali, there will be no gala dinner for India's women's team \u2014 only a search for fire and belief ahead of their clash with New Zealand.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-new-odi-captain-shaheen-afridi-mohammad-rizwan-replaced-2805876-2025-10-20",
-      "headline": "Shaheen Afridi replaces Mohammad Rizwan as Pakistan's new ODI captainShaheen Afridi has been named Pakistan's new ODI captain, replacing Mohammad Rizwan. He will lead the team in the upcoming series against South Africa starting November 4."
     }
   ],
   "education": [
