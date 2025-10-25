@@ -200,6 +200,11 @@
   ],
   "general news": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/5-children-test-hiv-positive-after-blood-transfusion-at-jharkhand-hospital-2808436-2025-10-26",
+      "headline": "5 children test HIV-positive after blood transfusion at Jharkhand hospitalThe matter first came to light when the family of a thalassemia-affected child alleged that HIV-infected blood was transfused to him at the Chaibasa Sadar Hospital blood bank. "
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/sub-inspector-gopal-badane-accused-in-suicide-of-woman-doctor-in-maharashtra-arrested-news-agency-pti-2808435-2025-10-26",
       "headline": "Sub-inspector accused of raping Maharashtra doctor who died by suicide arrestedPolice sub-inspector Gopal Badane and software engineer Prashant Bankar have been arrested in connection with the alleged suicide of a woman government doctor in Maharashtra's Satara district."
@@ -216,23 +221,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/saudi-police-say-viral-sos-video-up-man-expatriate-was-for-social-media-views-clout-2808411-2025-10-25",
-      "headline": "UP man's viral SOS video was for social media clout, says Saudi PoliceThe Saudi Police's clarification came after the emotional video, purportedly showing the man from Uttar Pradesh pleading for help, went viral."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sydney-rohit-sharma-virat-kohli-send-off-australia-vs-india-banners-mood-2808358-2025-10-25",
       "headline": "Australian farewell done right: Ro-Ko's Sydney send-off was pure paisa vasoolAustralia vs India, 3rd ODI: In Sydney, Ro-Ko gave fans everything they came for \u2014 runs, energy, and joy. The crowd roared, the legends delivered, and the two greats left Australian soil with a farewell they truly deserved."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/woman-body-found-parked-autorickshaw-bengaluru-tilak-nagar-2808407-2025-10-25",
-      "headline": "Body of 35-year-old woman found in parked autorickshaw in BengaluruThe woman has been identified as Salma, a widow and mother of four. Police has registered a case and efforts are on to trace the accused."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/aus-vs-ind-sydney-odi-rohit-sharma-virat-kohli-2808276-2025-10-25",
-      "headline": "Ro-Ko special silences naysayers, helps India avoid whitewash in SydneyAustralia vs India, 3rd ODI: Rohit Sharma and Virat Kohli stitched a 168-run partnership to guide India to a 9-wicket win in Sydney on Saturday. In their potentially last knocks in Australia, Rohit and Kohli made a strong statement about their intent to play the 2027 World Cup. "
+      "url": "https://www.indiatoday.in/world/story/saudi-police-say-viral-sos-video-up-man-expatriate-was-for-social-media-views-clout-2808411-2025-10-25",
+      "headline": "UP man's viral SOS video was for social media clout, says Saudi PoliceThe Saudi Police's clarification came after the emotional video, purportedly showing the man from Uttar Pradesh pleading for help, went viral."
     },
     {
       "sentiment": "positive",
@@ -241,8 +236,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/woman-body-found-parked-autorickshaw-bengaluru-tilak-nagar-2808407-2025-10-25",
+      "headline": "Body of 35-year-old woman found in parked autorickshaw in BengaluruThe woman has been identified as Salma, a widow and mother of four. Police has registered a case and efforts are on to trace the accused."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/grooming-gang-scandal-pakistani-origin-men-bad-news-uk-keir-starmer-labour-government-2807606-2025-10-25",
       "headline": "'Grooming gang' scandal involving Pak men is bad news for UK's Starmer govtThe UK has been affected by the \"grooming gangs\" scandal for over 20 years, involving thousands of child sex abuse cases. Most perpetrators were of Pakistani origin, often in Labour-governed areas. Labour politicians initially suppressed the perpetrators' identity to protect votes, but were eventually forced to act due to mounting public pressure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/aus-vs-ind-sydney-odi-rohit-sharma-virat-kohli-2808276-2025-10-25",
+      "headline": "Ro-Ko special silences naysayers, helps India avoid whitewash in SydneyAustralia vs India, 3rd ODI: Rohit Sharma and Virat Kohli stitched a 168-run partnership to guide India to a 9-wicket win in Sydney on Saturday. In their potentially last knocks in Australia, Rohit and Kohli made a strong statement about their intent to play the 2027 World Cup. "
     },
     {
       "sentiment": "positive",
@@ -255,14 +260,14 @@
       "headline": "Teen kidnapped at gunpoint after school fight in Delhi, four minors detainedA teenage student in South Delhi was rescued by police after being abducted at gunpoint by fellow teenagers. Four minors were detained and a weapon seized."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-doctor-alleges-police-rape-pressured-change-reports-found-dead-2808125-2025-10-25",
-      "headline": "Doctor who was raped had claimed MP pressured her to falsify medical reportsA woman doctor in Maharashtra's Satara died by suicide after accusing a police officer of repeated rape and harassment. It has now emerged that she faced pressure to falsify medical reports from police as well as an unnamed MP."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/icc-womens-cricket-world-cup-ind-vs-ban-harleen-deol-uma-chetry-training-2808354-2025-10-25",
       "headline": "In gloomy Navi Mumbai, Harleen Deol pushes her limits ahead of Bangladesh clashWomen's World Cup, IND vs BAN: Harleen Deol focused on improving her game against spin ahead of India's last group stage fixture against Bangladesh on Sunday in Navi Mumbai. The women in blue look to carry momentum into the semi-finals, where they will face Australia."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-doctor-alleges-police-rape-pressured-change-reports-found-dead-2808125-2025-10-25",
+      "headline": "Doctor who was raped had claimed MP pressured her to falsify medical reportsA woman doctor in Maharashtra's Satara died by suicide after accusing a police officer of repeated rape and harassment. It has now emerged that she faced pressure to falsify medical reports from police as well as an unnamed MP."
     },
     {
       "sentiment": "positive",
@@ -276,13 +281,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/how-bihars-education-and-skills-push-is-reshaping-jobs-and-migration-in-2025-2808277-2025-10-25",
+      "headline": "Bihar has turned from a migration mill to a merit hub. But where are the jobs?From dreams of becoming a railway clerk to now startup ambitions, Bihar's youth have raised the bar. But can a better report card at home replace the pull of jobs far away?\r\n"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education-today/news/story/chennai-professor-vn-parthiban-with-150-degrees-most-educated-man-2808237-2025-10-25",
       "headline": "Meet the Chennai professor with 150 degrees, and the promise behind his storyProfessor VN Parthiban from Chennai has collected more than 150 degrees over 30 years, spending most of his salary on study and aiming to cross 200. It all started with a promise."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/how-bihars-education-and-skills-push-is-reshaping-jobs-and-migration-in-2025-2808277-2025-10-25",
-      "headline": "Bihar has turned from a migration mill to a merit hub. But where are the jobs?From dreams of becoming a railway clerk to now startup ambitions, Bihar's youth have raised the bar. But can a better report card at home replace the pull of jobs far away?\r\n"
+      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-537-25-10-2025",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -291,18 +301,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-537-25-10-2025",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-rohit-sharma-virat-kohli-interview-2808286-2025-10-25",
+      "headline": "Rohit, Virat bid goodbye to Australia in emotional Sydney interviewRohit Sharma and Virat Kohli guided India to a 9-wicket win at the SCG on Saturday. In a candid interview after the match, the duo bid goodbye to the Australian crowd."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/story/australian-womens-team-cricketers-molested-by-man-on-bike-in-indore-accused-arrested-2808223-2025-10-25",
       "headline": "2 Australian cricketers stalked, molested in Indore, accused arrestedTwo Australian cricketers who are participating in the Women's ODI World Cup were molested in Indore. After the team's staff made complaints, the accused was caught by the police."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-rohit-sharma-virat-kohli-interview-2808286-2025-10-25",
-      "headline": "Rohit, Virat bid goodbye to Australia in emotional Sydney interviewRohit Sharma and Virat Kohli guided India to a 9-wicket win at the SCG on Saturday. In a candid interview after the match, the duo bid goodbye to the Australian crowd."
     },
     {
       "sentiment": "positive",
@@ -313,11 +318,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/diary-entries-drug-link-emerge-as-fresh-leads-in-ex-punjab-dgp-mohammad-mustafas-son-death-probe-2808342-2025-10-25",
       "headline": "Diary entries, drug link emerge as fresh leads in ex-Punjab DGP's son death probeOfficials said that \"many notes are written on different dates\" in the diary of Akeel Akhtar. son of former Punjab DGP, and that certain items found at the scene \"prima facie seem to be related to drugs.\""
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/how-to-make-will-avoid-courtroom-battle-important-legal-steps-dispute-proof-whats-in-a-will-series-2808183-2025-10-25",
-      "headline": "Writing a will? These common mistakes can land it in courtFrom Bollywood families to neighbourhood households, inheritance battles have shown that even the most watertight wills can spring leaks."
     }
   ],
   "sports": [
