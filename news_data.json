@@ -103,6 +103,21 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/sydney-sweeney-portray-kim-novak-scandalous-biopic-1950s-hollywood-romance-2808764-2025-10-27",
+      "headline": "Sydney Sweeney says she's excited to meet Kim Novak before biopic role Actor Sydney Sweeney will soon meet Kim Novak before playing her in 'Scandalous!', a film about Novak's romance with Sammy Davis Jr.  The biopic, directed by Colman Domingo, explores the challenges Novak faced during her Hollywood career in the 1950s. \r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/demi-moore-tom-cruise-embarrassed-pregnancy-a-few-good-men-preproduction-2808763-2025-10-27",
+      "headline": "Demi Moore says Tom Cruise was embarrassed by her pregnancy in A Few Good Men Hollywood star Demi Moore recalls Tom Cruise feeling \"embarrassed\" by her pregnancy during the pre-production of 'A Few Good Men'. The actor describes pressures to balance motherhood with her acting career in Hollywood at the time. \r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/miami-vice-remake-austin-butler-sonny-crockett-2027-2808761-2025-10-27",
+      "headline": "Austin Butler in talks to play Sonny Crockett in Miami Vice movie: Report Actor Austin Butler is in early talks to take on the role of Sonny Crockett in Universal's upcoming 'Miami Vice' film. The film is set to explore the mid-1980s Miami scene, drawing inspiration from the NBC television series."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/piyush-pandey-remembered-laughter-ishitta-arun-funeral-criticism-2808751-2025-10-27",
       "headline": "We don't stage grief: Ishitta Arun defends laughter at Piyush Pandey's funeral Ishitta Arun addressed criticism for laughing at uncle Piyush Pandey's funeral, saying it was her way of celebrating his lively spirit and that grief can be expressed in different ways.\r\n"
@@ -181,21 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/naya-daur-the-trial-beyond-the-tracks-2808531-2025-10-26",
       "headline": "Naya Daur: The trial beyond the tracks A love story lost to circumstance, a film that redefined progress \u2014 'Naya Daur' became both a cinematic triumph and a tragic elegy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/pankaj-dheer-legacy-honoured-son-nikitin-heartfelt-message-spiritual-farewell-2808484-2025-10-26",
-      "headline": "Nikitin Dheer shares emotional note after immersing father Pankaj Dheer's ashes Actor Nikitin Dheer posted a heartfelt message after losing his father, Pankaj Dheer, on October 15. He even immersed the late actor's ashes at Parmarth Niketan Ashram, Rishikesh. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/television/story/salman-khans-ex-wives-remark-unsettles-abhishek-bajaj-bigg-boss-19-weekend-ka-vaar-2808473-2025-10-26",
-      "headline": "BB19 Episode 63: Salman Khan's ex-wives remark stirs tension for Abhishek Bajaj Salman Khan's indirect comment referencing ex-wives caused tension for Abhishek Bajaj during 'Bigg Boss 19's Weekend Ka Vaar. The host highlighted the intense public scrutiny facing contestants and questioned the dynamics in the house."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ek-deewane-ki-deewaniyat-box-office-collection-crosses-34-crore-five-days-2808464-2025-10-26",
-      "headline": "Ek Deewane Ki Deewaniyat box office Day 5: Harshvardhan's film hit by Thamma wave 'Ek Deewane Ki Deewaniyat' earned Rs 34 crore in five days despite limited screens. The film outperformed expectations and remained steady alongside bigger releases like 'Thamma'."
     }
   ],
   "general news": [
@@ -323,6 +323,11 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/security-beefed-up-navi-mumbai-molestation-australian-women-cricketers-icc-womens-world-cup-2808632-2025-10-27",
+      "headline": "Security intensified in Navi Mumbai after Australian players' harassment in Indore The security has been intensified in Navi Mumbai for the remaining games of the ICC Women's Cricket World Cup 2025 in the aftermath of the molestation incident involving Australian cricketers in Indore."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-beats-alexander-zverev-wins-vienna-open-atp-title-2808756-2025-10-27",
       "headline": "Jannik Sinner wins Vienna Open title after fighting back to beat Alexander Zverev Vienna Open: Jannik Sinner beat Germany's Alexander Zverev 3-6, 6-3, 7-5 in the final on Sunday, securing his fourth ATP Tour title of the season. Sinner has now won 21 consecutive matches on indoor hardcourts."
     },
@@ -373,8 +378,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/karun-nair-unbeaten-174-leads-karnataka-to-371-against-goa-rain-halts-play-bengaluru-2808717-2025-10-26",
-      "headline": "After India Test team snub, Nair makes statement with 25th first-class hundred Karun Nair sent a message to the selectors by scoring his 25th first-class century during the Ranji trophy clash against Goa on Sunday, October 26. Nair remained unbeaten on 174 as Karnataka put up 371 runs in the first innings. "
+      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-world-cup-2025-format-explained-2808740-2025-10-26",
+      "headline": "Chess World Cup 2025: Decoding the format of the tournament The Chess World Cup 2025 will be played from October 31, 2025 to November 27, 2025 and this represents a golden chance for the Indian Chess grandmasters to seal their spot in the Candidates 2026 tournament. "
     },
     {
       "sentiment": "positive",
@@ -399,7 +404,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/karun-nair-unbeaten-174-leads-karnataka-to-371-against-goa-rain-halts-play-bengaluru-2808717-2025-10-26",
-      "headline": "After India Test team snub, Nair makes statement with 25th first-class hundred Karun Nair sent a message to the selectors by scoring his 25th first-class century during the Ranji trophy clash against Goa on Sunday, October 26. Nair remained unbeaten on 174 as Karnataka put up 371 runs in the first innings. "
+      "headline": "After India Test team snub, Nair makes statement with 25th first-class hundredKarun Nair sent a message to the selectors by scoring his 25th first-class century during the Ranji trophy clash against Goa on Sunday, October 26. Nair remained unbeaten on 174 as Karnataka put up 371 runs in the first innings. "
     },
     {
       "sentiment": "positive",
@@ -437,9 +442,9 @@
       "headline": "Arne Slot gives bizarre reason for Liverpool's pricey yet poor formLiverpool's Premier League title defence has hit a worrying slump after four straight defeats. Arne Slot blamed the team's away-heavy schedule and rival tactics for their poor form, calling it a key reason behind the slide."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/video/world-cup-shame-australian-cricketers-molested-on-indore-street-ytvd-2808681-2025-10-26",
-      "headline": "Australian Cricketers Molested On Indore Street | Molester ArrestedThis special report covers the shocking incident in Indore where two Australian women cricketers, in India for the ICC Women's World Cup, were stalked and molested. According to the Board of Control for Cricket in India (BCCI) Secretary Devajit Saikia, 'It is a very unfortunate incident that brings disrepute'. The incident occurred when the players were walking from their hotel to a cafe, prompting immediate police action. An FIR was lodged and the accused, identified as Akil Khan, was arrested based on a bystander's tip. The report delves into the political fallout and the serious questions raised about the safety of international athletes and women in India, an act that has brought global shame during a major tournament."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ranji-trophy-2025-riyan-parag-assam-shortest-game-defeat-services-2808689-2025-10-26",
+      "headline": "Riyan Parag leads Assam to script unwanted record in Ranji Trophy historyRiyan Parag starred with the ball as Assam fell to a heavy defeat against Services, scripting an unwanted Ranji Trophy record despite his valiant efforts."
     },
     {
       "sentiment": "positive",
@@ -490,11 +495,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/aakash-chopra-bilateral-odi-cricket-india-vs-australia-2808627-2025-10-26",
       "headline": "Are ODIs boring? Ex-cricketer calls for more multi-laterals after IND vs AUSFormer cricketer Aakash Chopra believes that bilateral ODIs have lost their charm and hold no meaning at all. Chopra wants the boards to come together and play multi-lateral series more."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/belinda-bencic-wins-2025-pan-pacific-open-tokyo-linda-noskova-2808621-2025-10-26",
-      "headline": "Belinda Bencic puts behind 10-year-old heartbreak to claim titleSwiss star Belinda Bencic capped her comeback with a fairytale triumph at the 2025 Pan Pacific Open, defeating Czech rising star Linda Noskova 6\u20132, 6\u20133 in Tokyo to claim her 10th WTA title."
     }
   ],
   "education": [
