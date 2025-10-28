@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/real-estate/story/whats-driving-the-6-percent-rise-in-office-rentals-across-indias-major-cities-real-estate-prices-2809535-2025-10-28",
+      "headline": "What's driving the 6% rise in office rentals across India's major cities?Average monthly office rentals increased from Rs 85 per sq. ft. in the first nine months of 2024 to Rs 90 per sq. ft. in the same period of 2025. Bengaluru saw the sharpest rise of about 9%, followed by steady gains in cities like Pune and Delhi-NCR."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/companies/story/indian-refiners-halt-new-russian-oil-deals-await-clarity-amid-sanctions-2809532-2025-10-28",
       "headline": "Indian refiners halt new Russian oil deals, await clarity amid sanctions: ReportLast week, the US imposed new sanctions on Russia's two largest oil producers, Lukoil and Rosneft, expanding restrictions already in place from the European Union and the UK over the war in Ukraine. The fresh measures have forced Indian buyers to reassess supply routes and payment mechanisms."
@@ -94,14 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-rally-trade-deal-global-cues-festive-demand-2808855-2025-10-27",
       "headline": "Sensex jumps 600 points: Why is the stock market rising today?At 10:33 am, the NSE Nifty50 surged 171.25 points to 25,966.40, while the BSE Sensex jumped 575.03 points to 84,786.91. Broader market indices also traded higher, mirroring the upbeat sentiment on Dalal Street."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/gold-silver-prices-fall-dollar-trade-deal-fed-rate-cut-2808847-2025-10-27",
-      "headline": "Gold, silver prices continue to fall: What's making precious metals lose their shine?Gold and silver prices are slipping after a strong two-month rally. Here's why the dollar's strength, easing tensions, and Fed expectations are cooling off investor appetite for bullion."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/rangeela-film-re-release-date-aamir-khan-urmila-mantondkar-4k-hd-restored-version-2809544-2025-10-28",
+      "headline": "Aamir Khan, Urmila Mantondkar's Rangeela to hit theatres again on this date Marking three decades since its original premiere, the 1995 Bollywood classic film 'Rangeela' will be re-released. The movie will hit theatres on  November 28 in a new 4K HD restored version. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-telugu-9-day-50-evicted-contestants-return-sparks-major-drama-2809506-2025-10-28",
+      "headline": "Bigg Boss Telugu 9 Day 50: Evicted contestants' return sparks major drama Evicted contestants made a dramatic comeback in 'Bigg Boss Telugu 9', shaking up the nomination process with emotional confrontations, unexpected alliances, and shocking betrayals."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/rupali-ganguly-all-hearts-tears-over-amul-tribute-to-her-kaka-satish-shah-2809539-2025-10-28",
+      "headline": "Rupali Ganguly is all hearts and tears over Amul's tribute to her kaka Satish Shah Amul has honoured late actor Satish Shah with a special tribute campaign, recognising his decades-long contribution to Indian entertainment after his recent passing. The gesture drew responses from industry colleagues, including Rupali Ganguly. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/baseer-ali-hurt-that-nehal-used-me-in-bigg-boss-19-still-under-contract-2809522-2025-10-28",
@@ -181,21 +196,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/entertainment/television/story/bb-19-nehal-chudasama-on-farrhana-bhatt-truth-of-situationship-with-baseer-ali-2809395-2025-10-28",
       "headline": "BB 19: Nehal Chudasama on Farrhana Bhatt, truth of situationship with Baseer Ali 'Bigg Boss 19' evicted contestant Nehal Chudasama called the outside narrative about her a \"devastating shocker.\" In an exclusive chat, she cleared the air on her bond with Farrhana Bhatt, her alleged situationship with Baseer Ali."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ek-deewane-ki-deewaniyat-box-office-collection-day-7-harshvardhan-rane-sonam-bajwa-film-2809357-2025-10-28",
-      "headline": "Ek Deewane Ki Deewaniyat box office Day 7: Film holds steady with Rs 44.85 crore Harshvardhan Rane and Sonam Bajwa's 'Ek Deewane Ki Deewaniyat' has become a surprise hit, earning Rs 44.85 crore in its first week despite competition from 'Thamma'."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/baseer-ali-alleges-mistreatment-by-bb-19-team-denies-being-offered-naagin-2809333-2025-10-28",
-      "headline": "Baseer Ali alleges mistreatment by BB 19 team, denies being offered Naagin Baseer Ali was unexpectedly eliminated from Bigg Boss 19 in a double eviction. In an interview with India Today, he denied rumours of a 'Naagin 7' role and expressed disappointment over the show's treatment post-eviction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/thamma-box-office-day-7-ayushmann-rashmika-film-inches-closer-to-rs-150-crore-2809350-2025-10-28",
-      "headline": "Thamma box office Day 7: Ayushmann-Rashmika film inches closer to Rs\u00a0150\u00a0crore Ayushmann Khurrana and Rashmika Mandanna's 'Thamma' has struck gold at the box office, crossing Rs 90 crore in its first week. The horror-comedy, part of the Maddock Horror Comedy Universe, continues to win praise for its fresh take on a \"bloody love story.\""
     }
   ],
   "general news": [
@@ -203,6 +203,11 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/companies/story/indian-refiners-halt-new-russian-oil-deals-await-clarity-amid-sanctions-2809532-2025-10-28",
       "headline": "Indian refiners halt new Russian oil deals, await clarity amid sanctions: ReportLast week, the US imposed new sanctions on Russia's two largest oil producers, Lukoil and Rosneft, expanding restrictions already in place from the European Union and the UK over the war in Ukraine. The fresh measures have forced Indian buyers to reassess supply routes and payment mechanisms."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/pakistan-afghanistan-war-ceasefire-talks-islamabad-admits-foreign-country-involvement-drone-tpp-ceasefire-2809466-2025-10-28",
+      "headline": "Pakistan allowing a foreign country to conduct drone strikes on Afghanistan?A bombshell revelation has emerged in the Afghanistan-Pakistan peace talks in Turkey. Pakistan, for the first time, has admitted that it cannot prevent drone strikes inside Afghanistan due to a secret agreement with a foreign country. This comes just months after Islamabad began strengthening defence and strategic ties with the US, amid President Donald Trump's forceful public demand for the return of Bagram airbase."
     },
     {
       "sentiment": "positive",
@@ -225,14 +230,29 @@
       "headline": "Cyclone Montha Live: Flights cancelled, rain lashes Andhra coast as storm nears landfallCyclone Montha Live Updates: As Cyclone Montha is expected to make landfall today, Andhra Pradesh and Odisha were placed on high alert, triggering precautionary evacuations and post-landfall preparations. Weather authorities have warned of rough sea conditions along the Andhra coast from Nellore to Srikakulam, with waves likely to rise between 2 and 4.7 metres as the system intensifies into a cyclonic storm on Tuesday morning. Most parts of coastal Andhra Pradesh is forecast to receive light to moderate rainfall, with heavy to very heavy showers in some areas and extremely heavy rainfall at isolated locations between October 27 and 29. Stay with indiatoday.in for the latest updates."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/hal-signs-mou-russia-passenger-aircraft-sj100-first-production-india-2809484-2025-10-28",
-      "headline": "In a 1st, civil aircraft to be produced in India as HAL partners with RussiaHAL said that the SJ-100, a narrow-body aircraft, would be a 'game changer' for short-haul connectivity under the Modi government's UDAN scheme."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/personal-finance/story/claim-denied-series-crpf-officer-care-health-insurance-fight-autistic-son-treatment-2809453-2025-10-28",
       "headline": "How a CRPF officer fought insurer for his autistic son's treatmentWhen CRPF officer Syam Krishna's autistic son fell ill, doctors advised hospitalisation. But his insurer called it \"unnecessary\" and even questioned the family's claim history. This week's 'Claim Denied' story reveals how genuine policyholders are forced to fight for rightful care."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pak-army-violates-ceasefire-along-loc-in-jks-lipa-valley-opens-fire-on-indian-army-posts-sources-2809558-2025-10-28",
+      "headline": "Pak violates ceasefire in J&K's Leepa valley, opens fire on Army postsThe Line of Control has been quiet since May 10, when Pakistan reached out to India for a ceasefire following three days of hostilities. Sources said Pakistan violated the truce on the intervening night of October 26-27."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/the-family-man-season-3-release-date-out-manoj-bajpayee-back-with-new-threats-higher-stakes-2809503-2025-10-28",
+      "headline": "The Family Man 3 release date: Manoj Bajpayee back with new threats, higher stakesThe makers of 'The Family Man' announced the return of Manoj Bajpayee in Season 3, with a global release this year. The new season features an expanded cast, fresh adversaries, and promises a mix of action, suspense, and humour."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/prashant-kishor-enrolled-voter-in-two-states-west-bengal-bihar-address-trinamool-office-2809533-2025-10-28",
+      "headline": "Prashant Kishor enrolled as voter in 2 states, stirs row before Bihar pollsIn Bengal, Prashant Kishor is registered as a voter in the Bhabanipur Assembly constituency, whose sitting MLA is Chief Minister Mamata Banerjee."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/hal-signs-mou-russia-passenger-aircraft-sj100-first-production-india-2809484-2025-10-28",
+      "headline": "In a 1st, civil aircraft to be produced in India as HAL partners with RussiaHAL said that the SJ-100, a narrow-body aircraft, would be a 'game changer' for short-haul connectivity under the Modi government's UDAN scheme."
     },
     {
       "sentiment": "negative",
@@ -240,29 +260,14 @@
       "headline": "Viral: BJP MLA slips, falls into Yamuna while filming reel to prove river is cleanThe incident caught on camera shows Patparganj MLA Ravinder Singh Negi slipping and falling into the Yamuna, as a political blame game continues over the river's cleanliness amid the Chhath Puja celebrations."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-upsc-murder-case-forensic-student-amrita-who-orchestrated-live-in-partners-killing-was-disowned-by-family-in-2024-2809397-2025-10-28",
-      "headline": "UPSC aspirant murder case: Forensics student Amrita was disowned by family in 2024The disclosure adds a new twist to the murder of UPSC aspirant Ramkesh Meena, whose charred body was found earlier this month inside a burnt apartment in north Delhi's Gandhi Vihar."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-kolkata-woman-alleges-molestation-names-park-street-gang-rape-convict-in-fir-2809515-2025-10-28",
-      "headline": "Kolkata woman alleges molestation, names Park Street gang-rape convict in FIRThe incident allegedly took place on the night of October 26 when the complainant was partying with her husband, brother, and friends. According to her complaint, a group of men began arguing with her group before turning violent."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/cyclone-montha-severe-storm-landfall-andhra-pradesh-odisha-alert-2809306-2025-10-28",
-      "headline": "Cyclone Montha intensifies as it barrels towards Andhra, landfall tonightCyclone Montha is intensifying over the Bay of Bengal, threatening Andhra Pradesh and Odisha with severe winds and heavy rain. The states are rushing evacuations ahead of the landfall expected later this evening."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/companies/story/amazon-biggest-ever-layoff-30000-job-cuts-explained-2809394-2025-10-28",
       "headline": "Amazon's biggest-ever layoffs: Why 30,000 jobs are on the lineThe layoffs will affect nearly 10% of Amazon's 350,000 corporate employees, though that's only a fraction of its 1.55 million total workforce."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/pakistan-afghanistan-war-ceasefire-talks-islamabad-admits-foreign-country-involvement-drone-tpp-ceasefire-2809466-2025-10-28",
-      "headline": "Pak bombshell at Afghan talks: Pact with foreign nation, can't stop drone strikesA bombshell revelation has emerged in the Afghanistan-Pakistan peace talks in Turkey. Pakistan, for the first time, has admitted that it cannot prevent drone strikes inside Afghanistan due to a secret agreement with a foreign country. This comes just months after Islamabad began strengthening defence and strategic ties with the US, amid President Donald Trump's forceful public demand for the return of Bagram airbase."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/air-india-ventures-bus-catches-fire-at-delhi-airports-terminal-3-2809542-2025-10-28",
+      "headline": "Air India venture's bus catches fire at Delhi airport's Terminal 3According to officials, fire tenders, local police, and other concerned agencies, including CISF, immediately responded to the incident. The fire was quickly doused, and no injuries have been reported."
     },
     {
       "sentiment": "positive",
@@ -271,8 +276,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/gold-silver-price-today-falling-future-outlook-buy-hold-or-sell-2809348-2025-10-28",
-      "headline": "Gold price at Rs 1.21 lakh, silver dips sharply: More correction ahead?According to analysts, the dip was both expected and healthy after gold prices shot up from nearly Rs 75,000 to Rs 1.30 lakh in just a few months. A correction of about 10\u201315% was on the cards, which would bring prices closer to Rs 1.15 lakh per 10 grams."
+      "url": "https://www.indiatoday.in/world/story/pakistan-pm-shehbaz-sharif-fact-checked-x-post-kashmir-disinformation-1947-instrument-of-accession-india-ai-2809436-2025-10-28",
+      "headline": "Used ChatGPT: People fact-check Pakistan's Shehbaz Sharif on KashmirPakistani PM Shehbaz Sharif's absurd claim about Kashmir joining the Indian Union was quickly flagged as historically inaccurate by people on X. The post sparked a wave of corrections, memes, and expert commentary, where a person flagged over 70% Generative-AI content in the post."
     },
     {
       "sentiment": "positive",
@@ -281,13 +286,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/assam-bjp-mocks-karnataka-it-minister-priyank-kharges-jab-chief-minister-himanta-biswa-sarma-hello-teddy-boy-2809317-2025-10-28",
-      "headline": "Hello, Teddy Boy: Assam BJP mocks Priyank Kharge after his jab at Himanta SarmaThe feud between Himanta Biswa Sarma and Priyank Kharge erupted after the Karnataka Minister allegedly told a news channel that semiconductor investments meant for his state were being diverted towards Gujarat and Assam, after being \"arm-twisted\" by the Centre."
+      "url": "https://www.indiatoday.in/health/story/zoho-arattai-ceo-sridhar-vembu-faces-backlash-for-anti-vaccine-post-linking-autism-to-childhood-shots-2809565-2025-10-28",
+      "headline": "Zoho's Sridhar Vembu and the perils of pseudo-science: No, vaccines don't cause autismWhen a billionaire entrepreneur starts talking like a vaccine sceptic, the harm goes far beyond a social media post. Zoho founder Sridhar Vembu's recent claim that India's sharp rise in autism is linked to \"too many childhood vaccines\" is more than just misinformed; it's reckless"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-pm-shehbaz-sharif-fact-checked-x-post-kashmir-disinformation-1947-instrument-of-accession-india-ai-2809436-2025-10-28",
-      "headline": "Used ChatGPT: People fact-check Pakistan's Shehbaz Sharif on KashmirPakistani PM Shehbaz Sharif's absurd claim about Kashmir joining the Indian Union was quickly flagged as historically inaccurate by people on X. The post sparked a wave of corrections, memes, and expert commentary, where a person flagged over 70% Generative-AI content in the post."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-upsc-murder-case-forensic-student-amrita-who-orchestrated-live-in-partners-killing-was-disowned-by-family-in-2024-2809397-2025-10-28",
+      "headline": "UPSC aspirant murder case: Forensics student Amrita was disowned by family in 2024The disclosure adds a new twist to the murder of UPSC aspirant Ramkesh Meena, whose charred body was found earlier this month inside a burnt apartment in north Delhi's Gandhi Vihar."
     },
     {
       "sentiment": "positive",
@@ -300,19 +305,19 @@
       "headline": "Emotional vs physical cheating: Which hurts more? Relationship experts answerWe took the 'emotional cheating vs physical cheating' question to relationship experts. And it turns out, one of them might just be the bigger troublemaker."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/chris-broad-icc-jay-shah-2809440-2025-10-28",
-      "headline": "India rule ICC, was told not to fine them for slow over-rate: Ex-match refereeFormer match referee Chris Broad has alleged the the Indian cricketing lobby rules the International Cricket Council. Speaking to the Telegraph Broad made several revelations from his officiating days."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/cyclone-montha-severe-storm-landfall-andhra-pradesh-odisha-alert-2809306-2025-10-28",
+      "headline": "Cyclone Montha intensifies as it barrels towards Andhra, landfall tonightCyclone Montha is intensifying over the Bay of Bengal, threatening Andhra Pradesh and Odisha with severe winds and heavy rain. The states are rushing evacuations ahead of the landfall expected later this evening."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/west-bengal-kolkata-woman-alleges-molestation-names-park-street-gang-rape-convict-in-fir-2809515-2025-10-28",
+      "headline": "Kolkata woman alleges molestation, names Park Street gang-rape convict in FIRThe incident allegedly took place on the night of October 26 when the complainant was partying with her husband, brother, and friends. According to her complaint, a group of men began arguing with her group before turning violent."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/56-top-chatgpt-prompts-used-by-indian-students-released-by-openai-full-list-2809433-2025-10-28",
-      "headline": "56 top ChatGPT prompts used by Indian students from IITs, top colleges: Full listOpenAI has published 56 top ChatGPT prompts used by Indian students from top colleges to help study smarter and plan campus life. Check the full list here and try them out."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/information/story/cloud-seeding-in-delhi-can-artificial-rain-help-reduce-pollution-and-boost-rainfall-2809429-2025-10-28",
-      "headline": "Delhi's artificial rain today: Inside the Cloud Seeding experimentDelhi turns to science to clear its smoggy skies, testing cloud seeding to trigger artificial rain. But whether the plan works or not now depends on one unpredictable factor, which is the weather."
+      "url": "https://www.indiatoday.in/business/personal-finance/story/gold-silver-price-today-falling-future-outlook-buy-hold-or-sell-2809348-2025-10-28",
+      "headline": "Gold price at Rs 1.21 lakh, silver dips sharply: More correction ahead?According to analysts, the dip was both expected and healthy after gold prices shot up from nearly Rs 75,000 to Rs 1.30 lakh in just a few months. A correction of about 10\u201315% was on the cards, which would bring prices closer to Rs 1.15 lakh per 10 grams."
     }
   ],
   "sports": [
