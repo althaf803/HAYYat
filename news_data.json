@@ -104,6 +104,21 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/john-dickerson-leaves-cbs-news-16-years-paramount-skydance-merger-2809295-2025-10-28",
+      "headline": "John Dickerson exits CBS News after 16 years amid industry shifts John Dickerson, co-anchor of CBS Evening News, has announced his departure from CBS News at the end of the year, marking the end of his sixteen-year career at the network. The announcement follows significant developments within CBS and its parent company Paramount."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/george-clooney-joins-call-my-agent-movie-filming-paris-netflix-2026-2809292-2025-10-28",
+      "headline": "George Clooney joins Call My Agent The Movie, filming begins in Paris Hollywood star George Clooney confirms participation in Netflix's film adaptation of the popular French series as filming gets underway in Paris, with the original cast and creative team returning."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/neil-diamond-virtual-appearance-afi-fest-song-sung-blue-premiere-2809290-2025-10-28",
+      "headline": "Neil Diamond joins Kate Hudson, Hugh Jackman via FaceTime at AFI Fest Neil Diamond makes a virtual appearance as Kate Hudson, Hugh Jackman and the cast of 'Song Sung Blue' present the film at the AFI Fest closing night in Hollywood, celebrating the legacy of his music and the story of a tribute band."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-episode-65-housemates-face-nomination-as-abhishek-bajaj-ashnoor-kaur-break-rule-2809265-2025-10-27",
       "headline": "BB19 Episode 65: Housemates face nomination as Abhishek, Ashnoor break rule In the latest episode of 'Bigg Boss 19', the entire house except Abhishek Bajaj and Ashnoor Kaur nominated as the two contestants, violated one importrant rule oif the show. "
     },
@@ -181,43 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/social-media-followers-impact-work-opportunities-for-actors-sandhya-mridul-2809024-2025-10-27",
       "headline": "Sandhya Mridul reveals losing work over follower count, seeks industry support Actor Sandhya Mridul discusses the growing emphasis on social media metrics in the entertainment industry and its effect on artists' careers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/yami-gautam-on-being-labelled-nationalist-for-her-films-was-called-underrated-earlier-haq-trailer-shah-bano-case-2809022-2025-10-27",
-      "headline": "Yami Gautam reacts to being labelled nationalist: Was called underrated earlier Actor Yami Gautam, at the trailer launch of her film 'HAQ' in Mumbai, spoke about her approach to storytelling, her refusal to accept labels, and the importance of audience engagement. The film, inspired by the Supreme Court's Shah Bano case judgement, features Yami alongside Emraan Hashmi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/vadh-2-release-date-out-neena-gupta-sanjay-mishra-return-in-spiritual-sequel-2809005-2025-10-27",
-      "headline": "Vadh 2 release date out: Neena Gupta, Sanjay Mishra return in spiritual sequel 'Vadh 2', a spiritual sequel to 'Vadh' (2022) explores intense emotions and moral dilemmas. The film, featuring Neena Gupta and Sanjay Mishra, is scheduled for a theatrical release on February 6, 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shahid-kapoor-wife-mira-rajput-trolled-cracker-ban-2808990-2025-10-27",
-      "headline": "Mr. Shahid Kapoor please handle your wife: Mira Rajput trolled for cracker ban plea Bollywood actor Shahid Kapoor's wife, Mira Rajput Kapoor, has been trolled by an X user, for her appeal to all on social media to avoid crackers because they cause pollution"
     }
   ],
   "general news": [
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-rules-out-2028-vp-run-as-too-cute-hints-at-possible-third-term-glbs-2809272-2025-10-27",
-      "headline": "Too cute: Trump rejects VP talk, keeps third-term speculation alive for 2028President Donald Trump ruled out running for vice president in 2028, calling it \"too cute,\" but declined to rule out seeking a third term, fuelling speculation about extending his presidency."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/cyclone-montha-flights-trains-cancelled-andhra-pradesh-odisha-storm-red-alert-imd-weather-updates-2809208-2025-10-27",
-      "headline": "Cyclone Montha: 65 trains cancelled, flights hit as Andhra coast braces for stormThe India Meteorological Department has issued an orange warning, predicting the storm will intensify into a severe cyclonic storm before making landfall between Machilipatnam and Kalingapatnam, near Kakinada, by Monday night."
-    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/delhi/story/girls-father-confesses-to-plotting-attack-to-frame-accused-survivor-herself-brought-acid-sources-2809193-2025-10-27",
       "headline": "Acid attack survivor's father plotted attack on accused, arrested for rapeThe father of the 20-year-old Delhi University student, who was attacked with acid, confessed to plotting the attack to frame the main accused. He was arrested in a rape case filed by the accused's wife, who alleged that he sent her obscene photos to her husband."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/cyclone-montha-flights-trains-cancelled-andhra-pradesh-odisha-storm-red-alert-imd-weather-updates-2809208-2025-10-27",
+      "headline": "Cyclone Montha: 65 trains cancelled, flights hit as Andhra braces for stormThe India Meteorological Department has issued an orange warning, predicting the storm will intensify into a severe cyclonic storm before making landfall between Machilipatnam and Kalingapatnam, near Kakinada, by Monday night."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/ex-us-commerce-secretary-slams-trumps-trade-policy-says-making-big-mistake-with-india-glbs-2809287-2025-10-28",
       "headline": "Making big mistake with India: Ex-US Commerce Secretary slams Trump's trade policyFormer US Commerce Secretary Gina Raimondo criticized Trump's America Alone policy, warning it isolates allies and risks damaging ties with India amid escalating US-India trade tensions and tariff disputes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/muhammad-yunus-gifts-india-distorted-map-assam-northeast-bangladesh-territory-pakistan-general-2808870-2025-10-27",
+      "headline": "Did Yunus gift map to Pak general showing India's Northeast in Bangladesh?Experts believe that the artwork presented by Yunus to a Pakistani general shows a controversial map depicting Assam and other northeastern states as part of Bangladesh."
     },
     {
       "sentiment": "positive",
@@ -231,13 +231,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/story/after-bihar-election-commission-announces-voter-roll-revision-in-12-states-in-second-phase-2809071-2025-10-27",
-      "headline": "After Bihar, SIR in 12 states and UTs in phase 2; to cover 51 crore votersChief Election Commissioner Gyanesh Kumar has announced the rollout of the second phase of the Special Intensive Revision to update electoral rolls across 12 states and Union Territories. The initiative follows the successful completion of the first phase in Bihar, aiming to ensure accurate and inclusive voter lists nationwide."
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-rules-out-2028-vp-run-as-too-cute-hints-at-possible-third-term-glbs-2809272-2025-10-27",
+      "headline": "Too cute: Trump rejects VP talk, keeps third-term speculation alive for 2028President Donald Trump ruled out running for vice president in 2028, calling it \"too cute,\" but declined to rule out seeking a third term, fuelling speculation about extending his presidency."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cyclone-months-storm-andhra-pradesh-odisha-telangana-chennai-red-alert-rain-2808890-2025-10-27",
-      "headline": "Cyclone Montha live: Mass evacuations begin as Andhra coast braces for landfallCyclone Montha, currently over the westcentral Bay of Bengal, is expected to intensify into a severe cyclonic storm by Tuesday morning before making landfall near Kakinada on October 28. The IMD and INCOIS have warned of high sea waves up to 4.7 metres along the Andhra coast from Nellore to Srikakulam on Monday evening, with rough weather and strong winds likely to persist as the storm approaches. Stay with indiatoday.in for the latest updates."
+      "url": "https://www.indiatoday.in/elections/story/after-bihar-election-commission-announces-voter-roll-revision-in-12-states-in-second-phase-2809071-2025-10-27",
+      "headline": "After Bihar, SIR in 12 states and UTs in phase 2; to cover 51 crore votersChief Election Commissioner Gyanesh Kumar has announced the rollout of the second phase of the Special Intensive Revision to update electoral rolls across 12 states and Union Territories. The initiative follows the successful completion of the first phase in Bihar, aiming to ensure accurate and inclusive voter lists nationwide."
     },
     {
       "sentiment": "positive",
@@ -251,18 +251,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ai-minister-pregnant-with-83-children-albania-pms-bizarre-revelation-glbs-2809279-2025-10-28",
-      "headline": "AI minister pregnant with 83 children: Albania PM's bizarre revelationAlbania's PM Edi Rama announced that the country's AI anti-corruption minister, Diella, is \"pregnant\" with 83 AI assistants to aid Socialist MPs, symbolising Albania's bold digital governance revolution."
+      "url": "https://www.indiatoday.in/india/story/cyclone-months-storm-andhra-pradesh-odisha-telangana-chennai-red-alert-rain-2808890-2025-10-27",
+      "headline": "Cyclone Montha live: Mass evacuations begin as Andhra coast braces for landfallCyclone Montha, currently over the westcentral Bay of Bengal, is expected to intensify into a severe cyclonic storm by Tuesday morning before making landfall near Kakinada on October 28. The IMD and INCOIS have warned of high sea waves up to 4.7 metres along the Andhra coast from Nellore to Srikakulam on Monday evening, with rough weather and strong winds likely to persist as the storm approaches. Stay with indiatoday.in for the latest updates."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/now-vote-chori-game-in-12-states-congress-fresh-attack-on-election-commission-over-sir-exercise-2809158-2025-10-27",
-      "headline": "Now 'vote chori' game in 12 states: Opposition's attack on poll body over SIRThe Congress has criticised the Election Commission's decision to expand the Special Intensive Revision of electoral rolls to 12 states, alleging that the move was politically motivated and premature while related matters remain before the Supreme Court."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/ai-minister-pregnant-with-83-children-albania-pms-bizarre-revelation-glbs-2809279-2025-10-28",
+      "headline": "AI minister pregnant with 83 children: Albania PM's bizarre revelationAlbania's PM Edi Rama announced that the country's AI anti-corruption minister, Diella, is \"pregnant\" with 83 AI assistants to aid Socialist MPs, symbolising Albania's bold digital governance revolution."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/india-military-exercise-trishul-sir-creek-rann-of-kutch-region-flashpoint-pakistan-2808999-2025-10-27",
       "headline": "Pakistan's Kutch diversion?Sixty years ago, Pakistan's first military dictator launched a military thrust in Kutch. Could history repeat itself?  "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/now-vote-chori-game-in-12-states-congress-fresh-attack-on-election-commission-over-sir-exercise-2809158-2025-10-27",
+      "headline": "Now 'vote chori' game in 12 states: Opposition's attack on poll body over SIRThe Congress has criticised the Election Commission's decision to expand the Special Intensive Revision of electoral rolls to 12 states, alleging that the move was politically motivated and premature while related matters remain before the Supreme Court."
     },
     {
       "sentiment": "negative",
@@ -275,14 +280,14 @@
       "headline": "Uddhav Thackeray calls Amit Shah Anaconda, accuses BJP of trying to\u00a0swallow\u00a0MumbaiShiv Sena (UBT) chief Uddhav Thackeray fiercely criticised Union Home Minister Amit Shah, accusing BJP of trying to dominate Mumbai through unfair means. He also warned the Election Commission against voter fraud and called for a fair electoral contest."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/special-intensive-revision-voters-list-west-bengal-tensions-gyanesh-kumar-2809179-2025-10-27",
-      "headline": "No hurdle for SIR in Bengal: Poll body chief on Trinamool leaders' bloodbath threatsChief Election Commissioner Gyanesh Kumar said there will be no obstacles in conducting the Special Intensive Revision (SIR) of the voters' list in West Bengal despite opposition and threats by the Trinamool Congress."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/food/story/snack-tourism-is-proving-that-a-good-bar-of-chocolate-is-worth-crossing-borders-for-2809037-2025-10-27",
       "headline": "Snack tourism is proving that a good bar of chocolate is worth crossing borders forFrom tasting Swiss chocolates straight from the Laderach and Lindt boutiques to hunting down Japan's limited-edition KitKats, people are literally crossing borders for edible experiences that connect them to local culture."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/special-intensive-revision-voters-list-west-bengal-tensions-gyanesh-kumar-2809179-2025-10-27",
+      "headline": "No hurdle for SIR in Bengal: Poll body chief on Trinamool leaders' bloodbath threatsChief Election Commissioner Gyanesh Kumar said there will be no obstacles in conducting the Special Intensive Revision (SIR) of the voters' list in West Bengal despite opposition and threats by the Trinamool Congress."
     },
     {
       "sentiment": "positive",
@@ -296,13 +301,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/jamtara-2-actor-sachin-ganesh-chandwade-dies-by-suicide-2809178-2025-10-27",
-      "headline": "Jamtara 2 actor Sachin Ganesh Chandwade dies by suicide'Jamtara 2' actor Sachin Ganesh Chandwade died by suicide on Bhai Dooj. The actor was found dead in his Pune residence. "
+      "url": "https://www.indiatoday.in/lifestyle/beauty/story/no-botox-till-30-says-hailey-bieber-does-age-really-matter-2809060-2025-10-27",
+      "headline": "No botox till 30, says Hailey Bieber. Does age really matter?Hailey Bieber recently shared her take on botox. For those truly looking at it, this one is for you. We asked the expert if holding off treatments could be of any help, actually. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/beauty/story/no-botox-till-30-says-hailey-bieber-does-age-really-matter-2809060-2025-10-27",
-      "headline": "No botox till 30, says Hailey Bieber. Does age really matter?Hailey Bieber recently shared her take on botox. For those truly looking at it, this one is for you. We asked the expert if holding off treatments could be of any help, actually. "
+      "url": "https://www.indiatoday.in/entertainment/ott/story/jamtara-2-actor-sachin-ganesh-chandwade-dies-by-suicide-2809178-2025-10-27",
+      "headline": "Jamtara 2 actor Sachin Ganesh Chandwade dies by suicide'Jamtara 2' actor Sachin Ganesh Chandwade died by suicide on Bhai Dooj. The actor was found dead in his Pune residence. "
     },
     {
       "sentiment": "positive",
@@ -313,11 +318,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-fighter-fa-18-e-super-hornet-mh-60r-seahawk-jet-navy-chopper-crash-south-china-sea-uss-nimitz-mysterious-2808945-2025-10-27",
       "headline": "Two crashes in 30 minutes: US loses fighter jet, navy chopper in South China SeaTwo US Navy aircraft crashed within 30 minutes of one another in the South China Sea during separate operations. China said the crashes occurred during a military exercise. The US Navy has launched a probe into the causes of the crashes in the geopolitically sensitive region, with some alleging foul play."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-upsc-aspirant-murder-case-woman-kills-live-in-partner-with-ex-lovers-help-uses-forensics-know-how-to-hide-act-2808917-2025-10-27",
-      "headline": "Forensics student uses LPG agent ex-lover's help to kill partner, set home ablazeThe victim was killed allegedly by his live-in partner and two others, who later set his flat ablaze to pass the murder off as an accident. What was initially thought to be an air-conditioner blast was, in fact, a carefully orchestrated cover-up."
     }
   ],
   "sports": [
