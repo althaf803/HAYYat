@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/jesse-eisenberg-donate-kidney-altruistically-december-organ-shortage-2811109-2025-10-31",
+      "headline": "Jesse Eisenberg to donate his kidney to a stranger: I'm so excited to do it Oscar-nominated actor Jesse Eisenberg reveals plans to make an altruistic kidney donation to a stranger, aiming to help address the ongoing organ donor shortage in the United States."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/reviews/story/dies-irae-review-pranav-mohanlal-rahul-sadasivan-malayalam-horror-thriller-2811096-2025-10-31",
       "headline": "Dies Irae review: Jump scares, genuine chills make Pranav Mohanlal's film a winnerRelease Date:Thu Oct 30, 2025 Dies Irae movie review: Director Rahul Sadasivan's 'Dies Irae', starring Pranav Mohanlal and Gibin Gopinath, is an immersive horror thriller that is intelligent and never takes the audience for granted. With top-notch making, 'Dies Irae' is a fitting addition to Rahul Sadasivan's filmography."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-witty-reply-to-fan-asking-for-room-in-mannat-2810810-2025-10-30",
       "headline": "Shah Rukh Khan fan asks for room at Mannat. Read the superstar's witty reply Shah Rukh Khan gave a witty reply to a fan asking for room in Mannat. The actor replied to the fan's question during his live interactive session on X.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-producer-rishi-negi-clears-air-on-minimum-guarantee-contracts-2810802-2025-10-30",
-      "headline": "BB19 producer denies minimum guarantee for contestants, breaks down casting process In an exclusive interaction with India Today, 'Bigg Boss 19' producer Rishi Negi cleared the air about the minimum guarantee contracts for the contestants. The producer even spoke about the casting process. "
     }
   ],
   "general news": [
@@ -215,9 +215,9 @@
       "headline": "US shocks with sudden work permit rule change, sparks outrageThe Trump administration has abruptly ended automatic EAD renewals for certain migrants, effective October 30. Immigration experts warn the move will hit Indian H\u20111B holders' spouses and OPT students hardest, and might cause job losses due to 7\u201310 month processing time. Businesses relying on skilled workers might also face disruption as fresh vetting is now mandatory."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/irony-hard-to-ignore-foreign-policy-expert-slams-pakistans-leadership-of-sco-anti-terror-body-2811100-2025-10-31",
-      "headline": "Irony hard to ignore: Expert slams Pakistan's leadership of SCO anti-terror bodyA Washington-based foreign policy expert called Pakistan's leadership of the SCO's anti-terror body deeply ironic, saying a nation accused of harboring militants now heads a regional platform meant to fight terrorism.\r\n"
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-h1b-visa-abuse-india-american-dream-trump-project-firewall-2811117-2025-10-31",
+      "headline": "American dream stolen: US highlights India in new ad on H-1B visa abuseThe US Labour Department released a new ad accusing companies of abusing the H-1B visa program, blaming foreign workers, especially from India, for taking American jobs. "
     },
     {
       "sentiment": "positive",
@@ -225,9 +225,24 @@
       "headline": "Baahubali The Epic review: SS Rajamouli's epic returns, this time without pausesRelease Date:Fri Oct 31, 2025S.S. Rajamouli's 'Baahubali: The Epic' merges both parts into one reimagined saga, offering a nostalgic return to Mahishmati \u2014 but at a pace with barely a moment to breathe."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/irony-hard-to-ignore-foreign-policy-expert-slams-pakistans-leadership-of-sco-anti-terror-body-2811100-2025-10-31",
+      "headline": "Irony hard to ignore: Expert slams Pakistan's leadership of SCO anti-terror bodyA Washington-based foreign policy expert called Pakistan's leadership of the SCO's anti-terror body deeply ironic, saying a nation accused of harboring militants now heads a regional platform meant to fight terrorism.\r\n"
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/king-charles-strips-brother-andrew-of-titles-and-home-over-jeffrey-epstein-scandal-2811090-2025-10-31",
-      "headline": "King Charles strips brother Andrew of titles and home over Epstein scandalBuckingham Palace confirmed King Charles's decisive move against Prince Andrew, citing accountability and sympathy for abuse victims. The decision follows renewed scrutiny, public protests, and revelations from Virginia Giuffre's memoir.\r\n"
+      "headline": "Will remain with victims: King Charles strips Andrew of titles over Epstein scandalBuckingham Palace confirmed King Charles's decisive move against Prince Andrew, citing accountability and sympathy for abuse victims. The decision follows renewed scrutiny, public protests, and revelations from Virginia Giuffre's memoir.\r\n"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/2790-indians-deported-from-us-2025-illegal-crossings-drop-mea-2811116-2025-10-31",
+      "headline": "2,790 Indians deported from US in 2025, says India amid illegal crossings dropThe Indian government confirmed that 2,790 nationals were deported from the US in 2025 after verification. The announcement comes as illegal crossings by Indians into the US hit a four-year low."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-century-india-vs-australia-womens-world-cup-2025-final-navi-mumbai-2811057-2025-10-30",
+      "headline": "Watch: Jemimah Rodrigues breaks down in tears after steering India to finalJemimah Rodrigues broke down in tears after helping India reach the final of the Women's World Cup 2025 after beating Australia. "
     },
     {
       "sentiment": "positive",
@@ -241,13 +256,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-approves-tiktok-transfer-deal-says-us-treasury-secretary-scott-bessent-2811091-2025-10-31",
-      "headline": "China approves TikTok transfer deal, says US treasury chief Scott BessentPresident Trump's September 25 order approved TikTok's sale to US and global investors, granting 120 days to finalize the deal and delaying enforcement of the 2024 law until January 20, 2026.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-century-india-vs-australia-womens-world-cup-2025-final-navi-mumbai-2811057-2025-10-30",
-      "headline": "Watch: Jemimah Rodrigues breaks down in tears after steering India to finalJemimah Rodrigues broke down in tears after helping India reach the final of the Women's World Cup 2025 after beating Australia. "
+      "url": "https://www.indiatoday.in/world/story/internet-phrase-6-7-named-word-of-the-year-by-dictionarycom-after-viral-tiktok-craze-2811104-2025-10-31",
+      "headline": "'6-7' named word of the year by Dictionary.com after viral TikTok crazeDictionary.com named \"6-7\" \u2014 a viral, nonsensical internet phrase \u2014 its Word of the Year, saying it reflects how digital culture reshapes language, even when no one really knows what it means.\r\n"
     },
     {
       "sentiment": "positive",
@@ -256,8 +266,18 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/blood-of-sudan-massacre-visible-from-space-el-fasher-darfur-satellite-image-bodies-janjaweed-civil-war-darfur-2810359-2025-10-30",
+      "headline": "Blood, pile of corpses from Sudan massacre visible from spaceA humanitarian crisis has been unfolding in Sudan that the world has shut its eyes to. Such is the scale of the killings in El Fasher city in North Darfur captured from by militia Rapid Support Forces that the blood and the pile of bodies are visible from space."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/mumbai/story/expenditure-listed-vague-exaggerated-maharashtra-government-on-mumbai-hostage-takers-unpaid-dues-claim-2811052-2025-10-30",
       "headline": "Vague, exaggerated: Maharashtra government on Mumbai hostage-taker's dues claimRohit Arya, who accused the state of denying him credit for his \"Majhi Shala, Sundar Shala\" concept, held 19 people hostage in Mumbai's Powai on Thursday before being shot dead by police after firing at officers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/china-approves-tiktok-transfer-deal-says-us-treasury-secretary-scott-bessent-2811091-2025-10-31",
+      "headline": "China approves TikTok transfer deal, says US treasury chief Scott BessentPresident Trump's September 25 order approved TikTok's sale to US and global investors, granting 120 days to finalize the deal and delaying enforcement of the 2024 law until January 20, 2026.\r\n"
     },
     {
       "sentiment": "negative",
@@ -266,8 +286,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/blood-of-sudan-massacre-visible-from-space-el-fasher-darfur-satellite-image-bodies-janjaweed-civil-war-darfur-2810359-2025-10-30",
-      "headline": "Blood, pile of corpses from Sudan massacre visible from spaceA humanitarian crisis has been unfolding in Sudan that the world has shut its eyes to. Such is the scale of the killings in El Fasher city in North Darfur captured from by militia Rapid Support Forces that the blood and the pile of bodies are visible from space."
+      "url": "https://www.indiatoday.in/india/story/who-is-rohit-arya-man-who-held-children-hostage-in-mumbais-powai-studio-2810861-2025-10-30",
+      "headline": "Who was Rohit Arya, man who held children hostage in Mumbai's Powai studio?Rohit Arya, the man who held children hostage in a studio in Powai, died of a bullet injury after being shot during a stand-off with cops at Powai studio."
     },
     {
       "sentiment": "negative",
@@ -285,9 +305,9 @@
       "headline": "3 trials, over Rs 1 crore bill, zero rain. The cost of cloud seedingDelhi rain: The Delhi government, in collaboration with IIT Kanpur, has conducted three cloud seeding trials to date, with none producing any significant rain in the capital.\u00a0Is spending crores for just a drizzle worth it?"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/who-is-rohit-arya-man-who-held-children-hostage-in-mumbais-powai-studio-2810861-2025-10-30",
-      "headline": "Who was Rohit Arya, man who held children hostage in Mumbai's Powai studio?Rohit Arya, the man who held children hostage in a studio in Powai, died of a bullet injury after being shot during a stand-off with cops at Powai studio."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/alien-ship-interstellar-comet-atlas-lighting-up-our-solar-system-2810954-2025-10-30",
+      "headline": "Is it an alien ship? Interstellar comet lighting up our Solar SystemAs the third known interstellar object in history, 3I/ATLAS has astronomers and the internet on edge. Is it just a comet from another star system, or something stranger, as Harvard's Avi Loeb hints?"
     },
     {
       "sentiment": "negative",
@@ -298,26 +318,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/two-coffins-of-hostages-handed-over-to-red-cross-on-their-way-to-israeli-troops-amid-tenuous-ceasefire-2811012-2025-10-30",
       "headline": "Two coffins of hostages on their way to Israeli troops amid tenuous ceasefireThe IDF further warned that Hamas was required to uphold the (ceasefire) agreement and take the necessary steps to return all the deceased hostages."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/companies/story/tata-sons-a-legacy-forged-in-destiny-by-adoption-2810767-2025-10-30",
-      "headline": "The sons in Tata Sons: A legacy forged in destiny by adoptionFor two centuries, the Tata name has symbolised Indian industry and philanthropy. But who exactly are Tata Sons? Who are the heirs to the empire founded by Jamsetji Tata? This is where the saga began."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/alien-ship-interstellar-comet-atlas-lighting-up-our-solar-system-2810954-2025-10-30",
-      "headline": "Is it an alien ship? Interstellar comet lighting up our Solar SystemAs the third known interstellar object in history, 3I/ATLAS has astronomers and the internet on edge. Is it just a comet from another star system, or something stranger, as Harvard's Avi Loeb hints?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-tears-mental-struggles-127-vs-australia-womens-world-cup-2025-2811072-2025-10-30",
-      "headline": "Cried everyday: Jemimah, World Cup semis hero, reveals mental health battleJemimah Rodrigues opened up on her mental struggles after her scintillating knock that helped India beat Australia and reach the final of the Women's World Cup 2025. Jemimah completed an incredible turnaround after being dropped earlier on in the tournament. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/video-bengaluru-couple-chases-delivery-agent-for-brushing-against-car-kills-him-2810563-2025-10-30",
-      "headline": "Video: Bengaluru couple chases delivery agent for brushing against car,\u00a0kills\u00a0himInitially registered as an accident, the case turned into a murder probe when CCTV footage showed the car deliberately following and hitting the victims. The couple has been taken into custody."
     }
   ],
   "sports": [
