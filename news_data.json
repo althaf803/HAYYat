@@ -195,6 +195,11 @@
   ],
   "general news": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/union-home-minister-amit-shah-holds-virtual-rallies-in-bihar-attacks-rjd-congress-praises-jdu-bjps-developmental-work-2811946-2025-11-01",
+      "headline": "In Lalu Yadav's home district, Amit Shah's 'jungle raj' attack on MahagathbandhanAmit Shah framed the contest as a choice between the development brought by PM Modi and CM Nitish Kumar, and the 'jungle raj' by the RJD-led Mahagathbandhan."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/south/story/what-triggered-deadly-stampede-at-andhras-venkateswara-swamy-temple-that-killed-9-2811803-2025-11-01",
       "headline": "What triggered stampede at Andhra's Venkateswara Swamy Temple? Glaring lapses exposedThe stampede occurred as a large crowd gathered at the temple on the occasion of Ekadashi, Andhra Chief Minister's Office said in a statement. Overcrowding because of the heavy rush led to the tragic incident."
@@ -208,11 +213,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/jd-vance-erika-kirk-viral-intimate-hug-usha-vance-divorce-speculation-theories-2811844-2025-11-01",
       "headline": "See similarities of husband in JD: Erika Kirk's mushy hug with Vance sparks buzzWhat turned heads at the Turning Point USA event was the intimate hug between JD Vance and Erika Kirk, the widow of Trump aide Charlie Kirk, and her glowing words for the vice president. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/south/story/venkateswara-swamy-temple-stampede-andhra-pradesh-reactions-opposition-chandrababu-naidu-2811815-2025-11-01",
-      "headline": "Private temple, no permission: Andhra CM blames organisers after stampede kills 9Andhra Pradesh Chief Minister expressed deep sorrow over the tragic incident that claimed nine lives at the Venkateswara Swamy Temple on Saturday morning. He said that the event organisers did not inform authorities."
     },
     {
       "sentiment": "positive",
@@ -230,9 +230,9 @@
       "headline": "Work permit, H-1B, Civic Test: 3 changes in 2 months by US will hit Indians hardThe US has changed work permit rules overnight, doing away with automatic extension of certain Employment Authorisation Documents (EADs). Earlier, the Trump administration hiked annual H-1B visa fees and mandated stricter scrutiny for Green Card holders seeking US citizenship. These three moves in two months will hit Indians hard."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/hyderabad-airport-bomb-threat-email-linked-to-ltte-isi-operatives-indigo-flight-diverted-2811911-2025-11-01",
-      "headline": "Bomb threat to Hyderabad airport linked to LTTE-ISI a hoax, IndiGo flight divertedThe Airport Operations Control Center received an alert regarding a threat email sent to the facility's customer support account at around 5.25 am on Saturday."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/south/story/venkateswara-swamy-temple-stampede-andhra-pradesh-reactions-opposition-chandrababu-naidu-2811815-2025-11-01",
+      "headline": "Private temple, no permission: Andhra CM blames organisers after stampede kills 9Andhra Pradesh Chief Minister expressed deep sorrow over the tragic incident that claimed nine lives at the Venkateswara Swamy Temple on Saturday morning. He said that the event organisers did not inform authorities."
     },
     {
       "sentiment": "positive",
@@ -246,13 +246,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/swati-maliwal-questions-sheesh-mahal-renovation-use-demands-transparency-punjab-government-2811955-2025-11-01",
-      "headline": "Swati Maliwal renews Sheesh Mahal 2.0 attack, calls Kejriwal Punjab's super CMRebel AAP MP Swati Maliwal launched a scathing attack on Arvind Kejriwal and Punjab CM Bhagwant Mann amid the BJP-AAP row over an alleged 'Sheeshmahal 2.0' bungalow in Chandigarh."
+      "url": "https://www.indiatoday.in/india/story/hyderabad-airport-bomb-threat-email-linked-to-ltte-isi-operatives-indigo-flight-diverted-2811911-2025-11-01",
+      "headline": "Bomb threat to Hyderabad airport linked to LTTE-ISI a hoax, IndiGo flight divertedThe Airport Operations Control Center received an alert regarding a threat email sent to the facility's customer support account at around 5.25 am on Saturday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-final-india-vs-south-africa-harmanpreet-kaur-eyes-title-2811957-2025-11-01",
-      "headline": "Know how it feels to lose, now want to experience winning World Cup: HarmanpreetIndia captain Harmanpreet Kaur said her team has endured the pain of losing on several occasions in the past but is now ready to experience the joy of winning a global title, ahead of their Women's World Cup final against South Africa at the DY Patil Stadium in Navi Mumbai."
+      "url": "https://www.indiatoday.in/india/story/delhi-minister-parvesh-verma-takes-dig-amid-kejriwals-sheeshmahal-20-row-2811955-2025-11-01",
+      "headline": "Parvesh Verma mocks Arvind Kejriwal amid Sheeshmahal 2.0 row, AAP slams BJP claimParvesh Verma said that he has been to the Delhi bungalow where Arvind Kejriwal once stayed, and would definitely like to have a visit to the Chandigarh one if he gets an opportunity."
     },
     {
       "sentiment": "positive",
@@ -261,13 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/information/story/indian-railways-to-launch-4-new-vande-bharat-trains-on-key-routes-2811863-2025-11-01",
-      "headline": "Indian Railways to launch 4 new Vande Bharat trains on key routesIndian Railways is set to introduce four additional Vande Bharat Express trains, expanding the network and improving connectivity across several states."
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-final-india-vs-south-africa-harmanpreet-kaur-eyes-title-2811957-2025-11-01",
+      "headline": "Know how it feels to lose, now want to experience winning World Cup: HarmanpreetIndia captain Harmanpreet Kaur said her team has endured the pain of losing on several occasions in the past but is now ready to experience the joy of winning a global title, ahead of their Women's World Cup final against South Africa at the DY Patil Stadium in Navi Mumbai."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-final-tickets-where-to-buy-2811765-2025-11-01",
-      "headline": "Where are the tickets? Fans hit out at BCCI over final's ticketsWomen's World Cup: The India vs South Africa final is on Sunday, November 2. However, the tickets for the match were closed off. Frustrated fans have hit out at the BCCI over logistical issues."
+      "url": "https://www.indiatoday.in/information/story/indian-railways-to-launch-4-new-vande-bharat-trains-on-key-routes-2811863-2025-11-01",
+      "headline": "Indian Railways to launch 4 new Vande Bharat trains on key routesIndian Railways is set to introduce four additional Vande Bharat Express trains, expanding the network and improving connectivity across several states."
     },
     {
       "sentiment": "negative",
