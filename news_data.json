@@ -99,6 +99,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/anupam-kher-begins-shooting-549th-film-with-sooraj-barjatya-2811825-2025-11-01",
+      "headline": "Anupam Kher teams up with Sooraj Barjatya for his 549th film, watch video Veteran actor Anupam Kher begins work on his 549th film, teaming up once again with acclaimed filmmaker Sooraj Barjatya. The announcement signifies a major milestone in Kher's extensive cinematic career and his longstanding association with Barjatya and Rajshri Films."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/taecyeon-marry-longtime-girlfriend-private-seoul-wedding-next-spring-2811802-2025-11-01",
+      "headline": "2PM's Taecyeon announces wedding plans with longtime girlfriend Taecyeon, a member of the South Korean group 2PM, will marry his longtime partner in a private ceremony in Seoul next spring, according to his agency 51K. The announcement comes after the couple was seen together in Paris earlier this year and has opted for a ceremony attended only by close friends and family."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/tremembe-series-review-a-quiet-unsettling-look-inside-brazil-most-notorious-prison-2811747-2025-11-01",
       "headline": "Tremembe review: A quiet, unsettling look inside Brazil's most notorious prisonRelease Date:Fri Oct 31, 2025 'Tremembe' is a powerful Brazilian drama about life inside a high-security prison, showing what happens after the crimes are forgotten. With strong performances and realistic storytelling, it's a gripping watch about guilt, power, and survival."
     },
@@ -181,23 +191,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/john-cena-to-shah-rukh-khan-will-never-forget-your-kindness-you-inspire-the-world-2811575-2025-10-31",
       "headline": "John Cena to SRK: Will never forget your kindness, you inspire the world WWE legend John Cena replied to Shah Rukh Khan with a special post on X. He thanked the superstar for his kindness and wrote how he continues to inspire the world. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/streaming-in-november-delhi-crime-3-to-stranger-things-5-whats-new-on-ott-2811477-2025-10-31",
-      "headline": "Streaming in November: Delhi Crime 3 to Stranger Things 5, what's new on OTT November 2025 brings a powerhouse lineup of OTT releases \u2013 from 'Delhi Crime Season 3' and 'The Family Man 3' to 'Stranger Things 5'. Explore every major show and film premiering across Netflix, Prime Video, JioHotstar, SonyLIV, and more this month."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/the-taj-story-review-paresh-rawal-digs-deep-but-plot-collapses-halfway-through-2811476-2025-10-31",
-      "headline": "The Taj Story review: Paresh Rawal digs deep, but plot collapses halfway throughRelease Date:Fri Oct 31, 2025 'The Taj Story', starring Paresh Rawal, tries to blend history, faith and courtroom drama, but ends up a confusing, poorly written mess that fails to deliver on any front."
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/9-dead-in-stampede-at-kashibugga-venkateswara-swamy-temple-in-andhra-pradeshs-srikakulam-2811800-2025-11-01",
-      "headline": "9 dead in stampede at Kashibugga Venkateswara Swamy Temple in Andhra PradeshAt least nine people died in a stampede during a massive gathering of devotees at the Sri Venkateswara Swamy Temple in Kasibugga on the occasion of Ekadashi."
+      "headline": "10 killed in stampede at Venkateswara Swamy Temple in Andhra PradeshAt least ten people died in a stampede during a massive gathering of devotees at the Sri Venkateswara Swamy Temple in Kasibugga on the occasion of Ekadashi."
     },
     {
       "sentiment": "negative",
@@ -210,9 +210,9 @@
       "headline": "Who cleared a Rs 34-crore cloud seeding plan after experts said 'not feasible'?Three expert agencies advised against it. Delhi did it anyway, spending Rs 34 crore of public money on a winter cloud seeding experiment that produced no rain."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-final-tickets-where-to-buy-2811765-2025-11-01",
-      "headline": "Where are the tickets? Fans hit out at BCCI over final's ticketsWomen's World Cup: The India vs South Africa final is on Sunday, November 2. However, the tickets for the match are yet to go live. Frustrated fans have hit out at the BCCI over logistical issues."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-assembly-elections-candidates-assets-criminal-records-voter-choices-2811774-2025-11-01",
+      "headline": "Bihar's bahubalis and crorepatis in spotlight for battle for powerThe affidavit disclosures by strongmans and crorepatis for the upcoming Bihar Assembly polls reveal the continued dominance of candidates with significant wealth, muscle power and criminal backgrounds."
     },
     {
       "sentiment": "negative",
@@ -221,8 +221,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/kerala-becomes-1st-state-in-india-to-eradicate-extreme-poverty-chief-minister-announces-in-assembly-2811729-2025-11-01",
-      "headline": "Kerala becomes first state in India to eradicate extreme povertyKerala has become the first state to eradicate extreme poverty, Chief Minister Pinarayi Vijayan announced in the state Assembly on Saturday on the occasion of its formation day."
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-final-tickets-where-to-buy-2811765-2025-11-01",
+      "headline": "Where are the tickets? Fans hit out at BCCI over final's ticketsWomen's World Cup: The India vs South Africa final is on Sunday, November 2. However, the tickets for the match were closed off. Frustrated fans have hit out at the BCCI over logistical issues."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/south/story/what-triggered-deadly-stampede-at-andhras-venkateswara-swamy-temple-that-killed-9-2811803-2025-11-01",
+      "headline": "What triggered stampede at Andhra's Venkateswara Swamy Temple? Glaring lapses exposedThe stampede occurred as a large crowd gathered at the temple on the occasion of Ekadashi, Andhra Chief Minister's Office said in a statement. Overcrowding because of the heavy rush led to the tragic incident."
     },
     {
       "sentiment": "positive",
@@ -230,14 +235,19 @@
       "headline": "The 'missing' Indian-origin CEO behind Rs 4,200 crore BlackRock loan fraudBankim Brahmbhatt, the Indian-origin CEO of a US-based telecom company, is facing a lawsuit in the US filed by HPS, the private credit investment arm of BlackRock."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-assembly-elections-candidates-assets-criminal-records-voter-choices-2811774-2025-11-01",
-      "headline": "Bihar's bahubalis and crorepatis in spotlight for battle for powerThe affidavit disclosures by strongmans and crorepatis for the upcoming Bihar Assembly polls reveal the continued dominance of candidates with significant wealth, muscle power and criminal backgrounds."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/society/story/when-delaying-divorce-becomes-a-strategy-for-the-childs-education-2811339-2025-11-01",
       "headline": "When delaying divorce becomes a 'strategy' for the child's educationParents often make an unspoken pact: hold on until the child finishes Class 10 or 12.  On paper, it sounds noble and selfless - but children still sense the emotional shutdown at home."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/impact-feature/story/vreels-a-game-changing-platform-pushing-social-media-beyond-tiktok-and-instagram-2811738-2025-11-01",
+      "headline": "Vreels: A Game-Changing Platform Pushing Social Media Beyond TikTok and InstagramVreels isn't just about sharing, it's about connecting meaningfully. Through built-in chat, voice, and video call features, users can communicate without leaving the app."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/elon-musk-teases-teslas-first-flying-car-says-demo-coming-soon-2811741-2025-11-01",
+      "headline": "Elon Musk teases Tesla's first flying car, says demo coming soonElon Musk has promised an unforgettable flying car prototype demo by the end of 2025. The futuristic vehicle could redefine personal transport, but faces technical and regulatory hurdles."
     },
     {
       "sentiment": "negative",
@@ -246,33 +256,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sanjay-raut-udhhav-sena-leader-health-update-pm-modi-well-wishes-speedy-recovery-2811579-2025-10-31",
-      "headline": "Serious health issue, says Sanjay Raut; PM wishes him, he respondsSanjay Raut, a prominent face of Uddhav Thackeray's Shiv Sena (UBT) faction, will be temporarily absent from political activity in the coming weeks. Prime Minister Narendra Modi wished the senior leader a speedy recovery."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/jharkhand-man-killed-in-saudi-arabia-jeddah-shootout-body-repatriation-2811687-2025-11-01",
-      "headline": "Indian man, 27, dies in crossfire between cops, smugglers in Saudi ArabiaA 27-year-old Jharkhand man, Vijay Kumar Mahato, was killed in a crossfire between Saudi police and suspected liquor smugglers in Jeddah. Authorities are coordinating with the Indian embassy to bring back his body and seek compensation for his family."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-truth-bomb-on-bollywood-burnout-reignites-talk-on-fairer-shifts-2811607-2025-11-01",
       "headline": "Deepika Padukone's 8-hour stand: Can Bollywood agree on an ideal work culture?Deepika Padukone's call for an 8-hour workday has sparked a conversation. But can an industry obsessed with success arrive at a consensus over work ethics?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/elon-musk-teases-teslas-first-flying-car-says-demo-coming-soon-2811741-2025-11-01",
-      "headline": "Elon Musk teases Tesla's first flying car, says demo coming soonElon Musk has promised an unforgettable flying car prototype demo by the end of 2025. The futuristic vehicle could redefine personal transport, but faces technical and regulatory hurdles."
+      "url": "https://www.indiatoday.in/india/story/kerala-becomes-1st-state-in-india-to-eradicate-extreme-poverty-chief-minister-announces-in-assembly-2811729-2025-11-01",
+      "headline": "Kerala becomes first state in India to eradicate extreme povertyKerala has become the first state to eradicate extreme poverty, Chief Minister Pinarayi Vijayan announced in the state Assembly on Saturday on the occasion of its formation day."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/first-glp-1-drug-rybelsus-approved-by-fda-to-protect-against-heart-attacks-stroke-2811435-2025-11-01",
-      "headline": "First GLP-1 drug approved to protect against heart attacks, strokeThe FDA has approved Rybelsus, the first oral GLP-1 receptor agonist, to reduce cardiovascular risk in type 2 diabetes patients. The drug can be prescribed to reduce major adverse cardiovascular issues even in patients who have not yet experienced these events."
+      "url": "https://www.indiatoday.in/india/story/autopsy-finds-lung-rupture-rib-fractures-cardiac-arrest-behind-jan-suraaj-worker-dular-chand-yadavs-death-2811806-2025-11-01",
+      "headline": "Autopsy finds lung rupture, rib fractures behind Jan Suraaj worker's deathDular Chand Yadav, a Jan Suraaj Party supporter, died due to a ruptured lung and multiple rib fractures during election campaigning in Mokama, Patna. The autopsy ruled out gunshot as the cause of death, sparking political tensions amid Bihar Assembly polls."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-injury-update-discharged-from-hospital-2811748-2025-11-01",
-      "headline": "Shreyas Iyer discharged from Sydney hospital. Here's when he can fly homeIndia batter Shreyas Iyer has been discharged from Sydney hospital on Saturday, November 1, the BCCI has informed. Iyer had undergone a minor procedure after bruising his spleen during the 3rd ODI match against Australia."
+      "url": "https://www.indiatoday.in/elections/assembly/story/did-all-work-for-you-not-my-family-nitish-kumars-video-message-to-people-of-bihar-five-days-before-polls-2811714-2025-11-01",
+      "headline": "Worked for all, not my family: Nitish Kumar's video message ahead of Bihar pollsIn a video message, Nitish Kumar slammed the Rashtriya Janata Dal (RJD) for 'jungle raj' during its 15-year-rule, saying the NDA government worked to improve law and order."
     },
     {
       "sentiment": "positive",
@@ -286,13 +286,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/did-all-work-for-you-not-my-family-nitish-kumars-video-message-to-people-of-bihar-five-days-before-polls-2811714-2025-11-01",
-      "headline": "Worked for all, not my family: Nitish Kumar's video message ahead of Bihar pollsIn a video message, Nitish Kumar slammed the Rashtriya Janata Dal (RJD) for 'jungle raj' during its 15-year-rule, saying the NDA government worked to improve law and order."
+      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-injury-update-discharged-from-hospital-2811748-2025-11-01",
+      "headline": "Shreyas Iyer discharged from Sydney hospital. Here's when he can fly homeIndia batter Shreyas Iyer has been discharged from Sydney hospital on Saturday, November 1, the BCCI has informed. Iyer had undergone a minor procedure after bruising his spleen during the 3rd ODI match against Australia."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/children-dressed-as-trumps-meet-donald-and-melania-at-white-house-halloween-fest-2811752-2025-11-01",
-      "headline": "Little 'Trumps' meet Donald and Melania at White House Halloween fest. See picsDressed as Donald and Melania themselves, the children approached the First Couple, delighting onlookers.\u00a0"
+      "url": "https://www.indiatoday.in/trending-news/story/delhi-man-outsmarts-woman-scammer-shares-how-he-dodged-rs-7000-bill-on-date-2811779-2025-11-01",
+      "headline": "Delhi man outsmarts woman scammer, shares how he dodged Rs 7,000 bill on dateA Delhi man outsmarted a woman who tried to scam him on a dating app. He shared details of his clever escape on social media, which sparked laughter and caution on social media."
     },
     {
       "sentiment": "positive",
@@ -301,30 +301,40 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-womens-odi-world-cup-final-2811695-2025-11-01",
-      "headline": "Turning trolls into believers: Indian women's team makes people dream againBattling trolls and persistent questions about pay parity with the men's team, Harmanpreet Kaur and her players have transformed scepticism into belief. Anchored by composure and quiet resilience, they now stand on the brink of rewriting Indian cricket's history."
+      "url": "https://www.indiatoday.in/india/story/sanjay-raut-udhhav-sena-leader-health-update-pm-modi-well-wishes-speedy-recovery-2811579-2025-10-31",
+      "headline": "Serious health issue, says Sanjay Raut; PM wishes him, he respondsSanjay Raut, a prominent face of Uddhav Thackeray's Shiv Sena (UBT) faction, will be temporarily absent from political activity in the coming weeks. Prime Minister Narendra Modi wished the senior leader a speedy recovery."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/pune/story/pune-make-me-pregnant-ad-fraud-contractor-goes-after-advertisement-loses-rs-11-lakh-in-return-2811625-2025-10-31",
-      "headline": "Pune man accepts 'make me pregnant' online ad offer, ends up losing Rs 11 lakhA Pune-based contractor fell victim to cyber fraud after he lost Rs 11 lakh while accepting an offer online that sought a woman to be made pregnant in exchange for money. The scam is likely linked to a\u00a0nationwide cyber racket known as the \"Pregnant Job\" or \"Playboy Service\" scam."
+      "url": "https://www.indiatoday.in/health/story/first-glp-1-drug-rybelsus-approved-by-fda-to-protect-against-heart-attacks-stroke-2811435-2025-11-01",
+      "headline": "First GLP-1 drug approved to protect against heart attacks, strokeThe FDA has approved Rybelsus, the first oral GLP-1 receptor agonist, to reduce cardiovascular risk in type 2 diabetes patients. The drug can be prescribed to reduce major adverse cardiovascular issues even in patients who have not yet experienced these events."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/enrique-iglesiass-mumbai-concert-hit-by-theft-80-phones-worth-rs-24-lakh-stolen-2811749-2025-11-01",
-      "headline": "Enrique Iglesias's Mumbai concert hit by theft, 80 phones worth Rs\u00a024\u00a0lakh\u00a0stolenEnrique Iglesias concert Mumbai, mobile phone theft Mumbai, BKC theft incident, MMRDA Grounds concert, Mumbai police investigation, Bollywood celebrities concert, live music theft, concert security breach, phone theft at concert, Mumbai event crime\r\n"
+      "url": "https://www.indiatoday.in/india/south/story/ex-sabarimala-officer-arrested-in-temple-theft-case-recorded-gold-as-copper-2811801-2025-11-01",
+      "headline": "Ex-Sabarimala officer arrested in temple theft case, recorded gold as copperAccording to investigators, Kumar is accused of falsifying temple records by listing the Dwarapalaka (guardian deity) idols as copper-plated when they were, in fact, gold-clad. "
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-australia-jasprit-bumrah-2nd-t20i-robin-uthappa-mcg-2811809-2025-11-01",
+      "headline": "Jasprit Bumrah is wayward when desperate for wickets: Uthappa after MCG T20I Former India batter Robin Uthappa made an interesting observation about Jasprit Bumrah, suggesting that the pacer tends to lose his rhythm when he tries too hard to take wickets."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-surpasses-rohit-sharma-top-t20i-run-scorer-2811789-2025-11-01",
+      "headline": "Babar surpasses Rohit, scripts history on T20I comeback vs South Africa Pakistan batter Babar Azam etched his name in the history books by surpassing Rohit Sharma and becoming the highest run scorer in the history of T20Is. He achieved the feat during the 2nd T20I against South Africa in Lahore as Pakistan levelled the series with a nine-wicket victory."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-icc-womens-cricket-world-cup-2025-final-ind-vs-sa-india-weakness-2811773-2025-11-01",
-      "headline": "Into the final, but flaws remain: India must peak in the World Cup showdown Team India is just one step away from attaining the glory that has evaded them in their entire cricketing history. As they prepare to take on South Africa in the final, India need to ensure that they fix the chinks in the armour to turn the World Cup dream into a reality on home soil."
+      "headline": "Into the final, but flaws remain: India must peak in the World Cup showdown Women's World Cup 2025: Team India is just one step away from attaining the glory that has evaded them in their entire cricketing history. As they prepare to take on South Africa in the final, India need to ensure that they fix the chinks in the armour to turn the World Cup dream into a reality on home soil."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-final-tickets-where-to-buy-2811765-2025-11-01",
-      "headline": "Where are the tickets? Fans hit out at BCCI over final's tickets Women's World Cup: The India vs South Africa final is on Sunday, November 2. However, the tickets for the match are yet to go live. Frustrated fans have hit out at the BCCI over logistical issues."
+      "headline": "Where are the tickets? Fans hit out at BCCI over final's tickets Women's World Cup: The India vs South Africa final is on Sunday, November 2. However, the tickets for the match were closed off. Frustrated fans have hit out at the BCCI over logistical issues."
     },
     {
       "sentiment": "positive",
@@ -358,13 +368,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/wwe/story/saturday-nights-main-event-2025-match-card-cm-punk-vs-jey-uso-cody-rhodes-vs-drew-mcintyre-where-to-watch-2811705-2025-11-01-2811670-2025-10-31",
-      "headline": "WWE Saturday Night's Main Event: Matchcard, livestreaming details and more The 41st edition of Saturday Night's Main Event is all set to emanate from the Delta Center in Salt Lake City, Utah, USA with four major titles being defended at the event. "
+      "url": "https://www.indiatoday.in/sports/formula-one/story/saishiva-sankaran-indian-f4-racing-f1-dreams-max-verstappen-2811595-2025-11-01",
+      "headline": "Max Verstappen fan Saishiva Sankaran hoping to race alongside idol in F1 A young star in the making, Saishiva Sankaran shares his ultimate dream of making to Formula One and racing alongside his idol Max Verstappen. Saishiva has been making a splash in Indian Racing League with the Speed Demons Delhi team. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/aiff-super-cup-east-bengal-goalless-draw-mohun-bagan-semifinal-2811662-2025-10-31",
-      "headline": "AIFF Super Cup: East Bengal hold Mohun Bagan to reach semifinals on goal difference East Bengal produced a disciplined defensive show to hold Mohun Bagan goalless and secure a semifinal spot in the AIFF Super Cup on goal difference, as Oscar Bruzon's men stood tall under late pressure in a tense Kolkata derby."
+      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-foot-fracture-comeback-india-vs-south-africa-2811717-2025-11-01",
+      "headline": "I am fully recovered: Rishabh Pant gives green signal for Test return India wicketkeeper batter Rishabh Pant has given a green signal for his return to Test cricket. Pant said that he has fully recovered from his frustrating foot injury."
     },
     {
       "sentiment": "positive",
@@ -379,12 +389,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/wwe/story/saturday-nights-main-event-2025-match-card-cm-punk-vs-jey-uso-cody-rhodes-vs-drew-mcintyre-where-to-watch-2811705-2025-11-01-2811670-2025-10-31",
-      "headline": "WWE Saturday Night's Main Event: Matchcard, livestreaming details and more The 41st edition of Saturday Night's Main Event is all set to emanate from the Delta Center in Salt Lake City, Utah, USA with four major titles being defended at the event. "
+      "headline": "WWE Saturday Night's Main Event: Matchcard, livestreaming details and moreThe 41st edition of Saturday Night's Main Event is all set to emanate from the Delta Center in Salt Lake City, Utah, USA with four major titles being defended at the event. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/aiff-super-cup-east-bengal-goalless-draw-mohun-bagan-semifinal-2811662-2025-10-31",
-      "headline": "AIFF Super Cup: East Bengal hold Mohun Bagan to reach semifinals on goal difference East Bengal produced a disciplined defensive show to hold Mohun Bagan goalless and secure a semifinal spot in the AIFF Super Cup on goal difference, as Oscar Bruzon's men stood tall under late pressure in a tense Kolkata derby."
+      "headline": "AIFF Super Cup: East Bengal hold Mohun Bagan to reach semifinals on goal differenceEast Bengal produced a disciplined defensive show to hold Mohun Bagan goalless and secure a semifinal spot in the AIFF Super Cup on goal difference, as Oscar Bruzon's men stood tall under late pressure in a tense Kolkata derby."
     },
     {
       "sentiment": "positive",
@@ -418,13 +428,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-world-cup-2025-india-viswanathan-anand-trophy-indian-grandmasters-2811610-2025-10-31",
-      "headline": "Viswanathan Anand Trophy: FIDE World Chess Cup named after Indian greatThe FIDE World Chess Cup trophy, named the Viswanathan Anand Trophy, celebrates India's first Grandmaster, honouring his enduring legacy and the nation's rise as a global chess powerhouse. The World Cup will be held in Panjim from October 31 to November 27. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/ban-vs-wi-3rd-t20i-romario-shepherd-hat-trick-roston-chase-west-indies-3-0-sweep-2811658-2025-10-31",
+      "headline": "Romario Shepherd hat-trick, Roston Chase heroics guide West Indies to 3-0 sweepWest Indies wrapped up a 3-0 T20 series sweep over Bangladesh as Roston Chase and Ackeem Auguste hit rapid fifties, and Romario Shepherd claimed a stunning hat-trick to cap off a dominant display in the series finale."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/irfan-pathan-on-shubman-gill-t20i-consistency-yashasvi-jaiswal-bench-2811608-2025-10-31",
-      "headline": "Gill needs to perform with Jaiswal being left on bench: Irfan PathanIrfan Pathan said that Shubman Gill will need to start to score consistently in T20Is as he is keeping Yashasvi Jaiswal waiting in the bench for his chance. Gill was dismissed for 5 runs in the Melbourne T20I against Australia. "
+      "url": "https://www.indiatoday.in/sports/other-sports/story/dabang-delhi-kc-clinches-pro-kabaddi-league-season-12-title-historic-home-victory-2811654-2025-10-31",
+      "headline": "Dabang Delhi claim PKL season 12 title with thrilling win over Puneri PaltanDabang Delhi K.C. clinched their second PKL title with a 31\u201328 win against Puneri Paltan in the Season 12 Final at Thyagaraj Indoor Stadium, Delhi. Delhi became the first home team since 2015 to win the Pro Kabaddi League in their own city. "
     },
     {
       "sentiment": "positive",
@@ -475,16 +485,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/jemima-redefined-strength-it-requires-vulnerability-to-be-strong-dr-shyam-bhat-ytvd-2811539-2025-10-31",
       "headline": "Jemima redefined strength; it requires vulnerability to be strong: Dr. Shyam BhatPsychiatrist Dr. Shyam Bhat discusses the larger significance of cricketer Jemima Rodrigues' recent statements on mental health. Dr. Bhat states, 'she actually redefined what strength actually means...you should be in touch with your feelings. A certain vulnerability is required in order actually to be strong.' The conversation explores how Rodrigues represents a new generation that is more open about mental health challenges. Dr. Bhat also addresses why women are often more vocal about their struggles, the societal pressure on men to suppress vulnerability, and the shift in organisations towards valuing empathic leadership over traditional command-and-control structures. The interview highlights resilience, the importance of seeking support, and the changing narrative around mental wellness in India, both in sports and corporate life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/world-cup-2025-jemimah-rodrigues-best-fielder-award-india-win-2811536-2025-10-31",
-      "headline": "Jemimah extends winning run, wins best fielder medal after historic Australia triumphJemimah Rodrigues dazzled with both bat and fielding brilliance as India sealed a famous win to reach the World Cup final."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-reaction-josh-hazlewood-out-of-t20i-series-india-australia-2025-10-31-2811533-2025-10-31",
-      "headline": "Abhishek Sharma's priceless reaction knowing Hazlewood will miss rest of T20I seriesAbhishek Sharma had a priceless reaction to knowing that Josh Hazlewood will miss the remainder of the T20I series against India. Hazlewood will start his preparations for the Ashes series, which will begin next month. "
     }
   ],
   "education": [
