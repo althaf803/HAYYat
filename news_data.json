@@ -99,6 +99,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-day-71-episode-72-written-update-ashnoor-kaur-comforts-abhishek-bajaj-after-emotional-talk-about-love-2812964-2025-11-03",
+      "headline": "Bigg Boss 19 day 71: Ashnoor comforts Abhishek after emotional talk about love The latest episode of 'Bigg Boss 19' saw Abhishek Bajaj tearing up after an emotional talk about love with co-contestant Ashnoor Kaur. Later, Amaal Mallik and Malti Chahar engaged in an argument over how long they had known each other. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/baramulla-producer-lokesh-dhar-on-changing-face-of-indian-storytelling-one-cinema-one-country-2812937-2025-11-03",
       "headline": "Baramulla producer on changing face of Indian storytelling: One cinema, one country 'Baramulla' producer Lokesh Dhar said Indian cinema is entering an era of unity and authenticity. In an exclusive conversation, he said filmmakers are blending regional stories with rich folklore to engage a discerning audience."
     },
@@ -186,11 +191,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/sweta-keswani-hollywood-auditions-social-media-casting-challenges-2812677-2025-11-03",
       "headline": "Sweta Keswani: Even Hollywood casting process based on social media following now Actor Sweta Keswani reveals her journey adapting to Hollywood's audition process. She also discusses how social media following influences casting in India and the US."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/the-first-ride-rules-korea-box-office-kpop-demon-hunters-sing-along-in-4th-place-2812657-2025-11-03",
-      "headline": "First Ride rules Korea box office, KPop Demon Hunters sing along in 4th place South Korea's box office saw significant movement this weekend with the debut of road-trip comedy 'The First Ride' claiming the top spot, while animated and horror films from Japan maintained strong performances. Industry data shows the top ten films collectively grossed $4.5 million, reflecting changing audience interests."
     }
   ],
   "general news": [
@@ -261,8 +261,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/zohran-mamdani-emerges-frontrunner-as-new-york-city-gears-up-for-mayoral-election-2812974-2025-11-03",
+      "headline": "Zohran Mamdani emerges frontrunner as New York City gears up for mayoral electionThe election has drawn record early turnout, with over 735,000 ballots already cast, while US President Donald Trump and former President Barack Obama have both weighed in on Mamdani's candidacy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/sudan-india-coordinate-safe-release-indian-national-north-darfur-2812948-2025-11-03",
+      "headline": "Working closely with India: Sudan envoy on release of Indian kidnapped by rebelsAuthorities from India and Sudan are closely coordinating efforts to secure the release of an Indian national abducted by the RSF in Al Fashir, North Darfur. The situation highlights the challenges faced by foreign nationals in the ongoing Sudanese conflict and underlines the longstanding partnership between the two countries."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/3-in-4-indian-student-visa-applications-to-canada-rejected-in-august-2812884-2025-11-03",
       "headline": "3 in 4 Indian student visa applications to Canada rejected in August: ReportFigures from Canada's immigration department show that about 74% of Indian applicants were denied study permits in August 2025, compared to 32% in August 2023."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/relationship/story/is-silence-a-sign-of-comfort-or-trouble-in-a-relationship-2812560-2025-11-03",
+      "headline": "Is silence a sign of comfort or trouble in a relationship?Do you notice that you and your partner sit in silence more often now, instead of talking like you did in the honeymoon phase? Is that silence comfort or is it a sign of distance?"
     },
     {
       "sentiment": "negative",
@@ -276,23 +291,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/relationship/story/is-silence-a-sign-of-comfort-or-trouble-in-a-relationship-2812560-2025-11-03",
-      "headline": "Is silence a sign of comfort or trouble in a relationship?Do you notice that you and your partner sit in silence more often now, instead of talking like you did in the honeymoon phase? Is that silence comfort or is it a sign of distance?"
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/shashi-tharoor-says-dynastic-politics-causing-a-threat-to-indian-democracy-in-a-recent-article-2812905-2025-11-03",
       "headline": "Dynastic politics grave threat: Shashi Tharoor slams 'family business' in politicsThe article, 'Indian Politics Are a Family Business, highlighted the importance of the Nehru-Gandhi family as a towering dynasty that dominated Indian politics for decades."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/companies/story/adani-power-bangladesh-opt-for-arbitration-to-settle-payment-dispute-report-2812852-2025-11-03",
-      "headline": "Adani Power, Bangladesh opt for arbitration to settle payment dispute: ReportAdani Power stressed that it continues to meet its contractual obligation to supply electricity to Bangladesh and is receiving regular payments to the extent acknowledged by Bangladesh Power Development Board."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistani-hindu-girl-reunited-after-forced-conversion-marriage-sindh-court-2812827-2025-11-03",
-      "headline": "Pak Hindu girl kidnapped, forced to marry elderly Muslim man, reunites with familyA Pakistani Hindu girl was reunited with her family following a Sindh court order after three months of abduction, forced conversion, and marriage."
     },
     {
       "sentiment": "positive",
@@ -301,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/dmk-moves-supreme-court-against-sir-in-tamil-nadu-says-it-could-arbitrarily-remove-lakhs-from-voter-rolls-2812829-2025-11-03",
-      "headline": "Could arbitrarily remove lakhs from voter rolls: DMK moves top court against SIRChief Minister M K Stalin has accused the Election Commission of attempting to remove \"true voters\" ahead of the polls, calling the exercise a political ploy similar to what he claimed was done in Bihar. "
+      "url": "https://www.indiatoday.in/business/companies/story/adani-power-bangladesh-opt-for-arbitration-to-settle-payment-dispute-report-2812852-2025-11-03",
+      "headline": "Adani Power, Bangladesh opt for arbitration to settle payment dispute: ReportAdani Power stressed that it continues to meet its contractual obligation to supply electricity to Bangladesh and is receiving regular payments to the extent acknowledged by Bangladesh Power Development Board."
     },
     {
       "sentiment": "positive",
@@ -311,11 +311,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-why-it-matters-india-vs-south-africa-2812563-2025-11-03",
-      "headline": "Women's World Cup win a present to the past, a promise for the futureWomen's World Cup final: From unreserved train rides to packed stadiums, Indian women's cricket has travelled decades for this night. The title triumph is a salute to the women who came before, and a signal to the next generation that the future is finally theirs."
+      "url": "https://www.indiatoday.in/world/story/pakistani-hindu-girl-reunited-after-forced-conversion-marriage-sindh-court-2812827-2025-11-03",
+      "headline": "Pak Hindu girl kidnapped, forced to marry elderly Muslim man, reunites with familyA Pakistani Hindu girl was reunited with her family following a Sindh court order after three months of abduction, forced conversion, and marriage."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/harmanpreet-kaur-father-celebration-maiden-icc-womens-world-cup-title-2812975-2025-11-04",
+      "headline": "Watch: Harmanpreet Kaur's emotional celebration with father after World Cup wait ends Women's World Cup: A video of Harmanpreet Kaur celebrating India's World Cup triumph with her father, Harmander Singh Bhullar, went viral on social media. On Sunday, India lifted the trophy with a 52-run victory over South Africa at the DY Patil Stadium in Navi Mumbai.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/womens-world-cup-mithali-raj-diana-edulji-india-title-interview-2812972-2025-11-03",
+      "headline": "A big night: India legends celebrate historic Women's World Cup triumph Women's World Cup 2025: In an interview, Mithali Raj, Diana Edulji, Poonam Yadav and Sushma Verma shared their views on India's victory on Sunday against South Africa at the DY Patil Stadium in Navi Mumbai. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/kolkata-police-arrest-khidirpur-club-officials-match-fixing-case-2812969-2025-11-03",
@@ -363,13 +373,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/jemimahs-tears-to-triumph-from-anxiety-being-dropped-to-world-cup-glory-ytvd-2812871-2025-11-03",
-      "headline": "Jemimah's Tears To Triumph: From Anxiety & Being Dropped To World Cup Glory This special report focuses on Indian cricketer Jemimah Rodrigues and the women's team's historic World Cup victory. Rodrigues reflects on her personal struggles, including being dropped from the team and battling anxiety, which she revealed made her 'cry every single day' during the tournament. The report highlights her crucial, match-winning knock in the semi-final against Australia, which she felt was 'all scripted by someone above'. It delves into her emotional post-match comments about the team's resilience, where she emphasised that they looked out for each other through ups and downs, proving they are a 'real champion team'."
+      "url": "https://www.indiatoday.in/sports/cricket/story/shikha-pandey-defends-jemimah-rodrigues-online-trolls-wc2025-2812916-2025-11-03",
+      "headline": "Jemimah's trolls slammed by veteran India pacer: She is god's favourite child India veteran pacer Shikha Pandey came to the defence of Jemimah Rodrigues from her trolls following the Women's World Cup 2025 win. Jemimah played a big role in India's Women's World Cup win. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-icc-womens-world-cup-final-run-praised-bjp-annamalai-2812856-2025-11-03",
-      "headline": "Sports can sometimes be cruel: K Annamalai praises South Africa for spirited World Cup run BJP Tamil Nadu vice-president K. Annamalai lauded South Africa for their resilience and spirit in the ICC Women's World Cup, calling their journey to the final a champion's fight. He also praised skipper Laura Wolvaardt for her record-breaking run."
+      "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-viral-rise-world-cup-social-media-followers-2812897-2025-11-03",
+      "headline": "Women's World Cup: How team India played the social media game After being trolled not so long ago, Jemimah Rodrigues now stands as the most celebrated face of the Indian team on social media, following their Women's World Cup 2025 win. Apart from Jemimah, the other members of the team gained followers after the historic win. "
     },
     {
       "sentiment": "positive",
@@ -389,12 +399,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/jemimahs-tears-to-triumph-from-anxiety-being-dropped-to-world-cup-glory-ytvd-2812871-2025-11-03",
-      "headline": "Jemimah's Tears To Triumph: From Anxiety & Being Dropped To World Cup Glory This special report focuses on Indian cricketer Jemimah Rodrigues and the women's team's historic World Cup victory. Rodrigues reflects on her personal struggles, including being dropped from the team and battling anxiety, which she revealed made her 'cry every single day' during the tournament. The report highlights her crucial, match-winning knock in the semi-final against Australia, which she felt was 'all scripted by someone above'. It delves into her emotional post-match comments about the team's resilience, where she emphasised that they looked out for each other through ups and downs, proving they are a 'real champion team'."
+      "headline": "Jemimah's Tears To Triumph: From Anxiety & Being Dropped To World Cup GloryThis special report focuses on Indian cricketer Jemimah Rodrigues and the women's team's historic World Cup victory. Rodrigues reflects on her personal struggles, including being dropped from the team and battling anxiety, which she revealed made her 'cry every single day' during the tournament. The report highlights her crucial, match-winning knock in the semi-final against Australia, which she felt was 'all scripted by someone above'. It delves into her emotional post-match comments about the team's resilience, where she emphasised that they looked out for each other through ups and downs, proving they are a 'real champion team'."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-icc-womens-world-cup-final-run-praised-bjp-annamalai-2812856-2025-11-03",
-      "headline": "Sports can sometimes be cruel: K Annamalai praises South Africa for spirited World Cup run BJP Tamil Nadu vice-president K. Annamalai lauded South Africa for their resilience and spirit in the ICC Women's World Cup, calling their journey to the final a champion's fight. He also praised skipper Laura Wolvaardt for her record-breaking run."
+      "headline": "Sports can sometimes be cruel: K Annamalai praises South Africa for spirited World Cup runBJP Tamil Nadu vice-president K. Annamalai lauded South Africa for their resilience and spirit in the ICC Women's World Cup, calling their journey to the final a champion's fight. He also praised skipper Laura Wolvaardt for her record-breaking run."
     },
     {
       "sentiment": "positive",
@@ -428,13 +438,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/indian-womens-cricket-journey-world-cup-2025-harmanpreet-kaur-2812787-2025-11-03",
-      "headline": "Women willed, India won: World Cup's Bella Ciao momentAt the stroke of midnight on November 3, India's women didn't just win a World Cup \u2013 they sparked a revolution. After years of toil for recognition, Harmanpreet Kaur and her team fulfilled a dream that started in the 1970s and have started to make the younger generations dream of wearing India's famous blue jersey with pride. "
+      "url": "https://www.indiatoday.in/sports/video/delhi-runs-in-killer-smog-nothing-short-of-stupidity-warns-expert-ytvd-2812822-2025-11-03",
+      "headline": "Delhi Runs in Killer Smog: 'Nothing Short of Stupidity,' Warns ExpertThis special report focuses on the extreme health risks of outdoor exercise in Delhi's severe air pollution, with insights from medical expert and marathon runner, Dr. Agni Kumar. He stated that holding mass running events in these conditions is 'nothing sort of short of stupidity to be holding such mass marathons.' Dr. Kumar explains that while exercising, a person's air intake can increase from 5-6 litres per minute to as high as 100 litres, exponentially increasing the volume of toxic smog inhaled. This, he warns, is equivalent to smoking a vast number of cigarettes and significantly raises the risk of chronic lung diseases like COPD, emphysema, and asthma. The discussion also touches upon why people, influenced by herd mentality, continue to run and cycle in AQI levels of 400, sometimes in government-organised events."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/aus-vs-ind-travis-head-to-miss-last-2-t20is-for-ashes-preparations-2812650-2025-11-03",
-      "headline": "AUS vs IND: Travis Head to miss last 2 T20Is for Ashes preparationsAustralia batter Travis Head has withdrawn from the final two T20Is against India to rejoin South Australia in the Sheffield Shield, aiming to recalibrate his red-ball game ahead of the Ashes. The five-match T20I series between India and Australia is levelled 1-1 after four games."
+      "url": "https://www.indiatoday.in/sports/cricket/video/deepti-sharmas-brother-avlesh-sharma-on-womens-world-cup-win-2812808-2025-11-03",
+      "headline": "India was so tired of losing that a win was only option left: Deepti Sharma's brotherIndia all-rounder Deepti Sharma's brother Avlesh Sharma reflected on the team's Women's World Cup 2025 triumph. Deepti Sharma was adjudged Player of the Tournament with 215 runs and 22 wickets. "
     },
     {
       "sentiment": "negative",
@@ -485,16 +495,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-amanjot-kaur-father-crying-india-vs-south-africa-watch-video-2812590-2025-11-03",
       "headline": "Amanjot Kaur's father sheds tears of joy as life comes full circle in Women's World CupWomen's World Cup: From Mohali's modest lanes to the world stage, Amanjot Kaur's inspiring rise came full circle as her father wept with pride watching India lift their maiden Women's ODI World Cup trophy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/narendra-modi-meet-indian-womens-team-final-2812586-2025-11-03",
-      "headline": "PM Narendra Modi likely to meet Indian women's team in DelhiPrime Minister Narendra Modi is likely to meet the Indian women's team on Wednesday, November 5. The meeting is likely to happen in New Delhi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/cricket-heist-in-kashmir-stars-like-chris-gayle-duped-in-massive-league-fraud-ytvd-2812574-2025-11-03",
-      "headline": "Cricket Heist in Kashmir: Stars Like Chris Gayle Duped in Massive League Fraud?This special report focuses on a major cricket scam in Jammu and Kashmir involving the 'Indian Heaven Premier League', where organisers fled midway through the tournament, leaving national and international players like Chris Gayle unpaid. 'Clearly the Jammu and Kashmir government rolled out the red carpet for the league without any background checks or verification process that's coming to the forefront at this point.' The scandal has left a trail of unpaid hotel bills amounting to tens of lakhs, with players and officials initially being prevented from leaving their hotel in Srinagar. While the J&K Sports Council, which had promoted the event and provided the Bakshi Stadium, has since tried to distance itself, questions are being raised about the lack of due diligence that allowed the fraudulent league to operate, tarnishing the region's image."
     }
   ],
   "education": [
