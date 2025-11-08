@@ -104,6 +104,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/when-kajol-was-schooled-by-farah-khan-every-person-is-relevant-even-if-not-working-2815662-2025-11-08",
+      "headline": "When Kajol was schooled by Farah Khan: Every person is relevant even\u00a0if\u00a0not\u00a0working Kajol's comment to Farah Khan about being \"relevant\" on her talk show 'Too Much' with Twinkle Khanna has sparked backlash online, with many praising Farah for her dignified response. The exchange reignited debates around respect and relevance that individuals\u00a0deserve."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rama-shama-bhama-an-absolute-laughter-riot-driven-by-kamal-haasan-ramesh-aravind-20-years-2815563-2025-11-08",
+      "headline": "Rama Shama Bhama: Absolute laughter riot driven by Kamal Haasan, Ramesh Aravind 'Rama Shama Bhama' is a 2005 Kannada comedy-drama film which had acclaimed actor Ramesh Aravind debuting as a director. This classic featuring Ramesh Aravind, also featured Kamal Haasan, Urvashi and Daisy Bopanna among several other prominent actors."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/grammy-2026-nominations-kendrick-lamar-leads-with-nine-lady-gaga-scores-seven-2815654-2025-11-08",
       "headline": "Grammy 2026 nominations: Kendrick Lamar leads with nine, Lady Gaga scores seven Kendrick Lamar leads the 2026 Grammy nominations with nine nods, followed closely by Lady Gaga with seven, as the Recording Academy unveils this year's contenders ahead of the February 1 ceremony in Los Angeles."
     },
@@ -186,16 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-new-promo-hints-at-pranit-mores-comeback-fans-lose-it-2815391-2025-11-07",
       "headline": "Bigg Boss 19: New promo hints at Pranit More's comeback, fans lose it 'Bigg Boss 19' is buzzing with excitement after a new promo hinted at comedian Pranit More's dramatic comeback. Fans and former contestants are convinced his return could be the biggest twist of the season."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/ithiri-neram-review-prasanth-vijay-second-chances-roshan-mathew-zarin-shihab-2815327-2025-11-07",
-      "headline": "Ithiri Neram review: A mature, nuanced take on love, loss and second chancesRelease Date:Fri Nov 07, 2025 'Ithiri Neram' movie review: Director Prasanth Vijay's 'Ithiri Neram' is a bittersweet drama featuring brilliant performances from Roshan Mathew and Zarin Shihab. The film sheds light on second chances and what could have been in the most realistic way."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/the-girlfriend-review-rashmika-mandanna-film-toxic-love-patriarchy-self-discovery-2815289-2025-11-07",
-      "headline": "The Girlfriend review: Rashmika impresses in a gripping tale of self ownershipRelease Date:Fri Nov 07, 2025 'The Girlfriend' is a Telugu drama film written and directed by Rahul Ravindran. Rashmika Mandanna, who plays the titular character in this dramatic yet impactful tale, delivers a compelling performance. "
     }
   ],
   "general news": [
@@ -211,13 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delhi-airport-flight-delay-ats-aai-indigo-advisory-air-traffic-control-igi-plane-cancellations-2815632-2025-11-08",
-      "headline": "Delhi airport resumes operation after massive tech glitch, flights still delayedThe Indira Gandhi International Airport said the glitch-hit Air Traffic Control system was \"gradually improving\" and flight operations were steadily returning to normal after a day of widespread delays and cancellations."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/indians-abroad/story/indians-kidnapped-in-mali-isis-al-qaeda-attacks-military-rule-african-nation-2815655-2025-11-08",
       "headline": "5 Indians kidnapped in Mali as African nation faces Al-Qaeda, ISIS uprisingFive Indian nationals working on an electrification project were abducted near Kobri in western Mali, officials said, as the junta-led nation battles escalating jihadist violence and deepening instability."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhis-air-quality-today-aqi-very-poor-category-shallow-fog-blankets-city-noida-gurugram-weather-temperatue-2815659-2025-11-08",
+      "headline": "Delhi air quality remains in very poor category as shallow fog blankets capitalDelhi's air quality remained in the 'very poor' category on Saturday with the AQI touching 355 overall and Anand Vihar recording a 'hazardous' 403 as shallow fog and dipping temperatures enveloped the city."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,13 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delhi-airport-flight-delay-ats-aai-indigo-advisory-air-traffic-control-igi-plane-cancellations-2815632-2025-11-08",
+      "headline": "Delhi airport resumes operations after massive tech glitch, flights still delayedThe Indira Gandhi International Airport said the glitch-hit Air Traffic Control system was \"gradually improving\" and flight operations were steadily returning to normal after a day of widespread delays and cancellations."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-modi-flags-off-four-new-vande-bharat-trains-in-varanasi-2815658-2025-11-08",
-      "headline": "PM Modi flags off four new Vande Bharat trains in VaranasiPrime Minister Narendra Modi has flagged off four new Vande Bharat Express trains in Varanasi. These trains will operate on the Varanasi\u2013Khajuraho, Lucknow\u2013Saharanpur, Firozpur\u2013Delhi, and Ernakulam\u2013Bengaluru routes."
+      "headline": "PM Modi flags off four new Vande Bharat trains, calls it festival of developmentPrime Minister Narendra Modi has flagged off four new Vande Bharat Express trains in Varanasi. These trains will operate on the Varanasi\u2013Khajuraho, Lucknow\u2013Saharanpur, Firozpur\u2013Delhi, and Ernakulam\u2013Bengaluru routes."
     },
     {
       "sentiment": "negative",
@@ -236,18 +241,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-signs-deal-to-buy-113-engines-from-us-for-tejas-jets-amid-trade-tensions-2815554-2025-11-07",
-      "headline": "India signs deal to buy 113 engines from US for Tejas jets amid trade tensionsUnder the agreement, deliveries will begin in 2027 and be completed by 2032, officials said. HAL said the engines and support package will be used for executing the 97 Light Combat Aircraft (LCA) Mk1A programme."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/when-kajol-was-schooled-by-farah-khan-every-person-is-relevant-even-if-not-working-2815662-2025-11-08",
+      "headline": "When Kajol was schooled by Farah Khan: Every person is relevant even\u00a0if\u00a0not\u00a0workingKajol's comment to Farah Khan about being \"relevant\" on her talk show 'Too Much' with Twinkle Khanna has sparked backlash online, with many praising Farah for her dignified response. The exchange reignited debates around respect and relevance that individuals\u00a0deserve."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/relationship/story/does-a-degree-from-a-top-college-really-matter-in-indian-arranged-marriages-2815273-2025-11-08",
-      "headline": "Does a degree from a top college really matter in Indian arranged marriages?When it comes to choosing a life partner, would you value their education more or the bond and understanding you share?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-election-phase-one-record-voter-turnout-why-meaning-sir-election-commission-phase-2-nda-mahagathbandhan-2815281-2025-11-07",
-      "headline": "Why Bihar's record voter turnout means everything and nothingBihar's historic 64% voter turnout in the first phase, has been interpreted by political parties and alliances with a confirmation bias. While some interpreted it as fuelled by a strong anti-incumbency factor, others saw it going in favour of the ruling dispensation. The record voter turnout right now means nothing but might mean everything on November 14, the date of the Bihar Assembly election result."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/ahmedabad-woman-tries-to-rob-jeweller-with-chilli-powder-gets-17-slaps-in-20-seconds-viral-video-2815352-2025-11-07",
+      "headline": "Ahmedabad woman tries to rob jeweller with chilli powder, gets 17 slaps in 20 secondsThe woman sat in front of the shopkeeper with her face partially covered by a dupatta and pretended to be a customer. Then, she suddenly threw chilli powder at him in an apparent bid to rob the shop."
     },
     {
       "sentiment": "positive",
@@ -260,24 +260,24 @@
       "headline": "IND vs AUS 5th T20I Preview: India hope to land knockout punch in 'Fortress Gabba'IND vs AUS 5th T20I: The Indian team have travelled to Brisbane to play their final T20I match of the series. Suryakumar Yadav's team will hope to land a knockout punch and wrap up the series."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/ahmedabad-woman-tries-to-rob-jeweller-with-chilli-powder-gets-17-slaps-in-20-seconds-viral-video-2815352-2025-11-07",
-      "headline": "Ahmedabad woman tries to rob jeweller with chilli powder, gets 17 slaps in 20 secondsThe woman sat in front of the shopkeeper with her face partially covered by a dupatta and pretended to be a customer. Then, she suddenly threw chilli powder at him in an apparent bid to rob the shop."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/relationship/story/does-a-degree-from-a-top-college-really-matter-in-indian-arranged-marriages-2815273-2025-11-08",
+      "headline": "Does a degree from a top college really matter in Indian arranged marriages?When it comes to choosing a life partner, would you value their education more or the bond and understanding you share?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/no-us-officials-will-attend-g20-summit-in-south-africa-says-trump-over-treatment-of-white-farmers-2815617-2025-11-08",
-      "headline": "Total disgrace: Trump says US to boycott G20 meet over treatment of white farmersPresident Donald Trump said no US officials will attend the G20 summit in South Africa, citing Pretoria's alleged mistreatment of white farmers, a claim the South African government denies."
+      "url": "https://www.indiatoday.in/india/story/india-signs-deal-to-buy-113-engines-from-us-for-tejas-jets-amid-trade-tensions-2815554-2025-11-07",
+      "headline": "India signs deal to buy 113 engines from US for Tejas jets amid trade tensionsUnder the agreement, deliveries will begin in 2027 and be completed by 2032, officials said. HAL said the engines and support package will be used for executing the 97 Light Combat Aircraft (LCA) Mk1A programme."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/two-terrorists-killed-as-security-forces-foil-infiltration-attempt-in-operation-pimple-in-jks-kupwara-2815650-2025-11-08",
-      "headline": "Two terrorists killed as army foils infiltration attempt in Operation Pimple in J&KTwo terrorists have been killed by the Indian army as security forces foil an infiltration attempt in Operation Pimple in J&K's Kupwara."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/he-is-something-special-will-never-let-you-down-trump-endorses-vivek-ramaswamy-in-ohio-governor-race-2815639-2025-11-08",
+      "headline": "He is something special: Trump endorses Vivek Ramaswamy in Ohio Governor raceDonald Trump formally endorsed Indian-origin entrepreneur, Vivek Ramaswamy, for the Ohio Governor race, praising his conservative record and leadership. The endorsement came months ahead of statewide polls in 2026."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/mexico-foils-iranian-plot-to-kill-israeli-ambassador-says-us-official-glbs-2815614-2025-11-08",
-      "headline": "Mexico foils Iranian plot to kill Israel's ambassador, says US officialMexican, US, and Israeli intelligence thwarted an alleged Iranian IRGC plot to assassinate Israel's ambassador in Mexico, highlighting Tehran's expanding covert network and operations across Latin America, a US official said."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-election-phase-one-record-voter-turnout-why-meaning-sir-election-commission-phase-2-nda-mahagathbandhan-2815281-2025-11-07",
+      "headline": "Why Bihar's record voter turnout means everything and nothingBihar's historic 64% voter turnout in the first phase, has been interpreted by political parties and alliances with a confirmation bias. While some interpreted it as fuelled by a strong anti-incumbency factor, others saw it going in favour of the ruling dispensation. The record voter turnout right now means nothing but might mean everything on November 14, the date of the Bihar Assembly election result."
     },
     {
       "sentiment": "positive",
@@ -290,9 +290,9 @@
       "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/he-is-something-special-will-never-let-you-down-trump-endorses-vivek-ramaswamy-in-ohio-governor-race-2815639-2025-11-08",
-      "headline": "He is something special: Trump endorses Vivek Ramaswamy in Ohio Governor raceDonald Trump formally endorsed Indian-origin entrepreneur, Vivek Ramaswamy, for the Ohio Governor race, praising his conservative record and leadership. The endorsement came months ahead of statewide polls in 2026."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/two-terrorists-killed-as-security-forces-foil-infiltration-attempt-in-operation-pimple-in-jks-kupwara-2815650-2025-11-08",
+      "headline": "Two terrorists killed as army foils infiltration attempt in Operation Pimple in J&KTwo terrorists have been killed by the Indian army as security forces foil an infiltration attempt in Operation Pimple in J&K's Kupwara."
     },
     {
       "sentiment": "positive",
@@ -300,9 +300,9 @@
       "headline": "Viral video exposes parking 'QR-code scam'; Razorpay founder promises software fixThe viral video clip shows a parking attendant holding a Razorpay point-of-sale device that opens a PhonePe QR linking to a private account. Meanwhile, Razorpay founder Shashank Kumar says gallery access will be restricted in the next upgrade."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/photo/hrithik-roshan-bobby-deol-others-arrive-to-pay-last-respects-to-zarine-khan-2815317-2025-11-07",
-      "headline": "Hrithik Roshan, Bobby Deol, others arrive to pay last respects to Zarine KhanBollywood stars including Hrithik Roshan, Bobby Deol, and Manisha Koirala gathered to pay tribute to veteran actress Zarine Khan."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rama-shama-bhama-an-absolute-laughter-riot-driven-by-kamal-haasan-ramesh-aravind-20-years-2815563-2025-11-08",
+      "headline": "Rama Shama Bhama: Absolute laughter riot driven by Kamal Haasan, Ramesh Aravind'Rama Shama Bhama' is a 2005 Kannada comedy-drama film which had acclaimed actor Ramesh Aravind debuting as a director. This classic featuring Ramesh Aravind, also featured Kamal Haasan, Urvashi and Daisy Bopanna among several other prominent actors."
     },
     {
       "sentiment": "positive",
@@ -316,21 +316,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-rithala-metro-slum-fire-child-injured-lpg-cylinder-blast-2815621-2025-11-08",
-      "headline": "One dead, another injured in huge fire at Delhi slum near Rithala metro stationA massive fire broke out in a slum near Delhi's Rithala Metro Station late Friday night, leaving on dead. Around 29 fire tenders were deployed as multiple LPG cylinder blasts intensified the blaze."
+      "url": "https://www.indiatoday.in/world/story/no-us-officials-will-attend-g20-summit-in-south-africa-says-trump-over-treatment-of-white-farmers-2815617-2025-11-08",
+      "headline": "Total disgrace: Trump says US to boycott G20 meet over treatment of white farmersPresident Donald Trump said no US officials will attend the G20 summit in South Africa, citing Pretoria's alleged mistreatment of white farmers, a claim the South African government denies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/when-kajol-was-schooled-by-farah-khan-every-person-is-relevant-even-if-not-working-2815662-2025-11-08",
+      "headline": "When Kajol was schooled by Farah Khan: Every person is relevant even\u00a0if\u00a0not\u00a0workingKajol's comment to Farah Khan about being \"relevant\" on her talk show 'Too Much' with Twinkle Khanna has sparked backlash online, with many praising Farah for her dignified response. The exchange reignited debates around respect and relevance that individuals\u00a0deserve."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/grammy-2026-nominations-kendrick-lamar-leads-with-nine-lady-gaga-scores-seven-2815654-2025-11-08",
       "headline": "Grammy 2026 nominations: Kendrick Lamar leads with nine, Lady Gaga scores sevenKendrick Lamar leads the 2026 Grammy nominations with nine nods, followed closely by Lady Gaga with seven, as the Recording Academy unveils this year's contenders ahead of the February 1 ceremony in Los Angeles."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/video/gauri-kishan-slams-journalist-for-stupid-body-shaming-question-gets-widespread-support-ytvd-2815579-2025-11-07",
-      "headline": "Gauri Kishan Slams Journalist For 'Stupid' Body Shaming Question, Gets Widespread SupportThis special report focuses on the controversy involving actor Gauri Kishan, who confronted a journalist for asking a body-shaming question at a press meet for her film 'Others'. Gauri Kishan powerfully stated, 'The fact that I was silenced by a room full of angry men,' while recounting the harassment she faced for calling the question inappropriate. The incident occurred when a journalist asked her co-star, Aditya Madhavan, about her weight in reference to a scene. Gauri's firm response, where she called the query 'stupid' and irrelevant, has drawn widespread support from personalities like BJP Tamil Nadu Vice President Khushbu Sundar and singer Chinmayi Sripada, who condemned the question as disrespectful and unnecessary. The episode has ignited a larger conversation about misogyny and media ethics in the film industry."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/pep-guardiola-1000th-managerial-match-manchester-city-liverpool-2815666-2025-11-08",
+      "headline": "Liverpool perfect opponents for 1,000th game as manager: Man City's Guardiola Pep Guardiola is set to oversee his 1,000th match in management when Manchester City face rivals Liverpool. The Spaniard reflected on his journey, his enduring rivalry with Liverpool, and the significance of reaching this milestone against such a familiar opponent."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/cheteshwar-pujara-wife-book-shah-rukh-khan-book-exceprt-2815651-2025-11-08",
@@ -383,8 +388,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-expand-icc-10-teams-2029-surge-viewership-2815544-2025-11-07",
-      "headline": "ICC to expand Women's World Cup to 10 teams in 2029 after 2025 success The ICC has announced a historic expansion of the Women's World Cup to 10 teams in 2029. Following India's maiden triumph in 2025, the move aims to boost competitiveness and give emerging nations a global stage."
+      "url": "https://www.indiatoday.in/sports/cricket/story/australia-vs-india-5th-t20i-weather-prediction-brisbane-gabba-rain-chances-2815603-2025-11-08",
+      "headline": "AUS vs IND, 5th T20I Weather forecast: Will rain threaten the Gabba finale? AUS vs IND: India and Australia clash in a winner-takes-all finale at the Gabba, with the series on the line. Clouds and rain could yet play spoilsport, but fans hope for a full-throttle contest."
     },
     {
       "sentiment": "positive",
@@ -409,7 +414,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-world-cup-expand-icc-10-teams-2029-surge-viewership-2815544-2025-11-07",
-      "headline": "ICC to expand Women's World Cup to 10 teams in 2029 after 2025 success The ICC has announced a historic expansion of the Women's World Cup to 10 teams in 2029. Following India's maiden triumph in 2025, the move aims to boost competitiveness and give emerging nations a global stage."
+      "headline": "ICC to expand Women's World Cup to 10 teams in 2029 after 2025 successThe ICC has announced a historic expansion of the Women's World Cup to 10 teams in 2029. Following India's maiden triumph in 2025, the move aims to boost competitiveness and give emerging nations a global stage."
     },
     {
       "sentiment": "positive",
@@ -448,8 +453,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-praises-annabel-sutherland-sportsmanship-australia-womens-world-cup-exit-2815427-2025-11-07",
-      "headline": "Jemimah reveals Annabel Sutherland's heartfelt text after Australia's World Cup exitJemimah Rodrigues revealed that Annabel Sutherland sent her a heartfelt message praising her composure after Australia's World Cup semi-final loss to India, leaving her speechless. Jemimah lauded Sutherland as one of the top all-rounders in women's cricket and expressed admiration for her sportsmanship and character."
+      "url": "https://www.indiatoday.in/sports/cricket/story/sachin-tendulkar-harmanpreet-kaur-leads-india-maiden-womens-world-cup-victory-2815499-2025-11-07",
+      "headline": "Harmanpreet Kaur reveals special Sachin Tendulkar phonecall before finalSachin Tendulkar called Harmanpreet Kaur on the eve of the Women's World Cup final, advising her to stay calm. Inspired by his words, Harmanpreet led India with grit, guiding the team to their maiden ICC Women's World Cup title."
     },
     {
       "sentiment": "positive",
@@ -505,11 +510,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-eectric-pen-shock-prank-video-2815266-2025-11-07",
       "headline": "Rohit Sharma pranks teammates with shock-pen, video goes viralFormer India captain Rohit Sharma played a 'shocking' prank on his teammates. The video of which has now gone viral on the internet."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-beat-pakistan-two-runs-rain-affected-hong-kong-sixes-2025-2815259-2025-11-07",
-      "headline": "Hong Kong Sixes: India beat Pakistan by 2 runs in rain-affected thrillerIndia defeated Pakistan by two runs on the DLS method in their Hong Kong Sixes 2025 opener at Mong Kok on Friday. Pakistan won the toss and opted to bowl first, but openers Robin Uthappa and Bharat Chipli gave India a flying start. "
     }
   ],
   "education": [
