@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/yami-gautam-celebrates-haq-box-office-surge-calls-it-a-cherished-moment-2816295-2025-11-09",
+      "headline": "Yami Gautam celebrates Haq's box office surge, calls it a cherished moment Yami Gautam celebrated 'Haq's strong box-office performance, calling it a success driven purely by word of mouth. The film, inspired by the Shah Bano case, witnessed 100% growth on Day 2 after its theatrical release."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/pro-khalistani-goons-threaten-diljit-dosanjh-disrupts-his-new-zealand-show-2816265-2025-11-09",
       "headline": "After Australia, Diljit Dosanjh faces fresh threats from Khalistani goons\u00a0in\u00a0Auckland Diljit Dosanjh continues to receive threats from banned Khalistani group SFJ after his gesture of touching Amitabh Bachchan's feet sparked controversy. \r\n"
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/ram-charan-janhvi-kapoor-join-ar-rahman-at-hyderabad-concert-to-celebrate-peddi-2816019-2025-11-09",
       "headline": "Ram Charan, Janhvi Kapoor join AR Rahman at Hyderabad concert to celebrate Peddi Ram Charan and Janhvi Kapoor made a special appearance at AR Rahman's Hyderabad concert, marking their collaboration for the upcoming film 'Peddi'. The evening included a live performance of the song 'Chikiri' and heartfelt moments on stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/haq-box-office-day-2-yami-emraans-films-stays-steady-earns-rs-5-crore-2816010-2025-11-09",
-      "headline": "Haq box office Day 2: Yami-Emraan's films stays steady, earns Rs 5 crore Emraan Hashmi and Yami Gautam's courtroom drama 'Haq' opens to a promising Rs 5.10 crore in two days, inspired by a landmark Supreme Court ruling on Muslim women's rights. The film's strong performances and socially relevant narrative have garnered critical acclaim and audience support. "
     }
   ],
   "general news": [
@@ -217,7 +217,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/delhi/story/as-delhi-chokes-residents-rally-at-india-gate-demanding-action-on-pollution-congress-aap-join-in-2816245-2025-11-09",
-      "headline": "As Delhi chokes, residents rally at India Gate demanding action, detainedIndia Gate witnessed a nearly 30-minute protest before police began cracking down on demonstrators and started detaining them. One protester said they were not being allowed to protest peacefully and were instead being evacuated. "
+      "headline": "As Delhi chokes, residents rally at India Gate demanding action, several detainedIndia Gate witnessed a nearly 30-minute protest before police began cracking down on demonstrators and started detaining them. One protester said they were not being allowed to protest peacefully and were instead being evacuated. "
     },
     {
       "sentiment": "positive",
@@ -256,8 +256,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/grandfather-arrested-in-sexual-assault-case-of-4-year-old-bengal-girl-2816251-2025-11-09",
-      "headline": "Grandfather arrested in sexual assault case of 4-year-old Bengal girlHooghly Rural Superintendent of Police, Kamnashish Sen, announced that a five-member Special Investigation Team (SIT) has been formed to probe the incident."
+      "url": "https://www.indiatoday.in/world/story/indain-origin-us-illinois-employee-questioned-masked-agents-immigration-enforcement-park-ridge-2816018-2025-11-09",
+      "headline": "'Do you know about Mamdani?' Masked US immigration agents grill Indian-origin\u00a0manAn Indian-American employee of the Illinois Department of Transportation was stopped by masked agents at a worksite, prompting condemnation from the governor and raising questions about the agents' authority and motives."
     },
     {
       "sentiment": "positive",
@@ -266,8 +266,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-a-chase-417-beat-india-a-unofficial-test-bengaluru-rishabh-pant-2816239-2025-11-09",
-      "headline": "South Africa A stuns India's Test stars, chase down 417 to level seriesSouth Africa A achieved a remarkable victory by chasing 417 in the second unofficial Test in Bengaluru against a star-studded bowling attack of India A to level the series 1-1."
+      "url": "https://www.indiatoday.in/india/story/grandfather-arrested-in-sexual-assault-case-of-4-year-old-bengal-girl-2816251-2025-11-09",
+      "headline": "Grandfather arrested in sexual assault case of 4-year-old Bengal girlHooghly Rural Superintendent of Police, Kamnashish Sen, announced that a five-member Special Investigation Team (SIT) has been formed to probe the incident."
     },
     {
       "sentiment": "positive",
@@ -276,8 +276,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-news-purnea-airport-madhepura-seemanchal-viral-reel-content-creator-war-pm-narendra-modi-2814777-2025-11-09",
-      "headline": "Bihar's new Purnea Airport gets a Madhepura hug \ud83d\udca9Bihar's newest airport at Purnea didn't just get flights. It also got a defecation drama from Purnea's neighbour, Madhepura. This is a small story that started as a messy online spat and, later, turned into a cross-district Instagram collab. All as poop hit the roof."
+      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-a-chase-417-beat-india-a-unofficial-test-bengaluru-rishabh-pant-2816239-2025-11-09",
+      "headline": "South Africa A stuns India's Test stars, chase down 417 to level seriesSouth Africa A achieved a remarkable victory by chasing 417 in the second unofficial Test in Bengaluru against a star-studded bowling attack of India A to level the series 1-1."
     },
     {
       "sentiment": "positive",
@@ -291,13 +291,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/russian-foreign-minister-sergei-lavrov-ready-to-meet-us-secretary-of-state-marco-rubio-russia-ukraine-war-2816235-2025-11-09",
-      "headline": "Won't drop our conditions: Russia's Lavrov says he is ready to meet Marco RubioNearly four years since Vladimir Putin sent thousands of troops into Ukraine, Russian forces are grinding forwards and control about 19% of Ukraine."
+      "url": "https://www.indiatoday.in/india/story/bihar-news-purnea-airport-madhepura-seemanchal-viral-reel-content-creator-war-pm-narendra-modi-2814777-2025-11-09",
+      "headline": "Bihar's new Purnea Airport gets a Madhepura hug \ud83d\udca9Bihar's newest airport at Purnea didn't just get flights. It also got a defecation drama from Purnea's neighbour, Madhepura. This is a small story that started as a messy online spat and, later, turned into a cross-district Instagram collab. All as poop hit the roof."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/radha-yadav-family-belief-womens-world-cup-exclusive-india-vs-south-africa-2816210-2025-11-09",
       "headline": "Radha Yadav credits family's belief behind her World Cup triumph with IndiaRadha Yadav opens up on her family's fight against stigma and doubt as India lifted its first Women's World Cup. The left-arm spinner reflects on faith, pressure and the journey that shaped her rise."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/russian-foreign-minister-sergei-lavrov-ready-to-meet-us-secretary-of-state-marco-rubio-russia-ukraine-war-2816235-2025-11-09",
+      "headline": "Won't drop our conditions: Russia's Lavrov says he is ready to meet Marco RubioNearly four years since Vladimir Putin sent thousands of troops into Ukraine, Russian forces are grinding forwards and control about 19% of Ukraine."
     },
     {
       "sentiment": "positive",
@@ -315,22 +320,22 @@
       "headline": "Bihar glowing under NDA: BJP's Manoj Tiwari, Nirahua confident of poll winAs Bihar votes in a high-stakes election, BJP leaders and Bhojpuri stars Manoj Tiwari and Dinesh Lal Yadav 'Nirahua' exuded confidence in the NDA's performance, crediting women voters and development work for the \"positive atmosphere\" across the state."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/delhi-man-shares-pollution-reality-check-video-of-his-clogged-air-purifier-2816201-2025-11-09",
-      "headline": "Delhi man shares pollution 'reality check' video of his clogged air purifierDelhi's air quality became a talking point after an air purifier filter turned jet-black, leaving social media users shocked and divided over whom to blame."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/yami-gautam-celebrates-haq-box-office-surge-calls-it-a-cherished-moment-2816295-2025-11-09",
+      "headline": "Yami Gautam celebrates Haq's box office surge, calls it a cherished momentYami Gautam celebrated 'Haq's strong box-office performance, calling it a success driven purely by word of mouth. The film, inspired by the Shah Bano case, witnessed 100% growth on Day 2 after its theatrical release."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/zarine-khan-sings-aaj-jaane-ki-zid-naa-karo-in-video-shared-by-daughter-farah-khan-ali-2816254-2025-11-09",
       "headline": "Zarine Khan sings Aaj Jaane Ki in video shared by daughter Farah\u00a0Khan\u00a0Ali.\u00a0WatchZarine Khan, wife of actor-filmmaker Sanjay Khan, died at 81. Daughters Sussanne Khan and Farah Khan Ali paid heartfelt tributes remembering her as their guiding light."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/anurag-kashyap-says-censor-board-was-surprised-his-film-had-no-violence-or-abuse-2816247-2025-11-09",
-      "headline": "When Anurag Kashyap surprised censor board with a film without violence\u00a0or\u00a0abuseAnurag Kashyap shared that when he took his film to the censor board, officials were surprised it didn't include violence or abusive language, which changed his long-held views on censorship. The filmmaker said he now sees the issue as systemic and believes filmmakers must unite to bring reform."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-clinches-sixth-hong-kong-sixes-title-dominant-win-kuwait-2816273-2025-11-09",
+      "headline": "Pakistan clinch record sixth Hong Kong sixes title with 43-run win over Kuwait Pakistan secured their sixth Hong Kong Sixes crown on Sunday, defeating Kuwait by 43 runs in a high-scoring final at Tin Kwong Road Recreation Ground. Captain Abbas Afridi starred with a rapid half-century, while Kuwait impressed in their maiden tournament appearance."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/indian-super-league-aiff-supreme-court-no-bidders-commercial-rights-tender-2816272-2025-11-09",
@@ -380,6 +385,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/meghalyas-akash-choudhary-hits-6-sixes-fastest-50-in-first-class-cricket-2816187-2025-11-09",
       "headline": "Meghalya's Akash Choudhary hits 8 successive sixes, fastest 50 in first class Meghalaya's Akash Choudhary made history by hitting 8 successive sixes and the fastest fifty in first class cricket. He achieved the feat against Arunachal Pradesh's Limar Dabi during Ranji Trophy Plate League fixture in Surat."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/pep-guardiola-misses-jurgen-klopp-premier-league-rivalry-ends-premier-league-2816240-2025-11-09",
+      "headline": "I miss Jurgen Klopp: Pep Guardiola pays tribute to former Liverpool manager Pep Guardiola has openly stated he misses J\u00fcrgen Klopp, his long-standing rival, ahead of Manchester City's latest Premier League fixture against Liverpool. Guardiola and Klopp shared a rivalry that was deep-rooted in mutual respect. "
     },
     {
       "sentiment": "positive",
@@ -438,8 +448,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-wbbl-brisbane-heat-australia-2816092-2025-11-09",
-      "headline": "Was not sure if Australia would let me cross their border: Jemimah RodriguesJemimah Rodrigues joked while playing in the Women's Big Bash League that she was not sure whether she would be allowed to cross the Australian border. Jemimah's epic knock of 127* knocked Australia out of the World Cup."
+      "url": "https://www.indiatoday.in/sports/cricket/story/washington-sundar-impact-player-award-india-t20i-series-win-australia-2816127-2025-11-09",
+      "headline": "Sundar wins Impact Player award after India seal T20I series vs AustraliaWashington Sundar received the 'Impact Player of the Series' medal after India clinched the T20I series 2-1 in Australia. The all-rounder was all smiles as team operations manager Rahil Khaja presented him with the award."
     },
     {
       "sentiment": "positive",
@@ -495,11 +505,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/new-zealand-beat-west-indies-3rd-t20i-report-shepherd-jamieson-series-win-2816041-2025-11-09",
       "headline": "Shepherd's late heroics in vain as New Zealand clinch tense win to go 2-1 upNew Zealand pacer Kyle Jamieson held his nerve in the final over, defending 12 runs to help his team withstand Romario Shepherd's late onslaught and seal a thrilling victory over the West Indies in the third T20I."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/mikel-arteta-reaction-arsenal-sunderland-draw-premier-league-2025-2816040-2025-11-09",
-      "headline": "Mikel Arteta disappointed, frustrated as Arsenal slip to draw against SunderlandMikel Arteta said that he was left disappointed and frustrated by Arsenal's inability to see off Sunderland as they were held to a 2-2 draw. Arsenal let the game slip in the second half stoppage time. "
     }
   ],
   "education": [
