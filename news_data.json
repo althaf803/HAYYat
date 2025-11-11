@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/all-new-paytm-app-brings-greater-privacy-stronger-security-and-control-for-users-2817586-2025-11-11",
+      "headline": "All-new Paytm app brings greater privacy, stronger security and control for usersReinforcing its commitment to being the safest UPI app in India, Paytm now prevents screen recording during UPI payments, adding a critical layer of security that protects users from potential fraud."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/gold-stays-firm-amid-wedding-demand-time-to-buy-2817570-2025-11-11",
       "headline": "Gold stays firm amid wedding demand. Time to buy?Gold continues to shine, backed by festive demand and supportive global trends. But with prices already high, many are wondering if the rally still has room to run or if caution is the smarter bet."
     },
@@ -94,14 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/think-missing-a-personal-loan-emi-is-harmless-here-is-how-the-impact-can-last-for-years-2816864-2025-11-10",
       "headline": "Think missing an EMI is harmless? The impact can last yearsMost borrowers don't plan to miss an EMI, yet life can get in the way. But what feels like a small slip today can turn into a long-term hurdle when you need credit the most."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/its-not-emis-its-fomo-the-real-reason-indians-cannot-save-says-expert-2816789-2025-11-10",
-      "headline": "It's not EMIs, it's FOMO: The real reason Indians can't save, says expertIt's not monthly EMIs draining Indian wallets, it's the fear of missing out. From vacations to gadgets and impulse buys, FOMO is quietly overtaking financial discipline, says an expert, making saving feel optional rather than essential."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-slams-psychics-after-bar-exam-setback-pathological-liars-2817573-2025-11-11",
+      "headline": "Kim Kardashian slams psychics after bar exam setback: Pathological liars Kim Kardashian has criticised psychics in a new TikTok video after failing the California Bar Exam, despite predictions she would pass. The reality star earlier reflected on her legal journey and expressed her determination to continue pursuing law."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/gauri-khan-making-memories-moment-with-rani-mukerji-karan-johar-2817591-2025-11-11",
+      "headline": "Gauri Khan's making memories moment with Rani Mukerji, Karan Johar. Video Gauri Khan shared glimpses of her recent travels and outings with her mother Savita Chhibber, Rani Mukerji, Karan Johar, and close friends, calling it a time for \"making memories.\" "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/chinmayi-sripada-voices-concern-on-sexual-grooming-amid-jani-master-controversy-2817568-2025-11-11",
+      "headline": "Chinmayi Sripada voices concern on sexual grooming amid Jani Master controversy Chinmayi Sripada expressed concern over the sexual harassment allegations against choreographer Jani Master on social media. She also reflected on consent and how the ecosystem enables abusers."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/jolly-llb-3-ott-release-when-where-to-watch-akshay-kumar-arshad-warsi-courtroom-drama-2817478-2025-11-11",
@@ -181,43 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/abhishek-bajaj-ex-wife-claims-tanya-mittal-flirtation-bigg-boss-19-eviction-response-2817311-2025-11-11",
       "headline": "Abhishek Bajaj responds to ex-wife's claims, Tanya Mittal controversy Abhishek Bajaj was evicted from Bigg Boss 19 after not being saved by his friend Pranit More. He addresses his ex-wife's claims and clarifies the nature of Tanya Mittal's behaviour on the show."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-telugu-9-day-64-bharani-surprises-housemates-gaurav-gupta-under-fire-2817289-2025-11-11",
-      "headline": "Bigg Boss Telugu 9 Day 64: Bharani surprises housemates, Gaurav under fire After a quiet weekend, Monday's nomination episode brought strategy, emotion, and surprise to the 'Bigg Boss Telugu 9' house. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/japanese-film-icon-tatsuya-nakadai-star-of-ran-and-harakiri-dies-at-92-2817325-2025-11-11",
-      "headline": "Japanese film icon Tatsuya Nakadai, star of Ran and Harakiri, dies at 92 Japanese cinema legend Tatsuya Nakadai, known for his unforgettable roles in 'Ran', 'Harakiri', and 'The Human Condition' trilogy, has died at 92. Over a six-decade career, the acclaimed actor became a global symbol of Japanese artistry, earning the country's highest cultural honour in 2015."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-dubai-restaurant-visit-video-goes-viral-for-all-the-right-reasons-2817319-2025-11-11",
-      "headline": "Fans can't stop praising SRK's humility in viral Dubai restaurant video A recent video of Shah Rukh Khan at a Dubai restaurant has gone viral for all the right reasons. The actor was seen greeting the chef with an 'adab' and interacting warmly with the staff."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-assembly-elections-second-phase-rjd-jdu-bjp-nitish-kumar-tejashwi-yadav-mahagatbandhan-voting-2817012-2025-11-11",
-      "headline": "Bihar records 67.14% turnout in Phase 2, highest-ever for the state Live UpdatesBihar elections Phase 2: Several crucial seats from the regions of Magadh, Champaran and Seemanchal, widely known as a decider for every state election, are seeing voting today. "
+      "url": "https://www.indiatoday.in/elections/story/landslide-win-for-nda-in-bihar-forecast-three-exit-polls-2817628-2025-11-11",
+      "headline": "Giant NDA win in Bihar, Prashant Kishor fails to impress, predict 4 exit pollsThe Dainik Bhaskar exit poll projects the NDA to win between 145 and 160 seats, while Matrize forecasts 147 to 167 seats. The magic number in the 243-seat Bihar Assembly is 122."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/islamabad-court-blast-pakistan-prime-minister-pm-shehbaz-sharif-blames-india-for-suicide-attack-2817633-2025-11-11",
+      "headline": "Pakistan PM blames India for Islamabad suicide attackWithin hours of the suicide blast in Islamabad in which 12 people were killed, Pakistan Prime Minister Shehbaz Sharif blamed India for it. He also alleged New Delhi's role in the attack on a cadet college in Wana on Monday, saying Afghan Taliban was acting as \"India's proxy\". Sharif's allegations came without any evidence."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/live-updates-several-injured-as-car-goes-up-in-flames-near-red-fort-3-vehicles-catch-fire-2816884-2025-11-10",
-      "headline": "Live: Fresh CCTV video surfaces; Delhi Police submits preliminary report to MHAA massive blast occurred in a Hyundai i20 near Gate No. 1 of Delhi's Red Fort Metro Station around 6:50 pm on Monday, as the slow-moving vehicle stopped at a red light. The explosion killed ten people, while several others were critically injured and rushed to hospitals. Investigating agencies have invoked the anti-terror law, UAPA, in the FIR, suspecting it to be a planned terror attack. Key cities, including Delhi and Mumbai, along with several states, are on high alert. Stay tuned to IndiaToday.in for the latest updates."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/red-fort-blast-arrested-doctor-shaheen-assigned-to-lead-masood-azhar-jem-womens-wing-india-2817465-2025-11-11",
-      "headline": "UP doctor arrested in terror module case was tasked to head Jaish's women's wingInitial investigation suggests that Dr Shaheen Shaheed was tasked with forming a female recruitment and operations network in India under the banner of 'Jamaat-ul-Momineen', the women's brigade of JeM, according to sources."
+      "headline": "Live: New CCTV clip shows suspect stayed in car for 3 hours before Delhi blastA massive blast occurred in a Hyundai i20 near Gate No. 1 of Delhi's Red Fort Metro Station around 6:50 pm on Monday, as the slow-moving vehicle stopped at a red light. The explosion killed ten people, while several others were critically injured and rushed to hospitals. Investigating agencies have invoked the anti-terror law, UAPA, in the FIR, suspecting it to be a planned terror attack. Key cities, including Delhi and Mumbai, along with several states, are on high alert. Stay tuned to IndiaToday.in for the latest updates."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/car-explodes-outside-islamabad-court-deaths-casualties-terror-pakistan-2817340-2025-11-11",
-      "headline": "12 killed in Islamabad court suicide attack, minister says Pak in state of warPakistan blast: The explosion at the heart of the Pakistan capital took place inside a parked vehicle at the Islamabad court complex."
+      "url": "https://www.indiatoday.in/india/story/faridabad-hospital-radicalised-doctors-jaish-link-what-we-know-of-red-fort-blast-2817624-2025-11-11",
+      "headline": "One Faridabad hospital, radicalised doctors, Jaish link: Delhi blast lowdownAt the centre of it all is Al-Falah School of Medical Sciences & Research Centre in Faridabad, where most of the doctors currently in custody, including Dr Shakil and Dr Shaheen, had worked."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,43 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/bihar-assembly-elections-second-phase-rjd-jdu-bjp-nitish-kumar-tejashwi-yadav-mahagatbandhan-voting-2817012-2025-11-11",
+      "headline": "Bihar records 67.14% turnout in Phase 2, highest-ever for the state Live UpdatesBihar elections Phase 2: Several crucial seats from the regions of Magadh, Champaran and Seemanchal, widely known as a decider for every state election, are seeing voting today. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/doctor-muzzamil-shakeel-arrested-faridabad-rented-room-two-months-stored-explosives-and-never-returned-delhi-police-sources-2817612-2025-11-11",
+      "headline": "Arrested doctor rented room for 2 months, stored explosives, never returnedDr Muzzamil Shakeel, a doctor from Faridabad's Al Falah Hospital arrested in connection with a terror module case, had paid a rent of Rs 2,400 for his house room to store the explosives and never returned there, police sources said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/car-explodes-outside-islamabad-court-deaths-casualties-terror-pakistan-2817340-2025-11-11",
+      "headline": "12 killed in Islamabad court suicide attack, minister says Pak in state of warPakistan blast: The explosion at the heart of the Pakistan capital took place inside a parked vehicle at the Islamabad court complex."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/indians-in-usa-hindu-nri-protest-chief-justice-of-india-cji-gavai-remarks-demand-apology-new-york-times-square-2817381-2025-11-11",
+      "headline": "Hindu group takes CJI's lord Vishnu remarks to Times SquareMembers of the Hindu diaspora in the US gathered at Times Square in New York City to voice opposition to Chief Justice of India BR Gavai's remark regarding the restoration of a seven-foot Lord Vishnu idol at Khajuraho's Javari temple. Organised by Stop Hindu Genocide, the campaign urged respect for religious sentiments."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/red-fort-blast-arrested-doctor-shaheen-assigned-to-lead-masood-azhar-jem-womens-wing-india-2817465-2025-11-11",
+      "headline": "UP doctor arrested in terror module case was tasked to head Jaish's women's wingInitial investigation suggests that Dr Shaheen Shaheed was tasked with forming a female recruitment and operations network in India under the banner of 'Jamaat-ul-Momineen', the women's brigade of JeM, according to sources."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/impact-feature/story/the-new-luxury-how-republic-of-nature-redefines-meaningful-living-on-ecr-2814472-2025-11-06",
+      "headline": "The New Luxury: How Republic of Nature Redefines Meaningful Living on ECRDiscover how Republic of Nature by GTB Developers is reshaping Chennai's East Coast Road with design-forward homes that blend luxury, nature, and mindfulness in one of India's most refined new communities."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/amit-shah-orders-hunt-for-each-and-every-culprit-behind-delhi-car-blast-warns-of-full-wrath-of-agencies-2817515-2025-11-11",
       "headline": "Delhi blast culprits to face our agencies' full wrath: Amit Shah orders manhuntUnion Home Minister Amit Shah has ordered a manhunt for \"each and every culprit\" behind the car blast near Delhi's Red Fort that claimed 10 lives, saying they would face the full wrath of investigative agencies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/amar-kataria-blast-death-businessman-killed-chandni-chowk-explosion-2817347-2025-11-11",
+      "headline": "Mom, Dad and Kriti: Tattoos help identify businessman killed in Delhi blastAmar Kataria, a 34-year-old pharma businessman based in Chandini Chowk, was killed in the Red Fort blast. His family identified the body with his distinctive tattoos dedicated to his parents and wife."
     },
     {
       "sentiment": "positive",
@@ -240,9 +275,14 @@
       "headline": "They'll love us again: Trump says tariffs on India to be reduced in fair trade dealThe US President said that discussions with India have made significant progress and both sides are edging closer to a balanced agreement. He also said the US would eventually bring down tariffs on India. "
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/us-news/story/friends-have-no-job-nalin-nikki-haley-son-says-end-h1b-visa-stop-legal-immigration-ramaswamy-mehdi-hasan-donald-trump-2817294-2025-11-11",
+      "headline": "No job for my friends: Nikki Haley's son differs with her on H-1B, immigrationNalin Haley, son of former UN Ambassador Nikki Haley, called for ending H-1B visas and halting legal immigration, blaming foreign workers for youth unemployment in the US. The 24-year-old also called for British-American journalist Mehdi Hasan to be thrown out of the country. Nalin said people who hate America should leave the country."
+    },
+    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/bollywood-legend-dharmendra-dies-aged-89-2817129-2025-11-11",
-      "headline": "Dharmendra responding to treatment and is recovering: Hema MaliniVeteran actor Dharmendra is responding to treatment and is recovering, according to his family. "
+      "url": "https://www.indiatoday.in/india/story/red-fort-delhi-blast-terror-suspect-doctor-umar-mohammad-family-kashmir-2817197-2025-11-11",
+      "headline": "Was bookworm, our only hope: Red Fort blast suspect's family stunned over terror linkDelhi blast: Dr Umar, a member of the Faridabad-based terror module that was busted last week, was believed to be in the Hyundai i20 car that exploded near Delhi's iconic Red Fort."
     },
     {
       "sentiment": "negative",
@@ -251,8 +291,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/the-new-luxury-how-republic-of-nature-redefines-meaningful-living-on-ecr-2814472-2025-11-06",
-      "headline": "The New Luxury: How Republic of Nature Redefines Meaningful Living on ECRDiscover how Republic of Nature by GTB Developers is reshaping Chennai's East Coast Road with design-forward homes that blend luxury, nature, and mindfulness in one of India's most refined new communities."
+      "url": "https://www.indiatoday.in/india/story/hyundai-i20-red-fort-explosion-cctv-delhi-police-investigation-delhi-blast-2817458-2025-11-11",
+      "headline": "CCTV reveals 3 men took i20 for pollution check 2 weeks before Red Fort blastIn the video, dated October 29, one man wearing a shirt can be seen speaking to booth officials while two others - a man in a grey t-shirt and another in a white t-shirt with a backpack - arrive at the scene."
     },
     {
       "sentiment": "positive",
@@ -261,13 +301,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/amar-kataria-blast-death-businessman-killed-chandni-chowk-explosion-2817347-2025-11-11",
-      "headline": "Mom, Dad and Kriti: Tattoos help identify businessman killed in Delhi blastAmar Kataria, a 34-year-old pharma businessman based in Chandini Chowk, was killed in the Red Fort blast. His family identified the body with his distinctive tattoos dedicated to his parents and wife."
+      "url": "https://www.indiatoday.in/trending-news/story/bengal-tea-seller-buys-dream-scooty-for-daughter-with-coins-he-saved-over-4-years-2817220-2025-11-11",
+      "headline": "Bengal tea seller buys dream scooter for daughter with coins he saved over 4 yearsThe tea shop owner arrived at a scooter showroom with a drum full of small coins he had saved for four years for his daughter's dream ride."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/virudhunagar-temple-guards-murder-hundi-theft-tamil-nadu-law-order-dmk-2817520-2025-11-11",
-      "headline": "Two temple guards hacked to death in Tamil Nadu, Opposition slams law, order failureTwo temple guards were found hacked to death at a temple in Tamil Nadu, with the donation box suspected to be tampered. Relatives protested demanding arrests. Opposition leaders criticised the Tamil Nadu government over law and order."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/bollywood-legend-dharmendra-dies-aged-89-2817129-2025-11-11",
+      "headline": "Dharmendra responding to treatment and is recovering: Hema MaliniVeteran actor Dharmendra is responding to treatment and is recovering, according to his family. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/genetic-testing-for-a-certain-blood-cancer-is-free-now-across-india-2817538-2025-11-11",
+      "headline": "Free genetic testing for blood cancer now in India. Here's how and whereFree genetic tests to boost access to targeted cancer care in India\r\n"
     },
     {
       "sentiment": "positive",
@@ -276,61 +321,36 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/hyundai-i20-red-fort-explosion-cctv-delhi-police-investigation-delhi-blast-2817458-2025-11-11",
-      "headline": "CCTV reveals 3 men took i20 for pollution check 2 weeks before Red Fort blastIn the video, dated October 29, one man wearing a shirt can be seen speaking to booth officials while two others - a man in a grey t-shirt and another in a white t-shirt with a backpack - arrive at the scene."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-slams-psychics-after-bar-exam-setback-pathological-liars-2817573-2025-11-11",
+      "headline": "Kim Kardashian slams psychics after bar exam setback: Pathological liarsKim Kardashian has criticised psychics in a new TikTok video after failing the California Bar Exam, despite predictions she would pass. The reality star earlier reflected on her legal journey and expressed her determination to continue pursuing law."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/reviews/story/2025-hyundai-venue-first-drive-review-design-performance-features-explained-2816865-2025-11-11",
-      "headline": "2025 Hyundai Venue review: Time for the Brezza, Sonet and Nexon to be afraid?Hyundai has refreshed the Venue with a new design, upgraded interiors, added tech features and improved safety, ready to take on strong rivals in the sub-4 metre SUV segment. On paper, the Venue seems a promising option, but how is it to drive, let's find out."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/indians-in-usa-hindu-nri-protest-chief-justice-of-india-cji-gavai-remarks-demand-apology-new-york-times-square-2817381-2025-11-11",
-      "headline": "Hindu group takes CJI's lord Vishnu remarks to Times SquareMembers of the Hindu diaspora in the US gathered at Times Square in New York City to voice opposition to Chief Justice of India BR Gavai's remark regarding the restoration of a seven-foot Lord Vishnu idol at Khajuraho's Javari temple. Organised by Stop Hindu Genocide, the campaign urged respect for religious sentiments."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/friends-have-no-job-nalin-nikki-haley-son-says-end-h1b-visa-stop-legal-immigration-ramaswamy-mehdi-hasan-donald-trump-2817294-2025-11-11",
-      "headline": "No job for my friends: Nikki Haley's son differs with her on H-1B, immigrationNalin Haley, son of former UN Ambassador Nikki Haley, called for ending H-1B visas and halting legal immigration, blaming foreign workers for youth unemployment in the US. The 24-year-old also called for British-American journalist Mehdi Hasan to be thrown out of the country. Nalin said people who hate America should leave the country."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/singer-palak-muchhal-enters-guinness-records-for-funding-3800-heart-surgeries-2817124-2025-11-11",
-      "headline": "Singer Palak Muchhal enters Guinness records for funding 3,800 heart surgeriesBollywood singer Palak Muchhal has been honoured by the Guinness Book of World Records for raising funds to help over 3,800 underprivileged children receive heart surgeries."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/bengal-tea-seller-buys-dream-scooty-for-daughter-with-coins-he-saved-over-4-years-2817220-2025-11-11",
-      "headline": "Bengal tea seller buys dream scooter for daughter with coins he saved over 4 yearsThe tea shop owner arrived at a scooter showroom with a drum full of small coins he had saved for four years for his daughter's dream ride."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/naseeruddin-shah-does-a-u-turn-on-farhan-akhtar-bhaag-milkha-bhaag-remark-says-it-was-exaggerated-2817399-2025-11-11",
-      "headline": "Naseeruddin Shah does a U-turn on Farhan Akhtar remark, says it was exaggeratedNaseeruddin Shah clarified his old remarks about Farhan Akhtar's performance in 'Bhaag Milkha Bhaag', saying his words were exaggerated by the media. The actor responded after Farhan called his past comments \"distasteful.\""
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-acquits-surendra-koli-in-murder-and-rape-case-related-to-nithari-killings-set-to-be-released-2817264-2025-11-11",
-      "headline": "Nithari killings accused to walk free as Supreme Court acquits him in last caseNithari killings: This was the 13th case against Nithari killings accused Surendra Koli. He has already been acquitted in 12 previous cases."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/red-fort-delhi-blast-terror-suspect-doctor-umar-mohammad-family-kashmir-2817197-2025-11-11",
-      "headline": "Was bookworm, our only hope: Red Fort blast suspect's family stunned over terror linkDelhi blast: Dr Umar, a member of the Faridabad-based terror module that was busted last week, was believed to be in the Hyundai i20 car that exploded near Delhi's iconic Red Fort."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/chinmayi-sripada-voices-concern-on-sexual-grooming-amid-jani-master-controversy-2817568-2025-11-11",
-      "headline": "Chinmayi Sripada voices concern on sexual grooming amid Jani Master controversyChinmayi Sripada expressed concern over the sexual harassment allegations against choreographer Jani Master on social media. She also reflected on consent and how the ecosystem enables abusers."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-alerts-fans-to-stay-safe-amid-chaos-and-fear-after-red-fort-blast-2817474-2025-11-11",
-      "headline": "Priyanka Chopra alerts fans to stay safe amid chaos and fear after Red Fort blastActor Priyanka Chopra reacted to the deadly blast near Delhi's Red Fort that killed 10 and injured many. The incident has prompted widespread grief and a strong call for justice and heightened security."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/gauri-khan-making-memories-moment-with-rani-mukerji-karan-johar-2817591-2025-11-11",
+      "headline": "Gauri Khan's making memories moment with Rani Mukerji, Karan Johar. VideoGauri Khan shared glimpses of her recent travels and outings with her mother Savita Chhibber, Rani Mukerji, Karan Johar, and close friends, calling it a time for \"making memories.\" "
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-visit-hyderabad-confirmed-telengana-cm-revnath-reddy-new-poster-confirmed-2817620-2025-11-11",
+      "headline": "Lionel Messi to visit Hyderabad in December: Telanagan CM confirms with new poster Lionel Messi will visit Hyderabad on December 13, 2025, as part of his 'GOAT Tour to India 2025'. Telangana CM Revanth Reddy confirmed the news by unveiling an official poster announcing the football legend's arrival."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-auction-abu-dhabi-december-date-sources-2817614-2025-11-11",
+      "headline": "IPL 2026 auction to be held in Abu Dhabi on 15 or 16th December: Sources The Indian Premier League (IPL) auction is heading back to the Gulf, with Abu Dhabi set to host the upcoming IPL 2026 mini-auction in mid-December, sources told India Today."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-spin-attack-stifles-ireland-first-day-sylhet-test-2817579-2025-11-11",
+      "headline": "Bangladesh bounce back to stifle Ireland with spinners in Sylhet Test Bangladesh staged a strong comeback to restrict Ireland after the visitors made a promising start. Paul Stirling and debutant Cade Carmichael built a solid foundation, but Mehidy Hasan Miraz and Hasan Murad triggered a middle-order collapse. \r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/anvay-dravid-selected-india-u19-b-squad-bengaluru-tri-series-2817592-2025-11-11",
+      "headline": "Anvay Dravid, named in India U-19 B squad for Afghanistan tri-series in Bengaluru Anvay Dravid, son of Rahul Dravid, has been named in India's Under-19 B squad for the upcoming tri-series in Bengaluru. He continues to rise up the ranks in youth-level cricket. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-shubman-gill-optional-session-kolkata-eden-gardens-2817513-2025-11-11",
@@ -368,18 +388,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mumbai-indians-possible-retentions-auction-strategy-deepak-chahar-2817044-2025-11-11",
-      "headline": "IPL 2026 retention prediction: Will Mumbai Indians release Deepak Chahar? As the Mumbai Indians gear up for IPL 2026, they will look to fix several glaring weaknesses in their squad ahead of the mini-auction. Can they bet on Deepak Chahar for another season after a poor show in 2025? Here is a probable list of players the five-time champions might retain on the deadline day. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/venkatesh-iyer-kkr-overpirces-release-aaron-finch-ipl-2026-auction-retention-2817484-2025-11-11",
+      "headline": "KKR should release overpriced Venkatesh Iyer, buy him for lower price: Aaron Finch Aaron Finch believes Kolkata Knight Riders (KKR) should part ways with Venkatesh Iyer ahead of the IPL 2026 auction, suggesting that the all-rounder's steep Rs 23.75 crore price tag no longer reflects his performances."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ashes-australian-tabloid-joe-root-ben-stokes-headlines-reaction-2817330-2025-11-11",
-      "headline": "Australian tabloid calls Joe Root Average Joe: Ashes banter or disrespect? The Australian media has launched sharp verbal attacks on England's Joe Root and Ben Stokes ahead of the Ashes Test series, starting November 21. Australia are favourites to beat England in the much-awaited five-Test series. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/naseem-shah-ancestral-home-attacked-lower-dir-pacer-stays-sri-lanka-odi-2817471-2025-11-11",
+      "headline": "Pakistan pacer Naseem Shah's ancestral home attacked with gunshots, none harmed Unknown assailants fired at the gate of Pakistan pacer Naseem Shah's ancestral home in Khyber Pakhtunkhwa, but with no injuries reported, he chose to stay with the team for the ODI against Sri Lanka as police investigate the incident."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/ons-jabeur-pregnancy-announcement-maternity-break-tennis-comeback-2817334-2025-11-11",
-      "headline": "Former World No.2 Ons Jabeur announces pregnancy with husband Karim Kamoun Former World No. 2 Ons Jabeur has announced that she is expecting her first child with husband Karim Kamoun and will be taking a break from tennis to focus on her well-being. Daria Kasatkina, Belinda Bencic, Barbora Krejcikova and other tennis stars congratulated Jabeur. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/england-ashes-marcus-trescothick-cricket-fast-australian-pitches-joe-root-form-2817410-2025-11-11",
+      "headline": "England will enjoy bouncy Australian pitches, suits our style: Marcus Trescothick Assistant coach Marcus Trescothick said England are confident of thriving on Australia's fast, bouncy pitches in the upcoming Ashes, believing the conditions will suit their aggressive style of play. He also backed Joe Root to shine in the series."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ian-botham-warns-england-limited-ashes-warm-up-matches-australia-2817403-2025-11-11",
+      "headline": "Ian Botham slams England's Ashes build-up: Not the way I would prepare Ian Botham has questioned England's decision to play just one internal match in Australia before the start of the Ashes, warning that the visitors could arrive underprepared for one of cricket's toughest challenges."
     },
     {
       "sentiment": "positive",
@@ -389,17 +414,37 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mumbai-indians-possible-retentions-auction-strategy-deepak-chahar-2817044-2025-11-11",
-      "headline": "IPL 2026 retention prediction: Will Mumbai Indians release Deepak Chahar? As the Mumbai Indians gear up for IPL 2026, they will look to fix several glaring weaknesses in their squad ahead of the mini-auction. Can they bet on Deepak Chahar for another season after a poor show in 2025? Here is a probable list of players the five-time champions might retain on the deadline day. "
+      "headline": "IPL 2026 retention prediction: Will Mumbai Indians release Deepak Chahar?As the Mumbai Indians gear up for IPL 2026, they will look to fix several glaring weaknesses in their squad ahead of the mini-auction. Can they bet on Deepak Chahar for another season after a poor show in 2025? Here is a probable list of players the five-time champions might retain on the deadline day. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ashes-australian-tabloid-joe-root-ben-stokes-headlines-reaction-2817330-2025-11-11",
-      "headline": "Australian tabloid calls Joe Root Average Joe: Ashes banter or disrespect? The Australian media has launched sharp verbal attacks on England's Joe Root and Ben Stokes ahead of the Ashes Test series, starting November 21. Australia are favourites to beat England in the much-awaited five-Test series. "
+      "headline": "Australian tabloid calls Joe Root Average Joe: Ashes banter or disrespect?The Australian media has launched sharp verbal attacks on England's Joe Root and Ben Stokes ahead of the Ashes Test series, starting November 21. Australia are favourites to beat England in the much-awaited five-Test series. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/ons-jabeur-pregnancy-announcement-maternity-break-tennis-comeback-2817334-2025-11-11",
-      "headline": "Former World No.2 Ons Jabeur announces pregnancy with husband Karim Kamoun Former World No. 2 Ons Jabeur has announced that she is expecting her first child with husband Karim Kamoun and will be taking a break from tennis to focus on her well-being. Daria Kasatkina, Belinda Bencic, Barbora Krejcikova and other tennis stars congratulated Jabeur. "
+      "headline": "Former World No.2 Ons Jabeur announces pregnancy with husband Karim KamounFormer World No. 2 Ons Jabeur has announced that she is expecting her first child with husband Karim Kamoun and will be taking a break from tennis to focus on her well-being. Daria Kasatkina, Belinda Bencic, Barbora Krejcikova and other tennis stars congratulated Jabeur. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/formula-one/story/formula-1-backed-atiqa-mir-makes-history-first-indian-female-karting-pole-sitter-2817317-2025-11-11",
+      "headline": "Atiqa Mir continues meteoric rise, secures historic pole, podium in COTFA seriesAt just ten years old, Atiqa Mir made history as the first female driver to secure pole position in the COTFA Mini class, marking a significant milestone for Indian motorsport with Formula 1 support. She converted her pole into a heat victory and finished third in the final, highlighting her consistency and composure under pressure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-coin-toss-test-series-mahatma-gandhi-nelson-mandela-2817313-2025-11-11",
+      "headline": "Special toss coin featuring Mahatma Gandhi, Nelson Mandela for Kolkata TestIndia vs South Africa, 1st Test: A special gold coin bearing Gandhi and Mandela will be used for the toss, marking a symbolic start to the Freedom Trophy Test at Eden Gardens on November 14."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jammu-kashmir-topples-delhi-historic-ranji-trophy-win-key-performances-2817280-2025-11-11",
+      "headline": "Jammu & Kashmir script history, beat Delhi for first time in 65 yearsQamran Iqbal stood unbeaten on 133, while incisive spells from Auqib Nabi and Vanshaj Sharma guided Jammu & Kashmir past Delhi, securing their maiden Ranji Trophy victory over the capital side."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-on-india-vs-south-africa-series-wtc-2025-27-2817284-2025-11-11",
+      "headline": "South Africa Tests crucial for India's WTC cycle: Mohammed SirajMohammed Siraj is excited for the South African challenge and said that the series against the Proteas will be crucial for India's World Test Championship 2025-27 cycle. India will face "
     },
     {
       "sentiment": "positive",
@@ -443,26 +488,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/andy-robertson-liverpool-title-race-reaction-after-manchester-city-loss-2817233-2025-11-11",
-      "headline": "Liverpool face uphill task in Premier League title race after City loss: Andy RobertsonLiverpool defender Andy Robertson admitted that his side faces an uphill battle in the Premier League title race after their loss to Manchester City. Liverpool have already lost five matches in the Premier League this season. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/sandesh-jhingan-urges-start-of-isl-season-aiff-2817196-2025-11-11",
-      "headline": "Sunil Chhetri leads footballers' plea for ISL restart: Anger turns to desperationIndian footballing fraternity has urged football authorities to expedite the start of the Indian Super League season, saying players are \"desperate\" to return to action. In a social media statement, he said footballers are united and ready to play immediately."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ben-duckett-england-bazball-evolving-ahead-of-ashes-2025-2817188-2025-11-11",
-      "headline": "England's Bazball approach evolving from reckless and entertaining: Ben DuckettEngland's Ben Duckett is saying that the Bazball approach is evolving ahead of the all-important Ashes series. England have adopted an ultra-aggressive approach since Brendon McCullum took over as the coach of the Test team. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-starc-urges-australian-curators-prioritise-bowler-friendly-pitches-ashes-series-2817171-2025-11-11",
-      "headline": "Ashes: Australia's Mitchell Starc calls for spicy wickets over five-day TestsAustralia pacer Mitchell Starc has called on curators to prepare lively, bowler-friendly pitches for the upcoming Ashes series, stressing that financial motives to stretch matches to five days should not influence pitch preparation."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-1st-test-no-rank-turner-eden-gardens-gambhir-ganguly-2817174-2025-11-11",
       "headline": "IND vs SA: No rank turner requested by India for Eden Gardens opener, says GangulySourav Ganguly confirmed that India has not sought a turning track for the Eden Gardens Test against South Africa, with the pitch expected to be a sporting surface offering balanced assistance to both batters and bowlers."
     },
@@ -475,26 +500,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/wwe/story/john-cena-wins-intercontinental-championship-completes-wwe-grand-slam-2817136-2025-11-11",
       "headline": "Cena wins IC title for 1st time, finally becomes grand slam championJohn Cena has won the WWE Intercontinental title for the very first time by defeating Dominik Mysterio on the November 10 episode of RAW. The win helped Cena complete the Grand Slam in WWE and join an elite list of stars. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/samrat-rana-first-indian-world-champion-mens-10m-air-pistol-issf-worlds-2817125-2025-11-11",
-      "headline": "Samrat Rana becomes India's first world champion in 10m air pistolSamrat Rana became India's first world champion in the men's 10m air pistol event, claiming gold at the ISSF World Championships in Cairo. The 20-year-old from Karnal shot 243.7 in a tense final to edge out China's Hu Kai (243.3) and deliver a landmark victory for Indian shooting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sourav-ganguly-backs-dhruv-jurel-kolkata-test-india-vs-south-africa-2817132-2025-11-11",
-      "headline": "Jurel at No.3? Ganguly bats for in-form batter's inclusion in Kolkata TestFormer India captain Sourav Ganguly has backed the inclusion of Dhruv Jurel in the lineup for the upcoming Kolkata Test against South Africa. Jurel scored twin hundreds in the recent unofficial Test against South Africa A. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-are-shubman-gill-co-ready-for-first-real-test-vs-wtc-champions-2817031-2025-11-11",
-      "headline": "Are India ready for their first real test at home against WTC champions?India captain Shubman Gill is gearing up for a challenging Test series against South Africa, the reigning World Test Champions. While India enter the contest on the back of a recent 2-0 series win, several concerns linger for the hosts ahead of the all-important clash."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sai-sudharsan-vs-dhruv-jurel-no3-battle-india-south-africa-test-series-2817110-2025-11-11",
-      "headline": "Dhruv Jurel's rise sets up make-or-break no. 3 challenge for Sai SudharsanIndia vs South Africa, Kolkata Test: With Dhruv Jurel's form peaking and Rishabh Pant set to return, Sai Sudharsan faces a defining Test series against South Africa to retain India's No.3 spot."
     }
   ],
   "education": [
