@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/expert-explains-why-your-12-equity-returns-arent-real-2819899-2025-11-14",
+      "headline": "Expert explains why your 12% equity returns aren't realMost people believe a 12% equity return is strong growth, but according to an expert, the actual gain after inflation and taxes is much smaller. Here's why your money may not be growing as much as you think."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/fresh-ed-summons-to-anil-ambani-in-fraud-case-after-he-skips-second-date-2819849-2025-11-14",
       "headline": "Fresh ED summons to Anil Ambani in fraud case after he skips second dateIn a continued push to seek clarity in the ongoing investigation, the ED has served another notice to Anil Ambani."
     },
@@ -94,14 +99,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/it-shares-down-infosys-tcs-hcltech-tech-mahindra-sensex-nifty-us-rate-cut-december-2819537-2025-11-14",
       "headline": "Infosys, TCS, TechM, HCLTech down: Why are IT stocks falling today?At the opening bell, major IT names fell sharply. Infosys dropped 1.91%, Tech Mahindra slipped 0.66%, HCLTech fell 0.29%, and TCS declined 0.36%."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/muthoot-finance-share-price-up-10-percent-after-q2fy26-results-buy-sell-explained-2819534-2025-11-14",
-      "headline": "Muthoot Finance share price jumps 10% after Q2 results. Should you buy?Muthoot Finance's strong Q2 results, driven by record AUM and higher profits, pushed the stock up nearly 10%, though analysts warn that rich valuations may limit further upside in the near term."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/european-union-film-festival-curator-artur-on-mira-nair-payal-kapadia-and-india-2815787-2025-11-14",
+      "headline": "European Union Film Festival curator Artur on Mira Nair, Payal Kapadia and India European Union Film Festival curator Artur Zaborski reflects on his love for Indian cinema, Mira Nair, 'The Lunchbox', 'All We Imagine As Light', in an exclusive interview with India Today. He also spoke about bridging the gap between India and the European Union."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/sayani-gupta-on-playing-kusum-in-delhi-crime-3-wrote-my-own-dialogues-2819898-2025-11-14",
+      "headline": "Sayani Gupta on playing Kusum in Delhi Crime 3: Wrote my own dialogues Actor Sayani Gupta shared insights on how she shaped her character in 'Delhi Crime 3'. The actor revealed that she improvised most of her scenes and wrote her own dialogues."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-ashnoor-kaur-talks-of-sacrifices-her-mother-made-for-her-career-2819903-2025-11-14",
+      "headline": "Bigg Boss 19: Ashnoor Kaur talks of sacrifices her mother made for her career Actor Ashnoor Kaur, during a live conversation in the 'Bigg Boss 19' house, reflected on her journey in the entertainment industry and spoke about the pivotal role her mother played in supporting her career from a young age."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/de-de-pyaar-de-2-x-review-fans-praise-ajay-rakul-age-gap-romance-for-its-humour-2819854-2025-11-14",
+      "headline": "De De Pyaar De 2 X review: Fans praise Ajay-Rakul's age-gap romance for its humour Director Anshul Sharma's romantic-comedy 'De De Pyaar De 2' was praised by X users. The film features actors Ajay Devgn, Rakul Preet Singh, R Madhavan, Gautami Kapoor, Javed Jafferi and Meezaan Jafri in pivotal characters."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/tabu-stuns-showstopper-abu-jani-sandeep-khosla-art-mumbai-fashion-event-2819719-2025-11-14",
+      "headline": "Tabu stuns as showstopper in Abu Jani Sandeep Khosla's fashion show. Pics Actor Tabu closed the show for designers Abu Jani Sandeep Khosla at Art Mumbai, drawing attention for her commanding runway presence and a dramatic black ensemble. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-praises-dharmendra-as-fitness-inspiration-amid-veteran-actors-recovery-2819871-2025-11-14",
+      "headline": "Salman Khan prays for Dharmendra's speedy recovery Salman Khan expressed deep admiration for Dharmendra during a recent event, highlighting the veteran actor's impact on his fitness journey. He even prayed for his speedy recovery. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kamini-kaushal-special-connection-with-dharmendra-revealed-details-here-2819845-2025-11-14",
+      "headline": "Kamini Kaushal's special connection with Dharmendra revealed. Read here Kamini Kaushal, who died at the age of 98, had a special connection with Dharmendra. Bollywood's original He-Man revealed the connection in an Instagram post he shared a few years ago.   "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/akshay-kumar-ahmed-khan-bts-video-from-welcome-to-the-jungle-set-2819878-2025-11-14",
@@ -161,41 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/a-merry-little-ex-mas-review-alicia-silverstone-oliver-hudson-christmas-offering-lacks-warmth-and-humour-2819618-2025-11-14",
       "headline": "A Merry Little Ex-Mas review: A Christmas offering that lacks warmth and humourRelease Date:Wed Nov 12, 2025 'A Merry Little Ex-Mas' explores a couple's final Christmas before divorce. Is the film starring Alicia Silverstone and Oliver Hudson, currently streaming on Netflix, worth your time? You can find out here. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/shakira-brings-kids-milan-sasha-zootopia-2-premiere-reveals-fun-cameo-roles-2819670-2025-11-14",
-      "headline": "Shakira brings kids to Zootopia 2 premiere, reveals their fun cameo roles Shakira made an appearance at the 'Zootopia 2' premiere in Los Angeles with her sons Milan and Sasha. At the red carpet, the singer opened up about their roles in the new Disney film."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/black-panther-chadwick-boseman-walk-of-fame-2819669-2025-11-14",
-      "headline": "'Black Panther' Chadwick Boseman to be honored with Hollywood Walk of Fame star Chadwick Boseman will be felicitated with a star on Hollywood's Walk of Fame on November 20. The late actor is best known as Black Panther in the Marvel Cinematic Universe"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kriti-sanon-shares-bts-moments-with-dhanush-ahead-of-tere-ishk-mein-trailer-2819664-2025-11-14",
-      "headline": "Kriti Sanon shares BTS moments with Dhanush ahead of Tere Ishk Mein trailer Kriti Sanon and Dhanush heightened anticipation for 'Tere Ishk Mein' as Kriti shared adorable selfies ahead of the trailer release, instantly sparking fan excitement. With viral songs, behind-the-scenes moments, and strong promotions, the romantic thriller is gearing up for its big November 28 release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-calls-deepika-padukone-his-grounding-presence-reflects-on-natural-chemistry-2819632-2025-11-14",
-      "headline": "Ranveer Singh calls Deepika his grounding presence, reflects on natural chemistry Ranveer Singh and Deepika Padukone reunited for a new tourism campaign, opening up about their experiences working together and their distinct travel personalities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mona-singh-recalls-asking-srk-to-leave-the-bads-of-bollywood-set-2819623-2025-11-14",
-      "headline": "Mona Singh recalls asking SRK to leave The Ba***ds set: You cannot be here Mona Singh shared a light-hearted moment from the sets of 'The Ba**ds of Bollywood', where she asked Shah Rukh Khan to leave because she felt too nervous performing in front of him. The recreated 'Duniya Haseeno Ka Mela' song has since gone viral, adding to the buzz around Aryan Khan's directorial debut."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/sarah-jessica-parker-carol-burnett-award-golden-globes-2024-2819593-2025-11-14",
-      "headline": "Sarah Jessica Parker to Receive Carol Burnett Award at Golden Globes Sarah Jessica Parker will be honoured with the Carol Burnett Award at this year's Golden Globes, recognising her significant impact and achievements in television."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/linkin-park-adds-standalone-bengaluru-show-to-india-debut-on-january-23-2819605-2025-11-14",
-      "headline": "Linkin Park adds standalone Bengaluru show to India debut on January 23 Rock band Linkin Park has added a special standalone concert in Bengaluru on January 23, 2026. They are set to perform at Lollapalooza India 2026."
     }
   ],
   "general news": [
@@ -203,11 +203,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/bihar-election-2025-prashant-kishor-jan-suraaj-farsh-par-groundwork-voter-base-political-debut-2819786-2025-11-14",
       "headline": "Farsh par is fantastic for Prashant KishorPrashant Kishor's Jan Suraaj being \"farsh par\" doesn't mean failure. It's the ground where PK can rebuild, reconnect, and reimagine Bihar politics. Keeping the dust of defeat behind, Jan Suraaj now has a foundation of hope, recognition, and the beginnings of a loyal voter base to soar from."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-1st-test-live-score-ind-vs-sa-day-1-kolkata-match-2819446-2025-11-14",
-      "headline": "1st Test, Day 1 Live: Rahul and Sundar survive as bad light forces early stumpsIndia (IND) vs South Africa (SA), 1st Test Day 1 Live Score: Bad light has brought an early end to the day's play. Washington Sundar and KL Rahul remained unbeaten, adding 19 runs for the third wicket in 78 deliveries. indai head to stumps at 37 for 1, still trailing South Africa's first innings score of 159 by 122 runs. "
     },
     {
       "sentiment": "positive",
@@ -221,6 +216,11 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/bulandshahr-gang-rape-victim-meets-dig-demands-arrest-absconding-accused-2819796-2025-11-14",
+      "headline": "Video: UP gang-rape survivor jostles with cops, runs to DIG to seek justiceA gang-rape survivor in UP defied police obstruction to meet the DIG, demanding swift arrest of the remaining accused, in a video that has gone viral."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/maharashtra-xuv-loses-control-plunges-into-gorge-on-delhi-mumbai-expressway-5-killed-video-of-incident-surfaces-2819763-2025-11-14",
       "headline": "XUV 700 loses control on Delhi-Mumbai Expressway, plunges into ditch; 5 deadThe accident occurred around 7 am on Friday near Bhimpura village. The vehicle, registered as MHO3 EL 1388, was travelling from Delhi towards Gujarat when the driver reportedly lost control."
     },
@@ -230,24 +230,19 @@
       "headline": "Tagore wanted two stanzas of Vande Mataram, Gandhi compared chant to Allahu AkbarVande Mataram represents the soul of India's freedom struggle. However, its provocative use as a slogan at times made Mahatma Gandhi equate it with Allahu Akbar. Despite the opposition from a section of Muslims, Congress leaders knew there couldn't be a better National Song. It was Rabindranath Tagore who separated two stanzas from the six others, and endorsed it as the National Song."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bulandshahr-gang-rape-victim-meets-dig-demands-arrest-absconding-accused-2819796-2025-11-14",
-      "headline": "Video: UP gang-rape survivor jostles with cops, confronts DIG to seek justiceA gang-rape survivor in UP defied police obstruction to meet the DIG, demanding swift arrest of the remaining accused, in a video that has gone viral."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/story/congresss-consolation-prize-wins-telanganas-jubilee-hills-by-election-by-over-24000-votes-2819808-2025-11-14",
       "headline": "After Bihar blow, Congress wins Telangana's Jubilee Hills bypoll by over 24,000 votesCongress candidate Naveen Yadav V won Telangana's Jubilee Hills bypoll with a 24,729-vote margin, securing 98,988 votes. BRS's Maganti Sunitha Gopinath finished second, while BJP's Deepak Reddy Lankala trailed far behind."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/de-de-pyaar-de-2-review-ajay-devgn-rakul-preet-singh-r-madhavan-film-is-bumpy-but-breezy-bollywood-rom-com-that-does-the-job-2819538-2025-11-14",
-      "headline": "De De Pyaar De 2 review: Bumpy but breezy Bollywood rom-com that does the jobRelease Date:Fri Nov 14, 2025'De De Pyaar De 2' is a fun, breezy rom-com that combines humour, family drama and familiar charm. The casting is awkward, but the film doesn't disappoint."
+      "url": "https://www.indiatoday.in/world/us-news/story/republican-congresswoman-taylor-greene-to-introduce-bill-to-end-h1b-visa-trump-indians-immigration-us-workers-2819592-2025-11-14",
+      "headline": "Bill to end H-1B visa programme soon, says Republican CongresswomanRepublican Congresswoman Marjorie Taylor Greene said she would be introducing a bill to end the H-1B visa programme, claiming US companies were misusing it to replace American workers. Her proposal would phase out the programme, with a temporary 10,000-visa exemption for medical professionals. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/republican-congresswoman-taylor-greene-to-introduce-bill-to-end-h1b-visa-trump-indians-immigration-us-workers-2819592-2025-11-14",
-      "headline": "Bill to end H-1B visa programme soon, says Republican CongresswomanRepublican Congresswoman Marjorie Taylor Greene said she would be introducing a bill to end the H-1B visa programme, claiming US companies were misusing it to replace American workers. Her proposal would phase out the programme, with a temporary 10,000-visa exemption for medical professionals. "
+      "url": "https://www.indiatoday.in/movies/reviews/story/de-de-pyaar-de-2-review-ajay-devgn-rakul-preet-singh-r-madhavan-film-is-bumpy-but-breezy-bollywood-rom-com-that-does-the-job-2819538-2025-11-14",
+      "headline": "De De Pyaar De 2 review: Bumpy but breezy Bollywood rom-com that does the jobRelease Date:Fri Nov 14, 2025'De De Pyaar De 2' is a fun, breezy rom-com that combines humour, family drama and familiar charm. The casting is awkward, but the film doesn't disappoint."
     },
     {
       "sentiment": "positive",
@@ -261,13 +256,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/veteran-actor-kamini-kaushal-dies-98-mumbai-2819823-2025-11-14",
-      "headline": "Veteran actor Kamini Kaushal dies at 98 in MumbaiKamini Kaushal died at her Mumbai home. Her career spanned more than seven decades, with her last on-screen appearance in 2022's 'Laal Singh Chaddha'."
+      "url": "https://www.indiatoday.in/elections/story/jdus-anant-singh-wins-big-from-mokama-defeats-rjds-veena-devi-by-over-28000-votes-2819793-2025-11-14",
+      "headline": "Jailed JDU leader Anant Singh wins Mokama by\u00a0over 28,000\u00a0votesJD(U)'s Anant Singh defeated RJD's Veena Devi by a commanding margin of over 28,000 votes."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/story/jdus-anant-singh-wins-big-from-mokama-defeats-rjds-veena-devi-by-over-28000-votes-2819793-2025-11-14",
-      "headline": "Jailed JDU leader Anant Singh wins Mokama by\u00a0over 28,000\u00a0votesJD(U)'s Anant Singh defeated RJD's Veena Devi by a commanding margin of over 28,000 votes."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/veteran-actor-kamini-kaushal-dies-98-mumbai-2819823-2025-11-14",
+      "headline": "Veteran actor Kamini Kaushal dies at 98 in MumbaiKamini Kaushal died at her Mumbai home. Her career spanned more than seven decades, with her last on-screen appearance in 2022's 'Laal Singh Chaddha'."
     },
     {
       "sentiment": "positive",
@@ -278,6 +273,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/bihar-election-2025-results-chirag-paswan-ljp-rv-nda-surge-nitish-kumar-bjp-jdu-vote-transfer-hanuman-performance-2819689-2025-11-14",
       "headline": "Why Chirag Paswan is NDA's Ravindra JadejaFinisher Ravindra Jadeja does it with the bat. LJP (RV) leader Chirag Paswan has done it with seats. After the 100% strike rate in the Lok Sabha polls, Chirag Paswan's party is set to deliver a hit in the final overs of the Bihar Election 2025. Leading in 23 seats of the 29 it contested, Chirag's party doesn't just have a good strike rate, it has helped the NDA's tally with vote transfers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/french-embassy-fires-back-at-trump-using-viral-pic-of-louvre-jewels-heist-detective-2819835-2025-11-14",
+      "headline": "French Embassy fires back at Trump using viral pic of Louvre jewels heist 'detective'The Embassy of France in the United States fired back at Donald Trump in a post featuring the viral picture of the Louvre jewels heist 'detective'. "
     },
     {
       "sentiment": "positive",
@@ -323,6 +323,16 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/asia-cup-rising-stars-2025-india-a-vs-uae-live-streaming-tv-channel-2819904-2025-11-14",
+      "headline": "Asia Cup Rising Stars live streaming: When and where to watch India A vs UAE online in India Asia Cup Rising Stars 2025 live streaming and TV telecast guide: India A, led by Jitesh Sharma, have won the toss and opted to bat in their opening match against the UAE at West End Park International Cricket Stadium in Doha. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-kolkata-test-day-1-jasprit-bumrah-finds-mojo-dry-pitch-five-wicket-haul-south-africa-2819891-2025-11-14",
+      "headline": "Kolkata Test: Bumrah rediscovers mojo on dry pitch, razes South Africa on Day 1 IND vs SA, Kolkata Test Day 1: Jasprit Bumrah roared back to top gear with a fiery five-wicket haul that dismantled South Africa for 159, setting up a commanding position for India on a dramatic opening day at Eden Gardens."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-jasprit-bumrah-5-wicket-haul-south-africa-all-out-159-eden-gardens-test-2819858-2025-11-14",
       "headline": "Bumrah emulates Dale Steyn with menacing spell against South Africa in Kolkata Jasprit Bumrah delivered a stunning five-wicket haul on Day 1 of the first Test against South Africa at Eden Gardens. Courtesy of his spell, South Africa were bundled out for 159 in their first innings."
     },
@@ -363,13 +373,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/france-qualify-2026-world-cup-4-0-win-ukraine-respectful-remembrance-2819474-2025-11-14",
-      "headline": "On Paris attacks anniversary, France restrict World Cup qualification celebrations France qualified for the 2026 World Cup after a 4-0 victory over Ukraine, but the team kept post-match celebrations minimal in recognition of the 10th anniversary of the November 13, 2015 attacks in Paris. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/tim-southee-appointed-kkr-bowling-coach-ipl-2026-2819723-2025-11-14",
+      "headline": "Tim Southee joins KKR as 3-time champions continue coaching revamp IPL 2026: Kolkata Knight Riders have appointed Tim Southee as their new bowling coach for the next season. The former New Zealand bowler will join a new-look support staff, led by Abhishek Nayar. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-aakash-chopra-slams-india-for-dropping-sai-sudharsan-kolkata-test-no3-problem-2819539-2025-11-14",
-      "headline": "End of the road for Sai Sudharsan? No.3 spot can't be a musical chairs game, says Chopra Aakash Chopra has slammed the decision to drop Sai Sudharsan from the playing XI for the Kolkata Test. Sudharsan was dropped from the game despite scoring an impressive 87 in the second Test against the West Indies. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/dale-steyn-wanted-srh-to-sign-mohammed-shami-fitness-trade-rumours-2819698-2025-11-14",
+      "headline": "Was begging for Mohammed Shami when I was SRH bowling coach: Dale Steyn Dale Steyn said that he was eager to get Mohammed Shami to SRH when he was working as the bowling coach of the franchise. Shami is being linked with a move away from SRH ahead of the IPL 2026 retentions. "
     },
     {
       "sentiment": "positive",
@@ -389,17 +399,32 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/france-qualify-2026-world-cup-4-0-win-ukraine-respectful-remembrance-2819474-2025-11-14",
-      "headline": "On Paris attacks anniversary, France restrict World Cup qualification celebrations France qualified for the 2026 World Cup after a 4-0 victory over Ukraine, but the team kept post-match celebrations minimal in recognition of the 10th anniversary of the November 13, 2015 attacks in Paris. "
+      "headline": "On Paris attacks anniversary, France restrict World Cup qualification celebrationsFrance qualified for the 2026 World Cup after a 4-0 victory over Ukraine, but the team kept post-match celebrations minimal in recognition of the 10th anniversary of the November 13, 2015 attacks in Paris. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-aakash-chopra-slams-india-for-dropping-sai-sudharsan-kolkata-test-no3-problem-2819539-2025-11-14",
-      "headline": "End of the road for Sai Sudharsan? No.3 spot can't be a musical chairs game, says Chopra Aakash Chopra has slammed the decision to drop Sai Sudharsan from the playing XI for the Kolkata Test. Sudharsan was dropped from the game despite scoring an impressive 87 in the second Test against the West Indies. "
+      "headline": "End of the road for Sai Sudharsan? No.3 spot can't be a musical chairs game, says ChopraAakash Chopra has slammed the decision to drop Sai Sudharsan from the playing XI for the Kolkata Test. Sudharsan was dropped from the game despite scoring an impressive 87 in the second Test against the West Indies. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-1st-test-day-1-shubman-gill-laughs-off-toss-woes-saving-luck-for-wtc-final-2819535-2025-11-14",
       "headline": "Shubman Gill laughs off toss woes, says he's saving his luck for the WTC finalIND vs SA, 1st Test Day 1: Shubman Gill brushed off another lost toss with a WTC final quip but said India's 'very hungry' Test side is ready for a strong start in South Africa, banking on early movement for pacers and key changes in the XI."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-1st-test-playing-xi-toss-pant-axar-sai-rabada-kolkata-2819497-2025-11-14",
+      "headline": "1st Test: No Rabada for SA; Axar, Pant return as India go with four spinnersA fit-again Rishabh Pant, who had suffered an injury in England in July, replaced all-rounder Nitish Kumar Reddy, while Axar Patel was back inside in place of Sai Sudharsan in the playing XI as India opted to go with four spinners."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-red-card-suspension-portugal-2026-world-cup-qualification-2819469-2025-11-14",
+      "headline": "How Ronaldo could miss World Cup opener after first Portugal red card in 22 yearsCristiano Ronaldo risks missing Portugal's World Cup opener after receiving the first red card of his international career in his 226th appearance. The dismissal in a crucial qualifier against the Republic of Ireland could lead to a multi-match ban."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-pujara-asks-selectors-honest-conversation-mohammed-shami-test-future-2819457-2025-11-14",
+      "headline": "Be honest with Mohammed Shami: Pujara tells BCCI to give selection clarity to pacerCheteshwar Pujara has urged the selectors and the Indian team management to be honest with Mohammed Shami about his future with the national team. Shami has been forced to remain on the sidelines with him last playing a Test in 2023. "
     },
     {
       "sentiment": "positive",
@@ -428,28 +453,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-red-card-suspension-portugal-2026-world-cup-qualification-2819469-2025-11-14",
-      "headline": "How Ronaldo could miss World Cup opener after first Portugal red card in 22 yearsCristiano Ronaldo risks missing Portugal's World Cup opener after receiving the first red card of his international career in his 226th appearance. The dismissal in a crucial qualifier against the Republic of Ireland could lead to a multi-match ban."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-pujara-asks-selectors-honest-conversation-mohammed-shami-test-future-2819457-2025-11-14",
-      "headline": "Be honest with Mohammed Shami: Pujara tells BCCI to give selection clarity to pacerCheteshwar Pujara has urged the selectors and the Indian team management to be honest with Mohammed Shami about his future with the national team. Shami has been forced to remain on the sidelines with him last playing a Test in 2023. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-military-chief-salvaged-sri-lanka-series-pakistan-islamabad-attack-mohsin-naqvi-2819453-2025-11-14",
-      "headline": "Pakistan military chief helped salvage Sri Lanka tri-nation series: Mohsin NaqviPakistan's interior minister, Mohsin Naqvi, said on Thursday that army chief General Asim Munir personally intervened to salvage the Sri Lankan cricket team's tour after the suicide attack in Islamabad."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-sunrisers-hyderabad-retention-prediction-squad-overhaul-2819447-2025-11-14",
-      "headline": "IPL 2026 retention prediction: Are SRH ready to move on from Heinrich Klaasen?Sunrisers Hyderabad head into the IPL 2026 mini-auction with their biggest decision revolving around Heinrich Klaasen's hefty Rs 23-crore contract. Releasing him could free up vital purse space and reshape the franchise's entire rebuilding strategy."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-1st-test-live-score-ind-vs-sa-day-1-kolkata-match-2819446-2025-11-14",
-      "headline": "1st Test, Day 1 Live: Rahul and Sundar survive as bad light forces early stumpsIndia (IND) vs South Africa (SA), 1st Test Day 1 Live Score: Bad light has brought an early end to the day's play. Washington Sundar and KL Rahul remained unbeaten, adding 19 runs for the third wicket in 78 deliveries. indai head to stumps at 37 for 1, still trailing South Africa's first innings score of 159 by 122 runs. "
+      "headline": "1st Test, Day 1 Highlights: Rahul and Sundar survive as bad light forces early stumpsIndia (IND) vs South Africa (SA), 1st Test Day 1 highlights: Bad light has brought an early end to the day's play. Washington Sundar and KL Rahul remained unbeaten, adding 19 runs for the third wicket in 78 deliveries. indai head to stumps at 37 for 1, still trailing South Africa's first innings score of 159 by 122 runs. "
     },
     {
       "sentiment": "positive",
@@ -475,16 +480,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/aiff-isl-deadlock-sports-minister-dialogue-i-league-clubs-meeting-new-delhi-2819356-2025-11-13",
       "headline": "Sports Minister urges dialogue as I-League clubs seek solution to AIFF\u2013ISL deadlockSports Minister Mansukh Mandaviya has stepped in as Indian football's crisis deepens, meeting I-League representatives to hear their concerns. He has urged AIFF, ISL and I-League stakeholders to begin constructive dialogue immediately."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rcb-retention-prediction-bowling-josh-hazlewood-reliant-pacers-auction-targets-2819353-2025-11-13",
-      "headline": "IPL 2026 retention prediction: Can RCB strengthen their Hazlewood-reliant pace attack?RCB's title-winning formula revolved around Josh Hazlewood's brilliance and Rajat Patidar's leadership. As they prepare for IPL 2026, the defending champions must expand their pace depth and find support for their Australian spearhead."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-predicted-xi-3-spinner-dhruv-jurel-shubman-gill-kolkata-2819348-2025-11-13",
-      "headline": "IND vs SA 1st Test Predicted XI: Will India field spin trio of Axar, Kuldeep, Washington?India face a genuine selection dilemma ahead of the first Test, with Shubman Gill admitting uncertainty over the bowling balance. The Eden Gardens surface has kept the door open for both a three-spinner and three-seamer combination."
     }
   ],
   "education": [
