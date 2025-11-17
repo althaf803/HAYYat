@@ -104,6 +104,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/euphoria-season-3-production-wraps-star-studded-cast-premiere-spring-2026-2820905-2025-11-17",
+      "headline": "Euphoria Season 3 wraps filming, photos from wrap party go viral After an extended filming period, 'Euphoria' has finished production on its third season. The new episodes are scheduled to premiere in spring 2026, more than four years after the release of season two."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-emotional-journey-california-bar-exam-preparation-health-struggles-2820903-2025-11-17",
+      "headline": "Kim Kardashian gets emotional about bar exam journey, promises to work harder Beauty mogul Kim Kardashian has shared an emotional account of her experience preparing for and taking the California bar exam, ultimately revealing that she did not pass but remains determined to continue her legal studies."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/dining-with-the-kapoors-aadar-jain-jokes-about-kareena-kapoor-favourite-question-2820884-2025-11-17",
       "headline": "Dining With The Kapoors: Aadar Jain jokes about Kareena Kapoor's favourite question In the 'Dining With The Kapoors' promo, Aadar Jain revealed cousin Kareena Kapoor Khan's favourite question. 'Dining With The Kapoors' will stream on Netflix from November 21, 2025."
     },
@@ -186,16 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/exclusive-lee-pace-on-edgar-wright-and-the-duality-of-the-running-man-2820526-2025-11-16",
       "headline": "Exclusive: Lee Pace on Edgar Wright and the duality of The Running Man Lee Pace praised director Edgar Wright for crafting the \"unbothered\" and masked McCone, a hunter in the dystopian film The Running Man. Pace highlighted the film's dual narrative, where his character is the network's protagonist despite doing \"grotesque\" violence."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/hawar-you-i-am-hava-hawaie-witty-salman-khan-brings-back-sridevi-memories-2820472-2025-11-15",
-      "headline": "Hawar you? I am hava hawaie: Witty Salman Khan brings back Sridevi memories During the Da-Banng Tour in Doha, Salman Khan paid tribute to Sridevi's iconic song, 'Hawa Hawai,' from the film 'Mr India' (1987). The actor shared an image of himself being lifted high in the air by background dancers during the performance.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rajamouli-varanasi-event-filmmaker-slams-unauthorised-drone-leak-incident-2820494-2025-11-15",
-      "headline": "Rajamouli's Varanasi event: Filmmaker slams unauthorised drone leak incident SS Rajamouli expressed extreme frustration over the Varanasi teaser leak, which he blamed on a drone capturing test footage. The teaser revealed Mahesh Babu's character as 'Rudhra' fiercely yielding a trident."
     }
   ],
   "general news": [
@@ -211,13 +211,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/nia-says-suicide-bomber-used-vehicle-borne-improvised-explosive-device-in-red-fort-attack-2820808-2025-11-16",
-      "headline": "Red Fort blast was suicide bombing using vehicle-borne IED, NIA probe revealsNIA confirmed the Red Fort blast was carried out using a vehicle-borne IED driven by suicide bomber Umar Un Nabi, with his aide Amir Rashid Ali, now arrested for procuring the car. "
+      "url": "https://www.indiatoday.in/world/story/dhaka-blasts-awami-league-shutdown-sheikh-hasina-tribunal-verdict-glbs-2820904-2025-11-17",
+      "headline": "Bangladesh on edge as blasts rock Dhaka ahead of verdict against Sheikh HasinaDhaka faced late-night blasts and unrest ahead of the International Crimes Tribunal verdict against Sheikh Hasina. The Dhaka Metropolitan Police Commissioner issued a \"shoot-at-sight order\" against anyone involved in arson, crude bomb attacks or attempts to harm police or civilians."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kerala-booth-level-officer-dies-by-suicide-family-alleges-sir-work-pressure-2820787-2025-11-16",
-      "headline": "Kerala Booth Level Officer dies by suicide, family alleges SIR work pressureAneesh George, a school employee serving as a Booth Level Officer for the upcoming local body polls, was found hanging at his home in Kannur. His family and locals blamed severe workload linked to the Special Intensive Revision (SIR) of electoral rolls."
+      "url": "https://www.indiatoday.in/india/story/nia-says-suicide-bomber-used-vehicle-borne-improvised-explosive-device-in-red-fort-attack-2820808-2025-11-16",
+      "headline": "Red Fort blast was suicide bombing using vehicle-borne IED, NIA probe revealsNIA confirmed the Red Fort blast was carried out using a vehicle-borne IED driven by suicide bomber Umar Un Nabi, with his aide Amir Rashid Ali, now arrested for procuring the car. "
     },
     {
       "sentiment": "positive",
@@ -231,8 +231,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/congo-copper-mine-bridge-collapse-glbs-2820896-2025-11-17",
-      "headline": "Video: Bridge collapses at Congo copper mine, killing at least 32Roy Kaumba, Lualaba's provincial interior minister, said in a televised briefing that 32 deaths had been confirmed. Rescue efforts continued into Sunday as authorities worked to verify the final number of casualties."
+      "url": "https://www.indiatoday.in/india/story/kerala-booth-level-officer-dies-by-suicide-family-alleges-sir-work-pressure-2820787-2025-11-16",
+      "headline": "Kerala Booth Level Officer dies by suicide, family alleges SIR work pressureAneesh George, a school employee serving as a Booth Level Officer for the upcoming local body polls, was found hanging at his home in Kannur. His family and locals blamed severe workload linked to the Special Intensive Revision (SIR) of electoral rolls."
     },
     {
       "sentiment": "positive",
@@ -243,6 +243,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/atheist-rajamouli-comments-on-lord-hanuman-at-varanasi-event-draws-flak-2820666-2025-11-16",
       "headline": "Emotional Rajamouli says he doesn't believe in God at 'Varanasi' event, draws flakAn emotional Rajamouli said he didn't believe in God during the 'Varanasi' launch event. He also said that when his father talked about Lord Hanuman, it angered him. His words have sparked a debate."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/congo-copper-mine-bridge-collapse-glbs-2820896-2025-11-17",
+      "headline": "Video: At least 32 killed after Bridge collapses at Congo copper mineRoy Kaumba, Lualaba's provincial interior minister, said in a televised briefing that 32 deaths had been confirmed. Rescue efforts continued into Sunday as authorities worked to verify the final number of casualties."
     },
     {
       "sentiment": "positive",
@@ -256,18 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-shubman-gill-discharged-hospital-kolkata-test-injury-2820830-2025-11-16",
-      "headline": "Shubman Gill discharged from Kolkata hospital, unsure if he will travel to GuwahatiIndia Test captain Shubman Gill has been discharged from hospital and is recovering well after his neck injury at Eden Gardens. India now await clarity on his availability for the second Test after a costly defeat in his absence."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/aditi-rao-hydari-warns-fans-against-whatsapp-impersonator-messaging-for-photoshoots-2820788-2025-11-16",
       "headline": "Aditi Rao Hydari warns fans against WhatsApp impersonator messaging for photoshootsAditi Rao Hydari warned fans and photographers about an impersonator using her pictures and name on WhatsApp to message people about photoshoots. She confirmed that she never contacts people for work using a personal number and urged followers to only engage through her official team."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rising-stars-asia-cup-pakistan-beat-india-by-8-wickets-no-handshake-2820876-2025-11-16",
-      "headline": "Rising Stars Asia Cup: Pakistan hammer India by 8 wickets as no handshake continuesIndia continued their 'no handshake' policy against arch-rivals Pakistan following an 8-wicket defeat in the Rising Stars Asia Cup 2025 in Doha."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-shubman-gill-discharged-hospital-kolkata-test-injury-2820830-2025-11-16",
+      "headline": "Shubman Gill discharged from Kolkata hospital, unsure if he will travel to GuwahatiIndia Test captain Shubman Gill has been discharged from hospital and is recovering well after his neck injury at Eden Gardens. India now await clarity on his availability for the second Test after a costly defeat in his absence."
     },
     {
       "sentiment": "negative",
@@ -286,8 +286,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-544-15-11-2025",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/sports/cricket/story/rising-stars-asia-cup-pakistan-beat-india-by-8-wickets-no-handshake-2820876-2025-11-16",
+      "headline": "Rising Stars Asia Cup: Pakistan hammer India by 8 wickets as no handshake continuesIndia continued their 'no handshake' policy against arch-rivals Pakistan following an 8-wicket defeat in the Rising Stars Asia Cup 2025 in Doha."
     },
     {
       "sentiment": "negative",
@@ -321,13 +321,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/dining-with-the-kapoors-aadar-jain-jokes-about-kareena-kapoor-favourite-question-2820884-2025-11-17",
-      "headline": "Dining With The Kapoors: Aadar Jain jokes about Kareena Kapoor's favourite questionIn the 'Dining With The Kapoors' promo, Aadar Jain revealed cousin Kareena Kapoor Khan's favourite question. 'Dining With The Kapoors' will stream on Netflix from November 21, 2025."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/euphoria-season-3-production-wraps-star-studded-cast-premiere-spring-2026-2820905-2025-11-17",
+      "headline": "Euphoria Season 3 wraps filming, photos from wrap party go viralAfter an extended filming period, 'Euphoria' has finished production on its third season. The new episodes are scheduled to premiere in spring 2026, more than four years after the release of season two."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/iffi-to-felicitate-rajinikanth-balakrishna-for-50-years-in-cinema-dr-l-murugan-2820848-2025-11-16",
-      "headline": "IFFI to felicitate Rajinikanth, Balakrishna for 50 years in cinema: Dr L MuruganUnion Minister of State Dr L Murugan announced that legendary actors Rajinikanth and Nandamuri Balakrishna will be felicitated at IFFI, Goa. The honour recognises their iconic body of work and profound influence on Indian film culture over five decades, marking 50 years in cinema."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-emotional-journey-california-bar-exam-preparation-health-struggles-2820903-2025-11-17",
+      "headline": "Kim Kardashian gets emotional about bar exam journey, promises to work harderBeauty mogul Kim Kardashian has shared an emotional account of her experience preparing for and taking the California bar exam, ultimately revealing that she did not pass but remains determined to continue her legal studies."
     }
   ],
   "sports": [
