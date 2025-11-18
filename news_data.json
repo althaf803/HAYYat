@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ranveer-singh-compares-dhurandhar-sara-arjun-to-dakota-fanning-2822070-2025-11-18",
+      "headline": "Bollywood's new prodigy: Ranveer compares Dhurandhar's Sara Arjun to Dakota Fanning Ranveer Singh spoke highly of his young co-star Sara Arjun during the launch event for Aditya Dhar's film 'Dhurandhar'. He highlighted her talent and experience ahead of the movie's December release."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-dhurandhar-trailer-deepika-padukone-reaction-chameleon-is-back-2822071-2025-11-18",
       "headline": "The chameleon is back: Ranveer Singh's Dhurandhar trailer wows Deepika Padukone Deepika Padukone joined fans in praising Ranveer Singh's 'Dhurandhar' trailer as social media buzz intensified. She commented on his trailer post on Instagram and praised his acting skills. "
     },
@@ -191,28 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/elli-avrram-says-ott-helped-break-years-of-bollywood-stereotyping-2821798-2025-11-18",
       "headline": "Actor Elli AvrRam says OTT helped break years of Bollywood stereotyping Elli AvrRam opened up about being stereotyped for years in Bollywood due to her appearance, with many assuming she couldn't speak Hindi. She said OTT platforms finally helped filmmakers see her range and break the typecast image."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-trailer-ranveer-singh-film-unleashes-gruesome-war-against-terrorism-2821772-2025-11-18",
-      "headline": "Dhurandhar trailer: Ranveer Singh's film unleashes gruesome war against terrorism Ranveer Singh shines in the high-octane 'Dhurandhar' trailer, as the Aditya Dhar film teases a violent, action-heavy battle drama with a powerful ensemble cast. The trailer introduces a revenge-driven plot rooted in India\u2013Pakistan tensions."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/speaker-post-set-jdu-firm-on-keeping-home-ministry-sources-on-bihar-government-formation-2821942-2025-11-18",
+      "headline": "Bihar Speaker's post settled, JD(U) adamant on retaining Home: SourcesThe main contention is over the Home Department, which Nitish Kumar has held so far. Earlier, sources said both the JDU and BJP were eyeing the Speaker's post, with the BJP keen to retain it. However, allies now show no disagreement over the Speaker's position."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/lawrence-bishnoi-brother-anmol-wanted-in-baba-siddique-murder-case-being-brought-to-india-from-us-2822046-2025-11-18",
+      "headline": "Gangster Anmol Bishnoi, wanted in Baba Siddique murder case, extradited\u00a0to\u00a0IndiaAnmol Bishnoi, brother of gangster Lawrence Bishnoi, is being extradited from America to India to face charges in high-profile criminal cases. This marks a crucial development in India's fight against organised crime and its international links.\r\n"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/will-quit-bihar-bruised-prashant-kishor-new-dare-for-jdu-over-rs-2-lakh-promise-2821891-2025-11-18",
       "headline": "Forget politics, I'll leave Bihar: Smarting, Prashant Kishor dares JD(U) againPrashant Kishor said he would \"definitely quit politics\" if the Nitish Kumar-led NDA government fulfils its poll promise of giving Rs 2 lakh each to 1.5 crore women. Rejecting claims that he plans to exit after Jan Suraaj's defeat, Kishor said he will stay in Bihar and intensify his campaign."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/story/x-chatgpt-other-platforms-disrupted-due-to-cloudflare-outage-2821986-2025-11-18",
-      "headline": "X aka Twitter and ChatGPT down with some other websites, Cloudflare glitchingThe social media platform X, formerly Twitter, is currently down. The outage seems to be affecting multiple sites and is related to issues with internet infrastructure service Cloudfare.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/speaker-post-set-jdu-firm-on-keeping-home-ministry-sources-on-bihar-government-formation-2821942-2025-11-18",
-      "headline": "Bihar Speaker's post settled, JD(U) adamant on retaining Home, say sourcesThe main contention is over the Home Department, which Nitish Kumar has held so far. Earlier, sources said both the JDU and BJP were eyeing the Speaker's post, with the BJP keen to retain it. However, allies now show no disagreement over the Speaker's position."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lawrence-bishnoi-brother-anmol-wanted-in-baba-siddique-murder-case-being-brought-to-india-from-us-2822046-2025-11-18",
-      "headline": "Gangster Anmol Bishnoi, wanted in Baba Siddique murder case, extradited\u00a0to\u00a0IndiaAnmol Bishnoi, brother of gangster Lawrence Bishnoi, is being extradited from America to India to face charges in high-profile criminal cases. This marks a crucial development in India's fight against organised crime and its international links.\r\n"
+      "url": "https://www.indiatoday.in/technology/story/x-chatgpt-other-platforms-disrupted-due-to-cloudflare-outage-2821986-2025-11-18",
+      "headline": "X aka Twitter went down along with chunk of internet due to Cloudflare glitchThe social media platform X, formerly Twitter, is currently down. The outage seems to be affecting multiple sites and is related to issues with internet infrastructure service Cloudfare.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/congress-allies-with-jamaat-vijayan-welcomes-hamas-bjp-leader-after-delhi-blast-2822084-2025-11-18",
+      "headline": "Congress allies with Jamaat, Vijayan welcomes Hamas: BJP leader after Delhi blastFormer Union Minister and senior BJP leader Rajeev Chandrashekhar slammed the INDIA bloc, pointing to what he described as the Congress party's \"open alliance\" with Jamaat-e-Islami in Kerala and Chief Minister Pinarayi Vijayan's \"welcome\" of Hamas."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-terrorist-attack-khyber-pakhtunkhwa-cm-sohail-khan-afridi-has-just-exposed-islamabad-terror-policy-fake-attacks-2822082-2025-11-18",
+      "headline": "A Pakistani CM just exposed Pakistan govt's terror policyKhyber Pakhtunkhwa Chief Minister Sohail Afridi has accused Islamabad of staging terror attacks and sabotaging peace efforts in the province. His statement has come amid a surge in violence in the volatile tribal province bordering Afghanistan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/raulane-the-5000-year-old-himachal-festival-that-even-history-cant-explain-2822000-2025-11-18",
+      "headline": "Raulane, the 5,000-year-old Himachal festival that even history can't explainRaulane, a 5,000-year-old festival from Himachal Pradesh, blends mountain folklore, community rituals, and ancient Himalayan beliefs into a living tradition that survives without written history, carrying a cultural memory older than civilisation."
     },
     {
       "sentiment": "positive",
@@ -238,21 +253,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/red-fort-bomber-dr-umar-un-nabi-unseen-video-misunderstood-concept-of-suicide-bombing-2821600-2025-11-18",
       "headline": "Suicide bombing very misunderstood, says Red Fort bomber in unseen videoIn the unseen footage, the Red Fort bomber talks about the \"misunderstood\" concept of suicide bombing. He explains that what is often labelled as a suicide bombing is actually a martyrdom operation in Islam."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/raulane-the-5000-year-old-himachal-festival-that-even-history-cant-explain-2822000-2025-11-18",
-      "headline": "Raulane, the 5,000-year-old Himachal festival that even history can't explainRaulane, a 5,000-year-old festival from Himachal Pradesh, blends mountain folklore, community rituals, and ancient Himalayan beliefs into a living tradition that survives without written history, carrying a cultural memory older than civilisation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/relationship/story/why-modern-marriages-need-maintenance-not-expiry-dates-2821840-2025-11-18",
-      "headline": "Why modern marriages need maintenance, not expiry datesThe latest debate taking over the internet is whether marriages should come with an expiry and renewal date \u2014 all thanks to Kajol and Twinkle Khanna's show 'Two Much'."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-downfall-irony-of-bangladeshs-cycle-of-power-justice-aversion-to-loyalty-2821808-2025-11-18",
-      "headline": "Hasina's downfall: Irony of Bangladesh's cycle of power, justice, aversion to loyaltySheikh Hasina's death sentence symbolises Bangladesh's tragic cycle of power, vengeance, and rewritten history. It is a metaphor for a nation caught between its bloody past and uncertain future, where justice and politics collide endlessly."
     },
     {
       "sentiment": "positive",
@@ -271,8 +271,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/bhajan-clubbing-goes-big-gen-z-spiritual-concert-2821739-2025-11-18",
-      "headline": "Bhajan Clubbing goes big, and it's selling out like a concertDon't be surprised if the next sold-out rant on social media isn't about a Coldplay concert, but a bhajan-clubbing night."
+      "url": "https://www.indiatoday.in/lifestyle/relationship/story/why-modern-marriages-need-maintenance-not-expiry-dates-2821840-2025-11-18",
+      "headline": "Why modern marriages need maintenance, not expiry datesThe latest debate taking over the internet is whether marriages should come with an expiry and renewal date \u2014 all thanks to Kajol and Twinkle Khanna's show 'Two Much'."
     },
     {
       "sentiment": "positive",
@@ -321,16 +321,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-dhurandhar-trailer-deepika-padukone-reaction-chameleon-is-back-2822071-2025-11-18",
-      "headline": "The chameleon is back: Ranveer Singh's Dhurandhar trailer wows Deepika PadukoneDeepika Padukone joined fans in praising Ranveer Singh's 'Dhurandhar' trailer as social media buzz intensified. She commented on his trailer post on Instagram and praised his acting skills. "
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ranveer-singh-compares-dhurandhar-sara-arjun-to-dakota-fanning-2822070-2025-11-18",
+      "headline": "Bollywood's new prodigy: Ranveer compares Dhurandhar's Sara Arjun to Dakota FanningRanveer Singh spoke highly of his young co-star Sara Arjun during the launch event for Aditya Dhar's film 'Dhurandhar'. He highlighted her talent and experience ahead of the movie's December release."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/video/120-bahadur-not-a-trend-but-a-story-that-must-be-told-farhan-akhtar-2822047-2025-11-18",
-      "headline": "120 Bahadur not a trend, but a story that must be told: Farhan AkhtarThe team of '120 Bahadur' joined India Today for an exclusive conversation discussing the making of the film. Farhan Akhtar, Rajneesh Ghai and Ritesh Sidhwani promoted the film and called the film a \"six-year labour of love\"."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-dhurandhar-trailer-deepika-padukone-reaction-chameleon-is-back-2822071-2025-11-18",
+      "headline": "The chameleon is back: Ranveer Singh's Dhurandhar trailer wows Deepika PadukoneDeepika Padukone joined fans in praising Ranveer Singh's 'Dhurandhar' trailer as social media buzz intensified. She commented on his trailer post on Instagram and praised his acting skills. "
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-leadership-central-chennai-super-kings-ipl-2026-2822081-2025-11-18",
+      "headline": "MS Dhoni still on-field captain of CSK, Ruturaj just on paper: Mohammad Kaif Mohammad Kaif believes MS Dhoni will continue as Chennai Super Kings' central leader in IPL 2026, playing a crucial mentoring and guiding role on the field, even though Ruturaj Gaikwad is the official captain."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/saif-hassan-bangladesh-t20i-vice-captain-litton-das-t20-captain-2026-world-cup-2822083-2025-11-18",
+      "headline": "Saif Hassan named Bangladesh T20I vice-captain, Litton Das captain until T20 World Cup Saif Hassan has been promoted to Bangladesh's T20I vice-captaincy following impressive performances this year, while Litton Das remains T20I captain ahead of the 2026 World Cup to be held next year."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-ambidextrous-spinner-kaushik-maity-bowls-counter-south-africa-spin-2821979-2025-11-18",
@@ -373,13 +383,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-womens-cricket-tour-postponed-india-political-tensions-2821897-2025-11-18",
-      "headline": "Bangladesh Women's tour of India postponed amid political tensions: Reports Bangladesh's women's cricket tour of India has been postponed, with both boards citing scheduling pressures amid heightened political tensions. The two teams were scheduled to play three ODIs and three T20Is in December."
+      "url": "https://www.indiatoday.in/sports/other-sports/story/manu-bhaker-esha-singh-issf-world-championships-india-shooting-team-2821940-2025-11-18",
+      "headline": "Manu Bhaker after ISSF World Championships failure: You can't win everyday Manu Bhaker reflected on her medal-less World Championships campaign, praising Esha Singh's bronze while acknowledging her own dip in form and stressing that setbacks are part of sport.\r\n"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-personal-attacks-criticism-century-comeback-ramiz-raja-2821850-2025-11-18",
-      "headline": "Babar Azam breaks silence to ex-Pakistan captain on pain of personal attacks Former Pakistan captain Ramiz Raja lifted the lid on a private conversation with Babar Azam, saying the superstar batter expressed his frustration over personal attacks. Babar ended an 807-day wait for an international hundred earlier this month. "
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-harbhajan-singh-on-kolkata-pitch-sachin-tendulkar-virat-kohli-2821880-2025-11-18",
+      "headline": "Even Tendulkar or Kohli won't survive on current Indian pitches: Harbhajan Singh Former India off-spinner Harbhajan Singh has slammed Indian pitches, saying that batting stalwarts like Sachin Tendulkar and Virat Kohli wouldn't be able to survive on such surfaces."
     },
     {
       "sentiment": "positive",
@@ -399,12 +409,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-womens-cricket-tour-postponed-india-political-tensions-2821897-2025-11-18",
-      "headline": "Bangladesh Women's tour of India postponed amid political tensions: Reports Bangladesh's women's cricket tour of India has been postponed, with both boards citing scheduling pressures amid heightened political tensions. The two teams were scheduled to play three ODIs and three T20Is in December."
+      "headline": "Bangladesh Women's tour of India postponed amid political tensions: ReportsBangladesh's women's cricket tour of India has been postponed, with both boards citing scheduling pressures amid heightened political tensions. The two teams were scheduled to play three ODIs and three T20Is in December."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-personal-attacks-criticism-century-comeback-ramiz-raja-2821850-2025-11-18",
-      "headline": "Babar Azam breaks silence to ex-Pakistan captain on pain of personal attacks Former Pakistan captain Ramiz Raja lifted the lid on a private conversation with Babar Azam, saying the superstar batter expressed his frustration over personal attacks. Babar ended an 807-day wait for an international hundred earlier this month. "
+      "headline": "Babar Azam breaks silence to ex-Pakistan captain on pain of personal attacksFormer Pakistan captain Ramiz Raja lifted the lid on a private conversation with Babar Azam, saying the superstar batter expressed his frustration over personal attacks. Babar ended an 807-day wait for an international hundred earlier this month. "
     },
     {
       "sentiment": "positive",
@@ -438,13 +448,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/world-tennis-league-india-debut-rybakina-medvedev-kyrgios-bengaluru-2821799-2025-11-18",
-      "headline": "Medvedev, Kyrgios, Rybakina to headline World Tennis League's India debutWorld Tennis League is set to make its India debut in Bengaluru in December. Some of the biggest names in tennis, including Daniil Medvedev, Nick Kyrgios, and Elena Rybakina, are expected to compete in the event."
+      "url": "https://www.indiatoday.in/sports/football/story/england-manager-thomas-tuchel-direct-talks-omitted-players-2026-world-cup-2821842-2025-11-18",
+      "headline": "Tuchel plans talks with sidelined players over England recall before World CupThomas Tuchel will meet with omitted England players to clarify selection choices ahead of the 2026 FIFA World Cup. England remain unbeaten and without conceding in Group K, as Tuchel prepares for another training camp before final squad decisions."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/cameron-green-ready-to-bowl-ashes-return-australia-england-test-series-2821801-2025-11-18",
-      "headline": "No restrictions: Cameron Green ready to be unleashed as a bowler in Ashes 2025Cameron Green has said that he will be bowling without any restrictions during the Ashes 2025 series against England. Green has returned to action in the Sheffield Shield and was seen slowly getting up to speed with the ball. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-icc-code-breach-fined-demerit-point-sri-lanka-odi-2821817-2025-11-18",
+      "headline": "PAK vs SL: Babar Azam reprimanded by ICC after striking the stumps in 3rd ODIBabar Azam has been fined and given a demerit point for breaching the ICC Code of Conduct during the third ODI against Sri Lanka. The Pakistan star struck the stumps after his dismissal but accepted the penalty. The sanction comes despite his strong batting performance in the series."
     },
     {
       "sentiment": "negative",
@@ -495,16 +505,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pak-vs-zim-vs-sl-tri-series-2025-schedule-squads-live-streaming-2821695-2025-11-18",
       "headline": "PAK vs ZIM vs SL T20I tri-series: Livestreaming details and all you need to knowPakistan will welcome Zimbabwe and Sri Lanka to Rawalpindi for a T20I tri-series as both teams aim to gain momentum heading into the T20 World Cup next year. All the matches will be played at the Rawalpindi Cricket Stadium. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/ban-vs-ind-ryan-williams-india-debut-hamza-choudhury-telecast-live-stream-info-2821674-2025-11-18",
-      "headline": "BAN vs IND: When and where to watch Ryan Williams' debut for Indian football teamThe latest entry to the Blue Tigers, OCI star Ryan Williams, could make his much-anticipated debut for the Indian football team as India takes on Bangladesh. Here's a quick guide on when the match kicks off and where fans can watch the action live."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-kolkata-training-guwahati-sai-sudharsan-dhruv-jurel-2821654-2025-11-18",
-      "headline": "Shock defeat spurs India to training in Kolkata before Guwahati tripIndia vs South Africa: India players and members of the support staff, led by coach Gautam Gambhir, trained at Eden Gardens on Tuesday, getting in a solid hit in the nets. They made the most of the extra days available after the first Test ended inside two-and-a-half days, with the hosts losing by 30 runs."
     }
   ],
   "education": [
