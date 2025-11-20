@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sonam-kapoor-announces-second-pregnancy-in-style-2822981-2025-11-20",
+      "headline": "Sonam Kapoor announces second pregnancy in style Actor Sonam Kapoor is expecting her second child with husband Anand Ahuja. The actor shared the news on social media with stylish photos. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sushmita-sen-gets-special-birthday-wish-from-charu-asopa-2822951-2025-11-20",
       "headline": "Sushmita Sen gets special birthday wish from Charu Asopa: Age bows down to you Charu Asopa shared a heartfelt birthday message for Sushmita Sen, lovingly calling her daughter Ziana's \"sexy bua\" and praising her beauty, wisdom, and grace. The post stood out among the many wishes the actor received as she celebrated her birthday on November 19."
     },
@@ -191,38 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/ss-rajamouli-and-atheism-tracing-his-complex-relationship-with-religion-2822447-2025-11-20",
       "headline": "SS Rajamouli and atheism: Tracing his complex relationship with religion Director SS Rajamouli landed in trouble for his atheist and Lord Hanuman remarks at the 'Varanasi' event. But, did you know that he has spoken about being an atheist several times in the past?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-visits-dwarkadhish-calls-experience-deeply-peaceful-and-divine-2822839-2025-11-20",
-      "headline": "Kangana Ranaut visits Dwarkadhish, calls experience deeply peaceful\u00a0and\u00a0divine Kangana Ranaut visited the Dwarkadhish Temple during her Gujarat trip, sharing serene moments from her darshan and expressing how the experience left her feeling peaceful and divine."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/nitish-kumar-sworn-in-as-bihar-chief-minister-for-record-10th-time-pm-modi-amit-shah-present-2822960-2025-11-20",
-      "headline": "Nitish Kumar sworn in as Bihar Chief Minister for record 10th time, PM presentNitish Kumar sworn in as Bihar Chief Minister for record 10th time, PM Modi, Amit Shah present"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/story/bihar-cm-oath-ceremony-live-updates-government-formation-cabinet-nda-nitish-kumar-swearing-in-2822815-2025-11-20",
-      "headline": "Live: BJP's Samrat Choudhary, Vijay Kumar Sinha take oath as ministersNitish Kumar Oath Ceremony: For a record 10th time, Nitish Kumar took oath as the Chief Minister of Bihar today, just days after the NDA secured a landslide victory in the recently-concluded Assembly polls. The 74-year-old JD(U) supremo and his two deputies, Samrat Choudhary and Vijay Kumar Sinha, were sworn in at the Gandhi Maidan in Patna. PM Narendra Modi, Union Ministers, Chief Ministers of BJP-ruled states and other top dignitaries are attending the event. The new Bihar Cabinet is expected to include 16 ministers from the BJP and 14 from JD(U), with five to six new faces. Stay tuned with IndiaToday.in as we bring you the latest developments."
+      "headline": "Nitish Kumar sworn in as Bihar Chief Minister for record 10th time, PM present Live UpdatesNitish Kumar was sworn in as Bihar Chief Minister for a record 10th time at Patna's Gandhi Maidan, with PM Modi and several NDA Chief Ministers in attendance."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/law-news/story/not-appropriate-for-this-court-to-set-timelines-on-president-governors-clearing-bills-supreme-court-2822931-2025-11-20",
-      "headline": "No timeline for Governors to clear bills, but long delay can invite review: Supreme CourtThe Supreme Court on Wednesday observed that Governors cannot sit on bills requiring assent indefinitely, but stressed that fixing timelines would be trampling upon separation of powers."
+      "headline": "No timeline for Governors to clear bills, but long delay can invite review: Supreme CourtThe Supreme Court said that Governors cannot sit on Bills indefinitely, even as it was not in favour of fixed timelines for granting assent. While highlighting the separation of powers, the court said prolonged delays in clearing Bills could still be subjected to judicial scrutiny."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/donald-trump-india-pakistan-nuclear-war-modi-phone-call-trade-deal-tariffs-2822930-2025-11-20",
-      "headline": "PM Modi called me: Trump's new claim on India-Pak conflict has '350%' twistRepeating the claim for the nth time, Trump said he settled the conflict between India and Pakistan after threatening the two countries with 350% tariffs. He also claimed that PM Modi called him to say India was not going to war."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/hoogly-googly-why-bjp-hits-a-wall-in-west-bengal-mamata-banerjee-trinamool-congress-election-muslim-voters-sir-2822689-2025-11-20",
-      "headline": "The Hoogly googly: Why BJP hits a wall in West BengalPM Modi might use the Ganga metaphor to talk about an electoral victory in Bengal after Bihar, but geography itself throws up a Hoogly googly. On the demographic back foot in West Bengal, the BJP's problem is how does it dislodge Mamata Banerjee, who hasn't lodged herself as the CM even after 14 years, playing the eternal opposition to a \"scheming Dilli\"?"
+      "headline": "PM Modi call, nuclear dust over LA, 350% tariff in Trump's new India-Pak claimRepeating the claim for the nth time, Trump said he settled the conflict between India and Pakistan after threatening the two countries with 350% tariffs. He also claimed that PM Modi called him to say India was not going to war."
     },
     {
       "sentiment": "positive",
@@ -231,18 +221,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-president-governor-timeline-clear-state-bills-opinion-breakdown-clarification-constitution-paralysis-2822954-2025-11-20",
-      "headline": "Discretion yes, paralysis no: What Supreme Court said on timeline to clear billsA five-judge bench headed by Chief Justice of India BR Gavai said prescribing deadlines would \"violate the elasticity available under the Constitution,\" but it also warned governors against deliberately taking no action at all.\u00a0"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/telangana-governor-approves-prosecution-of-brs-working-president-ktr-in-connection-with-formula-e-race-case-2822944-2025-11-20",
-      "headline": "Telangana Governor approves prosecution of KT Rama Rao in Formula E race caseThe Telangana Governor approved the ACB's request to prosecute K T Rama Rao in the Formula E race case involving alleged irregular payments of Rs 55 crore. The ACB plans to proceed with a charge sheet. KTR earlier denied wrongdoing and said he was ready for a lie-detector test."
+      "url": "https://www.indiatoday.in/opinion/story/hoogly-googly-why-bjp-hits-a-wall-in-west-bengal-mamata-banerjee-trinamool-congress-election-muslim-voters-sir-2822689-2025-11-20",
+      "headline": "The Hooghly googly: Why BJP hits a wall in West BengalPM Modi might use the Ganga metaphor to talk about an electoral victory in Bengal after Bihar, but geography itself throws up a Hooghly googly. On the demographic back foot in West Bengal, the BJP's problem is how does it dislodge Mamata Banerjee, who hasn't lodged herself as the CM even after 14 years, playing the eternal opposition to a \"scheming Dilli\"?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/foreign-tourists-chunari-chunari-dance-video-viral-rajasthan-petrol-pump-2822887-2025-11-20",
-      "headline": "Foreign tourists' Chunari Chunari dance at Rajasthan petrol pump is a superhit videoIt all began when the driver of a tractor parked at the petrol pump turned up the volume on Chunari Chunari. The desi beats delighted the foreign tourists, who couldn't resist breaking into an impromptu dance."
+      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-president-governor-timeline-clear-state-bills-opinion-breakdown-clarification-constitution-paralysis-2822954-2025-11-20",
+      "headline": "Discretion yes, paralysis no: What Supreme Court said on timeline to clear billsA five-judge bench headed by Chief Justice of India BR Gavai said prescribing deadlines would \"violate the elasticity available under the Constitution,\" but it also warned governors against deliberately taking no action at all.\u00a0"
     },
     {
       "sentiment": "positive",
@@ -251,18 +236,33 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/nitish-kumar-bihar-chief-minister-ten-times-oath-taking-game-of-thrones-2822725-2025-11-20",
+      "headline": "Why Nitish 'kursi' Kumar is indisputable king in Bihar's game of thronesNitish Kumar's political journey is a masterclass in survival, marked by dramatic alliance switches that have never once pushed him off Bihar's throne. Now sworn in for a record 10th time, he remains the states most enduring and predictable power player."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/foreign-tourists-chunari-chunari-dance-video-viral-rajasthan-petrol-pump-2822887-2025-11-20",
+      "headline": "Foreign tourists' Chunari Chunari dance at Rajasthan petrol pump is a superhit videoIt all began when the driver of a tractor parked at the petrol pump turned up the volume on Chunari Chunari. The desi beats delighted the foreign tourists, who couldn't resist breaking into an impromptu dance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/sip-for-beginners-rs-5000-monthly-investment-tips-how-to-make-1-crore-stock-market-investing-2822963-2025-11-20",
+      "headline": "Investing Rs 5,000 every month in SIPs? This is when you can hit Rs 1 crorePeople know SIPs are useful, they hear stories of long-term gains, and they see friends investing every month, but when it comes to choosing where to put a small amount like Rs 5,000, most feel lost."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/trump-skilled-foreign-workers-h1b-visa-row-maga-backlash-us-saudi-forum-2822876-2025-11-20",
       "headline": "Willing to take MAGA heat: Trump backs foreign workers amid H-1B visa rowUS H1B visas: Trump's emphatic pitch for foreign workers, even as his administration tightens rules around the H1-B visa programme, has angered his MAGA supporters."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nitish-kumar-bihar-chief-minister-ten-times-oath-taking-game-of-thrones-2822725-2025-11-20",
-      "headline": "9 stints as CM, many switches: Nitish Kumar's endless game of thrones in BiharNitish Kumar's political journey is a masterclass in survival, marked by dramatic alliance switches that have never once pushed him off Bihar's throne. Now headed for a record tenth term, he remains the state's most enduring and predictable power player."
+      "url": "https://www.indiatoday.in/information/story/trai-mandates-1600-series-phone-numbers-for-banks-amcs-and-pension-firms-key-details-2822928-2025-11-20",
+      "headline": "Spotting genuine bank calls to get easier, watch for numbers starting with 1600TRAI has directed banks, mutual funds, and pension fund firms to adopt \"1600\" phone numbers by early 2026, aiming to boost trust and curb impersonation-based fraud in financial voice calls."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/raulane-controversy-millions-saw-the-photos-but-photographers-paid-the-price-2822798-2025-11-20",
-      "headline": "Why the viral 'Raulane' photos turned into a nightmare for the photographersTheir photos spread like wildfire, introducing a little-known village festival to the world. But instead of feeling proud, the photographers stayed up night after night, fighting for the one thing that should've come easily: credit."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sonam-kapoor-announces-second-pregnancy-in-style-2822981-2025-11-20",
+      "headline": "Sonam Kapoor announces second pregnancy in styleActor Sonam Kapoor is expecting her second child with husband Anand Ahuja. The actor shared the news on social media with stylish photos. "
     },
     {
       "sentiment": "positive",
@@ -271,23 +271,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/can-rabid-cow-milk-infect-you-with-rabies-virus-here-is-the-truth-facts-explained-gorakhpur-scare-gujarat-cattle-death-dog-bite-2822551-2025-11-20",
-      "headline": "Can rabies spread through milk? Here are the factsAround 170 people in Gorakhpur rushed to hospitals for rabies vaccination after consuming 'panchamrit' reportedly prepared with milk from a rabid cow. The scare follows reports of a Greater Noida woman's death from rabies after she drank infected milk. But can milk from a cow with rabies infect humans? Here are the facts."
+      "url": "https://www.indiatoday.in/india/story/bihar-oath-nitish-kumar-cabinet-full-list-of-ministers-dilip-jaiswal-bjp-jdu-2822873-2025-11-20",
+      "headline": "Bihar BJP chief Dilip Jaiswal gets cabinet post. Full list of 27 ministersAlong with Nitish Kumar, 14 leaders from the BJP, eight from the Janata Dal (United), two from the Lok Janshakti Party (Ram Vilas), and one each from the Hindustani Awam Morcha and Rashtriya Lok Morcha were sworn in as ministers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/watch-indian-born-cheetah-mukhi-gives-birth-to-five-cubs-in-kuno-national-park-2822980-2025-11-20",
+      "headline": "Indian-born cheetah gives birth to five cubs in Kuno National ParkThe reproduction of Mukhi is a key indicator of the species' health and adaptation, boosting confidence in the initiative to establish a genetically diverse and self-sustaining cheetah population in India. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/raulane-controversy-millions-saw-the-photos-but-photographers-paid-the-price-2822798-2025-11-20",
+      "headline": "Why the viral Raulane photos turned into a nightmare for the photographersTheir photos spread like wildfire, introducing a little-known village festival to the world. But instead of feeling proud, the photographers stayed up night after night, fighting for the one thing that should've come easily: credit."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-white-house-golden-key-donald-trump-dinner-insta-post-2822939-2025-11-20",
       "headline": "Cristiano Ronaldo thanks Trump after getting golden key at White House dinnerPortugal superstar Cristiano Ronaldo has thanked United States President Donald Trump for inviting him to the White House, where he was presented with a symbolic golden key."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/meghalaya-cab-driver-swag-vibing-eminem-hit-is-the-energy-you-need-today-video-viral-2822943-2025-11-20",
-      "headline": "Meghalaya cab driver's swag while vibing to Eminem hit is the energy you need todayIn the viral video, the Meghalaya cab driver is seen parked by the roadside, enjoying a moment to himself as he vibes enthusiastically to Eminem's hit track Without Me playing inside his car. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-economic-whip-japan-bans-seafood-import-over-taiwan-row-japanese-pm-sanae-takaichi-comments-diplomatic-row-2822855-2025-11-20",
-      "headline": "China uses economic might against Japan on Taiwan issue, bans seafood importsChina has imposed a full ban on Japanese seafood imports after Prime Minister Sanae Takaichi linked the Taiwan conflict to Japan's security. The move, amid tensions over Taiwan and the disputed Senkaku islands, hits Japan's fishing industry hard, which is still recovering from China's earlier ban."
     },
     {
       "sentiment": "negative",
@@ -300,14 +300,14 @@
       "headline": "Is Trump turning to Modinomics with his baby accounts and tariff payouts?With midterms nearing and Republicans' control of Congress at stake, US President Donald Trump appears to be drawing from PM Modi's playbook of economic welfarism, implementing direct transfers to targeted beneficiaries such as babies and non\u2013high-income Americans."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/keerthy-suresh-morphed-ai-images-2822898-2025-11-20",
-      "headline": "Keerthy Suresh breaks silence on her AI morphed images: It's hurting, irritatingActor Keerthy Suresh shared her concern over AI-generated altered images of herself circulating online, expressing emotional distress and highlighting broader challenges posed by artificial intelligence."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mastiii-4-censor-board-cuts-animal-sex-scene-words-behen-and-item-replaced-2822937-2025-11-20",
+      "headline": "Mastiii 4: Censor board cuts animal sex scene, words 'behen' and item replaced'Mastiii 4' received an A certificate after the Central Board of Film Certification required a set of limited cuts and changes to dialogue and visuals. The film is headlined by Vivek Oberoi, Aftab Shivdasani and Riteish Deshmukh."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/karnataka-deputy-cm-dk-shivakumar-counters-cm-chants-by-supporters-urges-discipline-power-swap-buzz-2822856-2025-11-20",
-      "headline": "Won't run away: DK Shivakumar's response to CM chants amid power swap buzzDK Shivakumar, who is also the Karnataka Congress state president, made the remarks amid ongoing speculation about a change in the chief ministerial post as the incumbent government is approaching the halfway mark of its five-year term this month."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/china-economic-whip-japan-bans-seafood-import-over-taiwan-row-japanese-pm-sanae-takaichi-comments-diplomatic-row-2822855-2025-11-20",
+      "headline": "China uses economic might against Japan on Taiwan issue, bans seafood importsChina has imposed a full ban on Japanese seafood imports after Prime Minister Sanae Takaichi linked the Taiwan conflict to Japan's security. The move, amid tensions over Taiwan and the disputed Senkaku islands, hits Japan's fishing industry hard, which is still recovering from China's earlier ban."
     },
     {
       "sentiment": "positive",
@@ -316,21 +316,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-oath-nitish-kumar-cabinet-full-list-of-ministers-dilip-jaiswal-bjp-jdu-2822873-2025-11-20",
-      "headline": "Bihar BJP chief to get cabinet post? Full list of ministersAlong with Nitish Kumar, 14 leaders from the BJP, eight from the Janata Dal (United), two from the Lok Janshakti Party (Ram Vilas), and one each from the Hindustani Awam Morcha and Rashtriya Lok Morcha were sworn in as ministers."
+      "url": "https://www.indiatoday.in/india/story/can-rabid-cow-milk-infect-you-with-rabies-virus-here-is-the-truth-facts-explained-gorakhpur-scare-gujarat-cattle-death-dog-bite-2822551-2025-11-20",
+      "headline": "Can rabies spread through milk? Here are the factsAround 170 people in Gorakhpur rushed to hospitals for rabies vaccination after consuming 'panchamrit' reportedly prepared with milk from a rabid cow. The scare follows reports of a Greater Noida woman's death from rabies after she drank infected milk. But can milk from a cow with rabies infect humans? Here are the facts."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sonam-kapoor-announces-second-pregnancy-in-style-2822981-2025-11-20",
+      "headline": "Sonam Kapoor announces second pregnancy in styleActor Sonam Kapoor is expecting her second child with husband Anand Ahuja. The actor shared the news on social media with stylish photos. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sushmita-sen-gets-special-birthday-wish-from-charu-asopa-2822951-2025-11-20",
       "headline": "Sushmita Sen gets special birthday wish from Charu Asopa: Age bows down to youCharu Asopa shared a heartfelt birthday message for Sushmita Sen, lovingly calling her daughter Ziana's \"sexy bua\" and praising her beauty, wisdom, and grace. The post stood out among the many wishes the actor received as she celebrated her birthday on November 19."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/mastiii-4-censor-board-cuts-animal-sex-scene-words-behen-and-item-replaced-2822937-2025-11-20",
-      "headline": "Mastiii 4: Censor board cuts animal sex scene, words 'behen' and item replaced'Mastiii 4' received an A certificate after the Central Board of Film Certification required a set of limited cuts and changes to dialogue and visuals. The film is headlined by Vivek Oberoi, Aftab Shivdasani and Riteish Deshmukh."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/azhar-ali-resigns-pcb-selection-committee-sarfaraz-ahmed-pakistan-shaheens-under-19-2822986-2025-11-20",
+      "headline": "Former Pakistan captain Azhar Ali resigns from PCB selection panel Former Pakistan captain Azhar Ali has resigned from his roles in the Pakistan Cricket Board's selection committee and youth development setup. His decision comes in the wake of Sarfaraz Ahmed being handed full control of the Pakistan Shaheens and Under-19 teams."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/aakash-chopra-india-to-do-list-guwahati-test-vs-south-africa-2822962-2025-11-20",
@@ -378,8 +383,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/achraf-hakimi-crowned-african-footballer-of-the-year-2025-psg-2822826-2025-11-20",
-      "headline": "PSG defender Achraf Hakimi crowned African Footballer of the Year Paris Saint-Germain and Morocco defender Achraf Hakimi has been named African Footballer of the Year after a treble-winning season, leading a night of Moroccan dominance at the CAF Awards in Rabat."
+      "url": "https://www.indiatoday.in/sports/football/story/justice-ln-rao-balances-aiff-governance-revises-isl-tender-terms-2822878-2025-11-20",
+      "headline": "SC-appointed Justice Rao calls for AIFF reforms to revive ISL bidding Justice (Retd) L Nageswara Rao, in his report to the Supreme Court, has recommended striking a balance between preserving the autonomy of the All India Football Federation (AIFF) and safeguarding the commercial interests of prospective bidders, following the unsuccessful tender process to monetise India's top football league."
     },
     {
       "sentiment": "positive",
@@ -399,7 +404,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/achraf-hakimi-crowned-african-footballer-of-the-year-2025-psg-2822826-2025-11-20",
-      "headline": "PSG defender Achraf Hakimi crowned African Footballer of the Year Paris Saint-Germain and Morocco defender Achraf Hakimi has been named African Footballer of the Year after a treble-winning season, leading a night of Moroccan dominance at the CAF Awards in Rabat."
+      "headline": "PSG defender Achraf Hakimi crowned African Footballer of the YearParis Saint-Germain and Morocco defender Achraf Hakimi has been named African Footballer of the Year after a treble-winning season, leading a night of Moroccan dominance at the CAF Awards in Rabat."
     },
     {
       "sentiment": "positive",
@@ -437,9 +442,9 @@
       "headline": "Virat, Rohit wanted to save Test cricket but quit due to bad atmosphere: TiwaryFormer cricketer Manoj Tiwary claims Virat Kohli and Rohit Sharma were forced to retire from Test cricket due to a poor team environment. Both stalwarts announced their retirement from the longest format earlier this year ahead of the England tour."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/afghanistan-u19-defeat-india-b-aziz-hat-trick-bengaluru-tri-series-2822731-2025-11-19",
-      "headline": "Afghanistan U19 stun India B U19 in One-Day tri-series after Abdul Aziz hat-trickAfghanistan U19 stunned India B U19 by 71 runs as Abdul Aziz's six-wicket haul, including a hat-trick, dismantled the chase after a modest 168 on Wednesday in Bengaluru. Yuvraj Gohil scored an unbeaten 60, but her efforts went in vain."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/harbhajan-singh-handshake-shahnawaz-dahani-abu-dhabi-t10-india-pakistan-tensions-2822764-2025-11-19",
+      "headline": "Harbhajan Singh shakes hands with Pakistan bowler in Abu Dhabi T10 league, see picsFormer India spinner Harbhajan Singh shook hands with Pakistan's Shahnawaz Dahani during the Abu Dhabi T10 League after his team's narrow loss to Northern Warriors at the Zayed Cricket Stadium."
     },
     {
       "sentiment": "positive",
@@ -495,11 +500,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/venkatesh-iyer-kkr-release-ipl-2026-return-leadership-2822624-2025-11-19",
       "headline": "Venkatesh Iyer hopes for KKR return despite release: Still want to play for themIPL 2026: Venkatesh Iyer expressed his desire to continue with KKR despite being released, saying he remains open to any IPL team while highlighting his readiness to contribute with batting, bowling and leadership."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/icc-u19-mens-cricket-world-cup-2026-schedule-no-india-vs-pakistan-2822607-2025-11-19",
-      "headline": "ICC U19 World Cup 2026 to begin on January 15, India, Pakistan not in same groupThe ICC has released the schedule for the Men's Under-19 Cricket World Cup 2026, which will take place in Zimbabwe and Namibia. Sixteen teams will compete in 41 matches, with Tanzania making their debut. However, there won't be any India vs Pakistan fixture in the group stage."
     }
   ],
   "education": [
