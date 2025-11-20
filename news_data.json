@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/baahubali-title-capital-l-choice-explained-director-ss-rajamouli-clarity-audience-impact-2823453-2025-11-20",
+      "headline": "Why Baahubali has a capital L, producer finally explains The unique capitalisation in the 'Baahubali' film title, with only the final 'L' capitalised, has drawn widespread curiosity and sparked online discussion, highlighting SS Rajamouli's attention to detail and the film's substantial influence on Indian cinema."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/sonu-nigam-artificial-intelligence-recreates-mohammed-rafi-voice-kashmir-concert-2823396-2025-11-20",
       "headline": "Sonu Nigam sings AI-powered duet with Mohammed Rafi, winning fan praise Singer Sonu Nigam integrates artificial intelligence in a live tribute to Mohammed Rafi at the Sher-i-Kashmir International Convocation Complex, marking the first major event in the Valley since the Pahalgam attack and drawing enthusiastic reactions both at the venue and online."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/the-mighty-nein-chaotic-charming-surprisingly-emotional-2823117-2025-11-20",
       "headline": "The Mighty Nein review: Chaotic, charming, and surprisingly emotionalRelease Date:Wed Nov 19, 2025 'The Mighty Nein' on Prime Video delivers a dark, character-driven fantasy packed with emotional depth, sharp humour, stunning animation and rich world-building.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/parasocial-relationships-taylor-swift-cambridge-dictionary-2025-word-of-the-year-2823196-2025-11-20",
-      "headline": "Taylor Swift inspires Cambridge Dictionary's word of the year The Cambridge Dictionary has selected 'parasocial' as its word of the year for 2025, a decision closely linked to the global influence of Taylor Swift and the heightened visibility of fan-celebrity relationships in the digital age."
     }
   ],
   "general news": [
@@ -231,13 +231,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/governor-president-powers-state-bills-supreme-court-ruling-article-200-201-143-2823236-2025-11-20",
-      "headline": "Explained: Articles 200, 201 central to court view on Governor's powers on billsIn effect, the Supreme Court interpreted the scope, powers and limitations of Articles 200 and 201, which outline the steps a Governor may take when a bill reaches their office for assent, as well as the procedure for reserving a bill for the President's consideration."
+      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-rules-out-deadlines-for-president-governor-assent-on-bills-whats-next-2823471-2025-11-21",
+      "headline": "Court rules out deadlines for President, Governor assent on bills: What's next?The Supreme Court's opinion contradicted a two-judge bench ruling mandating governors and the President decide on state bills within three months. Experts say the two-judge bench judgment remains binding until a larger bench overturns it."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/narendra-modi-prime-minister-smriti-mandhana-palash-muchhal-engagement-congratulations-2823318-2025-11-20",
-      "headline": "PM Modi congratulates Smriti Mandhana and Palash Mucchal, wedding on November 23PM Narendra Modi wished Smriti Mandhana and Palash Muchhal on their engagement. The letter from PM Modi also stated that the couple are set to get married on November 23."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ashes-1st-test-preview-australia-vs-england-pitch-team-news-perth-2823329-2025-11-20",
+      "headline": "Let the Ashes begin: Ben Stokes leads a fearless England into the furnaceAshes 1st Test preview: Bazball meets its fiercest examination as England storm into Australia with swagger, scars, and something to prove. The rivalry is crackling, the barbs are flying, and the stage in Perth is primed for a statement."
     },
     {
       "sentiment": "negative",
@@ -251,13 +251,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nia-arrests-four-more-prime-accused-in-red-fort-blast-total-six-held-2823180-2025-11-20",
-      "headline": "Delhi blast: Bomber's aide, woman doctor among 4 arrested by NIA; total arrests 6NIA has identified the accused as Dr Muzammil Shakeel Ganai of Pulwama (Jammu and Kashmir), Dr Adeel Ahmed Rather of Anantnag (Jammu and Kashmir), Dr Shaheen Saeed of Lucknow (UP), and Mufti Irfan Ahmad Wagay of Shopian (Jammu and Kashmir)."
+      "url": "https://www.indiatoday.in/sports/cricket/story/narendra-modi-prime-minister-smriti-mandhana-palash-muchhal-engagement-congratulations-2823318-2025-11-20",
+      "headline": "PM Modi congratulates Smriti Mandhana and Palash Mucchal, wedding on November 23PM Narendra Modi wished Smriti Mandhana and Palash Muchhal on their engagement. The letter from PM Modi also stated that the couple are set to get married on November 23."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-woman-gives-caffeine-to-11-year-old-boy-sexually-assaults-him-multiple-times-2823440-2025-11-20",
-      "headline": "US woman gives caffeine to 11-year-old boy, sexually assaults him multiple timesThe 44-year-old woman further confessed to the police that she lured the boy by offering him to buy Apple AirPods and a gun that fired plastic pellets, convinced him to sneak out of his home, gave him caffeinated drinks to keep him awake, and sexually exploited him."
+      "url": "https://www.indiatoday.in/india/story/nia-arrests-four-more-prime-accused-in-red-fort-blast-total-six-held-2823180-2025-11-20",
+      "headline": "Delhi blast: Bomber's aide, woman doctor among 4 arrested by NIA; total arrests 6NIA has identified the accused as Dr Muzammil Shakeel Ganai of Pulwama (Jammu and Kashmir), Dr Adeel Ahmed Rather of Anantnag (Jammu and Kashmir), Dr Shaheen Saeed of Lucknow (UP), and Mufti Irfan Ahmad Wagay of Shopian (Jammu and Kashmir)."
     },
     {
       "sentiment": "positive",
@@ -270,19 +270,24 @@
       "headline": "CGC University, Mohali: Where vision becomes legacy and education becomes evolutionStories of students who dare to dream, of educators who ignite curiosity, and of a community that chooses progress with purpose."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-woman-gives-caffeine-to-11-year-old-boy-sexually-assaults-him-multiple-times-2823440-2025-11-20",
+      "headline": "US woman gives caffeine to 11-year-old boy, sexually assaults him multiple timesThe 44-year-old woman further confessed to the police that she lured the boy by offering him to buy Apple AirPods and a gun that fired plastic pellets, convinced him to sneak out of his home, gave him caffeinated drinks to keep him awake, and sexually exploited him."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/trending-news/story/up-bride-dances-with-groom-after-jaimala-disappears-by-morning-before-vidaai-2823260-2025-11-20",
       "headline": "UP bride dances with groom after jaimala, disappears by morning before vidaaiThe groom's family has now filed a complaint against the bride's family."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-immigration-fees-set-to-increase-in-2026-fiscal-year-how-will-it-impact-indians-parole-esta-visa-waiver-dhs-obbba-2823143-2025-11-20",
-      "headline": "US immigration fees set to increase in 2026. Will it impact Indians?The US Department of Homeland Security has announced inflation-adjusted visa and border fees, effective January 1, 2026, under the One Big Beautiful Bill Act. Parole fees will increase from $1,000 to $1,020. Here's how the new changes to immigration-related fees will affect Indians."
+      "url": "https://www.indiatoday.in/india/story/india-seafood-industry-exporters-benefit-surge-china-japan-dispute-taiwan-japanese-pm-sanae-takaichi-row-senkaku-islands-2822985-2025-11-20",
+      "headline": "Indian seafood a great hit in China as Beijing takes on TokyoIndian seafood exports to China have been rising amid Beijing's clampdown on imports from Japan. Beijing on Wednesday imposed a complete ban on Japanese seafood imports amid a diplomatic battle over Taiwan. Shares of Indian seafood exporters surged soon after, pointing towards potential gains for the sector, which was hit by steep US tariffs."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-seafood-industry-exporters-benefit-surge-china-japan-dispute-taiwan-japanese-pm-sanae-takaichi-row-senkaku-islands-2822985-2025-11-20",
-      "headline": "Indian seafood a great hit in China as Beijing takes on TokyoIndian seafood exports to China have been rising amid Beijing's clampdown on imports from Japan. Beijing on Wednesday imposed a complete ban on Japanese seafood imports amid a diplomatic battle over Taiwan. Shares of Indian seafood exporters surged soon after, pointing towards potential gains for the sector, which was hit by steep US tariffs."
+      "url": "https://www.indiatoday.in/world/us-news/story/us-immigration-fees-set-to-increase-in-2026-fiscal-year-how-will-it-impact-indians-parole-esta-visa-waiver-dhs-obbba-2823143-2025-11-20",
+      "headline": "US immigration fees set to increase in 2026. Will it impact Indians?The US Department of Homeland Security has announced inflation-adjusted visa and border fees, effective January 1, 2026, under the One Big Beautiful Bill Act. Parole fees will increase from $1,000 to $1,020. Here's how the new changes to immigration-related fees will affect Indians."
     },
     {
       "sentiment": "negative",
@@ -296,18 +301,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-assembly-elections-opposition-cries-foul-sir-numbers-different-story-2823461-2025-11-20",
-      "headline": "As Opposition cries foul over Bihar SIR, numbers tell a different story. Here's howIndia Today carried out a detailed analysis and revealed that the relationship between SIR-linked changes and electoral outcomes in Bihar was anything but straightforward."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/nuremberg-trials-at-80-the-nazi-trial-that-reshaped-human-rights-2823286-2025-11-20",
       "headline": "Nuremberg, the 80-year-old Nazi trial that defined genocide, reshaped human rightsEighty years after the Nuremberg Trials, the world revisits the historic moment when the Allies gathered in a ruined German city to hold the architects of the Holocaust -- the top Nazi leaders and organisations \u2014 accountable for genocide, mass murder and crimes against humanity, reshaping international law forever. The trials built the legal frameworks that still guide human rights today."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ashes-1st-test-preview-australia-vs-england-pitch-team-news-perth-2823329-2025-11-20",
-      "headline": "Let the Ashes begin: Ben Stokes leads a fearless England into the furnaceAshes 1st Test preview: Bazball meets its fiercest examination as England storm into Australia with swagger, scars, and something to prove. The rivalry is crackling, the barbs are flying, and the stage in Perth is primed for a statement."
+      "url": "https://www.indiatoday.in/india/story/bihar-assembly-elections-opposition-cries-foul-sir-numbers-different-story-2823461-2025-11-20",
+      "headline": "As Opposition cries foul over Bihar SIR, numbers tell a different story. Here's howIndia Today carried out a detailed analysis and revealed that the relationship between SIR-linked changes and electoral outcomes in Bihar was anything but straightforward."
     },
     {
       "sentiment": "positive",
