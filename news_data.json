@@ -103,6 +103,21 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/rebel-wilson-addresses-sexual-harassment-lawsuit-claims-legal-battle-2824845-2025-11-24",
+      "headline": "Rebel Wilson breaks silence after costar sues her over harassment report Actor Rebel Wilson has publicly addressed her legal dispute with 'The Deb' star Charlotte MacInnes, following allegations of sexual harassment involving producer Amanda Ghost."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/donald-glover-cancels-2024-world-tour-after-stroke-heart-surgery-2824844-2025-11-24",
+      "headline": "Donald Glover opens up about stroke and heart condition that halted tour Singer Donald Glover has spoken publicly about the health challenges that forced him to halt his The New World Tour in 2024, revealing he suffered a stroke and underwent heart surgery. The artiste, who returned to the stage recently, provided details about his medical ordeal and discussed his recovery"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/stranger-things-transforms-david-harbours-acting-career-iconic-jim-hopper-2824842-2025-11-24",
+      "headline": "David Harbour says Stranger Things shattered his idea of who he'd become Actor David Harbour discusses his evolving career, the impact of 'Stranger Things,' and the creative journey with the Duffer brothers, highlighting the shifts in both the series and his own approach over five seasons."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/photo/neha-kakkar-lights-up-sahitya-aaj-tak-grand-finale-sings-chartbusters-2824833-2025-11-24",
       "headline": "Neha Kakkar lights up Sahitya Aaj Tak grand finale, sings chartbusters The grand finale of Sahitya Aaj Tak 2025 took place at Delhi's Major Dhyan Chand Stadium, where singer Neha Kakkar lit up the evening with her high-energy performance, making the event even more special and entertaining."
@@ -181,28 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/divyabharathi-accuses-goat-director-naresh-kuppili-of-misconduct-aicwa-demands-womens-safety-reforms-2824629-2025-11-23",
       "headline": "Cine workers body backs Divyabharathi, urges women's safety reforms in films Actor Divyabharathi's public accusations against director Naresh Kuppili have led to calls from the All Indian Cine Workers Association for a formal enquiry and stronger mechanisms to protect women in the Indian film industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/naga-chaitanya-nc24-titled-vrushakarma-makers-unveil-poster-actor-birthday-2824618-2025-11-23",
-      "headline": "Naga Chaitanya's NC24 titled Vrushakarma, makers unveil poster on actor's birthday On actor Naga Chaitanya's birthday today, the makers of his upcoming film 'NC24' unveiled the first look poster along with the title. The film also stars Meenakshi Chaudhary in a key role. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/sobhita-dhulipala-birthday-wish-naga-chaitanya-protective-husband-see-pic-2824613-2025-11-23",
-      "headline": "Sobhita's birthday wish shows Naga Chaitanya as protective husband. See pic Actor Sobhita Dhulipala shared a special post on her husband Naga Chaitanya's 39th birthday with a romantic picture of the couple. Take a look at the post here. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/salman-khan-confronts-amaal-mallik-shehbaz-badeshah-bigg-boss-19-weekend-ka-vaar-2824592-2025-11-23",
-      "headline": "Bigg Boss 19: Salman Khan confronts Amaal, Shehbaz for disrespectful conduct During the recent Weekend Ka Vaar episode on Bigg Boss 19, host Salman Khan confronted contestants Amaal Mallik and Shehbaz Badeshah regarding their comments and behaviour on the show. "
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/trump-slams-ukraine-volodymyr-zelenskyy-zero-gratitude-as-europe-scrambles-to-save-peace-framework-2824819-2025-11-23",
-      "headline": "Trump slams Ukraine's 'zero gratitude' as Europe scrambles to save peace frameworkIn a lengthy Truth Social post, Trump accused Ukraine's leadership of \"zero gratitude\" towards US's efforts in ending the war. He also slammed Europe for continuing to buy oil from Russia."
+      "headline": "Zero gratitude: Trump slams Ukraine as Europe scrambles to save peace planIn a lengthy Truth Social post, Trump accused Ukraine's leadership of \"zero gratitude\" towards US's efforts in ending the war. He also slammed Europe for continuing to buy oil from Russia."
     },
     {
       "sentiment": "positive",
@@ -216,8 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/zelenskyy-thanks-us-amid-geneva-peace-talks-trump-criticises-kyiv-glbs-2824824-2025-11-23",
-      "headline": "Zelenskyy's 'thank you, America' post after Trump's 'zero gratitude' rantUkrainian President Zelenskyy thanked the United States and President Trump for their support during Geneva peace talks. The meetings come amid tensions over a US-drafted peace plan seen as favouring Moscow."
+      "url": "https://www.indiatoday.in/world/us-news/story/mamdani-repeats-trump-fascist-despot-after-white-house-meeting-glbs-2824836-2025-11-24",
+      "headline": "Mamdani repeats Trump is a 'fascist, despot' after friendly White House meetingNew York City Mayor-elect Zohran Mamdani says he still believes Donald Trump is a \"fascist\", despite a polite meeting at the White House. Mamdani said he will work with Trump on affordability issues while standing by his past remarks."
     },
     {
       "sentiment": "positive",
@@ -226,18 +226,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/mamdani-repeats-trump-fascist-despot-after-white-house-meeting-glbs-2824836-2025-11-24",
-      "headline": "Mamdani repeats Trump is a 'fascist, despot' after friendly White House meetingNew York City Mayor-elect Zohran Mamdani says he still believes Donald Trump is a \"fascist\", despite a polite meeting at the White House. Mamdani said he will work with Trump on affordability issues while standing by his past remarks."
+      "url": "https://www.indiatoday.in/world/us-news/story/usha-vance-without-wedding-ring-jd-vance-marriage-rumours-america-vice-president-2824634-2025-11-23",
+      "headline": "Mother of 3\u2026: Usha Vance breaks silence after being spotted without wedding ringA recent photo of Second Lady Usha Vance without her wedding ring during a visit to Camp Lejeune reignited months of speculation around her marriage with JD Vance, prompting a clarification from her. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/wing-commander-afshan-wife-of-namash-syal-killed-dubai-tejas-crash-emotional-farewell-to-husband-2824739-2025-11-23",
-      "headline": "Wing Commander's teary goodbye to fighter pilot husband killed in Tejas crashVideos showed an inconsolable Wing Commander Afshan, with tears profusely rolling down her eyes, paying her final salutations to her husband."
+      "url": "https://www.indiatoday.in/world/story/ramaphosas-jibe-at-pm-modi-on-hosting-g20-summit-glbs-2824841-2025-11-24",
+      "headline": "You should have told us, maybe we'd have run away: Ramaphosa to PM on hosting G20India hosted the 18th G20 summit at Bharat Mandapam in New Delhi in September 2023, when the African Union was added as a permanent member of the group. Ramaphosa said South Africa had closely watched India's stewardship of the group in 2023."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/israel-targets-hezbollah-chief-of-staff-in-first-strike-on-beirut-in-months-2824780-2025-11-23",
-      "headline": "Hezbollah chief-of-staff Haytham Ali Tabatabai killed in Beirut\u00a0strike:\u00a0IsraelThe Israel Defense Forces have reportedly eliminated Hezbollah's chief of staff Ali Tabatabai in a rare strike on Beirut's southern suburbs, marking a significant blow to the group's leadership. This operation reflects Israel's ongoing efforts to curb Hezbollah's military capabilities amid rising regional tensions.\r\n"
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/zelenskyy-thanks-us-amid-geneva-peace-talks-trump-criticises-kyiv-glbs-2824824-2025-11-23",
+      "headline": "Zelenskyy's 'thank you, America' post after Trump's 'zero gratitude' rantUkrainian President Zelenskyy thanked the United States and President Trump for their support during Geneva peace talks. The meetings come amid tensions over a US-drafted peace plan seen as favouring Moscow."
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/usha-vance-without-wedding-ring-jd-vance-marriage-rumours-america-vice-president-2824634-2025-11-23",
-      "headline": "Mother of 3\u2026: Usha Vance breaks silence after being spotted without wedding ringA recent photo of Second Lady Usha Vance without her wedding ring during a visit to Camp Lejeune reignited months of speculation around her marriage with JD Vance, prompting a clarification from her. "
+      "url": "https://www.indiatoday.in/india/story/wing-commander-afshan-wife-of-namash-syal-killed-dubai-tejas-crash-emotional-farewell-to-husband-2824739-2025-11-23",
+      "headline": "Wing Commander's teary goodbye to fighter pilot husband killed in Tejas crashVideos showed an inconsolable Wing Commander Afshan, with tears profusely rolling down her eyes, paying her final salutations to her husband."
     },
     {
       "sentiment": "positive",
@@ -271,13 +271,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uranium-detected-in-breastmilk-samples-in-bihar-70-of-infants-at-risk-study-2824748-2025-11-23",
-      "headline": "Uranium detected in breastmilk samples in Bihar, 70% of infants at risk: StudyA recent study flagged the presence of uranium in the breastmilk of lactating mothers across several districts in Bihar."
+      "url": "https://www.indiatoday.in/world/story/europe-propose-28-point-counter-peace-plan-us-ukraine-war-glbs-2824846-2025-11-24",
+      "headline": "European countries propose 28-point counter peace plan to US on Ukraine warEurope's proposal, drafted by several key allies, rejects the concessions demanded in the US draft and instead sets out principles more aligned with Ukrainian interests. European officials, blindsided by the original document, moved quickly to publish their own plan on Sunday."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-wedding-postponed-father-unwell-palash-muchhal-2824709-2025-11-23",
-      "headline": "Smriti Mandhana's wedding postponed after father shows heart attack symptomsSmriti Mandhana and Palash Muchhal's wedding has been postponed indefinitely after the cricketer's father fell ill. Dr. Naman Shah, Director of Sarvhit Hospital, said that her father showed symptoms of a heart attack after pain on the left side of his chest.\r\n"
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/israel-targets-hezbollah-chief-of-staff-in-first-strike-on-beirut-in-months-2824780-2025-11-23",
+      "headline": "Hezbollah chief-of-staff Haytham Ali Tabatabai killed in Beirut\u00a0strike:\u00a0IsraelThe Israel Defense Forces have reportedly eliminated Hezbollah's chief of staff Ali Tabatabai in a rare strike on Beirut's southern suburbs, marking a significant blow to the group's leadership. This operation reflects Israel's ongoing efforts to curb Hezbollah's military capabilities amid rising regional tensions.\r\n"
     },
     {
       "sentiment": "positive",
@@ -296,13 +296,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/new-labour-codes-10-key-changes-every-employee-should-know-2824640-2025-11-23",
-      "headline": "New labour codes: 10 key changes every employee should knowWhether someone works full-time, on a contract, or in sector-specific roles like media, plantations or factories, the new framework affects nearly everyone. Here are the key updates workers should be aware of, along with several other important changes that haven't received enough attention."
+      "url": "https://www.indiatoday.in/india/story/uranium-detected-in-breastmilk-samples-in-bihar-70-of-infants-at-risk-study-2824748-2025-11-23",
+      "headline": "Uranium detected in breastmilk samples in Bihar, 70% of infants at risk: StudyA recent study flagged the presence of uranium in the breastmilk of lactating mothers across several districts in Bihar."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-says-udaipur-played-cupid-in-his-love-story-with-deepika-padukone-2824796-2025-11-23",
       "headline": "Ranveer Singh says Udaipur played Cupid in his love story with Deepika PadukoneRanveer Singh spoke about the significance of Udaipur in his personal life during the wedding celebrations of Netra Mantena and Vamsi Gadiraju. The actor shared memories from 2013 when he and Deepika Padukone first grew close during a shoot in the city. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-wedding-postponed-father-unwell-palash-muchhal-2824709-2025-11-23",
+      "headline": "Smriti Mandhana's wedding postponed after father shows heart attack symptomsSmriti Mandhana and Palash Muchhal's wedding has been postponed indefinitely after the cricketer's father fell ill. Dr. Naman Shah, Director of Sarvhit Hospital, said that her father showed symptoms of a heart attack after pain on the left side of his chest.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/new-labour-codes-10-key-changes-every-employee-should-know-2824640-2025-11-23",
+      "headline": "New labour codes: 10 key changes every employee should knowWhether someone works full-time, on a contract, or in sector-specific roles like media, plantations or factories, the new framework affects nearly everyone. Here are the key updates workers should be aware of, along with several other important changes that haven't received enough attention."
     },
     {
       "sentiment": "negative",
@@ -310,24 +320,14 @@
       "headline": "Bangladesh sends extradition request to India for Sheikh\u00a0HasinaBangladesh's interim government led by Muhammad Yunus has formally requested India to extradite deposed prime minister Sheikh Hasina following her death sentence by the International Crimes Tribunal. This move intensifies diplomatic tensions between the two neighbouring countries amid serious allegations.\r\n"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/dmk-functionary-named-in-rape-fir-after-woman-alleges-months-of-assault-blackmail-2824830-2025-11-23",
-      "headline": "Woman accuses DMK functionary of sexual harassment, blackmail; case\u00a0registeredA DMK functionary Baskaran has been FIR registered for sexual harassment and blackmail by a 25-year-old woman in Tamil Nadu. The case has sparked political reactions with opposition demanding strict action and better safety measures for women.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delhi-police-busts-international-drug-syndicate-seizes-meth-worth-rs-262-crore-2824783-2025-11-23",
-      "headline": "Delhi Police busts international drug syndicate, seizes meth worth\u00a0Rs\u00a0262\u00a0croreA major drug syndicate has been busted in Delhi with the seizure of over 328 kg of methamphetamine worth Rs 262 crore. The operation highlights the success of coordinated efforts by NCB and Delhi Police against synthetic drug trafficking.\r\n"
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/rebel-wilson-addresses-sexual-harassment-lawsuit-claims-legal-battle-2824845-2025-11-24",
+      "headline": "Rebel Wilson breaks silence after costar sues her over harassment reportActor Rebel Wilson has publicly addressed her legal dispute with 'The Deb' star Charlotte MacInnes, following allegations of sexual harassment involving producer Amanda Ghost."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/wicked-for-good-sets-box-office-records-226-million-global-debut-2824817-2025-11-23",
       "headline": "Wicked: For Good becomes biggest Broadway film debut with $226M worldwide'Wicked: For Good', Universal's highly-anticipated musical, has made a remarkable debut at the box office with outstanding earnings and audience response, setting new records for Broadway musical adaptations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-says-udaipur-played-cupid-in-his-love-story-with-deepika-padukone-2824796-2025-11-23",
-      "headline": "Ranveer Singh says Udaipur played Cupid in his love story with Deepika PadukoneRanveer Singh spoke about the significance of Udaipur in his personal life during the wedding celebrations of Netra Mantena and Vamsi Gadiraju. The actor shared memories from 2013 when he and Deepika Padukone first grew close during a shoot in the city. "
     }
   ],
   "sports": [
