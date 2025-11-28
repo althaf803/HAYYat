@@ -98,6 +98,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/david-beckham-meets-samantha-ruth-prabhu-dhanush-mumbai-sparks-social-media-buzz-2827831-2025-11-28",
+      "headline": "David Beckham meets Samantha and Dhanush in Mumbai, sparks social media buzz Football legend David Beckham, currently in Mumbai as UNICEF Goodwill Ambassador, was seen meeting Indian actors Samantha Ruth Prabhu and Dhanush on Friday. Their encounters drew attention both at an event and on social media."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/rajinikanth-emotional-speech-at-iffi-50-years-in-cinema-felt-like-10-15-years-2827795-2025-11-28",
       "headline": "Rajinikanth's emotional speech at IFFI: 50 years in cinema felt like 10-15 years Rajinikanth was recognised for his five decades in the film industry at the 56th International Film Festival of India (IFFI)'s closing ceremony in Goa. In his speech, the actor reflected on his career and expressed gratitude to fans and the industry at large."
@@ -186,18 +191,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/tarantino-lists-his-favourite-21st-century-films-picks-spielberg-over-scorsese-2827491-2025-11-28",
       "headline": "Tarantino lists his favourite 21st century films, picks Spielberg over Scorsese Quentin Tarantino's 21st-century film list pits Steven Spielberg against Martin Scorsese, praising the former's musical as the most exciting film made this century and expressing surprise over his enjoyment of lead actor Ansel Elgort's performance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/dharmendra-honoured-in-2-prayer-meets-sunita-ahuja-recounts-hema-malinis-ceremony-2827489-2025-11-28",
-      "headline": "Dharmendra honoured in 2 prayer meets; Sunita Ahuja recounts Hema Malini's ceremony Family and friends gathered at Hema Malini's home for a prayer meet to remember the late veteran actor Dharmendra, with notable personalities from the industry in attendance."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-power-crisis-siddaramaiah-congress-high-command-asked-him-shivakumar-to-sit-down-for-meeting-2827804-2025-11-28",
-      "headline": "High command asked me, Shivakumar to meet and discuss: Siddaramaiah amid CM tussleKarnataka Chief Minister Siddaramaiah said the Congress high command asked him and DK Shivakumar to meet them in Delhi and discuss the matter to break the deadlock."
+      "headline": "High command asked: Siddaramaiah invites Shivakumar for breakfast meet tomorrowThe two leaders are scheduled to meet at 9.30 am tomorrow at Cauvery, the official residence of Chief Minister Siddaramaiah."
     },
     {
       "sentiment": "positive",
@@ -315,17 +315,37 @@
       "headline": "Zohran Mamdani takes Bollywood quiz; nails an SRK classic, laughs through the restIn a light-hearted interview with Mehdi Hasan, New York City mayor-elect Zohran Mamdani took on a playful Bollywood song quiz, confidently guessing some SRK classics while hilariously fumbling others. "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rajinikanth-emotional-speech-at-iffi-50-years-in-cinema-felt-like-10-15-years-2827795-2025-11-28",
-      "headline": "Rajinikanth's emotional speech at IFFI: 50 years in cinema felt like 10-15 yearsRajinikanth was recognised for his five decades in the film industry at the 56th International Film Festival of India (IFFI)'s closing ceremony in Goa. In his speech, the actor reflected on his career and expressed gratitude to fans and the industry at large."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/david-beckham-meets-samantha-ruth-prabhu-dhanush-mumbai-sparks-social-media-buzz-2827831-2025-11-28",
+      "headline": "David Beckham meets Samantha and Dhanush in Mumbai, sparks social media buzzFootball legend David Beckham, currently in Mumbai as UNICEF Goodwill Ambassador, was seen meeting Indian actors Samantha Ruth Prabhu and Dhanush on Friday. Their encounters drew attention both at an event and on social media."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-song-gehra-hua-out-arijit-singh-adds-soul-to-ranveer-singh-sara-arjun-romance-2827775-2025-11-28",
-      "headline": "Dhurandhar song Gehra Hua out: Arijit Singh adds soul to Ranveer, Sara's romanceThe makers of 'Dhurandhar' have unveiled the third track from the upcoming film's album. Titled 'Gehra Hua' and sung by Arijit Singh, the romantic number offers audiences a glimpse into Ranveer Singh and Sara Arjun's on-screen bond. "
+      "url": "https://www.indiatoday.in/movies/regional-cinema/video/rajinikanth-standing-ovation-iffi-lifetime-achievement-award-50-years-cinema-2827818-2025-11-28",
+      "headline": "Watch: Rajinikanth gets standing ovation at IFFI for 50 years in cinemaRajinikanth was honoured with a lifetime achievement award at the closing ceremony of the 56th International Film Festival of India (IFFI). At the event, he spoke about completing 50 years in the film industry.\r\n"
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/papua-new-guinea-cricketer-kiplin-doriga-jailed-robbery-jersey-2827839-2025-11-28",
+      "headline": "International cricketer jailed for punching woman and stealing her phone: Report Papua New Guinea cricketer Kiplin Doriga has been sentenced to three years in jail for robbery in Jersey. The case raises concerns about athlete conduct during international tours."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/india-vs-south-africa-odis-morne-morkel-need-momentum-back-test-series-whitewash-2827840-2025-11-28",
+      "headline": "India need momentum back in dressing room after SA Tests whitewash: Morne Morkel IND vs SA: India bowling coach Morne Morkel has called on India to reset after their Test series loss against Souh Africa, stressing the need to rebuild momentum and play good cricket in their upcoming ODI series. He emphasised that good cricket would be key against a confident South African team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fc-barcelona-real-madrid-barcelonaitis-joan-laporta-slams-florentino-perez-negreira-allegations-laliga-2827821-2025-11-28",
+      "headline": "Real Madrid have Barcelona-itis: Laporta hits out at Perez's Negreira allegations FC Barcelona president Joan Laporta hit back at Real Madrid over its repeated Negreira allegations, calling the accusations baseless and accusing the Spanish giants of being obsessed with Barca."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-odi-series-morne-morkel-south-africa-press-conference-2827817-2025-11-28",
+      "headline": "Morne Morkel distances himself from team selection after Test disaster India bowling coach Morne Morkel said that he plays no part in selecting players for the team. Morkel said that the decision rests with the head coach, captain and the selectors."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/syed-modi-international-tanvi-sharma-kidambi-srikanth-2827807-2025-11-28",
@@ -363,23 +383,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/morne-morkel-ind-vs-odi-rohit-sharma-virat-kohli-2027-world-cup-2827708-2025-11-28",
-      "headline": "Bowling coach backs Ro-Ko for 2027 World Cup: They gave me sleepless nights India vs South Africa: Speaking to the press in Ranchi, which will host the ODI series opener on Sunday, bowling coach Morne Morkel endorsed Rohit Sharma and Virat Kohli in India's 2027 World Cup plans. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/smat-arjun-tendulkar-bowling-goa-vs-chandigarh-2827782-2025-11-28",
+      "headline": "Arjun Tendulkar's fiery opening spell topples Chandigarh in SMAT SMAT 2025: Goa hammered Chandigarh in their group-stage game on Friday. Vasuki Koushik and Arjun Tendulkar's fiery spells ripped apart Chandigarh's batting unit at the Eden Gardens."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/india-vs-south-africa-odi-gautam-gambhir-ranchi-2827668-2025-11-28",
-      "headline": "Gautam Gambhir arrives in Ranchi just 2 days before 1st ODI vs South Africa India vs South Africa: Head coach Gautam Gambhir arrived in Ranchi only two days ahead of the first ODI of the series. Gambhir, who is under pressure after the Test series, would hope for a good result in the 3-match series."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ashwin-backlash-syed-mushtaq-ali-trophy-missed-run-out-delhi-tamil-nadu-cricket-2827743-2025-11-28",
+      "headline": "Backlash for Mankad? R Ashwin reacts to missed chance in TN vs Delhi thriller Former India off-spinner R Ashwin responded to a missed run-out chance in a thrilling Syed Mushtaq Ali Trophy match between Delhi and Tamil Nadu in Ahmedabad. Ashwin had run Jos Buttler at the non-striker's end in IPL 2019, triggering one of the fiercest debates in modern cricket."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-robin-uthappa-on-kl-rahul-poor-form-guwahati-test-2827560-2025-11-28",
-      "headline": "India will soon run out of patience with inconsistent KL Rahul: Former batter Former India batter Robin Uthappa has fired a warning at KL Rahul, saying that the team management may soon run out of patience with him due to his inconsistent run in Tests."
+      "url": "https://www.indiatoday.in/sports/cricket/story/wbbl-controversy-adelaide-strikers-vs-sydney-thunder-rain-2827732-2025-11-28",
+      "headline": "WBBL: Fans slam contentious finish to Strikers vs Thunder clash The Australian Cricket Board was slammed for a contentious finish in the Adelaide Strikers vs Sydney Thunder match on Friday, November 28. The fans could not believe that the rain-affected match was abandoned with Thunder needing just 3 runs with 10 wickets in hand."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-t20-world-cup-2021-ind-vs-pak-proud-captain-2827587-2025-11-28",
-      "headline": "Beating India in T20 World Cup proudest moment as Pakistan captain: Babar Azam Babar Azam has opened up on his most cherished moment as Pakistan captain, recalling the historic 2021 T20 World Cup win over India while reflecting on the key milestones that shaped his career."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-shubman-gill-shreyas-iyer-injury-update-morne-morkel-press-conference-2827722-2025-11-28",
+      "headline": "Shubman Gill recovering well, Shreyas Iyer started rehab: Morne Morkel shares update IND vs SA: India bowling coach Morne Morkel confirmed that both Gill and Iyer are progressing well in recovery, offering a positive note for India as they prepare to face South Africa without their captain and vice-captain."
     },
     {
       "sentiment": "positive",
@@ -389,22 +409,42 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/morne-morkel-ind-vs-odi-rohit-sharma-virat-kohli-2027-world-cup-2827708-2025-11-28",
-      "headline": "Bowling coach backs Ro-Ko for 2027 World Cup: They gave me sleepless nights India vs South Africa: Speaking to the press in Ranchi, which will host the ODI series opener on Sunday, bowling coach Morne Morkel endorsed Rohit Sharma and Virat Kohli in India's 2027 World Cup plans. "
+      "headline": "Bowling coach backs Ro-Ko for 2027 World Cup: They gave me sleepless nightsIndia vs South Africa: Speaking to the press in Ranchi, which will host the ODI series opener on Sunday, bowling coach Morne Morkel endorsed Rohit Sharma and Virat Kohli in India's 2027 World Cup plans. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/video/india-vs-south-africa-odi-gautam-gambhir-ranchi-2827668-2025-11-28",
-      "headline": "Gautam Gambhir arrives in Ranchi just 2 days before 1st ODI vs South Africa India vs South Africa: Head coach Gautam Gambhir arrived in Ranchi only two days ahead of the first ODI of the series. Gambhir, who is under pressure after the Test series, would hope for a good result in the 3-match series."
+      "headline": "Gautam Gambhir arrives in Ranchi just 2 days before 1st ODI vs South AfricaIndia vs South Africa: Head coach Gautam Gambhir arrived in Ranchi only two days ahead of the first ODI of the series. Gambhir, who is under pressure after the Test series, would hope for a good result in the 3-match series."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-robin-uthappa-on-kl-rahul-poor-form-guwahati-test-2827560-2025-11-28",
-      "headline": "India will soon run out of patience with inconsistent KL Rahul: Former batter Former India batter Robin Uthappa has fired a warning at KL Rahul, saying that the team management may soon run out of patience with him due to his inconsistent run in Tests."
+      "headline": "India will soon run out of patience with inconsistent KL Rahul: Former batterFormer India batter Robin Uthappa has fired a warning at KL Rahul, saying that the team management may soon run out of patience with him due to his inconsistent run in Tests."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-t20-world-cup-2021-ind-vs-pak-proud-captain-2827587-2025-11-28",
-      "headline": "Beating India in T20 World Cup proudest moment as Pakistan captain: Babar Azam Babar Azam has opened up on his most cherished moment as Pakistan captain, recalling the historic 2021 T20 World Cup win over India while reflecting on the key milestones that shaped his career."
+      "headline": "Beating India in T20 World Cup proudest moment as Pakistan captain: Babar AzamBabar Azam has opened up on his most cherished moment as Pakistan captain, recalling the historic 2021 T20 World Cup win over India while reflecting on the key milestones that shaped his career."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/david-beckham-india-visit-youth-empowerment-childrens-rights-football-2827557-2025-11-28",
+      "headline": "Watch: Beckham gets traditional welcome in India, takes Dal ki Chaat lessonsDavid Beckham got a special welcome as he arrived in Mumbai as part of his second tour to India. The UNICEF Goodwill Ambassador participating in activities focused on youth empowerment and community engagement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-rcb-sale-rajasthan-royals-harsh-goenka-speculation-2827514-2025-11-28",
+      "headline": "After RCB, another IPL franchise up for sale as valuations soar: ReportIPL: Industrialist Harsh Goenka's claim that Rajasthan Royals are up for sale has triggered fresh speculation, with the franchise yet to issue any confirmation amid growing chatter over a possible ownership change."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smat-2025-sanju-samson-abhishek-sharma-fail-kerala-punjab-defeats-2827500-2025-11-28",
+      "headline": "India T20I stars Sanju Samson, Abhishek Sharma flop in second round of SMATSanju Samson and Abhishek Sharma didn't have the best of times during the second round of the Syed Mushtaq Ali Trophy on Friday, November 28. Samson and Abhishek flopped with the bat as Kerala and Punjab faced defeats. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ab-de-villiers-backs-indian-batters-after-test-series-loss-against-south-africa-2827456-2025-11-28",
+      "headline": "India batters can't play spin? De Villiers calls for calm amid intense criticismLegendary cricketer AB de Villiers supports Indian batters after their recent Test series defeat to South Africa. He emphasised that they're full of talent and are just suffering from a mental block."
     },
     {
       "sentiment": "positive",
@@ -448,26 +488,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/indian-women-cricket-team-t20i-series-sri-lanka-december-2025-2827429-2025-11-28",
-      "headline": "After World Cup win, India women to return to action for 5 T20Is vs Sri LankaThe Indian women's cricket team will play a five-match T20I series against Sri Lanka starting December 21, which will mark the beginning of preparations for the T20 World Cup 2026."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-u19-squad-announced-asia-cup-ayush-mhatre-captain-vaibhav-suryavanshi-recalled-2827428-2025-11-28",
-      "headline": "Vaibhav Suryavanshi named in Ayush Mhatre-led India squad for U19 Asia CupThe BCCI on Friday announced the India squad for U19 Men's Asia Cup 2025, starting December 12 in Dubai. The tournament will serve as a platform for preparing for next year's U19 World Cup. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/liverpool-worst-slump-71-years-fight-to-recover-losing-streak-2827415-2025-11-28",
-      "headline": "We will fight on: Liverpool manager Arne Slot vows to turn around slump in formLiverpool manager Arne Slot has said that his side will continue to fight on despite their poor run of form in recent times. Liverpool find themselves away from challenging for the title following their recent run. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/prithvi-shaw-fifty-maharashtra-vs-hyderabad-smat-ipl-auction-2827399-2025-11-28",
-      "headline": "SMAT: Prithvi Shaw hits 23-ball fifty as form peaks before IPL auctionSyed Mushtaq Ali Trophy 2025: Prithvi Shaw made a statement, weeks before the IPL 2026 auction, smashing a 36-ball 66 while leading Maharashtra's chase against Hyderabad in Kolkata on Friday, November 28. "
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/junior-mens-hockey-world-cup-2025-pr-sreejesh-india-preparation-2827377-2025-11-28",
       "headline": "Be on your toes, play your game: Sreejesh's message to India ahead of World Cup openerPR Sreejesh has told the Indian team to be on their toes and play to their strengths if they want to go far in the Jr.Men's World Cup. India have won the title twice in their history. "
     },
@@ -485,26 +505,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/simon-harmer-redemption-story-kolpak-exile-south-africa-india-test-comeback-2827313-2025-11-28",
       "headline": "Once a Kolpak outcast, Simon Harmer rediscovers himself as SA's hero in India TestsOnce discarded after a bruising India tour in 2015, Simon Harmer rebuilt himself through Kolpak exile, county grit and quiet reinvention. In India, he returned transformed, taking 17 wickets and pulling the strings like a master puppeteer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pat-cummins-ruled-out-brisbane-test-australia-unchanged-squad-ashes-2025-26-2827301-2025-11-28",
-      "headline": "Ashes 2025: Cummins to miss Brisbane Test as Australia name unchanged squadPat Cummins continues to remain on the sidelines as Australia named an unchanged squad for the second Ashes 2025-26 Test in Brisbane. Cummins will travel with the squad to step up his recovery process. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wpl-2026-auction-why-alyssa-healy-went-unsold-coaches-explain-2827295-2025-11-28",
-      "headline": "Why Alyssa Healy went unsold in WPL 2026 auction? Team coaches explain callWPL team coaches explained the reason why Australia captain Alyssa Healy went unsold during the 2026 auction on Thursday, November 27. Despite having a base price of Rs. 50 Lakh, none of the teams bid for Healy. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/adani-ahmedabad-marathon-ashok-parmar-inspiring-para-athlete-journey-2827197-2025-11-28",
-      "headline": "Against all odds: Ashok Parmar dreams of glory for India on international stageDespite being affected by polio at a young age, para-athlete Ashok Parmar continues to defy all odds and excel in the field of weightlifting and marathon running. Ahead of the Adani Ahmedabad Marathon, Ashok talks about getting into sports and the dream of representing India on the international stage. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-press-conference-india-test-crisis-contradictions-india-vs-south-africa-2827268-2025-11-28",
-      "headline": "Gautam Gambhir's press conference of contradictionsIndia lost their second Test match against South Africa by a record margin of 408 runs. Just when everyone thought that this was as bad as it gets, head coach Gautam Gambhir attended the press conference and said some bizarre things in the aftermath of the series."
     }
   ],
   "education": [
