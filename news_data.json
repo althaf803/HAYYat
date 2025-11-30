@@ -99,6 +99,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-ashnoor-kaur-reacts-to-sudden-exit-says-the-show-goes-on-2828479-2025-11-30",
+      "headline": "Bigg Boss 19: Ashnoor Kaur reacts to sudden exit, says the show goes on Actor Ashnoor Kaur interacted with her followers on Instagram LIVE following her unexpected exit from 'Bigg Boss 19'. She reacted to her sudden exit, claims of an unfair exit and expressing gratitude to fans."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/story/bollywood-producers-plea-against-cheque-bouncing-sentence-dismissed-2828460-2025-11-30",
+      "headline": "Bollywood producer's plea against cheque bouncing sentence dismissed The Mumbai Sessions Court has upheld the conviction of Bollywood producer Abdul Samee Siddiqui in a cheque bounce case. He has produced movies like 'Horn OK Please' and 'Halla Bol'."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/bharti-singh-shares-maternity-photoshoot-pictures-parineeti-chopra-varun-dhawan-react-2828445-2025-11-30",
       "headline": "Bharti Singh shares maternity photoshoot pics. Parineeti, Varun Dhawan react Comedian Bharti Singh surprised her fans and social media followers by sharing pictures from her maternity photoshoot. Actors Parineeti Chopra and Varun Dhawan, among others, have liked and commented on the post. "
     },
@@ -181,28 +191,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/nayanthara-gets-sweet-birthday-wishes-from-her-twin-sons-best-amma-in-the-world-2828225-2025-11-30",
       "headline": "Nayanthara gets sweet birthday wishes from her twin sons: Best amma in the world Nayanthara celebrated her birthday by sharing unseen photos with her twin sons, Ulag and Uyir, who gifted her a handmade card calling her the \"best amma in the world.\""
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/anupam-kher-says-naseeruddin-shah-apologised-for-their-heated-2020-rift-2828221-2025-11-30",
-      "headline": "Sorry yaar: Anupam Kher says Naseeruddin Shah apologised for their heated\u00a02020\u00a0rift Anupam Kher has shared that Naseeruddin Shah recently apologised to him, signalling a thaw in their long-standing and highly publicised feud. Despite past clashes and sharp public remarks, the actors appear to be moving toward a more cordial equation."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/tere-ishk-mein-box-office-collection-day-2-dhanush-kriti-sanon-film-crosses-rs-33-crore-mark-2828211-2025-11-30",
-      "headline": "Tere Ishk Mein box office Day 2: Dhanush-Kriti's film crosses Rs 33 crore mark Tere Ishk Mein continues its steady run at the box office, collecting  Rs 17 crore on Day 2 and taking its total to Rs 33 crore in India. Despite mixed reviews, the Dhanush\u2013Kriti Sanon starrer maintains strong occupancy across major cities."
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/elon-musk-on-nikhil-kamaths-people-by-wtf-podcast-spoke-on-h-1b-visa-row-us-immigration-2828465-2025-11-30",
-      "headline": "US benefited from talented Indians immensely: Musk on H-1B visa row, immigrationSpaceX and Tesla chief Elon Musk appeared on Zeerodha co-founder Nikhil Kamath's People by WTF podcast after days of speculation over his anticipated participation."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-1st-odi-live-score-rohit-sharma-virat-kohli-ranchi-2828244-2025-11-30",
+      "headline": "1st ODI Live: Corbin Bosch sets up tense final overIndia (IND) vs South Africa (SA) 1st ODI Live Score and Updates: South Africa are refusing to give up here as both Corbin Bosch and Nandre Burger keep India under pressure as the chase comes down to the wire. The game might go down to the final over, but the Proteas only have one wicket left."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-1st-odi-live-score-rohit-sharma-virat-kohli-ranchi-2828244-2025-11-30",
-      "headline": "1st ODI Live:Kuldeep turns the tides with two big wicketsIndia (IND) vs South Africa (SA) 1st ODI Live Score and Updates: Kuldeep Yadav may have given India the big match-winning spell as he got rid of both Marco Jansen and Matthew Breetzke in the same over as South Africa are now down to their tail-enders in this chase"
+      "url": "https://www.indiatoday.in/india/story/elon-musk-on-nikhil-kamaths-people-by-wtf-podcast-spoke-on-h-1b-visa-row-us-immigration-2828465-2025-11-30",
+      "headline": "US benefited from talented Indians: Musk on H-1B visa row, immigrationSpaceX and Tesla chief Elon Musk appeared on Zerodha co-founder Nikhil Kamath's People by WTF podcast after days of speculation over his anticipated participation."
     },
     {
       "sentiment": "positive",
@@ -212,7 +212,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-head-on-collision-two-government-buses-deaths-injuries-tirupathur-2828402-2025-11-30",
-      "headline": "10 dead, 40 injured in head-on collision between two buses in Tamil NaduThe injured were taken to Sivagangai Government Hospital, and police have launched an investigation into the cause of the crash."
+      "headline": "11 dead, 40 injured in head-on collision between two buses in Tamil NaduThe injured were taken to Sivagangai Government Hospital, and police have launched an investigation into the cause of the crash."
     },
     {
       "sentiment": "positive",
@@ -315,17 +315,22 @@
       "headline": "Politics trumps economics: S Jaishankar's veiled dig at US amid trade tensionsS Jaishankar's comments come against the backdrop of recent trade disputes and steep US tariffs, including a 50 per cent rate on Indian imports levied by US President Donald Trump."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/story/bollywood-producers-plea-against-cheque-bouncing-sentence-dismissed-2828460-2025-11-30",
+      "headline": "Bollywood producer's plea against cheque bouncing sentence dismissedThe Mumbai Sessions Court has upheld the conviction of Bollywood producer Abdul Samee Siddiqui in a cheque bounce case. He has produced movies like 'Horn OK Please' and 'Halla Bol'."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/judi-dench-reveals-she-cant-recognise-people-anymore-due-to-vision-loss-2828403-2025-11-30",
       "headline": "Judi Dench says she can't recognise people anymore due to vision lossCelebrated British actor Judi Dench, 90, has opened up about her worsening vision. She revealed that age-related macular degeneration has left her unable to recognise even close friends and colleagues. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/swara-bhasker-father-in-law-suffers-brain-haemorrhage-undergoes-surgery-2828393-2025-11-30",
-      "headline": "Swara Bhasker's father-in-law suffers brain haemorrhage, undergoes surgerySwara Bhasker revealed that her father-in-law suffered a brain haemorrhage and underwent surgery early this morning. In an Instagram post, the actor requested prayers and privacy as the family navigates this difficult period."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/steve-smith-eye-black-anti-glare-pink-ball-ashes-test-performance-2828480-2025-11-30",
+      "headline": "Steve Smith tests anti-glare eye patches ahead of pink-ball Gabba Test Australia's Steve Smith was seen using anti-glare eye black during a floodlit training session ahead of the crucial day-night Ashes Test at the Gabba, mirroring Shivnarine Chanderpaul's iconic look. Smith is searching for answers to visibility issues that have affected his pink-ball batting record, with hopes the new approach may offer an edge against England."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/manchester-united-beat-crystal-palace-2-1-premier-league-zirkzee-mount-2828456-2025-11-30",
@@ -378,8 +383,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-1st-odi-ranchi-virat-kohli-smashes-52nd-odi-hundred-south-africa-2828361-2025-11-30",
-      "headline": "IND vs SA: Vintage Virat Kohli continues Ranchi love affair, hits 52nd ODI hundred Virat Kohli pulled off an absolute classic in the ODI series opener against South Africa, smashing his 52nd ODI hundred. He extends his stellar record in Ranchi as he helped India put up a formidable first-innings total."
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-reaction-virat-kohli-52nd-odi-century-india-vs-south-africa-2828437-2025-11-30",
+      "headline": "Rohit Sharma's expletive-laden celebration of Virat Kohli's century goes viral India vs South Africa: Former India captain Rohit Sharma's raw and unfiltered reaction to Virat Kohli's record-extending 52nd century during the first ODI against South Africa in Ranchi went viral."
     },
     {
       "sentiment": "positive",
@@ -404,7 +409,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-1st-odi-ranchi-virat-kohli-smashes-52nd-odi-hundred-south-africa-2828361-2025-11-30",
-      "headline": "IND vs SA: Vintage Virat Kohli continues Ranchi love affair, hits 52nd ODI hundred Virat Kohli pulled off an absolute classic in the ODI series opener against South Africa, smashing his 52nd ODI hundred. He extends his stellar record in Ranchi as he helped India put up a formidable first-innings total."
+      "headline": "IND vs SA: Vintage Virat Kohli continues Ranchi love affair, hits 52nd ODI hundredVirat Kohli pulled off an absolute classic in the ODI series opener against South Africa, smashing his 52nd ODI hundred. He extends his stellar record in Ranchi as he helped India put up a formidable first-innings total."
     },
     {
       "sentiment": "negative",
@@ -440,6 +445,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/smat-ishan-kishan-abhimanyu-easwaran-centuries-bengal-jharkhand-2828327-2025-11-30",
       "headline": "SMAT: India outcasts Ishan Kishan, Abhimanyu Easwaran slam breathtaking centuriesIshan Kishan and Abhimanyu Easwaran both scored centuries in the Syed Mushtaq Ali Trophy 2025\u201326. While Kishan's innings helped Jharkhand secure a convincing win, Easwaran's valiant knock went in vain for Bengal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/andre-russell-ipl-retirement-shah-rukh-khan-tribute-kkr-power-coach-2828349-2025-11-30",
+      "headline": "Shah Rukh Khan pays Andre Russell tribute, explains new KKR Power Coach roleKKR owner Shah Rukh Khan paid a glowing tribute to Andre Russell as the West Indies all-rounder decided to retire from IPL on Sunday, November 30. Shah Rukh also explained the new Power Coach role for Russell at KKR. "
     },
     {
       "sentiment": "positive",
@@ -489,12 +499,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-1st-odi-live-score-rohit-sharma-virat-kohli-ranchi-2828244-2025-11-30",
-      "headline": "1st ODI Live: Marco Jansen's fiery fifty spells trouble for IndiaIndia (IND) vs South Africa (SA) 1st ODI Live Score and Updates: Marco Jansen is boasting some sensational attacking touch at the moment, which has brought South Africa in good length of their 350 chase. India looking desperately for a breakthrough at the moment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-12-ball-fifty-for-punjab-in-smat-emulates-yuvraj-singh-2828238-2025-11-30",
-      "headline": "Abhishek Sharma smashes 12-ball fifty in SMAT, emulates mentor Yuvraj SinghIndia's opening batter Abhishek Sharma entered the record books with a 12-ball half century for Punjab in the Syed Mushtaq Ali Trophy 2025-26. He went on to score a 32-ball century and got involved in a massive partnership with Prabhsimran Singh for the first wicket."
+      "headline": "1st ODI Live: Corbin Bosch sets up tense final overIndia (IND) vs South Africa (SA) 1st ODI Live Score and Updates: South Africa are refusing to give up here as both Corbin Bosch and Nandre Burger keep India under pressure as the chase comes down to the wire. The game might go down to the final over, but the Proteas only have one wicket left."
     }
   ],
   "education": [
