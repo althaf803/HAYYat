@@ -99,6 +99,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/britney-spears-reflects-on-resilience-and-personal-growth-after-instagram-return-2828533-2025-12-01",
+      "headline": "Britney Spears reflects on resilience and personal growth after Instagram return Singer Britney Spears shared an introspective message with fans, following her return to Instagram earlier in the month. The post comes after Spears deactivated her account amid a public dispute with ex-husband Kevin Federline, and highlights her thoughts on overcoming hardships in life. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/vanessa-hudgens-cole-tucker-welcome-second-child-family-four-2828530-2025-12-01",
+      "headline": "Vanessa Hudgens, Cole Tucker welcome second child: What a wild ride labor is Vanessa Hudgens and husband Cole Tucker recently welcomed their second child with a special post on social media. The announcement expands their family to four, with Hudgens sharing the news from her hospital bed."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/bts-v-sparks-buzz-with-2025-ford-mustang-gtd-photos-fans-speculate-ownership-2828512-2025-11-30",
       "headline": "BTS' V sparks buzz with 2025 Ford Mustang GTD photos, fans speculate price BTS V, also known as Taehyung, showcased a luxury car, a 2025 Ford Mustang GTD, to his followers on Instagram on November 28. The new car, spotted among photos of V spending time with friends, has drawn attention from fans and car enthusiasts alike."
     },
@@ -181,16 +191,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/5-times-ariana-and-cynthia-broke-the-net-with-bizarre-cringe-and-confusing-antics-2828267-2025-11-30",
       "headline": "5 times Ariana and Cynthia broke the net with bizarre, cringe and confusing\u00a0antics Ariana Grande and Cynthia Erivo delivered tons of unforgettable, meme-worthy moments during the Wicked: For Good press tour, from emotional interviews to bizarre red-carpet antics. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-tamil-9-highlights-vijay-sethupathi-roasts-and-warns-fj-2828282-2025-11-30",
-      "headline": "Bigg Boss Tamil 9 Highlights: Vijay Sethupathi roasts and warns FJ Vijay Sethupathi confronted FJ on Bigg Boss Tamil 9 for faking an injury, neglecting his captaincy duties, and manipulating Parvathi, leaving the contestant in tears. The host also slammed the housemates for misunderstanding the school task and pushed them to reflect through an anonymous-letter challenge."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-faces-backlash-for-mimicking-kantara-chamundi-scene-at-iffi-2828242-2025-11-30",
-      "headline": "Ranveer Singh faces backlash for mimicking Kantara's Chaundi scene at IFFI. Watch Ranveer Singh sparked controversy after mimicking a scene from Kantara Chapter 1 and referring to Chaundi as a \"female ghost\" during his stage act at IFFI 2024. His impression, which left Rishab Shetty laughing, has triggered a wave of criticism online for being \"disrespectful\" and insensitive to Daiva traditions."
     }
   ],
   "general news": [
@@ -200,14 +200,14 @@
       "headline": "Virat Kohli special drags India out of weeks-long Test gloom in Ranchi thrillerIndia vs South Africa: Senior batter Virat Kohli lit up a Super Sunday in Ranchi with a sublime 135, his 52nd ODI hundred, as India survived a tense finish to defend 18 runs in the final over and clinch a 17-run win in a last-over thriller."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-blames-sheikh-hasina-india-2009-army-massacre-lastest-glbs-2828528-2025-12-01",
-      "headline": "Bangladesh blames Sheikh Hasina, India for 2009 BDR mutiny that killed 74 peopleThe commission was tasked with re-examining the Bangladesh Rifles (BDR) revolt that erupted in Dhaka and spread nationwide. The two-day mutiny in 2009 left 74 people dead, including top military officers, only weeks after Hasina returned to power."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/elon-musk-partner-shivon-zilis-indian-heritage-son-named-after-chandrasekhar-glbs-2828527-2025-12-01",
-      "headline": "One of my sons' middle name is Sekhar: Elon Musk reveals partner's Indian rootsElon Musk revealed his partner Shivon Zilis has Indian ancestry and one of their sons is named after Nobel laureate Subrahmanyan Chandrasekhar. He also spoke about the role of Indian professionals in the United States."
+      "headline": "Elon Musk reveals son's name Sekhar, discloses partner's Indian heritageElon Musk revealed his partner Shivon Zilis has Indian ancestry and one of their sons is named after Nobel laureate Subrahmanyan Chandrasekhar. He also spoke about the role of Indian professionals in the United States."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-blames-sheikh-hasina-india-2009-army-massacre-lastest-glbs-2828528-2025-12-01",
+      "headline": "Bangladesh panel claims Hasina ordered 2009 mutiny, India's destabilisation bidA panel was tasked with re-examining the Bangladesh Rifles revolt that erupted in Dhaka and spread nationwide. The two-day mutiny in 2009 left 74 people dead, including top military officers, only weeks after Sheikh Hasina returned to power."
     },
     {
       "sentiment": "positive",
@@ -221,13 +221,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-head-on-collision-two-government-buses-deaths-injuries-tirupathur-2828402-2025-11-30",
-      "headline": "11 dead, 40 injured in head-on collision between two buses in Tamil NaduThe injured were taken to Sivagangai Government Hospital, and police have launched an investigation into the cause of the crash."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-reaction-test-comeback-rumours-odi-india-vs-south-africa-2828494-2025-11-30",
-      "headline": "Virat Kohli reacts to Test comeback rumours, says will continue to play only ODIsIND vs SA: India stalwart Virat Kohli shut down the growing buzz around a possible Test return himself during the post-match presentation of India's Ranchi ODI against South Africa."
+      "url": "https://www.indiatoday.in/india/story/winter-session-parliament-lok-sabha-ranjya-sabha-bills-opposition-electoral-rolls-sir-delhi-blast-national-security-2828535-2025-12-01",
+      "headline": "Parliament Winter Session begins today, stormy start likely due to SIR face-offParliament's Winter Session is likely to witness a stormy start on Monday with the Opposition sharpening its arsenal to press for a discussion on the ecial Intensive Revision (SIR) as the government expressed its willingness to discuss any issue as per rules."
     },
     {
       "sentiment": "positive",
@@ -236,8 +231,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/south/story/coimbatore-man-kills-wife-posts-selfie-suspected-affair-tamil-nadu-2828359-2025-11-30",
-      "headline": "Coimbatore man kills wife, posts selfie with body calling it 'payment for betrayal'A man in Coimbatore allegedly killed his wife after suspecting her of an affair and then posted a chilling selfie with her body. Police arrested the accused, Balamurugan, soon after the incident and have begun an investigation."
+      "url": "https://www.indiatoday.in/india/story/gujarat-man-shot-dead-girlfriend-applies-vermilion-before-funeral-nanded-2828483-2025-11-30",
+      "headline": "Gujarat woman's family kills her boyfriend, she 'marries' his corpseA man in Gujarat was allegedly shot dead by his girlfriend's family for opposing their relationship. Before the funeral, the woman applied vermilion near his body, demanding the death penalty for her own family."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-pitch-invader-52nd-odi-century-135-vs-south-africa-ranchi-2828389-2025-11-30",
+      "headline": "Virat Kohli fan evades security, falls at his feet interrupting hundred celebrationVirat Kohli scored his 52nd ODI century during the first match against South Africa in Ranchi. A pitch invader interrupted his century celebration by falling at his feet."
     },
     {
       "sentiment": "positive",
@@ -246,13 +246,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-woman-stripped-assaulted-gunpoint-video-leak-threat-2828477-2025-11-30",
-      "headline": "Mumbai businesswoman stripped, molested at gunpoint, threatened with video leakA Mumbai businesswoman was allegedly stripped and assaulted at gunpoint by senior officials of a private company, who also filmed her. "
+      "url": "https://www.indiatoday.in/world/story/elon-musk-predicts-working-will-be-optional-in-less-than-20-years-with-ai-and-robotics-advances-2828503-2025-11-30",
+      "headline": "Working will be optional in 10-15 years: Elon Musk on work-hours debateSpeaking on Zerodha co-founder Nikhil Kamath's podcast People by WTF, Musk said this transformation could arrive in less than 20 years, may be as early as 10 to 15 years."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/gujarat-man-shot-dead-girlfriend-applies-vermilion-before-funeral-nanded-2828483-2025-11-30",
-      "headline": "Gujarat woman's family kills her boyfriend, she 'marries' his corpseA man in Gujarat was allegedly shot dead by his girlfriend's family for opposing their relationship. Before the funeral, the woman applied vermilion near his body, demanding the death penalty for her own family."
+      "url": "https://www.indiatoday.in/india/story/haryana-bodybuilder-beaten-to-death-for-objecting-to-harassment-of-girls-at-wedding-after-a-scuffle-2828308-2025-11-30",
+      "headline": "Haryana bodybuilder beaten to death for objecting to harassment of womenThe victim stopped a person named Rahul from making derogatory remarks towards women present at the wedding. As a result, Rahul, along with his friends, attacked him with lethal weapons."
     },
     {
       "sentiment": "positive",
@@ -266,13 +266,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/voter-roll-revision-extended-by-7-days-for-all-12-states-draft-list-to-be-released-on-december-16-2828286-2025-11-30",
-      "headline": "SIR extended by 7 days in all states, draft electoral list to be out\u00a0on\u00a0December\u00a016The Election Commission of India has extended the Special Intensive Revision schedule by a week in 12 States and Union Territories to ensure voters can verify their names in the electoral rolls. This move aims to enhance the accuracy and inclusiveness of voter lists ahead of upcoming elections.\r\n"
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-reaction-test-comeback-rumours-odi-india-vs-south-africa-2828494-2025-11-30",
+      "headline": "Virat Kohli reacts to Test comeback rumours, says will continue to play only ODIsIND vs SA: India stalwart Virat Kohli shut down the growing buzz around a possible Test return himself during the post-match presentation of India's Ranchi ODI against South Africa."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/congress-troubleshoots-after-editorial-defends-kerala-mla-rahul-mamkootathil-accused-of-sex-assault-2828482-2025-11-30",
-      "headline": "Congress troubleshoots after editorial defends Kerala MLA accused of sex assaultAn editorial in the Congress' Kerala mouthpiece Veekshanam defending suspended Palakkad MLA Rahul Mamkootathil sparked controversy. The article claimed Mamkootathil was a victim of a CPM conspiracy, prompting KPCC president Sunny Joseph to disown the piece and order corrections."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-head-on-collision-two-government-buses-deaths-injuries-tirupathur-2828402-2025-11-30",
+      "headline": "11 dead, 40 injured in head-on collision between two buses in Tamil NaduThe injured were taken to Sivagangai Government Hospital, and police have launched an investigation into the cause of the crash."
     },
     {
       "sentiment": "positive",
@@ -281,28 +281,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-547-28-11-2025",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-woman-stripped-assaulted-gunpoint-video-leak-threat-2828477-2025-11-30",
+      "headline": "Mumbai businesswoman stripped, molested at gunpoint, threatened with video leakA Mumbai businesswoman was allegedly stripped and assaulted at gunpoint by senior officials of a private company, who also filmed her. "
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/haryana-bodybuilder-beaten-to-death-for-objecting-to-harassment-of-girls-at-wedding-after-a-scuffle-2828308-2025-11-30",
-      "headline": "Haryana bodybuilder beaten to death for objecting to harassment of womenThe victim stopped a person named Rahul from making derogatory remarks towards women present at the wedding. As a result, Rahul, along with his friends, attacked him with lethal weapons."
+      "url": "https://www.indiatoday.in/india/south/story/coimbatore-man-kills-wife-posts-selfie-suspected-affair-tamil-nadu-2828359-2025-11-30",
+      "headline": "Coimbatore man kills wife, posts selfie with body calling it 'payment for betrayal'A man in Coimbatore allegedly killed his wife after suspecting her of an affair and then posted a chilling selfie with her body. Police arrested the accused, Balamurugan, soon after the incident and have begun an investigation."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/china-sedition-charges-hong-kong-wang-fuk-court-fire-probe-2828462-2025-11-30",
-      "headline": "China uses sedition charges to silence calls for fair probe into Hong Kong infernoChina is using sedition charges to suppress calls for transparency after the deadly Wang Fuk Court fire in Hong Kong. The tragedy, which killed 128 and left many missing, has intensified public anger and scrutiny of government oversight."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/netanyahu-presidential-pardon-request-corruption-trial-israel-glbs-2828531-2025-12-01",
+      "headline": "What to know about Netanyahu's 111-page request for a pardon in corruption trialIsraeli Prime Minister Benjamin Netanyahu has formally requested a presidential pardon amid his long-running corruption trial. He casted himself as the target of a \"deep state\" campaign designed to force him from office. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/5-times-ariana-and-cynthia-broke-the-net-with-bizarre-cringe-and-confusing-antics-2828267-2025-11-30",
       "headline": "5 times Ariana and Cynthia broke the net with bizarre, cringe and confusing\u00a0anticsAriana Grande and Cynthia Erivo delivered tons of unforgettable, meme-worthy moments during the Wicked: For Good press tour, from emotional interviews to bizarre red-carpet antics. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/elon-musk-predicts-working-will-be-optional-in-less-than-20-years-with-ai-and-robotics-advances-2828503-2025-11-30",
-      "headline": "Working will be optional in 10-15 years: Elon Musk on work-hours debateSpeaking on Zerodha co-founder Nikhil Kamath's podcast People by WTF, Musk said this transformation could arrive in less than 20 years, may be as early as 10 to 15 years."
     },
     {
       "sentiment": "negative",
@@ -311,18 +306,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/madhya-pradesh-cm-mohan-yadav-son-abhimanyu-yadav-marries-alongside-21-couples-at-ujjain-mass-wedding-event-2828362-2025-11-30",
-      "headline": "Madhya Pradesh CM's son marries alongside 21 couples at Ujjain mass wedding eventThe CM's family opted for a modest celebration, with a simple invitation card, traditional processions and no lavish displays. The event, designed to promote simplicity and social harmony, saw 21 other couples also tying the knot."
+      "url": "https://www.indiatoday.in/india/story/congress-troubleshoots-after-editorial-defends-kerala-mla-rahul-mamkootathil-accused-of-sex-assault-2828482-2025-11-30",
+      "headline": "Congress troubleshoots after editorial defends Kerala MLA accused of sex assaultAn editorial in the Congress' Kerala mouthpiece Veekshanam defending suspended Palakkad MLA Rahul Mamkootathil sparked controversy. The article claimed Mamkootathil was a victim of a CPM conspiracy, prompting KPCC president Sunny Joseph to disown the piece and order corrections."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/china-sedition-charges-hong-kong-wang-fuk-court-fire-probe-2828462-2025-11-30",
+      "headline": "China uses sedition charges to silence calls for fair probe into Hong Kong infernoChina is using sedition charges to suppress calls for transparency after the deadly Wang Fuk Court fire in Hong Kong. The tragedy, which killed 128 and left many missing, has intensified public anger and scrutiny of government oversight."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/vanessa-hudgens-cole-tucker-welcome-second-child-family-four-2828530-2025-12-01",
+      "headline": "Vanessa Hudgens, Cole Tucker welcome second child: What a wild ride labor isVanessa Hudgens and husband Cole Tucker recently welcomed their second child with a special post on social media. The announcement expands their family to four, with Hudgens sharing the news from her hospital bed."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/story/bollywood-producers-plea-against-cheque-bouncing-sentence-dismissed-2828460-2025-11-30",
       "headline": "Bollywood producer's plea against cheque bouncing sentence dismissedThe Mumbai Sessions Court has upheld the conviction of Bollywood producer Abdul Samee Siddiqui in a cheque bounce case. He has produced movies like 'Horn OK Please' and 'Halla Bol'."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/judi-dench-reveals-she-cant-recognise-people-anymore-due-to-vision-loss-2828403-2025-11-30",
-      "headline": "Judi Dench says she can't recognise people anymore due to vision lossCelebrated British actor Judi Dench, 90, has opened up about her worsening vision. She revealed that age-related macular degeneration has left her unable to recognise even close friends and colleagues. "
     }
   ],
   "sports": [
