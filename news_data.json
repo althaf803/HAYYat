@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/madhuri-dixit-shriram-nene-digital-media-family-health-wellness-2830318-2025-12-03",
+      "headline": "Madhuri Dixit says sons need not act; can be YouTubers like Dr Nene Actor Madhuri Dixit reflects on her family's engagement with YouTube, her husband's public profile, and her children's comfort on digital platforms, as she prepares for her latest series release."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/indias-most-streamed-artists-songs-albums-spotify-wrapped-2025-2830302-2025-12-03",
       "headline": "Arijit Singh tops Spotify Wrapped 2025 In India, also features in Global Top 10 Spotify Wrapped 2025 reveals Arijit Singh as India's top artist for the seventh consecutive year, with notable entries from independent musicians and a resurgence of older film albums in streaming charts. Pritam, Shreya Ghoshal and Mohit Suri also featured on the charts. "
     },
@@ -191,23 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/dharmendra-ashes-immersed-ganga-haridwar-deol-family-private-rituals-2830084-2025-12-03",
       "headline": "Dharmendra's ashes immersed at Haridwar's Har Ki Pauri Legendary actor Dharmendra's ashes were immersed in the Ganga at Haridwar's Har Ki Paur. The rituals were performed by his grandsons. The family maintained utmost privacy during the ceremony."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/akshay-kumar-to-return-to-tv-with-wheel-of-fortune-indian-version-source-2830082-2025-12-03",
-      "headline": "Akshay Kumar to return to TV with Wheel of Fortune Indian version: Source Akshay Kumar is making a grand return to Indian television as the host of the Indian version of the iconic American game show Wheel of Fortune. The actor previously judged seasons of Khatron Ke Khiladi and Masterchef India. "
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/indigo-faces-scrutiny-after-1232-flight-cancellations-in-november-delays-drop-in-on-time-performance-2830280-2025-12-03",
-      "headline": "1,232 IndiGo flight cancelled in November, aviation regulator probesThe Directorate General of Civil Aviation sought reasons from the airline over the cancellations of flight and delays in time."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pacts-on-health-trade-agriculture-media-cultural-exchange-to-be-signed-during-putins-india-visit-sources-2830243-2025-12-03",
       "headline": "Putin to visit India tomorrow: BrahMos, trade, media, agriculture on agendaPutin's first India visit since the Ukraine conflict, the trip includes a ceremonial welcome, bilateral summit with Prime Minister Narendra Modi, a business forum address and a state banquet."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/indigo-faces-scrutiny-after-1232-flight-cancellations-in-november-delays-drop-in-on-time-performance-2830280-2025-12-03",
+      "headline": "1,232 IndiGo flight cancelled in November, aviation regulator probesThe Directorate General of Civil Aviation sought reasons from the airline over the cancellations of flight and delays in time."
     },
     {
       "sentiment": "positive",
@@ -321,16 +321,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-deepika-padukone-attend-cousins-wedding-goa-family-moments-2830277-2025-12-03",
-      "headline": "Ranveer Singh turns emotional as he walks his sister down the aisle. WatchBollywood actors Ranveer Singh and Deepika Padukone recently attended a family wedding in Goa, engaging actively in the ceremonies and garnering attention from relatives and guests. Videos from the event have surfaced online, capturing the couple's participation in traditional rituals."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/madhuri-dixit-shriram-nene-digital-media-family-health-wellness-2830318-2025-12-03",
+      "headline": "Madhuri Dixit says sons need not act; can be YouTubers like Dr NeneActor Madhuri Dixit reflects on her family's engagement with YouTube, her husband's public profile, and her children's comfort on digital platforms, as she prepares for her latest series release."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/ready-or-not-2-trailer-samara-weaving-returns-to-gore-splattered-horror-comedy-2830261-2025-12-03",
-      "headline": "Ready or Not 2 trailer: Samara Weaving returns to gore-splattered, horror-comedyThe trailer for 'Ready or Not 2: Here I Come' was released on November 28, 2025. The film promises a violent and thrilling continuation featuring Samara Weaving, Elijah Wood, Sarah Michelle Gellar and others."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-deepika-padukone-attend-cousins-wedding-goa-family-moments-2830277-2025-12-03",
+      "headline": "Ranveer Singh turns emotional as he walks his sister down the aisle. WatchBollywood actors Ranveer Singh and Deepika Padukone recently attended a family wedding in Goa, engaging actively in the ceremonies and garnering attention from relatives and guests. Videos from the event have surfaced online, capturing the couple's participation in traditional rituals."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-2nd-odi-virat-kohli-player-mentor-ruturaj-partnership-gavaskar-praise-raipur-2830341-2025-12-03",
+      "headline": "Leader and mentor: Virat Kohli's double role in Raipur earns praise from Gavaskar Virat Kohli did more than score runs in the Raipur ODI. He steadied a nervous Ruturaj Gaikwad after a brutal first-ball bouncer from Marco Jansen, helping him settle before he struck his maiden ODI hundred. Sunil Gavaskar praised Kohli's leadership and mentorship during the key partnership."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-2nd-odi-kl-rahul-captain-reaction-finishing-dew-toss-raipur-2830333-2025-12-03",
+      "headline": "Jadeja the culprit? KL Rahul admits late-overs slump as India fail to defend 359 IND vs SA, 2nd ODI: South Africa's record chase exposed India's lack of a finishing kick and the impact of relentless dew, prompting KL Rahul to admit his side left crucial runs on the field in Raipur."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-2nd-odi-raipur-dew-virat-kohli-ruturaj-gaikwad-aiden-markram-2830293-2025-12-03",
@@ -378,13 +388,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-century-odi-addicted-former-cricketers-reaction-india-vs-south-africa-raipur-2830210-2025-12-03",
-      "headline": "Virat Kohli addicted to scoring centuries: Cricket world celebrates 53rd ODI 100 IND vs SA: Virat Kohli's back-to-back centuries have reasserted his dominance in ODI cricket at the perfect moment. With a World Cup year approaching, the King looks firmly back in his most unstoppable rhythm."
+      "url": "https://www.indiatoday.in/sports/cricket/story/aiden-markram-century-india-vs-south-africa-raipur-odi-2830263-2025-12-03",
+      "headline": "Aiden Markram first visiting SA opener to hit hundred vs India in a decade Aiden Markram scored a superb 110 to become the first South African opener in ten years to make an ODI century in India. His dismissal marked a turning point as India regained control in a high-scoring match."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-unveils-india-t20-world-cup-jersey-2026-heritage-design-2830159-2025-12-03",
-      "headline": "Rohit Sharma unveils India's new jersey for 2026 T20 World Cup Rohit Sharma unveiled India's new jersey for the 2026 T20 World Cup during the mid-innings break of the second ODI against South Africa in Raipur on Wednesday."
+      "url": "https://www.indiatoday.in/sports/video/special-report-virat-kohlis-52nd-odi-century-and-roadmap-to-2027-world-cup-ytvd-2830238-2025-12-03",
+      "headline": "Virat Kohli's 53rd ODI century and roadmap to 2027 World Cup IND vs SA: Virat Kohli scored his 53rd ODI hundred in Raipur on Wednesday. The former captain hit back-to-back hundreds against South Africa, raising the hopes of his place in the 2027 ODI World Cup squad. "
     },
     {
       "sentiment": "positive",
@@ -404,12 +414,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-century-odi-addicted-former-cricketers-reaction-india-vs-south-africa-raipur-2830210-2025-12-03",
-      "headline": "Virat Kohli addicted to scoring centuries: Cricket world celebrates 53rd ODI 100 IND vs SA: Virat Kohli's back-to-back centuries have reasserted his dominance in ODI cricket at the perfect moment. With a World Cup year approaching, the King looks firmly back in his most unstoppable rhythm."
+      "headline": "Virat Kohli addicted to scoring centuries: Cricket world celebrates 53rd ODI 100IND vs SA: Virat Kohli's back-to-back centuries have reasserted his dominance in ODI cricket at the perfect moment. With a World Cup year approaching, the King looks firmly back in his most unstoppable rhythm."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-unveils-india-t20-world-cup-jersey-2026-heritage-design-2830159-2025-12-03",
-      "headline": "Rohit Sharma unveils India's new jersey for 2026 T20 World Cup Rohit Sharma unveiled India's new jersey for the 2026 T20 World Cup during the mid-innings break of the second ODI against South Africa in Raipur on Wednesday."
+      "headline": "Rohit Sharma unveils India's new jersey for 2026 T20 World CupRohit Sharma unveiled India's new jersey for the 2026 T20 World Cup during the mid-innings break of the second ODI against South Africa in Raipur on Wednesday."
     },
     {
       "sentiment": "positive",
@@ -495,16 +505,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-fitness-update-india-south-africa-t20i-series-2025-2829890-2025-12-03",
       "headline": "Shubman Gill's injury rehab timeline: Batter set for final test on December 5India opener Shubman Gill is on track with his neck injury recovery ahead of the South Africa T20I series. His final fitness clearance hinges on a Return to Play match scheduled for December 5."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-test-retirement-mohammed-kaif-comments-india-vs-south-africa-2829865-2025-12-03",
-      "headline": "Kohli won't come back to Tests now: Kaif rules out retirement U-turn for starFormer cricketer Mohammed Kaif feels that Virat Kohli will never make a retirement U-turn in Test cricket. There were rumours that BCCI were thinking about bringing back Kohli into the long format after recent results. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/scott-boland-on-horrendous-spell-in-ashes-test-perth-2829840-2025-12-03",
-      "headline": "How Boland bounced back from a horrific 1st innings in Perth? Pacer revealsScott Boland bounced back from a tough first innings in the first Ashes Test against England. He went on to pick a four-wicket haul in the second innings, playing a key role in Australia's win."
     }
   ],
   "education": [
