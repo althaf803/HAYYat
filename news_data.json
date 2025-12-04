@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-19-mid-week-eviction-malti-chahar-eliminated-before-grand-finale-2830997-2025-12-05",
+      "headline": "Bigg Boss 19 Ep 103: Malti Chahar eliminated; Top 5 finalists revealed Bigg Boss 19's 103rd episode featured a surprise eviction, emotional revelations, and the announcement of finalists as the reality show nears its conclusion."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/kartik-aaryan-family-wedding-celebration-mumbai-sister-kritika-traditional-ceremony-2830966-2025-12-04",
       "headline": "Kartik Aaryan grooves to Lollipop Lagelu at sister's sangeet. Watch Actor Kartik Aaryan's sister Kritika Tiwari tied the knot in Mumbai, with the family marking the occasion through music and dance, accompanied by close friends and relatives."
@@ -191,18 +196,13 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/entertainment/television/story/jiohotstar-this-week-the-bad-guys-2-dies-irae-and-more-2830648-2025-12-04",
       "headline": "JioHotstar this week: The Bad Guys 2, Dies Irae and more This week, JioHotsar offer a diverse lineup featuring coming-of-age drama, horror thrillers, action-packed sequels, and family mysteries. From Griffin in Summer to Dies Irae and The Bad Guys 2, viewers can pick from feel-good stories to dark, gripping worlds."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kriti-sanon-sister-nupur-to-marry-stebin-ben-in-january-venue-not-finalised-2830623-2025-12-04",
-      "headline": "Kriti Sanon's sister Nupur to marry Stebin Ben in January, venue not finalised Kriti Sanon's sister Nupur Sanon is reportedly set to marry singer Stebin Ben in January. While Udaipur is being considered, the family is exploring multiple venues before finalising details."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/550-indigo-flights-cancelled-today-airline-apologises-for-widespread-disruption-2830991-2025-12-04",
-      "headline": "550 IndiGo flights cancelled today, airline apologises for widespread disruptionThe operational inconvenience continues for one of the premium Indian carriers, IndiGo, as 550 flights got cancelled on Thursday."
+      "headline": "550 IndiGo flights cancelled, airline apologises for widespread disruptionThe operational inconvenience continues for one of the premium Indian carriers, IndiGo, as 550 flights were cancelled on Thursday."
     },
     {
       "sentiment": "positive",
@@ -211,8 +211,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/putin-rejects-russia-return-g8-prefers-brics-g20-2830964-2025-12-04",
-      "headline": "But India is 3rd in purchasing power: Putin shades G7, rules out Russia G8 returnRussian President Vladimir Putin, who is in India on a two-day visit, said he had personally stopped attending G8 meetings long before the fallout over Ukraine and said that, in his view, the grouping no longer reflects today's economic realities."
+      "url": "https://www.indiatoday.in/world/story/everything-ends-only-god-eternal-putin-on-viral-longevity-chat-with-xi-jinping-sco-summit-china-video-2830982-2025-12-04",
+      "headline": "Everything ends, only God eternal: Putin on viral longevity chat with XiResponding to a question sparked by his viral hot-mic conversation with China's Xi Jinping, Putin said longevity can be extended \"100%\" through advancements in healthcare and AI-driven drug development."
     },
     {
       "sentiment": "positive",
@@ -237,7 +237,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/vladimir-putin-india-visit-live-updates-india-today-world-exclusive-interview-russia-india-ties-pm-modi-meeting-in-delhi-trade-defence-talks-private-dinner-2830531-2025-12-04",
-      "headline": "Live: Modi-Putin bilateral talks tomorrow, pacts on trade, defence, energy on tableRussian President Putin in India Live Updates: Russian President Vladimir Putin landed in Delhi on Thursday evening for a two-day state visit to India for the 23rd India-Russia Annual Summit. He landed at Delhi's Palam airport where Prime Minister Narendra Modi received him with a hug and a handshake. The two leaders then sat in the same car and left the airport. PM Modi and President Putin then headed to the Prime Minister's official residence at 7, Lok Kalyan Marg for dinner. \r\nDuring the visit, Putin will hold talks with PM Modi, focusing primarily on trade, investment, economy and defence. President Droupadi Murmu will also receive him and host a state banquet. Putin is likely to be accompanied by senior officials from the Russian government as well as leading figures from the country's business community on the trip. Stay tuned to IndiaToday.in for the latest updates."
+      "headline": "Live: Modi-Putin bilateral talks today, pacts on trade, defence, energy on tableRussian President Putin in India Live Updates: Russian President Vladimir Putin landed in Delhi on Thursday evening for a two-day state visit to India for the 23rd India-Russia Annual Summit. He landed at Delhi's Palam airport where Prime Minister Narendra Modi received him with a hug and a handshake. The two leaders then sat in the same car and left the airport. PM Modi and President Putin then headed to the Prime Minister's official residence at 7, Lok Kalyan Marg for dinner. \r\nDuring the visit, Putin will hold talks with PM Modi, focusing primarily on trade, investment, economy and defence. President Droupadi Murmu will also receive him and host a state banquet. Putin is likely to be accompanied by senior officials from the Russian government as well as leading figures from the country's business community on the trip. Stay tuned to IndiaToday.in for the latest updates."
     },
     {
       "sentiment": "positive",
