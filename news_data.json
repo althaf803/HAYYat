@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/dhurandhar-hindi-cinema-violence-political-trauma-national-wounds-2831605-2025-12-05",
+      "headline": "Dhurandhar: Can Aditya Dhar-style cinema just be termed rage-bait or is it more? Dhurandhar portrays India's political trauma through unflinching violence. The film forces audiences to confront pain and seek justice beyond spectacle."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/michelle-pfeiffer-oh-what-fun-prime-video-holiday-film-review-2831545-2025-12-05",
       "headline": "Oh. What. Fun. review: A star-powered Christmas caper that loses its way Michelle Pfeiffer leads Oh. What. Fun. in a festive film with charm and chaos. Despite strong performances, the film's script struggles to deliver emotional impact."
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/spotify-india-wrapped-reunites-emraan-hashmi-raghav-juyal-viral-promotional-campaign-2831213-2025-12-05",
       "headline": "After Murder track, Raghav Juyal croons another Emraan Hashmi hit in new ad. Watch After impressing fans with their camaraderie in The Ba***ds of Bollywood, Emraan Hashmi and Raghav Juyal reunited for a new ad."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/stephen-movie-review-psychological-thriller-serial-killer-mithun-balaji-2830709-2025-12-05",
-      "headline": "Stephen movie review: A psychological thriller that spins out of controlRelease Date:Fri Dec 05, 2025 Stephen movie review: Directed by Mithun Balaji, Stephen is a psychological crime thriller featuring Gomathi Shankar, Smruti Venkat and Michael in key roles. The film delves deep into the psyche of a serial killer and what contributed to it."
     }
   ],
   "general news": [
@@ -206,18 +206,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/vladimir-putin-india-visit-live-updates-india-today-world-exclusive-interview-russia-india-ties-pm-modi-meeting-in-delhi-trade-defence-talks-private-dinner-2830531-2025-12-04",
-      "headline": "Live: Putin set to leave for Russia after state dinner with PM at Rashtrapati BhavanRussian President Putin in India Live Updates: Prime Minister Narendra Modi hosted Russian President Vladimir Putin in New Delhi, reiterating that \"India is on the side of peace\" amid the Ukraine war. The leaders reviewed trade ties, with Modi expressing confidence that the Rs 100-billion target will be achieved ahead of schedule. At the India\u2013Russia Business Forum, Modi urged Russian firms to \"Make in India\". In a symbolic cultural gesture, he gifted Putin a Russian translation of the Bhagavad Gita, reflecting India's broader effort to share its literary and spiritual heritage globally. Stay tuned to IndiaToday.in for the latest updates."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/taliban-countering-terror-vladimir-putin-junks-pakistan-narrative-afghanistan-ttp-tehrik-e-taliban-balochistan-kp-terrorist-2831544-2025-12-05",
       "headline": "Putin destroys Pak narrative, says Taliban combatting terrorismRussian President Vladimir Putin, in an exclusive interview with India Today Group, said that the Taliban in Afghanistan were a reality. He said the Taliban regime was combating terrorism. With this, Putin destroyed Islamabad's narrative of Afghan Taliban's role in terrorism in Pakistani territory, in which it tried to show an Indian role as well."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/surprising-that-vladimir-putin-dinner-invite-was-accepted-congress-leader-slams-shashi-tharoor-2831576-2025-12-05",
-      "headline": "Surprising that Putin dinner invite was accepted: Congress leader slams TharoorFollowing Shashi Tharoor's invitation to attend Putin's dinner at the Rashtrapati Bhavan, Congress's Pawan Khera expressed astonishment, saying that the Congress MP should not have accepted the invitation when the leaders of his own party were not invited."
+      "url": "https://www.indiatoday.in/sports/story/after-commonwealth-games-ahmedabad-to-host-olympics-in-2036-says-amit-shah-2831602-2025-12-05",
+      "headline": "After Commonwealth Games, Ahmedabad to host Olympics in 2036, says Amit ShahAmit Shah says Ahmedabad should prepare for a bigger global stage as he expresses confidence the city will secure the 2036 Olympics after winning the 2030 Commonwealth Games, with major venues already rising."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/vladimir-putin-india-visit-live-updates-india-today-world-exclusive-interview-russia-india-ties-pm-modi-meeting-in-delhi-trade-defence-talks-private-dinner-2830531-2025-12-04",
+      "headline": "Live: Putin leaves for Russia after state dinner with PM Modi at Rashtrapati BhavanRussian President Putin in India Live Updates: Prime Minister Narendra Modi hosted Russian President Vladimir Putin in New Delhi, reiterating that \"India is on the side of peace\" amid the Ukraine war. The leaders reviewed trade ties, with Modi expressing confidence that the Rs 100-billion target will be achieved ahead of schedule. At the India\u2013Russia Business Forum, Modi urged Russian firms to \"Make in India\". In a symbolic cultural gesture, he gifted Putin a Russian translation of the Bhagavad Gita, reflecting India's broader effort to share its literary and spiritual heritage globally. Stay tuned to IndiaToday.in for the latest updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/the-lowdown/story/how-us-cold-war-blunder-pushed-india-into-soviet-arms-and-why-washington-refuses-to-learn-2831461-2025-12-05",
+      "headline": "How cold war blunder pushed India into Soviet arms and why US refuses to learnUS favouritism toward Pakistan in the 1950s, driven by anti-Soviet fears, shattered India's trust, forging an Indo-Soviet alliance amid Nehru's non-alignment. History rhymes with Trump's tariff tensions."
     },
     {
       "sentiment": "positive",
@@ -226,8 +231,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/surprising-that-vladimir-putin-dinner-invite-was-accepted-congress-leader-slams-shashi-tharoor-2831576-2025-12-05",
+      "headline": "Surprising that Putin dinner invite was accepted: Congress leader slams TharoorFollowing Shashi Tharoor's invitation to attend Putin's dinner at the Rashtrapati Bhavan, Pawan Khera expressed astonishment, saying that the Congress MP should not have accepted the invitation when the leaders of his own party were not invited."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/reviews/story/dhurandhar-review-ranveer-singh-leads-but-akshaye-khanna-rules-this-labyrinth-of-war-politics-2831261-2025-12-05",
       "headline": "Dhurandhar review: Ranveer leads, but Akshaye rules this labyrinth of war, politicsRelease Date:Fri Dec 05, 2025Dhurandhar is Aditya Dhar's most politically assertive film, tracing India's covert operations through real historical tragedies. Ranveer Singh leads with conviction, but Akshaye Khanna delivers the most compelling performance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/information/story/heliconia-the-special-plant-noticed-during-pm-modis-meeting-with-putin-2831274-2025-12-05",
+      "headline": "Heliconia: The special plant noticed during PM Modi's meeting with PutinA quiet detail from the Modi\u2013Putin meeting grabbed unexpected attention when viewers noticed a striking plant placed right behind the two leaders, sparking curiosity about its meaning and symbolism."
     },
     {
       "sentiment": "positive",
@@ -241,13 +256,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/information/story/heliconia-the-special-plant-noticed-during-pm-modis-meeting-with-putin-2831274-2025-12-05",
-      "headline": "Heliconia: The special plant noticed during PM Modi's meeting with PutinA quiet detail from the Modi\u2013Putin meeting grabbed unexpected attention when viewers noticed a striking plant placed right behind the two leaders, sparking curiosity about its meaning and symbolism."
+      "url": "https://www.indiatoday.in/india/story/lot-changed-but-putins-raj-kapoor-mention-to-highlight-india-russia-friendship-2831535-2025-12-05",
+      "headline": "Lot changed but...: Putin's Raj Kapoor mention to highlight India-Russia friendshipThe Russian President attended the launch of RT India news network in New Delhi on Friday, where he extensively talked about the Russia-India bilateral ties over the decades."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lot-changed-but-putins-raj-kapoor-mention-to-highlight-india-russia-friendship-2831535-2025-12-05",
-      "headline": "Lot changed but...: Putin's Raj Kapoor mention to highlight India-Russia friendshipThe Russian President attended the launch of RT India news network in New Delhi on Friday, where he extensively talked about the Russia-India bilateral ties over the decades."
+      "url": "https://www.indiatoday.in/science/story/supermoon-2025-cold-moon-captivates-skygazers-india-bright-large-lunar-display-2831374-2025-12-05",
+      "headline": "Last supermoon of 2025: Cold Moon shines brighter than everThe final supermoon of the year appeared on December 5, offering a rare view as the Cold Moon rose brighter and larger than usual, visible across much of the globe."
     },
     {
       "sentiment": "negative",
@@ -261,13 +276,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/supermoon-2025-cold-moon-captivates-skygazers-india-bright-large-lunar-display-2831374-2025-12-05",
-      "headline": "Last supermoon of 2025: Cold Moon shines brighter than everThe final supermoon of the year appeared on December 5, offering a rare view as the Cold Moon rose brighter and larger than usual, visible across much of the globe."
+      "url": "https://www.indiatoday.in/india/story/assam-tea-to-kashmir-saffron-cutural-touch-in-pm-modis-gifts-to-russias-putin-2831574-2025-12-05",
+      "headline": "Assam tea to Kashmir saffron: Cutural touch in PM Modi's gifts\u00a0to\u00a0Russia's PutinPrime Minister Narendra Modi presented a thoughtful selection of culturally rich gifts to Russian President Vladimir Putin during his visit to New Delhi, highlighting India's heritage and craftsmanship. These offerings symbolise the deep ties and shared values between India and Russia, blending tradition with diplomacy."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/assam-tea-to-kashmir-saffron-cutural-touch-in-pm-modis-gifts-to-russias-putin-2831574-2025-12-05",
-      "headline": "Assam tea to Kashmir saffron: Cutural touch in PM Modi's gifts\u00a0to\u00a0Russia's PutinPrime Minister Narendra Modi presented a thoughtful selection of culturally rich gifts to Russian President Vladimir Putin during his visit to New Delhi, highlighting India's heritage and craftsmanship. These offerings symbolise the deep ties and shared values between India and Russia, blending tradition with diplomacy."
+      "url": "https://www.indiatoday.in/movies/reviews/story/mammootty-kalamkaval-review-psychological-thriller-malayalam-crime-drama-2831364-2025-12-05",
+      "headline": "Kalamkaval review: Mammootty transforms into monster, Vinayakan anchors thrillerRelease Date:Fri Dec 05, 2025Kalamkaval movie review: Director Jithin K Jose's crime drama, featuring Mammootty and Vinayakan, is a gripping thriller about a psychopathic killer. With exceptional performances and some delicious twists along the way, the film could have benefited from a crisper screenplay."
     },
     {
       "sentiment": "positive",
@@ -280,14 +295,14 @@
       "headline": "Whether Pahalgam or Moscow: Putin by his side, PM's message on terrorModi-Putin meet: By linking the Pahalgam and the Moscow attacks, PM Modi made India's stance on terror unmistakably clear as Russian President Putin stood by his side."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/mammootty-kalamkaval-review-psychological-thriller-malayalam-crime-drama-2831364-2025-12-05",
-      "headline": "Kalamkaval review: Mammootty transforms into monster, Vinayakan anchors thrillerRelease Date:Fri Dec 05, 2025Kalamkaval movie review: Director Jithin K Jose's crime drama, featuring Mammootty and Vinayakan, is a gripping thriller about a psychopathic killer. With exceptional performances and some delicious twists along the way, the film could have benefited from a crisper screenplay."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-toothpaste-ad-rahul-dravid-oral-health-engagement-ring-missing-2831428-2025-12-05",
       "headline": "Smriti shares first post after wedding delay, fans spot missing engagement ringSmriti Mandhana ends social media silence with a toothpaste promotional video. Fans notice her missing engagement ring sparking questions about the shoot timing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/ultrasound-uncover-serious-health-risks-blindness-stroke-cosmetic-face-fillers-2831342-2025-12-05",
+      "headline": "Scans uncover serious health risks like blindness, stroke from cosmetic fillersOne of the most serious complications is something called vascular occlusion. This happens when filler accidentally enters or presses on a blood vessel and blocks blood flow. Without proper blood supply, skin and tissues can become damaged."
     },
     {
       "sentiment": "negative",
@@ -300,24 +315,9 @@
       "headline": "H-1B programme being used by average grads: Former US visa officerFormer US visa official Simon Hankinson wrote in his Fox News op-ed that although the H-1B system was intended for highly skilled \"speciality\" professionals, it was being used by average college graduates. He further argued that the H-1B programme had major flaws and called for reforms."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/ultrasound-uncover-serious-health-risks-blindness-stroke-cosmetic-face-fillers-2831342-2025-12-05",
-      "headline": "Scans uncover serious health risks like blindness, stroke from cosmetic fillersOne of the most serious complications is something called vascular occlusion. This happens when filler accidentally enters or presses on a blood vessel and blocks blood flow. Without proper blood supply, skin and tissues can become damaged."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/indigo-cancellation-kerala-flyer-confronts-staff-as-congress-takes-dig-at-centre-2831300-2025-12-05",
       "headline": "Meri beti ko pad chahiye: Man shouts at airline staff; Congress calls him outOne of the many passengers stranded at an airport in Kerala was seen visibly upset and shouting at the airline staff, saying, \"Sister, mereko pad chahiye.\" Slamming the passenger, the Kerala Congress took to X and wrote that his anger should be directed at the Civil Aviation Ministry rather than the woman at the counter."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/russia-president-vladimir-putin-delhi-first-india-trip-2000-nuclear-nudge-taj-mahal-vajpayee-mumbai-bhabha-atomic-2830649-2025-12-05",
-      "headline": "Wah Taj, and a nuclear nudge: How Putin's first India visit gave a pat to PokhranAs Russian President Vladimir Putin landed in New Delhi on Thursday, the moment inevitably looped back to his very first India trip a quarter-century ago. In 2000, a 47-year-old new Russian president arrived in winter-soaked Delhi to reboot an old partnership. The 2000 visit saw him do a namaste in Parliament, stroll through the Taj Mahal, and deliver a quiet nuclear nudge to India by posing in front of the nuclear reactor for Pokhran tests."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/netflix-to-acquire-warner-bros-discoverys-studios-streaming-unit-in-72-billion-deal-2831434-2025-12-05",
-      "headline": "Netflix to buy Warner Bros Discovery's studios, streaming unit in $72 billion dealNetflix has agreed to buy Warner Bros Discovery's TV, film and streaming businesses, bringing the iconic studio under its control."
     },
     {
       "sentiment": "positive",
@@ -331,6 +331,21 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/india-vs-south-africa-ryan-ten-doeschate-press-conference-video-desperate-to-win-2831618-2025-12-05",
+      "headline": "India desperate to win ODI series vs South Africa: Assistant coach Ryan ten Doeschate IND vs SA: India assistant coach Ryan ten Doeschate emphasised that the team is carrying a sense of desperation to win the ODI series against the Proteas, and will go all-out in the Vizag decider to turn their fate around."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/joe-root-maiden-ashes-century-australia-gabba-breakthrough-2831616-2025-12-05",
+      "headline": "Joe Root on maiden Ashes century Down Under: Clear plans, backing current form Joe Root finally ends a 12-year wait for an Ashes century in Australia with an unbeaten 135 at the Gabba, lifting England from 5 for 2 and reminding the cricket world why his clarity and class endure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/after-commonwealth-games-ahmedabad-to-host-olympics-in-2036-says-amit-shah-2831602-2025-12-05",
+      "headline": "After Commonwealth Games, Ahmedabad to host Olympics in 2036, says Amit Shah Amit Shah says Ahmedabad should prepare for a bigger global stage as he expresses confidence the city will secure the 2036 Olympics after winning the 2030 Commonwealth Games, with major venues already rising."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-3rd-odi-washington-sundar-role-indian-team-ryan-ten-doeschate-reveals-details-2831598-2025-12-05",
@@ -374,17 +389,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sa20-prep-kallis-south-africa-world-cup-india-missing-trick-2831392-2025-12-05",
-      "headline": "Kallis says SA20 gives South Africa perfect World Cup prep: Is India missing a trick? With the SA20 ending days before the World Cup and India taking a different route, how these contrasting build-ups shape the 2026 tournament remains to be seen."
+      "headline": "Kallis says SA20 gives South Africa perfect World Cup prep: Is India missing a trick?With the SA20 ending days before the World Cup and India taking a different route, how these contrasting build-ups shape the 2026 tournament remains to be seen."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-clinches-tri-series-title-six-wicket-win-sri-lanka-rawalpindi-2831338-2025-12-05",
-      "headline": "Pakistan's Fakhar Zaman fined by ICC for on-field antics at Tri-series final Shaheen Afridi and Mohammad Nawaz claimed three wickets each to engineer Sri Lanka's dramatic collapse, before Babar Azam led a measured chase to secure Pakistan's six-wicket victory in the Tri-Series final at Rawalpindi."
+      "headline": "Pakistan's Fakhar Zaman fined by ICC for on-field antics at Tri-series finalShaheen Afridi and Mohammad Nawaz claimed three wickets each to engineer Sri Lanka's dramatic collapse, before Babar Azam led a measured chase to secure Pakistan's six-wicket victory in the Tri-Series final at Rawalpindi."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-nandre-burger-toni-de-zorzi-injury-scans-visakhapatnam-odi-2831325-2025-12-05",
-      "headline": "IND vs SA: Nandre Burger and Tony de Zorzi set for injury scans ahead of Vizag ODI IND vs SA: South Africa face an anxious wait on Nandre Burger and Tony de Zorzi ahead of the Vizag decider. Their scan results could shape team balance in the must-win ODI against India."
+      "headline": "IND vs SA: Nandre Burger and Tony de Zorzi set for injury scans ahead of Vizag ODIIND vs SA: South Africa face an anxious wait on Nandre Burger and Tony de Zorzi ahead of the Vizag decider. Their scan results could shape team balance in the must-win ODI against India."
     },
     {
       "sentiment": "positive",
@@ -465,16 +480,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-100-hundreds-stats-odi-world-cup-sachin-tendulkar-record-2831045-2025-12-05",
       "headline": "Can Virat Kohli reach 100 hundreds? The dream vs the reality in numbersAt 84 centuries, Virat Kohli stands at the edge of cricket's last great mountain. His twin tons against South Africa have revived a dream once fading. But can belief, form and time align for one final miracle?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/andre-russell-breaks-silence-on-shock-ipl-retirement-ahead-of-2026-auction-2831040-2025-12-05",
-      "headline": "Andre Russell breaks silence on shock IPL retirement: Here's what really happenedWest Indies all-rounder Andre Russell has finally opened up on his shocking retirement from the Indian Premier League (IPL) ahead of the 2026 edition of the tournament. Russell was released by Kolkata Knight Riders (KKR) ahead of the auction for upcoming edition."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/average-joe-to-not-a-bad-root-england-star-aussie-media-gabba-ashes-hundred-2830990-2025-12-04",
-      "headline": "Average Joe to Not a Bad Root: England star makes Aussie media eat their wordsAshes: Before the Gabba hundred, Joe Root had been labelled \"Average Joe\" by the West Australian newspaper, but by Friday morning the same publication had performed a swift U-turn, splashing \"He's not a bad Root after all\" across its front page."
     }
   ],
   "education": [
