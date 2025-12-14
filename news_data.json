@@ -104,8 +104,13 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mana-shankara-vara-prasad-garu-chiranjeevi-locks-sankranthi-release-for-his-next-2835660-2025-12-14",
+      "headline": "Mana Shankara Vara Prasad Garu: Chiranjeevi locks Sankranthi release for his next The action-comedy film Mana Shankara Vara Prasad Garu starring Chiranjeevi is set for a Sankranthi release. The film also stars Nayanthara as the female opposite."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/arjun-rampal-announces-engagement-to-longtime-partner-gabriella-demetriades-2835645-2025-12-14",
-      "headline": "Arjun Rampal announces engagement to longtime partner Gabriella Demetriades Actor Arjun Rampal and fashion designer Gabriella Demetriades have confirmed their engagement. They opened up about the new phrase of their relationship on Rhea Chakraborty's podcast."
+      "headline": "Arjun Rampal announces engagement to longtime partner Gabriella Demetriades Actor Arjun Rampal has announced engagement to his longtime partner and fashion designer Gabriella Demetriades. The couple opened up about the new phase of their relationship on Rhea Chakraborty's podcast."
     },
     {
       "sentiment": "positive",
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-gives-197-million-bonus-to-eras-tour-team-their-reaction-goes-viral-2835403-2025-12-13",
       "headline": "Taylor Swift gives $197 million bonus to Eras Tour team. Their reaction goes viral Taylor Swift handed out more than a staggering $197 million in bonuses to her crew at the end of the Eras Tour. The behind-the-scenes moment as shown in new documentary footage, has since gone viral. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/akhanda-2-box-office-day-1-nandamuri-balakrishna-film-has-strong-start-crosses-rs-30-crore-2835390-2025-12-13",
-      "headline": "Akhanda 2 box office Day 1: Balakrishna film has strong start, crosses Rs 30 crore Nandamuri Balakrishna's film Akhanda 2 saw a strong box office debut following a week-long delay. The sequel to the 2021 action film overcame last-minute hurdles to reach audiences and record impressive first-day earnings."
     }
   ],
   "general news": [
@@ -206,43 +206,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bjp-attacks-mamata-banerjee-over-chaos-at-messis-kolkata-event-calling-it-an-insult-to-bengal-and-football-2835448-2025-12-13",
-      "headline": "Insult to Bengal: BJP, Trinamool trade blame over Messi's Kolkata event chaosAfter Messi left the Salt Lake Stadium after just 10 minutes, disappointing football enthusiasts who bought expensive tickets to see Messi, fans resorted to vandalism damaging stadium property."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/2-killed-in-shooting-at-brown-university-during-final-exams-trump-expresses-grief-glbs-2835621-2025-12-14",
       "headline": "2 killed, 8 injured in shooting at Brown University, Trump says FBI on sceneAt least two people were killed and eight critically injured in a shooting at Brown University during exams as police searched for a suspect and ordered a campus shelter-in-place Saturday afternoon."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/kerala-local-body-panchayat-election-results-udf-gains-bjp-rise-ldf-losses-corporations-municipality-cpm-2835451-2025-12-13",
-      "headline": "Nothing right for the Left in Kerala local body polls. What it means for 2026?The Kerala local body election results signal a clear shift ahead of the 2026 Assembly polls, with the Left facing widespread erosion, the Congress-led alliance staging a major resurgence across urban and rural Kerala, and the BJP expanding its footprint. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-3rd-t20i-preview-dharamshala-experiments-gill-suryakumar-2835586-2025-12-14",
-      "headline": "IND vs SA 3rd T20I: Runs, risks and experiments to continue in cold Dharamshala?India vs South Africa 3rd T20I preview: The experiments within the Indian team is expected to continue as they take on South Africa in chilly Dharamshala on Sunday, December 13. With pressure mounting on Suryakumar and Gill, can India find the right answers to all their questions against an upbeat Proteas side?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/two-us-soldiers-civilian-killed-in-isis-ambush-in-syria-says-american-defence-officials-2835599-2025-12-13",
-      "headline": "2 US soldiers, civilian killed in ISIS ambush in Syria; Trump vows retaliationTwo US soldiers and an American civilian were killed, and several others wounded in an ISIS ambush near Palmyra, Syria. President Trump vowed \"serious retaliation\" against the attackers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/arjun-rampal-announces-engagement-to-longtime-partner-gabriella-demetriades-2835645-2025-12-14",
-      "headline": "Arjun Rampal announces engagement to longtime partner Gabriella DemetriadesActor Arjun Rampal and fashion designer Gabriella Demetriades have confirmed their engagement. They opened up about the new phrase of their relationship on Rhea Chakraborty's podcast."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/wwe/story/john-cena-wwe-retirement-gunther-saturday-nights-main-event-washington-2835646-2025-12-14",
-      "headline": "Cena ends WWE chapter with gritty loss vs Gunther at Saturday Night's Main EventSaturday Night's Main event: John Cena's legendary WWE career has come to an end as he lost to Gunther via submission on Sunday, December 14. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/vips-first-fans-later-lionel-messi-goat-tours-kolkata-flop-exposed-misplaced-priorities-2835623-2025-12-14",
-      "headline": "VIPs first, fans later: How Messi tour's Kolkata flop exposed misplaced prioritiesLionel Messi's presence could not mask what unfolded in Kolkata. The event laid bare a system where optics mattered more than organisation, and fans paid the price for failures not of their making."
     },
     {
       "sentiment": "positive",
@@ -251,13 +216,28 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/gujarat-couple-child-trying-to-migrate-to-portugal-held-hostage-in-libya-report-glbs-2835622-2025-12-14",
-      "headline": "Gujarat couple, child trying to migrate to Portugal, held hostage in Libya: ReportA couple from Gujarat's Mehsana district and their three-year-old daughter were allegedly taken hostage in Libya while trying to migrate to Portugal. Kidnappers are demanding a ransom of Rs 2 crore."
+      "url": "https://www.indiatoday.in/sports/football/story/vips-first-fans-later-lionel-messi-goat-tours-kolkata-flop-exposed-misplaced-priorities-2835623-2025-12-14",
+      "headline": "VIPs first, fans later: How Messi tour's Kolkata flop exposed misplaced prioritiesLionel Messi's presence could not mask what unfolded in Kolkata. The event laid bare a system where optics mattered more than organisation, and fans paid the price for failures not of their making."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/keep-your-little-ones-cozy-this-winter-with-amazon-everyday-essentials-2833300-2025-12-09",
-      "headline": "Keep Your Little Ones Cozy This Winter with Amazon Everyday EssentialsWhether you're looking to care for little ones or find the perfect gift, this collection of baby and kids' essentials brings together nourishment, comfort, and thoughtful design."
+      "url": "https://www.indiatoday.in/sunday-special/story/house-party-with-mixologists-bartender-service-home-drinking-culture-india-alcohol-new-year-booking-2835005-2025-12-14",
+      "headline": "Dial a bar, raise your house-party game. Bartenders for just Rs 2,000Professional bartenders and mixologists are elevating India's house party scene. Bring one in and give your party an instant, caramel-popcorn-level glow-up. Across metros, and even in smaller cities like Jabalpur and Nagpur, you can dial a bar home at just a day's notice. And prices start at just Rs 2,000."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/haryana-highway-accident-due-to-fog-multiple-buses-collide-bad-weather-cold-wave-2835672-2025-12-14",
+      "headline": "Multiple buses collide due to heavy fog on Haryana highway, several injuredSeveral passengers were injured and taken to nearby hospitals, while police have launched an investigation, citing low visibility as the preliminary cause."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/arjun-rampal-announces-engagement-to-longtime-partner-gabriella-demetriades-2835645-2025-12-14",
+      "headline": "Arjun Rampal announces engagement to longtime partner Gabriella DemetriadesActor Arjun Rampal has announced engagement to his longtime partner and fashion designer Gabriella Demetriades. The couple opened up about the new phase of their relationship on Rhea Chakraborty's podcast."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/bhaichung-bhutia-on-lionel-messi-event-chaos-kolkata-salt-lake-stadium-2835659-2025-12-14",
+      "headline": "Bhutia slams Messi's Kolkata visit fiasco, says it tarnishes India's imageBhaichung Bhutia has expressed disappointment over the mishandling of Lionel Messi's Kolkata visit at Salt Lake Stadium, highlighting the negative impact on the country's image and urging organizers to prioritize genuine fans in future events."
     },
     {
       "sentiment": "positive",
@@ -266,33 +246,53 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-gautam-adani-meeting-handshake-sharad-pawar-dinner-no-photos-2835428-2025-12-13",
-      "headline": "Rahul Gandhi and Gautam Adani in the same frame of a picture not takenRahul Gandhi and industrialist Gautam Adani, who has been at the Congress MP's crosshairs, came face-to-face during Sharad Pawar's birthday bash. However, it was ensured that no photos of the encounter became public."
+      "url": "https://www.indiatoday.in/india/story/gujarat-couple-child-trying-to-migrate-to-portugal-held-hostage-in-libya-report-glbs-2835622-2025-12-14",
+      "headline": "Gujarat couple, child trying to migrate to Portugal, held hostage in Libya: ReportA couple from Gujarat's Mehsana district and their three-year-old daughter were allegedly taken hostage in Libya while trying to migrate to Portugal. Kidnappers are demanding a ransom of Rs 2 crore."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/soha-ali-khan-reviews-kunal-khemu-single-papa-says-it-made-her-heart-full-2835611-2025-12-14",
-      "headline": "Soha Ali Khan reviews Kunal Khemu's Single Papa, says it made her heart fullSoha Ali Khan has reviewed the comedy series Single Papa, which features her actor-husband Kunal Khemu. She praised the show for its light-hearted and emotional moments."
+      "url": "https://www.indiatoday.in/sports/wwe/story/john-cena-wwe-retirement-gunther-saturday-nights-main-event-washington-2835646-2025-12-14",
+      "headline": "John Cena ends WWE chapter with gritty loss vs Gunther at Saturday's Main EventSaturday Night's Main event: John Cena's legendary WWE career has come to an end as he lost to Gunther via submission on Sunday, December 14. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-kolkata-visit-fans-throw-bottles-politicians-booed-mismanagement-2835393-2025-12-13",
-      "headline": "Chaos at Messi's Kolkata event after he leaves in 10 mins, angry fans throw bottlesChaos overshadowed Lionel Messi's Salt Lake Stadium appearance as crowd mismanagement led to unrest inside the venue. Messi's brief stay and heavy security exit left many fans disappointed, turning celebration into frustration."
+      "url": "https://www.indiatoday.in/world/story/india-objects-to-mexicos-tariff-hike-warns-of-retaliatory-measures-2835411-2025-12-13",
+      "headline": "India objects to Mexico's tariff hike, warns of retaliatory measuresIndia warns of 'appropriate measures' as Mexico accelerates tariff hike affecting Asian exporters despite earlier deferral"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/geminids-meteor-shower-in-mid-december-offers-over-100-meteors-per-hour-for-indian-observers-2835534-2025-12-13",
-      "headline": "You can see 100 meteors per hour: Where do Geminids come from?The Geminids meteor shower will brighten December skies, offering a consistent array of luminous meteors."
+      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-noticed-ball-coaching-dugout-perception-photos-2835643-2025-12-14",
+      "headline": "The ballsy coach and the ball: Gautam Gambhir, always read, often misreadHave you noticed what's always in coach Gautam Gambhir's frame? The cricket ball. Are we reading too much into a simple habit? Probably. But like everyone else, we can't help interpreting everything Gautam Gambhir does, and doesn't do."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-550-12-12-2025",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/impact-feature/story/keep-your-little-ones-cozy-this-winter-with-amazon-everyday-essentials-2833300-2025-12-09",
+      "headline": "Keep Your Little Ones Cozy This Winter with Amazon Everyday EssentialsWhether you're looking to care for little ones or find the perfect gift, this collection of baby and kids' essentials brings together nourishment, comfort, and thoughtful design."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-3rd-t20i-preview-dharamshala-experiments-gill-suryakumar-2835586-2025-12-14",
+      "headline": "IND vs SA 3rd T20I: Runs, risks and experiments to continue in cold Dharamshala?India vs South Africa 3rd T20I preview: The experiments within the Indian team is expected to continue as they take on South Africa in chilly Dharamshala on Sunday, December 13. With pressure mounting on Suryakumar and Gill, can India find the right answers to all their questions against an upbeat Proteas side?"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ranveer-singh-dhurandhar-is-lyari-town-ka-satya-2835443-2025-12-13",
       "headline": "Dhurandhar is Lyari Town ka SatyaDhurandhar humanises Lyari gangsters so thoroughly that you catch yourself rooting for the rogues. Much like Satya did for Mumbai's underworld."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/health/story/dhurandhars-popularity-isnt-accidental-it-exposes-indias-mental-distress-animal-joker-squid-games-kantara-paatal-lok-2835179-2025-12-14",
+      "headline": "Dhurandhar's popularity isn't accidental; it exposes India's mental distressDhurandhar didn't trend this week because of its action sequences. It trended because millions recognised their own unspoken trauma in its shadowy world. In a country where mental-health conversations remain guarded, a violent film has become an accidental national therapy session."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/two-us-soldiers-civilian-killed-in-isis-ambush-in-syria-says-american-defence-officials-2835599-2025-12-13",
+      "headline": "2 US soldiers, civilian killed in ISIS ambush in Syria; Trump vows retaliationTwo US soldiers and an American civilian were killed, and several others wounded in an ISIS ambush near Palmyra, Syria. President Trump vowed \"serious retaliation\" against the attackers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/kerala/story/kerala-local-body-panchayat-election-results-udf-gains-bjp-rise-ldf-losses-corporations-municipality-cpm-2835451-2025-12-13",
+      "headline": "Nothing right for the Left in Kerala local body polls. What it means for 2026?The Kerala local body election results signal a clear shift ahead of the 2026 Assembly polls, with the Left facing widespread erosion, the Congress-led alliance staging a major resurgence across urban and rural Kerala, and the BJP expanding its footprint. "
     },
     {
       "sentiment": "positive",
@@ -301,26 +301,41 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/soha-ali-khan-reviews-kunal-khemu-single-papa-says-it-made-her-heart-full-2835611-2025-12-14",
+      "headline": "Soha Ali Khan reviews Kunal Khemu's Single Papa, says it made her heart fullSoha Ali Khan has reviewed the comedy series Single Papa, which features her actor-husband Kunal Khemu. She praised the show for its light-hearted and emotional moments."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-auction-history-richard-madley-interview-auctioneer-2835312-2025-12-13",
       "headline": "From secrecy to spectacle: How India fell in love with IPL auctionThe first IPL auction in 2008 was not televised, yet it has since evolved into one of India's prime-time spectacles. Auctioneer Richard Madley, who held the gavel for 11 seasons, recalls its rise and argues against scrapping the auction, insisting the format ensures fairness and competitive balance."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/geminids-meteor-shower-in-mid-december-offers-over-100-meteors-per-hour-for-indian-observers-2835534-2025-12-13",
+      "headline": "You can see 100 meteors per hour: Where do Geminids come from?The Geminids meteor shower will brighten December skies, offering a consistent array of luminous meteors."
+    },
+    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/you-promised-imran-khans-ex-wife-jemima-goldsmith-appeals-elon-musk-alleges-x-curbing-posts-pti-leader-detention-2835436-2025-12-13",
-      "headline": "You promised...: Imran Khan's ex-wife Jemima Goldsmith writes to Elon MuskCiting analysis by X's AI tool Grok, Jemima Goldsmith claimed her account's reach has collapsed despite a large following, even as Khan's family continues to allege mistreatment and denial of access to him in Adiala Jail, drawing renewed protests and international scrutiny."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bjps-historic-win-in-local-body-polls-in-thiruvananthapuram-bastion-of-congresss-shashi-tharoor-2835415-2025-12-13",
-      "headline": "BJP makes history in Kerala, wrests Thiruvananthapuram Corporation from CPMThe BJP-led NDA has made historic gains in Kerala's local body elections, capturing key urban centres including Thiruvananthapuram Corporation and Tripunithura Municipality. This marks a significant shift in Kerala's political landscape, traditionally dominated by the Left Democratic Front."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-kolkata-visit-chaos-salt-lake-stadium-goat-tour-2835522-2025-12-13",
-      "headline": "Why Lionel Messi left Salt Lake stadium quickly: The real reason explainedLionel Messi's one-hour stay at the Salt Lake Stadium in Kolkata was cut short, leading to chaos to ensue inside the venue. Here's a look at the reasons that eventually led to the early exit of the Argentina superstar from the venue. "
+      "url": "https://www.indiatoday.in/india/story/up-man-who-shot-ex-lover-had-cyber-fraud-links-forced-physical-relations-2835662-2025-12-14",
+      "headline": "UP man who shot ex-lover had cyber fraud links, forced physical relationsMultiple CCTV clips captured his movements before and after the attack. A manhunt is underway to arrest the accused and identify an accomplice seen in the footage."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-u-19-asia-cup-live-score-vaibhav-suryavanshi-2835673-2025-12-14",
+      "headline": "IND vs PAK U-19 Asia Cup: Spotlight on Vaibhav Suryavanshi in high-voltage clash IND vs PAK U-19 Asia Cup Live: India are set to take on Pakistan in their second fixture of the Under 19 Asia Cup 2025. Both teams come into the game on the back of comprehensive victories in their respective first matches. All eyes will be on Vaibhav Suryavanshi, who's continued to impress with his stellar form."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/bhaichung-bhutia-on-lionel-messi-event-chaos-kolkata-salt-lake-stadium-2835659-2025-12-14",
+      "headline": "Bhutia slams Messi's Kolkata visit fiasco, says it tarnishes India's image Bhaichung Bhutia has expressed disappointment over the mishandling of Lionel Messi's Kolkata visit at Salt Lake Stadium, highlighting the negative impact on the country's image and urging organizers to prioritize genuine fans in future events."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/alishan-sharafu-kerala-roots-2011-world-cup-uae-ipl-dream-2835607-2025-12-14",
+      "headline": "Kerala roots, spark by 2011 World Cup: Alishan Sharafu's UAE rise and IPL dream Inspired by India's 2011 World Cup heroes, Alishan Sharafu holds on to big dreams with the UAE and has set himself a major goal by making it to the IPL. The Abu Dhabi Knight Riders star talks about his journey, facing India on the international stage and more. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-noticed-ball-coaching-dugout-perception-photos-2835643-2025-12-14",
@@ -329,7 +344,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/wwe/story/john-cena-wwe-retirement-gunther-saturday-nights-main-event-washington-2835646-2025-12-14",
-      "headline": "Cena ends WWE chapter with gritty loss vs Gunther at Saturday Night's Main Event Saturday Night's Main event: John Cena's legendary WWE career has come to an end as he lost to Gunther via submission on Sunday, December 14. "
+      "headline": "John Cena ends WWE chapter with gritty loss vs Gunther at Saturday's Main Event Saturday Night's Main event: John Cena's legendary WWE career has come to an end as he lost to Gunther via submission on Sunday, December 14. "
     },
     {
       "sentiment": "negative",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/lionel-messi-in-hyderabad-football-icon-meets-cm-revanth-reddy-set-for-match-at-uppal-stadium-ytvd-2835555-2025-12-13",
-      "headline": "Lionel Messi in Hyderabad: Football Icon Meets CM Revanth Reddy, Set for Match at Uppal Stadium In this breaking news report, India Today's Abdul Basheer details Lionel Messi's high-profile visit to Hyderabad. The Argentine legend met Telangana Chief Minister Revanth Reddy at Taj Falaknuma Palace and is scheduled to play a friendly match at Uppal Stadium. The report confirms that Leader of Opposition Rahul Gandhi will also attend the event. Basheer highlights the heightened security measures following alleged lapses during Messi's Kolkata visit, noting that the Telangana DGP has alerted officers to ensure a smooth event."
+      "headline": "Lionel Messi in Hyderabad: Football Icon Meets CM Revanth Reddy, Set for Match at Uppal StadiumIn this breaking news report, India Today's Abdul Basheer details Lionel Messi's high-profile visit to Hyderabad. The Argentine legend met Telangana Chief Minister Revanth Reddy at Taj Falaknuma Palace and is scheduled to play a friendly match at Uppal Stadium. The report confirms that Leader of Opposition Rahul Gandhi will also attend the event. Basheer highlights the heightened security measures following alleged lapses during Messi's Kolkata visit, noting that the Telangana DGP has alerted officers to ensure a smooth event."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-big-bash-league-debut-sydney-sixers-live-streaming-bbl-2025-2835547-2025-12-13",
-      "headline": "Babar Azam in BBL: When and where to watch Pakistan star in tournament opener BBL 2025-26: Babar Azam is set to make his Big Bash League debut for the Sydney Sixers in the 2025\u201326 season, headlining a strong Pakistani contingent across multiple franchises as the tournament kicks off across Australia."
+      "headline": "Babar Azam in BBL: When and where to watch Pakistan star in tournament openerBBL 2025-26: Babar Azam is set to make his Big Bash League debut for the Sydney Sixers in the 2025\u201326 season, headlining a strong Pakistani contingent across multiple franchises as the tournament kicks off across Australia."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/who-is-satadru-dutta-messi-kolkata-goat-tour-chaos-arrest-2835546-2025-12-13",
-      "headline": "Who is Satadru Dutta? Messi's GOAT tour organiser who was arrested in Kolkata Lionel Messi's tour of India got off to a rocky start as the Kolkata leg of the event saw chaos erupt as the Argentina superstar left the Salt Lake stadium early. Here's a look at Satadru Dutta, the main organiser who was arrested after fan outrage in Kolkata. "
+      "headline": "Who is Satadru Dutta? Messi's GOAT tour organiser who was arrested in KolkataLionel Messi's tour of India got off to a rocky start as the Kolkata leg of the event saw chaos erupt as the Argentina superstar left the Salt Lake stadium early. Here's a look at Satadru Dutta, the main organiser who was arrested after fan outrage in Kolkata. "
     },
     {
       "sentiment": "negative",
@@ -460,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/nikhil-naaz-lionel-messi-begins-72-hour-india-visit-set-to-unveil-70-ft-statue-in-kolkata-ytvd-2835378-2025-12-13",
       "headline": "Lionel Messi Begins 72-Hour India Visit, Set To Unveil 70-Ft Statue In KolkataIn this news bulletin, India Today's Consulting Editor (Sports) Nikhil Naaz details the itinerary of football legend Lionel Messi's 'GOAT Tour' to India. Naaz states, 'It's going to be a very hectic schedule for G.O.A.T... He's here roughly for about 70, 72 hours.' The programme highlights Messi's arrival in Kolkata to unveil a 70-foot statue and meet Shah Rukh Khan. Naaz reports that the tour includes a match in Hyderabad with Telangana Chief Minister Revanth Reddy and an exhibition game in Mumbai involving Bollywood stars. The visit concludes in New Delhi with a meeting with Prime Minister Narendra Modi. Naaz also confirms that teammates Luis Suarez and Rodrigo De Paul are accompanying Messi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/lionel-messi-lands-in-kolkata-for-3-day-tour-to-unveil-70-foot-statue-and-play-friendly-match-ytvd-2835371-2025-12-13",
-      "headline": "Lionel Messi Lands In Kolkata For 3-Day Tour; To Unveil 70-Foot Statue And Play Friendly MatchOn this Special Report, the focus is on football legend Lionel Messi's whirlwind three-day tour of India. The Argentine icon has landed in Kolkata to kick off his visit, where he is set to virtually unveil a 70-foot statue of himself. The programme highlights the excitement at Salt Lake Stadium, where Messi will play a friendly match attended by Chief Minister Mamata Banerjee and superstar Shah Rukh Khan. An unidentified speaker details the security arrangements, mentioning 3,000 personnel deployed for the event and advising the public to use carpooling to avoid congestion. The report also features a fan, Uttam Shah, who has built a replica of Messi's house showcasing key moments from the legend's life. The atmosphere in the city is described as electric, with fans eagerly awaiting the global icon."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-meets-shahrukh-khan-unveils-70-foot-statue-kolkata-2835366-2025-12-13",
-      "headline": "Watch: Messi unveils 70-foot statue of himself in Kolkata, meets Shah Rukh KhanFootball legend Lionel Messi has arrived in Kolkata for his GOAT India Tour and met Bollywood superstar Shahrukh Khan. He also unveiled a 70-foot statue of himself at Sree Bhumi Sporting Club in Lake Town, Kolkata."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-siraj-three-wickets-hyderabad-thrash-mumbai-syed-mushtaq-ali-trophy-2835359-2025-12-13",
-      "headline": "Ignored for T20Is, Siraj sends strong message to selectors with SMAT heroicsMohammed Siraj delivered a standout performance, taking 3 wickets for Hyderabad against Mumbai in the Syed Mushtaq Ali Trophy 2025-26. His efforts earned him the Player of the Match award as Hyderabad chased down the target of 132 in just 11.5 overs."
     }
   ],
   "education": [
