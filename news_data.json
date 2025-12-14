@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/taylor-swift-the-end-of-an-era-review-an-emotional-and-intimate-love-letter-to-swifties-2835674-2025-12-14",
+      "headline": "The End Of an Era review: An emotional and intimate love letter to SwiftiesRelease Date:Fri Dec 12, 2025 The End Of an Era docuseries offers an intimate backstage glimpse into Taylor Swift's Eras tour. It moves past fandom to reveal vulnerability and care, making it a heartfelt reflection on the tour's cultural impact."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/mana-shankara-vara-prasad-garu-chiranjeevi-locks-sankranthi-release-for-his-next-2835660-2025-12-14",
       "headline": "Mana Shankara Vara Prasad Garu: Chiranjeevi locks Sankranthi release for his next The action-comedy film Mana Shankara Vara Prasad Garu starring Chiranjeevi is set for a Sankranthi release. The film also stars Nayanthara as the female opposite."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/grammy-winner-ricky-kej-claims-he-was-robbed-by-zomato-agent-bengaluru-agent-shares-cctv-footage-2835409-2025-12-13",
       "headline": "Grammy winner Ricky Kej claims he was robbed by Zomato agent, shares CCTV footage Grammy winner Ricky Kej shared CCTV evidence of theft at his Bengaluru residence. In a long post, he called for vigilance and assistance from Zomato and Bengaluru police."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-gives-197-million-bonus-to-eras-tour-team-their-reaction-goes-viral-2835403-2025-12-13",
-      "headline": "Taylor Swift gives $197 million bonus to Eras Tour team. Their reaction goes viral Taylor Swift handed out more than a staggering $197 million in bonuses to her crew at the end of the Eras Tour. The behind-the-scenes moment as shown in new documentary footage, has since gone viral. "
     }
   ],
   "general news": [
@@ -257,12 +257,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/india-objects-to-mexicos-tariff-hike-warns-of-retaliatory-measures-2835411-2025-12-13",
-      "headline": "India objects to Mexico's tariff hike, warns of retaliatory measuresIndia warns of 'appropriate measures' as Mexico accelerates tariff hike affecting Asian exporters despite earlier deferral"
+      "headline": "India warns of 'appropriate measures' after Mexico hikes import tariffs by 50%India warns of 'appropriate measures' as Mexico accelerates tariff hike affecting Asian exporters despite earlier deferral"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-noticed-ball-coaching-dugout-perception-photos-2835643-2025-12-14",
-      "headline": "The ballsy coach and the ball: Gautam Gambhir, always read, often misreadHave you noticed what's always in coach Gautam Gambhir's frame? The cricket ball. Are we reading too much into a simple habit? Probably. But like everyone else, we can't help interpreting everything Gautam Gambhir does, and doesn't do."
+      "headline": "What's the story with Gautam Gambhir and the omnipresent cricket ball?Have you noticed what's always in coach Gautam Gambhir's frame? The cricket ball. Are we reading too much into a simple habit? Probably. But like everyone else, we can't help interpreting everything Gautam Gambhir does, and doesn't do."
     },
     {
       "sentiment": "positive",
@@ -285,9 +285,24 @@
       "headline": "Dhurandhar's popularity isn't accidental; it exposes India's mental distressDhurandhar didn't trend this week because of its action sequences. It trended because millions recognised their own unspoken trauma in its shadowy world. In a country where mental-health conversations remain guarded, a violent film has become an accidental national therapy session."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/skyroot-aerospace-vikram-1-rocket-maiden-launch-sriharikota-india-private-orbital-2835542-2025-12-14",
+      "headline": "Skyroot founder reveals when India's 1st private rocket will launchSkyroot Aerospace prepares Vikram-1 rocket for maiden orbital launch from Sriharikota. India's first private rocket company aims to reach low-Earth orbit within two months.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/taylor-swift-the-end-of-an-era-review-an-emotional-and-intimate-love-letter-to-swifties-2835674-2025-12-14",
+      "headline": "The End Of an Era review: An emotional and intimate love letter to SwiftiesRelease Date:Fri Dec 12, 2025The End Of an Era docuseries offers an intimate backstage glimpse into Taylor Swift's Eras tour. It moves past fandom to reveal vulnerability and care, making it a heartfelt reflection on the tour's cultural impact."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/two-us-soldiers-civilian-killed-in-isis-ambush-in-syria-says-american-defence-officials-2835599-2025-12-13",
       "headline": "2 US soldiers, civilian killed in ISIS ambush in Syria; Trump vows retaliationTwo US soldiers and an American civilian were killed, and several others wounded in an ISIS ambush near Palmyra, Syria. President Trump vowed \"serious retaliation\" against the attackers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/soha-ali-khan-reviews-kunal-khemu-single-papa-says-it-made-her-heart-full-2835611-2025-12-14",
+      "headline": "Soha Ali Khan reviews Kunal Khemu's Single Papa, says it made her heart fullSoha Ali Khan has reviewed the comedy series Single Papa, which features her actor-husband Kunal Khemu. She praised the show for its light-hearted and emotional moments."
     },
     {
       "sentiment": "positive",
@@ -301,30 +316,15 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/soha-ali-khan-reviews-kunal-khemu-single-papa-says-it-made-her-heart-full-2835611-2025-12-14",
-      "headline": "Soha Ali Khan reviews Kunal Khemu's Single Papa, says it made her heart fullSoha Ali Khan has reviewed the comedy series Single Papa, which features her actor-husband Kunal Khemu. She praised the show for its light-hearted and emotional moments."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-auction-history-richard-madley-interview-auctioneer-2835312-2025-12-13",
       "headline": "From secrecy to spectacle: How India fell in love with IPL auctionThe first IPL auction in 2008 was not televised, yet it has since evolved into one of India's prime-time spectacles. Auctioneer Richard Madley, who held the gavel for 11 seasons, recalls its rise and argues against scrapping the auction, insisting the format ensures fairness and competitive balance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/geminids-meteor-shower-in-mid-december-offers-over-100-meteors-per-hour-for-indian-observers-2835534-2025-12-13",
-      "headline": "You can see 100 meteors per hour: Where do Geminids come from?The Geminids meteor shower will brighten December skies, offering a consistent array of luminous meteors."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/up-man-who-shot-ex-lover-had-cyber-fraud-links-forced-physical-relations-2835662-2025-12-14",
-      "headline": "UP man who shot ex-lover had cyber fraud links, forced physical relationsMultiple CCTV clips captured his movements before and after the attack. A manhunt is underway to arrest the accused and identify an accomplice seen in the footage."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-u-19-asia-cup-live-score-vaibhav-suryavanshi-2835673-2025-12-14",
-      "headline": "IND vs PAK U-19 Asia Cup: Spotlight on Vaibhav Suryavanshi in high-voltage clash IND vs PAK U-19 Asia Cup Live: India are set to take on Pakistan in their second fixture of the Under 19 Asia Cup 2025. Both teams come into the game on the back of comprehensive victories in their respective first matches. All eyes will be on Vaibhav Suryavanshi, who's continued to impress with his stellar form."
+      "headline": "IND vs PAK Live: Toss delayed due to rain in Dubai IND vs PAK U-19 Asia Cup Live: India are set to take on Pakistan in their second fixture of the Under 19 Asia Cup 2025. Both teams come into the game on the back of comprehensive victories in their respective first matches. All eyes will be on Vaibhav Suryavanshi, who's continued to impress with his stellar form."
     },
     {
       "sentiment": "positive",
@@ -339,7 +339,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-noticed-ball-coaching-dugout-perception-photos-2835643-2025-12-14",
-      "headline": "The ballsy coach and the ball: Gautam Gambhir, always read, often misread Have you noticed what's always in coach Gautam Gambhir's frame? The cricket ball. Are we reading too much into a simple habit? Probably. But like everyone else, we can't help interpreting everything Gautam Gambhir does, and doesn't do."
+      "headline": "What's the story with Gautam Gambhir and the omnipresent cricket ball? Have you noticed what's always in coach Gautam Gambhir's frame? The cricket ball. Are we reading too much into a simple habit? Probably. But like everyone else, we can't help interpreting everything Gautam Gambhir does, and doesn't do."
     },
     {
       "sentiment": "positive",
