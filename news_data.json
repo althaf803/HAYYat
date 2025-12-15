@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mohanlal-vrusshabha-trailer-to-launch-in-kochi-on-december-16-2836420-2025-12-15",
+      "headline": "Mohanlal's Vrusshabha trailer to launch in Kochi on December 16 The trailer of Mohanlal's upcoming film Vrusshabha is set to release in Kochi on December 16. The film is slated to release in theatres on December 25. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/akshaye-khanna-acclaimed-performance-dhurandhar-box-office-success-2836397-2025-12-15",
       "headline": "Brand Akshaye has finally opened eyes: Ameesha Patel's post amid Dhurandhar success Actor Akshaye Khanna's role in Aditya Dhar's espionage thriller Dhurandhar continues to earn him widespread recognition, with Ameesha Patel praising his contributions and acknowledging his renewed popularity."
     },
@@ -191,14 +196,14 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/entertainment/television/story/anuj-sachdeva-altercation-goregaon-residential-dispute-society-safety-concerns-2836189-2025-12-15",
       "headline": "TV actor Anuj Sachdeva alleges attack by society resident over parking dispute Actor Anuj Sachdeva released a video on social media documenting an altercation with a fellow resident in his Goregaon housing complex, alleging physical assault and threats following a dispute over parking and his dog."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-worldwide-box-office-rs-500-crore-at-record-speed-no-slowing-down-2836197-2025-12-15",
-      "headline": "Dhurandhar worldwide box office: Rs 500 crore at record speed, no slowing down Dhurandhar has swiftly crossed Rs 500 crore at the worldwide box office, joining a select group of Indian films to reach this milestone this year. The film, starring Ranveer Singh, achieved this feat in just ten days."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/severe-air-pollution-delhi-aqi-soaring-health-risks-dense-smog-delhi-air-pollution-2836403-2025-12-16",
+      "headline": "Thick toxic haze cripples Delhi: 228 flights cancelled, schools shift onlineA sharp decline in air quality in Delhi on Monday left the city under heavy smog, with the AQI reaching hazardous levels and health experts advising residents to take precautions. Multiple monitoring stations reported 'severe' air quality, and health concerns mounted among locals and tourists alike."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-president-says-director-rob-reiner-had-trump-derangement-syndrome-died-due-to-anger-he-caused-others-2836376-2025-12-15",
@@ -206,8 +211,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nia-names-7-accused-including-terror-outfits-let-trf-in-jk-attack-chargesheet-details-pak-conspiracy-2836326-2025-12-15",
-      "headline": "Lashkar handler behind Pahalgam carnage, TRF executed attack: NIA chargesheetThe NIA has chargesheeted seven accused, five suspects and two terror outfits - Pakistan-based Lashkar-e-Taiba (LeT) and The Resistance Front (TRF), in connection with the carnage that claimed 26 lives."
+      "url": "https://www.indiatoday.in/world/story/australia-sydney-bondi-beach-shooting-shooter-is-linked-policemen-froze-delay-response-antisemitism-rise-netanyahu-2836117-2025-12-15",
+      "headline": "Bondi shooting, many failures: Australia let off IS shooter, cops froze amid firingThe massacre of 15 people at Sydney's Bondi Beach, where a father-son duo opened fire at people celebrating a Jewish festival, exposes deep flaws in Australia's intelligence and police systems. From the Australian intelligence giving a clean chit to shooter Naveed Akram in 2019 to ignoring antisemitism, and then cops freezing for 20 minutes as the killers rained death, the Bondi shooting has exposed systemic failures."
     },
     {
       "sentiment": "positive",
@@ -215,19 +220,29 @@
       "headline": "Video: Nitish Kumar pulls woman's hijab at event, Congress slams 'despicable act'A video showed Nitish Kumar pulling down a doctor's hijab after handing over an appointment letter to her at a Patna event. The video, which is going viral on social media, has sparked widespread outrage."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/australia-sydney-bondi-beach-shooting-shooter-is-linked-policemen-froze-delay-response-antisemitism-rise-netanyahu-2836117-2025-12-15",
-      "headline": "Bondi shooting, many failures: Australia let off IS shooter, cops froze amid firingThe massacre of 15 people at Sydney's Bondi Beach, where a father-son duo opened fire at people celebrating a Jewish festival, exposes deep flaws in Australia's intelligence and police systems. From the Australian intelligence giving a clean chit to shooter Naveed Akram in 2019 to ignoring antisemitism, and then cops freezing for 20 minutes as the killers rained death, the Bondi shooting has exposed systemic failures."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/bondi-beach-terrorist-shooting-holocaust-survivor-alex-kleytman-killed-shielding-wife-antisemitic-terror-attack-intel-2836206-2025-12-15",
       "headline": "Died shielding wife: Man who survived Hitler's Holocaust killed by Bondi terroristsAfter surviving the horrors of Adolf Hitler's Holocaust and rebuilding his life in Australia, 87-year-old Alex Kleytman was killed in the terrorist attack at Sydney's Bondi Beach. Kleytman, who was at the beach celebrating Hanukkah with his family, died while protecting his wife as the terrorists opened fire at the Jewish gathering."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/nia-names-7-accused-including-terror-outfits-let-trf-in-jk-attack-chargesheet-details-pak-conspiracy-2836326-2025-12-15",
+      "headline": "Lashkar handler behind Pahalgam carnage, TRF executed attack: NIA chargesheetThe NIA has chargesheeted seven accused, five suspects and two terror outfits - Pakistan-based Lashkar-e-Taiba (LeT) and The Resistance Front (TRF), in connection with the carnage that claimed 26 lives."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/delhi/story/aqi-aqi-chants-greet-rekha-gupta-at-messi-event-in-smog-hit-delhi-2836390-2025-12-15",
       "headline": "'AQI, AQI' chants greet Rekha Gupta at Messi event in smog-hit DelhiAmid Delhi's worsening air pollution, a section of spectators at the Arun Jaitley Stadium booed Chief Minister Rekha Gupta, chanting 'AQI, AQI' as she stepped on stage to welcome Argentine football icon Lionel Messi."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/russia-india-military-logistics-pact-relos-signed-glbs-2836418-2025-12-15",
+      "headline": "Putin signs key pact on military, logistics support with India into federal lawThe RELOS agreement sets out procedures governing the movement of military formations, warships and military aircraft between Russia and India, as well as the arrangements for providing logistical support to each other's forces."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-goat-tour-of-india-2025-kolkata-hyderabad-mumbai-delhi-rollercoaster-2836399-2025-12-15",
+      "headline": "4 cities, 1 GOAT: Lionel Messi's India tour that had it allLionel Messi's India tour moved through chaos and calm, heartbreak and joy. Across four cities, fans waited, erred, celebrated and found fleeting magic in the presence of football's greatest."
     },
     {
       "sentiment": "positive",
@@ -241,8 +256,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-goat-tour-of-india-2025-kolkata-hyderabad-mumbai-delhi-rollercoaster-2836399-2025-12-15",
-      "headline": "4 cities, 1 GOAT: Lionel Messi's India tour that had it allLionel Messi's India tour moved through chaos and calm, heartbreak and joy. Across four cities, fans waited, erred, celebrated and found fleeting magic in the presence of football's greatest."
+      "url": "https://www.indiatoday.in/impact-feature/story/keep-your-little-ones-cozy-this-winter-with-amazon-everyday-essentials-2833300-2025-12-09",
+      "headline": "Keep Your Little Ones Cozy This Winter with Amazon Everyday EssentialsWhether you're looking to care for little ones or find the perfect gift, this collection of baby and kids' essentials brings together nourishment, comfort, and thoughtful design."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/sai-jadhav-breaks-93-year-record-at-indian-military-academy-becomes-first-woman-officer-2836120-2025-12-15",
+      "headline": "Sai Jadhav breaks 93-year record at Indian Military Academy, becomes first woman officerSai Jadhav from Kolhapur has become the first woman officer to pass out from the Indian Military Academy, the prestigious armed forces institution. The milestone she achieved breaks a 93-year-old record, as no woman before Sai had accomplished this feat since the academy's establishment."
     },
     {
       "sentiment": "negative",
@@ -256,28 +276,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/keep-your-little-ones-cozy-this-winter-with-amazon-everyday-essentials-2833300-2025-12-09",
-      "headline": "Keep Your Little Ones Cozy This Winter with Amazon Everyday EssentialsWhether you're looking to care for little ones or find the perfect gift, this collection of baby and kids' essentials brings together nourishment, comfort, and thoughtful design."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/sai-jadhav-breaks-93-year-record-at-indian-military-academy-becomes-first-woman-officer-2836120-2025-12-15",
-      "headline": "Sai Jadhav breaks 93-year record at Indian Military Academy, becomes first woman officerSai Jadhav from Kolhapur has become the first woman officer to pass out from the Indian Military Academy, the prestigious armed forces institution. The milestone she achieved breaks a 93-year-old record, as no woman before Sai had accomplished this feat since the academy's establishment."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/there-is-nuclear-device-buried-in-the-himalayas-nanda-devi-what-does-it-mean-today-ganga-2836004-2025-12-15",
       "headline": "Nuclear device lost in the Himalayas 60 years ago threatens Ganga todayIn 1965, at the height of Cold War anxieties over China's nascent nuclear programme, the CIA and India's Intelligence Bureau launched a covert mission to install a nuclear\u2011powered listening device high on Nanda Devi. Then the weather turned. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kabaddi-player-rana-balachauria-shot-dead-during-match-in-punjab-attackers-approached-for-selfie-opened-fire-2836368-2025-12-15",
-      "headline": "Kabaddi player shot dead during match; attackers opened fire while asking for selfieA kabaddi player was shot dead by bike-borne assailants during a tournament in Mohali. The victim was attacked when he was approached by the attackers on the pretext of taking a selfie. The Bambiha gang claimed responsibility for the shooting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/air-india-bigger-tragedy-indigo-crisis-maharaja-vistara-tata-group-merger-public-private-boeing-kolkata-airport-boeing-forgot-2836048-2025-12-15",
-      "headline": "How IndiGo crisis reveals a bigger tragedy: Air India not seen as ready solutionWhile lakhs of Indians suffered due to the IndiGo fiasco, not many thought of Air India as the Maharaja in a shining armour that could come to their rescue. Air India, which sucked in much-loved Vistara, is trying to find its feet with a refurbished fleet. But decades of bad memories aren't overwritten overnight. Air India can use this moment to step up and reclaim lost ground."
     },
     {
       "sentiment": "positive",
@@ -295,9 +295,9 @@
       "headline": "Government likely to repeal MGNREGA, bring new rural employment law: SourcesThe government circulated the Bill, which aims to \"establish a rural development framework aligned with the national vision of Viksit Bharat @2047\", among the members of the Lok Sabha on Monday."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-message-india-goat-tour-delhi-2836366-2025-12-15",
-      "headline": "Lionel Messi's parting words to India: I will return, hopefully to play a matchLegendary Lionel Messi's tour of India concluded in New Delhi on Monday, December 15. Messi addressed the audience at the Arun Jaitley Stadium and shared a message of love to the fans."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/kabaddi-player-rana-balachauria-shot-dead-during-match-in-punjab-attackers-approached-for-selfie-opened-fire-2836368-2025-12-15",
+      "headline": "Kabaddi player shot dead during match; attackers opened fire while asking for selfieA kabaddi player was shot dead by bike-borne assailants during a tournament in Mohali. The victim was attacked when he was approached by the attackers on the pretext of taking a selfie. The Bambiha gang claimed responsibility for the shooting."
     },
     {
       "sentiment": "positive",
@@ -305,22 +305,27 @@
       "headline": "Two desi desserts you grew up with make it to the 100 best in the worldFood guide TasteAtlas has released its annual 100 Best Desserts in the World list, with two Indian dishes earning a spot."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education-today/story/classes-up-to-grade-5-in-delhi-schools-to-shift-from-hybrid-to-online-mode-as-air-quality-remains-severe-2836335-2025-12-15",
-      "headline": "Delhi schools shift Classes up to Grade 5 online as air quality remains severeThe Delhi government has ordered all schools to shift from hybrid to online classes for students up to Class V as long as air quality remains in the severe category."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/air-india-bigger-tragedy-indigo-crisis-maharaja-vistara-tata-group-merger-public-private-boeing-kolkata-airport-boeing-forgot-2836048-2025-12-15",
+      "headline": "How IndiGo crisis reveals a bigger tragedy: Air India not seen as ready solutionWhile lakhs of Indians suffered due to the IndiGo fiasco, not many thought of Air India as the Maharaja in a shining armour that could come to their rescue. Air India, which sucked in much-loved Vistara, is trying to find its feet with a refurbished fleet. But decades of bad memories aren't overwritten overnight. Air India can use this moment to step up and reclaim lost ground."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/congress-ideological-split-tharoor-urban-technocratic-approach-vs-rahul-gandhi-rural-strategy-2836199-2025-12-15",
-      "headline": "Shashi Tharoor's reaction to viral X thread comparing him with Rahul GandhiLending credence to the now-viral thread, which concludes by describing the Opposition as facing \"political decay,\" Shashi Tharoor wrote, \"Thank you for this thoughtful analysis. There has always been more than one tendency in the party; your framing is fair, and reflective of a certain perception of the current reality.\""
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-message-india-goat-tour-delhi-2836366-2025-12-15",
+      "headline": "Lionel Messi's parting words to India: I will return, hopefully to play a matchLegendary Lionel Messi's tour of India concluded in New Delhi on Monday, December 15. Messi addressed the audience at the Arun Jaitley Stadium and shared a message of love to the fans."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/gunfight-breaks-out-in-jammu-and-kashmir-udhampur-2-3-terrorists-believed-hiding-2836338-2025-12-15",
-      "headline": "Policeman killed, terrorist injured in gunfight in J&K's UdhampurEarlier, a gunfight broke out between security forces and terrorists in the upper reaches of Udhampur district in Jammu and Kashmir. According to sources, around three terrorists are believed to be hiding in the area."
+      "url": "https://www.indiatoday.in/education-today/story/classes-up-to-grade-5-in-delhi-schools-to-shift-from-hybrid-to-online-mode-as-air-quality-remains-severe-2836335-2025-12-15",
+      "headline": "Delhi schools shift Classes up to Grade 5 online as air quality remains severeThe Delhi government has ordered all schools to shift from hybrid to online classes for students up to Class V as long as air quality remains in the severe category."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vijay-hazare-rohit-kohli-matches-mandatory-2836419-2025-12-15",
+      "headline": "Gap between SA and NZ series? Play Vijay Hazare, BCCI tells India stars The BCCI has made it compulsory for all senior national players to participate in at least two Vijay Hazare Trophy matches. This move aims to ensure players do not treat domestic cricket as second-class tournaments."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-auction-start-date-final-2836407-2025-12-15",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/lionel-messis-goat-tour-in-india-abhinav-bindra-questions-focus-on-individuals-over-sports-culture-2836190-2025-12-15",
-      "headline": "Messi in India: Abhinav Bindra questions focus on individuals over sports culture Olympic champion Abhinav Bindra has shared thoughtful reflections on Lionel Messi's GOAT India Tour, questioning the spectacle around fleeting access to icons and urging greater investment in grassroots sport across the country."
+      "headline": "Messi in India: Abhinav Bindra questions focus on individuals over sports cultureOlympic champion Abhinav Bindra has shared thoughtful reflections on Lionel Messi's GOAT India Tour, questioning the spectacle around fleeting access to icons and urging greater investment in grassroots sport across the country."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-abhishek-sharma-backs-shubman-gill-suryakumar-yadav-for-t20-world-cup-2835941-2025-12-15",
       "headline": "Shubman, Suryakumar will win matches for India at T20 World Cup: AbhishekIndia opener Abhishek Sharma has thrown his weight behind senior batters Suryakumar Yadav and Shubman Gill ahead of the ICC Men's T20 World Cup, expressing confidence that the duo will come good when it matters most."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/suryakumar-yadav-poor-form-batting-out-of-runs-india-vs-south-africa-2835939-2025-12-15",
-      "headline": "Suryakumar Yadav and the unending search for formSuryakumar Yadav is now without a T20I fifty for 21 innings. When will his yearning for runs end? Can India afford out of form capyain and vice captain going into the T20 World Cup?"
     }
   ],
   "education": [
