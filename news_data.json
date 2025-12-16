@@ -104,6 +104,21 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/anthony-geary-death-general-hospital-luke-spencer-actor-dies-78-2836438-2025-12-16",
+      "headline": "General Hospital star Anthony Geary dies at 78 after surgery complications Anthony Geary, best known for portraying Luke Spencer on General Hospital, has died aged 78. His decades-long career and iconic on-screen partnership with Genie Francis as Laura cemented his legacy in daytime television history."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/millie-bobby-brown-jake-bongiovi-welcome-baby-daughter-adoption-noah-schnapp-godfather-2836436-2025-12-16",
+      "headline": "Noah Schnapp feels honoured to be godfather to Millie Bobby Brown's daughter Millie Bobby Brown and her husband Jake Bongiovi recently welcomed a daughter via adoption, with Brown's long-time friend and Stranger Things co-star Noah Schnapp named as godfather."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/rob-reiner-michele-death-son-nick-charged-los-angeles-murder-2836434-2025-12-16",
+      "headline": "Rob Reiner, son Nick fought at Conan O Brien party hours before deaths: Report Rob Reiner and his wife Michele, were discovered dead in their Los Angeles residence on December 14. Their son, Nick Reiner, has been arrested and charged with murder, following a reported altercation between father and son at a holiday party hosted by Conan O'Brien the previous evening."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/mohanlal-vrusshabha-trailer-to-launch-in-kochi-on-december-16-2836420-2025-12-15",
       "headline": "Mohanlal's Vrusshabha trailer to launch in Kochi on December 16 The trailer of Mohanlal's upcoming film Vrusshabha is set to release in Kochi on December 16. The film is slated to release in theatres on December 25. "
     },
@@ -181,21 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-ranjeet-fa9la-dance-granddaughter-birthday-video-2836194-2025-12-15",
       "headline": "Dhurandhar craze: Ranjeet dances to FA9LA on his granddaughter's birthday. Watch Veteran actor Ranjeet recently grooved on the viral hit 'FA9LA' that featured in the film 'Dhurandhar'. The video of his dance is from the birthday party of his six-year-old granddaughter, Deeya."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kritika-kamra-on-womens-perfection-pressure-and-female-gaze-in-the-great-shamsuddin-family-2836179-2025-12-15",
-      "headline": "Kritika Kamra: Women are expected to be perfect, we don't allow ourselves to fail Kritika Kamra shares her views on the high expectations women face in society and acting. She highlights the unique female perspective in her latest project and the challenges of balancing work and personal life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/k-pop-group-enhypen-all-set-for-january-comeback-with-7th-ep-the-sin-vanish-2836225-2025-12-15",
-      "headline": "K-pop group ENHYPEN all set for January comeback with 7th EP The Sin: Vanish ENHYPEN will begin 2026 with the release of their seventh EP The Sin: Vanish on January 16, marking their first comeback of the year. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/television/story/anuj-sachdeva-altercation-goregaon-residential-dispute-society-safety-concerns-2836189-2025-12-15",
-      "headline": "TV actor Anuj Sachdeva alleges attack by society resident over parking dispute Actor Anuj Sachdeva released a video on social media documenting an altercation with a fellow resident in his Goregaon housing complex, alleging physical assault and threats following a dispute over parking and his dog."
     }
   ],
   "general news": [
@@ -210,9 +210,9 @@
       "headline": "Bondi shooting, many failures: Australia let off IS shooter, cops froze amid firingThe massacre of 15 people at Sydney's Bondi Beach, where a father-son duo opened fire at people celebrating a Jewish festival, exposes deep flaws in Australia's intelligence and police systems. From the Australian intelligence giving a clean chit to shooter Naveed Akram in 2019 to ignoring antisemitism, and then cops freezing for 20 minutes as the killers rained death, the Bondi shooting has exposed systemic failures."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/video-nitish-kumar-pulls-down-womans-hijab-at-event-rjd-slams-vile-act-2836350-2025-12-15",
-      "headline": "Video: Nitish Kumar pulls woman's hijab at event, Congress slams 'despicable act'A video showed Nitish Kumar pulling down a doctor's hijab after handing over an appointment letter to her at a Patna event. The video, which is going viral on social media, has sparked widespread outrage."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/private-plane-crash-near-toluca-airport-mexico-latest-glbs-2836435-2025-12-16",
+      "headline": "Private plane crashes near Toluca airport in Mexico, killing at least seven peopleThe crash occurred in San Mateo Atenco, an industrial area about five kilometres from Toluca airport and roughly 50 kilometres west of Mexico City. The aircraft had departed from Acapulco on Mexico's Pacific coast."
     },
     {
       "sentiment": "negative",
@@ -225,9 +225,14 @@
       "headline": "Died shielding wife: Man who survived Hitler's Holocaust killed by Bondi terroristsAfter surviving the horrors of Adolf Hitler's Holocaust and rebuilding his life in Australia, 87-year-old Alex Kleytman was killed in the terrorist attack at Sydney's Bondi Beach. Kleytman, who was at the beach celebrating Hanukkah with his family, died while protecting his wife as the terrorists opened fire at the Jewish gathering."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/trump-files-lawsuit-against-bbc-over-editing-january-6-speech-glbs-2836439-2025-12-16",
+      "headline": "Trump sues BBC for $10 billion over edited broadcast of 2021 Capitol speechThe lawsuit includes one count of defamation and another under Florida's Deceptive and Unfair Trade Practices Act, seeking $5 billion in damages for each claim."
+    },
+    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/raghuraman-kannan-national-academy-of-inventors-fellow-cancer-research-glbs-2836430-2025-12-16",
-      "headline": "Indian-origin scientist Raghuraman Kannan among two professors named NAI FellowsThe University of Missouri said Kannan is one of two professors from the institution named to the prestigious 2025 class of NAI Fellows. The other inductee is Henry Nguyen, a professor of plant genetics."
+      "url": "https://www.indiatoday.in/india/story/video-nitish-kumar-pulls-down-womans-hijab-at-event-rjd-slams-vile-act-2836350-2025-12-15",
+      "headline": "Video: Nitish Kumar pulls woman's hijab at event, Congress slams 'despicable act'A video showed Nitish Kumar pulling down a doctor's hijab after handing over an appointment letter to her at a Patna event. The video, which is going viral on social media, has sparked widespread outrage."
     },
     {
       "sentiment": "positive",
@@ -236,13 +241,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-goat-tour-of-india-2025-kolkata-hyderabad-mumbai-delhi-rollercoaster-2836399-2025-12-15",
+      "headline": "4 cities, 1 GOAT: Lionel Messi's India tour that had it allLionel Messi's India tour moved through chaos and calm, heartbreak and joy. Across four cities, fans waited, erred, celebrated and found fleeting magic in the presence of football's greatest."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/raghuraman-kannan-national-academy-of-inventors-fellow-cancer-research-glbs-2836430-2025-12-16",
+      "headline": "Indian-origin scientist Raghuraman Kannan among two professors named NAI FellowsThe University of Missouri said Kannan is one of two professors from the institution named to the prestigious 2025 class of NAI Fellows. The other inductee is Henry Nguyen, a professor of plant genetics."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/nia-names-7-accused-including-terror-outfits-let-trf-in-jk-attack-chargesheet-details-pak-conspiracy-2836326-2025-12-15",
       "headline": "Lashkar handler behind Pahalgam carnage, TRF executed attack: NIA chargesheetThe NIA has chargesheeted seven accused, five suspects and two terror outfits - Pakistan-based Lashkar-e-Taiba (LeT) and The Resistance Front (TRF), in connection with the carnage that claimed 26 lives."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-goat-tour-of-india-2025-kolkata-hyderabad-mumbai-delhi-rollercoaster-2836399-2025-12-15",
-      "headline": "4 cities, 1 GOAT: Lionel Messi's India tour that had it allLionel Messi's India tour moved through chaos and calm, heartbreak and joy. Across four cities, fans waited, erred, celebrated and found fleeting magic in the presence of football's greatest."
+      "url": "https://www.indiatoday.in/impact-feature/story/keep-your-little-ones-cozy-this-winter-with-amazon-everyday-essentials-2833300-2025-12-09",
+      "headline": "Keep Your Little Ones Cozy This Winter with Amazon Everyday EssentialsWhether you're looking to care for little ones or find the perfect gift, this collection of baby and kids' essentials brings together nourishment, comfort, and thoughtful design."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/sai-jadhav-breaks-93-year-record-at-indian-military-academy-becomes-first-woman-officer-2836120-2025-12-15",
+      "headline": "Sai Jadhav breaks 93-year record at Indian Military Academy, becomes first woman officerSai Jadhav from Kolhapur has become the first woman officer to pass out from the Indian Military Academy, the prestigious armed forces institution. The milestone she achieved breaks a 93-year-old record, as no woman before Sai had accomplished this feat since the academy's establishment."
     },
     {
       "sentiment": "negative",
@@ -256,18 +276,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/keep-your-little-ones-cozy-this-winter-with-amazon-everyday-essentials-2833300-2025-12-09",
-      "headline": "Keep Your Little Ones Cozy This Winter with Amazon Everyday EssentialsWhether you're looking to care for little ones or find the perfect gift, this collection of baby and kids' essentials brings together nourishment, comfort, and thoughtful design."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/sai-jadhav-breaks-93-year-record-at-indian-military-academy-becomes-first-woman-officer-2836120-2025-12-15",
-      "headline": "Sai Jadhav breaks 93-year record at Indian Military Academy, becomes first woman officerSai Jadhav from Kolhapur has become the first woman officer to pass out from the Indian Military Academy, the prestigious armed forces institution. The milestone she achieved breaks a 93-year-old record, as no woman before Sai had accomplished this feat since the academy's establishment."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/indian-army-displays-intercepted-turkish-yiha-kamikaze-drone-vijay-diwas-2836367-2025-12-15",
       "headline": "Video: Army shows Turkey-made Pak drone downed by India during Op SindoorThe Army displayed an intercepted Turkish-made YIHA drone used by Pakistan, which was downed by India during Operation Sindoor, ahead of the 54th Vijay Diwas, which commemorates the 1971 war against Pakistan and leading to the creation of Bangladesh."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-today-50-part-1-revisiting-indias-most-turbulent-decade-2835691-2025-12-14",
+      "headline": "India Today @ 50 Part 1: Revisiting India's most turbulent decadeIndia Today Group marks its 50th anniversary with a five-part docu-series reflecting on its impactful journey in Indian journalism. The series revisits pivotal moments from 1975 to 1985, highlighting political and cultural shifts that shaped the nation."
     },
     {
       "sentiment": "positive",
@@ -281,13 +296,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-today-50-part-1-revisiting-indias-most-turbulent-decade-2835691-2025-12-14",
-      "headline": "India Today @ 50 Part 1: Revisiting India's most turbulent decadeIndia Today Group marks its 50th anniversary with a five-part docu-series reflecting on its impactful journey in Indian journalism. The series revisits pivotal moments from 1975 to 1985, highlighting political and cultural shifts that shaped the nation."
+      "url": "https://www.indiatoday.in/world/us-news/story/h1b-h4-v-isa-holders-receive-prudential-revocations-mails-social-media-vetting-expands-us-state-department-techies-2835016-2025-12-14",
+      "headline": "H-1B, H-4 visas prudentially revoked in US amid interview delays in IndiaAmid the mass rescheduling of H-1B visa interviews in India, many US-based temporary work visa holders have reportedly received emails informing them that their visas have been \"prudentially revoked\". An immigration expert says many previously cleared issues are being re-reviewed."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/h1b-h4-v-isa-holders-receive-prudential-revocations-mails-social-media-vetting-expands-us-state-department-techies-2835016-2025-12-14",
-      "headline": "H-1B, H-4 visas prudentially revoked in US amid interview delays in IndiaAmid the mass rescheduling of H-1B visa interviews in India, many US-based temporary work visa holders have reportedly received emails informing them that their visas have been \"prudentially revoked\". An immigration expert says many previously cleared issues are being re-reviewed."
+      "url": "https://www.indiatoday.in/lifestyle/food/story/two-desi-sweet-dishes-kulfi-phirni-100-best-desserts-in-the-world-2836132-2025-12-15",
+      "headline": "Two desi desserts you grew up with make it to the 100 best in the worldFood guide TasteAtlas has released its annual 100 Best Desserts in the World list, with two Indian dishes earning a spot."
     },
     {
       "sentiment": "positive",
@@ -301,26 +316,16 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/food/story/two-desi-sweet-dishes-kulfi-phirni-100-best-desserts-in-the-world-2836132-2025-12-15",
-      "headline": "Two desi desserts you grew up with make it to the 100 best in the worldFood guide TasteAtlas has released its annual 100 Best Desserts in the World list, with two Indian dishes earning a spot."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/congress-ideological-split-tharoor-urban-technocratic-approach-vs-rahul-gandhi-rural-strategy-2836199-2025-12-15",
       "headline": "Shashi Tharoor's reaction to viral X thread comparing him with Rahul GandhiLending credence to the now-viral thread, which concludes by describing the Opposition as facing \"political decay,\" Shashi Tharoor wrote, \"Thank you for this thoughtful analysis. There has always been more than one tendency in the party; your framing is fair, and reflective of a certain perception of the current reality.\""
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/government-likely-to-bring-bill-to-repeal-mgnrega-introduce-alternative-law-for-rural-employment-sources-2836071-2025-12-15",
-      "headline": "Government likely to repeal MGNREGA, bring new rural employment law: SourcesThe government circulated the Bill, which aims to \"establish a rural development framework aligned with the national vision of Viksit Bharat @2047\", among the members of the Lok Sabha on Monday."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kabaddi-player-rana-balachauria-shot-dead-during-match-in-punjab-attackers-approached-for-selfie-opened-fire-2836368-2025-12-15",
-      "headline": "Kabaddi player shot dead during match; attackers opened fire while asking for selfieA kabaddi player was shot dead by bike-borne assailants during a tournament in Mohali. The victim was attacked when he was approached by the attackers on the pretext of taking a selfie. The Bambiha gang claimed responsibility for the shooting."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-india-visit-extend-anant-ambani-invite-vantara-jamnagar-animal-rescue-2836440-2025-12-16",
+      "headline": "Watch: Messi lands in Jamnagar to visit Anant Ambani's Vantara wildlife rescue Lionel Messi extended his India visit with a planned trip to Jamnagar. The Argentine icon will visit Anant Ambani's Vantara wildlife rescue centre after concluding the G.O.A.T. India Tour 2025 in New Delhi."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vijay-hazare-rohit-kohli-matches-mandatory-2836419-2025-12-15",
@@ -374,7 +379,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/shaheen-afridi-removed-dangerous-bowling-bbl-debut-melbourne-renegades-brisbane-heat-2836193-2025-12-15",
-      "headline": "Shaheen Afridi makes horror BBL debut, removed from attack for dangerous bowling Shaheen Shah Afridi suffered a nightmare BBL debut, being taken off for dangerous bowling during the Brisbane Heat vs Melbourne Renegades clash on Monday at Simonds Stadium in Geelong. "
+      "headline": "Shaheen Afridi makes horror BBL debut, removed from attack for dangerous bowlingShaheen Shah Afridi suffered a nightmare BBL debut, being taken off for dangerous bowling during the Brisbane Heat vs Melbourne Renegades clash on Monday at Simonds Stadium in Geelong. "
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sunrisers-hyderabad-ipl-2026-auction-strategy-explained-5-players-srh-can-target-2835952-2025-12-15",
       "headline": "IPL 2026 auction strategy explained: 5 players SRH can targetIPL Auction: SunRisers Hyderabad finished 6th in the last edition of the IPL. The team will be looking out for a specialist finisher and a couple of strong spin bowling options."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-abhishek-sharma-backs-shubman-gill-suryakumar-yadav-for-t20-world-cup-2835941-2025-12-15",
-      "headline": "Shubman, Suryakumar will win matches for India at T20 World Cup: AbhishekIndia opener Abhishek Sharma has thrown his weight behind senior batters Suryakumar Yadav and Shubman Gill ahead of the ICC Men's T20 World Cup, expressing confidence that the duo will come good when it matters most."
     }
   ],
   "education": [
