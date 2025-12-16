@@ -1,14 +1,19 @@
 {
   "business": [
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/rupee-hits-historic-low-of-91-against-us-dollar-what-is-behind-this-drop-2836767-2025-12-16",
+      "headline": "Rupee hits historic low of 91 against US dollar. What's behind this drop?The rupee breached the 91 mark against the US dollar for the first time on Tuesday, extending its run of losses amid sustained foreign fund outflows and market uncertainty."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/missed-the-december-advance-tax-deadline-this-is-the-interest-you-may-have-to-pay-2836738-2025-12-16",
-      "headline": "Missed the December advance tax deadline? This is the interest you may have to payTaxpayers who miss the third advance tax instalment face interest charges but not direct penalties, as per the Income Tax Act. Experts explain how the charges are calculated and how taxpayers can manage delayed payments."
+      "headline": "Missed the December advance tax deadline? This is the interest you may have to payIf you missed the December advance tax deadline, don't panic just yet. There is no direct penalty, but interest will apply. Here's what the Income Tax Act says and how much it may cost you."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-closing-bell-sensex-ends-533-points-lower-nifty-below-25900-axis-bank-down-5-percent-2836736-2025-12-16",
-      "headline": "Sensex ends 533 points lower, Nifty below 25,900; Axis Bank down 5%Sensex ends 533 points lower, Nifty below 25,900; Axis Bank down 5%"
+      "headline": "Sensex ends 533 points lower, Nifty below 25,900; Axis Bank down 5%The S&P BSE Sensex lost 533.50 points to close at\u00a084,679.86, while the NSE Nifty50 was down by 167.20 points to end at\u00a025,860.10.\u00a0"
     },
     {
       "sentiment": "positive",
@@ -94,14 +99,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/claimed-tax-refunds-using-fake-donations-heres-what-income-tax-department-is-doing-2836054-2025-12-15",
       "headline": "Claimed tax refunds using fake donations? Here's what income tax department is doingIf you claimed tax benefits by showing donations that were never made, the Income Tax Department may already be watching. Authorities have launched a fresh drive to identify and correct such false claims."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/labour-law-4-day-work-week-yes-no-ministry-clarification-48-hours-working-overtime-wage-2836041-2025-12-15",
-      "headline": "4-day work week under new labour codes? Here's what Labour Ministry clarifiedOn November 21, 2025, the government replaced 29 old labour laws with four new Labour Codes and can Indians really work only four days a week and still get paid for a full week?"
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/arun-khetarpal-war-hero-biopic-ikkis-release-december-25-abhishek-bachchan-support-2836737-2025-12-16",
+      "headline": "Abhishek Bachchan praises nephew Agastya's Ikkis role: You are a sincere actor As Agastya Nanda prepares for his role as Second Lieutenant Arun Khetarpal in Sriram Raghavan's war film Ikkis, his uncle Abhishek Bachchan shared a post and highlighted the significance of portraying the decorated Indian Army officer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/500-workers-20-days-one-city-how-dhurandhar-recreated-lyari-in-bangkok-2836747-2025-12-16",
+      "headline": "500 workers, 20 days, one city: How Dhurandhar recreated Lyari in Bangkok Dhurandhar's production designer reveals how Lyari was recreated on a six-acre set in Bangkok with 500 workers in just 20 days.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dharmendra-yamla-pagla-deewana-likely-to-return-to-theatres-check-details-2836700-2025-12-16",
+      "headline": "Dharmendra's Yamla Pagla Deewana likely to return to theatres. Check details The 2011 hit 'Yamla Pagla Deewana', starring Dharmendra and his sons Sunny Deol and Bobby Deol, is set for a theatrical re-release as a tribute to the late actor. Here's when the film is expected to release in theatres."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/angad-bedi-i-was-once-rejected-by-neha-dhupia-parents-karan-johar-played-cupid-2836742-2025-12-16",
+      "headline": "Angad Bedi: I was once rejected by Neha Dhupia's parents, KJo played cupid Angad Bedi has shared how Neha Dhupia's parents initially rejected his marriage proposal. He revealed that filmmaker Karan Johar later played a pivotal role in bringing the couple together. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/padayappa-re-release-sivakarthikeyans-thalaiva-moment-goes-viral-2836752-2025-12-16",
+      "headline": "Padayappa re-release: Sivakarthikeyan's Thalaiva moment goes viral. Watch The restored version of Padayappa, re-released to mark Rajinikanth's 75th birthday and 50 years in cinema, has turned theatres into celebration zones, with actor Sivakarthikeyan's fan moment becoming the latest highlight."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pawan-kalyan-gifts-land-rover-defender-to-director-sujeeth-after-they-call-him-og-crosses-rs-300-crore-2836729-2025-12-16",
+      "headline": "Pawan Kalyan gifts OG director Sujeeth Rs 3 crore Land Rover after film's success Following the commercial success of the film OG, actor and Deputy Chief Minister of Andhra Pradesh Pawan Kalyan has gifted director Sujeeth a Land Rover Defender valued at approximately Rs 3 crore, as a gesture of appreciation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/nick-jonas-vibing-to-aavan-jaavan-from-war-2-gets-groovy-nod-from-hrithik-kiara-2836676-2025-12-16",
+      "headline": "Nick Jonas vibing to Aavan Jaavan from War 2 gets groovy nod from Hrithik-Kiara Hrithik Roshan and Kiara Advani reacted to Nick Jonas's musical jam session featuring the song 'Aavan Jaavan' from 'War 2' (2025). The video shared by the American singer also drew attention from both fans and industry circles."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sunny-deol-returns-public-border-2-teaser-launch-dharmendras-death-2836710-2025-12-16",
@@ -161,63 +196,28 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sonakshi-sinha-slams-online-harassment-urges-stricter-laws-2836612-2025-12-16",
       "headline": "Put an end to it: Sonakshi Sinha slams online harassment, urges stricter\u00a0laws Sonakshi Sinha called out the growing culture of online harassment in the film industry, saying open attacks on actors and critics have become disturbingly normalised. The actor urged collective action and stricter laws to curb unchecked abuse on digital platforms."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-telugu-9-day-99-thanuja-draws-criticism-pavan-shines-ahead-of-finale-2836593-2025-12-16",
-      "headline": "Bigg Boss Telugu 9 Day 99: Thanuja draws criticism, Pavan shines ahead of finale With the finale week underway, Bigg Boss Telugu 9 shifts gears from rivalry to reflection as heartfelt confessions, lingering tensions and a surprising competitive burst from Pavan redefine the race to the trophy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-pongal-2026-thalapathy-vijay-3-hour-runtime-star-studded-cast-2836592-2025-12-16",
-      "headline": "Thalapathy Vijay's Jana Nayagan runtime and plot revealed? Viral posts spark buzz With the release of Thalapathy Vijay's Jana Nayagan less than a month away, numerous reports have surfaced regarding the film's possible plotline and runtime. Official confirmation from the makers remains pending while anticipation continues to build."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sohail-khan-son-nirvan-turns-25-salman-khan-joins-family-bash-pics-2836566-2025-12-16",
-      "headline": "Sohail Khan's son Nirvan turns 25, Salman joins the family bash in style. Pics Sohail Khan's son, Nirvan, marked his birthday on December 15, surrounded by the entire Khan family. He also interacted with the paparazzi warmly outside the venue, cut a cake and fed it to some photographers. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mira-nair-reveals-why-zohran-mamdani-never-became-actor-despite-suitable-skills-2836575-2025-12-16",
-      "headline": "Mira Nair reveals why Zohran Mamdani never became actor despite 'suitable' skills Director Mira Nair shared memories of her son Zohran Mamdani's involvement in early workshops for Monsoon Wedding. She also revealed that he never wished to pursue acting, despite being offered major roles, including A Suitable Boy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/why-india-cant-get-enough-of-british-tv-inside-bbc-studios-big-india-bet-2836345-2025-12-16",
-      "headline": "Why India can't get enough of British TV: Inside BBC Studios' big India bet From Sherlock to Planet Earth III, British storytelling continues to find loyal viewers in India. Stanley Fernandes, SVP \u2013 Distribution, South Asia, BBC Studios, tells India Today Digital why the connection is only getting stronger."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-on-jealousy-and-insecurity-while-dating-kareena-kapoor-2836574-2025-12-16",
-      "headline": "Love triumphs: Saif Ali Khan on jealousy and insecurity while dating Kareena\u00a0Kapoor\u00a0 Saif Ali Khan candidly reflected on feeling jealous and insecure during the early days of his relationship with Kareena Kapoor, admitting that dating a working actor was new territory for him. He shared how trust, maturity and love helped their bond grow stronger over time."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/wooga-squad-friendship-tested-park-seo-joon-chooses-neither-bts-v-park-hyung-sik-wedding-2836547-2025-12-16",
-      "headline": "If BTS V and Hyung Sik marry the same day, Park Seo Joon picks one During a recent appearance on a reality chat show, Park Seo Joon was asked whether he would attend BTS' V or Park Hyung Sik's wedding if both events happened on the same day, highlighting the strong bond among the Wooga Squad."
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/apologise-to-delhi-but-its-also-impossible-for-any-government-to-fix-pollution-in-10-months-delhi-minister-2836734-2025-12-16",
-      "headline": "Apologise to Delhi, impossible for govt to fix pollution in 9-10 months: MinisterDelhi Environment Minister, while speaking at a press briefing, apologised to the people of Delhi and said it was impossible for any elected government to completely reduce pollution levels within nine to ten months."
+      "url": "https://www.indiatoday.in/world/story/bondi-beach-shooters-hyderabad-connection-family-says-cut-ties-with-him-for-marrying-a-christian-terror-attack-2836750-2025-12-16",
+      "headline": "Bondi shooter had Hyderabad link, family cut ties for marrying Christian: ReportsOne of the Bondi Beach shooters, who, along with his son, killed 15 civilians on Sunday, had family in Hyderabad who had severed ties with him years ago. The brother of Sajid Akram, one of the shooters, told a media outlet that relatives cut ties with him because he married a Christian woman after moving to Australia in 1998."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/sydney-shooter-used-indian-passport-philippines-travel-ahead-attack-reports-naveed-sajid-akram-hanukkah-attack-australia-2836675-2025-12-16",
-      "headline": "Sydney shooter went to Philippines on Indian passport, got military-style training?Bondi Beach shooters Sajid and Naveed Akram, who killed 15 unarmed civilians in Sydney, travelled to the Philippines to receive military-style training from Islamist outfits, according to reports. While Sajid used an Indian passport, his son Naveed used Australian documents, according to Philippine immigration officials."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/goa-nightclub-fire-luthra-brothers-brought-back-india-detained-thailand-2836483-2025-12-16",
-      "headline": "Goa nightclub fire: Owners Luthras brought back to India from Thailand, arrestedThe Luthra brothers, owners of the nightclub where a tragic fire claimed 25 lives in Goa, have been brought back to India from Thailand, marking a significant development in the ongoing investigation. Authorities are now intensifying their probe into the incident and related legal violations.\r\n"
+      "url": "https://www.indiatoday.in/cities/delhi/story/apologise-to-delhi-but-its-also-impossible-for-any-government-to-fix-pollution-in-10-months-delhi-minister-2836734-2025-12-16",
+      "headline": "Sorry, Delhi, but impossible for any\u2026: Minister's half-apology over pollutionDelhi Environment Minister, while speaking at a press briefing, apologised to the people of Delhi and said it was impossible for any elected government to completely reduce pollution levels within nine to ten months."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-auction-2026-live-updates-players-retained-bought-sold-unsold-players-2836482-2025-12-16",
-      "headline": "IPL auction live: Venkatesh Iyer joins RCB, KKR buy Green for Rs 25.20 croreIPL Auction 2026 live updates: Cameron Green struck gold at the auction, justifying the pre-auction hype as Kolkata Knight Riders broke the bank to sign the Australian all-rounder for Rs 25.20 crore. In contrast, the stock of Venkatesh Iyer and David Miller dipped sharply. Venkatesh was snapped up by Royal Challengers Bengaluru for Rs 7 crore, while Miller joined Delhi Capitals at his base price of Rs 2 crore. DC also pulled off a steal by roping in England opener Ben Duckett for Rs 2 crore, while Lucknow Super Giants secured Wanindu Hasaranga for the same amount in another bargain deal."
+      "headline": "IPL auction live: RR buy Ravi Bishnoi, KKR spend big on Green, PathiranaIPL Auction 2026 live updates: Rajasthan Royals opened their account for the day by signing leg-spinner Ravi Bishnoi for Rs 7.2 crore, while Chennai Super Kings made their first move at the IPL 2026 auction by roping in West Indies all-rounder Akeal Hossein. Earlier, Kolkata Knight Riders emerged as the biggest spenders, splurging Rs 43.20 crore to secure Australian all-rounder Cameron Green for Rs 25.20 crore and Sri Lanka fast bowler Matheesa Pathirana for Rs 18 crore after fierce bidding wars. The market value of Venkatesh Iyer and David Miller dipped sharply. Venkatesh was snapped up by Royal Challengers Bengaluru for Rs 7 crore, while Miller joined Delhi Capitals at his base price of Rs 2 crore. DC also pulled off a major bargain by signing England opener Ben Duckett for Rs 2 crore, while Lucknow Super Giants secured Wanindu Hasaranga for the same amount in another value buy."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/direct-insult-to-ideals-of-mahatma-gandhi-rahul-gandhi-hits-out-at-centre-over-mgnrega-overhaul-2836744-2025-12-16",
+      "headline": "Insult to Mahatma Gandhi's ideals: Rahul Gandhi jabs Centre over MGNREGA overhaulCongress MP Rahul Gandhi attacked the Centre over its plan to introduce a Bill to replace the existing Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), calling the move a direct insult to Mahatma Gandhi's ideals."
     },
     {
       "sentiment": "positive",
@@ -226,13 +226,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/no-fuel-at-delhi-petrol-pumps-for-vehicles-without-puc-certificate-no-entry-for-vehicles-below-bs-vi-2836718-2025-12-16",
-      "headline": "No fuel for vehicles without PUC certificate in Delhi as toxic smog chokes capitalDelhi Environment Minister Manjinder Singh Sirsa said the enforcement of the no-PUC-no-fuel policy for vehicles will be monitored through cameras as the government steps up its fight against pollution in the capital."
+      "url": "https://www.indiatoday.in/india/karnataka/story/bengaluru-film-producer-kidnapping-kannada-actor-child-custody-case-2836709-2025-12-16",
+      "headline": "Kannada producer kidnaps actor wife to demand custody of daughterA film producer was accused of kidnapping his estranged wife, a Kannada actor, to force her family to hand over their one-year-old daughter. A case was registered in Bengaluru and an investigation was underway."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bengal-sports-minister-aroop-biswas-resigns-over-chaos-at-messis-kolkata-event-2836695-2025-12-16",
-      "headline": "Bengal sports minister resigns over chaos at Messi's Kolkata eventLionel Messi's Kolkata visit descended into chaos as angry fans ran riot at the iconic Salt Lake Stadium after failing to get even a glimpse of the Argentine football icon."
+      "url": "https://www.indiatoday.in/world/story/sydney-shooter-used-indian-passport-philippines-travel-ahead-attack-reports-naveed-sajid-akram-hanukkah-attack-australia-2836675-2025-12-16",
+      "headline": "Sydney shooter went to Philippines on Indian passport, got military-style training?Bondi Beach shooters Sajid and Naveed Akram, who killed 15 unarmed civilians in Sydney, travelled to the Philippines to receive military-style training from Islamist outfits, according to reports. While Sajid used an Indian passport, his son Naveed used Australian documents, according to Philippine immigration officials."
     },
     {
       "sentiment": "positive",
@@ -245,14 +245,24 @@
       "headline": "Virat Kohli, wife Anushka visit Premanand Maharaj, video captures emotional momentVirat Kohli skipped the spotlight surrounding Lionel Messi's India tour. The former India captain instead visited Premanand Ji Maharaj in Vrindavan with wife Anushka Sharma for spiritual reflection."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/law-news/story/delhi-court-refuses-to-take-note-of-ed-chargesheet-against-sonia-rahul-gandhi-in-national-herald-case-2836551-2025-12-16",
-      "headline": "National Herald case against Sonia, Rahul collapses; court throws out ED chargesheetThe Court said the complaint filed by ED under the Prevention of Money Laundering Act was not maintainable as the case was based on a private complaint and not an FIR."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-t20i-series-jasprit-bumrah-absence-reason-reports-family-member-hospitalised-2836445-2025-12-16",
+      "headline": "Why did Jasprit Bumrah leave IND vs SA series midway?Jasprit Bumrah left the India vs South Africa T20I series midway for personal reasons. The Indian pacer reportedly returned to Mumbai after a close family member was hospitalised, with his comeback depending on recovery."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-auction-2026-full-list-sold-unsold-retained-players-base-price-csk-pbks-srh-dc-rr-gt-lsg-rcb-mi-kkr-2836741-2025-12-16",
+      "headline": "IPL Auction 2026: Full list of sold, unsold, Retained players of all 10 teamsThe IPL 2025 auction in Abu Dhabi saw franchises balance big-money buys with budget signings, as marquee names like Cameron Green grabbed headlines while several established players surprisingly went unsold."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/smelly-indians-remark-gets-us-techie-boot-sparks-fresh-anti-india-trolling-nik-pash-cline-ai-techie-racism-in-usa-maga-trump-2836425-2025-12-16",
-      "headline": "Smelly Indians remark gets US techie the boot, sparks fresh anti-India trollingNik Pash, AI head at Cline, was fired after his racist comment on a hackathon photo sparked outrage on social media. But his sacking triggered a chain reaction of debates over what many called mob justice and overreaction to a 'harmless' comment."
+      "url": "https://www.indiatoday.in/india/story/bengal-sports-minister-aroop-biswas-resigns-over-chaos-at-messis-kolkata-event-2836695-2025-12-16",
+      "headline": "Bengal sports minister resigns over chaos at Messi's Kolkata eventLionel Messi's Kolkata visit descended into chaos as angry fans ran riot at the iconic Salt Lake Stadium after failing to get even a glimpse of the Argentine football icon. The mess resulted in the resignation of West Bengal sports minister Aroop Biswas."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/vijay-diwas-dhurandhars-india-pakistan-1971-war-pakistani-soldiers-surrender-real-heroes-2836643-2025-12-16",
+      "headline": "The Dhurandhars who brought Pakistan to its knees during 1971 warVijay Diwas: At a time when the spy thriller Dhurandhar has taken the box office by storm, several such Dhurandhars played a key role in the 1971 India-Pakistan war that ended with the surrender of 93,000 Pakistani soldiers and the formation of Bangladesh."
     },
     {
       "sentiment": "positive",
@@ -261,38 +271,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/vijay-diwas-dhurandhars-india-pakistan-1971-war-pakistani-soldiers-surrender-real-heroes-2836643-2025-12-16",
-      "headline": "Vijay Diwas: The Dhurandhars who forced 93,000 Pak soldiers to surrenderVijay Diwas: At a time when the spy thriller Dhurandhar has taken the box office by storm, several such Dhurandhars played a key role in the 1971 India-Pakistan war that ended with the surrender of 93,000 Pakistani soldiers and the formation of Bangladesh."
+      "url": "https://www.indiatoday.in/india/story/goa-nightclub-fire-luthra-brothers-brought-back-india-detained-thailand-2836483-2025-12-16",
+      "headline": "Goa nightclub fire: Owners Luthras brought back to India from Thailand, arrestedThe Luthra brothers, owners of the nightclub where a tragic fire claimed 25 lives in Goa, have been brought back to India from Thailand, marking a significant development in the ongoing investigation. Authorities are now intensifying their probe into the incident and related legal violations.\r\n"
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/election-commission-releases-draft-list-after-bengal-sir-including-names-of-voters-set-to-be-excluded-2836503-2025-12-16",
-      "headline": "Bengal SIR: Over 58 lakh names deleted as Election Commission shares draft listBengal SIR list: The release of the draft voter list marks the conclusion of the enumeration phase and the start of a more daunting task involving claims, objections and hearings."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/russia-knife-attack-teen-in-no-lives-matter-t-shirt-stabs-10-year-old-to-death-at-school-near-moscow-2836719-2025-12-16",
-      "headline": "Teen in 'no lives matter' t-shirt stabs 10-year-old to death at Russian schoolA tragic knife attack at a Moscow region school resulted in the death of a young student and a security guard, with authorities swiftly detaining the teenage assailant. The incident has raised serious concerns about school safety and extremist influences in Russia.\r\n"
+      "url": "https://www.indiatoday.in/world/us-news/story/smelly-indians-remark-gets-us-techie-boot-sparks-fresh-anti-india-trolling-nik-pash-cline-ai-techie-racism-in-usa-maga-trump-2836425-2025-12-16",
+      "headline": "Smelly Indians remark gets US techie the boot, sparks fresh anti-India trollingNik Pash, AI head at Cline, was fired after his racist comment on a hackathon photo sparked outrage on social media. But his sacking triggered a chain reaction of debates over what many called mob justice and overreaction to a 'harmless' comment."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-t20i-series-jasprit-bumrah-absence-reason-reports-family-member-hospitalised-2836445-2025-12-16",
-      "headline": "Why did Jasprit Bumrah leave IND vs SA series midway?Jasprit Bumrah left the India vs South Africa T20I series midway for personal reasons. The Indian pacer reportedly returned to Mumbai after a close family member was hospitalised, with his comeback depending on recovery."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-teaser-sunny-deol-rallies-his-men-with-a-war-cry-meant-to-reach-lahore-2836662-2025-12-16",
-      "headline": "Border 2 teaser: Sunny Deol rallies his men with a war cry meant to reach LahoreBorder 2 teaser unveils Sunny Deol, Varun Dhawan, Diljit Dosanjh and Ahan Shetty as war heroes in a stirring tribute to India's armed forces."
+      "url": "https://www.indiatoday.in/science/story/will-skyroot-make-vikram-i-reusable-like-spacexs-falcon-9-we-have-the-answer-2836730-2025-12-16",
+      "headline": "Will Skyroot develop a reusable rocket like Falcon-9? Founder answersThe idea of reusable rockets has transformed global spaceflight economics. SpaceX's success in routinely recovering and reflighting its boosters has reset expectations, lowering launch costs and increasing cadence."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/delhi-bans-tandoor-as-it-fights-air-pollution-control-commission-air-quality-management-caqm-grap-4-2836528-2025-12-16",
-      "headline": "Desperate Delhi bans tandoors in its fight against pollutionWith AQI at hazardous levels and no solution in sight to fight pollution, the Delhi government has banned tandoors that use coal or firewood."
+      "url": "https://www.indiatoday.in/cities/delhi/story/no-fuel-at-delhi-petrol-pumps-for-vehicles-without-puc-certificate-no-entry-for-vehicles-below-bs-vi-2836718-2025-12-16",
+      "headline": "No fuel for vehicles without PUC certificate, Delhi tightens anti-pollution curbsThe Delhi government announced tougher enforcement measures to combat pollution, including refusing fuel to vehicles not having valid Pollution Under Control (PUC) certificates and barring the entry of non-Delhi vehicles that do not meet BS-VI emission norms."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/vehicles-collide-due-to-dense-fog-catch-fire-on-delhi-agra-expressway-many-feared-dead-2836442-2025-12-16",
-      "headline": "13 dead after vehicles collide due to fog on Yamuna Expressway, PM\u00a0announces\u00a0aidA tragic multi-vehicle collision in dense fog on the Delhi-Agra Expressway has claimed 13 lives and injured around 75 others. Rescue operations are ongoing as authorities investigate the cause of the deadly pile-up."
+      "url": "https://www.indiatoday.in/india/law-news/story/delhi-court-refuses-to-take-note-of-ed-chargesheet-against-sonia-rahul-gandhi-in-national-herald-case-2836551-2025-12-16",
+      "headline": "National Herald case against Sonia, Rahul collapses; court throws out ED chargesheetThe Court said the complaint filed by ED under the Prevention of Money Laundering Act was not maintainable as the case was based on a private complaint and not an FIR."
     },
     {
       "sentiment": "positive",
@@ -301,13 +301,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/dangal-star-zaira-wasim-demands-apology-from-nitish-kumar-over-hijab-incident-2836605-2025-12-16",
-      "headline": "Dangal star Zaira Wasim demands apology from Nitish Kumar over hijab incidentA video of Bihar Chief Minister Nitish Kumar removing a hijab from a woman's face during a government function has sparked widespread controversy. Former actor Zaira Wasim condemned the incident, demanding an \"unconditional apology.\""
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/stress-blocks-memory-retrieval-exams-students-blank-out-2836735-2025-12-16",
+      "headline": "You studied all year, so why does your mind go blank in the exam hall?Students often experience sudden memory blanks during exams due to stress. This biological response affects brain function, making recall difficult under pressure."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/gifts-from-family-are-tax-free-but-who-exactly-qualifies-as-family-2836644-2025-12-16",
-      "headline": "Gifts from family are tax-free. But who exactly qualifies as 'family'?Received money or property from a family member and assumed it is tax-free? Do you know whether the Income Tax Act actually treats that person as 'family'? Let's find out."
+      "url": "https://www.indiatoday.in/business/story/who-is-meesho-founder-vidit-aatrey-turns-billionaire-share-price-jump-52-week-high-bumper-ipo-listing-growth-outlook-2836578-2025-12-16",
+      "headline": "Who is Meesho founder Vidit Aatrey, latest entrant to India's billionaire clubVidit Aatrey, the co-founder of Meesho Ltd, has entered the billionaire club as the company's shares climbed sharply to hit a fresh 52-week high in today's trade."
     },
     {
       "sentiment": "positive",
@@ -315,12 +315,27 @@
       "headline": "Are we asking the right questions? Design thinking says it's time to askDesign thinking is gaining a prominent place in institutions, public spaces and organisations. It is now influencing everyone, from individuals to large systems. This raises a key question: what is the right approach, and how can design thinking become part of daily life in a way that actually works? At its core, design thinking is a human-centred method that brings together people's needs, technological possibilities and the practical realities of business."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/who-is-meesho-founder-vidit-aatrey-turns-billionaire-share-price-jump-52-week-high-bumper-ipo-listing-growth-outlook-2836578-2025-12-16",
-      "headline": "Who is Meesho founder Vidit Aatrey, latest entrant to India's billionaire clubVidit Aatrey, the co-founder of Meesho Ltd, has entered the billionaire club as the company's shares climbed sharply to hit a fresh 52-week high in today's trade."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/delhi-bans-tandoor-as-it-fights-air-pollution-control-commission-air-quality-management-caqm-grap-4-2836528-2025-12-16",
+      "headline": "Desperate Delhi bans tandoors in its fight against pollutionWith AQI at hazardous levels and no solution in sight to fight pollution, the Delhi government has banned tandoors that use coal or firewood."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/delhi-capitals-steal-buys-david-miller-ben-duckett-ipl-2026-auction-2836746-2025-12-16",
+      "headline": "Delhi Capitals play it smart, buy David Miller and Ben Duckett at steal price Delhi Capitals made key bargain buys by signing David Miller and Ben Duckett in the IPL 2026 auction. Miller became the first player to be sold at the auction for Rs 2 crore."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-auction-venkatesh-iyer-massive-pay-cut-rcb-rs-7-crore-2836743-2025-12-16",
+      "headline": "Venkatesh Iyer takes 70 percent pay cut, sold to RCB for Rs 7 crore IPL 2026 mini auction: Venkatesh Iyer and David Miller endured significant pay cuts in the auction. Royal Challengers Bengaluru outbid Kolkata Knight Riders to buy Venkatesh for Rs 7 crore in Abu Dhabi on Tuesday. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-auction-2026-full-list-sold-unsold-retained-players-base-price-csk-pbks-srh-dc-rr-gt-lsg-rcb-mi-kkr-2836741-2025-12-16",
+      "headline": "IPL Auction 2026: Full list of sold, unsold, Retained players of all 10 teams The IPL 2025 auction in Abu Dhabi saw franchises balance big-money buys with budget signings, as marquee names like Cameron Green grabbed headlines while several established players surprisingly went unsold."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-auction-cameron-green-most-expesnisve-overseas-kolkata-knight-riders-2836706-2025-12-16",
@@ -359,17 +374,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/monty-panesar-ipl-2026-auction-jamie-smith-rehan-ahmed-gus-atkinson-ben-duckett-2836534-2025-12-16",
-      "headline": "MS Dhoni-like star will be the costliest English buy at IPL auction: Monty Panesar Former England spinner Monty Panesar has backed Jamie Smith to become the most expensive English player at the IPL 2026 auction. Smith is among 21 England players registered for the auction."
+      "headline": "MS Dhoni-like star will be the costliest English buy at IPL auction: Monty PanesarFormer England spinner Monty Panesar has backed Jamie Smith to become the most expensive English player at the IPL 2026 auction. Smith is among 21 England players registered for the auction."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mini-auction-five-overseas-maiden-deals-jamie-smith-ben-duckett-2836517-2025-12-16",
-      "headline": "IPL 2026 auction: Five overseas stars who could fetch maiden deals IPL 2026 auction: Several foreign players will be looking to bag their maiden deals when they go under the hammer in the auction to be held in Abu Dhabi on Tuesday. "
+      "headline": "IPL 2026 auction: Five overseas stars who could fetch maiden dealsIPL 2026 auction: Several foreign players will be looking to bag their maiden deals when they go under the hammer in the auction to be held in Abu Dhabi on Tuesday. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pat-cummins-nathan-lyon-returns-australia-playing-xi-ashes-2025-26-adelaide-test-2836479-2025-12-16",
-      "headline": "Ashes: Pat Cummins returns as Australia make two changes for Adelaide Test Australia captain Pat Cummins returns for the third Ashes Test in Adelaide after recovering from a bone stress injury. Apart from him, Nathan Lyon has also returned to the playing XI after being left out of the second Test in Brisbane."
+      "headline": "Ashes: Pat Cummins returns as Australia make two changes for Adelaide TestAustralia captain Pat Cummins returns for the third Ashes Test in Adelaide after recovering from a bone stress injury. Apart from him, Nathan Lyon has also returned to the playing XI after being left out of the second Test in Brisbane."
     },
     {
       "sentiment": "positive",
@@ -379,7 +394,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-auction-2026-live-updates-players-retained-bought-sold-unsold-players-2836482-2025-12-16",
-      "headline": "IPL auction live: Venkatesh Iyer joins RCB, KKR buy Green for Rs 25.20 croreIPL Auction 2026 live updates: Royal Challengers Bengaluru signed Venkatesh Iyer for Rs 7 crore, while Cameron Green became the most expensive overseas player in IPL history after Kolkata Knight Riders snapped up the Australian all-rounder for Rs 25.20 crore following an intense bidding war with Chennai Super Kings. Wanindu Hasaranga was picked up by Lucknow Super Giants for Rs 2 crore. Earlier, Delhi Capitals kicked off proceedings at the ongoing auction by signing South Africa star David Miller for Rs 2 crore."
+      "headline": "IPL auction live: RR buy Ravi Bishnoi, KKR spend big on Green, PathiranaIPL Auction 2026 live updates: Rajasthan Royals opened their account for the day by signing leg-spinner Ravi Bishnoi for Rs 7.2 crore, while Chennai Super Kings made their first move at the IPL 2026 auction by roping in West Indies all-rounder Akeal Hossein. Earlier, Kolkata Knight Riders emerged as the biggest spenders, splurging Rs 43.20 crore to secure Australian all-rounder Cameron Green for Rs 25.20 crore and Sri Lanka fast bowler Matheesa Pathirana for Rs 18 crore after fierce bidding wars. The market value of Venkatesh Iyer and David Miller dipped sharply. Venkatesh was snapped up by Royal Challengers Bengaluru for Rs 7 crore, while Miller joined Delhi Capitals at his base price of Rs 2 crore. DC also pulled off a major bargain by signing England opener Ben Duckett for Rs 2 crore, while Lucknow Super Giants secured Wanindu Hasaranga for the same amount in another value buy."
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-goat-tour-delhi-meets-jay-shah-gifts-t20-world-cup-ticket-jersey-minerva-academy-stars-2836305-2025-12-15",
       "headline": "Messi's GOAT Tour: Meets Minerva academy, Jay Shah gifts World Cup ticket in DelhiLionel Messi's GOAT tour in India: Lionel Messi's final stop of the GOAT tour in Delhi was short but electric, with roaring crowds, smiling youngsters and a heartfelt goodbye that brought the GOAT India Tour to a memorable close."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/jay-shah-invites-lionel-messi-india-usa-t20-world-cup-mumbai-2836277-2025-12-15",
-      "headline": "Jay Shah gifts Lionel Messi India vs USA T20 World Cup 2026 ticket in New DelhiJay Shah gifted Lionel Messi a ticket for the India vs USA match at the ICC Men's T20 World Cup 2026 during a special New Delhi interaction, highlighting a symbolic crossover between global football and Indian cricket.\r\n"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shaheen-afridi-removed-dangerous-bowling-bbl-debut-melbourne-renegades-brisbane-heat-2836193-2025-12-15",
-      "headline": "Shaheen Afridi makes horror BBL debut, removed from attack for dangerous bowlingShaheen Shah Afridi suffered a nightmare BBL debut, being taken off for dangerous bowling during the Brisbane Heat vs Melbourne Renegades clash on Monday at Simonds Stadium in Geelong. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messis-goat-tour-in-india-abhinav-bindra-questions-focus-on-individuals-over-sports-culture-2836190-2025-12-15",
-      "headline": "Messi in India: Abhinav Bindra questions focus on individuals over sports cultureOlympic champion Abhinav Bindra has shared thoughtful reflections on Lionel Messi's GOAT India Tour, questioning the spectacle around fleeting access to icons and urging greater investment in grassroots sport across the country."
     }
   ],
   "education": [
