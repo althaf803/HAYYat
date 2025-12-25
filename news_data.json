@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/why-are-egg-prices-crossing-rs-8-in-many-indian-cities-this-winter-2841608-2025-12-25",
+      "headline": "Why are egg prices crossing Rs 8 in many Indian cities this winter?Eggs, often seen as one of the most affordable sources of protein, are turning expensive in many Indian cities this winter. As prices move past Rs 8 per piece, consumers are keen to understand what is pushing rates higher."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/revised-or-belated-itr-what-taxpayers-should-file-before-december-31-2841581-2025-12-25",
       "headline": "Revised or belated ITR? What taxpayers should file before December 31With the December 31 deadline fast approaching, many taxpayers are unsure whether they need to file a revised or a belated income tax return. Recent alerts from the income tax department have made it even more important to understand the right option."
     },
@@ -94,14 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/planning-to-change-jobs-why-you-should-not-withdraw-your-pf-2840648-2025-12-23",
       "headline": "Planning to change jobs? Why you should not withdraw your PFA new job usually means better prospects and a fresh start. Yet, in the rush to move on, one costly mistake is common: withdrawing your PF. What feels like easy money today can hurt your long-term financial security."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/income-tax-refund-under-risk-management-what-taxpayers-should-know-2840524-2025-12-23",
-      "headline": "Tax refund put on hold under risk management? What the message meansA sudden message from the income tax department has unsettled many taxpayers, who are unsure why their returns are under review. Here is all you need to know. "
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/the-lion-king-actor-imani-dia-smith-stabbed-to-death-prosecutors-charge-boyfriend-2841610-2025-12-25",
+      "headline": "The Lion King actor Imani Dia Smith stabbed to death, prosecutors charge boyfriend Imani Dia Smith, a former child actor who voiced young Nala in Broadway's The Lion King, was stabbed to death in New Jersey at the age of 25."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/anaconda-review-paul-rudd-jack-black-add-bite-to-mildly-entertaining-reboot-2841599-2025-12-25",
+      "headline": "Anaconda review: Paul Rudd, Jack Black add bite to mildly entertaining rebootRelease Date:Thu Dec 25, 2025 Anaconda movie review: The film leans into nostalgia and self-aware humour, turning Sony's cult creature feature into a buddy adventure led by Paul Rudd and Jack Black."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/sunidhi-chauhan-electrifying-mumbai-concert-praised-by-rohan-joshi-2841554-2025-12-25",
+      "headline": "Rohan Joshi praises Sunidhi Chauhan's Mumbai show: You're a legend Comedian Rohan Joshi praised singer Sunidhi Chauhan after attending her 'I Am Home' concert in Mumbai, describing the performance as unforgettable and highlighting Chauhan's energy and artistry."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/the-great-indian-kapil-show-bhangra-banter-world-cup-cheer-but-no-smriti-mandhana-2841577-2025-12-25",
@@ -181,21 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ahaan-panday-aryan-khan-aneet-padda-sara-arjun-dhurandhar-the-bads-of-bollywood-class-of-2025-newcomers-2841478-2025-12-25",
       "headline": "Ahaan Panday, Aryan Khan, Aneet Padda and the class of 2025 The year 2025 proved to be an interesting year for Bollywood newcomers. We take a look at some of the most noteworthy budding names.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/pat-finn-dies-at-60-the-middle-murphy-brown-actor-cancer-complications-2841453-2025-12-25",
-      "headline": "The Middle actor Pat Finn dies at 60 following complications from cancer Pat Finn, known for roles in The Middle and Murphy Brown, died on Monday from cancer complications. The veteran actor and improv performer was known for his contributions to Hollywood television sitcoms."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/saat-samundar-paar-remix-credit-debate-original-lyricist-recognition-2841438-2025-12-25",
-      "headline": "Lyricist Anand Bakshi's son slams Saat Samundar Paar remix in Tu Meri Main Tera The remix of the classic song Saat Samundar Paar in Kartik Aaryan and Ananya Panday's upcoming film has sparked a major debate, with the original lyricist's family expressing concerns regarding proper credit for the song."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kannada-cinema-christmas-mark-45-box-office-clash-2841170-2025-12-25",
-      "headline": "Mark vs 45: Can Kichcha Sudeep trump Shiva Rajkumar, Upendra and Raj B Shetty? The Christmas celebrations in Karnataka this year seem to be embracing the 'more the merrier' theme, as four big stars across two major films gear up to set the screens on fire.  \r\n"
     }
   ],
   "general news": [
@@ -205,9 +205,9 @@
       "headline": "On campus, Aligarh teacher shot twice in head by bike-borne gunman, diesThe deceased has been identified as Rao Danish, a teacher at the ABK Union High School of AMU. According to police, the incident took place around 9 pm near the library canteen within the Civil Lines police station area of the AMU campus. One of the assailants allegedly said, \"Danish, now, you will know me.\""
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-claim-arunachal-pradesh-core-interests-us-pentagon-report-india-pakistan-2841499-2025-12-25",
-      "headline": "China's claims on Arunachal now among its core interests: US reportThe US Pentagon report mentioned that China's claims on Arunachal Pradesh, Taiwan and other territorial and maritime claims in the South China Sea were key to achieving the 'great rejuvenation' by 2049."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/indian-origin-man-prashant-sreekumar-dies-chest-pain-hours-long-wait-canada-edmonton-hospital-cardiac-arrest-2841600-2025-12-25",
+      "headline": "Indian-origin man with chest pain made to wait for hours in Canada hospital, diesPrashant Sreekumar, 44, complained of severe chest pain while at work on December 22 and was rushed to Edmonton's Grey Nuns Hospital by his client. Hospital staff conducted an ECG and told him there was nothing of significance, and gave him some Tylenol."
     },
     {
       "sentiment": "positive",
@@ -216,13 +216,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/atal-bihari-vajpayee-pakistan-woman-marriage-request-kashmir-rajnath-singh-2841551-2025-12-25",
-      "headline": "Ready to marry but...: Rajnath Singh on how Vajpayee handled Pak woman's offerAs the nation marked Atal Bihari Vajpayee's 101st birth anniversary, Defence Minister Rajnath Singh took a trip down memory lane to recount several instances highlighting the former PM's characteristic humour."
+      "url": "https://www.indiatoday.in/world/story/china-claim-arunachal-pradesh-core-interests-us-pentagon-report-india-pakistan-2841499-2025-12-25",
+      "headline": "China's claims on Arunachal now among its core interests: US reportThe US Pentagon report mentioned that China's claims on Arunachal Pradesh, Taiwan and other territorial and maritime claims in the South China Sea were key to achieving the 'great rejuvenation' by 2049."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/the-lowdown/story/jesus-in-india-how-christ-lost-years-gave-rise-to-a-modern-myth-christmas-2025-2841519-2025-12-25",
-      "headline": "Jesus in India: How Christ's lost years gave rise to a modern mythThe unexplained years of Jesus' life, between his youth and ministry, have inspired enduring theories of eastern travel. From Notovitch to Kersten, modern writers shaped a contested story of \"Jesus in India.\""
+      "url": "https://www.indiatoday.in/world/story/who-is-jebu-siberian-cat-tarique-rahman-family-bangladesh-dhaka-bnp-2841606-2025-12-25",
+      "headline": "Who is 'Jebu': The Siberian member of Tarique Rahman's family'Jebu', the Siberian pet cat of Tarique Rahman's family, arrived in Dhaka from London with him after more than 17 years, quickly drawing massive social media attention.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/tarique-rahman-returns-bangladesh-exile-bnp-elections-india-concern-2841243-2025-12-25",
+      "headline": "Tarique Rahman, Bangladesh's dark prince, returns. Why it's good news for India Live UpdatesTarique Rahman, the son of former Bangladesh Prime Minister Khaleda Zia and once seen as the 'dark prince' of Bangladesh politics, ended his self-imposed exile and returned to Dhaka after nearly two decades. For India, his return will be of much significance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/atal-bihari-vajpayee-pakistan-woman-marriage-request-kashmir-rajnath-singh-2841551-2025-12-25",
+      "headline": "Ready to marry but...: Rajnath Singh on how Vajpayee handled Pak woman's offerAs the nation marked Atal Bihari Vajpayee's 101st birth anniversary, Defence Minister Rajnath Singh took a trip down memory lane to recount several instances highlighting the former PM's characteristic humour."
     },
     {
       "sentiment": "negative",
@@ -231,8 +241,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/tarique-rahman-returns-bangladesh-exile-bnp-elections-india-concern-2841243-2025-12-25",
-      "headline": "Tarique Rahman, Bangladesh's dark prince, returns. Why it's good news for India Live UpdatesTarique Rahman, the son of former Bangladesh Prime Minister Khaleda Zia and once seen as the 'dark prince' of Bangladesh politics, ended his self-imposed exile and returned to Dhaka after nearly two decades. For India, his return will be of much significance."
+      "url": "https://www.indiatoday.in/the-lowdown/story/jesus-in-india-how-christ-lost-years-gave-rise-to-a-modern-myth-christmas-2025-2841519-2025-12-25",
+      "headline": "Jesus in India: How Christ's lost years gave rise to a modern mythThe unexplained years of Jesus' life, between his youth and ministry, have inspired enduring theories of eastern travel. From Notovitch to Kersten, modern writers shaped a contested story of \"Jesus in India.\""
     },
     {
       "sentiment": "negative",
@@ -241,13 +251,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/science-jesus-water-wine-miracle-chemistry-physics-nuclear-transmutation-cana-2841559-2025-12-25",
-      "headline": "Jesus turned water into wine: Can science do it?Science takes a closer look at the famous miracle where Jesus transformed water into wine to see how chemistry can explain the change."
+      "url": "https://www.indiatoday.in/india/story/india-tests-nuclear-missile-k4-ins-arighaant-slmb-defence-forces-navy-submarines-2841580-2025-12-25",
+      "headline": "India successfully tests nuclear-capable K-4 missile from INS Arighaat: SourcesThe successful K-4 test from INS Arighaat reinforces India's nuclear deterrence, showcasing an extended-range submarine-launched ballistic missile (SLBM) that significantly upgrades the Navy's second-strike capabilities. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/opinion/story/western-media-european-countries-silence-hindu-man-dipu-chandra-das-lynching-death-bangladesh-osman-hadi-killing-bias-2841293-2025-12-25",
       "headline": "Dipu Chandra Das and Osman Hadi: Two Bangladesh deaths expose Western biasThe way the West reacted to the deaths of two Bangladeshis has exposed that it has a narrow view of victims, and limits its protests and outrage to its comfort zones. It is complicit in the conspiracy of silence on the lynching of Dipu Chandra Das, even as it grieved the death of Osman Hadi."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/kolkata-may-drop-the-ball-on-a-football-lionel-messi-event-but-it-never-misses-at-christmas-park-street-2841541-2025-12-25",
+      "headline": "Kolkata may drop the ball on a football event, but it never misses at ChristmasCredit where due. Kolkata may have faltered badly while hosting a football event, but year after year it gets Christmas right \u2014 bringing people across caste, creed and faith together, which matters more now than ever."
     },
     {
       "sentiment": "positive",
@@ -260,34 +275,19 @@
       "headline": "Video: Navi Mumbai airport begins flight ops, first landing gets water saluteNavi Mumbai International Airport began commercial flight operations today with 15 domestic departures, operating for 12 hours initially as airlines connect the new facility to nine Indian cities on day one. "
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/kolkata-may-drop-the-ball-on-a-football-lionel-messi-event-but-it-never-misses-at-christmas-park-street-2841541-2025-12-25",
-      "headline": "Kolkata may drop the ball on a football event, but it never misses at ChristmasCredit where due. Kolkata may have faltered badly while hosting a football event, but year after year it gets Christmas right \u2014 bringing people across caste, creed and faith together, which matters more now than ever."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/naveen-kaushik-on-how-dhurandhar-resonates-with-pakistani-viewers-2841515-2025-12-25",
       "headline": "Dhurandhar works with Pak viewers as we didn't abuse Muslims: Actor Naveen KaushikNaveen Kaushik, who played Donga in Dhurandhar, discussed the positive reaction to the film from Pakistani audiences. He said Pakistani people recognise the film targets wrongdoers and not an entire community."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/study-abroad/story/us-scraps-h-1b-lottery-system-what-indian-students-and-workers-should-know-2841312-2025-12-25",
-      "headline": "H-1B lottery scrapped: What this means for Indian students and workersThe US has scrapped the H-1B visa lottery, replacing it with a wage-weighted system from 2026. For Indians, who dominate H-1B approvals, the shift changes the rules entirely. Here's what it means for students, early-career professionals, and those still betting on the American dream."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-aqi-today-temperature-to-dip-ncr-weather-air-quality-imd-poor-quality-grap-4-2841488-2025-12-25",
-      "headline": "Christmas brings AQI relief to Delhi as blue skies reappear after weeksDelhi recorded a brief improvement in air quality on Christmas, with clear skies and stronger winds aiding dispersal, but officials have warned that pollution may rise again over the next few days."
+      "url": "https://www.indiatoday.in/movies/reviews/story/tu-meri-main-tera-review-kartik-ananyas-film-has-emotional-depth-of-pinterest-board-2841495-2025-12-25",
+      "headline": "Tu Meri Main Tera review: Kartik-Ananya's film has emotional depth of Pinterest boardRelease Date:Thu Dec 25, 2025Tu Meri Main Tera Main Tera Tu Meri is all gloss, no depth. Kartik Aaryan and Ananya Panday headline a film that mistakes privilege for conflict and aesthetics for emotion."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/mark-review-kichcha-sudeep-christmas-thriller-political-conspiracy-missing-children-2841524-2025-12-25",
-      "headline": "Mark review: Another super cop Christ-Mass entertainer from Sudeep after MaxRelease Date:Thu Dec 25, 2025Mark movie review: The second consecutive collaboration between Kichcha Sudeep and director Vijay Karthikeya after Max is equally entertaining if not more, tackles a more complex case, and also carries forward the same flaws."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/south/story/karnataka-bus-fire-road-accident-truck-collision-death-injured-chitradurga-bengaluru-gokarna-2841416-2025-12-25",
-      "headline": "5 charred to death as bus catches fire after collision with lorry in KarnatakaAt least five people were charred to death after a private sleeper bus caught fire following a head-on collision with a container lorry in Karnataka's Chitradurga district. "
+      "url": "https://www.indiatoday.in/education-today/study-abroad/story/us-scraps-h-1b-lottery-system-what-indian-students-and-workers-should-know-2841312-2025-12-25",
+      "headline": "H-1B lottery scrapped: What this means for Indian students and workersThe US has scrapped the H-1B visa lottery, replacing it with a wage-weighted system from 2026. For Indians, who dominate H-1B approvals, the shift changes the rules entirely. Here's what it means for students, early-career professionals, and those still betting on the American dream."
     },
     {
       "sentiment": "positive",
@@ -296,31 +296,36 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-domestic-mandate-rohit-kohli-vijay-hazare-trophy-2841322-2025-12-25",
-      "headline": "The Ro-Ko pull: BCCI deserve plaudits for bringing star power to domestic cricketThe first day of the Vijay Hazare Trophy saw the return of Rohit Sharma and Virat Kohli to the domestic circuit, and with it, the attention of the fans came back to the domestic circuit. The BCCI deserves plaudits for making it a mandate for stars to grace the domestic circuit with their presence; they have ensured that they have set up a foundation for bigger things. "
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/the-advent-calendar-craze-is-finally-in-india-but-is-it-living-up-to-the-hype-2841050-2025-12-25",
       "headline": "The advent calendar craze is finally in India, but is it living up to the hype?Were you surprised to see so many local brands launch their own advent calendars this festive season? Their craze is very real."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/environment/story/saudi-arabia-snowfall-climate-change-warning-to-world-climate-anomalies-mitigation-adaptation-2840330-2025-12-24",
-      "headline": "Rare snowfall in Saudi deserts: Why it's a big warning for IndiaThe snowfall in the desert signalled to the world that something fundamental is shifting in the planet's climate system, and the consequences are visible."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-vijay-hazare-trophy-return-vada-pav-moment-jaipur-2841466-2025-12-25",
-      "headline": "Vada pav khaoge? Rohit Sharma's reaction to fan's hilarious question goes viralVijay Hazare Trophy: Rohit Sharma's return to domestic 50-over cricket drew thousands of fans to the Sawai Mansingh Stadium in Jaipur. The star batter lit up the contest with a blistering 155 off just 94 balls, earning the Player of the Match award. Beyond his on-field heroics, Rohit also delighted the crowd with his antics, including a playful exchange with a fan."
+      "url": "https://www.indiatoday.in/science/story/science-jesus-water-wine-miracle-chemistry-physics-nuclear-transmutation-cana-2841559-2025-12-25",
+      "headline": "Jesus turned water into wine: Can science do it?Science takes a closer look at the famous miracle where Jesus transformed water into wine to see how chemistry can explain the change."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/gujarat/story/gujarat-man-backs-truck-into-teen-son-killing-him-accident-caught-on-cctv-2841491-2025-12-25",
-      "headline": "Gujarat man backs truck into teen son, killing him, accident caught on CCTVThe father was reversing the truck while his 19-year-old son helped him standing behind the truck at the factory in Gujarat's Mehsana district. The next few seconds wrote a tragic story of an irreparable loss. CCTV footage inside the news report...."
+      "url": "https://www.indiatoday.in/india/south/story/karnataka-bus-fire-road-accident-truck-collision-death-injured-chitradurga-bengaluru-gokarna-2841416-2025-12-25",
+      "headline": "5 charred to death as bus catches fire after collision with lorry in KarnatakaAt least five people were charred to death after a private sleeper bus caught fire following a head-on collision with a container lorry in Karnataka's Chitradurga district. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-domestic-mandate-rohit-kohli-vijay-hazare-trophy-2841322-2025-12-25",
+      "headline": "The Ro-Ko pull: BCCI deserve plaudits for bringing star power to domestic cricketThe first day of the Vijay Hazare Trophy saw the return of Rohit Sharma and Virat Kohli to the domestic circuit, and with it, the attention of the fans came back to the domestic circuit. The BCCI deserves plaudits for making it a mandate for stars to grace the domestic circuit with their presence; they have ensured that they have set up a foundation for bigger things. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/cat-2025-toppers-list-with-percentiles-and-key-result-highlights-2841586-2025-12-25",
+      "headline": "Which state produced most CAT 2025 toppers and which background dominated?CAT 2025 results have been declared, revealing the top scorers and a detailed toppers list with percentiles. Over 2.58 lakh candidates appeared in the exam and top performers are now in the spotlight."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/manchester-united-thomas-zilliacus-offers-fresh-funds-transfer-targets-2841587-2025-12-25",
+      "headline": "Manchester United need a saviour? Ex-bidder offers co-owner fresh funds to fix club Former Manchester United bidder Thomas Zilliacus has resurfaced with a renewed \u00a3375 million proposal for the English club, a move that could inject immediate financial momentum as the Premier League giants approach the January transfer window."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-t20-world-cup-alternative-squad-aakash-chopra-2841595-2025-12-25",
@@ -369,12 +374,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/story/sports-news-today-25-december-2025-live-matches-score-2841419-2025-12-25",
-      "headline": "Sports news today live: Smith to lead Australia, Shastri eyed for England job Today's Sports News Live Updates: From Steve Smith's return as Australia's Ashes captain at the Boxing Day Test to Real Madrid pushing for full financial disclosure in Barcelona's Negreira case, catch all the biggest sports stories of the day here."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/real-madrid-nagreira-case-fc-barcelona-full-financial-disclosure-investigation-laliga-2841417-2025-12-25",
-      "headline": "Real Madrid ask for full financial access in FC Barcelona's Negreira row investigation Real Madrid have stepped up their legal pursuit in the Negreira case, demanding full financial transparency from Barcelona. The request underlines how far the rivalry has moved from the pitch into courtrooms."
+      "headline": "Sports news today live: Gill snubbed again, Ashwin offers bizarre take on Bihar Today's Sports News Live Updates: Aakash Chopra has not picked Shubman Gill even in his alternative squad for T20 World Cup. R Ashwin has offered a bizarre take on Bihar smashing the word record in Vijay Hazare Trophy against Arunachal Pradesh. From Steve Smith's return as Australia's Ashes captain at the Boxing Day Test to Real Madrid pushing for full financial disclosure in Barcelona's Negreira case, catch all the biggest sports stories of the day here."
     },
     {
       "sentiment": "positive",
