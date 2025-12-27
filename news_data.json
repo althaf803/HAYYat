@@ -104,6 +104,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-at-60-dus-ka-dum-bigg-boss-how-tv-turned-him-into-india-darling-2842460-2025-12-27",
+      "headline": "Salman Khan at 60: From Dus Ka Dum to Bigg Boss, how TV turned him into India's darling As Salman Khan celebrates his 60th birthday, here's a reflection on his impactful TV career. His presence on shows like Bigg Boss has created a unique bond with fans and contestants alike."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/south-cinema-2025-women-led-diverse-films-breaking-stereotypes-2842073-2025-12-27",
+      "headline": "Superhero to 60-year-old protagonist: How South cinema let women breathe in 2025 South cinema in 2025 quietly embraced diverse women-led narratives across industries. This shift challenges stereotypes and highlights authentic female experiences without compromise."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/anasuya-bharadwaj-calls-out-age-shaming-after-sivaji-comments-spark-backlash-2842042-2025-12-26",
       "headline": "Anasuya Bharadwaj calls out age-shaming after Sivaji comments spark backlash Actor Anasuya Bharadwaj responded to age-shaming trolls after her online criticism of actor Sivaji's sexist remarks during a recent promotional event."
     },
@@ -186,33 +196,83 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/bangladesh-lynching-kajal-aggarwal-to-jaya-prada-celebs-condemn-dipu-das-killing-2842116-2025-12-26",
       "headline": "Bangladesh lynching: Kajal Aggarwal to Jaya Prada, celebs condemn Dipu Das' killing Indian celebrities demand action and solidarity after the mob lynching of a Hindu factory worker in Bangladesh, raising concerns for minority safety as authorities make arrests and deny blasphemy evidence."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/thalapathy-vijay-greeted-malaysian-dancers-jana-nayagan-audio-launch-2842129-2025-12-26",
-      "headline": "Watch: Thalapathy Vijay holds speaker for Malaysian dancers as they welcome him Thalapathy Vijay was warmly welcomed by Malaysian dancers ahead of the audio launch of his upcoming film, Jana Nayagan. The grand event marks his last event as an actor before entering full-time politics."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/preity-zinta-shares-cosy-family-christmas-celebration-with-husband-gene-goodenough-twins-2842153-2025-12-26",
-      "headline": "Preity Zinta shares cosy family Christmas celebration with husband Gene, twins Preity Zinta shared pictures from her Christmas celebration featuring husband Gene Goodenough and their twin children."
     }
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/islamist-mob-attack-in-bangladesh-faridpur-zilla-school-anniversary-concert-james-show-cancelled-amid-rising-cultural-intolerance-2842446-2025-12-27",
+      "headline": "Bricks, chaos, fear: Islamist mob wrecks rock concert in Bangladesh, 20 injuredA historic school anniversary in Faridpur, Bangladesh, ended in chaos as an Islamist mob attacked a concert by rock legend James, injuring at least 20 people. The event was abruptly cancelled."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/150-arrested-over-40-weapons-and-drugs-seized-in-massive-operation-in-delhi-ahead-of-new-year-2842461-2025-12-27",
+      "headline": "Massive pre-New Year crackdown in Delhi: 150 arrested, weapons and drugs seizedDelhi Police launched a massive overnight crackdown under Operation Aaghat, arresting 150 people and seizing weapons, drugs, and cash to curb organised crime ahead of New Year celebrations. "
+    },
+    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/aravalli-hills-haryana-government-politician-builder-nexus-controversies-2842106-2025-12-26",
-      "headline": "DRDO facility, tech park: How politician-builder nexus tried to destroy AravallisAravalli row: A significant portion of the Aravallis falls in Haryana, and over the years, successive governments have tried to hand over large swathes of land to builders and corporates. Here's a look at the instances."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-at-60-dus-ka-dum-bigg-boss-how-tv-turned-him-into-india-darling-2842460-2025-12-27",
+      "headline": "Salman Khan at 60: From Dus Ka Dum to Bigg Boss, how TV turned him into India's darlingAs Salman Khan celebrates his 60th birthday, here's a reflection on his impactful TV career. His presence on shows like Bigg Boss has created a unique bond with fans and contestants alike."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/unnao-rape-case-former-bjp-mla-kuldeep-sengar-cbi-supreme-court-2842438-2025-12-27",
+      "headline": "Order on Kuldeep Sengar perverse: What CBI told Supreme Court in Unnao rape caseThe CBI has challenged the Delhi High Court order suspending the life sentence of Unnao rape case convict and former BJP MLA Kuldeep Singh Sengar amid outrage and protests in the capital."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/nuclear-missile-k-4-submarine-test-launch-ins-arihant-arighaat-aridhaman-ssbn-2842143-2025-12-27",
+      "headline": "Hidden deep underwater lies India's second-strike nuclear guaranteeIndia reportedly tested a nuclear-capable submarine-launched ballistic missile this week. The test launch, not officially acknowledged, marks steady progress in India's quest to ensure a second-strike capability and strengthen its nuclear posture. Here's how."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-elections-muhammad-yunus-kings-party-ncp-jamaat-alliance-bnp-talks-rift-factions-pre-poll-violence-2842166-2025-12-27",
+      "headline": "Rift in Bangladesh students party as desperate factions dial Jamaat, BNPWith a little over a month to go for Bangladesh's promised elections, the Muhammad Yunus-favoured NCP has initiated seat-sharing talks with the Jamaat-e-Islami. At the same time, the anti-Jamaat faction within the NCP is exploring an alliance with the BNP. Is it on the verge of a split?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/he-doesnt-have-anything-until-i-approve-it-trump-on-zelenskyys-20-point-peace-plan-glbs-2842432-2025-12-27",
+      "headline": "He doesn't have anything until...: Trump sets tough tone on Zelenskyy's peace planDonald Trump said Ukraine's President has no leverage without US approval, striking a hard tone ahead of talks with Volodymyr Zelenskyy even as both sides prepare to discuss security guarantees and peace proposals."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-air-quality-aqi-very-poor-severe-december-27-dense-fog-grap-4-2842457-2025-12-27",
+      "headline": "Delhi gasps as air quality worsens amid dense fog, AQI in very poor zoneDelhi's air quality remained hazardous on December 27, with the overall AQI worsening to 353, keeping the city in the 'very poor' category, according to data released by the Central Pollution Control Board. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/south-cinema-2025-women-led-diverse-films-breaking-stereotypes-2842073-2025-12-27",
+      "headline": "Superhero to 60-year-old protagonist: How South cinema let women breathe in 2025South cinema in 2025 quietly embraced diverse women-led narratives across industries. This shift challenges stereotypes and highlights authentic female experiences without compromise."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/us-airlines-cancel-over-1000-flights-amid-northeast-winter-storm-warnings-glbs-2842419-2025-12-27",
-      "headline": "US winter storms disrupt peak holiday travel as airlines cancel over 1,800 flights  Live updatesAirlines warned of continued disruption as storm systems threatened dangerous travel conditions through Saturday, prompting major carriers to offer flexible rebooking while passengers faced delays at key US hubs."
+      "headline": "US winter storms disrupt peak holiday travel as airlines cancel over 1,800 flights Live updatesAirlines warned of continued disruption as storm systems threatened dangerous travel conditions through Saturday, prompting major carriers to offer flexible rebooking while passengers faced delays at key US hubs."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-general-elections-2025-india-urges-free-and-fair-polls-in-bangladesh-but-can-dhaka-deliver-2842434-2025-12-27",
-      "headline": "India urges free and fair polls in Bangladesh, but can Dhaka deliver?The fact that Bangladesh's Election Commission has requested additional police protection for its top leadership and offices nationwide is a tell-tale sign of the state of free and fair elections in the upcoming polls."
+      "url": "https://www.indiatoday.in/science/story/rashtriya-vigyan-puraskar-award-2025-vigyan-yuva-shanti-swarup-bhatnagar-award-2025-prof-mohanasankar-sivaprakasam-iit-madras-healthcare-innovation-affordable-medical-devices-indigenous-technology-2840793-2025-12-25",
+      "headline": "Meet the IIT professor who won national award for his hospital on wheelsIIT Madras Professor Mohanasankar Sivaprakasam has won the Rashtriya Vigyan Puraskar 2025 in the Vigyan Yuva category for his pioneering work in affordable medical devices and brain mapping."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/udaipur-it-firm-ceo-executive-rape-manager-after-party-case-rajasthan-2841894-2025-12-26",
+      "headline": "Udaipur IT firm CEO, female executive, husband offer lift to colleague, rape herUdaipur Police arrested a private firm's CEO, a senior executive and her husband after a female staff alleged gang rape in a moving car, with medical reports and dashcam footage backing complaint."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/indian-hockey-2025-asia-cup-men-women-downfall-hil-2842337-2025-12-27",
+      "headline": "Asia Cup glory for Men, crisis for Women: Indian Hockey's turbulent 20252025 ended up being a turbulent year for Indian hockey with the men's team ending their wait for an Asia Cup title, while the women's side faced major issues both on and off the field. The Hockey India League also saw chaos with teams pulling out, while the Jr. men's team showed promise under PR Sreejesh. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/amur-falcon-migration-manipur-zimbabwe-kenya-wildlife-institute-india-satellite-tracking-science-news-2842277-2025-12-26",
+      "headline": "Tiny falcons reach Zimbabwe after flying 5,000 km in 5 days from IndiaThree satellite-tagged Amur falcons have completed a record-breaking journey from India to Southern Africa. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/aravalli-hills-haryana-government-politician-builder-nexus-controversies-2842106-2025-12-26",
+      "headline": "DRDO facility, tech park: How politician-builder nexus tried to destroy AravallisAravalli row: A significant portion of the Aravallis falls in Haryana, and over the years, successive governments have tried to hand over large swathes of forest land to builders and corporates. "
     },
     {
       "sentiment": "negative",
@@ -226,13 +286,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/he-doesnt-have-anything-until-i-approve-it-trump-on-zelenskyys-20-point-peace-plan-glbs-2842432-2025-12-27",
-      "headline": "He doesn't have anything until I approve it: Trump on Zelenskyy's 20-point peace planDonald Trump said Ukraine's President has no leverage without US approval, striking a hard tone ahead of talks with Volodymyr Zelenskyy even as both sides prepare to discuss security guarantees and peace proposals."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/white-house-press-secretary-karoline-leavitt-expecting-baby-girl-in-may-2026-glbs-2842430-2025-12-27",
-      "headline": "White House press secretary Karoline Leavitt expecting baby girl in May 2026The youngest White House press secretary said the pregnancy comes with strong support from the administration, highlighting a pro-family culture as she balances motherhood with one of Washington's most demanding roles."
+      "url": "https://www.indiatoday.in/world/story/bangladesh-general-elections-2025-india-urges-free-and-fair-polls-in-bangladesh-but-can-dhaka-deliver-2842434-2025-12-27",
+      "headline": "India urges free and fair polls in Bangladesh, but can Dhaka deliver?The fact that Bangladesh's Election Commission has requested additional police protection for its top leadership and offices nationwide is a tell-tale sign of the state of free and fair elections in the upcoming polls."
     },
     {
       "sentiment": "positive",
@@ -241,23 +296,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/amur-falcon-migration-manipur-zimbabwe-kenya-wildlife-institute-india-satellite-tracking-science-news-2842277-2025-12-26",
-      "headline": "Tiny falcons reach Zimbabwe after flying 5,000 km in 5 days from IndiaThree satellite-tagged Amur falcons have completed a record-breaking journey from India to Southern Africa. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/shashi-tharoor-pakistan-military-dominance-economic-fragility-india-relations-2842400-2025-12-26",
-      "headline": "India alert to Pak threats, can't ignore Islamabad's asymmetric deterrence: TharoorIn an interview with India Today TV's consulting editor Rajdeep Sardesai, Congress MP Shashi Tharoor discussed Pakistan's political and economic situation, China's influence and regional security issues."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/explained-why-israels-recognition-of-somaliland-matters-glbs-2842428-2025-12-27",
-      "headline": "Explained: What is Somaliland and why Israel's recognition mattersIsrael has formally recognised Somaliland as a sovereign state, the first country to do so, triggering regional backlash while boosting Somaliland's diplomatic standing and expanding Israel's strategic footprint in the Horn of Africa."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/udaipur-it-firm-ceo-executive-rape-manager-after-party-case-rajasthan-2841894-2025-12-26",
-      "headline": "Udaipur IT firm CEO, female executive, husband offer lift to colleague, rape herUdaipur Police arrested a private firm's CEO, a senior executive and her husband after a female staff alleged gang rape in a moving car, with medical reports and dashcam footage backing complaint."
+      "url": "https://www.indiatoday.in/trending-news/story/delhi-woman-says-bengaluru-should-be-indias-national-capital-internet-reacts-2841806-2025-12-25",
+      "headline": "Delhi woman says Bengaluru should be India's national capital. Internet reactsA woman from Delhi has sparked a heated conversation online after sharing her experiences comparing Bengaluru and Delhi, highlighting issues of air quality, safety, and infrastructure."
     },
     {
       "sentiment": "positive",
@@ -266,61 +306,41 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/rashtriya-vigyan-puraskar-award-2025-vigyan-yuva-shanti-swarup-bhatnagar-award-2025-prof-mohanasankar-sivaprakasam-iit-madras-healthcare-innovation-affordable-medical-devices-indigenous-technology-2840793-2025-12-25",
-      "headline": "Meet the IIT professor who won national award for his hospital on wheelsIIT Madras Professor Mohanasankar Sivaprakasam has won the Rashtriya Vigyan Puraskar 2025 in the Vigyan Yuva category for his pioneering work in affordable medical devices and brain mapping."
+      "url": "https://www.indiatoday.in/india/story/shashi-tharoor-pakistan-military-dominance-economic-fragility-india-relations-2842400-2025-12-26",
+      "headline": "India alert to Pak threats, can't ignore Islamabad's asymmetric deterrence: TharoorIn an interview with India Today TV's consulting editor Rajdeep Sardesai, Congress MP Shashi Tharoor discussed Pakistan's political and economic situation, China's influence and regional security issues."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/amit-shah-anti-terrorism-conference-ops-sindoor-mahadev-strong-message-to-pakistan-terrorist-masters-2842370-2025-12-26",
-      "headline": "Ops Sindoor, Mahadev strong message to Pakistan's terrorist masters: Amit ShahAmit Shah said those who planned the terror attack in Pahalgam in April were \"punished through Operation Sindoor\", while those who executed it were \"neutralised through Operation Mahadev\"."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sheikh-hasina-refuge-india-new-delhi-dharma-muli-partridge-hammir-dev-chauhan-dalai-lama-pm-modi-nehru-history-2841869-2025-12-26",
-      "headline": "Will India hand over Sheikh Hasina? History shows even a partridge wasn't betrayedProtecting someone who has sought refuge, even by sacrificing their own life, has been a civilisational ethos of Indians. Those demanding that India hand over Sheikh Hasina should be told how 200 people gave their lives to shield an injured partridge in Gujarat's Muli. From Jam Sataji and Hamir Dev Chauhan to India sheltering the Dalai Lama, this is a dharma that Indians have taken pride in and stayed true to."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/highest-paying-skills-in-india-with-fastest-salary-growth-2842285-2025-12-26",
-      "headline": "The 2025 money-makers: Skills that doubled salaries in India within a yearIn 2025, certain skills helped Indian professionals move into much higher salary brackets within a year. From AI and cybersecurity to product and revenue roles, employers paid more for abilities that saved costs, managed risk or drove growth, changing how fast pay could rise."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cbi-challenges-expelled-bjp-leader-kuldeep-sengars-bail-in-supreme-court-in-unnao-rape-case-2842383-2025-12-26",
-      "headline": "CBI challenges Kuldeep Sengar's bail in Supreme Court in Unnao rape caseThe CBI on Friday filed a Special Leave Petition in the Supreme Court after studying the order of the Delhi High Court that granted bail to the expelled BJP MLA Kuldeep Sengar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-mea-reacts-lalit-modi-vijay-mallya-biggest-fugitives-viral-video-2842224-2025-12-26",
-      "headline": "India breaks silence on Lalit Modi, Vijay Mallya's 'biggest fugitives' videoThe government's reaction comes days after a video went viral showing Lalit Modi and Vijay Mallya cocking a snook at India and calling themselves 'the biggest fugitives'. Modi and Mallya are in London, and efforts are on to get them extradited."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/delhi-woman-says-bengaluru-should-be-indias-national-capital-internet-reacts-2841806-2025-12-25",
-      "headline": "Delhi woman says Bengaluru should be India's national capital. Internet reactsA woman from Delhi has sparked a conversation online after sharing her experiences comparing Bengaluru and Delhi, highlighting issues of air quality, safety, and infrastructure."
+      "url": "https://www.indiatoday.in/interactive/visuals/time-tide-tamil-part-8-the-caldwell-conundrum-anatomy-of-an-academic-artefact-327-26-12-2025",
+      "headline": "The Caldwell Conundrum: Anatomy of an academic artefactBishop Robert Caldwell remains an inescapable and towering figure. His 1875 Comparative Grammar successfully executed an epistemological upheaval, providing the intellectual framework for the cultural, linguistic and political assertion of the South, particularly Tamil Nadu where he was most active, as separate from the 'rest'."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/fashion/story/kangana-ranauts-winter-sarees-steal-the-spotlight-in-parliament-2842089-2025-12-26",
       "headline": "Kangana Ranaut's winter sarees steal the spotlight in ParliamentDuring the Parliament's Winter Session, Kangana Ranaut balanced warmth with sophistication by layering her sarees with winter essentials like trench coats and sweaters."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/israeli-reservist-rams-palestinian-man-praying-roadside-west-bank-video-2842408-2025-12-26",
-      "headline": "Video: Israeli reservist rams Palestinian man praying by roadside in West BankThe footage showed the Israeli man driving an all-terrain vehicle into a Palestinian kneeling in prayer on the side of the road."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/gmail-username-change-feature-how-it-will-work-details-2841968-2025-12-26",
-      "headline": "Google may finally let you change your Gmail address without losing old emailsGoogle is seemingly working on a new feature that will finally allow you to change your Gmail address, but with some restrictions. Here is everything you need to know about how this feature may work."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/aligarh-muslim-university-teacher-shot-dead-chilling-video-shows-attacker-shooting-amu-teacher-multiple-times-after-collapse-2842309-2025-12-26",
-      "headline": "Chilling video shows attacker shooting AMU teacher multiple times after collapseIn the video, one man can be seen crouching while repeatedly shooting the teacher, aiming at his head, before running away. Around six shots could be heard in the CCTV footage overlooking the AMU library canteen, where the crime took place."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/gus-atkinson-hamstring-injury-melbourne-test-ashes-2025-26-2842452-2025-12-27",
+      "headline": "England's injury woes continue as Gus Atkinson pulls hamstring in Melbourne Gus Atkinson suffered a hamstring injury during Day 2 of the fourth Ashes Test. His injury adds him to the list of English bowlers who've suffered concerns during the ongoing series. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/indian-hockey-2025-asia-cup-men-women-downfall-hil-2842337-2025-12-27",
+      "headline": "Asia Cup glory for Men, crisis for Women: Indian Hockey's turbulent 2025 2025 ended up being a turbulent year for Indian hockey with the men's team ending their wait for an Asia Cup title, while the women's side faced major issues both on and off the field. The Hockey India League also saw chaos with teams pulling out, while the Jr. men's team showed promise under PR Sreejesh. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ashes-2025-aus-vs-eng-marnus-labuschagne-controversial-dismissal-mcg-test-joe-root-catch-2842442-2025-12-27",
+      "headline": "Ashes 2025 sees new controversy as Labuschagne fumes at MCG dismissal Ashes 2025 found fresh controversy at the MCG as Marnus Labuschagne's dismissal split opinion. A disputed low catch, angry reaction and renewed DRS debate ensured drama once again overshadowed cricket."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/manchester-united-beat-newcastle-united-ruben-amorim-back-four-formation-backs-2842437-2025-12-27",
+      "headline": "Manchester United's back four get Rubem Amorim's backing after Newcastle win Ruben Amorim finally bent without breaking as Manchester United edged Newcastle. A rare tactical tweak, gritty defending and Patrick Dorgu's moment of quality delivered a timely clean sheet and renewed belief at Old Trafford."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-injury-update-bcci-coe-nets-new-zealand-odi-series-2842413-2025-12-26",
@@ -354,22 +374,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/aiff-proposes-new-isl-structure-promotion-relegation-2842377-2025-12-26",
-      "headline": "AIFF proposes new structure to save ISL: Own, operate for next 20 seasons AIFF has proposed a new ownership and governance structure for the ISL, with the governing body looking to own the league for the next 20 seasons. AIFF hopes to start the upcoming season from "
+      "headline": "AIFF proposes new structure to save ISL: Own, operate for next 20 seasonsAIFF has proposed a new ownership and governance structure for the ISL, with the governing body looking to own the league for the next 20 seasons. AIFF hopes to start the upcoming season from "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-dominate-sri-lanka-t20i-series-shafali-verma-harmanpreet-kaur-record-2842372-2025-12-26",
-      "headline": "Shafali Verma show powers dominant India Women to T20I series win vs Sri Lanka India Women thrashed Sri Lanka by eight wickets in Trivandrum, sealing a 3-0 series lead, with Shafali Verma's unbeaten 79 and stellar bowling from Renuka Singh and Deepti Sharma driving the comprehensive win."
+      "headline": "Shafali Verma show powers dominant India Women to T20I series win vs Sri LankaIndia Women thrashed Sri Lanka by eight wickets in Trivandrum, sealing a 3-0 series lead, with Shafali Verma's unbeaten 79 and stellar bowling from Renuka Singh and Deepti Sharma driving the comprehensive win."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-virat-kohli-post-delhi-win-vijay-hazare-trophy-2842366-2025-12-26",
-      "headline": "Process over noise: Pant's post with Kohli goes viral after Delhi's win vs Gujarat Rishabh Pant posted a set of photos with Virat Kohli and the Delhi team after their thrilling win over Gujarat in the Vijay Hazare Trophy on Friday, December 26. Pant and Kohli's knocks helped Delhi secure the win. "
+      "headline": "Process over noise: Pant's post with Kohli goes viral after Delhi's win vs GujaratRishabh Pant posted a set of photos with Virat Kohli and the Delhi team after their thrilling win over Gujarat in the Vijay Hazare Trophy on Friday, December 26. Pant and Kohli's knocks helped Delhi secure the win. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/najmul-hossain-shanto-century-powers-rajshahi-warriors-bpl-win-2842362-2025-12-26",
-      "headline": "T20 World Cup calling? Najmul Shanto slams statement century to light up BPL Day 1 BPL 2026: Najmul Hossain Shanto announced his T20 comeback in style, scoring an unbeaten 101 to guide Rajshahi Warriors to an eight-wicket win over Sylhet Titans and stake his claim for Bangladesh's T20 World Cup plans.\r\n"
+      "headline": "T20 World Cup calling? Najmul Shanto slams statement century to light up BPL Day 1BPL 2026: Najmul Hossain Shanto announced his T20 comeback in style, scoring an unbeaten 101 to guide Rajshahi Warriors to an eight-wicket win over Sylhet Titans and stake his claim for Bangladesh's T20 World Cup plans.\r\n"
     },
     {
       "sentiment": "positive",
@@ -450,26 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/michael-neser-reaction-all-round-boxing-day-mcg-ashes-test-2842098-2025-12-26",
       "headline": "Australia's Michael Neser savours 'dream come true' Boxing Day masterclassMichael Neser starred with both bat and ball in his long-awaited Boxing Day Ashes debut at the MCG, leading Australia to a 46-run first-innings lead after a dramatic day that saw 20 wickets fall."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vijay-hazare-trophy-2025-rinku-singh-rich-form-t20-world-cup-2026-quickfire-century-uttar-pradesh-2842103-2025-12-26",
-      "headline": "T20 World Cup-bound Rinku Singh signals rich form with quickfire 106 for UPRinku Singh stayed in strong form in the Vijay Hazare Trophy, scoring an unbeaten 106 for Uttar Pradesh and building momentum ahead of India's upcoming T20I series against New Zealand."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ashes-australia-vs-england-boxing-day-test-20-wickets-ben-stokes-2842064-2025-12-26",
-      "headline": "20 wickets tumble on Boxing Day as England's Ashes horror continues\u00a0Ashes 2025\u201326: England's batters failed to build on the good work done by their bowlers as 20 wickets fell in a single day for the first time in 124 years in the Ashes. The visitors ended the opening day on the back foot at the Melbourne Cricket Ground."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/city-football-group-exits-mumbai-city-fc-indian-super-league-uncertainty-2842050-2025-12-26",
-      "headline": "Manchester City owners explain decision to cut ties with Mumbai FC amid ISL fiascoCity Football Group, which owns several top clubs worldwide, including English Premier League giants Manchester City, has explained its decision to pull out of its association with Mumbai City FC amid uncertainty over the future of the Indian Super League."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-scores-70-virat-kohli-delhi-vs-gujurat-vijay-hazare-trophy-2025-26-2842047-2025-12-26",
-      "headline": "Vijay Hazare Trophy: Pant's sublime 70 guides Delhi to 254 against GujaratRishabh Pant played a brilliant innings, scoring 70 as Delhi posted 254 against Gujarat in the Vijay Hazare Trophy. Vishal Jayswal's four-wicket haul troubled Delhi batters."
     }
   ],
   "education": [
