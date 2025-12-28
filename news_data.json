@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/huma-qureshi-elizabeth-toxic-film-march-2026-indian-festivals-2842915-2025-12-28",
+      "headline": "Huma Qureshi is Elizabeth in Yash's Toxic. Check out first look Huma Qureshi's portrayal of Elizabeth in Yash and Geetu Mohandas's upcoming film Toxic: A Fairytale for Grown-Ups has been revealed, highlighting the film's global ambitions and ensemble technical team ahead of its March 2026 release."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/thalapathy-vijays-grand-jan-neta-audio-launch-malaysia-90000-fans-industry-stars-2842906-2025-12-28",
       "headline": "One last time: Atlee's remark wins hearts at  Vijay's Jana Nayagan music launch The audio launch of Jan Neta in Malaysia saw an emotional send-off for Thalapathy Vijay as filmmaker Atlee and fans celebrated the actor's reported final appearance on screen."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/thalapathy-vijay-jana-nayagan-audio-launch-kuala-lumpur-2842689-2025-12-27",
       "headline": "Fan frenzy greets Vijay at Jana Nayagan audio launch in Kuala Lumpur. Watch video Thousands gather at Bukit Jalil Stadium in Malaysia for the audio launch of Vijay's highly anticipated film Jana Nayagan, amid announcement that this is his final public event as an actor, before focusing on politics."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/jugal-hansraj-recalls-shabana-azmi-acting-method-during-masoom-shoot-2842691-2025-12-27",
-      "headline": "Jugal Hansraj recalls Shabana Azmi's acting method during Masoom shoot Jugal Hansraj recalled how Shabana Azmi deliberately kept her distance from him during the shooting of Masoom as part of her acting process."
     }
   ],
   "general news": [
@@ -210,9 +210,9 @@
       "headline": "Pak President urged to move to bunkers during Op Sindoor, Asif Ali Zardari admitsIndia's precise military strikes following the Pahalgam terror attack triggered high alert in Pakistan, with President Zardari revealing bunker warnings. The escalation led to intense cross-border shelling before a ceasefire was agreed upon."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/canada-news/story/canada-news-16-hour-wait-for-bed-in-emergency-why-canadas-healthcare-system-is-in-icu-2842423-2025-12-28",
-      "headline": "16-hour wait for bed in emergency: Why Canada's healthcare system is in ICUAn Indian-origin father of three young kids died at an Edmonton hospital despite crying for a bed for eight hours. Canada-based Indians say it could take up to 16 hours to get medical treatment in emergency rooms and months for doctor appointments. What is ailing the healthcare system of Canada, considered a developed country?"
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/opinion/story/i-am-sorry-an-mps-apology-to-indias-tax-paying-citizens-2842170-2025-12-28",
+      "headline": "I am sorry: An MP's apology to India's tax-paying citizensThe government is busy thumping its chest over \"productivity.\" It claims 111% productivity in the Lok Sabha and 121% in the Rajya Sabha. But what does productivity mean in a democracy? Is it merely the number of hours MPs occupied their seats?"
     },
     {
       "sentiment": "negative",
@@ -225,9 +225,9 @@
       "headline": "How Indian techies became new Communists for AmericansSuch was the fear and hate for Communists in the US, spouses used to spy on their partners. That same paranoia now seems to have been reserved for Indian techies. But how did Indians, who helped build Silicon Valley, become such subject of hate?"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/opinion/story/i-am-sorry-an-mps-apology-to-indias-tax-paying-citizens-2842170-2025-12-28",
-      "headline": "I am sorry: An MP's apology to India's tax-paying citizensThe government is busy thumping its chest over \"productivity.\" It claims 111% productivity in the Lok Sabha and 121% in the Rajya Sabha. But what does productivity mean in a democracy? Is it merely the number of hours MPs occupied their seats?"
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/canada-news/story/canada-news-16-hour-wait-for-bed-in-emergency-why-canadas-healthcare-system-is-in-icu-2842423-2025-12-28",
+      "headline": "16-hour wait for bed in emergency: Why Canada's healthcare system is in ICUAn Indian-origin father of three young kids died at an Edmonton hospital despite crying for a bed for eight hours. Canada-based Indians say it could take up to 16 hours to get medical treatment in emergency rooms and months for doctor appointments. What is ailing the healthcare system of Canada, considered a developed country?"
     },
     {
       "sentiment": "positive",
@@ -292,17 +292,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/nasa-chief-jared-isaacman-matteo-paz-nasa-job-offer-fighter-jet-ai-discovery-neowise-1-5-million-stars-2842864-2025-12-28",
-      "headline": "Nasa chief offers student job & jet for finding 1.5 million starsNasa director Jared Isaacman has offered a high school student a job and a fighter jet ride following his identification of 1.5 million cosmic bodies. Matteo Paz utilised artificial intelligence to analyse decommissioned mission data, uncovering celestial phenomena previously missed by researchers."
+      "headline": "Nasa chief offers student job & jet ride for finding 1.5 million starsNasa director Jared Isaacman has offered a high school student a job and a fighter jet ride following his identification of 1.5 million cosmic bodies. Matteo Paz utilised artificial intelligence to analyse decommissioned mission data, uncovering celestial phenomena previously missed by researchers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-saiyaara-chhaava-heroes-chaos-bollywood-2025-2842759-2025-12-28",
-      "headline": "Dhurandhar, Chhaava, Saiyaara: Heroes battling chaos redeemed Bollywood's 2025Bollywood's 2025 was redeemed by three films \u2013 Dhurandhar, Chhaava and Saiyaara. In their own ways, the heroes of these films scored by battling chaos while flawless machismo in Sikandar, War 2 and Jaat failed to enthuse viewers."
+      "url": "https://www.indiatoday.in/trending-news/story/woman-films-heartwarming-moment-she-had-with-rapido-riders-young-son-in-viral-video-2842859-2025-12-28",
+      "headline": "Woman films heartwarming moment she had with Rapido rider's young son in viral videoA woman's Pink Rapido ride turned special thanks to her rider's young son's protective hand hold, which left social media users clutching their hearts."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/kilauea-puahiohio-volcanic-whirlwind-ash-devil-tephra-devil-lava-devil-dust-devil-hawaii-eruption-2025-halemaumau-usgs-2842904-2025-12-28",
       "headline": "Watch: Kilauea volcano's lava devils whirl like fiery tornadoesVolcano Kilauea's puahiohio are swirling columns of ash and volcanic debris, often mistaken for tornadoes but formed by intense lava heat. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-saiyaara-chhaava-heroes-chaos-bollywood-2025-2842759-2025-12-28",
+      "headline": "Dhurandhar, Chhaava, Saiyaara: Heroes battling chaos redeemed Bollywood's 2025Bollywood's 2025 was redeemed by three films \u2013 Dhurandhar, Chhaava and Saiyaara. In their own ways, the heroes of these films scored by battling chaos while flawless machismo in Sikandar, War 2 and Jaat failed to enthuse viewers."
     },
     {
       "sentiment": "positive",
@@ -313,14 +318,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/who-files-belated-itrs-most-often-salaried-employees-freelancers-or-gig-workers-2842840-2025-12-28",
       "headline": "Who files belated ITRs most often? Salaried employees, freelancers or gig workersWho ends up filing belated ITRs most often; salaried employees, freelancers or gig workers? While the Income-tax Department does not release category-wise data, expert observations reveal surprising trends behind delayed filings."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/aravallis-under-threat-decoding-whats-protected-whats-not-2842242-2025-12-28",
-      "headline": "Aravallis under threat? Decoding what's protected, what's notTo understand what the new definition protects, and what it leaves exposed, we examine Amer Ghati, a historic hill corridor in the Aravallis."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-vs-nick-kyrgios-battle-of-the-sexes-rules-watch-livestreaming-rules-2842743-2025-12-28",
+      "headline": "Aryna Sabalenka vs Nick Kyrgios, Battle of the Sexes: All you need to know Aryna Sabalenka and Nick Kyrgios face off in a special 'Battle of the Sexes' exhibition. Here's when the match is being played, how to watch it live, and the rules that will be in place."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/brett-lee-inducted-into-australian-cricket-hall-of-fame-2842913-2025-12-28",
+      "headline": "Pace legend Brett Lee honoured with Australian cricket Hall of Fame induction Legendary fast bowler Brett Lee has been officially inducted into the Australian Cricket Hall of Fame. Lee represented Australia in 76 Tests, 221 ODIs and 25 T20Is, amassing a combined total of 718 wickets."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-vijay-hazare-trophy-2025-practice-bowling-shubman-gill-availability-2842916-2025-12-28",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/liverpool-diogo-jota-tribute-vs-wolves-vigril-van-dijk-children-mascots-family-premier-league-2842850-2025-12-28",
-      "headline": "Watch: Liverpool's touching tribute as Van Dijk leads Diogo Jota's kids out at Anfield Anfield stood united in remembrance as Liverpool paid a moving tribute to Diogo Jota. From chants to symbolic gestures, football paused briefly as players, fans and family honoured a cherished figure."
+      "headline": "Watch: Liverpool's touching tribute as Van Dijk leads Diogo Jota's kids out at AnfieldAnfield stood united in remembrance as Liverpool paid a moving tribute to Diogo Jota. From chants to symbolic gestures, football paused briefly as players, fans and family honoured a cherished figure."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jimmy-gressier-world-atheltics-championship-2025-gold-medal-2842837-2025-12-28",
-      "headline": "The heist in the humidity: How Jimmy Gressier stole the world Jimmy Gressier shocked the world by winning the 10,000m race at Tokyo 2025. His victory ended decades of African dominance and signalled a new era in long-distance running."
+      "headline": "The heist in the humidity: How Jimmy Gressier stole the worldJimmy Gressier shocked the world by winning the 10,000m race at Tokyo 2025. His victory ended decades of African dominance and signalled a new era in long-distance running."
     },
     {
       "sentiment": "positive",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/jack-draper-withdraws-australian-open-left-arm-injury-2842654-2025-12-27",
       "headline": "Frustrated with arm injury, Jack Draper pulls out of Australian Open 2026British tennis player Jack Draper has withdrawn from the 2025 Australian Open due to a persistent left arm injury, disappointing fans and leaving a spot open in the men's singles draw."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kim-garth-australia-india-womens-world-cup-loss-2842641-2025-12-27",
-      "headline": "Women's World Cup loss vs India still hurts, revenge is on our minds: Australia pacerKim Garth shared that Australia are still feeling the sting of their semi-final loss to India in the Women's World Cup, but is looking forward to the upcoming bilateral series with India in 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-teases-yashasvi-jaiswal-tere-naam-maiden-odi-hundred-2842642-2025-12-27",
-      "headline": "Yashasvi Jaiswal or Tere Naam's Salman? How Kohli teased batter during his 1st ODI hundredYashasvi Jaiswal revealed the funny side of batting alongside Virat Kohli and how the Indian star teased him with Salman Khan's Tere Naam song during his knock against South Africa in the third ODI. "
     }
   ],
   "education": [
