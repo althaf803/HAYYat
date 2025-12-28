@@ -104,6 +104,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/akshaye-khanna-doesnt-care-arshad-warsi-says-amid-drishyam-3-row-2843025-2025-12-28",
+      "headline": "Akshaye Khanna 'doesn't care': Arshad Warsi says amid Drishyam 3 row As Akshaye Khanna faces allegations of unprofessional conduct, Bollywood actor Arshad Warsi has spoken about the Dhurandhar actor's personality. Arshad said Akshaye doesn't care about anything or anybody and lives life on his own terms. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-danish-pandor-on-reactions-to-violence-in-ranveer-singh-film-it-is-subjective-2843011-2025-12-28",
+      "headline": "Dhurandhar's Danish Pandor on reactions to violence in film: It's subjective As Dhurandhar continues its box office run worldwide, actor Danish Pandor reflects on the film's depiction of violence. He also recounted his first meeting with Ranveer Singh."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-global-stardom-terry-crews-tom-cruise-cristiano-ronaldo-comparison-2842989-2025-12-28",
       "headline": "Shah Rukh Khan's stardom can be compared to Tom Cruise, Ronaldo: Terry Crews Terry Crews has praised Shah Rukh Khan's international stardom in a recent interview. He drew comparisons with Tom Cruise and Cristiano Ronaldo. The America's Got Talent host also expressed admiration for Bollywood's musical culture."
     },
@@ -186,28 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/athiya-shetty-festive-celebrations-kl-rahul-daughter-evaarah-family-moments-2842752-2025-12-27",
       "headline": "Athiya Shetty shares unseen photo of Evaarah with KL Rahul on first Christmas Athiya Shetty posted photos on Instagram on December 27, offering a look at her holiday celebrations with cricketer KL Rahul and their daughter Evaarah."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/thalapathy-vijay-raises-his-fist-in-joy-as-fans-say-2026-is-ours-at-jana-nayagan-audio-launch-in-malaysia-viral-video-2842725-2025-12-27",
-      "headline": "Thalapathy Vijay raises his fist in joy as fans say 2026 is ours. Viral video Actor Vijay responded to a fan's proclamation about 2026 elections with a symbolic gesture during the Jana Nayagan audio launch in Malaysia. The video is now going viral."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/salman-khan-reunites-kunickaa-sadanand-30-years-sikandar-shoot-2842719-2025-12-27",
-      "headline": "How Salman Khan met my mother Kunickaa after 30 years: Ayaan Lall reveals Actor Salman Khan had an unexpected reunion with actor Kunickaa Sadanand, facilitated by her son and fellow actor Ayaan Lall, during the filming of their latest project. The interaction occurred over three decades after their last collaboration, creating a memorable moment on set."
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-calls-attack-on-hindus-isolated-incidents-of-criminal-acts-after-india-flags-systemic-persecution-2843007-2025-12-28",
-      "headline": "Bangladesh calls attack on Hindus 'isolated incidents of criminal acts'The rebuttal followed India's statement describing violence against minorities in Bangladesh as unacceptable and calling for swift action against those responsible, underscoring rising diplomatic friction between the two countries."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/border-security-force-refutes-osman-hadi-killers-fled-to-india-claim-made-by-bangladeshi-authorities-2843028-2025-12-28",
+      "headline": "Did Osman Hadi killers enter India? Indian forces junk Dhaka police claimA senior Dhaka Metropolitan Police officer had claimed that two prime suspects in the murder case had entered Meghalaya's Garo Hills region \"with the help of local associates\"."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/osman-hadi-shooting-murder-2-suspects-flee-to-india-via-meghalaya-say-bangladesh-police-2842886-2025-12-28",
-      "headline": "2 of Osman Hadi killers fled to India via Meghalaya border: Dhaka PoliceTwo prime suspects in the murder of Bangladeshi political activist Osman Hadi have fled to India through the Meghalaya border, police said. The Bangladesh government is actively communicating with Indian authorities for their arrest and extradition.\r\n"
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bajrang-dal-storms-up-cafe-assaults-2-muslim-youth-attending-hindu-friends-party-2843027-2025-12-28",
+      "headline": "Bajrang Dal storms UP cafe, assaults 2 Muslim youths attending Hindu friend's partyThe members of Bajrang Dal assaulted the two Muslim men over the allegations of \"love jihad\" at their Hindu nursing friend's party."
     },
     {
       "sentiment": "negative",
@@ -225,9 +225,24 @@
       "headline": "They went to Germany for degrees. Now Indian students face deportationHundreds of Indian students enrolled at a Berlin university are facing visa uncertainty and possible deportation instead of graduation. Confusion over hybrid course recognition and changing visa interpretations has left students stuck between authorities and universities, raising serious questions about Germany's international education system."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-calls-attack-on-hindus-isolated-incidents-of-criminal-acts-after-india-flags-systemic-persecution-2843007-2025-12-28",
+      "headline": "Bangladesh calls attack on Hindus 'isolated incidents of criminal acts'The rebuttal followed India's statement describing violence against minorities in Bangladesh as unacceptable and calling for swift action against those responsible, amid rising diplomatic friction between the two countries."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/canada-news/story/canada-news-16-hour-wait-for-bed-in-emergency-why-canadas-healthcare-system-is-in-icu-2842423-2025-12-28",
       "headline": "16-hour wait for bed in emergency: Why Canada's healthcare system is in ICUAn Indian-origin father of three young kids died at an Edmonton hospital despite crying for a bed for eight hours. Canada-based Indians say it could take up to 16 hours to get medical treatment in emergency rooms and months for doctor appointments. What is ailing the healthcare system of Canada, considered a developed country?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-w-vs-sl-w-4th-t20-live-score-india-women-sri-lanka-women-match-2842990-2025-12-28",
+      "headline": "4th WT20I Live: India (100/0 in 11 ov), Shafali Verma leads rampage on bowlersIndia Women vs Sri Lanka Women, 4th T20I Live Score: India Women walk off for drinks with complete control in the 4th T20I. The openers look settled and confident in Thiruvananthapuram, leaving Sri Lanka Women searching for a breakthrough as momentum stays with India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sunday-special/story/american-paranoia-indian-techies-h1b-visa-trump-maga-racism-us-silicon-valley-hostility-2842718-2025-12-28",
+      "headline": "How Indian techies became new Communists for AmericansSuch was the fear and hate for Communists in the US, spouses used to spy on their partners. That same paranoia now seems to have been reserved for Indian techies. But how did Indians, who helped build Silicon Valley, become such subject of hate?"
     },
     {
       "sentiment": "positive",
@@ -236,13 +251,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-w-vs-sl-w-4th-t20-live-score-india-women-sri-lanka-women-match-2842990-2025-12-28",
-      "headline": "4th Women's T20I Live: Jemimah, Kranti miss out, Sri Lanka choose to fieldIndia Women vs Sri Lanka Women, 4th T20I Live Score: Harmanpreet Kaur's side have made two changes with Jemimah Rodrigues and Kranti Goud missing out. Harleen Deol and Arundhati Reddy come in their place. Sri Lanka have won the toss and chose to field first. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-pcb-chief-no-handshake-with-india-press-conference-mohsin-naqvi-2843024-2025-12-28",
+      "headline": "If India don't want to shake hands, Pakistan have no desire either: Mohsin NaqviAt a press conference in Lahore on Sunday, PCB chief Mohsin Naqvi said Pakistan have no desire to shake hands with the Indian team if the gesture is not reciprocated. The two sides have not exchanged handshakes since the Men's Asia Cup in September earlier this year."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sunday-special/story/american-paranoia-indian-techies-h1b-visa-trump-maga-racism-us-silicon-valley-hostility-2842718-2025-12-28",
-      "headline": "How Indian techies became new Communists for AmericansSuch was the fear and hate for Communists in the US, spouses used to spy on their partners. That same paranoia now seems to have been reserved for Indian techies. But how did Indians, who helped build Silicon Valley, become such subject of hate?"
+      "url": "https://www.indiatoday.in/world/story/why-bangladesh-turned-anti-india-sheikh-hasina-osman-hadi-protests-dipu-das-lynching-2842794-2025-12-28",
+      "headline": "India helped free Bangladesh. Why is it then a target of public rage?Bangladesh's anti-India sentiment, long an undercurrent shaped by history, geography and political rivalry, has intensified over the past decade as Sheikh Hasina's rule became increasingly identified with New Delhi's backing. Here's how it took shape, from the 1976 protests to the unrest of 2025."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/china-teacher-student-water-bottle-rocket-science-experiment-diy-two-stage-2842643-2025-12-27",
+      "headline": "Not exactly rocket science? This Chinese plastic marvel says otherwiseA teacher in Jiangxi, China, guided his students through building a two-stage rocket crafted from plastic bottles, powered solely by water pressure."
     },
     {
       "sentiment": "positive",
@@ -256,28 +276,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/why-bangladesh-turned-anti-india-sheikh-hasina-osman-hadi-protests-dipu-das-lynching-2842794-2025-12-28",
-      "headline": "India helped free Bangladesh. Why is it then a target of public rage?Bangladesh's anti-India sentiment, long an undercurrent shaped by history, geography and political rivalry, has intensified over the past decade as Sheikh Hasina's rule became increasingly identified with New Delhi's backing. Here's how it took shape, from the 1976 protests to the unrest of 2025."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/gen-z-career-shift-2025-old-jobs-new-jobs-2842678-2025-12-28",
-      "headline": "The jobs Gen Z ditched in 2025, and what replaced themIn 2025, Gen Z began moving away from traditional career paths as entry-level roles shrank and AI changed hiring. From rigid corporate jobs to the idea of dream careers, young workers quietly pivoted towards skills, flexibility, gig work and practical roles that offered control and stability."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/suspended-trinamool-mla-humayun-kabirs-son-detained-for-beating-cop-deployed-in-fathers-security-on-sunday-2842958-2025-12-28",
-      "headline": "Humayun Kabir's son detained for assaulting cop deployed in father's securityThe personal security officer, who is a part of Humayun Kabir's security, has alleged that Kabir's son, Golam Nabi Azad, assaulted him."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/canada-news/story/tesla-chief-elon-musk-canadian-healthcare-indian-origin-man-prashant-sreekumar-death-dmv-2842994-2025-12-28",
       "headline": "As good as DMV: Musk slams Canada's healthcare over Indian-origin man's deathPrashant Sreekumar, father of three, died on December 22 after being brought to the hospital after he complained of severe chest pain while at work."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/legendary-french-actor-brigitte-bardot-dies-at-91-report-2842931-2025-12-28",
-      "headline": "Brigitte Bardot, French icon and global cinema legend, dies at 91Iconic French actor and singer Brigitte Bardot has died at the age of 91. The global cinema legend was known for her transformative impact on cinema and popular culture. Her legacy includes film stardom, a significant music career, and outspoken political activism."
     },
     {
       "sentiment": "positive",
@@ -288,6 +288,16 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-555-26-12-2025",
       "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/suspended-trinamool-mla-humayun-kabirs-son-detained-for-beating-cop-deployed-in-fathers-security-on-sunday-2842958-2025-12-28",
+      "headline": "Humayun Kabir's son detained for assaulting cop deployed in father's securityThe personal security officer, who is a part of Humayun Kabir's security, has alleged that Kabir's son, Golam Nabi Azad, assaulted him."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/gen-z-career-shift-2025-old-jobs-new-jobs-2842678-2025-12-28",
+      "headline": "The jobs Gen Z ditched in 2025, and what replaced themIn 2025, Gen Z began moving away from traditional career paths as entry-level roles shrank and AI changed hiring. From rigid corporate jobs to the idea of dream careers, young workers quietly pivoted towards skills, flexibility, gig work and practical roles that offered control and stability."
     },
     {
       "sentiment": "negative",
@@ -301,26 +311,31 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-10000-runs-women-cricket-ind-vs-sl-4th-t20i-2843029-2025-12-28",
+      "headline": "Mandhana joins Mithali Raj in elite list, gets to 10,000 international runsSmriti Mandhana joined an elite list of stars as she became the fourth batter in women's cricket to get to 10,000 international runs on Sunday, December 28. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/kilauea-puahiohio-volcanic-whirlwind-ash-devil-tephra-devil-lava-devil-dust-devil-hawaii-eruption-2025-halemaumau-usgs-2842904-2025-12-28",
-      "headline": "Watch: Kilauea volcano's lava devils whirl like fiery tornadoesVolcano Kilauea's puahiohio are swirling columns of ash and volcanic debris, often mistaken for tornadoes but formed by intense lava heat. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/driverless-robotaxis-are-going-global-but-the-self-driving-dream-still-hits-bumps-2842935-2025-12-28",
-      "headline": "Driverless robotaxis are going global, but the self-driving dream still hits bumpsFor nearly a century, humanity has chased the ghost of the self-driving car, a dream first flickering on silver screens in 1927's Metropolis. But in 2025, that dream has finally ditched the projector for the pavement. What was once a high-stakes laboratory experiment is now a $2 billion global industry. India Today Tech takes a look. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-test-coach-future-safe-bcci-clears-replacement-rumours-exclusive-2842890-2025-12-28",
-      "headline": "Gautam Gambhir's future as Test coach secure: BCCI dismisses replacement rumoursThe BCCI has firmly dismissed speculation around Gautam Gambhir's Test future. Secretary Devajit Saikia confirmed no replacement talks have taken place and that Gambhir will continue as head coach under his existing contract."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-worked-mega-success-2025s-biggest-blockbuster-decoded-ranveer-singh-aditya-dhar-akshaye-khanna-2842051-2025-12-28",
-      "headline": "Why Dhurandhar worked: Mega success of 2025's biggest blockbuster decodedRanveer Singh's latest hit 'Dhurandhar' proved that when storytelling meets scale, the big screen wins. OTT may be convenient, but cinema, when done right, remains irreplaceable."
+      "headline": "Watch: Fiery lava whirlwinds swirl as Hawaii volcano eruptsVolcano Kilauea's puahiohio are swirling columns of ash and volcanic debris, often mistaken for tornadoes but formed by intense lava heat. "
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-10000-runs-women-cricket-ind-vs-sl-4th-t20i-2843029-2025-12-28",
+      "headline": "Mandhana joins Mithali Raj in elite list, gets to 10,000 international runs Smriti Mandhana joined an elite list of stars as she became the fourth batter in women's cricket to get to 10,000 international runs on Sunday, December 28. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-pcb-chief-no-handshake-with-india-press-conference-mohsin-naqvi-2843024-2025-12-28",
+      "headline": "If India don't want to shake hands, Pakistan have no desire either: Mohsin Naqvi At a press conference in Lahore on Sunday, PCB chief Mohsin Naqvi said Pakistan have no desire to shake hands with the Indian team if the gesture is not reciprocated. The two sides have not exchanged handshakes since the Men's Asia Cup in September earlier this year."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-4th-wt20i-jemimah-rodrigues-illness-harleen-deol-2843021-2025-12-28",
+      "headline": "IND vs SL: Jemimah Rodrigues out of 4th T20I as India make 2 changes India will be without the services of Jemimah Rodrigues for the 4th Women's T20I against Sri Lanka as the batter misses out due to illness. India make two changes for the match with the series wrapped up. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-red-hot-form-vijay-hazare-punjab-nets-2842995-2025-12-28",
@@ -329,7 +344,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-w-vs-sl-w-4th-t20-live-score-india-women-sri-lanka-women-match-2842990-2025-12-28",
-      "headline": "4th Women's T20I Live: Jemimah, Kranti miss out, Sri Lanka choose to field India Women vs Sri Lanka Women, 4th T20I Live Score: Harmanpreet Kaur's side have made two changes with Jemimah Rodrigues and Kranti Goud missing out. Harleen Deol and Arundhati Reddy come in their place. Sri Lanka have won the toss and chose to field first. "
+      "headline": "4th WT20I Live: India (85/0 in 10 ov), Smriti-Shafali coming under pressure India Women vs Sri Lanka Women, 4th T20I Live Score: India Women walk off for drinks with complete control in the 4th T20I. The openers look settled and confident in Thiruvananthapuram, leaving Sri Lanka Women searching for a breakthrough as momentum stays with India."
     },
     {
       "sentiment": "positive",
@@ -359,22 +374,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ashes-2025-usman-khawaja-retirement-sydney-test-brett-lee-2842937-2025-12-28",
-      "headline": "SCG Test ideal place for Usman Khawaja's Australia swansong: Brett Lee Brett Lee feels that the Sydney Test in front of his home crowd would be the ideal setting for Usman Khawaja's retirement from the game. Khawaja has struggled for form in 2025.n "
+      "headline": "SCG Test ideal place for Usman Khawaja's Australia swansong: Brett LeeBrett Lee feels that the Sydney Test in front of his home crowd would be the ideal setting for Usman Khawaja's retirement from the game. Khawaja has struggled for form in 2025.n "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/laura-harris-fastest-fifty-womens-t20-super-smash-2025-26-otago-2842929-2025-12-28",
-      "headline": "Former Delhi Capitals batter smacks joint-fastest Women's T20 fifty Former Delhi Capitals batter Laura Harris smashed a joint-fastest 15-ball fifty, blasting 52 off 17 balls to power Otago to a six-wicket win over Canterbury in the Women's Super Smash 2025-26."
+      "headline": "Former Delhi Capitals batter smacks joint-fastest Women's T20 fiftyFormer Delhi Capitals batter Laura Harris smashed a joint-fastest 15-ball fifty, blasting 52 off 17 balls to power Otago to a six-wicket win over Canterbury in the Women's Super Smash 2025-26."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-vs-nick-kyrgios-battle-of-the-sexes-rules-watch-livestreaming-rules-2842743-2025-12-28",
-      "headline": "Aryna Sabalenka vs Nick Kyrgios, Battle of the Sexes: All you need to know Aryna Sabalenka and Nick Kyrgios face off in a special 'Battle of the Sexes' exhibition. Here's when the match is being played, how to watch it live, and the rules that will be in place."
+      "headline": "Aryna Sabalenka vs Nick Kyrgios, Battle of the Sexes: All you need to knowAryna Sabalenka and Nick Kyrgios face off in a special 'Battle of the Sexes' exhibition. Here's when the match is being played, how to watch it live, and the rules that will be in place."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/brett-lee-inducted-into-australian-cricket-hall-of-fame-2842913-2025-12-28",
-      "headline": "Pace legend Brett Lee honoured with Australian cricket Hall of Fame induction Legendary fast bowler Brett Lee has been officially inducted into the Australian Cricket Hall of Fame. Lee represented Australia in 76 Tests, 221 ODIs and 25 T20Is, amassing a combined total of 718 wickets."
+      "headline": "Pace legend Brett Lee honoured with Australian cricket Hall of Fame inductionLegendary fast bowler Brett Lee has been officially inducted into the Australian Cricket Hall of Fame. Lee represented Australia in 76 Tests, 221 ODIs and 25 T20Is, amassing a combined total of 718 wickets."
     },
     {
       "sentiment": "positive",
@@ -455,26 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/alexander-hendrickx-hockey-india-league-kalinga-lancers-2842776-2025-12-28",
       "headline": "From Belgium with love: Hendrickx brings a champion's edge to Kalinga LancersA legend of the game, Alexander Hendrickx brings a champion's edge to the Hockey India League as the Kalinga Lancers eye a revival during the 2025-26 season. Hendrickx talks about the team's goals, Belgiums transitions and his role as a mentor for the youngsters in the Lancers squad. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-w-vs-sl-w-4th-t20i-preview-harmanpreet-kaur-shafali-verma-smriti-mandhana-2842805-2025-12-28",
-      "headline": "Series in the bag, India Women eye bench strength testing against lifeless Sri LankaIND vs SL, 4th WT20I: After winning the series 3-0, India will be looking to chop and change and test out their best strength. Sri Lanka, on the other hand, will look to salvage some pride and make sure they avoid a cleansweep.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-bring-out-of-test-retirement-plea-navjot-singh-sidhu-one-wish-instagram-post-2842803-2025-12-28",
-      "headline": "Bring Virat Kohli out of Test retirement: Navjot Sidhu reveals his one wish to godNavjot Singh Sidhu has made an emotional appeal for Virat Kohli's Test return. Citing Kohli's elite fitness and form, Sidhu believes a comeback would unite and uplift Indian cricket fans nationwide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-rishabh-pant-odi-series-dropped-ishan-kishan-in-sources-2842799-2025-12-28",
-      "headline": "Rishabh Pant to be dropped from New Zealand ODI series: SourcesRishabh Pant is set to be dropped from India's ODI squad for the New Zealand series. His absence could open the door for in-form Ishan Kishan to return to the ODI setup, or Jitesh Sharma receiving his maiden call-up."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/premier-league-liverpool-vs-wolves-florian-wirtz-many-more-goals-arne-slot-backs-2842798-2025-12-28",
-      "headline": "Wirtz will score many more goals for Liverpool: Slot backs star after Wolves winnerFlorian Wirtz finally announced himself at Anfield with a decisive Wolves winner. Backed firmly by Arne Slot, the Liverpool midfielder now enters a crucial January stretch with confidence growing around his long-term impact."
     }
   ],
   "education": [
