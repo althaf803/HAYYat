@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/beyonce-becomes-a-billionaire-joins-musics-most-elite-club-says-forbes-2843692-2025-12-30",
+      "headline": "Beyonce becomes a billionaire, joins music's most elite club, says Forbes Beyonce has officially become a billionaire, joining a select group of musicians who have reached this financial benchmark, as reported by Forbes. She now stands alongside her husband Jay-Z, Taylor Swift, Bruce Springsteen, and Rihanna in the exclusive billionaires' club."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/hrithik-roshan-shares-moments-with-sons-re-reads-book-after-25-years-2843674-2025-12-30",
       "headline": "Hrithik Roshan shares moments with sons, re-reads book after 25 years Hrithik Roshan shared photos of spending quality time with his sons, Hrehaan and Hridhaan, while exercising and relaxing. The actor also revisited a book he read 25 years ago and spoke about finding balance and happiness."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/ektaa-kapoor-slams-reuse-of-pavitra-rishta-title-for-new-tv-show-2843445-2025-12-29",
       "headline": "Ektaa Kapoor slams reuse of Pavitra Rishta title for new TV show: Terrible ethics Ektaa Kapoor has strongly criticised the makers of Zee TV's upcoming show Pavitra Rishta for reusing the iconic title of her original hit series."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/yami-gautam-on-admiring-dhurandhar-wished-i-was-a-guy-after-reading-the-script-2843423-2025-12-29",
-      "headline": "Yami Gautam on admiring Dhurandhar: I wished I was a guy after reading the script Yami Gautam Dhar shared that after reading husband Aditya Dhar's Dhurandhar script, she jokingly wished she were a man because of how powerful the role was. However, the actor made it clear that she never expects to be cast in her husband's films and keeps work and marriage strictly separate."
     }
   ],
   "general news": [
@@ -205,9 +205,9 @@
       "headline": "Mahayuti seals seat-sharing deal for Mumbai civic polls; BJP gets 137 seats, Sena 90The Mumbai BJP said that both the saffron party and the Shiv Sena will also accommodate their respective alliance partners by allocating seats from their allotted quotas."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-land-strike-venezuelan-dock-drug-shipments-glbs-2843684-2025-12-30",
-      "headline": "Trump claims US launched 1st land strike targeting Venezuela's drug loading siteDonald Trump declined to say whether the US military or the CIA carried out the strike, or to confirm that it took place inside Venezuela. \"I know exactly who it was, but I don't want to say who it was,\" he said. \"But you know it was along the shore.\""
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/trump-putin-ukrainian-drone-strike-claim-glbs-2843680-2025-12-30",
+      "headline": "I'm very angry: Trump reacts to Putin's claim of Ukraine drone attack on residenceUS President Donald Trump said Russian President Putin claimed a Ukrainian drone targeted his residence. Kyiv denied the allegation as tensions rise amid ongoing conflict and fragile peace talks."
     },
     {
       "sentiment": "positive",
@@ -216,8 +216,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/trump-putin-ukrainian-drone-strike-claim-glbs-2843680-2025-12-30",
-      "headline": "I'm very angry: Trump reacts to Putin's claim of Ukraine drone attack on residenceUS President Donald Trump said Russian President Putin claimed a Ukrainian drone targeted his residence. Kyiv denied the allegation as tensions rise amid ongoing conflict and fragile peace talks."
+      "url": "https://www.indiatoday.in/cities/delhi/story/imd-upgrades-dense-fog-alert-from-orange-to-red-in-delhi-till-tuesday-afternoon-128-flights-cancelled-2843653-2025-12-29",
+      "headline": "Red alert in Delhi as dense fog blinds capital; airlines issue travel advisoriesThe IMD has upgraded its dense fog alert for Delhi from orange to red till Tuesday afternoon, warning of severe visibility reduction and widespread disruption to air, road and rail traffic."
     },
     {
       "sentiment": "negative",
@@ -226,13 +226,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/imd-upgrades-dense-fog-alert-from-orange-to-red-in-delhi-till-tuesday-afternoon-128-flights-cancelled-2843653-2025-12-29",
-      "headline": "Red alert in Delhi as dense fog blinds capital; airlines issue travel advisoriesThe IMD has upgraded its dense fog alert for Delhi from orange to red till Tuesday afternoon, warning of severe visibility reduction and widespread disruption to air, road and rail traffic."
+      "url": "https://www.indiatoday.in/world/story/trump-warns-iran-over-military-nuclear-buildup-glbs-2843677-2025-12-30",
+      "headline": "Trump says he will 'knock the hell' out of Iran if it continues nuclear programmeSpeaking to reporters alongside Netanyahu, Trump said he believed Iran was attempting to strengthen itself again following a war between Iran and Israel that eventually drew the US into the conflict."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/why-cbi-invoked-lk-advani-narasimha-rao-while-challenging-kuldeep-sengars-bail-2843676-2025-12-30",
-      "headline": "Why CBI invoked LK Advani, Narasimha Rao while challenging Kuldeep Sengar's bailCiting the 1997 LK Advani verdict, which held that MLAs and MPs fall within the definition of a \"public servant\" under corruption laws, the CBI argued before the Supreme Court that, for a special law like the Pocso Act, the Delhi High Court should have adopted a purposive and stricter interpretation of the definition."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-song-shararat-krystle-dsouza-addresses-report-she-replaced-tamannaah-bhatia-2843103-2025-12-29",
+      "headline": "Dhurandhar song Shararat: Krystle D'Souza addresses report she replaced TamannaahActor Krystle D'Souza has clarified that she was unaware of any plans to replace Tamannaah Bhatia in the song Shararat from Dhurandhar. Earlier, choreographer Vijay Ganguly, too, suggested the same."
     },
     {
       "sentiment": "negative",
@@ -245,19 +245,19 @@
       "headline": "Ukraine used 91 drones to attack Putin's home, says Russia; Zelenskyy calls it a lieAccording to Russian Foreign Minister Sergei Lavrov, Russian air defences intercepted and destroyed 91 long-range drones, and there were no casualties or material damage."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/feed-chicken-make-it-elephant-sadhguru-calls-narrow-siliguri-corridor-1971-error-bangladesh-leaders-northeast-threats-2843543-2025-12-29",
-      "headline": "Feed chicken, make it elephant: Sadhguru calls Siliguri Corridor unrectified anomalyAmid threatening statements by Bangladeshi politicians on India's north-east and the narrow Siliguri Corridor, Sadhguru said the Chicken's Neck was an anomaly from 1947 that should have been rectified in 1971. In the 1971 war, India defeated Pakistan to help liberate Bangladesh. "
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/tara-sutaria-breaks-silence-on-viral-concert-video-with-ap-dhillon-clever-editing-2843588-2025-12-29",
       "headline": "Tara Sutaria breaks silence on viral concert video with AP Dhillon: Clever editingTara Sutaria and Veer Pahariya have responded to online speculation around a viral clip from AP Dhillon's Mumbai concert, clarifying that Veer's reaction was taken out of context."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-hamas-disarm-warning-netanyahu-meeting-glbs-2843682-2025-12-30",
-      "headline": "Hell to pay if Hamas doesn't disarm, says Trump after meeting with NetanyahuSpeaking after their meeting in Florida on Monday, Trump said Hamas disarmament was essential to any lasting peace in the region. \"Hamas will be given a very short period of time to disarm,\" he said, warning that consequences would follow if the demand was ignored."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-land-strike-venezuelan-dock-drug-shipments-glbs-2843684-2025-12-30",
+      "headline": "Trump claims US launched 1st land strike targeting Venezuela's drug loading siteDonald Trump declined to say whether the US military or the CIA carried out the strike, or to confirm that it took place inside Venezuela. \"I know exactly who it was, but I don't want to say who it was,\" he said. \"But you know it was along the shore.\""
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/feed-chicken-make-it-elephant-sadhguru-calls-narrow-siliguri-corridor-1971-error-bangladesh-leaders-northeast-threats-2843543-2025-12-29",
+      "headline": "Feed chicken, make it elephant: Sadhguru calls Siliguri Corridor unrectified anomalyAmid threatening statements by Bangladeshi politicians on India's north-east and the narrow Siliguri Corridor, Sadhguru said the Chicken's Neck was an anomaly from 1947 that should have been rectified in 1971. In the 1971 war, India defeated Pakistan to help liberate Bangladesh. "
     },
     {
       "sentiment": "positive",
@@ -268,6 +268,26 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/video-india-conducts-maiden-flight-test-of-pinaka-long-range-guided-rocket-2843611-2025-12-29",
       "headline": "Video: India conducts maiden flight test of Pinaka long-range guided rocketDefence Minister Rajnath Singh congratulated DRDO on the achievement, calling the development of long-range guided rockets a \"game changer\" that will significantly enhance the capabilities of the armed forces."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-hot-mic-gaza-talks-netanyahu-india-pakistan-conflict-israel-prize-glbs-2843691-2025-12-30",
+      "headline": "Do I get credit? Trump caught on hot mic ranting about Nobel Peace Prize snubThe exchange occurred as Trump sat down to lunch with Israeli Prime Minister Benjamin Netanyahu and their delegations during talks focused on Gaza. In a clip that went viral, Trump can be heard ranting that his efforts had gone unrewarded."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/why-cbi-invoked-lk-advani-narasimha-rao-while-challenging-kuldeep-sengars-bail-2843676-2025-12-30",
+      "headline": "Why CBI invoked LK Advani, Narasimha Rao while challenging Kuldeep Sengar's bailCiting the 1997 LK Advani verdict, which held that MLAs and MPs fall within the definition of a \"public servant\" under corruption laws, the CBI argued before the Supreme Court that, for a special law like the Pocso Act, the Delhi High Court should have adopted a purposive and stricter interpretation of the definition."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-man-attacked-with-rods-and-machetes-watch-video-crime-news-karnataka-2843531-2025-12-29",
+      "headline": "Bengaluru shocker: Miscreants attack man with rods, machetes; vandalise his carA man was attacked by a group of miscreants in Bengaluru who smashed his car and hit it with rods and machetes while he was inside. The incident was captured on nearby CCTV camera."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-netanyahu-meet-gaza-ceasefire-second-phase-glbs-2843669-2025-12-29",
+      "headline": "Trump and Netanyahu meet in Florida amid concerns over next phase of Gaza planPresident Trump said he wanted to move to the second phase of the ceasefire deal between Israel and the Palestinian militant group Hamas as soon as possible, but that \"there has to be a disarming of Hamas.\""
     },
     {
       "sentiment": "negative",
@@ -281,8 +301,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-man-attacked-with-rods-and-machetes-watch-video-crime-news-karnataka-2843531-2025-12-29",
-      "headline": "Bengaluru shocker: Miscreants attack man with rods, machetes; vandalise his carA man was attacked by a group of miscreants in Bengaluru who smashed his car and hit it with rods and machetes while he was inside. The incident was captured on nearby CCTV camera."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-migrant-worker-sickle-attack-thiruvallur-minors-video-train-railway-station-2843107-2025-12-29",
+      "headline": "Video: Tamil Nadu boys attack migrant worker with machete, flash 'victory' signA video showing four minors brutally attacking a migrant worker in Tamil Nadu with machetes has gone viral, triggering outrage and prompting a police investigation."
     },
     {
       "sentiment": "positive",
@@ -298,29 +318,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/kannada-tv-actor-nandini-dies-by-suicide-at-bengaluru-house-mentions-marriage-pressure-from-parents-in-note-2843580-2025-12-29",
       "headline": "Kannada and Tamil TV actor Nandini CM dies by suicide in BengaluruKannada and Tamil television actor Nandini CM died by suicide at her Bengaluru residence. A death note reportedly mentioned pressure to marry and depression, while police continue to investigate the circumstances."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-migrant-worker-sickle-attack-thiruvallur-minors-video-train-railway-station-2843107-2025-12-29",
-      "headline": "Video: Tamil Nadu boys attack migrant worker with machete, flash 'victory' signA video showing four minors brutally attacking a migrant worker in Tamil Nadu with machetes has gone viral, triggering outrage and prompting a police investigation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-cancel-work-permit-for-indians-osman-hadi-inqilab-monch-ultimatum-to-yunsh-2843564-2025-12-29",
-      "headline": "Cancel work permit for Indians: Osman Hadi's outfit's ultimatum to Bangladesh govtThe radical group has pressed the Bangladesh government to complete the trial of everyone involved in the murder of Osman Hadi within 24 days and demanded that the work permit for Indians be suspended."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-song-shararat-krystle-dsouza-addresses-report-she-replaced-tamannaah-bhatia-2843103-2025-12-29",
-      "headline": "Dhurandhar song Shararat: Krystle D'Souza addresses report she replaced TamannaahActor Krystle D'Souza has clarified that she was unaware of any plans to replace Tamannaah Bhatia in the song Shararat from Dhurandhar. Earlier, choreographer Vijay Ganguly, too, suggested the same."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/unnao-rape-case-kuldeep-sengar-daughter-aishwarya-sengar-injustice-societal-harassment-2843435-2025-12-29",
-      "headline": "Stripped of dignity: Kuldeep Sengar's family alleges injustice, societal harassmentAishwarya Sengar said that during the Supreme Court hearing into the matter on Monday, arguments from her side were not heard. She alleged that there were several inconsistencies and discrepancies in the survivor's statements. "
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-overtake-shubman-gill-most-runs-2025-record-ind-w-vs-sl-w-2843697-2025-12-30",
+      "headline": "Smriti Mandhana set to overtake Shubman Gill for run-scoring record of 2025 Smriti Mandhana is closing in on the biggest batting record of 2025. The India opener needs just 62 more runs to overtake Shubman Gill and become the leading run-scorer across men's and women's international cricket."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-novak-djokovic-globe-soccer-award-similar-journey-watch-video-2843695-2025-12-30",
+      "headline": "Watch: Cristiano Ronaldo honours Novak Djokovic, hails similar journey of longevity Cristiano Ronaldo praised Novak Djokovic while presenting him the Globe Sports Award in Dubai. The football star highlighted their shared journey of longevity, consistency, and success at the highest level of sport."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-w-vs-sl-w-5th-t20i-thiruvananthapuram-kamalini-debut-sri-lanka-fightback-2843627-2025-12-30",
+      "headline": "Hardly tested, players rested: New faces in focus as India eye 5-0 sweep to end 2025 India have sealed the series, but the final T20I offers a chance to test bench strength as youngsters eye debuts, while Sri Lanka look to restore pride after a one-sided campaign in Thiruvananthapuram."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/india-open-2026-tickets-prices-ig-indoor-stadium-delhi-2843670-2025-12-29",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vijay-hazare-delhi-vs-saurashtra-rishabh-pant-virat-kohli-2843532-2025-12-29",
-      "headline": "Rishabh Pant fails as Virat Kohli-less Delhi clinch crucial win vs Saurashtra Vijay Hazare Trophy: Virat Kohli's absence did not affect Delhi on Monday, December 29, as they beat Saurashtra to win a key group-stage game. Captain Rishabh Pant failed with the bat in Alur."
+      "headline": "Rishabh Pant fails as Virat Kohli-less Delhi clinch crucial win vs SaurashtraVijay Hazare Trophy: Virat Kohli's absence did not affect Delhi on Monday, December 29, as they beat Saurashtra to win a key group-stage game. Captain Rishabh Pant failed with the bat in Alur."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-chennai-super-kings-nathan-ellis-r-ashwin-2843521-2025-12-29",
-      "headline": "Have CSK locked in a BBL star for death bowling? R Ashwin thinks so IPL 2026: Chennai Super Kings will rely heavily on Nathan Ellis for their death bowling in the upcoming season, former spinner R Ashwin has predicted. After releasing Matheesha Pathirana, CSK did not buy death-overs specialists in the auction earlier this month in Abu Dhabi. "
+      "headline": "Have CSK locked in a BBL star for death bowling? R Ashwin thinks soIPL 2026: Chennai Super Kings will rely heavily on Nathan Ellis for their death bowling in the upcoming season, former spinner R Ashwin has predicted. After releasing Matheesha Pathirana, CSK did not buy death-overs specialists in the auction earlier this month in Abu Dhabi. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/fastest-double-century-shan-masood-breaks-inzamam-ul-haq-record-2843519-2025-12-29",
-      "headline": "Shan Masood eclipses Inzamam-ul-Haq with fastest first-class 200 by Pakistan batter Shan Masood sets a new benchmark in Pakistani first-class cricket, achieving a double century in just 177 balls while leading Sui Northern Gas in the President's Cup."
+      "headline": "Shan Masood eclipses Inzamam-ul-Haq with fastest first-class 200 by Pakistan batterShan Masood sets a new benchmark in Pakistani first-class cricket, achieving a double century in just 177 balls while leading Sui Northern Gas in the President's Cup."
     },
     {
       "sentiment": "positive",
@@ -460,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/joe-root-backs-ben-stokes-brendon-mccullum-after-ashes-defeat-2843204-2025-12-29",
       "headline": "Joe Root backs Brendon McCullum, Ben Stokes to continue despite Ashes lossJoe Root has expressed strong support for Ben Stokes and Brendon McCullum-led team management despite England's Ashes series loss in Australia. England are trailing by 1-3 in the ongoing series with one match remaining."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/isl-future-meeting-centralised-format-jamshedpur-fc-commit-odisha-fc-pull-out-threat-2843189-2025-12-29",
-      "headline": "ISL future in flux as Odisha FC weigh exit, Jamshedpur commit to revised seasonThe Indian Super League faces fresh uncertainty as clubs debate costs and format. Jamshedpur FC have committed to the revised season, while Odisha FC may opt out unless financial clarity and commercial backing emerge."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sunil-gavaskar-slams-icc-pitch-ratings-melbourne-test-ashes-2843149-2025-12-29",
-      "headline": "Sunil Gavaskar questions ICC's double standards: MCG pitch will be rated 'good'Sunil Gavaskar has criticised the ICC for double standards in awarding pitch ratings after the Melbourne Test ended in two days. A total of 36 wickets fell within two days as the entire Test match was completed within 142 overs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gus-atkinson-ruled-out-ashes-final-test-in-sydney-hamstring-injury-2843115-2025-12-29",
-      "headline": "Gus Atkinson ruled out of Sydney Test, England to not name any replacementEngland fast bowler Gus Atkinson has been ruled out of the final Ashes Test in Sydney after sustaining a hamstring injury. The fifth Ashes Test is set to be played in Sydney beginning on January 4."
     }
   ],
   "education": [
