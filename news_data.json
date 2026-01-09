@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/black-mirror-to-return-for-season-8-confirms-creator-charlie-brooker-2849581-2026-01-09",
+      "headline": "Black Mirror to return for season 8, confirms creator Charlie Brooker Black Mirror creator Charlie Brooker has announced that the series will return for an eighth season on Netflix. He said the show will be \"more 'Black Mirror' than ever.\""
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sanjay-khan-recalls-hrithik-roshan-sussanne-separation-before-actor-birthday-graceful-2849563-2026-01-09",
       "headline": "Graceful: Sanjay Khan recalls Hrithik-Sussanne's separation, before actor's birthday Ahead of Hrithik Roshan's 52nd birthday, Sussanne Khan's father, Sanjay Khan, has spoken about the amicable nature of Hrithik and Sussanne's separation. In an early birthday post, he highlighted the continued respect and warmth within their family."
     },
@@ -191,18 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/crunchyroll-partners-shubman-gill-boost-anime-popularity-india-2849269-2026-01-09",
       "headline": "From Spider-Man to anime: Shubman Gill joins the rising wave Indian cricketer Shubman Gill enters the anime wave as the genre moves from niche fandoms to mainstream pop culture in India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/o-romeo-shahid-kapoors-blood-soaked-tattooed-look-stuns-in-first-poster-2849261-2026-01-09",
-      "headline": "O Romeo: Shahid Kapoor's blood-soaked, tattooed look stuns in first poster Shahid Kapoor adopts a groundbreaking look for Vishal Bhardwaj's upcoming film O Romeo, produced by Sajid Nadiadwala. Releasing February 13, 2026, this marks the duo's fourth collaboration. "
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/urgent-call-for-trump-exiled-prince-crown-prince-reza-pahlavi-seeks-us-intervention-amid-iran-protests-2849576-2026-01-09",
-      "headline": "Urgent call for Trump: Exiled prince seeks US intervention amid Iran protestsThe streets of Iran have been teeming with posters of Reza Pahlavi, accompanied by chants of \"Bring Back the Monarchy.\" In his tweet, Pahlavi - the son of Iran's last shah, who was ousted in the 1979 Islamic Revolution - asked Trump to \"be prepared to intervene to help the people of Iran,\" adding, \"You have proven, and I know, that you are a man of peace and a man of your word.\""
+      "headline": "Exiled Iran Prince seeks urgent US help; Khamenei blasts Trump as arrogant tyrantThe streets of Iran have been teeming with posters of Reza Pahlavi, accompanied by chants of \"Bring Back the Monarchy.\" In his tweet, Pahlavi - the son of Iran's last shah, who was ousted in the 1979 Islamic Revolution - asked Trump to \"be prepared to intervene to help the people of Iran,\" adding, \"You have proven, and I know, that you are a man of peace and a man of your word.\""
     },
     {
       "sentiment": "negative",
@@ -210,14 +210,14 @@
       "headline": "I have pen drives against Amit Shah: Mamata Banerjee warns of coal scam revealMamata Banerjee alleged that all proceeds from the coal scam ultimately went to Amit Shah. She further claimed that the funds were routed through BJP MP from Bengal, Jagannath Sarkar and Leader of Opposition in the Bengal Assembly, Suvendu Adhikari. She added that she had kept silent out of respect for the chair she holds."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-forces-intercept-another-sanctioned-oil-tanker-in-caribbean-sea-third-seizure-in-3-days-2849505-2026-01-09",
-      "headline": "Owning the sea: US boasts after intercepting 3rd oil tanker in 3 days, shares videoThe Olina is the fifth tanker seized by US forces and the third in the last three days under a broader effort by President Donald Trump's administration to choke the global distribution of Venezuelan oil products following the U.S. ouster of President Nicol\u00e1s Maduro in a surprise overnight raid."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/russia-hypersonic-missile-attack-kyiv-kills-four-ukraine-security-talks-2849561-2026-01-09",
       "headline": "Russia fires its new nuke-capable hypersonic missile on Ukraine in warning to WestRussia launched a massive overnight drone and missile attack on Ukraine, including the rare use of a nuclear-capable hypersonic weapon, killing at least four people in Kyiv in what Ukraine and European leaders called an escalatory warning to NATO allies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/speeding-audi-car-hits-divider-stalls-in-jaipur-one-dead-14-injured-2849606-2026-01-10",
+      "headline": "Speeding Audi runs amok in Jaipur: One dead, 14 injuredThe damaged car has been seized, and police are examining CCTV footage and eyewitness accounts to determine the exact cause of the accident."
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/nadine-de-klerk-last-ball-win-rcb-mumbai-indians-wpl-2026-2849583-2026-01-09",
-      "headline": "Clutch Nadine de Klerk stuns MI as RCB snatch win from jaws of defeat in WPL openerWPL 2026, MI vs RCB: Nadine de Klerk pulled off a stupendous all-round effort as Royal Challengers Bengaluru beat Mumbai Indians by three wickets in the opening game on Friday in Navi Mumbai."
+      "url": "https://www.indiatoday.in/world/story/us-forces-hurl-explosives-seize-oil-tanker-in-caribbean-sea-trump-aide-shares-video-2849605-2026-01-10",
+      "headline": "Explosives, gunmen, chopper: US forces storm oil tanker in Carribean Sea - watchIt was nothing short of a thriller, with US Department of Homeland Security Secretary Kristi Noem dubbing it \"owning the sea\" while sharing an unclassified video of the US Coast Guard in action."
     },
     {
       "sentiment": "positive",
@@ -255,9 +255,9 @@
       "headline": "Live: Activists claim protest death toll mounts to 62; Ali Khamenei slams TrumpAnti-Khamenei Protests live updates: Iran's Supreme Leader, Ayatollah Ali Khamenei, on Friday said the Islamic Republic will not tolerate individuals acting as \"mercenaries\" for foreign powers, as unrest continues and tensions with Western countries remain high. Khamenei also took a swipe at former US President Donald Trump, telling him to focus on problems within his own country.\r\n"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/canada-news/story/canada-news-did-ottawas-lenient-parole-system-enable-an-indian-students-murder-by-a-violent-criminal-2849276-2026-01-09",
-      "headline": "Did Canada's lenient parole system enable Indian student's murder?The country of Canada has a rather lenient system of paroles, designed to make convicts into law-abiding citizens by allowing them a limited degree of freedom under supervision. However, the murder of an Indian student, Shivank Avasthi by a convicted criminal who was deemed low risk while being granted parole, points out to serious faults within the system. "
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-president-donald-trump-meet-2025-nobel-peace-prize-winner-venezuelan-maria-corina-machado-nicolas-maduro-2849593-2026-01-09",
+      "headline": "Trump to meet Nobel laureate Venezuelan leader: Great honour if she shares her prizeDetails about Maria Corina Machado's trip to the US or clarity on whether a formal meeting had been scheduled were not shared, nor was it outlined as to what will be the agenda for any potential talks."
     },
     {
       "sentiment": "positive",
@@ -266,8 +266,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/nadine-de-klerk-last-ball-win-rcb-mumbai-indians-wpl-2026-2849583-2026-01-09",
+      "headline": "Clutch Nadine de Klerk stuns MI as RCB snatch win from jaws of defeat in WPL openerWPL 2026, MI vs RCB: Nadine de Klerk pulled off a stupendous all-round effort as Royal Challengers Bengaluru beat Mumbai Indians by three wickets in the opening game on Friday in Navi Mumbai."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/canada-news/story/canada-news-did-ottawas-lenient-parole-system-enable-an-indian-students-murder-by-a-violent-criminal-2849276-2026-01-09",
+      "headline": "Did Canada's lenient parole system enable Indian student's murder?The country of Canada has a rather lenient system of paroles, designed to make convicts into law-abiding citizens by allowing them a limited degree of freedom under supervision. However, the murder of an Indian student, Shivank Avasthi by a convicted criminal who was deemed low risk while being granted parole, points out to serious faults within the system. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/city-delhi-ghaziabad-air-pollution-mitigation-pm25-pm10-ncap-national-air-pollution-measures-pollutants-2849317-2026-01-09",
       "headline": "This city has the most polluted air in India. It's not Delhi190 Indian cities exceed the annual PM10 safe-limit, while 103 cities exceed the annual PM2.5 standard."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/relationship/story/why-37-per-cent-of-indian-daters-are-choosing-the-sunset-clause-2849359-2026-01-09",
+      "headline": "Why 37 per cent of Indian daters are choosing the 'Sunset Clause'Are you tired of mindlessly scrolling through dating apps? Well, you must choose the 'sunset clause' this year."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/nihal-sarin-tata-steel-chess-rapid-title-grandfather-death-2849600-2026-01-09",
+      "headline": "Emotional Nihal Sarin wins Tata Chess rapid title a day after grandfather's deathYoung grandmaster Nihal Sarin overcame grief to win the Tata Steel Chess Rapid title on Friday, January 9. Sarin lost his grandfather, who was his guru in chess on the eve of the final day of the Rapid round. "
     },
     {
       "sentiment": "negative",
@@ -281,18 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/relationship/story/why-37-per-cent-of-indian-daters-are-choosing-the-sunset-clause-2849359-2026-01-09",
-      "headline": "Why 37 per cent of Indian daters are choosing the 'Sunset Clause'Are you tired of mindlessly scrolling through dating apps? Well, you must choose the 'sunset clause' this year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-president-donald-trump-meet-2025-nobel-peace-prize-winner-venezuelan-maria-corina-machado-nicolas-maduro-2849593-2026-01-09",
-      "headline": "Trump to meet Nobel laureate Venezuelan leader: Great honour if she shares her prizeDetails about Maria Corina Machado's trip to the US or clarity on whether a formal meeting had been scheduled were not shared, nor was it outlined as to what will be the agenda for any potential talks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-rejects-imported-stray-dog-control-ideas-stresses-expert-committees-realistic-solutions-2849321-2026-01-09",
-      "headline": "SC blasts Sharmila Tagore's stray dog arguments: Completely removed from realityThe Supreme Court sharply criticised actor Sharmila Tagore's submissions in the stray dog case as \"completely divorced from reality,\" rejecting attempts to glorify the presence of strays in sensitive spaces like hospitals. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-rohit-sharma-will-young-india-vs-new-zealand-odi-series-2849475-2026-01-09",
+      "headline": "Virat, Rohit are incredible: Young explains Indian duo's influence on NZ campIndia vs New Zealand: Ahead of the three-match ODI series, Will Young admitted it was no surprise to see Virat Kohli and Rohit Sharma back at their best, explaining how the Indian stars inspire the Blackcaps camp."
     },
     {
       "sentiment": "positive",
@@ -301,26 +311,31 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-rohit-sharma-will-young-india-vs-new-zealand-odi-series-2849475-2026-01-09",
-      "headline": "Virat, Rohit are incredible: Young explains Indian duo's influence on NZ campIndia vs New Zealand: Ahead of the three-match ODI series, Will Young admitted it was no surprise to see Virat Kohli and Rohit Sharma back at their best, explaining how the Indian stars inspire the Blackcaps camp."
+      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-rejects-imported-stray-dog-control-ideas-stresses-expert-committees-realistic-solutions-2849321-2026-01-09",
+      "headline": "SC blasts Sharmila Tagore's stray dog arguments: Completely removed from realityThe Supreme Court sharply criticised actor Sharmila Tagore's submissions in the stray dog case as \"completely divorced from reality,\" rejecting attempts to glorify the presence of strays in sensitive spaces like hospitals. "
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/owner-of-swiss-bar-where-40-people-died-in-fire-on-new-years-eve-detained-over-potential-flight-risk-2849526-2026-01-09",
       "headline": "Owner of Swiss bar, where 40 died in fire, detained over potential flight riskThe detention of Jacques Moretti came five days after the prosecutors announced that no coercive measures had been ordered against the defendants, as the administration had not met the pre-trial conditions following the incident."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/lollipop-that-plays-tunes-in-your-head-is-a-hit-at-ces-2026-but-is-it-new-2849167-2026-01-09",
-      "headline": "Lollipop that plays tunes in your head is a hit at CES 2026. But is it new?A candy that makes you grove but not the psychedelic kind. It's got a scientific concept behind it and is also hitting the nostalgic chords for some. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/zoho-founder-sridhar-vembu-divorce-case-wife-bond-california-court-2849211-2026-01-09",
-      "headline": "The ugly divorce battle of Zoho's Sridhar Vembu and a Rs 15,000 crore bondA US court has directed Zoho's Sridhar Vembu to post a $1.7 billion (Rs 15,278 crore) bond in the ongoing divorce case. It has brought into focus the high-stakes divorce battle between Vembu and his estranged wife, Pramila Srinivasan. Here is all about the case."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/nadine-de-klerk-harmanpreet-kaur-rcb-chase-mumbai-indians-wpl-opener-2849601-2026-01-10",
+      "headline": "Harmanpreet Kaur rues Nadine de Klerk drop catches after MI implode vs RCB WPL 2026, MI vs RCB: Harmanpreet Kaur said that dropped catches didn't help the Mumbai Indians as the two-time champions faced a three-wicket defeat in the opening game on Friday against Royal Challengers Bengaluru. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/wpl-2026-match-nadine-de-klerk-rcb-win-opener-dy-patil-stadium-navi-mumbai-2849602-2026-01-10",
+      "headline": "Nadine de Klerk cashed in when it mattered as RCB win thrilling WPL 2026 opener Nadine de Klerk cashed in on her day with four wickets and a match-winning fifty as RCB pulled off a thrilling late heist against Mumbai Indians in the WPL 2026 opener."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/nihal-sarin-tata-steel-chess-rapid-title-grandfather-death-2849600-2026-01-09",
+      "headline": "Emotional Nihal Sarin wins Tata Chess rapid title a day after grandfather's death Young grandmaster Nihal Sarin overcame grief to win the Tata Steel Chess Rapid title on Friday, January 9. Sarin lost his grandfather, who was his guru in chess on the eve of the final day of the Rapid round. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/nadine-de-klerk-last-ball-win-rcb-mumbai-indians-wpl-2026-2849583-2026-01-09",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/michael-atherton-poor-preparation-england-ashes-4-1-loss-calls-cook-assistant-coach-2849372-2026-01-09",
-      "headline": "Ashes debacle in Australia will haunt England for years: Michael Atherton Former England captain Michael Atherton believes England will be \"haunted\" for years by their latest Ashes failure in Australia, after being thoroughly outplayed in the five-match series. The Ben Stokes-led side endured a disappointing tour, eventually losing the contest 1-4 as Australia dominated across conditions to retain the urn."
+      "headline": "Ashes debacle in Australia will haunt England for years: Michael AthertonFormer England captain Michael Atherton believes England will be \"haunted\" for years by their latest Ashes failure in Australia, after being thoroughly outplayed in the five-match series. The Ben Stokes-led side endured a disappointing tour, eventually losing the contest 1-4 as Australia dominated across conditions to retain the urn."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mi-vs-rcb-live-score-wpl-2026-mumbai-indians-vs-royal-challengers-bengaluru-womens-match-2849366-2026-01-09",
-      "headline": "WPL 2025 Highlights: Nadine de Klerk pulls comeback as RCB win by 3 wickets Mumbai Indians Women (MI) vs Royal Challengers Bengaluru Women (RCB) Highlights: Nadine de Klerk pulled off one of the biggest comebacks for the ages as her fifty led RCB to a comeback win from a very improbable situation in the opening fixture of the WPL season."
+      "headline": "WPL 2025 Highlights: Nadine de Klerk pulls comeback as RCB win by 3 wicketsMumbai Indians Women (MI) vs Royal Challengers Bengaluru Women (RCB) Highlights: Nadine de Klerk pulled off one of the biggest comebacks for the ages as her fifty led RCB to a comeback win from a very improbable situation in the opening fixture of the WPL season."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kevin-pietersen-andy-flower-england-coach-ashes-2025-26-2849364-2026-01-09",
-      "headline": "Pietersen recommends IPL-winning coach to replace McCullum: He gets Test cricket Kevin Pietersen recommended England to bring back a former coach to replace Brendon McCullum as Test coach following their poor performance in the Ashes 2025-26. England lost the series 1-4. "
+      "headline": "Pietersen recommends IPL-winning coach to replace McCullum: He gets Test cricketKevin Pietersen recommended England to bring back a former coach to replace Brendon McCullum as Test coach following their poor performance in the Ashes 2025-26. England lost the series 1-4. "
     },
     {
       "sentiment": "positive",
@@ -460,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/wpl-2026-swot-mumbai-indians-rcb-delhi-capitals-gujarat-giants-up-warriorz-2848363-2026-01-09",
       "headline": "WPL 2026 preview: A SWOT-driven analysis of all five teamsThe 2026 WPL, taking place from January 9 to February 5 with five competitive franchises, promises high-stakes, action-packed women's cricket. Here, we break down each team's strengths, weaknesses, opportunities, and threats."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/pv-sindhu-vs-akane-yamaguchi-live-score-malaysia-open-quarterfinals-2849028-2026-01-09",
-      "headline": "Malaysia Open Highlights: Satwik-Chirag out in quarters, Sindhu reaches semisMalaysia Open 2026 Highlights: Indian men's doubles pair Satwiksairaj Rankireddy and Chirag Shetty suffered a rare early exit at the Malaysia Open after losing in straight games to Indonesia's Fajar Alfian and Muhammad Rian Ardianto. Meanwhile, PV Sindhu stormed into the semifinals after spending just 11 minutes on court, winning the opening game 21-11 before third seed Akane Yamaguchi retired due to injury. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wpl-2026-match-1-mi-w-vs-rcb-w-preview-harmanpreet-kaur-smriti-mandhana-2849022-2026-01-09",
-      "headline": "WPL 2026: Champions Mumbai Indians meet revamped RCB in blockbuster startThe WPL 2026 season begins with a blockbuster as defending champions Mumbai Indians take on a revamped Royal Challengers Bengaluru side, setting the tone for a high-stakes campaign.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/tilak-varma-injury-update-ruled-out-new-zealand-t20is-2848995-2026-01-09",
-      "headline": "Tilak Varma issues injury update following surgery: On the road to recoveryIndia batter Tilak Varma has reassured the fans that he will be back on the field quickly after undergoing surgery earlier in the week. Tilak will head back to Hyderabad on Friday, January 9 and start his rehabilitation process. "
     }
   ],
   "education": [
