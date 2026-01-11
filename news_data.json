@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/prabhas-fan-celebrations-fire-raja-saab-screening-odisha-2850019-2026-01-11",
+      "headline": "The Raja Saab: Fire breaks out in theatre after fans burst crackers inside A fire broke out during the screening of 'The Raja Saab' in an Odisha theatre after fans brought in aarti plates, lit lamps, and burst crackers, causing panic among attendees. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/khans-srk-salman-aamir-box-office-fight-2849975-2026-01-11",
       "headline": "Khans at 60: Shah Rukh, Salman, Aamir and the tricky box office fight of 2026 In 2026, Ranveer Singh is back with Dhurandhar 2, Ranbir Kapoor stakes claim with Ramayana 1 while most South superstars have pan-India releases. Where do Shah Rukh, Salman and Aamir Khan stand?"
     },
@@ -191,23 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/oromeo-first-glimpse-shahid-kapoor-steps-into-a-brutal-vengeance-driven-tale-2849716-2026-01-10",
       "headline": "O'Romeo teaser: Shahid Kapoor steps into a brutal, vengeance-driven tale Shahid Kapoor surprised fans with the first glimpse of his upcoming film 'O'Romeo'. The film directed by Vishal Bharadwaj, will release in theatres on February 13. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-nick-jonas-candid-moments-fan-engagement-upcoming-projects-2849686-2026-01-10",
-      "headline": "Priyanka Chopra's sweet video of Nick Jonas proves what healthy flirting is. Watch Priyanka Chopra's latest video featuring Nick Jonas at a swimming pool has drawn attention from fans, highlighting the couple's love. "
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/x-grok-ai-obscene-explicit-images-deleted-accounts-blocked-content-government-sources-2850018-2026-01-11",
-      "headline": "X admits mistake, deletes 600 accounts, bars obscene images: Govt sourcesX blocked around 3,500 posts, deleted over 600 accounts, and pledged to stop obscene imagery following action by Ministry of Electronics and Information Technology.\r\n\r\n"
+      "url": "https://www.indiatoday.in/world/story/iran-protest-updates-trump-us-military-strike-tehran-khamenei-regime-reza-pahlavi-2850022-2026-01-11",
+      "headline": "Iran strikes on cards? Trump 'ready to help' amid brutal crackdown on protestersWith at least 72 killed and 2,300 detained, Iran's protests have gone global, even as US President Donald Trump weighed military options and Tehran threatens demonstrators with death penalty charges."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-protest-updates-trump-us-military-strike-tehran-khamenei-regime-reza-pahlavi-2850022-2026-01-11",
-      "headline": "Trump weighs military strike options as Iran unrest spreads beyond bordersWith at least 72 killed and 2,300 detained, Iran's protests have gone global, even as US President Donald Trump weighed military options and Tehran threatens demonstrators with death penalty charges."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/x-grok-ai-obscene-explicit-images-deleted-accounts-blocked-content-government-sources-2850018-2026-01-11",
+      "headline": "X admits mistake, deletes 600 accounts, bars obscene images: Govt sourcesX blocked around 3,500 posts, deleted over 600 accounts, and pledged to stop obscene imagery following action by Ministry of Electronics and Information Technology.\r\n\r\n"
     },
     {
       "sentiment": "positive",
@@ -247,7 +247,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-unrest-protests-reach-the-two-week-mark-more-weekend-demonstrations-planned-2849987-2026-01-11",
-      "headline": "Enemies of God: Khamenei's death penalty warning as Iran protests rage on Live UpdatesThe death toll in the protests has grown to at least 72 people killed and over 2,300 others detained, according to the US-based Human Rights Activists News Agency."
+      "headline": "Enemies of God: Khamenei's death penalty warning as Iran protests rage onThe death toll in the protests has grown to at least 72 people killed and over 2,300 others detained, according to the US-based Human Rights Activists News Agency."
     },
     {
       "sentiment": "negative",
@@ -307,7 +307,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/iran-violent-protest-ayatollah-ali-khamenei-speech-tehran-live-updates-2849275-2026-01-09",
-      "headline": "Live: Protester pulls down Iran flag at Tehran embassy in London during anti-regime rallyIran Protests Live Updates: US President Donald Trump said Iran was \"in big trouble\" as protests spread across the country, adding that the United States was closely tracking developments and warning Tehran against using lethal force. \"Iran's in big trouble. It looks to me that the people are taking over certain cities that nobody thought were really possible just a few weeks ago,\" Trump told reporters at the White House. \"We're watching the situation very carefully.\" Earlier, Iran's Supreme Leader, Ayatollah Ali Khamenei, on Friday said the Islamic Republic will not tolerate individuals acting as \"mercenaries\" for foreign powers, as unrest continues and tensions with Western countries remain high. "
+      "headline": "Live: Army vows to join crackdown on protesters as Iran tightens grip on unrestIran Protests Live Updates: US President Donald Trump said Iran was \"in big trouble\" as protests spread across the country, adding that the United States was closely tracking developments and warning Tehran against using lethal force. \"Iran's in big trouble. It looks to me that the people are taking over certain cities that nobody thought were really possible just a few weeks ago,\" Trump told reporters at the White House. \"We're watching the situation very carefully.\" Earlier, Iran's Supreme Leader, Ayatollah Ali Khamenei, on Friday said the Islamic Republic will not tolerate individuals acting as \"mercenaries\" for foreign powers, as unrest continues and tensions with Western countries remain high. "
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,16 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-rishabh-pant-injury-viral-video-series-ending-dhruv-jurel-replacement-2850035-2026-01-11",
+      "headline": "Watch: Rishabh Pant suffers painful series-ending blow during IND vs NZ training IND vs NZ: A viral video has captured the moment Rishabh Pant suffered the abdominal blow during India's Vadodara training session. The injury, confirmed a day earlier, ruled him out of the ODI series against New Zealand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-test-cricket-bcci-broadcast-fan-experience-comparison-ashes-australia-england-2850025-2026-01-11",
+      "headline": "The Ashes was a spectacle. Why doesn't Test cricket in India feel the same? The Ashes reminded us that when the fan comes first, Test cricket still commands time, attention and awe even in a distracted world. In India, the format does not need saving in India, but it does need reimagining."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/mumbai-marathon-penav-mota-paralympics-journey-criminal-lawyer-2849982-2026-01-11",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-optimistic-delhi-capitals-wpl-comeback-2849964-2026-01-10",
-      "headline": "Jemimah refuses to let nightmare captaincy debut define WPL season WPL 2026: Jemimah Rodrigues remained upbeat despite Delhi Capitals' heavy 50-run defeat to Mumbai Indians on Saturday in Navi Mumbai, urging patience and backing a strong comeback."
+      "headline": "Jemimah refuses to let nightmare captaincy debut define WPL seasonWPL 2026: Jemimah Rodrigues remained upbeat despite Delhi Capitals' heavy 50-run defeat to Mumbai Indians on Saturday in Navi Mumbai, urging patience and backing a strong comeback."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/aiff-clubs-confirm-home-venues-isl-scheduling-februrary-2849966-2026-01-10",
-      "headline": "Indian football board asks clubs to confirm home venues to begin scheduling of ISL AIFF has asked ISL clubs to confirm their home venues by January 12, a key step towards finalising schedules as the delayed league prepares to return on February 14."
+      "headline": "Indian football board asks clubs to confirm home venues to begin scheduling of ISLAIFF has asked ISL clubs to confirm their home venues by January 12, a key step towards finalising schedules as the delayed league prepares to return on February 14."
     },
     {
       "sentiment": "positive",
@@ -465,16 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-suryavanshi-scores-96-against-scotland-warm-up-under-19-world-cup-2026-2849807-2026-01-10",
       "headline": "Vaibhav Suryavanshi goes ballistic again, slams 50-ball 96 against Scotland U-19India's teen batting star Vaibhav Suryavanshi scored a dazzling 96 against Scotland Under-19 in the warm-up fixture ahead of the ICC Under-19 World Cup. The 14-year-old whacked nine fours and seven sixes during his fiery knock."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/axar-patel-ind-vs-nz-ms-dhoni-t20-world-cup-2849798-2026-01-10",
-      "headline": "How MS Dhoni's simple tweak saved Axar Patel's career in 2021IND vs NZ: India all-rounder Axar Patel has revealed how legendary MS Dhoni saved his international career in 2021. Axar said that Dhoni had a big part in turning him into a proper batter in all formats."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-pacer-zaman-khan-bowling-action-chucking-big-bash-league-david-warner-cheeky-dig-2849802-2026-01-10",
-      "headline": "BBL: Pakistan pacer's bowling action under fire, David Warner takes cheeky dig at himZaman Khan came under scrutiny in the BBL after David Warner questioned the Pakistan pacer's slingshot action on the field, reviving memories of past controversies involving bowlers' actions."
     }
   ],
   "education": [
