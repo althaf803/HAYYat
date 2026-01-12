@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-tumble-key-reasons-why-stock-market-is-falling-today-2850467-2026-01-12",
+      "headline": "Sensex tumbles over 600 points: 3 reasons why the stock market is fallingAt around 11:48 am, the Sensex was trading at 82,937.81, down 638.43 points, while the Nifty stood at 25,494.30, lower by 189 points."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-price-record-levels-what-next-investors-buy-sell-explained-2850457-2026-01-12",
       "headline": "Gold, silver prices at record levels: What should investors expect next?With prices at record highs, the real question for investors is not what gold and silver have done, but whether this rally is merely pausing or setting up for another leg higher."
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/is-sector-rotation-what-truly-shapes-returns-in-indian-equity-markets-2849221-2026-01-09",
       "headline": "Is sector rotation the real driver of returns in Indian equity markets?Sector rotation in its simplest form is the reaction of the market to shifts in the economic environment. The various sectors are enjoyed at various stages of the cycle."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-crash-bloodbath-on-dalal-street-sensex-down-700-points-explained-2849218-2026-01-09",
-      "headline": "Sensex falls over 600 points: What's behind the bloodbath on Dalal Street?Around 12:46 pm, the BSE Sensex was down\u00a0634.91 points to 83,546.05, while the NSE Nifty50 fell 188.80 points to 25,688.05. Most of the broader market indices also tumbled, reflecting the volatility on Dalal Street."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rani-mukerji-reflects-on-cinema-courage-and-mardaani-3-30-years-no-master-plan-2850460-2026-01-12",
+      "headline": "30 years, no master plan: Rani Mukerji reflects on cinema, courage and Mardaani 3 Rani Mukerji marks 30 years in Hindi cinema with a heartfelt note reflecting on an instinct-driven career shaped by honesty, vulnerability and resilience. She also shares why Mardaani 3 feels like a meaningful milestone in her journey today. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/haq-film-praised-karan-johar-yami-gautam-outstanding-performance-emotional-storytelling-2850435-2026-01-12",
@@ -191,43 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/yami-gautam-praised-alia-bhatt-powerful-role-haq-gender-justice-2850150-2026-01-11",
       "headline": "Queen Yami you are pure craft in Haq: Alia Bhatt after watching film, actor reacts Alia Bhatt recently praised Yami Gautam's performance in 'Haq', which recently premiered on OTT after its theatrical run. The appreciation comes as 'Haq' garnered positive reviews from fans across. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-raja-saab-8-minute-scene-of-prabhas-in-aged-look-added-amid-fan-criticism-2850139-2026-01-11",
-      "headline": "The Raja Saab: 8-minute scene of Prabhas in aged look added amid fan criticism An eight-minute look of Prabhas in director Maruthi's horror-comedy 'The RajaSaab' has been added amid fan criticism. The film theatrically released on January 9, 2026."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/pslv-deviates-after-thundering-launch-16-satellites-likely-lost-in-space-2850454-2026-01-12",
-      "headline": "Isro's PSLV loses control after thundering launch, 16 satellites likely lost in spaceThe 260-tonne PSLV-DL variant thundered skyward at 10:17 AM IST, performing nominally through the first two stages and separation, captivating viewers nationwide. "
+      "headline": "Isro's PSLV loses control after thundering launch, 16 satellites lost in spaceThe 260-tonne PSLV-DL variant thundered skyward at 10.17 am, performing nominally through the first two stages and separation, captivating viewers nationwide. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-protests-trump-warning-tehran-regime-khamenei-military-strikes-us-2850384-2026-01-12",
-      "headline": "Iran crossed red line: Trump weighs military options as over 500 protesters killed  Live UpdatesIran warned it would target US military bases as protests raged nationwide, with rights groups reporting over 500 deaths and more than 10,600 arrests during the regime's most serious unrest since 2022."
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-the-acting-president-of-venezuela-truth-social-post-nicolas-maduro-us-2850430-2026-01-12",
+      "headline": "Donald Trump declares himself acting president of VenezuelaDonald Trump's surprising claim emerged weeks after the US carried out a so-called \"large-scale\" military strike in Venezuela, capturing President Nicolas Maduro and his wife, Cilia Flores and bringing them to New York. "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/german-chancellor-friedrich-merz-first-india-visit-ahmedabad-glbs-2850341-2026-01-12",
-      "headline": "German Chancellor Friedrich Merz meets PM, flies kites in maiden India visitPrime Minister Narendra Modi met German Chancellor Friedrich Merz in Ahmedabad as part of the latter's maiden two-day visit to India. Merz landed in Ahmedabad on Sunday night and will hold bilateral talks with PM Modi later in the day."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/municipal-corporation/story/raj-thackeray-warns-up-bihar-migrants-against-hindi-imposition-ill-kick-you-2850377-2026-01-12",
-      "headline": "I'll kick you: Raj Thackeray warns UP, Bihar migrants against Hindi impositionRaj Thackeray and Uddhav Thackeray have joined forces to safeguard Marathi pride in the upcoming Brihanmumbai Municipal Corporation elections. Their rally highlights concerns over Hindi imposition and BJP's influence in Mumbai's political and economic landscape."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/priyanka-chopra-jonas-nick-jonas-golden-globes-2026-dior-gown-outfit-2850349-2026-01-12",
-      "headline": "All eyes on Priyanka Chopra as she brings blue glam to the Golden Globes in DiorPriyanka Chopra Jonas wore a custom blue Dior gown featuring an intriguing mix of metallic and matte details at the 2026 Golden Globe Awards."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/pslv-c62-mission-launch-live-updates-isro-anvesha-satellite-drdo-eos-n1-nasa-space-2850356-2026-01-12",
-      "headline": "LIVE: Isro awaiting telemetry, satellite deployment unconfirmedIsro PSLV-C62 Launch Live Update: The Indian Space Research Organisation (Isro) is all set for the launch of its first major orbital mission of 2026, with the PSLV-C62 rocket scheduled to lift off from Sriharikota on Friday morning. The mission will take off from the First Launch Pad at the Satish Dhawan Space Centre at 10.17 am. At the heart of the mission is EOS-N1 Anvesha, a hyperspectral satellite developed by the Defence Research and Development Organisation. The satellite is designed for advanced earth observation applications. The PSLV-C62 flight will deploy a total of 16 satellites into a Sun-Synchronous Polar Orbit, underscoring the reliability of Isro's workhorse launcher. The mission also highlights India's expanding footprint in the competitive global market for small-satellite launches, as activity peaks at the spaceport ahead of the countdown. Stay tuned with indiatoday.in for latest and live updates."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-tumble-key-reasons-why-stock-market-is-falling-today-2850467-2026-01-12",
+      "headline": "Sensex tumbles over 600 points: 3 reasons why the stock market is fallingAt around 11:48 am, the Sensex was trading at 82,937.81, down 638.43 points, while the Nifty stood at 25,494.30, lower by 189 points."
     },
     {
       "sentiment": "negative",
@@ -236,18 +221,53 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/isro-pslv-c62-launch-failure-mission-anomaly-anvesha-satellite-lost-sriharikota-news-2850476-2026-01-12",
+      "headline": "Isro PSLV-C62 mission fails to deliver: What went wrong in space?India's first space mission of 2026 ended in heartbreak as the PSLV-C62 rocket suffered a critical third stage anomaly. Strategic satellites including DRDO's Anvesha are feared lost after the vehicle deviated from its path.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/ahead-of-india-launch-elon-musk-led-starlink-gets-green-light-to-launch-7500-more-satellites-into-orbit-2850446-2026-01-12",
+      "headline": "Ahead of India launch, Starlink gets nod to launch 7,500 more satellites into orbitElon Musk's SpaceX is set to launch Starlink in India soon. Ahead of this launch, SpaceX has received the approval of the US Federal Communications Commission (FCC) to launch 7,500 more satellites to boost the satellite internet network."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/trinamool-supporters-tried-to-hijack-court-proceedings-eds-charge-over-i-pac-raids-2850506-2026-01-12",
+      "headline": "TMC supporters tried to hijack court proceedings: ED's big charge over I-PAC raidsTrinamool supporters tried to hijack court proceedings: ED's charge over I-PAC raids"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/cbi-to-question-vijay-on-delays-safety-lapses-what-went-wrong-at-karur-rally-2850466-2026-01-12",
+      "headline": "What went wrong at Karur rally? CBI to question Vijay on delays, safety lapsesActor Vijay is set to appear before the CBI in Delhi for questioning regarding the deadly stampede at a Tamil Nadu political rally. The investigation aims to uncover lapses in crowd control and safety measures that led to 41 fatalities.\r\n"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/man-flaunts-mahindra-thar-benefits-while-driving-on-wrong-side-video-sparks-outrage-2850470-2026-01-12",
+      "headline": "Man flaunts Thar's 'benefits' while driving on wrong side, video sparks outrageIn the now-viral video, titled \"Benefits of Thar\", the man is seen driving his Thar against traffic on a highway and claiming that the biggest advantage of owning the vehicle is the freedom to flout traffic rules without consequences. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-protests-trump-warning-tehran-regime-khamenei-military-strikes-us-2850384-2026-01-12",
+      "headline": "Iran crossed red line: Trump weighs military options as over 500 protesters killed Live UpdatesIran warned it would target US military bases as protests raged nationwide, with rights groups reporting over 500 deaths and more than 10,600 arrests during the regime's most serious unrest since 2022."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/story/hamnet-wins-golden-globe-for-best-movie-2850425-2026-01-12",
       "headline": "83rd Golden Globes: Hamnet is Best Picture, The Pitt Best DramaHamnet has been announced as the Best Picture at the Golden Globe Awards 2026, while The Pitt bagged the Best Drama. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/why-hiring-a-bridal-shadow-for-my-wedding-was-the-best-decision-ever-2850351-2026-01-12",
-      "headline": "The one wedding hire I'd recommend: A bridal shadowNew to the idea of bridal shadows? The term might sound unfamiliar, but the role has always existed; it's only now getting a more professional identity."
+      "url": "https://www.indiatoday.in/sports/athletics/story/neeraj-chopra-parts-ways-jan-zelezny-launches-vel-foundation-2850453-2026-01-12",
+      "headline": "Flying solo? Why Neeraj split with Zelezny and what's next for javelin starNeeraj Chopra has ended his coaching partnership with Jan \u017delezn\u00fd after just one year. He has launched the Vel foundation to back emerging athletes and take charge of his training and legacy."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-india-vs-new-zealand-1st-odi-player-of-the-match-trophies-mom-home-gurugram-2850370-2026-01-12",
-      "headline": "No room for trophies at Virat Kohli's home? They stay at his mom's Gurugram placeVirat Kohli combined a match-winning 93 with a touching revelation off the field, saying he sends every award from his international career to his mother's Gurugram home. The Indian great guided India to a nervy four-wicket win over New Zealand in the first ODI."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rani-mukerji-reflects-on-cinema-courage-and-mardaani-3-30-years-no-master-plan-2850460-2026-01-12",
+      "headline": "30 years, no master plan: Rani Mukerji reflects on cinema, courage and Mardaani 3Rani Mukerji marks 30 years in Hindi cinema with a heartfelt note reflecting on an instinct-driven career shaped by honesty, vulnerability and resilience. She also shares why Mardaani 3 feels like a meaningful milestone in her journey today. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/municipal-corporation/story/raj-thackeray-warns-up-bihar-migrants-against-hindi-imposition-ill-kick-you-2850377-2026-01-12",
+      "headline": "I'll kick you: Raj Thackeray warns UP, Bihar migrants against Hindi impositionRaj Thackeray and Uddhav Thackeray have joined forces to safeguard Marathi pride in the upcoming Brihanmumbai Municipal Corporation elections. Their rally highlights concerns over Hindi imposition and BJP's influence in Mumbai's political and economic landscape."
     },
     {
       "sentiment": "positive",
@@ -255,9 +275,14 @@
       "headline": "Greenland's defences are 2 dog sleds, mocks Trump as he fixes his eyes on territoryUS President Donald Trump has intensified his push for the American acquisition of Greenland, jokingly saying that its defences are \"two dog sleds\", while voicing concerns about Russian and Chinese military presence."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-wakes-up-to-biting-cold-as-minimum-temperature-drops-to-32degc-cold-wave-alert-issued-2850400-2026-01-12",
-      "headline": "Season's coldest: Delhi shivers at 3.2\u00b0C amid northern cold wave alertsDelhi and several northern states are experiencing the coldest temperatures of the season, prompting cold wave alerts and school closures. The India Meteorological Department warns that severe cold and dense fog will continue to impact the region over the coming days."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/priyanka-chopra-jonas-nick-jonas-golden-globes-2026-dior-gown-outfit-2850349-2026-01-12",
+      "headline": "All eyes on Priyanka Chopra as she brings blue glam to the Golden Globes in DiorPriyanka Chopra Jonas wore a custom blue Dior gown featuring an intriguing mix of metallic and matte details at the 2026 Golden Globe Awards."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-aggressive-batting-counterattack-limited-overs-cricket-2850350-2026-01-12",
+      "headline": "Unburdened, unlocked: Virat Kohli reinvents his ODI game in fearless final actIndia vs New Zealand: No longer weighed down by milestones or expectation, Virat Kohli now bats on instinct and intent. Since returning to ODI action last October, he has scored at a strike rate of 103, significantly higher than his career strike rate."
     },
     {
       "sentiment": "positive",
@@ -266,38 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/karur-stampede-case-tvk-chief-vijay-cbi-delhi-appearance-january-12-2850353-2026-01-12",
-      "headline": "TVK chief Vijay to appear before CBI over Karur stampede case, arrives in DelhiThe CBI took over the Karur stampede case from an SIT after a Supreme Court order directed the agency to lead the probe.\r\nThe agency has since questioned several TVK office bearers as part of efforts to ascertain responsibility and the sequence of events leading up to the tragedy."
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-india-vs-new-zealand-1st-odi-player-of-the-match-trophies-mom-home-gurugram-2850370-2026-01-12",
+      "headline": "No room for trophies at Virat Kohli's home? They stay at his mom's Gurugram placeVirat Kohli combined a match-winning 93 with a touching revelation off the field, saying he sends every award from his international career to his mother's Gurugram home. The Indian great guided India to a nervy four-wicket win over New Zealand in the first ODI."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mplads-narendra-modi-online-campaign-mp-funds-ye-theek-karke-dikhao-rahul-gandhi-how-to-check-explain-2850088-2026-01-12",
-      "headline": "Sleeping MPs jolted by citizen-driven campaign on fund use, some rush to edit infoUsing publicly available data, geotagged photos and the MPLADS dashboards, citizen sleuths are demanding accountability from the MPs across India. The Ye Theek Karke Dikhao campaign is exposing and lauding MPs. Which MP did the best? Here's how you can check your MP's work. It is just a click away."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/isro-2026-odyssey-pslv-c62-mission-eos-anvesha-drdo-launch-space-cybercafe-ai-image-lab-takeme2space-eon-space-labs-2850289-2026-01-12",
-      "headline": "India's 2026 space odyssey to begin with mega 16-satellite launch todayIsro's 2026 space odyssey begins today with the PSLV-C62 mission, a high-stakes celestial ballet of 16 satellites. The launch features India's first orbital AI-image laboratory, and the first on-orbit refuelling model. \r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-aggressive-batting-counterattack-limited-overs-cricket-2850350-2026-01-12",
-      "headline": "Unburdened, unlocked: Virat Kohli reinvents his ODI game in fearless final actIndia vs New Zealand: No longer weighed down by milestones or expectation, Virat Kohli now bats on instinct and intent. Since returning to ODI action last October, he has scored at a strike rate of 103, significantly higher than his career strike rate."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/truck-drives-into-protesters-in-los-angeles-anti-iranian-regime-rally-several-injured-glbs-2850347-2026-01-12",
-      "headline": "Truck drives into anti-Iran regime rally in Los Angeles, several injuredThe incident unfolded outside the Wilshire Federal Building, where a large rally had been organised in support of ongoing protests in Iran. Thousands of people had gathered for the demonstration, which was scheduled to begin at 2 pm local time."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/real-life-rahman-dakait-notorious-criminal-head-six-gangs-twelve-states-arrested-surat-police-abid-ali-alias-rahman-daku-2850300-2026-01-11",
-      "headline": "Real\u2011life Rahman Dakait? Head of 6 gangs, spanning 12 states, arrested in SuratSurat police have arrested Abid Ali, alias Raju and Rahman Daku, a notorious criminal from Bhopal, whose network spanned six gangs across 12 states. Wanted in multiple states, he used his gangs to target senior citizens, commit robberies posing as police, and manage stolen goods."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-priest-supports-wife-dream-police-divorce-petition-family-court-lifestyle-appearence-2850373-2026-01-12",
-      "headline": "Bhopal priest fulfills wife's dream to become a cop. She files for divorceA Bhopal priest who supported his wife in fulfilling her dream of joining the police now faces divorce, with the woman citing discomfort over his traditional shikha, dhoti-kurta and \"pandit-like\" behaviour as the reason."
+      "url": "https://www.indiatoday.in/india/story/german-chancellor-friedrich-merz-first-india-visit-ahmedabad-glbs-2850341-2026-01-12",
+      "headline": "German Chancellor Friedrich Merz meets PM, flies kites during maiden India visitPrime Minister Narendra Modi met German Chancellor Friedrich Merz in Ahmedabad as part of the latter's maiden two-day visit to India. Merz landed in Ahmedabad on Sunday night and will hold bilateral talks with PM Modi later in the day."
     },
     {
       "sentiment": "positive",
@@ -306,21 +306,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/suspected-pak-drones-seen-hovering-over-areas-along-loc-international-border-search-ops-launched-2850301-2026-01-11",
-      "headline": "Suspected Pak drones entered J&K, Indian forces on high alertAll the flying objects were seen entering Indian airspace from across the border, hovering briefly over sensitive locations, and then retreating back towards Pakistan."
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/why-hiring-a-bridal-shadow-for-my-wedding-was-the-best-decision-ever-2850351-2026-01-12",
+      "headline": "The one wedding hire I'd recommend: A bridal shadowNew to the idea of bridal shadows? The term might sound unfamiliar, but the role has always existed; it's only now getting a more professional identity."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-wakes-up-to-biting-cold-as-minimum-temperature-drops-to-32degc-cold-wave-alert-issued-2850400-2026-01-12",
+      "headline": "Season's coldest: Delhi shivers at 3.2\u00b0C amid northern cold wave alertsDelhi and several northern states are experiencing the coldest temperatures of the season, prompting cold wave alerts and school closures. The India Meteorological Department warns that severe cold and dense fog will continue to impact the region over the coming days."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/photo-essay/the-dogs-are-watching-us-333-10-01-2026",
-      "headline": "The dogs are watching usIn three consecutive days of hearing as to whether streets must be cleared of stray dogs and if they must be sent away to shelters, Supreme Court observed much and lawyers argued a lot. The result: a slew of quotable quotes for both dog-loving and dog-baiting humans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-threatens-cuba-with-oil-cutoff-havana-slams-us-criminal-behaviour-2850330-2026-01-12",
-      "headline": "Trump threatens Cuba with oil cutoff, Havana slams US' 'criminal' behaviourTrump said Cuba had survived for years on \"large amounts of oil and money from Venezuela,\" claiming Havana had provided security support to Venezuela's leadership in return. Cuba rejected Trump's remarks, accusing the US of acting in a way that threatens international stability."
+      "url": "https://www.indiatoday.in/india/story/mplads-narendra-modi-online-campaign-mp-funds-ye-theek-karke-dikhao-rahul-gandhi-how-to-check-explain-2850088-2026-01-12",
+      "headline": "Sleeping MPs jolted by citizen-driven campaign on fund use, some rush to edit infoUsing publicly available data, geotagged photos and the MPLADS dashboards, citizen sleuths are demanding accountability from the MPs across India. The Ye Theek Karke Dikhao campaign is exposing and lauding MPs. Which MP did the best? Here's how you can check your MP's work. It is just a click away."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/neeraj-chopra-parts-ways-jan-zelezny-launches-vel-foundation-2850453-2026-01-12",
+      "headline": "Flying solo? Why Neeraj split with Zelezny and what's next for javelin star Neeraj Chopra has ended his coaching partnership with Jan \u017delezn\u00fd after just one year. He has launched the Vel foundation to back emerging athletes and take charge of his training and legacy."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/real-madrid-vs-barcelona-kylian-mbappe-guard-of-honour-refuses-watch-viral-video-controversy-2850447-2026-01-12",
@@ -364,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/delhi-capitals-narrow-loss-gujarat-giants-wpl-jemimah-rodrigues-powerplay-bowling-2850328-2026-01-11",
-      "headline": "Jemimah dejected after DC lose thriller vs Gujarat: Tough pill to swallow Jemimah Rodrigues was dejected after the Delhi Capitals lost back-to-back games following their four-run defeat to the Gujarat Giants on Sunday in Navi Mumbai. "
+      "headline": "Jemimah dejected after DC lose thriller vs Gujarat: Tough pill to swallowJemimah Rodrigues was dejected after the Delhi Capitals lost back-to-back games following their four-run defeat to the Gujarat Giants on Sunday in Navi Mumbai. "
     },
     {
       "sentiment": "positive",
@@ -460,11 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-men-shafali-verma-jemimah-promo-video-viral-2850205-2026-01-11",
       "headline": "Uno reverse: Shafali, Jemimah front men's T20 World Cup promo, ad goes viralStar Sports has launched a first-of-its-kind promotional campaign for the men's T20 World Cup 2026 featuring India's women cricketers, with Shafali Verma delivering a punchline that has since gone viral on social media."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-host-bangladesh-matches-t20-world-cup-2026-security-concerns-india-2850176-2026-01-11",
-      "headline": "Pakistan ready to host Bangladesh's T20 World Cup matches: ReportPakistan has reportedly offered to host Bangladesh's T20 World Cup 2026 matches amid security concerns over travel to India, as the ICC weighs venue options while Bangladesh await a final decision."
     }
   ],
   "education": [
