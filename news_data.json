@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mahhi-vij-jay-bhanushali-part-ways-co-parenting-amid-speculation-nadim-nadz-2850821-2026-01-12",
+      "headline": "Wonder the world we live in: Arpita Khan slams rumours linking Mahhi Vij to Nadim Following her recent separation from Jay Bhanushali, Mahhi Vij addressed rumours and public scrutiny regarding her friendship with Nadim Nadz, with support from Arpita Khan and Ankita Lokhande."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/taapsee-pannu-on-early-self-doubt-why-will-someone-make-me-the-heroine-2850797-2026-01-12",
       "headline": "Taapsee Pannu on early self-doubt: Why will someone make me the heroine Taapsee Pannu recalled the insecurities about her beauty when she started her career. She regretted beating herself with \"self-doubt\" instead of enjoying the process.\r\n"
     },
@@ -191,33 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/prashant-tamang-natural-death-died-in-sleep-says-wife-martha-aley-2850600-2026-01-12",
       "headline": "Singer Prashant Tamang's wife Martha confirms his death was natural Martha Aley, wife of singer and actor Prashant Tamang, has clarified that his death was due to natural causes and occurred while he was asleep. She expressed gratitude for the widespread support from fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/leonardo-dicaprio-viral-k-pop-comment-during-golden-globes-break-sparks-buzz-2850582-2026-01-12",
-      "headline": "Leonardo DiCaprio's viral K-Pop comment during Globes break sparks buzz Leonardo DiCaprio's night at the 2026 Golden Globes saw him engaging with K-pop references and receiving light-hearted jokes from host Nikki Glaser, while his film One Battle After Another secured multiple nominations."
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/karur-stampede-vijay-tells-cbi-he-left-venue-to-prevent-ruckus-denies-party-tvk-role-2850785-2026-01-12",
-      "headline": "Vijay grilled by CBI for 6 hours in Karur stampede case, denies party roleDuring questioning, TVK chief and actor Vijay told CBI that he left the Karur venue as he felt his presence could create chaos and ruckus, sources said."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-icc-rejects-bangladesh-cricket-board-claim-security-concerns-2850815-2026-01-12",
-      "headline": "ICC rejects claim it validated Bangladesh's security concerns in India: SourcesThe ICC has rejected claims that it has validated Bangladesh's security concerns in India, sources told India Today on Monday, January 12. "
+      "headline": "CBI grills Vijay for over 6 hours, he denies TVK's role in Karur stampedeDuring questioning, TVK chief and actor Vijay told CBI that he left the Karur venue as he felt his presence could create chaos and ruckus, sources said."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/germany-announces-visa-free-transit-for-indian-passport-holders-during-pm-modi-chancellor-merz-talks-2850743-2026-01-12",
-      "headline": "Visa-free transit through Germany announced for Indian passport holdersThe visa-free transit facility means that Indian travellers passing through German airports en route to another country will no longer need to apply for a separate transit visa."
+      "headline": "Germany announces visa-free transit for Indian passport holdersThe visa-free transit facility means that Indian travellers passing through German airports en route to another country will no longer need to apply for a separate transit visa."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-protest-internet-blackout-kill-switch-jamming-kills-starlink-elon-musk-china-russia-technology-help-2850566-2026-01-12",
-      "headline": "Iran uses kill switch to jam Starlink as protests rage on. Did China or Russia help?As anti-Khamenei protests in Iran enter the third week, the Ayatollah's clerical regime has reportedly activated a military-grade \"kill switch\", which cut off Elon Musk's Starlink and plunged 80 million Iranians into digital darkness. Experts say the sophisticated jamming technology could likely have been supplied by Russia or China."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/isro-pslv-c62-failure-anomaly-third-stage-satellites-lost-eos-n1-anvesha-2850649-2026-01-12",
+      "headline": "Why Isro's latest PSLV debacle is bad news for India's space ambitionsIndia's trusted PSLV rocket suffered a major anomaly in its 62nd flight, leading to the loss of 16 satellites, including a key Earth observation one. This second failure in nine months raises questions about Isro's reliability amid growing global competition.\r\n"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/vande-bharat-sleeper-trains-to-roll-out-soon-fares-start-rs-960-peak-at-rs-2970-sources-2850845-2026-01-12",
+      "headline": "Vande Bharat Sleeper trains to roll out soon, fares start Rs 960, peak at Rs 2970: SourcesVande Bharat Sleeper trains to roll out soon, fares start Rs 960, peak at Rs 2970: Sources"
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-icc-rejects-bangladesh-cricket-board-claim-security-concerns-2850815-2026-01-12",
+      "headline": "ICC rejects claim it validated Bangladesh's security concerns in India: SourcesThe ICC has rejected claims that it has validated Bangladesh's security concerns in India, sources told India Today on Monday, January 12. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-protest-internet-blackout-kill-switch-jamming-kills-starlink-elon-musk-china-russia-technology-help-2850566-2026-01-12",
+      "headline": "Iran uses kill switch to jam Starlink as protests rage on. Did China or Russia help?As anti-Khamenei protests in Iran enter the third week, the Ayatollah's clerical regime has reportedly activated a military-grade \"kill switch\", which cut off Elon Musk's Starlink and plunged 80 million Iranians into digital darkness. Experts say the sophisticated jamming technology could likely have been supplied by Russia or China."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/ariha-shah-indian-child-fostered-in-germany-since-2021-pm-modi-raises-case-german-chancellor-2850718-2026-01-12",
       "headline": "Case of Ariha Shah, fostered in Germany since 2021, a humanitarian issue: GovtThe Ministry of External Affairs said India has consistently raised the issue with Germany and is working on mechanisms to ensure that Ariha stays connected with her Indian roots."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mahhi-vij-jay-bhanushali-part-ways-co-parenting-amid-speculation-nadim-nadz-2850821-2026-01-12",
+      "headline": "Wonder the world we live in: Arpita Khan slams rumours linking Mahhi Vij to NadimFollowing her recent separation from Jay Bhanushali, Mahhi Vij addressed rumours and public scrutiny regarding her friendship with Nadim Nadz, with support from Arpita Khan and Ankita Lokhande."
     },
     {
       "sentiment": "positive",
@@ -246,6 +261,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-venezuela-greenland-western-hemisphere-us-expansionism-china-taiwan-2850610-2026-01-12",
+      "headline": "Trump is normalising conquest. China may followTrump's actions in Venezuela and intent to annex Greenland chip away at the moral authority the US relies on to deter aggression on foreign soil. It may embolden Beijing to test boundaries -- putting Taiwan in the line of fire."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/world-news-uae-warns-of-islamic-radicalisation-in-uk-universities-cuts-students-scholarships-britain-college-ban-2850496-2026-01-12",
       "headline": "UAE warns of Islamic radicalisation in UK universities, ends students' scholarshipsThe United Arab Emirates has decided to end funding for Emirati students studying in UK-based universities due to fears they might get radicalised by Islamic terrorist group Muslim Brotherhood in British educational institutions. Ties between the UK and the UAE have become strained over multiple issues."
     },
@@ -261,8 +281,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-venezuela-greenland-western-hemisphere-us-expansionism-china-taiwan-2850610-2026-01-12",
-      "headline": "Trump is normalising conquest. China may followTrump's actions in Venezuela and intent to annex Greenland chip away at the moral authority the US relies on to deter aggression on foreign soil. It may embolden Beijing to test boundaries -- putting Taiwan in the line of fire."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/how-many-years-did-timothee-chalamet-train-for-marty-supreme-role-2850537-2026-01-12",
+      "headline": "How many years did Timothee Chalamet train for Marty Supreme role? Read hereTimothee Chalamet's preparation for his Golden Globe-winning role as a budding table tennis player in Marty Supreme involved years of quiet, rigorous training. The learning process included technicalities of the game and also an unfortunate eye infection."
     },
     {
       "sentiment": "positive",
@@ -281,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/how-many-years-did-timothee-chalamet-train-for-marty-supreme-role-2850537-2026-01-12",
-      "headline": "How many years did Timothee Chalamet train for Marty Supreme role? Read hereTimothee Chalamet's preparation for his Golden Globe-winning role as a budding table tennis player in Marty Supreme involved years of quiet, rigorous training. The learning process included technicalities of the game and also an unfortunate eye infection."
+      "url": "https://www.indiatoday.in/elections/municipal-corporation/story/raj-thackeray-warns-up-bihar-migrants-against-hindi-imposition-ill-kick-you-2850377-2026-01-12",
+      "headline": "I'll kick you: Raj Thackeray warns UP, Bihar migrants against Hindi impositionRaj Thackeray and Uddhav Thackeray have joined forces to safeguard Marathi pride in the upcoming Brihanmumbai Municipal Corporation elections. Their rally highlights concerns over Hindi imposition and BJP's influence in Mumbai's political and economic landscape."
     },
     {
       "sentiment": "positive",
@@ -290,34 +310,14 @@
       "headline": "Isro PSLV-C62 mission fails to deliver: What went wrong in space?India's first space mission of 2026 ended in heartbreak as the PSLV-C62 rocket suffered a critical third stage anomaly. Strategic satellites including DRDO's Anvesha are feared lost after the vehicle deviated from its path.\r\n"
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/west-bengal/story/man-living-in-bengal-cremation-ground-killed-accused-wanted-to-eat-his-flesh-2850818-2026-01-12",
+      "headline": "Man living in Bengal cremation ground killed, accused wanted to eat his fleshAccording to investigators, after killing the man, the accused allegedly carried the body to a nearby water tap, washed it, and later concealed it with the intention of consuming parts of the flesh."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/trending-news/story/indian-travel-vlogger-bumps-into-rahul-gandhi-at-vietnam-airport-shares-pics-2850616-2026-01-12",
       "headline": "Indian travel vlogger bumps into Rahul Gandhi at Vietnam airport, shares picsDaksh, a 20-year-old travel vlogger, found himself sharing not just an airport lounge but also a flight with Rahul Gandhi in Hanoi.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/municipal-corporation/story/raj-thackeray-warns-up-bihar-migrants-against-hindi-imposition-ill-kick-you-2850377-2026-01-12",
-      "headline": "I'll kick you: Raj Thackeray warns UP, Bihar migrants against Hindi impositionRaj Thackeray and Uddhav Thackeray have joined forces to safeguard Marathi pride in the upcoming Brihanmumbai Municipal Corporation elections. Their rally highlights concerns over Hindi imposition and BJP's influence in Mumbai's political and economic landscape."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/childrens-varmala-mix-up-at-cross-cultural-wedding-makes-internet-laugh-out-loud-2850562-2026-01-12",
-      "headline": "Children's varmala mix-up at cross-cultural wedding makes Internet laugh out loudA video showing a mix-up during the varmala ritual at a cross-cultural wedding has garnered over 2 million views on Instagram. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/paxsilica-invite-for-india-as-us-trade-talks-resume-says-new-envoy-sergio-gor-2850615-2026-01-12",
-      "headline": "Left to mop up Trump's mess, Ambassador Gor says India is indispensable to USAmid the ongoing tensions between the two countries over tariffs and President Trump's continuous rant, Gor shared a message of friendship, saying \"real friends always resolve their differences in the end.\""
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ex-vice-president-dhankhar-admitted-to-aiims-after-losing-consciousness-twice-2850778-2026-01-12",
-      "headline": "Ex-Vice President Dhankhar admitted to AIIMS after losing consciousness twiceAccording to officials, Dhankhar experienced \"two bouts of unconsciousness\" on January 10 when he went to the washroom. The incidents prompted concern, leading to medical consultations and subsequent admission."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-news-biden-era-indian-origin-district-judge-arun-subramanian-faces-maga-attacks-for-blocking-trump-spending-cuts-2850619-2026-01-12",
-      "headline": "Biden-era Indian-origin judge faces MAGA attacks for blocking Trump spending cutsArun Subramanian, a Biden-appointed Indian-American judge, has become the latest target of the MAGA crowd after putting a temporary freeze on the Trump administration's decision to cut billions in federal funding for social welfare programmes in five Democrat-ruled states. "
     }
   ],
   "sports": [
