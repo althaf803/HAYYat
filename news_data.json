@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-opens-over-250-points-higher-nifty-above-25800-eternal-it-shares-up-2851005-2026-01-13",
+      "headline": "Sensex opens over 250 points higher, Nifty above 25,800; Eternal up 3%The S&P BSE Sensex added 87.45 points to\u00a083,965.62, while the NSE Nifty50 was up 39.40 points to\u00a025,829.70 as of 9:23 am.\u00a0"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-price-rally-2026-record-highs-buy-or-wait-what-should-investors-know-2850998-2026-01-13",
+      "headline": "Gold rally is not stopping soon. But is buying at record levels a good idea?On Tuesday, gold prices eased slightly after hitting a new lifetime high a day earlier. Spot gold slipped 0.4% to $4,576.79 per ounce at around 07:04 AM.\u00a0"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/bharat-coking-coal-ipo-closes-today-should-you-bid-amid-heavy-demand-bccl-gmp-latest-2850982-2026-01-13",
       "headline": "Bharat Coking Coal IPO closes today: Should investors bid for BCCL on last day?Bharat Coking Coal IPO opened for subscription on January 9, 2026, and will close today, January 13, 2026. The allotment is expected to be finalised on January 14, 2026."
     },
@@ -89,19 +99,39 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/income-tax-refund-delay-concerns-notice-taxpayers-2850401-2026-01-12",
       "headline": "Income tax refund delays: Why many taxpayers are still waitingComplaints over refunds stuck at the \"processing\" stage have been trending across social media platforms and grievance portals, bringing renewed attention to the pace of return processing."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/pm-pitches-gujarat-as-investment-hub-karan-adani-mukesh-ambani-unveil-big-ticket-bets-saurashtra-kutch-2850260-2026-01-11",
-      "headline": "PM pitches Gujarat as investment hub; Adani Group, Reliance unveil big-ticket betsPM Modi said that India's growth story is being powered by an expanding middle class and rising purchasing power, alongside structural reforms."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/budget/story/budget-2026-old-tax-regime-survival-new-tax-regime-deductions-income-expectations-2849988-2026-01-11",
-      "headline": "Budget 2026: Will old tax regime survive and should new regime get deductions?Over the past few years, the government has steadily pushed the new tax regime as the default option while keeping the old regime alive for those with existing commitments and deductions."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/parasakthi-film-ban-demand-tamil-nadu-youth-congress-historical-distortions-facts-2850981-2026-01-13",
+      "headline": "Pro-DMK, anti-Hindu film: Tamil Nadu Youth Congress demands ban on Parasakthi The Tamil Nadu Youth Congress has called for a ban on actor Sivakarthikeyan's film Parasakthi, claiming that it distorts facts related to the party and called the movie a \"pro-DMK and anti-Hindu\"."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/parasakthi-box-office-day-3-monday-blues-for-sivakarthikeyans-political-drama-2851009-2026-01-13",
+      "headline": "Parasakthi box office Day 3: Monday blues for Sivakarthikeyan's political drama After a promising opening weekend, the Tamil political drama Parasakthi experienced a significant decline in box office collections on its first Monday. The film has by far earned Rs 48 crore globally. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mallika-prasad-who-plays-the-child-trafficker-villain-in-rani-mukerjis-mardaani-3-2851013-2026-01-13",
+      "headline": "Mallika Prasad, who plays the child trafficker villain in Rani Mukerji's Mardaani 3 The Mardaani 3 trailer has sparked major buzz with Mallika Prasad's chilling turn as Amma, a rare female antagonist who has left audiences intrigued and unsettled. Her menacing presence has driven curiosity around her career, adding to the anticipation for Rani Mukerji's return as Shivani Shivaji Roy."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-raja-saab-box-office-day-4-prabhas-film-slips-sees-sharp-drop-in-india-2850994-2026-01-13",
+      "headline": "The Raja Saab box office Day 4: Prabhas' film slips, sees sharp drop in India The box office performance of Prabhas' latest horror-comedy, The Raja Saab, declined sharply on its fourth day, with a 71 per cent drop in earnings compared to Sunday. The film continues to draw mixed occupancy rates across various regions and languages."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/aap-womens-wing-raises-concerns-toxic-film-teaser-obscene-scenes-karnataka-2850997-2026-01-13",
+      "headline": "Yash's Toxic under fire over 'obscene' teaser, Karnataka women's board alerts CBFC The Aam Aadmi Party's women's wing in Karnataka has filed a complaint with the state women's commission, objecting to scenes in the teaser of Yash's upcoming film Toxic: A Fairytale for Grown Ups, and called for its removal from public platforms."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/dhurandhar-2-vs-toxic-ranveer-singh-yash-box-office-battle-movie-machismo-2850940-2026-01-13",
+      "headline": "How Dhurandhar 2-Toxic collision will spark an epic battle of machismo 'Dhurandhar 2' vs 'Toxic', two action giants. two radically different brands of machismo. And one explosive March collision the box office isn't ready for. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/emraan-hashmi-defends-hypermasculine-films-but-calls-for-more-women-centric-stories-2850989-2026-01-13",
@@ -166,43 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/jaate-hue-lamhon-song-launch-border-2-patriotism-soldier-sacrifice-2850844-2026-01-12",
       "headline": "Border 2 unveils Jaate Hue Lamhon at special event with naval officers. Watch The song 'Jaate Hue Lamhon', newly reimagined for the film Border 2, was launched at an event held at the United Services Club in Mumbai on January 12, attended by cast, crew, and Naval Officers, featuring live musical performances."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mahhi-vij-jay-bhanushali-part-ways-co-parenting-amid-speculation-nadim-nadz-2850821-2026-01-12",
-      "headline": "Wonder the world we live in: Arpita Khan slams rumours linking Mahhi Vij to Nadim Following her recent separation from Jay Bhanushali, Mahhi Vij addressed rumours and public scrutiny regarding her friendship with Nadim Nadz, with support from Arpita Khan and Ankita Lokhande."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/taapsee-pannu-on-early-self-doubt-why-will-someone-make-me-the-heroine-2850797-2026-01-12",
-      "headline": "Taapsee Pannu on early self-doubt: Why will someone make me the heroine Taapsee Pannu recalled the insecurities about her beauty when she started her career. She regretted beating herself with \"self-doubt\" instead of enjoying the process.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/bts-jungkook-golden-exhibition-mumbai-solo-album-fan-event-2850800-2026-01-12",
-      "headline": "Jungkook's GOLDEN: The Moments exhibition wraps on a high note in Mumbai Mumbai hosts BTS Jungkook's first solo album exhibition, GOLDEN: The Moments. The event highlights India's growing passion for immersive K-pop experiences and fan culture."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/attack-on-titan-proved-anime-could-be-brutal-political-and-unforgettable-2850760-2026-01-12",
-      "headline": "Attack on Titan proved anime could be brutal, political and unforgettable Attack on Titan remains one of the most powerful anime ever made because of its brutal storytelling and political themes, as well as its cultural impact on a generation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/hema-malini-on-life-after-dharmendras-death-sorrow-is-still-there-have-to-go-on-2850787-2026-01-12",
-      "headline": "Hema Malini on life after Dharmendra's death: Sorrow is still there, have to go on A month and a half after Dharmendra's death, Hema Malini discusses her loss, her strong bond with her late husband, and addresses speculation about her relationship with his first family."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/subhash-ghai-reviews-aditya-dhar-dhurandhar-deserve-beyond-congratulations-2850704-2026-01-12",
-      "headline": "Subhash Ghai reviews Aditya Dhar's Dhurandhar: Deserve beyond congratulations Subhash Ghai reviewed Aditya Dhar's 'Dhurandhar'. He praised the film for its storytelling, costumes, cinematography and other creative aspects."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/trump-iran-tariffs-india-impact-chabahar-port-2850990-2026-01-13",
-      "headline": "Trump imposes 25% tariff on Iran trade: How will it affect India?India faces a complex challenge as US President Donald Trump imposes a 25% tariff on countries trading with Iran, directly impacting New Delhi's economic and strategic interests. This move threatens to strain India-US relations and disrupt key trade and energy partnerships with Tehran."
+      "headline": "Trump slaps 25% tariffs on Iran trade partners. Is India the real target?From Ukraine to Iran, every global crisis seems to come with consequences for India. On Tuesday, Trump's decision to impose a 25% tariff on Iran's trade partners has again placed India in US's line of fire."
     },
     {
       "sentiment": "negative",
@@ -221,8 +221,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-raja-saab-is-prabhas-film-a-case-of-taking-the-telugu-audience-for-granted-2850953-2026-01-13",
-      "headline": "The Raja Saab: Is Prabhas' film a case of taking the Telugu audience for granted?Prabhas' starrer The Raja Saab directed by Maruthi brings an uncomfortable conversation about audience trust in Telugu cinema."
+      "url": "https://www.indiatoday.in/india/story/reality-check-exits-blocked-safety-norms-flouted-on-sleeper-buses-chandigarh-mohali-delhi-bhopal-jaipur-2850946-2026-01-13",
+      "headline": "Reality Check: How sleeper buses are flouting safety norms across IndiaIndia Today conducted a thorough reality check on sleeper buses across five major cities to assess whether proper safety management is in place in case of emergency situations. This comes in the backdrop of several bus fire incidents across the country that have raised concerns over passenger safety and compliance with safety norms."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/parasakthi-film-ban-demand-tamil-nadu-youth-congress-historical-distortions-facts-2850981-2026-01-13",
+      "headline": "Pro-DMK, anti-Hindu film: Tamil Nadu Youth Congress demands ban on ParasakthiThe Tamil Nadu Youth Congress has called for a ban on actor Sivakarthikeyan's film Parasakthi, claiming that it distorts facts related to the party and called the movie a \"pro-DMK and anti-Hindu\"."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/story/delhi-sees-seasons-low-of-3-degrees-as-bitter-cold-wave-sweeps-capital-2851000-2026-01-13",
+      "headline": "Delhi sees season's coldest morning at 3 degrees; red alert in Punjab, HaryanaDelhi and large parts of north India experienced the coldest morning of the season, with temperatures plunging to near-freezing levels and weather agencies issuing high-level alerts. The severe cold wave, accompanied by dense fog and frost, has disrupted daily life and raised concerns over crop damage.\r\n"
     },
     {
       "sentiment": "positive",
@@ -231,38 +241,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/visuals/time-tide-tamil-thirupparamkundram-rise-of-the-sacred-sthala-tradition-part-13-336-12-01-2026",
+      "headline": "Time, Tide & Tamil Part 13 | Thirupparam-kundram: Rise of the Sacred Sthala TraditionThirupparamkundram, very much in the news these days, is where it all began, literally and metaphorically: Bhakti got localised with sacred sites and attendant pilgrimages. And this is now a legal and political journey too."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/aap-womens-wing-raises-concerns-toxic-film-teaser-obscene-scenes-karnataka-2850997-2026-01-13",
+      "headline": "Yash's Toxic under fire over 'obscene' teaser, Karnataka women's board alerts CBFCThe Aam Aadmi Party's women's wing in Karnataka has filed a complaint with the state women's commission, objecting to scenes in the teaser of Yash's upcoming film Toxic: A Fairytale for Grown Ups, and called for its removal from public platforms."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/story/apple-google-gemini-ai-siri-upgrade-ai-partnership-openai-challenge-glbs-2850960-2026-01-13",
+      "headline": "Apple, Google strike Gemini deal to power revamped SiriThe deal announced Monday marks a major vote of confidence for Google. Its technology already drives much of Samsung's \"Galaxy AI,\" but the Siri deal unlocks a large market with Apple's installed base of more than two billion active devices."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-embassy-iran-travel-advisory-warning-leave-tehran-anti-khamenei-protests-2850968-2026-01-13",
       "headline": "Flaunt American passport or else...: US warns citizens to leave protest-hit IranThe US embassy in Iran has urged its citizens to leave the country immediately amid widespread protests against the Islamic Republic's clerical leadership. It warned that displaying an American passport or any links to the US could lead to detention by Iranian authorities."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/rickshaw-puller-beaten-to-death-in-feni-autorickshaw-stolen-glbs-2850964-2026-01-13",
-      "headline": "Hindu auto driver beaten to death in Bangladesh, 12th killing in 42 daysSamir Kumar Das, 28, worked as an autorickshaw driver in the\u00a0Dagonbhuiyan area of Feni district. Police said that the attackers fled with the vehicle after the assault."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/visuals/time-tide-tamil-thirupparamkundram-rise-of-the-sacred-sthala-tradition-part-13-336-12-01-2026",
-      "headline": "Time, Tide & Tamil Part 13 | Thirupparam-kundram: Rise of the Sacred Sthala TraditionThirupparamkundram, very much in the news these days, is where it all began, literally and metaphorically: Bhakti got localised with sacred sites and attendant pilgrimages. And this is now a legal and political journey too."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-celebrates-friend-sneha-ramchander-wedding-new-york-ranveer-singh-2850973-2026-01-13",
-      "headline": "Deepika Padukone is all smiles as bridesmaid at her best friend's NYC weddingDeepika Padukone's presence at her friend Sneha Ramchander's wedding in New York, accompanied by Ranveer Singh, drew attention online as new photos from the ceremony circulated."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/severe-cold-wave-dense-fog-north-india-temperatures-drop-2c-2850862-2026-01-12",
-      "headline": "Cold wave to intensify, red alert issued for parts of north India; rain in southTemperatures are set to fall further across north India on Tuesday, with the IMD warning of severe cold wave conditions and dense fog in parts of the northwest."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/alyssa-healy-retirement-announcement-australia-cricket-wpl-2026-snub-indw-vs-ausw-last-match-2850975-2026-01-13",
-      "headline": "After WPL snub, Australia captain Alyssa Healy announces shock retirement from cricketAustralia captain Alyssa Healy has announced her retirement ahead of the India series. The decision follows weeks of reflection and comes weeks after the veteran wicketkeeper-batter went unsold at the WPL auction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/king-trump-proves-india-choice-westminster-system-right-opinion-american-governance-machinery-checks-balances-comedy-2850669-2026-01-12",
-      "headline": "King Trump proves India's choice of Westminster system rightNow and then, there are calls to replace India's parliamentary system with a US-style presidency. But Donald Trump's tenure shows how fragile American checks and balances can be."
+      "url": "https://www.indiatoday.in/movies/story/dhurandhar-2-vs-toxic-ranveer-singh-yash-box-office-battle-movie-machismo-2850940-2026-01-13",
+      "headline": "How Dhurandhar 2-Toxic collision will spark an epic battle of machismo'Dhurandhar 2' vs 'Toxic', two action giants. two radically different brands of machismo. And one explosive March collision the box office isn't ready for. "
     },
     {
       "sentiment": "positive",
@@ -271,33 +271,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/rickshaw-puller-beaten-to-death-in-feni-autorickshaw-stolen-glbs-2850964-2026-01-13",
+      "headline": "Hindu auto driver beaten to death in Bangladesh, 12th killing in 42 daysSamir Kumar Das, 28, worked as an autorickshaw driver in the\u00a0Dagonbhuiyan area of Feni district. Police said that the attackers fled with the vehicle after the assault."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-celebrates-friend-sneha-ramchander-wedding-new-york-ranveer-singh-2850973-2026-01-13",
+      "headline": "Deepika Padukone is all smiles as bridesmaid at her best friend's NYC weddingDeepika Padukone's presence at her friend Sneha Ramchander's wedding in New York, accompanied by Ranveer Singh, drew attention online as new photos from the ceremony circulated."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/king-trump-proves-india-choice-westminster-system-right-opinion-american-governance-machinery-checks-balances-comedy-2850669-2026-01-12",
+      "headline": "King Trump proves India's choice of Westminster system rightNow and then, there are calls to replace India's parliamentary system with a US-style presidency. But Donald Trump's tenure shows how fragile American checks and balances can be."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/alyssa-healy-retirement-announcement-australia-cricket-wpl-2026-snub-indw-vs-ausw-last-match-2850975-2026-01-13",
+      "headline": "After WPL snub, Australia captain Alyssa Healy announces shock retirement from cricketAustralia captain Alyssa Healy has announced her retirement ahead of the India series. The decision follows weeks of reflection and comes weeks after the veteran wicketkeeper-batter went unsold at the WPL auction."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/fed-chair-jerome-powell-criminal-probe-political-backlash-us-justice-department-glbs-2850954-2026-01-13",
       "headline": "US Justice Department opens criminal investigation into Fed Chair Jerome PowellThe DOJ has opened a criminal investigation into US Federal Reserve Chair Jerome Powell over his testimony on Fed building renovations. Powell said the move is an attempt to pressure the central bank on interest rates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-century-or-no-food-for-week-fans-special-promise-ind-vs-nz-vadodara-odi-mohammad-kaif-2850971-2026-01-13",
-      "headline": "Virat Kohli century or no food for a week: Kaif amazed by fan's faith in India starMohammed Kaif highlighted Virat Kohli's unmatched aura after a fan vowed to go hungry without a century. Kohli then fell just short of a hundred while guiding India's chase against New Zealand in Vadodara."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/india-space-power-bank-pslv-c62-mission-takeme2space-orbital-data-centre-server-room-2850339-2026-01-12",
-      "headline": "Not just DRDO satellite, India lost a comic server as PSLV failsAn Indian startup revealed an exclusive plan to build a massive server room in the stars. This cosmic power bank would have allowed satellites to plug in and process data in real time. However, the mission failed due to technical glitches during the rocket launch. \r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-protest-internet-blackout-kill-switch-jamming-kills-starlink-elon-musk-china-russia-technology-help-2850566-2026-01-12",
-      "headline": "Iran uses kill switch to jam Starlink as protests rage on. Did China or Russia help?As anti-Khamenei protests in Iran enter the third week, the Ayatollah's clerical regime has reportedly activated a military-grade \"kill switch\", which cut off Elon Musk's Starlink and plunged 80 million Iranians into digital darkness. Experts say the sophisticated jamming technology could likely have been supplied by Russia or China."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/xabi-alonso-farewell-message-kylian-mbappe-real-madrid-parts-ways-social-media-post-2850967-2026-01-13",
-      "headline": "Kylian Mbappe pens special farewell message for Xabi Alonso after Real Madrid exitKylian Mbappe paid an emotional tribute to Xabi Alonso after Real Madrid confirmed the manager's sudden exit. Alonso's short Bernabeu stint ended following the Spanish Super Cup defeat to Barcelona."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/turkey-seeks-to-join-pakistan-saudi-arabia-defence-alliance-ankara-aided-islamabad-in-op-sindoor-bloomberg-2850857-2026-01-12",
-      "headline": "Turkey in talks to join Pak-Saudi defence pact; Nato member eyeing Islamic Nato?Turkey is in advanced talks to join a newly signed collective defence pact with Pakistan and Saudi Arabia, according to a Bloomberg report. Is the Nato member eyeing an Islamic Nato, partnering Pakistan that has nukes and ballistic missiles and Saudi Arabia, which has financial clout?"
     },
     {
       "sentiment": "positive",
@@ -306,21 +301,41 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sunil-grover-aamir-khan-mimicry-vir-das-happy-patel-leads-to-hilarious-office-mix-up-2850638-2026-01-12",
-      "headline": "Sunil Grover's Aamir Khan mimicry leads to hilarious office mix-up. WatchA new promo for Happy Patel features Sunil Grover again impersonating Aamir Khan. This time, he managed to successfully fool Vir Das and others. The confusion led to a humorous misunderstanding that ended with Aamir himself being escorted from his own office."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/surat-woman-assaults-child-ding-dong-ditch-doorbell-prank-cctv-video-2850867-2026-01-12",
-      "headline": "Video: Surat woman drags and assaults 7-year-old over ding-dong ditch prankA seven-year-old boy was assaulted by a woman for a ding-dong dash prank. The child suffered multiple injuries due to the assault and the accused woman has since been detained."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-raja-saab-is-prabhas-film-a-case-of-taking-the-telugu-audience-for-granted-2850953-2026-01-13",
+      "headline": "The Raja Saab: Is Prabhas' film a case of taking the Telugu audience for granted?Prabhas' starrer The Raja Saab directed by Maruthi brings an uncomfortable conversation about audience trust in Telugu cinema."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-revoked-over-1-lakh-visas-trump-administration-record-immigration-crackdown-2850927-2026-01-12",
-      "headline": "In past one year, US revoked over 1 lakh visas for overstays, DUIs, assault casesThe US State Department said it has revoked over 1,00,000 visas, including some 8,000 student visas and 2,500 specialised visas for individuals, during the first year of Trump's second term."
+      "url": "https://www.indiatoday.in/world/story/iran-protest-internet-blackout-kill-switch-jamming-kills-starlink-elon-musk-china-russia-technology-help-2850566-2026-01-12",
+      "headline": "Iran uses kill switch to jam Starlink as protests rage on. Did China or Russia help?As anti-Khamenei protests in Iran enter the third week, the Ayatollah's clerical regime has reportedly activated a military-grade \"kill switch\", which cut off Elon Musk's Starlink and plunged 80 million Iranians into digital darkness. Experts say the sophisticated jamming technology could likely have been supplied by Russia or China."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/india-space-power-bank-pslv-c62-mission-takeme2space-orbital-data-centre-server-room-2850339-2026-01-12",
+      "headline": "Not just DRDO satellite, India lost a comic server as PSLV failsAn Indian startup revealed an exclusive plan to build a massive server room in the stars. This cosmic power bank would have allowed satellites to plug in and process data in real time. However, the mission failed due to technical glitches during the rocket launch. \r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-century-or-no-food-for-week-fans-special-promise-ind-vs-nz-vadodara-odi-mohammad-kaif-2850971-2026-01-13",
+      "headline": "Virat Kohli century or no food for a week: Kaif amazed by fan's faith in India starMohammed Kaif highlighted Virat Kohli's unmatched aura after a fan vowed to go hungry without a century. Kohli then fell just short of a hundred while guiding India's chase against New Zealand in Vadodara."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-ayush-badoni-india-call-up-gautam-gambhir-selection-controversy-2851004-2026-01-13",
+      "headline": "Gautam Gambhir biased? Did Ayush Badoni deserve India ODI call-up Ayush Badoni earned his maiden call-up to Team India for the remaining ODIs against New Zealand. The selection has sparked criticism of head coach Gautam Gambhir, with accusations of favouritism from fans."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/manchester-united-wayne-rooney-return-coaching-staff-michael-carrick-no-brainer-2850999-2026-01-13",
+      "headline": "Wayne Rooney eyeing Manchester United return with Michael Carrick coaching link Wayne Rooney has opened the door to a Manchester United return as a coach. The club legend said joining Michael Carrick's interim setup would be a \"no-brainer\" if offered the opportunity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/hardik-singh-rai-india-hockey-world-cup-khel-ratna-hil-gc-2850928-2026-01-13",
+      "headline": "Khel Ratna or not, Hardik Singh has eyes firmly on World Cup\u2013Asian Games double With the World Cup and Asian Games on his mind, Hardik Singh wants to achieve the double and stand on the top step of the podium at both events this year. In an exclusive chat with India Today, the Indian vice-captain talks about playing for HIL GC, 2026 goals and more.  "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/india-open-2026-indira-gandhi-indoor-stadium-world-championships-2850974-2026-01-13",
@@ -354,22 +369,22 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/anti-bangladesh-sentiment-in-india-bcb-bcci-t20-world-cup-2850901-2026-01-12",
-      "headline": "Bangladesh willing to play T20 World Cup in Pakistan: Bangladesh Sports advisor Bangladesh sports advisor Asif Nazrul has stressed that it is impossible for their national cricket team to play T20 World Cup matches in India. Nazrul has stated that India he will not send the team to play matches in a country that has anti-Bangladesh sentiment."
+      "headline": "Bangladesh willing to play T20 World Cup in Pakistan: Bangladesh Sports advisorBangladesh sports advisor Asif Nazrul has stressed that it is impossible for their national cricket team to play T20 World Cup matches in India. Nazrul has stated that India he will not send the team to play matches in a country that has anti-Bangladesh sentiment."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-cricket-board-icc-t20-world-cup-bcci-2850847-2026-01-12",
-      "headline": "Bangladesh backtracks hours after anti-India statement, await ICC response T20 World Cup: Bangladesh backtracked hours after making a provocative anti-India statement on January 12. After the country's sports advisor claimed that the ICC had acknowledged the team's security concerns, the Bangladesh Cricket Board said in an official statement that it is still awaiting a formal response from the world body."
+      "headline": "Bangladesh backtracks hours after anti-India statement, await ICC responseT20 World Cup: Bangladesh backtracked hours after making a provocative anti-India statement on January 12. After the country's sports advisor claimed that the ICC had acknowledged the team's security concerns, the Bangladesh Cricket Board said in an official statement that it is still awaiting a formal response from the world body."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-icc-rejects-bangladesh-cricket-board-claim-security-concerns-2850815-2026-01-12",
-      "headline": "ICC rejects claim it validated Bangladesh's security concerns in India: Sources The ICC has rejected claims that it has validated Bangladesh's security concerns in India, sources told India Today on Monday, January 12. "
+      "headline": "ICC rejects claim it validated Bangladesh's security concerns in India: SourcesThe ICC has rejected claims that it has validated Bangladesh's security concerns in India, sources told India Today on Monday, January 12. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/devdutt-padikkal-history-karnataka-beat-mumbai-reach-vijay-hazare-semifinal-2850766-2026-01-12",
-      "headline": "Devdutt Padikkal scripts history as Karnataka beat Mumbai to reach semifinal Devdutt Padikkal created history by becoming the first batter to score 700 runs in multiple Vijay Hazare Trophy seasons as Karnataka knocked out Mumbai via the VJD method to reach the semifinals."
+      "headline": "Devdutt Padikkal scripts history as Karnataka beat Mumbai to reach semifinalDevdutt Padikkal created history by becoming the first batter to score 700 runs in multiple Vijay Hazare Trophy seasons as Karnataka knocked out Mumbai via the VJD method to reach the semifinals."
     },
     {
       "sentiment": "positive",
@@ -445,26 +460,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-batting-mastery-praised-kyle-jamieson-india-vs-new-zealand-2850543-2026-01-12",
       "headline": "Virat Kohli is on a different level, you can't contain greats like him: Kyle JamiesonNew Zealand all-rounder Kyle Jamieson admitted he could only stand back in admiration of Virat Kohli's mastery, saying the Indian great operates on a different level, one where elite batters inevitably find a way to dominate, no matter how hard bowlers try to rein them in."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/michael-carrick-emerges-as-favourite-for-manchester-united-interim-manager-job-2850493-2026-01-12",
-      "headline": "Carrick emerges as favourite for Manchester United interim manager job: ReportManchester United have intensified their search for an interim manager following meetings with Michael Carrick and Ole Gunnar Solskjaer. Reports suggest Carrick has emerged as the leading candidate, with further discussions planned to finalise the appointment ahead of the Manchester derby."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/neeraj-chopra-parts-ways-jan-zelezny-launches-vel-foundation-2850453-2026-01-12",
-      "headline": "Flying solo? Why Neeraj split with Zelezny and what's next for javelin starNeeraj Chopra has ended his coaching partnership with Jan \u017delezn\u00fd after just one year. He has launched the Vel foundation to back emerging athletes and take charge of his training and legacy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/real-madrid-vs-barcelona-kylian-mbappe-guard-of-honour-refuses-watch-viral-video-controversy-2850447-2026-01-12",
-      "headline": "Watch: Mbappe pulls away Real Madrid teammates, refuses guard of honour for BarcelonaKylian Mbappe sparked controversy after appearing to pull Real Madrid teammates away from offering Barcelona a guard of honour. The incident followed Madrid's 3-2 defeat in the Spanish Super Cup final in Saudi Arabia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wpl-2026-royal-challengers-vs-up-warriorz-today-match-preview-predicted-xi-live-streaming-pitch-condition-2850431-2026-01-12",
-      "headline": "WPL 2026: Fresh from MI escape, RCB face tough questions against UP WarriorzWPL 2026, Gujarat Giants Women vs UP Warriorz Women Match Today: RCB will look to carry forward their winning momentum when they take on Meg Lanning's Warriorz, who will be eager to bounce back after their defeat to the Gujarat Giants."
     }
   ],
   "education": [
