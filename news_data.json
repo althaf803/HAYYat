@@ -104,8 +104,13 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-sonu-nigam-vishal-mishra-honour-indian-navy-karwar-naval-base-live-show-varun-dhawan-sunny-deol-ahan-shetty-2852090-2026-01-14",
+      "headline": "Border 2: Sonu Nigam, Vishal Mishra honour Indian Navy with live show at Karwar The entire team of 'Border 2' honoured the Indian Navy at the Karwar Naval Base. The event turned special with Sonu Nigam and Vishal Mishra's live performance.  "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/karan-johar-dcaa-parts-ways-with-kartik-aaryan-after-2-months-2852079-2026-01-14",
-      "headline": "Karan Johar's DCAA parts ways with Kartik Aaryan after 2 months Kartik Aaryan and Dharma Collab Artists Agency (DCAA) have ended their association after two months. The split follows the underperformance of 'Tu Meri Main Tera Main Tera Tu Meri', which also starred Ananya Panday, another actor that the agency represents.\r\n"
+      "headline": "Karan Johar's artist agency parts ways with Kartik Aaryan after 2 months Kartik Aaryan and Dharma Collab Artists Agency (DCAA) have ended their association after two months. The split follows the underperformance of 'Tu Meri Main Tera Main Tera Tu Meri', which also starred Ananya Panday, another actor that the agency represents.\r\n"
     },
     {
       "sentiment": "positive",
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/story/scott-adams-dilbert-corporate-satire-workplace-culture-controversies-death-2851766-2026-01-14",
       "headline": "Scott Adams (1957\u20132026): The Dilbert creator who mapped corporate absurdity Scott Adams, creator of Dilbert, highlighted corporate workplace absurdities through satire. His controversial views sparked backlash, but his legacy as a cultural critic remains significant."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/aamir-khan-all-set-for-rajkumar-hirani-dadasaheb-phalke-biopic-shoot-details-out-2851704-2026-01-14",
-      "headline": "Aamir Khan all set for Rajkumar Hirani's Dadasaheb Phalke biopic. Shoot details out Aamir Khan and Rajkumar Hirani are set to start filming their biopic on Dadasaheb Phalke. The project has not been put on a burner as rumours suggested earlier."
     }
   ],
   "general news": [
@@ -286,6 +286,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-cricketers-boycott-bcb-director-najmul-islam-comments-2852101-2026-01-14",
+      "headline": "Bangladesh cricketers threaten boycott after director's controversial remarksThe Bangladesh cricketers have threatened boycott unless director Najmul Islam resigns after his controversial comments on Wednesday, January 14. Najmul questioned the commitment of the players on Wednesday. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/law-news/story/trinamool-plea-to-protect-i-pac-data-seized-by-ed-disposed-of-after-agency-says-nothing-collected-in-raids-2851811-2026-01-14",
       "headline": "No docs seized, Mamata Banerjee illegally took records: ED to court on I-PAC raidsThe court recorded the ED's categorical statement that nothing was seized during the searches conducted at the premises linked to the consultancy firm on January 8."
     },
@@ -296,13 +301,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rakesh-aggarwal-1994-batch-ips-officer-appointed-director-general-of-national-investigation-agency-2852065-2026-01-14",
-      "headline": "Senior cop Rakesh Aggarwal appointed Director General of NIAHis induction as the new Director General of NIA came after the Appointments Committee of the Cabinet, led by Prime Minister Narendra Modi, approved the premature repatriation of NIA DG Sadanand Vasant Date to his parent cadre, Maharashtra."
+      "url": "https://www.indiatoday.in/world/story/indian-phd-students-win-200000-settlement-discrimination-university-colorado-boulder-2851613-2026-01-14",
+      "headline": "Palak paneer row leads to Rs 1.8-crore win for 2 Indians against US universityIndian PhD students Aditya Prakash and Urmi Bhattacheryya also argued that departmental kitchen rules at the University of Colorado Boulder singled out South Asians, discouraging community members from opening their lunches in common areas."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/indian-phd-students-win-200000-settlement-discrimination-university-colorado-boulder-2851613-2026-01-14",
-      "headline": "Palak paneer row leads to Rs 1.8-crore win for 2 Indians against US universityIndian PhD students Aditya Prakash and Urmi Bhattacheryya also argued that departmental kitchen rules at the University of Colorado Boulder singled out South Asians, discouraging community members from opening their lunches in common areas."
+      "url": "https://www.indiatoday.in/india/story/rakesh-aggarwal-1994-batch-ips-officer-appointed-director-general-of-national-investigation-agency-2852065-2026-01-14",
+      "headline": "Senior cop Rakesh Aggarwal appointed Director General of NIAHis induction as the new Director General of NIA came after the Appointments Committee of the Cabinet, led by Prime Minister Narendra Modi, approved the premature repatriation of NIA DG Sadanand Vasant Date to his parent cadre, Maharashtra."
     },
     {
       "sentiment": "positive",
@@ -313,14 +318,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/what-is-flash-fog-imd-weather-cold-wave-delhi-ncr-makar-sankranti-2851663-2026-01-14",
       "headline": "What is flash fog? The science behind Delhi's blink-and-you-miss-it fogThis wasn't your standard all-night fog. What Delhi-NCR experienced was a short-lived but intense phenomenon often referred to as rapid-onset or flash fog."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/two-pslv-failures-in-two-launches-heres-what-isro-does-when-a-rocket-fails-2851851-2026-01-14",
-      "headline": "PSLV-C62 lost in space: Here's what Isro does when a rocket failsAn internal Failure Analysis Committee (FAC) will dissect telemetry data, focusing on the PS3 stage's malfunction after launch. "
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-washington-sundar-t20i-series-ruled-out-t20-world-cup-scare-2852105-2026-01-14",
+      "headline": "India suffer T20 World Cup scare as Washinton Sundar ruled out of NZ T2OIs India's T20 World Cup preparations face fresh uncertainty as Washington Sundar is ruled out of the New Zealand T20Is, adding to selection worries with Tilak Varma's fitness also under a cloud."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-cricketers-boycott-bcb-director-najmul-islam-comments-2852101-2026-01-14",
+      "headline": "Bangladesh cricketers threaten boycott after director's controversial remarks The Bangladesh cricketers have threatened boycott unless director Najmul Islam resigns after his controversial comments on Wednesday, January 14. Najmul questioned the commitment of the players on Wednesday. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/delhi-capitals-beat-up-warriorz-seven-wickets-wpl-2026-2852097-2026-01-14",
+      "headline": "Nervous Delhi Capitals survive UP Warriorz scare to open account in WPL 2026 WPL 2026, DC vs UPW: Jemimah Rodrigues' Delhi Capitals opened their account in the tournament after beating Meg Lanning's UP Warriorz by seven wickets on Wednesday in Navi Mumbai. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-poor-fielding-vs-new-zealand-rajkot-odi-fans-reaction-angry-shubman-gill-acknowledges-2852078-2026-01-14",
@@ -359,22 +374,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/dc-vs-upw-live-score-wpl-2026-delhi-capitals-vs-up-warriorz-womens-match-2851967-2026-01-14",
-      "headline": "DC vs UPW Live Score: Jemimah, Wolvaardt take Delhi closer Delhi Capitals Women (MI) vs UP Warriorz Women (GG) Live Score: Deepti Sharma has taken the wicket of Shafali Verma, but the Capitals are well and truly in command as they look to chase down 155 and open their account in the competition. "
+      "headline": "DC vs UPW Highlights: Delhi Capitals open account with 7-wicket win Delhi Capitals Women (MI) vs UP Warriorz Women (GG) Highlights: Delhi Capitals (DC) looked rusty on the night but eventually found a way to open their account in the Women's Premier League (WPL) 2026. On Wednesday, January 14, the Capitals edged past the UP Warriorz by seven wickets in Match No. 7 at the Dr DY Patil Sports Academy, Navi Mumbai"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/danish-shuttler-pulls-out-of-india-open-citing-delhis-poisonous-air-ytvd-2851953-2026-01-14",
-      "headline": "Delhi Air 'Not Safe': Danish Shuttler Pulls Out Of India Open Citing Delhi's 'Poisonous' Air This news bulletin addresses the alarming levels of air pollution in Delhi and its impact on international sporting events. A prominent Danish badminton player has withdrawn from the India Open, citing hazardous air quality in the national capital. The speaker notes that the athlete's decision was not based on injury or scheduling but on the fact that the 'air in the national capital is simply not safe.' The programme highlights the embarrassment of a global sporting event being deemed unfit for athletes due to breathing risks. The shuttler reportedly stated that Delhi is 'not the place to host tournaments under such conditions,' a comment the speaker describes as an indictment of years of apathy and inaction. The report concludes by calling the situation a national shame, as the city's air turns poisonous every winter, posing a daily risk to residents and now deterring international competitors."
+      "headline": "Delhi Air 'Not Safe': Danish Shuttler Pulls Out Of India Open Citing Delhi's 'Poisonous' AirThis news bulletin addresses the alarming levels of air pollution in Delhi and its impact on international sporting events. A prominent Danish badminton player has withdrawn from the India Open, citing hazardous air quality in the national capital. The speaker notes that the athlete's decision was not based on injury or scheduling but on the fact that the 'air in the national capital is simply not safe.' The programme highlights the embarrassment of a global sporting event being deemed unfit for athletes due to breathing risks. The shuttler reportedly stated that Delhi is 'not the place to host tournaments under such conditions,' a comment the speaker describes as an indictment of years of apathy and inaction. The report concludes by calling the situation a national shame, as the city's air turns poisonous every winter, posing a daily risk to residents and now deterring international competitors."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kl-rahul-special-celebration-daughter-century-vs-new-zealand-rajkot-odi-2851892-2026-01-14",
-      "headline": "Saw KL Rahul's hundred celebration in Rajkot ODI? Here's what it means KL Rahul scored a brilliant hundred for India after his return to the No.5 spot and decided to repeat his special celebration for his daughter during the Rajkot ODI on Wednesday, January 14. "
+      "headline": "Saw KL Rahul's hundred celebration in Rajkot ODI? Here's what it meansKL Rahul scored a brilliant hundred for India after his return to the No.5 spot and decided to repeat his special celebration for his daughter during the Rajkot ODI on Wednesday, January 14. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zeland-kl-rahul-century-number-5-spot-odi-rajkot-gautam-gambhir-2851878-2026-01-14",
-      "headline": "KL Rahul hits 87-ball 100 in Rajkot. Should Gautam Gambhir give him No. 5 spot? KL Rahul's unbeaten 112 in Rajkot has reignited the No. 5 debate in India's ODI setup. With consistent returns in that role, Rahul is making a compelling case to be locked in there."
+      "headline": "KL Rahul hits 87-ball 100 in Rajkot. Should Gautam Gambhir give him No. 5 spot?KL Rahul's unbeaten 112 in Rajkot has reignited the No. 5 debate in India's ODI setup. With consistent returns in that role, Rahul is making a compelling case to be locked in there."
     },
     {
       "sentiment": "positive",
@@ -460,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/india-open-fit-and-fierce-pv-sindhu-targets-world-championships-asian-games-2851571-2026-01-14",
       "headline": "Fit and fierce PV Sindhu targets World Championships, Asian Games in 2026India's star shuttler PV Sindhu has returned to full fitness. Sindhu made a tremendous return to Malaysia Masters, the first competition of the season, and is now ready for a long series which includes the World Championships and Asian Games."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-visa-issues-pakistani-origin-usa-players-india-2851563-2026-01-14",
-      "headline": "T20 World Cup: Visas denied to Pakistan-origin USA players? Here's the truthPakistani-origin USA players are facing visa delays ahead of the T20 World Cup 2026 hosted by India and Sri Lanka. However, there have been widespread reports claiming their visas have been denied."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-henry-nicholls-aim-bounce-back-second-odi-rajkot-2851557-2026-01-14",
-      "headline": "Henry Nicholls backs inexperienced New Zealand side to bounce back in RajkotNew Zealand batter Henry Nicholls has backed their inexperienced side to bounce back in the second ODI against India in Rajkot. The Kiwis lost the first match by four wickets and are trailing by 0-1 in three-match series."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-second-odi-rajkot-kohli-leads-confident-chase-sundar-injury-update-2851366-2026-01-14",
-      "headline": "Confident India target ODI series win in Rajkot despite injury concernsThe Indian side will look to seal yet another white-ball series and avoid further injury concerns when they take on New Zealand in the second ODI at the Niranjan Shah Stadium in Rajkot on Wednesday."
     }
   ],
   "education": [
