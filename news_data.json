@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-on-track-to-achieve-500-gw-renewable-energy-target-by-2030-pralhad-joshi-world-economic-forum-wef-meeting-in-davos-2854495-2026-01-19",
+      "headline": "India on track to achieve 500 GW renewable energy target by 2030: Pralhad JoshiJoshi said investor interest in India's renewable sector has been strong, with over $145 billion invested in the past 10 years, including $20 billion in foreign direct investment."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/hcltech-ceo-c-vijayakumar-explains-how-ai-is-reshaping-tech-jobs-and-revenues-wef-davos-2854420-2026-01-19",
       "headline": "HCLTech CEO explains how AI is reshaping IT jobs and revenuesVijayakumar said the global business environment has been turbulent over the past few years, but things now appear to be stabilising."
     },
@@ -94,14 +99,24 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-opens-340-points-lower-nifty-below-25600-ril-down-2-2854068-2026-01-19",
       "headline": "Sensex opens 340 points lower, Nifty below 25,600; RIL down 2%The S&P BSE Sensex was down by 442.24 points to\u00a083,128.11, while the NSE Nifty50 lost 138.00 points to\u00a025,556.35 as of 9:40 am.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/ipo/story/bccl-ipo-listing-today-gmp-expected-profit-share-price-market-debut-2854055-2026-01-19",
-      "headline": "BCCL listing today: Will stock make strong debut on BSE, NSE? Check GMPBy the end of bidding, the Bharat Coking Coal IPO was subscribed 143.85 times overall, reflecting very strong investor interest."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-2-r-madhavan-salt-and-pepper-look-bike-ride-viral-photos-2854484-2026-01-19",
+      "headline": "Amid Dhurandhar 2 buzz, R Madhavan's salt-and-pepper look goes viral. See pics Actor R Madhavan has captured widespread attention with a striking new look after his recent performance in Aditya Dhar's film Dhurandhar. The second part of the film is set for release on March 19."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/junglee-pictures-teams-up-with-raj-kumar-gupta-for-new-film-after-success-of-haq-2854498-2026-01-19",
+      "headline": "Junglee Pictures teams up with Raj Kumar Gupta for new film after success of Haq Junglee Pictures and director Raj Kumar Gupta announce a new collaboration for an ambitious film, with casting soon to begin and high expectations for a powerful, audience-focused narrative."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-depicts-india-crushing-response-to-pak-operation-changez-khan-reports-2854441-2026-01-19",
+      "headline": "Border 2 depicts India's crushing response to Pak's Operation Changez Khan: Reports Actor Sunny Deol's upcoming film, Border 2, is reportedly based on India's triple-front response to Pakistan's Operation Changez Khan in 1971. The film is a sequel to the 1997 superhit, Border."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/sanjay-leela-bhansalis-love-and-war-starring-alia-bhatt-ranbir-kapoor-vicky-kaushal-shifts-release-to-early-2027-report-2854471-2026-01-19",
@@ -181,24 +196,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/neha-kakkar-announces-break-from-responsibilities-and-work-requests-privacy-2854228-2026-01-19",
       "headline": "Neha Kakkar announces break, requests privacy Singer Neha Kakkar has posted a series of messages on social media indicating she is taking a step back from professional and personal engagements, and has asked fans and media for privacy during this period in new deleted posts."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/vikrant-massey-on-living-at-sri-sri-ravi-shankar-ashram-i-got-closer-to-myself-2854211-2026-01-19",
-      "headline": "I got closer to myself: Vikrant Massey on living at Sri Sri Ravi Shankar's ashram Actor Vikrant Massey discussed the personal and professional transformation he experienced while preparing for his role as Sri Sri Ravi Shankar in the upcoming film White."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/marvel-mcu-films-series-watch-avengers-doomsday-2026-2854201-2026-01-19",
-      "headline": "Avengers: Doomsday countdown. Check out the 6 MCU projects Disney+ has lined up Disney+ has highlighted six Marvel Cinematic Universe films and series as essential viewing ahead of the release of Avengers: Doomsday, scheduled for December 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/sanober-shaikh-denies-threats-demands-legal-clarity-o-romeo-film-2854191-2026-01-19",
-      "headline": "O Romeo row: Hussain Ustara's family breaks silence, denies threatening makers Hussain Ustara's daughter Sanober Shaikh denies threats to O Romeo team and stresses legal action. The family is upset over distorted portrayal and demands pre-release screening."
     }
   ],
   "general news": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/noida/story/yogi-adityanath-orders-sit-probe-into-death-of-noida-techie-whose-car-plunged-into-pit-seeks-report-in-5-days-2854455-2026-01-19",
+      "headline": "Noida CEO sacked over techie's death; Yogi Adityanath orders SIT probeNoida Authority CEO M Lokesh was removed days after a 27-year-old techie died when his car fell into a water-filled pit amid dense fog. Uttar Pradesh Chief Minister Yogi Adityanath ordered an SIT probe into the incident."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/airport-pick-up-and-a-hug-pm-modi-receives-uae-president-as-he-lands-in-delhi-on-a-2-hour-visit-2854369-2026-01-19",
@@ -208,11 +213,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/karnataka-dgp-ramachandra-rao-viral-video-intimate-act-compromising-position-official-chamber-2854295-2026-01-19",
       "headline": "DGP-level Karnataka cop Ramachandra Rao allegedly caught in intimate act in officeA video showing DGP Ramachandra Rao in compromising acts inside his office has stirred major controversy in Karnataka. The Chief Minister has expressed anger and demanded an explanation while the officer denies the allegations, calling the video morphed.\r\n"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/noida/story/yogi-adityanath-orders-sit-probe-into-death-of-noida-techie-whose-car-plunged-into-pit-seeks-report-in-5-days-2854455-2026-01-19",
-      "headline": "Yogi Adityanath orders SIT probe into death of techie whose car plunged into pitUttar Pradesh Chief Minister Yogi Adityanath ordered a three-member SIT team to probe into the death of a 27-year-old Noida techie, whose car fell into a water-filled pit amid dense fog. He sought a report within five days."
     },
     {
       "sentiment": "negative",
@@ -247,7 +247,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/education-today/study-abroad/story/ireland-education-irish-embassy-india-students-visa-ireland-jobs-dublin-racism-attacks-2854451-2026-01-19",
-      "headline": "We value India ties: Ireland on India Today report on challenges faced by studentsIn an official response to India Today's article on challenges faced by Indian students in Ireland, the Embassy of Ireland in India reaffirmed that Ireland remains safe, inclusive, and welcoming for Indian students and workers, condemning recent racist incidents while noting the country's high global safety ranking and strong police response."
+      "headline": "2% Irish population are Indians: Ireland assures safety after India Today's reportIn an official response to India Today's article on challenges faced by Indian students in Ireland, the Embassy of Ireland in India reaffirmed that Ireland remains safe, inclusive, and welcoming for Indian students and workers, condemning recent racist incidents while noting the country's high global safety ranking and strong police response."
     },
     {
       "sentiment": "positive",
@@ -323,6 +323,11 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovic-australian-open-100th-match-win-reaction-2854494-2026-01-19",
+      "headline": "Djokovic begins 25th Grand Slam quest with milestone 100th Australian Open victory Novak Djokovic kick-started his quest for a record 25th Grand Slam title by registering his 100th career win at the Australian Open. The Serb defeated Spain's Pedro Martinez in straight sets in the opening round in Melbourne."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/steve-smith-olympics-batting-t20-world-cup-bbl-2854466-2026-01-19",
       "headline": "Steve Smith accepts T20 World Cup fate, targets LA Olympics 2028 Australia's Steve Smith might have been snubbed from the T20 World Cup squad, but the 36-year-old is not ready to retire from the format yet. Smith has revealed that he wants to play in the LA Olympics, set to be played in 2028."
     },
@@ -364,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/malinda-pushpakumara-becomes-fourth-sri-lankan-to-take-1000-first-class-wickets-2854262-2026-01-19",
-      "headline": "Malinda Pushpakumara becomes fourth Sri Lankan to take 1,000 first-class wickets Malinda Pushpakumara entered an exclusive club on Wednesday by becoming only the fourth Sri Lankan cricketer to claim 1,000 wickets in first-class cricket."
+      "headline": "Malinda Pushpakumara becomes fourth Sri Lankan to take 1,000 first-class wicketsMalinda Pushpakumara entered an exclusive club on Wednesday by becoming only the fourth Sri Lankan cricketer to claim 1,000 wickets in first-class cricket."
     },
     {
       "sentiment": "positive",
@@ -460,11 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-harshit-rana-no-7-india-odi-loss-new-zealand-analysis-2854014-2026-01-19",
       "headline": "Already Gambhir's favourite, is it time for India to trust Harshit Rana at No.7?Harshit Rana shone with the bat once again, scoring his maiden fifty against New Zealand during the 3rd ODI in Indore on Sunday, January 18. Can India finally groom Harshit to be their No.7 batter with the ODI World Cup on the horizon?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/australian-open-day-2-live-updates-coco-gauff-novak-djokovic-iga-swiatek-2854013-2026-01-18",
-      "headline": "Day 2 Live Updates: Djokovic hits century in Melbourne, Swiatek progressesAustralian Open Day 2 live updates: Iga Swiatek and Mirra Andreeva overcame stern tests in the form of Yue Yuan and Donna Vekic in their first round matches respectively. Swiatek won in straight sets but endured a few nervy moments, while Andreeva dropped the first set to come back and beat Vekic. Djokovic starts his first round match against Pedro Martinez. "
     }
   ],
   "education": [
