@@ -2,6 +2,21 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/bharat-coking-coal-share-price-listing-at-97-percent-premium-bccl-debut-profit-2854095-2026-01-19",
+      "headline": "Bharat Coking Coal shares make bumper debut. BCCL stock lists at 97% premiumBCCL share price: On the National Stock Exchange, Bharat Coking Coal shares settled at Rs 45, compared with the IPO price of Rs 23. This translates into a gain of about 97% for investors who were allotted shares."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-hit-record-highs-safe-haven-demand-us-tariff-tensions-greenland-eu-india-rates-2854073-2026-01-19",
+      "headline": "Bullion at a new peak: Why gold and silver prices may continue to riseSilver prices climbed to Rs 299,390 per kg, rising by Rs 11,100 or 3.850%. During the day, silver touched close to the Rs 3 lakh per kg mark, highlighting the strong momentum in the metal. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-opens-340-points-lower-nifty-below-25600-ril-down-2-2854068-2026-01-19",
+      "headline": "Sensex opens 340 points lower, Nifty below 25,600; RIL down 2%The S&P BSE Sensex was down by 442.24 points to\u00a083,128.11, while the NSE Nifty50 lost 138.00 points to\u00a025,556.35 as of 9:40 am.\u00a0"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/bccl-ipo-listing-today-gmp-expected-profit-share-price-market-debut-2854055-2026-01-19",
       "headline": "BCCL listing today: Will stock make strong debut on BSE, NSE? Check GMPBy the end of bidding, the Bharat Coking Coal IPO was subscribed 143.85 times overall, reflecting very strong investor interest."
     },
@@ -84,24 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/infosys-share-price-jumps-q3-fy26-results-revenue-guidance-hike-explainer-2852767-2026-01-16",
       "headline": "Infosys share price jumps 5%: Why is the IT stock rising todayInfosys reported deal wins worth $4.8 billion in the third quarter, a sharp jump from $3.1 billion in the previous quarter. Around 57% of these deals were classified as net new, indicating fresh business additions rather than renewals."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-jumps-over-150-points-nifty-above-25700-infosys-tech-mahindra-up-2852757-2026-01-16",
-      "headline": "Sensex, Nifty rally as IT stocks jump in early trade; Infosys gains 5%The S&P BSE Sensex added 358.23 points to\u00a083,740.94, while the NSE Nifty50 was up 87.55 points to\u00a025,753.25\u00a0as of 9:54 am.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/tcs-headcount-falls-it-sector-job-crisis-india-fy26-infosys-ai-automation-upskill-2852752-2026-01-16",
-      "headline": "TCS headcount dips sharply: Why is India's IT sector facing a job crisisAt the end of Q3 FY26, Tata Consultancy Services said its total headcount stood at 582,163, down by 11,151 employees from 593,314 at the end of the September quarter."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-today-why-indian-markets-may-open-higher-infosys-earnings-gift-nifty-2852742-2026-01-16",
-      "headline": "Sensex, Nifty today: Stock markets likely to open higher. Here's why?Market participants are now waiting for earnings announcements from other large companies. Results from firms such as Reliance Industries, Wipro, HDFC Bank and ICICI Bank are expected later on Friday and on Saturday. "
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/gilli-nata-wins-bigg-boss-kannada-season-12-rs-50-lakh-prize-maruti-suzuki-car-2854069-2026-01-19",
+      "headline": "Who is Gilli Nata, Bigg Boss Kannada 12 winner who took home Rs 50 lakh and a car Gilli Nata emerged as the winner of Bigg Boss Kannada 12, earning widespread support for his comedic talent and relatability with Kannada audiences."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rashmika-mandanna-receives-overwhelming-fan-support-japan-brief-visit-2854052-2026-01-19",
+      "headline": "Rashmika Mandanna moved by fan letters during brief Japan visit, promises return Actor Rashmika Mandanna reflected on the overwhelming support from Japanese fans after sharing a photo of the letters and gifts she received during a one-day visit to Japan for 'Pushpa 2' release."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/arbaaz-khan-sshura-khan-celebrate-milestones-heartfelt-posts-family-moments-2854061-2026-01-19",
+      "headline": "Arbaaz Khan celebrates wife Sshura's birthday with rare first-date throwback pic Actor Arbaaz Khan posted a birthday message for his wife Sshura Khan, reflecting on their relationship and family milestones since meeting on the set of Patna Shukla."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/eddington-review-joaquin-phoenix-leads-a-tense-tale-of-division-and-delusion-2853962-2026-01-19",
@@ -181,21 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/aasif-sheikh-ravi-kishan-escape-near-fatal-accident-on-bhabiji-ghar-par-hain-set-2853922-2026-01-18",
       "headline": "Aasif Sheikh, Ravi Kishan escape near-fatal accident on Bhabiji Ghar Par Hain set Aasif Sheikh and Ravi Kishan recount a close call on set when a large tree fell between them on the first day of shooting, leaving cast and crew shaken but unharmed. The incident occurred during the filming of Bhabiji Ghar Par Hain! \u2013 Fun on the Run, set to release in cinemas on February 6, 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/japanese-fan-cries-uncontrollably-after-meeting-allu-arjun-in-tokyo-video-2853904-2026-01-18",
-      "headline": "Japanese fan breaks down as Allu Arjun recognises her in Tokyo. Video Actor Allu Arjun is in Tokyo with his family to promote the Japan release of Pushpa 2: The Rule, where a touching moment with a Japanese fan drew attention online."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mrunal-thakurs-cryptic-post-amid-wedding-rumours-with-dhanush-2853865-2026-01-18",
-      "headline": "Mrunal Thakur's cryptic post amid wedding rumours with Dhanush Recent speculation about Mrunal Thakur and Dhanush planning a wedding in February 2026 has been firmly denied by sources close to the actors. Amid the rumours, Mrunal shared a calm post on Instagram. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-calls-rift-rumours-a-big-conspiracy-breaks-silence-on-sunitas-remarks-2853843-2026-01-18",
-      "headline": "Govinda calls rift rumours a big conspiracy, breaks silence on Sunita's remarks Amid months of speculation about his marriage, Govinda has spoken publicly, addressing concerns about his family and revealing he believes they are unknowingly involved in what he calls a 'big conspiracy.'"
     }
   ],
   "general news": [
@@ -222,7 +222,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/greenland-news-europe-vows-to-defend-itself-from-donald-trump-united-kingdom-sends-one-soldier-finland-two-norway-two-2853632-2026-01-19",
-      "headline": "Europe vows to defend Greenland. UK sends 1 soldier, Finland 2, Norway 2US President Donald Trump's constant threats of annexing Greenland have finally moved Europe to send a military team to the island. Though termed a reconnaissance mission, the commitment of just 37 personnel amid Trump threats might reveal Europe's military seriousness.  Is Europe capable of resisting armed aggression without help from the US? "
+      "headline": "Europe shows intent in defending Greenland: UK sends 1 soldier, Finland 2, Norway 2US President Donald Trump's constant threats of annexing Greenland have finally moved Europe to send a military team to the island. Though termed a reconnaissance mission, the commitment of just 37 personnel amid Trump threats might reveal Europe's military seriousness.  Is Europe capable of resisting armed aggression without help from the US? "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nobel-peace-prize-controversy-maria-corina-machado-hands-medal-to-donald-trump-2854063-2026-01-19",
+      "headline": "Machado's noble gesture puts Nobel Foundation in a bind. Can it cancel the award?Venezuelan opposition leader Maria Corina Machado's decision to give her Nobel Peace Prize medal to US President Donald Trump has provoked extensive criticism and raised questions for the Nobel Foundation regarding the potential revocation or transfer of an awarded prize."
     },
     {
       "sentiment": "negative",
@@ -235,19 +240,29 @@
       "headline": "Rohit-Kohli in Tests, Jadeja in ODIs: Career-killers New Zealand strike againIND vs NZ: New Zealand have once again humbled India in a bilateral series. Last time, they triggered the exit of Virat Kohli and Rohit Sharma from the Test team. Will this series loss fast-track another set of changes in the Indian team?"
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-teaser-release-with-border-2-on-january-23-excites-cinema-fans-2854031-2026-01-19",
+      "headline": "Dhurandhar 2 teaser to be added to Border 2 credits? Fans express excitementThe teaser for Aditya Dhar's Dhurandhar 2, starring Ranveer Singh, is expected to release alongside the release of Border 2 in theatres on January 23, sparking enthusiastic reactions from audiences."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/story/delhi-air-quality-severe-dense-fog-poor-dispersion-conditions-2854034-2026-01-19",
       "headline": "Delhi's AQI improves slightly but still severe, rain expected later this weekA thin layer of fog blanketed Delhi on Monday morning as the Air Quality Index recorded a marginal dip to 418, offering little relief from the 'severe' category. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-teaser-release-with-border-2-on-january-23-excites-cinema-fans-2854031-2026-01-19",
-      "headline": "Dhurandhar 2 teaser to be added to Border 2 credits? Fans express excitementThe teaser for Aditya Dhar's Dhurandhar 2, starring Ranveer Singh, is expected to release alongside the release of Border 2 in theatres on January 23, sparking enthusiastic reactions from audiences."
+      "url": "https://www.indiatoday.in/education-today/study-abroad/story/ireland-education-ireland-visa-sponsorship-indian-students-study-abroad-us-uk-australia-education-courses-career-options-2853641-2026-01-18",
+      "headline": "Thinking of studying in Ireland? Indian students share brutal realityHandcrafted ByOur Editors Thousands of Indian students arrived in Ireland chasing a dream, but what they found was nothing like they expected. Every step forward seems to come with a new, unseen hurdle. Why does the Irish dream feel more like a nightmare? Students share the harsh truth."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/indore/story/mangilal-indore-crorepati-beggar-moneylender-2854078-2026-01-19",
+      "headline": "3 homes, cars, part-time moneylending: Meet Indore's crorepati beggarMangilal is also a beneficiary of a one-BHK house as part of a combined initiative by the state government and the Red Cross."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/study-abroad/story/ireland-education-ireland-visa-sponsorship-indian-students-study-abroad-us-uk-australia-education-courses-career-options-2853641-2026-01-18",
-      "headline": "Thinking of studying in Ireland? Indian students share brutal realityHandcrafted ByOur Editors Thousands of Indian students arrived in Ireland chasing a dream, but what they found was nothing like they expected. Every step forward seems to come with a new, unseen hurdle. Why does the Irish dream feel more like a nightmare? Students share the harsh truth."
+      "url": "https://www.indiatoday.in/sports/badminton/story/india-open-badminton-an-se-young-korea-rafael-nadal-analsysis-2854043-2026-01-19",
+      "headline": "Like Nadal on clay: Meet An Se Young, the badminton star impossible to beatWith a win rate touching 95 per cent and a trophy cabinet that has barely shut in 14 months, 23-year-old South Korean An Se-young is breaking her rivals' spirits. After her ruthless defence of the India Open title, the question confronting the sport is simple: how do you stop a player who shows no weaknesses?"
     },
     {
       "sentiment": "positive",
@@ -261,13 +276,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/india-open-badminton-an-se-young-korea-rafael-nadal-analsysis-2854043-2026-01-19",
-      "headline": "Like Nadal on clay: Meet An Se Young, the badminton star impossible to beatWith a win rate touching 95 per cent and a trophy cabinet that has barely shut in 14 months, 23-year-old South Korean An Se-young is breaking her rivals' spirits. After her ruthless defence of the India Open title, the question confronting the sport is simple: how do you stop a player who shows no weaknesses?"
+      "url": "https://www.indiatoday.in/india/story/manipur-kuki-zo-woman-dies-alleged-assault-manipur-ethnic-violence-2023-2853995-2026-01-18",
+      "headline": "20-year-old Manipur woman gang-raped during unrest dies after years-long fightA Kuki-Zo woman who alleged abduction and gang rape during the Manipur ethnic violence died in Guwahati after nearly three years of battling severe physical injuries and psychological trauma. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/manipur-kuki-zo-woman-dies-alleged-assault-manipur-ethnic-violence-2023-2853995-2026-01-18",
-      "headline": "20-year-old Manipur woman gang-raped during unrest dies after years-long fightA Kuki-Zo woman who alleged abduction and gang rape during the Manipur ethnic violence died in Guwahati after nearly three years of battling severe physical injuries and psychological trauma. "
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-harshit-rana-no-7-india-odi-loss-new-zealand-analysis-2854014-2026-01-19",
+      "headline": "Already Gambhir's favourite, is it time for India to trust Harshit Rana at No.7?Harshit Rana shone with the bat once again, scoring his maiden fifty against New Zealand during the 3rd ODI in Indore on Sunday, January 18. Can India finally groom Harshit to be their No.7 batter with the ODI World Cup on the horizon?"
     },
     {
       "sentiment": "negative",
@@ -281,13 +296,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-harshit-rana-no-7-india-odi-loss-new-zealand-analysis-2854014-2026-01-19",
-      "headline": "Already Gambhir's favourite, is it time for India to trust Harshit Rana at No.7?Harshit Rana shone with the bat once again, scoring his maiden fifty against New Zealand during the 3rd ODI in Indore on Sunday, January 18. Can India finally groom Harshit to be their No.7 batter with the ODI World Cup on the horizon?"
+      "url": "https://www.indiatoday.in/india/story/dy-chandrachud-on-umar-khalid-case-and-why-bail-should-be-the-rule-2853920-2026-01-18",
+      "headline": "Umar Khalid has right to speedy trial, bail should be the rule: DY ChandrachudAt the Jaipur Literature Festival, former CJI DY Chandrachud addressed concerns around Umar Khalid's prolonged detention, stressing that the right to a speedy trial is part of Article 21. He argued that unless strict exceptions apply, bail must remain the constitutional norm."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/dy-chandrachud-on-umar-khalid-case-and-why-bail-should-be-the-rule-2853920-2026-01-18",
-      "headline": "Umar Khalid has right to speedy trial, bail should be the rule: DY ChandrachudAt the Jaipur Literature Festival, former CJI DY Chandrachud addressed concerns around Umar Khalid's prolonged detention, stressing that the right to a speedy trial is part of Article 21. He argued that unless strict exceptions apply, bail must remain the constitutional norm."
+      "url": "https://www.indiatoday.in/technology/news/story/a-day-in-the-life-of-a-bharat-taxi-rider-what-its-actually-like-to-ride-with-the-cooperative-uber-and-ola-challenger-2853908-2026-01-18",
+      "headline": "A day in the life of Bharat Taxi rider, what it's like in a cooperative cabWith 296% growth in two weeks, the government-backed service is booming on paper\u2014but what is it like on the road?"
     },
     {
       "sentiment": "negative",
@@ -301,26 +316,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/a-day-in-the-life-of-a-bharat-taxi-rider-what-its-actually-like-to-ride-with-the-cooperative-uber-and-ola-challenger-2853908-2026-01-18",
-      "headline": "A day in the life of Bharat Taxi rider, what it's like in a cooperative cabWith 296% growth in two weeks, the government-backed service is booming on paper\u2014but what is it like on the road?"
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-odi-series-gautam-gambhir-twitter-2854002-2026-01-18",
       "headline": "Gambhir brutally trolled after India lose historic series against New ZealandIndia vs New Zealand: India head coach Gautam Gambhir was heavily criticised on social media after India lost their first ever home ODI series against New Zealand."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/author-taslima-nasreen-reacts-amid-ar-rahman-row-the-rich-dont-face-difficulties-2853982-2026-01-18",
-      "headline": "Taslima Nasreen reacts to AR Rahman's bias claim: Rich don't face difficultiesThe debate around AR Rahman's comments on facing communal bias in Bollywood has now drawn a response from writer Taslima Nasreen, who contrasted the struggles of the famous with those of ordinary people. Following backlash, Rahman has clarified his music is meant to unite and reiterated his love for India."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/uk-pm-starmer-donlad-trump-phone-call-us-tariffs-nato-allies-over-greenland-wrong-glbs-2854018-2026-01-19",
-      "headline": "Tariffs over Greenland are wrong, Starmer tells Trump as EU prepares retaliationThe intervention came amid urgent diplomatic exchanges between European capitals, NATO leadership and Washington, as Trump said he would impose 10 per cent tariff on goods imported from Denmark, Norway, Sweden, France, Germany, the United Kingdom, the Netherlands and Finland starting February 1, 2026."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/renee-noronha-india-youngest-ironman-world-record-2854079-2026-01-19",
+      "headline": "Ironwoman in a man's world: India's Renee Noronha aims to rewrite history In an exclusive chat with India Today, India's youngest female Ironman athlete, Renee Noronha, opens up about her world record aspirations and making a positive change for women in endurance sports. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/usain-bolt-cricket-comeback-los-angeles-2028-olympics-2854084-2026-01-19",
+      "headline": "Usain Bolt hints at return from retirement to play cricket at LA 2028 Olympics Usain Bolt has expressed his desire to compete in cricket at the Los Angeles 2028 Olympics. The sport returns to the Games after 128 years, with Bolt eager to represent Jamaica in this historic comeback."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-ravindra-jadeja-odi-future-career-killers-new-zealand-strike-again-2854049-2026-01-19",
@@ -349,7 +359,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/australian-open-day-2-live-updates-coco-gauff-novak-djokovic-iga-swiatek-2854013-2026-01-18",
-      "headline": "Day 2 Live Updates: Gauff, Borges advance to Round 2, Medvedev dominates Jong Australian Open Day 2 live updates: Coco Gauff has qualified for Round 2 of the Australian Open, beating Kamilla Rakhimova 6-2, 6-3 at the Rod Laver Arena. Daniil Medvedev is also on course of advancing to Round 2 as he's won two sets against Jesper de Jong."
+      "headline": "Day 2 Live Updates: Gauff, Medvedev advance to Round 2, Pegula in action Australian Open Day 2 live updates: Coco Gauff has qualified for Round 2 of the Australian Open, beating Kamilla Rakhimova 6-2, 6-3 at the Rod Laver Arena. Daniil Medvedev has also beaten Jesper de Jong to progress ahead in the tournament."
     },
     {
       "sentiment": "positive",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-reviews-t20-world-cup-2026-participation-bangladesh-security-concerns-2854001-2026-01-18",
-      "headline": "T20 World Cup fresh twist: Pakistan to review participation amid Bangladesh issue Pakistan are set to review their participation in the Men's T20 World Cup 2026 as Bangladesh's security concerns escalate, with BCB seeking ICC intervention to move its matches out of India."
+      "headline": "T20 World Cup fresh twist: Pakistan to review participation amid Bangladesh issuePakistan are set to review their participation in the Men's T20 World Cup 2026 as Bangladesh's security concerns escalate, with BCB seeking ICC intervention to move its matches out of India."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vidarbha-win-maiden-vijay-hazare-trophy-2026-atharva-taide-century-2853981-2026-01-18",
-      "headline": "Vidarbha exorcise 2025 final demons to clinch maiden Vijay Hazare Trophy title Vidarbha rose from last year's final heartbreak by defeating Saurashtra by 38 runs to win their maiden Vijay Hazare Trophy. Atharva Taide's century and a disciplined bowling effort sealed a historic title triumph in Bengaluru."
+      "headline": "Vidarbha exorcise 2025 final demons to clinch maiden Vijay Hazare Trophy titleVidarbha rose from last year's final heartbreak by defeating Saurashtra by 38 runs to win their maiden Vijay Hazare Trophy. Atharva Taide's century and a disciplined bowling effort sealed a historic title triumph in Bengaluru."
     },
     {
       "sentiment": "positive",
@@ -465,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/arjun-erigaisi-leads-tata-steel-chess-masters-with-win-gukesh-draws-opening-round-2853786-2026-01-18",
       "headline": "Tata Steel Chess: Erigaisi beats Praggnanandhaa, Gukesh draws in opening roundArjun Erigaisi secured a swift victory over Praggnanandhaa while D Gukesh settled for a lengthy draw against Javokhir Sindarov as the Tata Steel Masters opened with upsets and strong performances. Keymer and Niemann also emerged victorious, sharing the early lead as the first round featured decisive play and high-profile draws."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/icc-visa-clearance-pakistan-origin-players-t20-world-cup-india-2853784-2026-01-18",
-      "headline": "T20 World Cup: England's Pakistan-origin players receive visas, others to get soonThe International Cricket Council (ICC) is facilitating visa formalities for 42 players and officials of Pakistani origin ahead of the T20 World Cup in India. The move is aimed at ensuring their smooth participation in the tournament, despite the additional scrutiny typically faced by visa applicants of Pakistani origin travelling to India."
     }
   ],
   "education": [
