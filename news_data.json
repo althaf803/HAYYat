@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/brooklyn-beckham-alleges-parental-control-marriage-strain-david-victoria-beckham-2854627-2026-01-20",
+      "headline": "Mum danced very inappropriately on me: Son Brooklyn's damning post on Beckhams Brooklyn Beckham has issued a detailed statement claiming that his parents, David and Victoria Beckham, attempted to control his life and harmed his relationship with his wife, Nicola Peltz. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/imtiaz-ali-on-ar-rahman-controversy-i-dont-think-there-is-a-communal-bias-2854619-2026-01-20",
       "headline": "Imtiaz Ali on AR Rahman controversy: I don't think there is a communal bias Imtiaz Ali has said that AR Rahman's statements were likely misconstrued amid ongoing controversy. Speaking to India Today, he dismissed claims of communal bias in the film industry, describing Rahman as one of its brightest and most respected figures.\r\n"
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/shahid-kapoor-meets-fan-cafe-oremo-release-film-excitement-2854222-2026-01-19",
       "headline": "Shahid Kapoor's wholesome fan moment proves why he's loved by millions. Watch Shahid Kapoor's recent interaction with a fan has gone viral. The actor is gearing up for the release of his upcoming film 'O'Romeo', which is set for theatrical run on February 13, 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/asin-husband-rahul-sharma-calls-her-co-founder-in-10th-anniversary-note-2854413-2026-01-19",
-      "headline": "Asin's husband Rahul Sharma calls her 'co-founder' in 10th anniversary note To mark a decade of marriage, Ghajini actor Asin's husband Rahul Sharma shared a heartfelt note on social media. In the note, Rahul called Asin an incredible co-founder and their relationship a high-growth startup. "
     }
   ],
   "general news": [
@@ -205,9 +205,9 @@
       "headline": "Nuclear reactors, AI, terrorism: Inside PM Modi's short meet with UAE PresidentA key outcome of the visit was the signing of a Letter of Intent to work towards concluding a framework agreement for a Strategic Defence Partnership between India and the UAE."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/noida/story/yogi-adityanath-orders-sit-probe-into-death-of-noida-techie-whose-car-plunged-into-pit-seeks-report-in-5-days-2854455-2026-01-19",
-      "headline": "Noida CEO sacked over techie's death; Yogi Adityanath orders SIT probeNoida Authority CEO M Lokesh was removed days after a 27-year-old techie died when his car fell into a water-filled pit amid dense fog. Uttar Pradesh Chief Minister Yogi Adityanath ordered an SIT probe into the incident."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/norwegian-pm-responds-trump-greenland-nobel-prize-snub-message-glbs-2854629-2026-01-20",
+      "headline": "Nobel awarded by independent committee: Norway PM responds to Trump's messageThe Norwegian PM said he responded by making clear that government has no role in selecting Nobel laureates, stressing that the prize is awarded independently of political authorities in Norway."
     },
     {
       "sentiment": "negative",
@@ -216,18 +216,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/navarro-is-wrong-american-ai-companies-not-doing-any-charity-in-india-instead-they-are-using-indians-2854304-2026-01-19",
-      "headline": "Navarro is wrong, American AI companies not doing any charity in IndiaPeter Navarro says Americans are paying for AI usage in India. That, all evidence suggests, can't be further from the truth."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/fact-check/story/pit-of-corruption-site-of-techie-yuvrajs-death-was-under-cbi-investigation-2854500-2026-01-19",
-      "headline": "Pit of corruption: Site of Noida techie's death was under CBI investigationThe nexus between negligent builders and the Noida Authority runs deeper than that pit that engulfed techie Yuvraj Mehta, who drowned after his car plunged into a water-filled pit."
+      "url": "https://www.indiatoday.in/trending-news/story/vande-bharat-train-littered-within-hours-of-launch-sparks-civic-sense-outrage-2854408-2026-01-19",
+      "headline": "Vande Bharat train littered within hours of launch, sparks civic sense outrageThe new Vande Bharat Sleeper Express, connecting Howrah and Guwahati, began operations amid public interest and debate about passenger behavior after a viral video highlighted littering during its inaugural run."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/study-abroad/story/ireland-education-irish-embassy-india-students-visa-ireland-jobs-dublin-racism-attacks-2854451-2026-01-19",
-      "headline": "Ireland reacts after India Today report flags Indian students' struggle, racismIn an official response to India Today's article on challenges faced by Indian students, the Embassy of Ireland in India reaffirmed that the country remains safe, inclusive, and welcoming for Indian students and workers."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/brooklyn-beckham-alleges-parental-control-marriage-strain-david-victoria-beckham-2854627-2026-01-20",
+      "headline": "Mum danced very inappropriately on me: Son Brooklyn's damning post on BeckhamsBrooklyn Beckham has issued a detailed statement claiming that his parents, David and Victoria Beckham, attempted to control his life and harmed his relationship with his wife, Nicola Peltz. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/features/story/navarro-is-wrong-american-ai-companies-not-doing-any-charity-in-india-instead-they-are-using-indians-2854304-2026-01-19",
+      "headline": "Navarro is wrong, American AI companies not doing any charity in IndiaPeter Navarro says Americans are paying for AI usage in India. That, all evidence suggests, can't be further from the truth."
     },
     {
       "sentiment": "positive",
@@ -235,9 +235,19 @@
       "headline": "Pak can now achieve purpose of its creation, says Munir. What is he hinting at?Pakistan's Chief of Defence Forces, Asim Munir, said the country was at a juncture where it could achieve the purpose of its creation. He said Pakistan was created in the name of Islam and now enjoyed a special status among Islamic countries."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/noida/story/yogi-adityanath-orders-sit-probe-into-death-of-noida-techie-whose-car-plunged-into-pit-seeks-report-in-5-days-2854455-2026-01-19",
+      "headline": "Noida CEO sacked over techie's death; Yogi Adityanath orders SIT probeNoida Authority CEO M Lokesh was removed days after a 27-year-old techie died when his car fell into a water-filled pit amid dense fog. Uttar Pradesh Chief Minister Yogi Adityanath ordered an SIT probe into the incident."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/story/akshay-kumar-convoy-hit-after-mercedes-crashes-into-auto-in-juhu-actor-wife-twinkle-khanna-in-another-car-2854590-2026-01-19",
       "headline": "Akshay Kumar's convoy vehicle in freak accident; actor and wife Twinkle unhurtAkshay Kumar's convoy vehicle was hit by an auto rickshaw involved in an accident with another car. The actor and his wife Twinkle Khanna were in a different car ahead, which suffered a minor impact."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-military-aircraft-deployment-greenland-donald-trump-acquire-arctic-island-glbs-2854624-2026-01-20",
+      "headline": "US deploys military aircraft at Greenland base amid Trump's acquisition pushThe military aircraft \"will soon arrive\" at the Pituffik Space Base in Greenland, according to the North American Aerospace Defence Command, which said the deployment would support long-planned regional defence operations."
     },
     {
       "sentiment": "positive",
@@ -246,18 +256,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-denmark-greenland-dispute-hungary-rejects-european-union-involvement-amid-trump-threats-glbs-2854622-2026-01-20",
-      "headline": "EU countries divided on whether bloc should step directly into US-Greenland issueTensions rise as the US intensifies pressure on Denmark over Greenland amid EU divisions. Hungarian Foreign Minister Peter Szijjarto said on Monday that the future of Greenland isn't a European Union issue and will not support any joint EU statement on the issue."
+      "url": "https://www.indiatoday.in/education-today/study-abroad/story/ireland-education-irish-embassy-india-students-visa-ireland-jobs-dublin-racism-attacks-2854451-2026-01-19",
+      "headline": "Ireland reacts after India Today report flags Indian students' struggle, racismIn an official response to India Today's article on challenges faced by Indian students, the Embassy of Ireland in India reaffirmed that the country remains safe, inclusive, and welcoming for Indian students and workers."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/fact-check/story/pit-of-corruption-site-of-techie-yuvrajs-death-was-under-cbi-investigation-2854500-2026-01-19",
+      "headline": "Pit of corruption: Site of Noida techie's death was under CBI investigationThe nexus between negligent builders and the Noida Authority runs deeper than that pit that engulfed techie Yuvraj Mehta, who drowned after his car plunged into a water-filled pit."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/poland-s-jaishankar-cross-border-terrorism-pakistan-support-bilateral-meeting-2854272-2026-01-19",
-      "headline": "Don't fuel terrorism in our neighbourhood, Jaishankar tells Polish counterpartIn a blunt message, External Affairs Minister S Jaishankar told Polish Foreign Minister Radoslaw Sikorski that Warsaw must adopt zero tolerance for terrorism and avoid actions that enable terrorist infrastructure in the region."
+      "url": "https://www.indiatoday.in/world/story/iran-police-chief-gives-protesters-joined-riots-72-hour-ultimatum-to-surrender-amid-violent-unrest-glbs-2854626-2026-01-20",
+      "headline": "Iran issues 72-hour surrender ultimatum to protesters accused of riotsIran's police chief Ahmad-Reza Radan said on Monday that those who took part in the protests must hand themselves in within 72 hours or confront \"the full force of the law.\" "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/massive-100-vehicle-pileup-michigan-amid-near-whiteout-snowstorm-across-united-states-glbs-2854621-2026-01-20",
       "headline": "Watch: Massive 100-vehicle pileup in Michigan amid snowstorm across USThe massive pileup unfolded Monday morning near Hudsonville, just southwest of Grand Rapids, forcing the Michigan State Police to shut down both directions of I-196 as crews worked for hours to clear wreckage. Officials said more than 30 semitrailer trucks were among the vehicles involved."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-denmark-greenland-dispute-hungary-rejects-european-union-involvement-amid-trump-threats-glbs-2854622-2026-01-20",
+      "headline": "EU countries divided on whether bloc should step directly into US-Greenland issueTensions rise as the US intensifies pressure on Denmark over Greenland amid EU divisions. Hungarian Foreign Minister Peter Szijjarto said on Monday that the future of Greenland isn't a European Union issue and will not support any joint EU statement on the issue."
     },
     {
       "sentiment": "positive",
@@ -271,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/saina-nehwal-confirms-retirement-from-badminton-2854607-2026-01-19",
-      "headline": "Saina Nehwal confirms retirement from badminton: Can't push it anymoreFormer world No.1 Saina Nehwal has confirmed her retirement from badminton, revealing her body can no longer handle the sport's physical demands after two years away from the court. "
+      "url": "https://www.indiatoday.in/india/story/poland-s-jaishankar-cross-border-terrorism-pakistan-support-bilateral-meeting-2854272-2026-01-19",
+      "headline": "Don't fuel terrorism in our neighbourhood, Jaishankar tells Polish counterpartIn a blunt message, External Affairs Minister S Jaishankar told Polish Foreign Minister Radoslaw Sikorski that Warsaw must adopt zero tolerance for terrorism and avoid actions that enable terrorist infrastructure in the region."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-prime-minsiter-power-limit-muhammad-yunus-seeks-yes-vote-referendum-glbs-2854614-2026-01-20",
-      "headline": "Bangladesh to limit PM's tenure to 10 years? Yunus seeks 'yes' vote in referendumThe push comes after Bangladesh spent much of the past decade under the leadership of Sheikh Hasina, whose multiple terms made her one of the country's longest-serving prime ministers and concentrated power in the executive branch."
+      "url": "https://www.indiatoday.in/sports/badminton/story/saina-nehwal-confirms-retirement-from-badminton-2854607-2026-01-19",
+      "headline": "Saina Nehwal confirms retirement from badminton: Can't push it anymoreFormer world No.1 Saina Nehwal has confirmed her retirement from badminton, revealing her body can no longer handle the sport's physical demands after two years away from the court. "
     },
     {
       "sentiment": "positive",
@@ -286,8 +306,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/who-is-lori-chavez-deremer-trump-labor-secretary-controversy-accused-taking-staff-strip-club-glbs-2854620-2026-01-20",
-      "headline": "Who is Trump's Labour Secretary accused of taking staff to a strip club?US Labour Secretary Lori Chavez-DeRemer is under investigation for alleged workplace misconduct and misuse of official resources. The complaint claims the secretary invited the staffer to her private residence three times and to her hotel room on two separate trips."
+      "url": "https://www.indiatoday.in/world/story/bangladesh-prime-minsiter-power-limit-muhammad-yunus-seeks-yes-vote-referendum-glbs-2854614-2026-01-20",
+      "headline": "Bangladesh to limit PM's tenure to 10 years? Yunus seeks 'yes' vote in referendumThe push comes after Bangladesh spent much of the past decade under the leadership of Sheikh Hasina, whose multiple terms made her one of the country's longest-serving prime ministers and concentrated power in the executive branch."
     },
     {
       "sentiment": "positive",
@@ -298,26 +318,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/gurugram/story/swiggy-rider-run-over-scorpio-driver-gurugram-protest-police-action-2854417-2026-01-19",
       "headline": "CCTV: Scorpio driver runs over Swiggy rider in shocking Gurugram road rageA Swiggy delivery rider was critically injured in Gurugram after being run over by a Scorpio driver who knocked down his bike. The incident was captured on CCTV. Police have seized the vehicle and identified the driver."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/vande-bharat-train-littered-within-hours-of-launch-sparks-civic-sense-outrage-2854408-2026-01-19",
-      "headline": "Vande Bharat train littered within hours of launch, sparks civic sense outrageThe new Vande Bharat Sleeper Express, connecting Howrah and Guwahati, began operations amid public interest and debate about passenger behavior after a viral video highlighted littering during its inaugural run."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/javed-akhtar-says-he-refused-border-2-what-is-the-need-to-rewrite-songs-2854317-2026-01-19",
-      "headline": "Javed Akhtar says he refused Border 2: What is the need to rewrite songs?Javed Akhtar refused to write lyrics for Border 2. In an exclusive interview, he criticised the trend of reworking old songs and called it a creative bankruptcy. Akhtar urged filmmakers to create new music instead."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/rift-in-assam-bjp-sarbananda-sonowal-busts-fake-letter-himanta-biswa-sarma-party-national-president-2854288-2026-01-19",
-      "headline": "Rift in Assam BJP? Sarbananda Sonowal busts fake letter claiming Himanta stand-offA fake letter, circulated in the name of Union minister Sarbananda Sonowal calling for a leadership change in the Assam BJP, has been busted by his office. The forged document, which went viral, targeted Assam Chief Minister Himanta Biswa Sarma and called for a leadership change ahead of the 2026 Assembly elections."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/rahman-bakait-did-the-maestro-fall-for-bias-and-bait-2854223-2026-01-19",
-      "headline": "Rahman Bakait: The maestro fell for bias and baitAR Rahman might just have been baited to say what he did in his latest interview that has sparked off a national controversy. Or, was he led by some sort of bias that crept into him over the years?"
     }
   ],
   "sports": [
