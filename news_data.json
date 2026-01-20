@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/david-beckham-walks-away-from-questions-on-brooklyn-beckham-explosive-family-claims-2855128-2026-01-20",
+      "headline": "David Beckham walks away from questions on Brooklyn's explosive family claims David Beckham remained silent and kept moving when questioned about his son Brooklyn's public statement regarding family tensions. He was attending the World Economic Forum in Davos."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/zakir-khan-tells-fans-hes-taking-a-3-to-5-year-break-from-comedy-viral-video-2855089-2026-01-20",
       "headline": "Viral video: Zakir Khan tells fans he's taking a 3-5 year break from comedy Zakir Khan revealed during a live performance in Hyderabad that he will take a multi-year hiatus from comedy. The stand-up comedian is currently touring with his special Papa Yaar."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/memories-of-2016-anupam-khers-throwback-post-includes-photo-with-satish-kaushik-2854810-2026-01-20",
       "headline": "Memories of 2016: Anupam Kher's throwback post includes photo with Satish Kaushik Veteran actor Anupam Kher has posted a series of throwback photos from 2016. The highlight of his post includes a picture with his late friend Satish Kaushik alongside other Bollywood and Hollywood personalities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-advance-booking-targets-mega-opening-for-sunny-deol-eyes-war-2-gadar-2-2854804-2026-01-20",
-      "headline": "Border 2 advance booking targets mega opening for Sunny Deol, eyes War 2, Gadar 2 Border 2 has begun advance bookings with promising sales. The film is set to premiere during the Republic Day 2026 weekend and is positioned for a strong box office opening."
     }
   ],
   "general news": [
@@ -203,6 +203,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/eu-close-to-sealing-historic-india-trade-deal-says-ursula-von-der-leyen-at-wef-2854978-2026-01-20",
       "headline": "EU, India close to sealing 'mother of all deals' worth a quarter of global GDPEuropean Commission President Ursula von der Leyen said negotiators had made substantial progress, but the deal still needed final work before both sides could seal it. \"There is still work to do. But we are on the cusp of a historic trade agreement."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/cigarette-in-hand-car-at-140-kmph-birthday-thrill-ride-kills-4-friends-in-udaipur-2855142-2026-01-20",
+      "headline": "Cigarette in hand, car at 140 kmph: Birthday thrill ride kills 4 friends in UdaipurThe accident occurred at around 3 am when six friends were travelling in a car. According to sources, the occupants pleaded for help for nearly 10 minutes after the crash.\u00a0By the time people reached the spot, four of the friends had died."
     },
     {
       "sentiment": "positive",
@@ -216,23 +221,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/governor-rn-ravi-walks-out-tamil-nadu-assembly-govt-approved-address-inaccuracies-claims-dmk-stalin-2854723-2026-01-20",
-      "headline": "Governor Ravi walks out of assembly, says national anthem insulted, Stalin reactsTamil Nadu Governor RN Ravi walked out of the assembly session on Tuesday after alleging the national anthem was insulted, and refusing to deliver a state government-prepared speech that he claimed carried \"inaccuracies\"."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/opinion/story/party-with-difference-bjp-new-national-president-nitin-nabin-congress-high-command-inter-party-democracy-2854993-2026-01-20",
       "headline": "How BJP, the party with a difference, became a party with deferenceThe world's biggest political party, the BJP, got a new president. Continuing with the parampara, no electoral contest was needed. That the BJP doesn't have a Shashi Tharoor-like leader is because it is no more the party with a difference, but one with deference."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/no-noc-for-vehicle-transfer-or-fitness-renewal-if-toll-dues-unpaid-centre-amends-motor-vehicle-rules-2855117-2026-01-20",
-      "headline": "Toll dues pending? No NOC or fitness renewal for vehicle transfer, says CentreNo NOC for vehicle transfer or fitness renewal if toll dues unpaid: Centre amends motor vehicle rules"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/nodejs-creator-says-era-of-humans-writing-code-is-over-suggests-next-options-for-software-engineers-2854873-2026-01-20",
-      "headline": "NodeJS creator says era of humans writing code is overThe state of Vibe Coding in early 2026 is such that even seasoned software developers are now saying that the days of manually writing code are over. The latest in line to say this is NodeJS creator Ryan Dahl. "
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/governor-rn-ravi-walks-out-tamil-nadu-assembly-govt-approved-address-inaccuracies-claims-dmk-stalin-2854723-2026-01-20",
+      "headline": "Governor Ravi walks out of assembly, says national anthem insulted, Stalin reactsTamil Nadu Governor RN Ravi walked out of the assembly session on Tuesday after alleging the national anthem was insulted, and refusing to deliver a state government-prepared speech that he claimed carried \"inaccuracies\"."
     },
     {
       "sentiment": "positive",
@@ -241,8 +236,38 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/nodejs-creator-says-era-of-humans-writing-code-is-over-suggests-next-options-for-software-engineers-2854873-2026-01-20",
+      "headline": "NodeJS creator says era of humans writing code is overThe state of Vibe Coding in early 2026 is such that even seasoned software developers are now saying that the days of manually writing code are over. The latest in line to say this is NodeJS creator Ryan Dahl. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/mystery-seawater-boiling-phenomenon-sparks-alarm-off-gujarat-coast-watch-video-methane-leak-2855079-2026-01-20",
       "headline": "Ocean water close to Gujarat coast seen mysteriously boiling. Video hereThe government has initiated an investigation, and a team of Indian National Centre for Ocean Information Services has been deployed to look into the event. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/dev-meena-kuldeep-yadav-coach-begging-tte-panvel-station-2855009-2026-01-20",
+      "headline": "Pole vault coach begs TTE with folded hands: A viral image that spoke of neglectA viral video of a coach begging at Panvel station has exposed the six-hour ordeal faced by India's top pole vaulters, sparking outrage over how the system treats athletes on their journey to glory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-manufacturing-china-gap-ai-productivity-pwc-ceo-survey-2026-2854925-2026-01-20",
+      "headline": "Can India match China's manufacturing? Here's what it will takeSanjeev Krishan, chairperson of PwC in India, said India's industrial productivity is almost half of China's, and the gap exists not just in manufacturing but also in services."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/no-noc-for-vehicle-transfer-or-fitness-renewal-if-toll-dues-unpaid-centre-amends-motor-vehicle-rules-2855117-2026-01-20",
+      "headline": "Toll dues pending? No NOC or fitness renewal for vehicle transfer, says CentreThe government announced stricter enforcement of toll payments on National Highways, stressing that vehicles with pending toll dues will no longer be eligible for essential services such as No Objection Certificates (NOC), fitness certificates and national permits."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/is-india-seeing-a-surprise-baby-boom-as-glp-1-use-takes-off-2854872-2026-01-20",
+      "headline": "Is India seeing a 'surprise baby' boom as GLP-1 use takes off?As GLP-1 drugs reshape India's weight-loss landscape, they may also be quietly rewriting reproductive outcomes\u2014catching patients and doctors alike off guard.\r\n\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/elon-musk-hiring-crack-engineers-salary-rs-218-crore-if-they-know-vibe-coding-2854901-2026-01-20",
+      "headline": "Elon Musk hiring crack engineers, salary Rs 2.18 crore if they know vibe codingElon Musk is hiring \"talent engineers\" at xAI who will be responsible to help the company hire top AI engineers. And for this role, the company is offering the salaries up to Rs 2.18 crore."
     },
     {
       "sentiment": "negative",
@@ -256,13 +281,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-makers-cite-dhurandhar-2-in-madras-high-court-amid-censor-row-vs-vijay-film-2855049-2026-01-20",
+      "headline": "Jana Nayagan makers cite Dhurandhar 2 in Madras High Court amid censor rowThe makers of Vijay's Jana Nayagan cited Dhurandhar 2 during a Madras High Court hearing amid a dispute with the CBFC over film certification, during an argument about announcing the release date before obtaining the certificate. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/donald-trump-greenland-us-take-control-tension-european-union-france-mockery-open-scott-bessent-emmanuel-macron-denmark-2854682-2026-01-20",
       "headline": "Better burn the house now: France goes all out, openly mocks US over GreenlandFrance has now openly mocked its ally, the US, over Donald Trump's ambition to seize Greenland, under the control of Denmark, as tension between Washington and the European Union escalates."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/is-india-seeing-a-surprise-baby-boom-as-glp-1-use-takes-off-2854872-2026-01-20",
-      "headline": "Is India seeing a 'surprise baby' boom as GLP-1 use takes off?As GLP-1 drugs reshape India's weight-loss landscape, they may also be quietly rewriting reproductive outcomes\u2014catching patients and doctors alike off guard.\r\n\r\n"
+      "url": "https://www.indiatoday.in/education-today/news/story/republic-day-parade-simran-bala-to-become-first-woman-to-lead-all-male-crpf-unit-2854998-2026-01-20",
+      "headline": "At 26, Simran Bala from J&K set to lead all-male CRPF unit on Republic DaySimran Bala, a 26-year-old Assistant Commandant from Jammu and Kashmir, is set to create history by becoming the first woman officer to lead an all-male CRPF contingent at the Republic Day Parade on January 26. Her journey from a border town to Kartavya Path reflects changing leadership norms in India's forces."
     },
     {
       "sentiment": "positive",
@@ -271,56 +301,31 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-military-action-greenland-threat-europe-conflict-off-ramp-2854789-2026-01-20",
+      "headline": "Trump chickening out from military action in Greenland?Trump has become fixated on acquiring Greenland, the semi-autonomous territory of Nato ally Denmark. He has also dangled the military sword since the new year started. However, Trump seems to be now looking for an off-ramp from the standoff."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/david-beckham-walks-away-from-questions-on-brooklyn-beckham-explosive-family-claims-2855128-2026-01-20",
+      "headline": "David Beckham walks away from questions on Brooklyn's explosive family claimsDavid Beckham remained silent and kept moving when questioned about his son Brooklyn's public statement regarding family tensions. He was attending the World Economic Forum in Davos."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/builder-arrested-in-connection-with-death-of-techie-whose-car-fell-into-water-filled-pit-in-noida-2854910-2026-01-20",
       "headline": "Noida builder arrested over death of techie who drowned in water-filled pitThe arrested builder Abhay Kumar is the owner of MZ Wishtown, a real estate project located in the Knowledge Park area. The arrest follows an investigation into the circumstances surrounding the engineer's death, whose car fell into water-filled pit in Greater Noida on Friday night."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/japan-envoys-suggestion-for-eating-biryani-has-a-sushi-connection-see-post-2855046-2026-01-20",
-      "headline": "Japan envoy's suggestion for eating biryani has a Sushi connection. See postJapan's Ambassador to India, Ono Keiichi, recently shared his experience of trying biryani by hand, reflecting on cultural exchanges during his tenure in India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-makers-cite-dhurandhar-2-in-madras-high-court-amid-censor-row-vs-vijay-film-2855049-2026-01-20",
-      "headline": "Jana Nayagan makers cite Dhurandhar 2 in Madras High Court amid censor rowThe makers of Vijay's Jana Nayagan cited Dhurandhar 2 during a Madras High Court hearing amid a dispute with the CBFC over film certification, during an argument about announcing the release date before obtaining the certificate. "
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/trump-new-map-canada-venezuela-greenland-us-territory-geopolitical-tensions-tariffs-2854995-2026-01-20",
       "headline": "Trump shares new map with Canada, Venezuela and Greenland as US territoryUS President Donald Trump shared an AI-generated map of the United States showing Canada, Greenland and Venezuela as part of American territory, a move that comes amid heightened tensions with European nations over Washington's push to bring Greenland under US control."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/aastha-poonia-indian-navys-first-woman-fighter-pilot-2854858-2026-01-20",
-      "headline": "UP village to fighter cockpit: Aastha Poonia is Navy's first woman fighter pilotSub Lieutenant Aastha Poonia scripted history in 2025 by becoming the Indian Navy's first woman fighter pilot. Awarded the coveted Wings of Gold at INS Dega, her achievement marks a major step forward for gender inclusion in naval aviation and India's armed forces."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-manufacturing-china-gap-ai-productivity-pwc-ceo-survey-2026-2854925-2026-01-20",
-      "headline": "Can India match China's manufacturing? Here's what it will takeSanjeev Krishan, chairperson of PwC in India, said India's industrial productivity is almost half of China's, and the gap exists not just in manufacturing but also in services."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-military-action-greenland-threat-europe-conflict-off-ramp-2854789-2026-01-20",
-      "headline": "Trump chickening out from military action in Greenland?Trump has become fixated on acquiring Greenland, the semi-autonomous territory of Nato ally Denmark. He has also dangled the military sword since the new year started. However, Trump seems to be now looking for an off-ramp from the standoff."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/uttarakhand-garhwal-snowless-western-disturbance-precipitation-dry-winters-forest-fire-climate-change-2854795-2026-01-20",
-      "headline": "Why Uttarakhand's hills are without snow for the first time in 40 yearsThe lack of snow still raises alarms and renews the focus on the effects of climate change being felt across habitats and regions in India."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/will-get-weapons-off-our-streets-australia-passes-new-laws-on-antisemitism-gun-controls-after-bondi-shooting-2855072-2026-01-20",
-      "headline": "Will get weapons off our streets: Australia tightens gun laws after Bondi attackThe newly passed legislation includes a national gun buyback scheme and new checks on firearm licence applications. Talking of the new bill, Anthony Albanese said, \"They strengthen penalties for existing hate crimes and make clear that antisemitism has no place in Australia. And we'll get more dangerous weapons off our streets.\""
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-bangladesh-wont-budge-bcci-icc-pressure-asif-nazrul-2854932-2026-01-20",
-      "headline": "T20 World Cup: Bangladesh won't bow down to pressure from BCCI or ICC, says sports advisorT20 World Cup 2026: Bangladesh have warned the ICC they will not accept pressure or \"unreasonable conditions\" over playing T20 World Cup matches in India, as the standoff with the BCCI intensifies."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/deeya-yadav-youngest-player-wpl-delhi-capitals-vs-mumbai-indians-2855132-2026-01-20",
+      "headline": "DC vs MI: 16-year-old Deeya Yadav becomes youngest-ever WPL debutant Sixteen-year-old Deeya Yadav, popularly known as 'Chhoti Shafali', became the youngest player ever to debut in the Women's Premier League. Meanwhile, Mumbai Indians also handed a WPL debut to Vaishnavi Sharma in their group-stage clash."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/litton-das-not-safe-comment-bangladesh-t20-world-cup-2026-2855108-2026-01-20",
@@ -330,6 +335,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-t20is-suryakumar-yadav-form-concerns-not-playing-tennis-team-sport-nagpur-2855107-2026-01-20",
       "headline": "Suryakumar Yadav shrugs off form concerns: Not playing tennis, this is a team sport IND vs NZ: India T20I captain Suryakumar Yadav plays down his lean patch ahead of the New Zealand series, saying team success matters more than personal milestones as India build towards the 2026 World Cup."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/dc-vs-mi-live-score-wpl-2026-delhi-capitals-mumbai-indians-updates-2855096-2026-01-20",
+      "headline": "DC vs MI LIVE Score: MI (21/2 in 4.1 ov), MI openers depart as DC run riot Delhi Capitals (DC) vs Mumbai Indians (MI) LIVE Score, WPL 2026: MI (21/2 in 4.1 ov), Delhi Capitals have started strong with the ball, with Nandini Kashyap and Marizanne Kapp getting rid of both the openers. Conditions seem to be tough at the moment to bat. "
     },
     {
       "sentiment": "positive",
@@ -369,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/gael-monfils-farewell-australian-open-final-match-defeat-dane-sweeny-2854887-2026-01-20",
-      "headline": "Gael Monfils bids emotional farewell to Australian Open after two decades Gael Monfils waved an emotional goodbye to the Australian Open after losing to Dane Sweeny in his final appearance at the tournament before retirement."
+      "headline": "Gael Monfils bids emotional farewell to Australian Open after two decadesGael Monfils waved an emotional goodbye to the Australian Open after losing to Dane Sweeny in his final appearance at the tournament before retirement."
     },
     {
       "sentiment": "positive",
@@ -465,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/afcon-final-morocco-vs-senegal-legal-action-fifa-2854562-2026-01-19",
       "headline": "AFCON: Morocco threaten to take legal action against Senegal after final fiascoMorocco Football Federation has threatened legal action against Senegal after Sunday's fiasco in the AFCON final. The game between the two teams saw incredible chaos as Senegal threatened to walk out of the game."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/marc-guehi-joins-manchester-city-30-million-transfer-defensive-strength-2854558-2026-01-19",
-      "headline": "Manchester City sign Marc Guehi from Palace, defender explains reason for moveManchester City has completed the transfer of England international Marc Guehi from Crystal Palace, with the 25-year-old defender joining the Premier League champions on a long-term contract after extensive negotiations."
     }
   ],
   "education": [
