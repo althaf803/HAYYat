@@ -2,8 +2,13 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/companies/story/global-company-ceos-india-expansion-plan-despite-tariff-uncertainty-pwc-survey-2855998-2026-01-22",
+      "headline": "Tariffs or no tariffs, here's why global CEOs are betting big on IndiaIndia's rise in CEO rankings reflects a simple reality. Global companies want growth, scale and stability, and the numbers show India is delivering more of it than most major markets right now."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-today-sensex-nifty-rebound-is-the-worst-over-after-trump-greenland-tariff-chaos-2855971-2026-01-22",
-      "headline": "Sensex, Nifty rebound after weeks of losses: Is the worst over for investors?The rebound in Sensex and Nifty may not guarantee stability, but Thursday's sharp turnaround shows the benchmarks are finally finding their footing after weeks of relentless selling."
+      "headline": "Sensex, Nifty rebound as global cues improve: Is the worst finally over?The rebound in Sensex and Nifty may not guarantee stability, but Thursday's sharp turnaround shows the benchmarks are finally finding their footing after weeks of relentless selling."
     },
     {
       "sentiment": "positive",
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-30-coming-soon-new-platform-core-banking-system-and-regional-language-support-2855435-2026-01-21",
       "headline": "EPFO 3.0 coming soon: New platform, core banking system and regional language supportThe Employees' Provident Fund Organisation (EPFO) is preparing for its next major digital upgrade, EPFO 3.0. The move aims to make PF services faster, more user-friendly and accessible to workers across both organised and unorganised sectors."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/kalyan-jewellers-share-price-down-sharply-why-is-it-falling-today-2855419-2026-01-21",
-      "headline": "Kalyan Jewellers share price tumbles 12%: Why is the stock falling today?While the broader market was weak, the depth of the fall pointed to a mix of technical stress, institutional activity and sector-specific caution."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/nick-jonas-eats-dosa-singapore-festival-priyanka-chopra-bipasha-basu-viral-song-2855974-2026-01-22",
+      "headline": "Jiju, yaar. You won't believe which Hindi song Nick Jonas is vibing to over dosa Nick Jonas shared a video of himself having an Indian breakfast and vibing to Priyanka Chopra's viral banger at Art Week 2026 in Singapore. The adorable clip drew praise from fans for embracing Indian culture so vibrantly. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/inside-hollywood-most-bitter-explosive-publicly-unfolding-family-feuds-brooklyn-beckham-victoria-beckham-2855716-2026-01-22",
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/mayasabha-trailer-jaaved-jaaferis-film-is-a-dark-tale-of-greed-and-missing-gold-2855768-2026-01-21",
       "headline": "Mayasabha trailer: Jaaved Jaaferi's film is a dark tale of greed and missing gold The trailer of Jaaved Jaaferi's psychological-thriller Mayasabha was released on January 21, 2026. The film revolves around a mystery of missing gold."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/oscars-2026-nominations-check-out-when-and-where-to-watch-live-in-india-2855722-2026-01-21",
-      "headline": "Oscars 2026 nominations: Check out when and where to watch live in India The much-anticipated Oscars 2026 nominations will be announced on January 22, 2026. Here are the details about when and where to watch the 98th Academy Award announcement live in India."
     }
   ],
   "general news": [
@@ -207,12 +207,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/delhi/story/sanjeev-khirwar-new-delhi-mcd-commissioner-returns-ladakh-transferred-walk-dog-emptied-thyagraj-stadium-2022-row-2855939-2026-01-22",
-      "headline": "IAS officer at centre of stadium dog-walking row is new MCD commissionerSanjeev Khirwar, a 1994-batch IAS officer, was transferred to Ladakh in 2022 after causing a massive row by allegedly emptying Delhi's Thyagraj Stadium to walk his dog."
+      "headline": "IAS officer, who emptied Delhi stadium to walk his dog, is new MCD commissionerSanjeev Khirwar, a 1994-batch IAS officer, was transferred to Ladakh in 2022 after causing a massive row by allegedly emptying Delhi's Thyagraj Stadium to walk his dog."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-cancels-tariff-threat-over-greenland-nato-mark-rutte-agreed-to-framework-on-arctic-glbs-2855880-2026-01-22",
-      "headline": "Trump drops Greenland tariff threat after talks with Nato chief on future deal  Live UpdatesUS President Donald Trump said the proposed Greenland framework would be good for both America and its Nato allies. He added that talks were continuing on the \"Golden Dome\" related to the Arctic territory."
+      "url": "https://www.indiatoday.in/india/story/korean-tourist-molested-bengaluru-airport-staff-ordeal-what-happened-2855994-2026-01-22",
+      "headline": "India safe, he doesn't represent country: Korean woman molested by airport staffIndia safe, he doesn't represent country: Korean woman molested by airport staff"
     },
     {
       "sentiment": "positive",
@@ -230,19 +230,19 @@
       "headline": "Cruz Beckham likes meme mocking Victoria's inappropriate dance at Brooklyn's weddingCruz Beckham has drawn attention by liking a meme on social media that pokes fun at Victoria Beckham's dance moves at Brooklyn Beckham's 2022 wedding. The post comes just days after Brooklyn publicly criticised his mother, intensifying the ongoing family feud."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/apple-to-turn-siri-into-a-full-fledged-ai-chatbot-later-this-year-2855970-2026-01-22",
-      "headline": "After years of saying no, Apple is turning Siri into an AI chatbotApple is set to turn Siri into a conversational AI later this year, bringing chatbot-style interactions to iPhones, iPads and Macs. Here is everything you need to know."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/manipur-ethnic-violence-meitei-civilian-kidnapped-shot-dead-churachandpur-kuki-2855959-2026-01-22",
       "headline": "Manipur man kidnapped, shot dead by armed men; chilling murder video goes viralA 38-year-old Meitei man was allegedly abducted by armed men in violence-hit Manipur's Churachandpur district and later shot dead. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/inside-hollywood-most-bitter-explosive-publicly-unfolding-family-feuds-brooklyn-beckham-victoria-beckham-2855716-2026-01-22",
-      "headline": "Inside Hollywood's most bitter, explosive and publicly fought family feudsThe Beckhams are only the latest in line. Here are some of Hollywood's famous family feuds of the past that were fought in public and that could outdo the best-rated drama series in entertainment quotient."
+      "url": "https://www.indiatoday.in/technology/news/story/apple-to-turn-siri-into-a-full-fledged-ai-chatbot-later-this-year-2855970-2026-01-22",
+      "headline": "After years of saying no, Apple is turning Siri into an AI chatbotApple is set to turn Siri into a conversational AI later this year, bringing chatbot-style interactions to iPhones, iPads and Macs. Here is everything you need to know."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/nick-jonas-eats-dosa-singapore-festival-priyanka-chopra-bipasha-basu-viral-song-2855974-2026-01-22",
+      "headline": "Jiju, yaar. You won't believe which Hindi song Nick Jonas is vibing to over dosaNick Jonas shared a video of himself having an Indian breakfast and vibing to Priyanka Chopra's viral banger at Art Week 2026 in Singapore. The adorable clip drew praise from fans for embracing Indian culture so vibrantly. "
     },
     {
       "sentiment": "positive",
@@ -251,18 +251,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-cancels-tariff-threat-over-greenland-nato-mark-rutte-agreed-to-framework-on-arctic-glbs-2855880-2026-01-22",
+      "headline": "Trump drops Greenland tariff threat after talks with Nato chief on future deal Live UpdatesUS President Donald Trump said the proposed Greenland framework would be good for both America and its Nato allies. He added that talks were continuing on the \"Golden Dome\" related to the Arctic territory."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/boeing-787-dreamliner-technical-faults-safety-concerns-ahmedabad-crash-india-2855598-2026-01-21",
       "headline": "Tech flaws plagued Air India Boeing 787 long before Ahmedabad crash: US NGOAhmedabad Air India Crash: The group has now called for increased scrutiny of possible underlying technical faults, arguing that an emphasis on pilot actions may divert attention from deeper, underlying systemic issues."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-gaza-peace-board-pakistan-accept-invitation-blacklash-israel-war-shehbaz-sharif-2855960-2026-01-22",
-      "headline": "To stay in Trump's good books? Pak faces backlash over Gaza Peace Board entryPakistan's entry into President Donald Trump's Gaza Peace Board has triggered domestic criticism, with opposition leaders warning the initiative sidelines Palestinian self-rule and risks weakening the United Nations' role globally."
+      "url": "https://www.indiatoday.in/india/story/indian-air-force-microlite-aircraft-crash-lands-prayagraj-pilots-rescued-uttar-pradesh-2855927-2026-01-22",
+      "headline": "Video: Locals swoop in to rescue IAF pilots after plane crashed in PrayagrajIt was a close shave for two Indian Air Force (IAF) pilots after their microlight aircraft crash-landed in Prayagraj following a technical malfunction on Tuesday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/indian-air-force-microlite-aircraft-crash-lands-prayagraj-pilots-rescued-uttar-pradesh-2855927-2026-01-22",
-      "headline": "Video: Locals swoop in to rescue IAF pilots after plane crashed in PrayagrajIt was a close shave for two Indian Air Force (IAF) pilots after their microlight aircraft crash-landed in Prayagraj following a technical malfunction on Tuesday."
+      "url": "https://www.indiatoday.in/world/story/us-gaza-peace-board-pakistan-accept-invitation-blacklash-israel-war-shehbaz-sharif-2855960-2026-01-22",
+      "headline": "To stay in Trump's good books? Pak faces fire at home over Gaza peace board entryPakistan's entry into President Donald Trump's Gaza Peace Board has triggered domestic criticism, with opposition leaders warning the initiative sidelines Palestinian self-rule and risks weakening the United Nations' role globally."
     },
     {
       "sentiment": "positive",
@@ -276,13 +281,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-gaza-board-of-peace-russia-vladimir-putin-1-billion-frozen-assets-leaders-join-palestine-israel-2855904-2026-01-22",
-      "headline": "Trump claims Russia agreed to join Peace Board, Putin says there's a riderPutin said Moscow is still consulting partners before deciding on joining the US-proposed Board of Peace for Gaza, contradicting US President Donald Trump's claim that Russia has already agreed to participate."
+      "url": "https://www.indiatoday.in/science/story/sunita-williams-nasa-astronaut-retirement-raj-shamani-podcast-interview-india-visit-science-news-space-travel-2855975-2026-01-22",
+      "headline": "Sunita Williams talks about her childhood that shaped her careerWilliams, a known name in human space travel, recently retired after dedicating 27 years to a number of missions in space, spending a record 608 days in the endless, dark vacuum."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-eknath-shinde-shiv-sena-raj-thackeray-mns-alliance-kalyan-dombivli-kdmc-2855519-2026-01-21",
-      "headline": "Maha puzzle: Shinde Sena-MNS tie-up derails BJP's mayor bid in KalyanIn Kalyan-Dombivli, the Eknath Shinde-led Shiv Sena kept aside its bitter rivalry with Raj Thackeray's Maharashtra Navnirman Sena (MNS) to stitch up an alliance to prevent the BJP from securing the mayor's post."
+      "url": "https://www.indiatoday.in/world/story/donald-trump-gaza-board-of-peace-russia-vladimir-putin-1-billion-frozen-assets-leaders-join-palestine-israel-2855904-2026-01-22",
+      "headline": "Trump claims Russia agreed to join Peace Board, Putin says there's a riderPutin said Moscow is still consulting partners before deciding on joining the US-proposed Board of Peace for Gaza, contradicting US President Donald Trump's claim that Russia has already agreed to participate."
     },
     {
       "sentiment": "positive",
@@ -295,14 +300,14 @@
       "headline": "PM Modi saw the Trump trap coming. Other leaders didn'tEurope learnt it the hard way that trade agreements and flattery do not insulate even close allies from Trump's tariffs. Prime Minister Narendra Modi read the US President right months ahead and helped India avoid the Trump trap. The world should take note."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/delhi/story/mangolpuri-stabbing-knife-attack-akash-gang-violence-2855907-2026-01-22",
-      "headline": "Caught on CCTV: Delhi man chased down street, stabbed to death in broad daylightThe victim was chased by four to five knife-wielding men, caught while trying to take refuge in a nearby house, dragged into the street and stabbed multiple times as bystanders watched without intervening."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-eknath-shinde-shiv-sena-raj-thackeray-mns-alliance-kalyan-dombivli-kdmc-2855519-2026-01-21",
+      "headline": "Maha puzzle: Shinde Sena-MNS tie-up derails BJP's mayor bid in KalyanIn Kalyan-Dombivli, the Eknath Shinde-led Shiv Sena kept aside its bitter rivalry with Raj Thackeray's Maharashtra Navnirman Sena (MNS) to stitch up an alliance to prevent the BJP from securing the mayor's post."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/vlogger-gives-a-sneak-peek-of-vande-bharat-first-class-calls-it-5-star-on-wheels-2855765-2026-01-21",
-      "headline": "Vlogger gives a sneak-peek of Vande Bharat first class, calls it '5 star on wheels'A video by vlogger Yash Bajpai offers a look inside India's first Vande Bharat sleeper train, which launched service between Howrah and Guwahati. "
+      "url": "https://www.indiatoday.in/health/story/i-am-a-cardiologist-and-this-is-how-i-take-care-of-my-heart-2855777-2026-01-22",
+      "headline": "I am a doctor and I believe in these heart healthy habitsI am a cardiac surgeon and this is how I'm planning to keep my heart healthy this winter season."
     },
     {
       "sentiment": "positive",
@@ -310,14 +315,9 @@
       "headline": "CCTV trail shows last moments of Noida techie before drowning in water-filled pitAajtak accesses the complete chronology of the movements of Noida techie Yuvraj Mehta on the day his car plunged into the water-filled pit in Greater Noida. Here is a minute-by-minute timeline to show what happened after he left office. Read here...."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-world-third-largest-economy-world-economic-forum-davos-session-2855697-2026-01-21",
-      "headline": "Can India become the world's third-largest economy?At Davos, a session moderated by India Today Group Vice-Chairperson and Executive Editor-in-Chief Kalli Purie brought together leading economist Gita Gopinath, Union Minister Ashwini Vaishnaw, Bharti Chairman Sunil Bharti Mittal, and IKEA Group CEO Juvencio Maeztu Herrera to decode India's journey towards becoming the world's third-largest economy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-t20-world-cup-icc-india-2855865-2026-01-22",
-      "headline": "Bangladesh to decide on T20 World Cup participation after meeting cricketersThe Bangladesh government will take a call on T20 World Cup participation in a cabinet meeting on Thursday, January 22. The sports advisor will also meet the cricketers and take their opinion on participation in the World Cup."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/delhi/story/mangolpuri-stabbing-knife-attack-akash-gang-violence-2855907-2026-01-22",
+      "headline": "Caught on CCTV: Delhi man chased down street, stabbed to death in broad daylightThe victim was chased by four to five knife-wielding men, caught while trying to take refuge in a nearby house, dragged into the street and stabbed multiple times as bystanders watched without intervening."
     }
   ],
   "sports": [
