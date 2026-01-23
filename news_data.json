@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/companies/story/infosys-hiring-plans-20000-graduates-in-fy27-as-ai-demand-surges-2856555-2026-01-23",
+      "headline": "Infosys to hire 20,000 graduates in FY27 as AI demand surges: ReportInfosys is gearing up for heavier AI workloads in 2026 and beyond, and the scale of its campus hiring shows where the company believes client spending is beginning to stabilise and grow."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-nifty-open-in-green-over-improved-global-cues-tcs-up-1-2856536-2026-01-23",
+      "headline": "Sensex, Nifty open in green over improved global cues; TCS up 1%The S&P BSE Sensex was up by 77.47 points to\u00a082,384.84, while the NSE Nifty50 added 31.95 points to\u00a025,321.85 as of 9:24 am.\u00a0"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-update-employee-bodies-meeting-salary-hike-demands-report-2856518-2026-01-23",
       "headline": "8th Pay Commission: Employee bodies to meet soon to finalise salary hike demandsThe meeting will be held under the banner of the National Council (Staff Side) of the Joint Consultative Machinery, which represents central government employees in discussions with the government. "
     },
@@ -89,19 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/companies/story/global-company-ceos-india-expansion-plan-despite-tariff-uncertainty-pwc-survey-2855998-2026-01-22",
       "headline": "Tariffs or no tariffs, here's why global CEOs are betting big on IndiaIndia's rise in CEO rankings reflects a simple reality. Global companies want growth, scale and stability, and the numbers show India is delivering more of it than most major markets right now."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-today-sensex-nifty-rebound-is-the-worst-over-after-trump-greenland-tariff-chaos-2855971-2026-01-22",
-      "headline": "Sensex, Nifty rebound as global cues improve: Is the worst finally over?The rebound in Sensex and Nifty may not guarantee stability, but Thursday's sharp turnaround shows the benchmarks are finally finding their footing after weeks of relentless selling."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/why-is-stock-market-rising-today-sensex-jumps-nifty-rally-nse-bse-up-trump-greendland-global-trade-cues-2855961-2026-01-22",
-      "headline": "Sensex jumps over 700 points: Why is the stock market rising todayAs of 9:46 am, the S&P BSE Sensex was up 785.92 points at 82,695.55. The NSE Nifty50 climbed 251.60 points to 25,409.10. The strong opening showed that investors were willing to take fresh positions after recent uncertainty."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-release-hit-due-to-delays-early-shows-cancelled-in-mumbai-2856529-2026-01-23",
+      "headline": "Sunny Deol's Border 2 release hit due to delays, early shows cancelled in Mumbai Multiple theatres across India, including Mumbai, cancelled early morning screenings of Border 2 due to late content delivery. Fans were left waiting for the much-anticipated film and theatres have promised to reschedule shows once the film is ready."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/louis-tomlinson-new-album-how-did-i-get-here-self-belief-solo-artist-2856513-2026-01-23",
+      "headline": "Exclusive: Louis Tomlinson on going solo, How Did I Get Here, India, One Direction Louis Tomlinson opened up about his journey from One Direction to solo artist in an exclusive India Today interview. His new album, How Did I Get Here?, showcases a confident and reflective phase in his life."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/harry-styles-2026-world-tour-dates-new-album-special-guests-2856521-2026-01-23",
+      "headline": "Harry Styles unveils 2026 tour dates, plans 30-night New York run Harry Styles will embark on the Together Together Tour 2026 in support of his fourth solo album, Kiss All the Time. Disco, Occasionally, performing in only seven cities across the globe. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/patience-matters-dhurandhar-title-track-singer-sudhir-yaduvanshi-dissects-success-2856516-2026-01-23",
@@ -181,43 +196,28 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/palash-muchhal-accused-cheating-sangli-film-financier-rs-40-lakh-2856243-2026-01-22",
       "headline": "Palaash Muchhal accused of cheating Maharashtra man of Rs 40 lakh; complaint filed Palaash Muchhal is embroiled in fresh controversy following the cancellation of his wedding to Indian cricketer Smriti Mandhana. A complaint has been filed against him in Sangli, accusing him of cheating a local man of Rs 40 lakh in a failed film investment deal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-like-dhurandhar-banned-in-gulf-countries-over-india-pakistan-theme-2856213-2026-01-22",
-      "headline": "Border 2, like Dhurandhar, banned in Gulf countries over India-Pakistan theme Border 2, set for release tomorrow, has been banned in Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, and the UAE over its perceived 'anti-Pakistan' themes. The move followed recent trends with similar Indian films based on patriotic themes in the region."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/rajamouli-calls-priyanka-chopra-unstoppable-after-the-bluff-trailer-2856182-2026-01-22",
-      "headline": "Rajamouli calls Priyanka Chopra unstoppable after The Bluff trailer Filmmaker SS Rajamouli commended Priyanka Chopra for her role in the upcoming action film The Bluff, set to debut on Prime Video on February 25. He shared the note on X. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/varun-dhawan-border-2-pushed-me-to-my-limits-and-changed-me-2856152-2026-01-22",
-      "headline": "Varun Dhawan: Border 2 pushed me to my limits and changed me Varun Dhawan shared an emotional note ahead of the release of Border 2. The film also features Sunny Deol, Diljit Dosanjh, Ahan Shetty, Mona Singh, Medha Rana, Sonam Bajwa and Anya Singh in key roles."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/indore/story/indore-water-contamination-hospitalises-22-fresh-waterborne-disease-outbreak-2856519-2026-01-23",
+      "headline": "22 fall ill in Indore after drinking toxic water in fresh spate of casesAt least 22 people have fallen ill in a fresh water contamination outbreak in Indore's Mhow area weeks after a similar crisis killed at least 23. "
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/delhi/story/delhi-rain-noida-gurugram-ghaziabad-aqi-level-air-quality-weather-update-2856483-2026-01-23",
       "headline": "Rain, thunderstorm in Delhi-NCR; alert issued for more showers, mercury to fallDelhi, Noida and Ghaziabad witnessed moderate rain on Friday morning amid lingering winter chill, while the AQI in Delhi stayed in the 'very poor' category above 300."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/several-schools-in-ahmedabad-noidas-shiv-nadar-receive-bomb-threat-emails-police-bomb-squad-rush-to-spot-2856544-2026-01-23",
+      "headline": "Noida, Ahmedabad schools get bomb threat e-mail days before Republic DayThe bomb threat e-mail was sent to the Shiv Nadar School in Noida and several other private schools in Ahmedabad just three days before Republic Day."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/who-is-liam-conejo-ramos-detention-of-5-year-old-in-minnesota-sparks-outrage-2856480-2026-01-23",
       "headline": "ICE agents detain boy, 5, in Minnesota, school admin claims he was used as baitLiam Conejo Ramos, 5, came from preschool and was detained by masked ICE agents outside of his home. His school claimed the child was used as bait to lure his mother out, who was asked by her husband to stay inside, potentially to avoid detention herself."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-avoids-davos-optics-as-pakistan-joins-trumps-board-of-peace-2856344-2026-01-22",
-      "headline": "India avoids Davos optics as Pakistan joins Trump's Board of PeaceUS President Donald Trump launched the Board of Peace at Davos, with Pakistan joining but India staying away, raising questions on the initiative's global acceptance. The new body aims to promote peace and stability, focusing initially on Gaza's reconstruction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/kashmir-snowfall-indigo-spicejet-advisories-warn-flight-disruptions-highways-roads-blocked-2856485-2026-01-23",
-      "headline": "Heavy snowfall hits Kashmir, flights cancelled, airlines warn of disruptionsIn a post on X, the Srinagar Airport confirmed that some flights to and from the city were cancelled on Friday in the wake of the heavy snowfall. Snowfall clearance is currently underway."
     },
     {
       "sentiment": "positive",
@@ -227,12 +227,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-movie-release-and-review-live-updates-sunny-deol-varun-dhawan-diljit-dosanj-ahan-shetty-2856481-2026-01-23",
-      "headline": "Border 2 Movie Release and Review Live: Sunny Deol film banned in GulfBorder 2 Movie Review And Release Live Updates: Sunny Deol, Varun Dhawan, Ahaan Shetty, and Diljit Dosanjh's film is set to release in theatres today. While the hype around the film has amped up, fans are excited to watch the grand spectacle on the big screen. "
+      "headline": "Border 2 Movie Release and Review Live: Sunny Deol film's morning shows delayedBorder 2 Movie Review And Release Live Updates: Sunny Deol, Varun Dhawan, Ahaan Shetty, and Diljit Dosanjh's film is set to release in theatres today. While the hype around the film has amped up, fans are excited to watch the grand spectacle on the big screen. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/jp-morgan-ceo-jamie-dimon-canada-tilt-india-china-mark-carney-world-economic-forum-address-rupture-world-order-viral-video-2856133-2026-01-22",
-      "headline": "US less reliable now: JP Morgan CEO points to Canada's tilt towards India, ChinaJP Morgan CEO Jamie Dimon responded to Canadian Prime Minister Mark Carney's landmark \"rupture in world order\" speech at the World Economic Forum, highlighting what may prove to be problematic for the US in the future."
+      "url": "https://www.indiatoday.in/india/story/india-avoids-davos-optics-as-pakistan-joins-trumps-board-of-peace-2856344-2026-01-22",
+      "headline": "India avoids Davos optics as Pakistan joins Trump's Board of PeaceUS President Donald Trump launched the Board of Peace at Davos, with Pakistan joining but India staying away, raising questions on the initiative's global acceptance. The new body aims to promote peace and stability, focusing initially on Gaza's reconstruction."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/india-is-dying-of-dirty-air-and-no-one-is-held-to-account-lancet-editor-2856355-2026-01-23",
+      "headline": "India is dying of dirty air, and no one is held to account: Lancet editorLancet editor-in-chief Richard Horton asks why India's democracy isn't demanding clean air.\r\n\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/cruz-beckham-cryptic-instagram-posts-beckham-family-tension-2856476-2026-01-23",
+      "headline": "Cruz Beckham's posts featuring mother Victoria's song fuel buzz amid family feudCruz Beckham has posted a series of ambiguous social media posts set to Victoria Beckham's music following public statements about a family rift by his brother, Brooklyn Beckham."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/kerala-sndp-nss-unite-nair-ezhava-community-assembly-elections-vellappally-natesan-sukumaran-nair-congress-cpim-2856292-2026-01-23",
+      "headline": "Hindu unity move by Ezhava-Nair leaders: Who stands to gain in Kerala's polls?The convergence of Nair and Ezhava outfits has sent ripples through Kerala's political landscape ahead of the high-stakes Assembly elections. Who stands to gain?"
     },
     {
       "sentiment": "positive",
@@ -241,23 +256,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/cruz-beckham-cryptic-instagram-posts-beckham-family-tension-2856476-2026-01-23",
-      "headline": "Cruz Beckham's posts featuring mother Victoria's song fuel buzz amid family feudCruz Beckham has posted a series of ambiguous social media posts set to Victoria Beckham's music following public statements about a family rift by his brother, Brooklyn Beckham."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/trump-big-force-flotilla-moving-toward-iran-us-stopped-837-protester-executions-glbs-2856466-2026-01-23",
-      "headline": "Massive fleet heading towards Iran: Trump issues fresh warning amid tensionsThe US President has previously threatened military action if Iran carried out executions of protesters. He suggested last week that he had stepped back from plans to strike Iran following the halt in executions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/amazon-set-to-announce-mass-layoffs-next-week-around-16000-jobs-on-the-line-2856252-2026-01-22",
-      "headline": "Amazon set to announce mass layoffs next week, around 16000 jobs on the lineWe are still in the first month of 2026 and the layoffs counter for the year is already fairly high. Amazon is expected to slash around 16,000 jobs next week. The cuts are expected to be part of the previously reported plan to slash around 30,000 jobs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-rinku-singh-finisher-t20-world-cup-2856388-2026-01-23",
-      "headline": "More than a finisher, is Rinku final piece of India's puzzle for T20 World Cup?Often considered as a finisher in the Indian team, Rinku Singh offers more luxury to the team management to use him as the perfect utility man in the batting order. With a strong game sense and appetite for runs, Rinku may end up being the final piece in India's batting order. "
+      "url": "https://www.indiatoday.in/world/story/jp-morgan-ceo-jamie-dimon-canada-tilt-india-china-mark-carney-world-economic-forum-address-rupture-world-order-viral-video-2856133-2026-01-22",
+      "headline": "JP Morgan CEO predicts red flags for US in long run. It involves China and IndiaJP Morgan CEO Jamie Dimon responded to Canadian Prime Minister Mark Carney's landmark \"rupture in world order\" speech at the World Economic Forum, highlighting what may prove to be problematic for the US in the future."
     },
     {
       "sentiment": "positive",
@@ -266,8 +266,48 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/not-a-trumpian-era-ian-bremmer-says-pm-modi-xi-better-placed-than-us-president-donald-trump-2856443-2026-01-22",
-      "headline": "Not a Trumpian era: Ian Bremmer says PM Modi, Xi better placed than US PresidentGeopolitical analyst Ian Bremmer said that Prime Minister Modi's longer tenure allows him to push reforms more aggressively and see through their long-term benefits, unlike Trump or many other European leaders."
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-bangladesh-boycott-cricket-crisis-what-next-bcb-security-concerns-reasons-2856520-2026-01-23",
+      "headline": "Bangladesh cricket in crisis: What next after T20 World Cup boycott?Bangladesh have maintained their stance on not playing the T20 World Cup in India due to security concerns, but a withdrawal could bring serious complications."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/amazon-set-to-announce-mass-layoffs-next-week-around-16000-jobs-on-the-line-2856252-2026-01-22",
+      "headline": "Amazon set to announce mass layoffs next week, around 16000 jobs on the lineWe are still in the first month of 2026 and the layoffs counter for the year is already fairly high. Amazon is expected to slash around 16,000 jobs next week. The cuts are expected to be part of the previously reported plan to slash around 30,000 jobs."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/diu/story/bengaluru-traffic-is-so-bad-you-lose-rs-17000-a-year-to-it-2856313-2026-01-22",
+      "headline": "Bengaluru traffic is so bad, you lose Rs 17,000 a year to it!People in Bengaluru spend an average of 168 hours every year stuck in traffic during rush hours. That's a full week!"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/cheekatilo-review-sobhita-dhulipala-thriller-bites-into-cliches-despite-valid-lessons-2856288-2026-01-23",
+      "headline": "Cheekatilo review: Sobhita's thriller bites into cliches despite valid lessonsRelease Date:Fri Jan 23, 2026Cheekatilo movie review: Directed by Sharan Koppisetty, Cheekatilo is a murder mystery headlined by Sobhita Dhulipala. With valid lessons on patriarchy, the film bites into cliches of an investigative thriller."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-rinku-singh-finisher-t20-world-cup-2856388-2026-01-23",
+      "headline": "More than a finisher, is Rinku final piece of India's puzzle for T20 World Cup?Often considered as a finisher in the Indian team, Rinku Singh offers more luxury to the team management to use him as the perfect utility man in the batting order. With a strong game sense and appetite for runs, Rinku may end up being the final piece in India's batting order. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/board-of-peace-invite-to-canada-withdrawn-by-donald-trump-following-mark-carney-davos-speech-2856517-2026-01-23",
+      "headline": "Trump withdraws Canada's Board of Peace invite after Carney's Davos speechUS President Donald Trump's aboutface follows Canada PM Mark Carney's\u00a0speech\u00a0at the World Economic Forum in Davos, where he openly decried powerful nations using economic integration as weapons and tariffs as leverage. Carney's office had said last week that he had been invited to serve on the\u00a0board\u00a0and that he planned to accept the invitation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/kashmir-snowfall-indigo-spicejet-advisories-warn-flight-disruptions-highways-roads-blocked-2856485-2026-01-23",
+      "headline": "Heavy snow hits Kashmir, 26 flights cancelled at Srinagar airportIn a post on X, the Srinagar Airport confirmed that 26 flights to and from the city were cancelled on Friday in the wake of the heavy snowfall. Snowfall clearance is currently underway."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/louis-tomlinson-new-album-how-did-i-get-here-self-belief-solo-artist-2856513-2026-01-23",
+      "headline": "Exclusive: Louis Tomlinson on going solo, How Did I Get Here, India, One DirectionLouis Tomlinson opened up about his journey from One Direction to solo artist in an exclusive India Today interview. His new album, How Did I Get Here?, showcases a confident and reflective phase in his life."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/palash-muchhal-accused-cheating-sangli-film-financier-rs-40-lakh-2856243-2026-01-22",
+      "headline": "Palaash Muchhal accused of cheating Maharashtra man of Rs 40 lakh; complaint filedPalaash Muchhal is embroiled in fresh controversy following the cancellation of his wedding to Indian cricketer Smriti Mandhana. A complaint has been filed against him in Sangli, accusing him of cheating a local man of Rs 40 lakh in a failed film investment deal."
     },
     {
       "sentiment": "positive",
@@ -278,49 +318,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/narendra-modi-nda-election-campaign-kerala-tamil-nadu-2856402-2026-01-22",
       "headline": "PM in Kerala, Tamil Nadu to lead BJP's mega campaign, project NDA unity todayPrime Minister Narendra Modi will launch the BJP-led National Democratic Alliance's election campaign in Kerala and Tamil Nadu with back-to-back rallies, highlighting alliance unity ahead of the Assembly elections.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-preview-today-2nd-t20i-match-conditons-live-streaming-2856484-2026-01-23",
-      "headline": "2nd T20I preview: All eyes on Rinku Singh as India settle on World Cup combinationIndia vs New Zealand: Rinku Singh will be in focus when India take on New Zealand in their 2nd T20I of the series in Raipur. As India settle into their combination, this could turn out to be a golden chance for the batter to fix his place in the playing XI.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ukraine-us-russia-trilateral-in-uae-tomorrow-zelenskyy-after-meeting-trump-2856403-2026-01-22",
-      "headline": "Ukraine, Russia to hold 1st trilateral talks with US in UAE: ZelenskyyIn Davos, Zelenskyy held a separate meeting with US President Donald Trump to discuss security guarantees and a comprehensive post-war recovery plan, as well as the pathway to achieving \"real negotiations.\" "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/palash-muchhal-accused-cheating-sangli-film-financier-rs-40-lakh-2856243-2026-01-22",
-      "headline": "Palaash Muchhal accused of cheating Maharashtra man of Rs 40 lakh; complaint filedPalaash Muchhal is embroiled in fresh controversy following the cancellation of his wedding to Indian cricketer Smriti Mandhana. A complaint has been filed against him in Sangli, accusing him of cheating a local man of Rs 40 lakh in a failed film investment deal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-say-wont-play-t20-world-cup-in-india-will-wait-for-icc-to-change-venue-2856177-2026-01-22",
-      "headline": "Won't play in India: Bangladesh boycott T20 World Cup, ICC to name replacementThe Bangladesh Cricket Board on Thursday remained firm in its stance, saying it won't play in India. The ICC, on Wednesday, rejected Bangladesh's request to change the venues, dismissing concerns of security threat for Bangladesh players in India. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/cheekatilo-review-sobhita-dhulipala-thriller-bites-into-cliches-despite-valid-lessons-2856288-2026-01-23",
-      "headline": "Cheekatilo review: Sobhita's thriller bites into cliches despite valid lessonsRelease Date:Fri Jan 23, 2026Cheekatilo movie review: Directed by Sharan Koppisetty, Cheekatilo is a murder mystery headlined by Sobhita Dhulipala. With valid lessons on patriarchy, the film bites into cliches of an investigative thriller."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/noida-techie-death-video-shows-sos-builders-arrested-torch-flash-2856304-2026-01-22",
-      "headline": "Video shows Noida techie's final moments: Flashed torch as rescuers watched from afarFootage has revealed the final moments of a 27-year-old Noida software engineer, seen flashing his phone torch for nearly two hours after his car fell into a water-filled construction pit."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-responds-to-shashi-tharoor-praise-coaching-pressure-india-cricket-2856330-2026-01-22",
-      "headline": "What Gautam Gambhir meant by his puzzling reply to Shashi TharoorGautam Gambhir's reply to Shashi Tharoor took an unexpected tangent. We decode what he said, why it struck a chord, and the pressures that shaped a cryptic response."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ajith-kumar-mankatha-beats-vijay-ghilli-in-re-release-pre-sales-scripts-history-2856504-2026-01-23",
-      "headline": "Ajith's Mankatha beats Vijay's Ghilli in re-release pre-sales, scripts historyAjith Kumar's 2011 film Mankatha recorded the highest pre-sales for a re-release in Tamil Nadu, overtaking the previous record set by Vijay's Ghilli. The action thriller was a milestone film in Ajith's career."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-bangladesh-boycott-cricket-crisis-what-next-bcb-security-concerns-reasons-2856520-2026-01-23",
+      "headline": "Bangladesh cricket in crisis: What next after T20 World Cup boycott? Bangladesh have maintained their stance on not playing the T20 World Cup in India due to security concerns, but a withdrawal could bring serious complications."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/bangladesh-boycotts-t20-world-cup-in-india-over-security-concerns-scotland-to-join-tournament-ytvd-2856510-2026-01-23",
@@ -354,7 +359,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/australian-open-day-6-updates-aryna-sabalenka-alexander-zverev-coco-gauff-2856441-2026-01-22",
-      "headline": "Day 6 Live: Carlos Alcaraz in action, Medvedev eyes comeback Australian Open, Day 6 Live Updates: The World number 1, Carlos Alcaraz has started strong in his Round 3 clash against Corentin Moutet at the Rod Laver Arena. On the other hand, Daniil Medvedev has drawn one set back after losing two, in an attempt to stage a comeback and save his place. Previously, Aryna Sabalenka clinched a thrilling win against Anastasia Potapova."
+      "headline": "Day 6 Live: Alcaraz in action, Medvedev scripts epic comeback win Australian Open, Day 6 Live Updates: The World number 1, Carlos Alcaraz has started strong in his Round 3 clash against Corentin Moutet at the Rod Laver Arena, bagging the first set to his name with rather ease. On the other hand, Daniil Medvedev is setting up what can be yet another epic fightback from the Russian after losing the first two sets against Fabian Marozan. Previously, Aryna Sabalenka clinched a thrilling win against Anastasia Potapova."
     },
     {
       "sentiment": "positive",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/naomi-osaka-apologises-tense-handshake-sorana-cirstea-australian-open-2026-2856377-2026-01-22",
-      "headline": "Frosty handshake: Fiery Naomi Osaka, Sorana Cirstea share cold exchange in heated clash Naomi Osaka and Sorana Cirstea's second-round clash at the 2026 Australian Open sparked controversy after a brief, tense handshake and on-court tension. In the post-match press conference, Osaka also apologised for being disrespectful. "
+      "headline": "Frosty handshake: Fiery Naomi Osaka, Sorana Cirstea share cold exchange in heated clashNaomi Osaka and Sorana Cirstea's second-round clash at the 2026 Australian Open sparked controversy after a brief, tense handshake and on-court tension. In the post-match press conference, Osaka also apologised for being disrespectful. "
     },
     {
       "sentiment": "positive",
@@ -460,11 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-honoured-honorary-doctorate-ajeenkya-dy-patil-university-2856136-2026-01-22",
       "headline": "Rohit Sharma conferred with honourary doctorate by Ajeenkya DY Patil UniversityFormer India captain Rohit Sharma received an honorary doctorate from Ajeenkya DY Patil University. The award recognises his leadership and significant contribution to Indian cricket."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-sunil-gavaskar-joke-abhishek-sharma-35-ball-84-2856131-2026-01-22",
-      "headline": "Sunil Gavaskar jokes Abhishek Sharma hits fifty in balls he took to open his accountSunil Gavaskar joked about Abhishek Sharma after the Indian opener's scintillating knock against New Zealand during the first T20I. Abhishek scored a 35-ball 84 to get India the win in Nagpur. "
     }
   ],
   "education": [
