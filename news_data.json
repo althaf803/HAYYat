@@ -104,6 +104,21 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-is-not-a-bad-film-just-not-the-border-we-remember-border-2-special-review-sunny-deol-varun-dhawan-2856939-2026-01-24",
+      "headline": "Border 2 isn't a bad film, just not the Border we remember Border 2 is a sincere, large-scale war film that struggles under the weight of an iconic legacy. Despite visible effort and solid performances, it can't quite recreate the emotional intimacy that made Border unforgettable."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/anthony-hopkins-discusses-family-estrangement-and-why-he-wont-waste-blood-2857084-2026-01-24",
+      "headline": "Anthony Hopkins discusses family estrangement and why he won't 'waste blood' Anthony Hopkins offered a candid account of his estranged relationship with his daughter during a recent podcast. The veteran British actor said he wishes her well but is moving on now. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/dj-fat-tony-recalls-dance-floor-row-at-beckham-wedding-party-no-spice-girl-action-2857088-2026-01-24",
+      "headline": "No Spice Girl action: DJ Fat Tony recalls dance floor row at Beckham wedding party DJ Fat Tony opened up a tense incident during Brooklyn Beckham and Nicola Peltz Beckham's wedding. He recalled that Victoria's dance left Nicola in tears. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/ott-platforms-dominate-south-indian-cinema-post-covid-reshaping-theatrical-release-deals-2856140-2026-01-24",
       "headline": "The OTT takeover: How streaming giants now assert control over South cinema The OTT revolution has transformed South Indian cinema's business model since the pandemic. This shift places streaming platforms in control, challenging traditional theatrical practices and producers' influence."
     },
@@ -181,33 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/ott-releases-this-week-tere-ishk-mein-cheekatilo-gustaakh-ishq-prime-video-netflix-jiohotstar-zee5-apple-tv-2856792-2026-01-23",
       "headline": "OTT releases this week: Tere Ishk Mein, Cheekatilo, Gustaakh Ishq and more This week, new releases on Prime Video, Netflix, JioHotstar, ZEE5, and Apple TV span drama, romance, and adventure. From Tere Ishk Mein to Finding Her Edge and Mastiii 4, the films and shows offer a variety of options for audiences seeking entertainment during the long weekend."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/dipika-chikhlia-micro-drama-aunty-please-speak-english-viralo-2856798-2026-01-23",
-      "headline": "Ramayan's Dipika Chikhlia enters micro-drama space: It's not about loud acting Ramayan star Dipika Chikhlia is making her debut in micro-drama space with her new series Aunty, Please Speak English. The show highlights everyday struggles and emotional depth through short episodes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/finding-her-edge-review-a-comfort-watch-for-fans-of-the-summer-i-turned-pretty-2856769-2026-01-23",
-      "headline": "Finding Her Edge review: A comfort watch for fans of The Summer I Turned PrettyRelease Date:Thu Jan 22, 2026 Finding Her Edge series review: Netflix's Finding Her Edge adapts Jennifer Iacopelli's novel into a young adult skating series, balancing love triangles and family drama against an ice-dancing backdrop. The show features engaging sibling dynamics, a focus on athletic competition, and moments of relatable teen angst."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/louis-tomlinson-promotes-new-album-how-did-i-get-here-global-tour-plans-2856775-2026-01-23",
-      "headline": "Louis Tomlinson accidentally sparked Taylor Swift fan frenzy. Check out how Louis Tomlinson unveiled his latest album, shared insights into its creation, and spoke about his career journey during an appearance on NBC's The Tonight Show Starring Jimmy Fallon."
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/iran-all-out-war-warns-donald-trump-us-military-action-2857061-2026-01-24",
-      "headline": "Will treat any attack as all-out war: Iran warns Trump over military actionA senior Iranian official said the Ayatollah Khamenei regime would ensure that 'everything at its disposal' would be used to push back against what he called a constant military threat from Trump."
+      "url": "https://www.indiatoday.in/world/story/trump-nato-allies-countries-afghanistan-front-lines-fact-check-deaths-cost-2857104-2026-01-24",
+      "headline": "Trump says Nato avoided Afghanistan war front line. Truth is far bloodierUS President Donald Trump's claim that Nato troops stayed back from the front lines during the 20-year war in Afghanistan has sparked widespread outrage among European military veterans and relatives of the fallen. Did Nato avoid the Afghan war front line? Here is what facts and data tell us."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-slams-canada-over-golden-dome-warns-china-will-eat-them-up-2857049-2026-01-24",
-      "headline": "China will eat them up: Trump on Canada opposing Golden Dome over GreenlandDonald Trump accused Canada of opposing the Golden Dome missile shield over Greenland despite its protective benefits, claiming Ottawa instead chose closer business ties with China, which he warned would quickly exploit them.\r\n"
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-all-out-war-warns-donald-trump-us-military-action-2857061-2026-01-24",
+      "headline": "Will respond in hardest way possible: Trump warned as warships head to IranA senior Iranian official said the Ayatollah Khamenei regime would ensure that 'everything at its disposal' would be used to push back against what he called a constant military threat from Trump."
     },
     {
       "sentiment": "negative",
@@ -230,14 +230,19 @@
       "headline": "PV Sindhu shown red card in Indonesia Masters, Lakshya crashes outIndonesia Masters: India's top shuttler PV Sindhu crashed out of the Indonesia Masters after losing in straight games to top seed Chen Yu Fei. Sindhu was also shown a red card midway through the game."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-news-us-notes-dhakas-islamist-turn-woos-jamaat-quietly-washington-dc-new-delhi-ties-at-risk-2856968-2026-01-23",
-      "headline": "US notes Bangladesh's Islamist turn, looks to woo Jamaat. DC-Delhi ties at risk?The US might be looking to woo Bangladesh's Islamist party, Jamaat-e-Islami, reports The Washington Post, going by an American diplomat's interaction in Dhaka. Jamaat, which has a pro-Pakistan tilt, is likely to show a strong performance in the February polls. Drawing the Jamaat close might hurt DC's ties with New Delhi, warn experts."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-slams-canada-over-golden-dome-warns-china-will-eat-them-up-2857049-2026-01-24",
+      "headline": "China will eat them up: Trump on Canada opposing Golden Dome over GreenlandDonald Trump accused Canada of opposing the Golden Dome missile shield over Greenland despite its protective benefits, claiming Ottawa instead chose closer business ties with China, which he warned would quickly exploit them.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/actor-kamaal-r-khan-detained-for-firing-4-rounds-at-residential-building-in-mumbais-oshiwara-gun-recovered-2857030-2026-01-23",
+      "headline": "Actor Kamaal R Khan arrested for firing 4 rounds at Mumbai residential buildingMumbai Police arrested KRK after he fired four rounds from his licenced firearm that struck a residential building in Andheri where writer-director Neeraj Kumar Mishra lives. "
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-a-blood-soaked-landscape-democracy-in-exile-ousted-pm-sheikh-hasina-blasts-yunus-administration-2856951-2026-01-23",
-      "headline": "Bangladesh a blood-soaked landscape, democracy in exile: Sheikh Hasina blasts YunusSince Mumhammas Yunus took over as the Chief Advisor of Bangladesh's interim government, the country has witnessed instability with religious minorities often finding themselves at the receiving end of violent incidents."
+      "url": "https://www.indiatoday.in/world/us-news/story/us-winter-storm-snow-ice-power-outages-united-states-rain-texas-flight-cancelled-texas-oklahoma-and-kansas-2857103-2026-01-24",
+      "headline": "Monster winter storm sweeps US, 7000 flights cancelled over weekendA massive winter storm is threatening to blanket nearly half of the United States with snow, sleet and ice, while plunging temperatures to bone-chilling lows and triggering widespread power outages."
     },
     {
       "sentiment": "positive",
@@ -251,23 +256,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/irans-abdul-majid-hakeem-ilahi-shrugs-off-trump-threat-rejects-nuclear-weapons-cites-fatwa-2857051-2026-01-24",
-      "headline": "Ready for everything: Iran hits back after Trump's warning of being wiped outIran said it is ready for any outcome after Trump's threat, rejected nuclear weapons citing a decree, defended internet curbs and protests response, and warned escalation would destabilise Middle East."
+      "url": "https://www.indiatoday.in/elections/assembly/story/congress-kerala-cm-face-decision-postponed-unity-urged-ahead-of-assembly-polls-2857077-2026-01-24",
+      "headline": "Who will be Congress's Kerala CM face? What transpired at key Delhi meetThe Congress leadership has urged unity among its Kerala leaders as the party gears up for the high-stakes Assembly elections, scheduled to be held before May this year."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/sunita-williams-india-today-ganesha-bhagavad-gita-space-spirituality-2857014-2026-01-23",
-      "headline": "Sunita Williams reveals her connection with lord Ganesh, Bhagavad GitaExclusive: Sunita Williams opens up to India Today about her spiritual journey, carrying a Ganesha idol to space, and her connection with the Bhagavad Gita. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/akshaye-khanna-suniel-shetty-return-in-sunny-deols-border-2-but-theres-a-catch-2856749-2026-01-23",
-      "headline": "Akshaye Khanna, Suniel Shetty return in Sunny Deol's Border 2, but there's a catchBorder 2 carries forward the legacy of Indian war films with scale and emotion, led by Sunny Deol in peak form. Its final moments hold a nostalgic surprise that honours fallen soldiers and a cinematic legacy many still remember."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/dj-fat-tony-recalls-dance-floor-row-at-beckham-wedding-party-no-spice-girl-action-2857088-2026-01-24",
+      "headline": "No Spice Girl action: DJ Fat Tony recalls dance floor row at Beckham wedding partyDJ Fat Tony opened up a tense incident during Brooklyn Beckham and Nicola Peltz Beckham's wedding. He recalled that Victoria's dance left Nicola in tears. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/impact-feature/story/university-of-bath-school-of-management-announces-up-to-ps3-million-in-scholarships-empowering-future-global-leaders-2856640-2026-01-23",
       "headline": "University of Bath School of Management announces up to \u00a33 million in scholarships, empowering future global leadersStrategic Scholarship Investment Aimed at Attracting Exceptional Talent Worldwide"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/faridabad-man-beats-daughter-to-death-kills-4-year-old-failing-to-write-numbers-till-50-2857106-2026-01-24",
+      "headline": "Faridabad man beats daughter to death for failing to write numbers up to 50The four-year-old died at home after her father allegedly assaulted her for failing a writing task. Police arrested the accused and sent him to one-day remand for investigation."
     },
     {
       "sentiment": "positive",
@@ -276,13 +281,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/tips-and-tricks/story/cbse-board-exams-2026-why-right-answers-still-dont-get-full-marks-2856612-2026-01-23",
-      "headline": "Why CBSE students lose marks even after solving correctlyWith CBSE board exams 2026 drawing closer, students are intensifying their preparation, yet many continue to lose marks for reasons unrelated to their subject knowledge. Experts say avoidable errors in presentation, structure, and exam approach often cost students valuable scores in Maths and Science.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ishan-kishan-cinderella-man-comeback-india-vs-new-zealand-2857042-2026-01-24",
-      "headline": "Ishan Kishan's Cinderella Man comeback: An overlooked talent to India's wildcardIshan Kishan continues to stun people, and he showed that he is currently Indian cricket's Cindrella Man with his match-winning knock against New Zealand in Raipur. After a hard grind back in the domestic circuit, Jharkhand seems to have matured as a player and a leader. "
+      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-is-not-a-bad-film-just-not-the-border-we-remember-border-2-special-review-sunny-deol-varun-dhawan-2856939-2026-01-24",
+      "headline": "Border 2 isn't a bad film, just not the Border we rememberBorder 2 is a sincere, large-scale war film that struggles under the weight of an iconic legacy. Despite visible effort and solid performances, it can't quite recreate the emotional intimacy that made Border unforgettable."
     },
     {
       "sentiment": "positive",
@@ -295,32 +295,42 @@
       "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/why-indians-have-high-bad-cholesterol-and-higher-heart-attack-risk-tells-cardiologist-2856809-2026-01-24",
+      "headline": "Why Indians have high bad cholesterol and higher heart attack risk, tells cardiologistIndians face higher rates of bad cholesterol and heart disease earlier than Westerners. Learn why this happens, the role of lifestyle and genetics, and how diet and exercise can lower heart attack risk."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ishan-kishan-cinderella-man-comeback-india-vs-new-zealand-2857042-2026-01-24",
+      "headline": "Ishan Kishan's Cinderella Man comeback: An overlooked talent to India's wildcardIshan Kishan continues to stun people, and he showed that he is currently Indian cricket's Cindrella Man with his match-winning knock against New Zealand in Raipur. After a hard grind back in the domestic circuit, Jharkhand seems to have matured as a player and a leader. "
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/whatever-happened-to-global-warming-president-trump-asks-as-winter-storm-grips-us-2857045-2026-01-24",
       "headline": "Whatever happened to global warning: Trump's mockery as winter storm grips USDonald Trump mocked global warming on Truth Social as a massive winter storm threatened 40 US states, reviving his climate skepticism while forecasters warned of dangerous cold, ice and widespread disruptions."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/delhi-nursery-admission-distance-criteria-rental-homes-2856850-2026-01-24",
-      "headline": "The 5-km game: How Delhi parents are renting homes just to get a nursery seatDelhi parents are renting homes within a 5 km radius to secure nursery seats in popular schools. This trend reveals the pressure and loopholes in the current admission system, causing emotional and financial stress."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/actor-kamaal-r-khan-detained-for-firing-4-rounds-at-residential-building-in-mumbais-oshiwara-gun-recovered-2857030-2026-01-23",
-      "headline": "Mumbai Police detain Kamaal R Khan for firing 4 rounds at residential buildingThe actor was detained following questioning by a Mumbai Police team, during which he admitted that the firing was done with his licenced gun. The police have recovered the gun that was used in the firing."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-news-us-notes-dhakas-islamist-turn-woos-jamaat-quietly-washington-dc-new-delhi-ties-at-risk-2856968-2026-01-23",
+      "headline": "US notes Bangladesh's Islamist turn, looks to woo Jamaat. DC-Delhi ties at risk?The US might be looking to woo Bangladesh's Islamist party, Jamaat-e-Islami, reports The Washington Post, going by an American diplomat's interaction in Dhaka. Jamaat, which has a pro-Pakistan tilt, is likely to show a strong performance in the February polls. Drawing the Jamaat close might hurt DC's ties with New Delhi, warn experts."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/insulting-and-appalling-uk-pm-starmer-fires-back-at-trump-after-remark-over-natos-afghanistan-role-2856998-2026-01-23",
-      "headline": "Insulting, appalling: UK PM hits back at Trump over Nato's Afghanistan role remarkKeir Starmer strongly condemned Donald Trump's remarks that Nato troops stayed off Afghanistan's front lines, calling them \"insulting and frankly appalling.\"\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-t20-world-cup-boycott-without-player-consent-2856967-2026-01-23",
-      "headline": "Players not consulted in Bangladesh's T20 World Cup boycott: ReportThe Bangladesh players weren't consulted before the decision was made to boycott the T20 World Cup 2026, according to a latest report. Bangladesh is all set to be replaced by Scotland from the T20 World Cup 2026. "
+      "url": "https://www.indiatoday.in/world/story/bangladesh-a-blood-soaked-landscape-democracy-in-exile-ousted-pm-sheikh-hasina-blasts-yunus-administration-2856951-2026-01-23",
+      "headline": "Bangladesh a blood-soaked landscape, democracy in exile: Sheikh Hasina blasts YunusSince Mumhammas Yunus took over as the Chief Advisor of Bangladesh's interim government, the country has witnessed instability with religious minorities often finding themselves at the receiving end of violent incidents."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-sunil-gavaskar-on-suryakumar-yadav-technique-raipur-t20i-2857108-2026-01-24",
+      "headline": "How Suryakumar Yadav rediscovered his golden touch? Sunil Gavaskar explains Sunil Gavaskar highlights a major technical shift that helped Suryakumar Yadav regain form. Suryakumar played a scintillating knock of 82 off 37 balls, laced with nine fours and four sixes, to help India chase down 209 in second T20I against New Zealand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-suryakumar-yadav-return-to-form-shivam-dube-enjoyed-prediction-comes-true-2857085-2026-01-24",
+      "headline": "Suryakumar Yadav back in form: Shivam Dube delighted after his prediction comes true Shivam Dube's faith in Suryakumar Yadav finally paid off in Raipur. The India captain's return to form against New Zealand delighted Dube and powered a record-breaking chase."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ishan-kishan-cinderella-man-comeback-india-vs-new-zealand-2857042-2026-01-24",
@@ -344,7 +354,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/tennis/story/australian-open-day-7-updates-jannik-sinner-novak-djokovic-iga-swiatek-2857044-2026-01-24",
-      "headline": "AUS Open, Day 7 Live: Sinner loses Set 1 vs Spizzirri, Musetti eyes comeback Australian Open Day 7 Live Score and updates: The action rolls into day 7 as Jannik Sinner and Novak Djokovic will be in third round action on Saturday, January 24. Iga Swiatek will be the big name in the women's side. "
+      "headline": "AUS Open, Day 7 Live: Sinner makes comeback vs Spizzirri, but heat halts play Australian Open Day 7 Live Score and updates: The action rolls into day 7 as Jannik Sinner and Novak Djokovic will be in third round action on Saturday, January 24. Iga Swiatek will be the big name in the women's side. "
     },
     {
       "sentiment": "positive",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-t20-world-cup-boycott-without-player-consent-2856967-2026-01-23",
-      "headline": "Players not consulted in Bangladesh's T20 World Cup boycott: Report The Bangladesh players weren't consulted before the decision was made to boycott the T20 World Cup 2026, according to a latest report. Bangladesh is all set to be replaced by Scotland from the T20 World Cup 2026. "
+      "headline": "Players not consulted in Bangladesh's T20 World Cup boycott: ReportThe Bangladesh players weren't consulted before the decision was made to boycott the T20 World Cup 2026, according to a latest report. Bangladesh is all set to be replaced by Scotland from the T20 World Cup 2026. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/australian-open-cruz-hewitt-roger-federer-twins-daughters-chilling-jannik-sinner-match-2856776-2026-01-23",
-      "headline": "Cruz Hewitt's son chills with Federer twins at Australian Open The next generation of a famous tennis rivalry shared a moment at Melbourne Park as Cruz Hewitt watched the Australian Open alongside Roger Federer's twin daughters. "
+      "headline": "Cruz Hewitt's son chills with Federer twins at Australian OpenThe next generation of a famous tennis rivalry shared a moment at Melbourne Park as Cruz Hewitt watched the Australian Open alongside Roger Federer's twin daughters. "
     },
     {
       "sentiment": "positive",
@@ -465,16 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/u19-world-cup-pakistan-vs-zimbabwe-slow-chase-net-run-rate-controversy-2856502-2026-01-23",
       "headline": "Cunning? Pakistan stoke controversy in U19 World Cup with slow chase vs ZimbabweU19 World Cup 2026: Pakistan deliberately slowed their run chase against Zimbabwe in their final league match on Thursday, January 22. The outcome improved their net run rate for the Super Six stage and ended Scotland's qualification hopes, raising questions over fair play."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/liverpool-ibrahima-konate-father-death-confirms-uefa-champions-league-vs-marseille-2856495-2026-01-23",
-      "headline": "You'll never walk alone: Liverpool fans back Ibrahima Konate after father's passingLiverpool fans rallied around Ibrahima Konate after the defender confirmed his father's passing. Konate's absence from the Champions League clash against Marseille was later explained as he dealt with the personal loss."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-preview-today-2nd-t20i-match-conditons-live-streaming-2856484-2026-01-23",
-      "headline": "2nd T20I preview: All eyes on Rinku Singh as India settle on World Cup combinationIndia vs New Zealand: Rinku Singh will be in focus when India take on New Zealand in their 2nd T20I of the series in Raipur. As India settle into their combination, this could turn out to be a golden chance for the batter to fix his place in the playing XI.\r\n"
     }
   ],
   "education": [
