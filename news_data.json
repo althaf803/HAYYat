@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/us-federal-reserve-holds-rates-jerome-powell-cites-improving-economic-outlook-2859418-2026-01-29",
+      "headline": "US Federal Reserve holds rates, Powell cites improving economic outlookThe Federal Reserve held interest rates steady, citing improved economic conditions and a stabilising job market, while signalling openness to cuts later this year once inflation shows clearer signs of easing.\r\n"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/budget/story/budget-2026-can-india-fix-renewable-energys-storage-and-reliability-gap-2859236-2026-01-28",
       "headline": "Budget 2026: Can India fix renewable energy's storage and reliability gap?Sustained support for storage, critical minerals and local manufacturing could help India build a self-reliant and competitive clean energy ecosystem, say experts."
     },
@@ -94,14 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/india-eu-trade-deal-a-boost-for-long-term-ties-amid-global-uncertainty-eu-vp-kaja-kallas-2858618-2026-01-27",
       "headline": "India\u2013EU trade deal a boost for long-term ties amid global uncertainty: EU VP Kaja KallasDescribed as the \"mother of all deals\", India\u2013EU trade pact is expected to boost trade, lower barriers, and deepen economic ties between the two sides."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/budget/story/new-tax-regime-explained-key-changes-so-far-and-what-budget-2026-may-bring-2858548-2026-01-27",
-      "headline": "New Tax Regime explained: Key changes so far and what Budget 2026 may bringWith the core structure already in place, Budget 2026 is expected to focus on fine-tuning rather than major overhauls. The government is likely to continue strengthening the new regime as a low-tax, low-complexity option suited to a wide range of taxpayers."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-clears-air-on-meghan-markle-prince-harry-photo-removal-it-was-innocent-2859422-2026-01-29",
+      "headline": "Kim Kardashian clears air on Meghan, Prince Harry photo removal: It was innocent Kim Kardashian addressed the recent controversy over deleted social media photos of Meghan Markle and Prince Harry at Kris Jenner's 70th birthday. She clarified the timeline and reasoning behind the decision on a recent podcast. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/grammys-2026-justin-bieber-set-to-perform-after-4-year-hiatus-2859419-2026-01-29",
+      "headline": "Grammys 2026: Justin Bieber set to perform after 4-year hiatus Justin Bieber will make his first major public performance since 2022 at the upcoming Grammy Awards 2026. He is nominated in four categories, including album of the year for Swag."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/no-tension-at-brooklyn-beckham-and-nicola-peltz-wedding-says-planner-amid-family-feud-2859416-2026-01-29",
+      "headline": "No tension at Brooklyn Beckham-Nicola wedding, says planner amid family feud Amid the Beckham family feud, Brooklyn Beckham and Nicola Peltz's wedding planner dismissed tension rumours. Reports also say David and Victoria have no intention of reconciling with their son unless Nicola is out of the picture.\r\n"
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/blackpinks-rose-addresses-group-rift-rumours-calls-them-family-2859360-2026-01-28",
@@ -181,21 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/abishan-jeevinth-acting-debut-with-love-success-rajinikanth-tourist-family-2859070-2026-01-28",
       "headline": "How Rajinikanth's encouragement nudged Abishan Jeevinth into acting Abishan Jeevinth, known for his directorial debut Tourist Family, steps into acting with the romantic comedy With Love. Ahead of its release the actor-director shared the kind of encouragement he got from superstar Rajinikanth."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/emraan-hashmi-recalls-the-day-his-son-was-diagnosed-with-cancer-my-world-flipped-2859095-2026-01-28",
-      "headline": "Emraan Hashmi recalls the day his son was diagnosed with cancer: My world flipped Emraan Hashmi opened up about the painful period when his son was diagnosed with cancer in 2014, calling it the toughest phase of his life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vaa-vaathiyaar-release-digital-debut-prime-video-ott-window-norms-karti-nalan-kumarasamy-2859062-2026-01-28",
-      "headline": "Karthi's Vaa Vaathiyaar streams on Prime Video after two-week theatrical run Karthi's film Vaa Vaathiyaar, directed by Nalan Kumarasamy, is now available on Amazon Prime Video in multiple languages after a brief two-week run in theatres following its Pongal release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/varun-dhawan-re-shares-shashank-khaitan-post-about-his-tedhi-smile-cleanest-heart-2859071-2026-01-28",
-      "headline": "Varun Dhawan re-shares Shashank Khaitan post about his tedhi smile, cleanest heart Varun Dhawan is winning praise for his performance in Border 2 after facing trolling over his \"tedhi smile.\" Filmmaker Shashank Khaitan backed the actor, calling his performance sincere as the film continues to do well at the box office."
     }
   ],
   "general news": [
@@ -205,14 +205,9 @@
       "headline": "Steep descent, then fireball: New video shows moment Ajit Pawar's plane crashedAjit Pawar plane crash: The video shows the final moments before the crash, capturing the plane flipping, losing control, free-falling, and then hitting the ground."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/colombia-plane-carrying-lawmaker-14-others-goes-missing-venezuela-rescue-underway-glbs-2859400-2026-01-29",
-      "headline": "No survivors reported after Colombian plane with 15 aboard crashes near VenezuelaThe aircraft was found after an extensive search by Colombia's aviation and military authorities. Local media reported that the wreckage was located on Thursday and that no one on board survived, though formal confirmation from government officials was still expected."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/purely-an-accident-no-politics-in-this-sharad-pawar-on-nephew-ajit-pawars-death-in-plane-crash-2859225-2026-01-28",
-      "headline": "Purely an accident, no politics in this: Sharad Pawar on nephew Ajit's deathIn what appeared to be a dig at the Opposition, Sharad Pawar's first public reaction since his nephew's death was an appeal to opposition parties not to politicise the tragic incident."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/trump-treasury-chief-scott-bessent-eu-india-trade-deal-europe-trade-over-ukraine-glbs-2859417-2026-01-29",
+      "headline": "Trump Treasury chief slams EU-India trade deal, says Europe put trade over UkraineUS Treasury Secretary Scott Bessent said he was disappointed by Europe's decision to move ahead with the agreement, which India and the EU finalised on Tuesday after years of negotiations. European Commission President Ursula von der Leyen praised the pact as the \"mother of all deals\"."
     },
     {
       "sentiment": "positive",
@@ -223,6 +218,31 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/hanle-ladakh-red-aurora-northern-lights-india-solar-storm-science-2858745-2026-01-28",
       "headline": "Why the red sky over Ladakh is a warning India can't ignoreThe red auroras over Hanle are a stunning visual of intense solar activity. These celestial displays are a warning for India's satellites and power grids."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/indian-origin-cisa-head-uploads-sensitive-documents-to-chatgpt-cybersecurity-review-glbs-2859423-2026-01-29",
+      "headline": "Indian-origin US cyber agency chief shared sensitive documents on ChatGPT: ReportMadhu Gottumukkala, the acting director of the Cybersecurity and Infrastructure Security Agency (CISA), shared contracting and cybersecurity-related materials with the AI platform last summer for work purposes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/purely-an-accident-no-politics-in-this-sharad-pawar-on-nephew-ajit-pawars-death-in-plane-crash-2859225-2026-01-28",
+      "headline": "Purely an accident, no politics in this: Sharad Pawar on nephew Ajit's deathIn what appeared to be a dig at the Opposition, Sharad Pawar's first public reaction since his nephew's death was an appeal to opposition parties not to politicise the tragic incident."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/bangladesh-t20-world-cup-boycott-government-clears-shooting-team-india-travel-new-delhi-2859295-2026-01-28",
+      "headline": "After T20 World Cup boycott, Bangladesh clears shooting team's India travelDespite boycotting the T20 World Cup in India over security concerns, the Bangladesh government has approved its shooting team's travel to New Delhi, citing the small size of the contingent and the controlled, indoor nature of the event."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/arijit-singh-retirement-playback-singing-new-creative-phase-shreya-ghoshal-2858968-2026-01-28",
+      "headline": "Shreya Ghoshal backs Arijit Singh after playback retirement: Not the end of an eraShreya Ghoshal responded positively to Arijit Singh's announcement that he will retire from playback singing, encouraging him as he embarks on a new phase in his music career. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/karnataka/story/lockers-smashed-valuables-gone-nepali-couples-18-crore-daring-bengaluru-heist-2859350-2026-01-28",
+      "headline": "Lockers smashed, valuables gone: Nepali couple's daring Rs 18-crore heistThe accused chose a time for the theft when the Bengaluru businessman, along with his family has gone for a Bhoomi Pujan. Police say the accused allegedly kept track of the family's movements while working in the house."
     },
     {
       "sentiment": "negative",
@@ -236,31 +256,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/she-probably-had-herself-sprayed-donald-trump-on-attack-on-ilhan-omar-2859412-2026-01-29",
-      "headline": "She probably had herself sprayed: Trump casts doubt on Ilhan Omar attackDonald Trump cast doubt on an attack against Representative Ilhan Omar, suggesting she staged it, after a man sprayed her with an unknown substance at a Minneapolis town hall and was arrested by police."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/arijit-singh-retirement-playback-singing-new-creative-phase-shreya-ghoshal-2858968-2026-01-28",
-      "headline": "Shreya Ghoshal backs Arijit Singh after playback retirement: Not the end of an eraShreya Ghoshal responded positively to Arijit Singh's announcement that he will retire from playback singing, encouraging him as he embarks on a new phase in his music career. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-kerala-jk-r-day-tableaus-rated-best-navy-and-delhi-police-get-best-marching-contingent-awards-2859336-2026-01-28",
-      "headline": "Maharashtra, Kerala, Jammu and Kashmir rated best Republic Day tableaux 2026Popular Choice awards, based on a MyGov poll, saw the Assam Regiment and CRPF winning the top marching honours, while Gujarat, Uttar Pradesh and Rajasthan topped the tableaux category."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-denies-security-risks-after-india-recalls-diplomats-families-general-elections-glbs-2859409-2026-01-29",
-      "headline": "Bangladesh denies security risks after India recalls diplomats' family membersBangladesh's response came after New Delhi advised the families of Indian officials posted in Dhaka to return home as a precautionary step, citing security concerns ahead of the country's general elections scheduled for February 12."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-vizag-t20i-report-shivam-dube-mitchell-santner-2859345-2026-01-28",
-      "headline": "Shivam Dube's sixer-fest not enough as India's T20I freight train halts in VizagIndia vs New Zealand, 4th T20I: Shivam Dube's 15-ball fifty \u2014 a six-hitting freak show \u2014 was the lone bright spot for India on Tuesday in Visakhapatnam. Their impressive run of muscle-flexing performances came to an end as New Zealand successfully defended 215 to clinch a morale-boosting victory in the five-match series."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/information/story/ajit-pawar-family-tree-a-detailed-look-at-the-pawar-political-dynasty-in-maharashtra-2858910-2026-01-28",
       "headline": "Ajit Pawar's political family tree: Roots, branches, and legacyAjit Pawar belonged to one of Maharashtra's most influential political families, with deep roots in Baramati and state politics. His family includes several leaders across generations, with ties to Sharad Pawar's political dynasty."
     },
@@ -270,14 +265,14 @@
       "headline": "University of Bath School of Management announces up to \u00a33 million in scholarships, empowering future global leadersStrategic Scholarship Investment Aimed at Attracting Exceptional Talent Worldwide"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/karnataka/story/lockers-smashed-valuables-gone-nepali-couples-18-crore-daring-bengaluru-heist-2859350-2026-01-28",
-      "headline": "Lockers smashed, valuables gone: Nepali couple's Rs 18 crore daring heistThe accused chose a time for the theft when the Bengaluru businessman, along with his family has gone for a Bhoomi Pujan. Police say the accused allegedly kept track of the family's movements while working in the house."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/colombia-plane-carrying-lawmaker-14-others-goes-missing-venezuela-rescue-underway-glbs-2859400-2026-01-29",
+      "headline": "No survivors reported after Colombian plane with 15 aboard crashes near VenezuelaThe aircraft was found after an extensive search by Colombia's aviation and military authorities. Local media reported that the wreckage was located on Thursday and that no one on board survived, though formal confirmation from government officials was still expected."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/france-supports-eu-listing-iran-irgc-terrorist-group-protesters-crackdown-sanctions-glbs-2859395-2026-01-29",
-      "headline": "France takes U-turn on Iran, backs EU listing of IRGC as terrorist organisationUntil earlier on Wednesday, Paris had remained hesitant to back the listing of the IRGC, despite pressure from several EU member states. French officials had warned that such a step could lead to a complete breakdown in diplomatic relations with Tehran."
+      "url": "https://www.indiatoday.in/world/story/she-probably-had-herself-sprayed-donald-trump-on-attack-on-ilhan-omar-2859412-2026-01-29",
+      "headline": "She probably had herself sprayed: Trump casts doubt on Ilhan Omar attackDonald Trump cast doubt on an attack against Representative Ilhan Omar, suggesting she staged it, after a man sprayed her with an unknown substance at a Minneapolis town hall and was arrested by police."
     },
     {
       "sentiment": "negative",
@@ -291,13 +286,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/massive-armada-heading-to-iran-hope-it-comes-to-table-and-make-a-deal-on-stopping-nukes-trump-warns-tehran-2859197-2026-01-28",
-      "headline": "US-Iran tensions escalate: Trump warns of far worse attack, Iran fires backTensions between the US and Iran escalated after President Donald Trump warned Tehran of a \"far worse\" attack over nuclear negotiations. Iran responded by saying it is open to dialogue but will defend itself \"like never before\" if provoked.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+      "url": "https://www.indiatoday.in/india/story/maharashtra-kerala-jk-r-day-tableaus-rated-best-navy-and-delhi-police-get-best-marching-contingent-awards-2859336-2026-01-28",
+      "headline": "Maharashtra, Kerala, Jammu and Kashmir rated best Republic Day tableaux 2026Popular Choice awards, based on a MyGov poll, saw the Assam Regiment and CRPF winning the top marching honours, while Gujarat, Uttar Pradesh and Rajasthan topped the tableaux category."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/chennai/story/bihar-migrant-worker-2-year-old-child-found-dead-chennai-annamalai-dmk-law-and-order-2859357-2026-01-28",
-      "headline": "Bihar man, his 2-year-old child found dead in Chennai, Annamalai slams DMK govtA migrant worker from Bihar and his two-year-old child were found dead in Chennai's Adyar area, sparking political outrage and concerns over law and order."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-denies-security-risks-after-india-recalls-diplomats-families-general-elections-glbs-2859409-2026-01-29",
+      "headline": "Bangladesh denies security risks after India recalls diplomats' family membersBangladesh's response came after New Delhi advised the families of Indian officials posted in Dhaka to return home as a precautionary step, citing security concerns ahead of the country's general elections scheduled for February 12."
     },
     {
       "sentiment": "positive",
@@ -306,21 +301,31 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ajit-pawar-plane-crash-demise-news-will-sunetra-pawar-be-the-accidental-matriarch-power-centre-ncp-maharashtra-politics-2859034-2026-01-28",
-      "headline": "Will Ajit's wife Sunetra emerge as the new Pawar centre of NCP?Ajit Pawar's death in an air crash on Wednesday has thrown the NCP into uncertainty. Attention, naturally, has shifted to Sunetra Pawar. Long seen away from frontline politics, the Rajya Sabha MP might now be at the centre of the Ajit Pawar faction. She is well-connected, has experience, and public sympathy."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-vizag-t20i-report-shivam-dube-mitchell-santner-2859345-2026-01-28",
+      "headline": "Shivam Dube's sixer-fest not enough as India's T20I freight train halts in VizagIndia vs New Zealand, 4th T20I: Shivam Dube's 15-ball fifty \u2014 a six-hitting freak show \u2014 was the lone bright spot for India on Tuesday in Visakhapatnam. Their impressive run of muscle-flexing performances came to an end as New Zealand successfully defended 215 to clinch a morale-boosting victory in the five-match series."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/stray-dog-hearing-supreme-court-raps-states-over-street-dog-rule-failures-2859361-2026-01-28",
-      "headline": "Building castles in air: Supreme Court raps states over street dog rule failuresStray dog case: While hearing the states' submissions on compliance with its earlier directives, the Supreme Court expressed dissatisfaction, saying they appeared to be indulging in \"storytelling.\""
+      "url": "https://www.indiatoday.in/world/story/france-supports-eu-listing-iran-irgc-terrorist-group-protesters-crackdown-sanctions-glbs-2859395-2026-01-29",
+      "headline": "France takes U-turn on Iran, backs EU listing of IRGC as terrorist organisationUntil earlier on Wednesday, Paris had remained hesitant to back the listing of the IRGC, despite pressure from several EU member states. French officials had warned that such a step could lead to a complete breakdown in diplomatic relations with Tehran."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/israel-news-prime-minister-benjamin-netanyahu-mobile-phone-camera-covered-cyber-attack-2859233-2026-01-28",
-      "headline": "Why the tapes on Netanyahu's mobile phone camera?An image of Israeli Prime Minister Benjamin Netanyahu using a mobile with tapes on the camera has sparked curiosity and questions. It is known that phone cameras can be hacked to spy. People are asking if the PM of Israel, a country with access to critical spying and anti-hacking software, has to tape phones, how safe are common folks."
+      "url": "https://www.indiatoday.in/world/story/massive-armada-heading-to-iran-hope-it-comes-to-table-and-make-a-deal-on-stopping-nukes-trump-warns-tehran-2859197-2026-01-28",
+      "headline": "US-Iran tensions escalate: Trump warns of far worse attack, Iran fires backTensions between the US and Iran escalated after President Donald Trump warned Tehran of a \"far worse\" attack over nuclear negotiations. Iran responded by saying it is open to dialogue but will defend itself \"like never before\" if provoked.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/uefa-champions-league-real-madrid-vs-benfica-psg-playoff-round-fc-barcelona-jose-mourinho-2859425-2026-01-29",
+      "headline": "Real Madrid, PSG forced into UEFA Champions League playoff: Full knockouts list Real Madrid and PSG face an unexpected detour after slipping into the Champions League playoff round. A final night, sparked by Mourinho's Benfica drama, reshaped Europe's knockout picture."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-shivam-dube-mindset-change-india-t20-utility-player-2859392-2026-01-29",
+      "headline": "Shivam Utlility Vehicle: How a mindset shift unlocked Dube's all-round beast mode Shivam Dube is slowly morphing himself into one of India's most dependable players in the T20I setup. With a mindset shift, defined role and improved bowling, Dube is showing his true all-round value ahead of the T20 World Cup 2026. "
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/pak-vs-aus-t20is-full-schedule-squad-details-livestreaming-info-all-you-need-to-know-2859394-2026-01-29",
@@ -369,12 +374,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sarfaraz-khan-ipl-csk-india-comeback-ms-dhoni-2859273-2026-01-28",
-      "headline": "Sarfaraz Khan eyes India comeback with strong IPL season for Chennai Super Kings Sarfaraz Khan believes his IPL stint with Chennai Super Kings can help revive his India ambitions, calling the opportunity to play alongside legends a crucial moment in his career."
+      "headline": "Sarfaraz Khan eyes India comeback with strong IPL season for Chennai Super KingsSarfaraz Khan believes his IPL stint with Chennai Super Kings can help revive his India ambitions, calling the opportunity to play alongside legends a crucial moment in his career."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-lions-stokes-moeen-ali-coaching-abu-dhabi-white-ball-series-2859260-2026-01-28",
-      "headline": "Coach Stokes? England captain joins Lions' coaching setup for Pakistan tour: Report Ben Stokes and Moeen Ali will be joining the England Lions backroom staff for their upcoming series against Pakistan Shaheens, according to the latest report. Stokes is recovering from a groin injury he suffered during the Ashes series. "
+      "headline": "Coach Stokes? England captain joins Lions' coaching setup for Pakistan tour: ReportBen Stokes and Moeen Ali will be joining the England Lions backroom staff for their upcoming series against Pakistan Shaheens, according to the latest report. Stokes is recovering from a groin injury he suffered during the Ashes series. "
     },
     {
       "sentiment": "negative",
@@ -465,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/australian-open-novak-djokovic-lorenzo-musetti-injury-2858956-2026-01-28",
       "headline": "Novak Djokovic survives major scare against Lorenzo MusettiAustralian Open: 10-time champion Novak Djokovic survived a major scare against Italy's Lorenzo Musetti on Wednesday, January 28. Ahead by 2 sets, Musseti pulled out of the competition due to a thigh injury."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/randal-kolo-muani-accident-tottenham-hotspur-thomas-frank-update-uefa-champions-league-vs-frankfurt-2858885-2026-01-28",
-      "headline": "Tottenham Hotspur and France forward Randal Kolo Muani involved in car crashTottenham forward Randal Kolo Muani was involved in a minor car accident while travelling for Champions League duty. Manager Thomas Frank confirmed the French striker is fine and expected to be available."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-t20-world-cup-rahul-dravid-rohit-sharma-2858879-2026-01-28",
-      "headline": "India favourites in T20 World Cup, but Dravid warns against one bad day in officeFormer India head coach Rahul Dravid believes that India start as the favourites in the T20 World Cup. However, Dravid has warned that one bad day can undo years of good work."
     }
   ],
   "education": [
