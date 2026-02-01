@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/budget/story/hooda-slams-union-budget-2025-26-discriminatory-haryana-empty-handed-2861459-2026-02-01",
+      "headline": "Hollow, disappointing: Bhupinder Hooda says Budget 2026 left Haryana empty-handedFormer Haryana CM Bhupinder Singh Hooda termed the Union Budget 2025\u201326 \"hollow and disappointing,\" alleging it discriminated against Haryana and offered no relief to the common man."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/budget/story/artificial-intelligence-emerging-technologies-transform-india-union-budget-nirmala-sitharaman-2861436-2026-02-01",
       "headline": "Budget: India AI mission gets big push. AI to boost governance, says SitharamanPresenting the Union Budget 2026\u201327, Finance Minister Nirmala Sitharaman highlighted the transformative role of artificial intelligence and other emerging technologies. Calling AI a \"force multiplier for better governance,\" she outlined plans for a full-stack, ethical and inclusive AI ecosystem."
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/budget/story/defence-budget-2026-hike-pakistan-china-threat-2861233-2026-02-01",
       "headline": "Silent in Budget speech, defence gets big firepower amid Pak, China threatDefence Budget 2026: The massive defence allocation signals the Modi government's continued focus on military readiness and modernisation amid twin threats from Pakistan and China, especially after the brief conflict with Islamabad last year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/budget/story/budget-2026-fo-speculative-derivatives-options-trading-to-get-expensive-stt-hike-curb-speculation-2861222-2026-02-01",
-      "headline": "Securities transaction tax on F&O trading hiked. What does it mean for investors?In the Budget, the government proposed an increase in the Securities Transaction Tax on several derivatives products. The Securities Transaction Tax on options premium has been raised from 0.1% to 0.15%. "
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/karan-kundrra-on-dating-tejasswi-love-is-not-what-you-see-on-social-media-2861450-2026-02-01",
+      "headline": "Karan Kundrra on dating Tejasswi: Love is not what you see on social media Karan Kundrra recently reflected on his relationship with Tejasswi Prakash. He emphasised that love is not always what is shown in social media and cinema."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/shazia-iqbal-slams-dhurandhar-inciting-hate-and-violence-is-in-its-dna-2861374-2026-02-01",
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/kiccha-sudeep-marks-30-years-kannada-cinema-gratitude-humility-2860934-2026-01-31",
       "headline": "Kichcha Sudeep marks 30 years in cinema, promises to work even harder Kannada star Kichcha Sudeep marked 30 years in the industry with a heartfelt message expressing thanks to fans, collaborators, and the Kannada film fraternity for their support and inspiration throughout his career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/akshay-kumar-endorses-rani-mukerji-mardaani-3-box-office-wildfire-india-2860897-2026-01-31",
-      "headline": "I loved it: Akshay Kumar praises 'goddess of acting' Rani Mukerji in Mardaani 3 Akshay Kumar has voiced his support for Rani Mukerji and her latest film, 'Mardaani 3', through a social media post. His support comes as the film is experiencing increasing popularity at the box office across India."
     }
   ],
   "general news": [
@@ -237,7 +237,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-under-19-world-cup-live-score-vaibhav-suryavanshi-sameer-minhas-2861204-2026-02-01",
-      "headline": "IND vs PAK, Live: India aim to extend momentum after breakthroughIND vs PAK, U-19 World Cup Live Score: Kanishk Chouhan gets the breakthrough that India were looking for. The question is now if they can get a batting collapse going their way to stay in this contest."
+      "headline": "IND vs PAK, Live: Ambrish gets 3rd strike for IndiaIND vs PAK, U-19 World Cup Live Score: Pakistan are showing no urgency to chase down the target in 33.3 overs and qualify for the semi-final of the tournament. Both Usman Khan and Farhan Yousaf are batting comfortably, trying to chase down the target in 50 overs. "
     },
     {
       "sentiment": "positive",
@@ -291,18 +291,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/india-weather-forecast-february-2-rain-snow-fog-imd-update-2026-2861458-2026-02-01",
+      "headline": "Western Disturbances to bring snow and rain to North India on MondayNorth India prepares for rain and snow on February 2 due to Western Disturbances. Dense fog will continue to affect visibility across Punjab, Haryana, and Delhi."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/pakistan-security-forces-kill-145-militants-balochistan-attacks-2861363-2026-02-01",
       "headline": "145 militants killed as Pakistan conducts combing ops after Balochistan attacksPakistan's security forces killed 145 militants following coordinated attacks across Balochistan. The operations highlight escalating violence and ongoing tensions with India over alleged militant support."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/union-budget-2026-state-wise-projects-infrastructure-igh-speed-rails-corridor-west-bengal-uttar-pradesh-kerala-tamil-nadu-assam-odisha-2861285-2026-02-01",
-      "headline": "High-speed rails, rare earths corridors, AI data centres: Which state got whatBudget 2026 unveils major projects for states including West Bengal, Tamil Nadu, Kerala, Assam, Uttar Pradesh, and more. Here's a state-wise look."
+      "url": "https://www.indiatoday.in/entertainment/television/story/why-cant-desi-reality-tv-create-a-uniquely-indian-show-2861038-2026-02-01",
+      "headline": "Copy, borrow, rehash: Why can't desi reality TV create a uniquely Indian show?Handcrafted ByOur Editors Reality TV in India is all about franchised foreign shows being rehashed in Hindi or local languages. It's time our production houses tried creating truly Indian concepts."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/why-cant-desi-reality-tv-create-a-uniquely-indian-show-2861038-2026-02-01",
-      "headline": "Copy, borrow, rehash: Why can't desi reality TV create a uniquely Indian show?Handcrafted ByOur Editors Reality TV in India is all about franchised foreign shows being rehashed in Hindi or local languages. It's time our production houses tried creating truly Indian concepts."
+      "url": "https://www.indiatoday.in/india/story/union-budget-2026-state-wise-projects-infrastructure-igh-speed-rails-corridor-west-bengal-uttar-pradesh-kerala-tamil-nadu-assam-odisha-2861285-2026-02-01",
+      "headline": "High-speed rails, rare earths corridors, AI data centres: Which state got whatBudget 2026 unveils major projects for states including West Bengal, Tamil Nadu, Kerala, Assam, Uttar Pradesh, and more. Here's a state-wise look."
     },
     {
       "sentiment": "positive",
@@ -313,14 +318,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/budget/story/did-budget-2026-announce-any-tax-relief-for-salaried-taxpayers-here-is-the-answer-2861368-2026-02-01",
       "headline": "Did Budget 2026 announce any tax relief for salaried taxpayers? Here's the answerIncome tax relief is always one of the most closely watched parts of the Union Budget, especially for salaried and middle-class taxpayers. As Budget 2026 was presented in Parliament, many were keen to see whether any changes were announced for those dependent on monthly salaries."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/budget-2026-27-list-of-17-cancer-drugs-exempted-from-customs-duty-2861309-2026-02-01",
-      "headline": "Budget 2026-27: List of 17 cancer drugs exempted from customs dutyIn a major relief for cancer patients, the Union Budget 2026-27 has exempted basic customs duty on 17 life-saving drugs. The move aims to make advanced cancer treatment more affordable and accessible in India."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-beats-novak-djokovic-australian-open-2026-nadal-tribute-2861453-2026-02-01",
+      "headline": "Novak Djokovic's moving shoutout to Rafael Nadal steals spotlight after Aus Open final Novak Djokovic paid an emotional tribute to Rafael Nadal during the Australian Open ceremony, honouring the 22-time Grand Slam champion who watched from the stands. Despite dominating the first set, Djokovic ultimately fell to Carlos Alcaraz, who completed a Career Grand Slam."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-88-year-record-career-grand-slam-history-aus-open-2861444-2026-02-01",
@@ -329,7 +334,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/delhi-capitals-vs-up-warriorz-wpl-2026-updates-jemimah-rodrigues-2861451-2026-02-01",
-      "headline": "Delhi Capitals vs UP Warriorz, Live Score: Warriorz, DC in race for Eliminator DC vs UPW, WPL 2026 Live Score: Delhi Capitals and UP Warriorz are aiming to secure their spots in the playoffs, while Mumbai Indians are keeping a close eye on the match, as their chances of qualifying for the Eliminator depend on its outcome."
+      "headline": "Delhi Capitals vs UP Warriorz, Live Score: Deepti, Knott steady UP after Lanning 0 DC vs UPW, WPL 2026 Live Score: Delhi Capitals have opted to bowl first in Vadodara. Shipra Giri, Deandra Dottin and Charli Knott have been included in the playing XI for the Giants. Both the teams are looking to qualify for the Eliminator with Mumbai Indians in contention. "
     },
     {
       "sentiment": "positive",
@@ -369,17 +374,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-miss-t20-world-cup-announce-new-domestic-tournament-2861217-2026-02-01",
-      "headline": "No T20 World Cup, no problem. Bangladesh rolls out their own domestic T20 Cup Following the ICC's decision to replace Bangladesh with Scotland for the ICC Men's T20 World Cup 2026, the Bangladesh Cricket Board has moved swiftly to address the gap, announcing the launch of a new domestic tournament\u2014the ODOMMO Bangladesh T20 Cup 2026."
+      "headline": "No T20 World Cup, no problem. Bangladesh rolls out their own domestic T20 CupFollowing the ICC's decision to replace Bangladesh with Scotland for the ICC Men's T20 World Cup 2026, the Bangladesh Cricket Board has moved swiftly to address the gap, announcing the launch of a new domestic tournament\u2014the ODOMMO Bangladesh T20 Cup 2026."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-under-19-world-cup-live-score-vaibhav-suryavanshi-sameer-minhas-2861204-2026-02-01",
-      "headline": "IND vs PAK, Live: India aim to extend momentum after breakthrough IND vs PAK, U-19 World Cup Live Score: Kanishk Chouhan gets the breakthrough that India were looking for. The question is now if they can get a batting collapse going their way to stay in this contest."
+      "headline": "IND vs PAK, Live: Ambrish gets 3rd strike for IndiaIND vs PAK, U-19 World Cup Live Score: Pakistan are showing no urgency to chase down the target in 33.3 overs and qualify for the semi-final of the tournament. Both Usman Khan and Farhan Yousaf are batting comfortably, trying to chase down the target in 50 overs. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/australian-open-carlos-alcaraz-vs-novak-djokovic-final-live-score-updates-melbourne-2861165-2026-02-01",
-      "headline": "Live: Carlos Alcaraz lifts trophy, Novak Djokovic thanks fans after an epic finalAustralian Open men's singles Live: Carlos Alcaraz has defeated Novak Djokovic in four sets to win his maiden Australian Open title, becoming the youngest man in the Open Era to complete the Career Grand Slam. Meanwhile, Novak Djokovic lost his first-ever Australian Open title.\r\n"
+      "headline": "Carlos Alcaraz lifts trophy, Novak Djokovic thanks fans after an epic finalAustralian Open men's singles Highlights: Carlos Alcaraz has defeated Novak Djokovic in four sets to win his maiden Australian Open title, becoming the youngest man in the Open Era to complete the Career Grand Slam. Meanwhile, Novak Djokovic lost his first-ever Australian Open title.\r\n"
     },
     {
       "sentiment": "positive",
@@ -465,16 +470,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-row-india-bangladesh-pakistan-ioc-olympics-bid-2860945-2026-01-31",
       "headline": "International Olympic Committee monitors India after T20 World Cup row: ReportThe 2026 T20 World Cup disco has put India's 2036 Olympic hosting ambitions under scrutiny, with the IOC unlikely to tolerate political tensions that risk boycotts by participating nations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-5th-t20i-playing-xi-ishan-kishan-axar-patel-sanju-samson-varun-chakravarthy-2860952-2026-01-31",
-      "headline": "Kishan, Patel return for 5th T20I as India finalise World Cup preparationIndia made three changes to their playing XI for the final T20I against New Zealand. Captain Suryakumar Yadav opted to bat first to test bowlers under dew ahead of the T20 World Cup 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/elena-rybakina-subtile-celebration-australian-open-title-beating-aryna-sabalenka-2860937-2026-01-31",
-      "headline": "Subtle over spectacle: Rybakina's calm celebration strikes a chord after winAustralian Open: Elena Rybakina marked her maiden Australian Open title at Melbourne Park with a restrained celebration, offering only a quiet fist pump. On Saturday, she defeated Aryna Sabalenka in three sets to avenge her loss in the 2023 final."
     }
   ],
   "education": [
