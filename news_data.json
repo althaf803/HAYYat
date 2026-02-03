@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shriya-saran-on-25-years-in-films-a-womans-work-is-always-questioned-2862123-2026-02-03",
+      "headline": "Shriya Saran on 25 years in films: A woman's work is always questioned Shriya Saran opened up about the constant pressure on women to prove themselves, the anxiety that comes with the creative process, and the need for strong support systems."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/love-story-trailer-revisits-john-f-kennedy-jr-and-carolyn-bessette-romance-2862086-2026-02-02",
       "headline": "Love Story trailer revisits John F Kennedy Jr and Carolyn Bessette's romance The new trailer for Love Story offers a look at the romance between John F Kennedy Jr and Carolyn Bessette, focusing on the challenges of fame, identity, and loss, as portrayed in Ryan Murphy's anthology series."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/palash-sen-knows-why-arijit-singh-quit-playback-talks-of-choosing-one-own-path-2861904-2026-02-02",
       "headline": "Palash Sen knows why Arijit Singh quit playback, talks of choosing one's own path Palash Sen, drawing on his own experience in the film industry, commented on Arijit Singh's recent announcement to stop film playback singing. The Maaeri singer narrated his experience of working in the film industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/celina-jaitly-15-year-marriage-abuse-divorce-proceedings-2861869-2026-02-02",
-      "headline": "Love can't fix what's broken: Celina Jaitly on 15 years of marriage Celina Jaitly's recent social media post outline her experience of a 15-year marriage marked by abuse, her reliance on writing for survival, and the legal actions initiated following her divorce filing against Peter Haag."
     }
   ],
   "general news": [
@@ -211,8 +211,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delighted-that-make-in-india-products-will-have-reduced-tariffs-to-18-pm-thanks-trump-for-trade-deal-2862085-2026-02-02",
-      "headline": "PM's big thanks to Trump after tariff cut: Unlocks immense opportunitiesPrime Minister Narendra Modi said that he had a \"wonderful\" conversation with US President Donald Trump, welcoming the decision to reduce tariffs on Made in India products to 18 percent."
+      "url": "https://www.indiatoday.in/world/us-news/story/india-zero-tariff-pledge-us-trade-deal-what-it-means-glbs-2862120-2026-02-03",
+      "headline": "Zero tariffs for US goods? Explaining India's big trade promise in Trump dealIf carried out, the move would mark a significant shift in India's long-standing trade approach, which has traditionally depended on protective measures to support domestic industries. It could open the door wider to US agricultural goods, energy supplies and manufactured products."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/final-us-tariffs-on-india-to-be-18-theres-technicalities-to-be-worked-out-sergio-gor-to-india-today-tv-2862102-2026-02-02",
-      "headline": "Final US tariffs to be 18%, technical issues remain, Sergio Gor tells India TodaySpeaking to India Today, Sergio Gor said he had played no direct role in the negotiations, crediting Donald Trump and Narendra Modi for driving the agreement forward through their strong personal relationship. He added that the final tariff rate will be set at 18 per cent."
+      "url": "https://www.indiatoday.in/business/story/us-india-trade-deal-finalised-pm-modi-trump-call-tariffs-cut-18-percent-2862114-2026-02-03",
+      "headline": "US, India seal trade deal after PM-Trump call: 5 things that changed overnightInstead of leaving the details to official statements, US President Donald Trump chose to spell out the trade deal himself, framing it as a result of personal diplomacy and immediate action."
     },
     {
       "sentiment": "positive",
@@ -236,8 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/us-india-trade-deal-finalised-pm-modi-trump-call-tariffs-cut-18-percent-2862114-2026-02-03",
-      "headline": "US, India seal trade deal after PM-Trump call: 5 things that changed overnightInstead of leaving the details to official statements, US President Donald Trump chose to spell out the trade deal himself, framing it as a result of personal diplomacy and immediate action."
+      "url": "https://www.indiatoday.in/india/story/delighted-that-make-in-india-products-will-have-reduced-tariffs-to-18-pm-thanks-trump-for-trade-deal-2862085-2026-02-02",
+      "headline": "PM's big thanks to Trump after tariff cut: Unlocks immense opportunitiesPrime Minister Narendra Modi said that he had a \"wonderful\" conversation with US President Donald Trump, welcoming the decision to reduce tariffs on Made in India products to 18 percent."
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/india-zero-tariff-pledge-us-trade-deal-what-it-means-glbs-2862120-2026-02-03",
-      "headline": "Zero tariffs for US goods? Explaining India's big trade promise in Trump dealIf carried out, the move would mark a significant shift in India's long-standing trade approach, which has traditionally depended on protective measures to support domestic industries. It could open the door wider to US agricultural goods, energy supplies and manufactured products."
+      "url": "https://www.indiatoday.in/world/story/final-us-tariffs-on-india-to-be-18-theres-technicalities-to-be-worked-out-sergio-gor-to-india-today-tv-2862102-2026-02-02",
+      "headline": "Final US tariffs to be 18%, technical issues remain, Sergio Gor tells India TodaySpeaking to India Today, Sergio Gor said he had played no direct role in the negotiations, crediting Donald Trump and Narendra Modi for driving the agreement forward through their strong personal relationship. He added that the final tariff rate will be set at 18 per cent."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/ours-will-be-greatest-of-all-donald-trump-eyes-india-gate-style-arch-for-washington-dc-2862040-2026-02-02",
+      "headline": "Trump shares picture of India Gate, then gives a messageThe post comes against the backdrop of Trump's plan to build a colossal new triumphal arch in the US capital to celebrate the 250th anniversary of American independence, which falls this year."
     },
     {
       "sentiment": "positive",
@@ -256,33 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ours-will-be-greatest-of-all-donald-trump-eyes-india-gate-style-arch-for-washington-dc-2862040-2026-02-02",
-      "headline": "Ours will be greatest of all: Trump eyes India Gate-style arch for Washington DCThe post comes against the backdrop of Trump's plan to build a colossal new triumphal arch in the US capital to celebrate the 250th anniversary of American independence, which falls this year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/travel/story/flying-to-singapore-from-india-you-could-be-stopped-before-take-off-under-new-border-rules-no-boarding-directives-2861802-2026-02-02",
-      "headline": "Singapore remains a top pick for Indians, but flying there just got tougherSingapore has been one of the most popular destinations on the Indian traveller's bucket list. And now there's a new law for entering the 'City in a Garden.' Scroll down to be well-informed before your trip to Singapore. "
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-al-nassr-vs-al-riyadh-saudi-pro-league-pif-controversy-strike-karim-benzema-2862126-2026-02-03",
+      "headline": "Why did Ronaldo not play in Al Nassr vs Al Riyadh? Controversy explainedCristiano Ronaldo's unexplained absence from Al Nassr's league clash has ignited strike rumours and exposed growing tensions behind the scenes. At stake is not fitness, but power, ambition, and his future in Saudi football itself."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/naravane-caravan-why-ex-army-chief-naravane-book-centre-of-rahul-gandhi-modi-government-face-off-narendra-modi-shah-2861886-2026-02-02",
       "headline": "Why ex-Army Chief Naravane's book is at centre of Rahul Gandhi-govt face-offAn unpublished book by former Army chief General MM Naravane has led to the Lok Sabha being adjourned as Leader of the Opposition, Rahul Gandhi, repeatedly tried to read out excerpts from an article on it. This is what Naravane's memoir, Four Stars of Destiny, is about, and why it hasn't been published yet."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/nation/story/rahul-gandhi-lok-sabha-clash-gen-naravane-memoir-doklam-galwan-debate-glbs-2862118-2026-02-03",
-      "headline": "Doklam or Galwan? What Rahul Gandhi actually said in Lok Sabha and why it mattersRahul Gandhi said the episode he was referring to involved Chinese tanks entering Indian territory and attempting to occupy a ridge in Doklam, drawing on what he described as excerpts from General Naravane's memoir cited in a magazine article."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/no-issue-in-fuel-control-switch-after-air-india-pilot-on-london-bengaluru-flight-flagged-cutoff-issue-boeing-2861990-2026-02-02",
-      "headline": "Fuel switch scare on London-Bengaluru Air India flight, airline grounds DreamlinerIn a statement, Air India said the matter has been communicated to the aviation regulator, the Directorate General of Civil Aviation (DGCA). It added that following a DGCA directive, fuel control switches on all Boeing 787 aircraft in its fleet were inspected, and no issues were found."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/will-sue-that-loser-donald-trump-fumes-after-trevor-noah-epstein-joke-at-grammys-2861856-2026-02-02",
-      "headline": "Will sue that loser: Trump fumes after Trevor Noah's Epstein joke at GrammysCalling Trevor Noah's remarks \"defamatory,\" Trump said he had never visited the island and questioned how the comedian could make such an accusation when, he claimed, not even the \"fake news media\" had dared to do so."
     },
     {
       "sentiment": "positive",
@@ -291,8 +276,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/no-issue-in-fuel-control-switch-after-air-india-pilot-on-london-bengaluru-flight-flagged-cutoff-issue-boeing-2861990-2026-02-02",
+      "headline": "Fuel switch scare on London-Bengaluru Air India flight, airline grounds DreamlinerIn a statement, Air India said the matter has been communicated to the aviation regulator, the Directorate General of Civil Aviation (DGCA). It added that following a DGCA directive, fuel control switches on all Boeing 787 aircraft in its fleet were inspected, and no issues were found."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/zendaya-robert-pattinsons-new-poster-for-the-drama-ignites-dangerous-chemistry-2862125-2026-02-03",
+      "headline": "Zendaya, Robert Pattinson's new poster for The Drama ignites dangerous chemistryZendaya and Robert Pattinson have set the internet abuzz after A24 unveiled a wedding-themed poster for The Drama, teasing the film's intense and unsettling tone ahead of its trailer release."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/after-icy-chills-western-disturbance-to-bring-rains-in-north-india-on-tuesday-2861995-2026-02-02",
       "headline": "After icy chills, western disturbance to bring rains on TuesdayThe IMD said the weather system is likely to cause scattered rainfall and snowfall across the Western Himalayan region, including Jammu and Kashmir, Ladakh, Himachal Pradesh, and Uttarakhand. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/us-news/story/will-sue-that-loser-donald-trump-fumes-after-trevor-noah-epstein-joke-at-grammys-2861856-2026-02-02",
+      "headline": "Will sue that loser: Trump fumes after Trevor Noah's Epstein joke at GrammysCalling Trevor Noah's remarks \"defamatory,\" Trump said he had never visited the island and questioned how the comedian could make such an accusation when, he claimed, not even the \"fake news media\" had dared to do so."
     },
     {
       "sentiment": "positive",
@@ -301,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/chappell-roan-maroon-mugler-gown-2026-grammys-fashion-activism-2861576-2026-02-02",
-      "headline": "Grammys 2026: Chappell Roan goes topless, pushes fashion limits on red carpetSinger Chappell Roan turned heads on the Grammys red carpet with a revealing burgundy Mugler dress, as she celebrates two major nominations and reflects on her journey in the music industry."
+      "url": "https://www.indiatoday.in/lifestyle/travel/story/flying-to-singapore-from-india-you-could-be-stopped-before-take-off-under-new-border-rules-no-boarding-directives-2861802-2026-02-02",
+      "headline": "Singapore remains a top pick for Indians, but flying there just got tougherSingapore has been one of the most popular destinations on the Indian traveller's bucket list. And now there's a new law for entering the 'City in a Garden.' Scroll down to be well-informed before your trip to Singapore. "
     },
     {
       "sentiment": "positive",
@@ -310,17 +310,27 @@
       "headline": "CEC made garbage of lies, misbehaved with us: Mamata Banerjee after SIR meetingMamata Banerjee, accompanied by Abhishek Banerjee and the families affected by SIR process in West Bengal, reached the ECI amid heightened security, with police deployment increased around the Commission's office."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/iran-news-journalist-claims-tehran-uses-rape-mutiliation-remove-uteruses-rip-off-scalps-to-crackdwon-on-protests-2862005-2026-02-02",
-      "headline": "Women raped, uterus removed to crush Iran protests, claims journalistA Tehran-born journalist has alleged that the Khamenei regime used extreme sexual violence as part of its crackdown on protesters in Iran. Michel Abdollahi claimed that Iranian forces used rape and mutilation, including removal of uteruses, to punish women protestors. "
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-pakistan-boycott-india-icc-punishment-ehsan-mani-2861928-2026-02-02",
+      "headline": "ICC can't punish Pakistan for boycotting India at T20 World Cup: Ex-chairmanFormer International Cricket Council chairman Ehsan Mani has said the ICC cannot punish Pakistan for boycotting its marquee ICC Men's T20 World Cup group-stage match against India, arguing that the decision was taken on government instructions and therefore leaves little scope for sanctions."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/never-recognised-so-called-court-of-arbitration-any-decision-is-illegal-india-on-indus-waters-treaty-order-2861973-2026-02-02",
-      "headline": "Arbitration court's order illegal: India slams Indus treaty decision favouring PakIndia said it has never formally recognised the existence of the \"so-called Court of Arbitration\" and emphasised that its creation under the Indus Waters Treaty was a \"serious breach.\" The Foreign Ministry said that any award or decision taken by the court is \"illegal.\""
+      "url": "https://www.indiatoday.in/world/story/pakistan-balochistan-liberation-army-woman-fidayee-fidayeen-suicide-attacker-viral-video-shoots-soldier-war-conflict-2861738-2026-02-02",
+      "headline": "Video: Baloch woman fidayeen rains bullets on Pak soldier, dies minutes laterA video of one of the woman 'fidayeen' (suicide) attackers of the Balochistan Liberation Army, killing a Pakistani soldier during a large-scale attack in the country's province, has gone viral on social media."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-pakistan-vs-india-boycott-full-drama-no-logic-harbhajan-singh-reacts-2862127-2026-02-03",
+      "headline": "Pakistan pulling off a drama with India boycott in T20 World Cup: Harbhajan Harbhajan Singh has torn into Pakistan's India-match boycott call, calling it staged drama. The former spinner challenged the PCB to hold its nerve and avoid another familiar U-turn at the T20 World Cup."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-al-nassr-vs-al-riyadh-saudi-pro-league-pif-controversy-strike-karim-benzema-2862126-2026-02-03",
+      "headline": "Why did Ronaldo not play in Al Nassr vs Al Riyadh? Controversy explained Cristiano Ronaldo's unexplained absence from Al Nassr's league clash has ignited strike rumours and exposed growing tensions behind the scenes. At stake is not fitness, but power, ambition, and his future in Saudi football itself."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/anil-chaudhary-clears-usman-tariq-bowling-action-controversy-australia-series-2862087-2026-02-02",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/tilak-varma-injury-comeback-scores-38-india-a-usa-t20-world-cup-warm-up-2861983-2026-02-02",
-      "headline": "T20 World Cup warm-up: Tilak Varma's brisk 38 sparks hopes of swift comeback Tilak Varma returned to competitive cricket after recovering from an abdominal injury. His strong performance raises hopes for India in the upcoming T20 World Cup but sparks selection challenges."
+      "headline": "T20 World Cup warm-up: Tilak Varma's brisk 38 sparks hopes of swift comebackTilak Varma returned to competitive cricket after recovering from an abdominal injury. His strong performance raises hopes for India in the upcoming T20 World Cup but sparks selection challenges."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/meg-lanning-return-wpl-2027-after-tough-up-warriorz-season-2861970-2026-02-02",
-      "headline": "Meg Lanning, fuelled with fire, confirms WPL 2027 return after horror season Meg Lanning has confirmed her return to the Women's Premier League in 2027 after a difficult season with UP Warriorz. Her comeback signals a strong desire to compete and lead despite recent challenges."
+      "headline": "Meg Lanning, fuelled with fire, confirms WPL 2027 return after horror seasonMeg Lanning has confirmed her return to the Women's Premier League in 2027 after a difficult season with UP Warriorz. Her comeback signals a strong desire to compete and lead despite recent challenges."
     },
     {
       "sentiment": "negative",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-pakistan-india-match-boycott-what-about-final-kevin-pietersen-r-ashwin-2861628-2026-02-02",
       "headline": "Boycott India match, but what about the final? Ex-cricketers question Pak stancePakistan's decision to boycott the India match has opened a bigger question. If the teams meet again later in the tournament, will Pakistan walk away from a World Cup final too?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wpl-delhi-capitals-vs-up-warriorz-reports-eliminator-qualified-playoffs-mumbai-indians-crash-out-2861621-2026-02-02",
-      "headline": "Delhi Capitals edge past UP Warriorz to book WPL 2026 Eliminator spot, MI bow outDelhi Capitals survived a late wobble to beat UP Warriorz and seal a WPL Eliminator berth. The five-wicket win also knocked defending champions Mumbai Indians out of the playoff race."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/premier-league-manchester-united-vs-fulham-casemiro-jamie-carragher-football-has-not-left-u-turn-2861602-2026-02-02",
-      "headline": "Football hasn't left Man United's Casemiro: Carragher makes U-turn after Fulham showCasemiro rolled back the years to run the show against Fulham. Jamie Carragher, once his harshest critic, admitted he was wrong as Manchester United's midfield general delivered a vintage, match-winning performance."
     }
   ],
   "education": [
