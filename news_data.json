@@ -103,6 +103,21 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/euphoria-review-strong-themes-uneven-storytelling-in-gunasekhars-social-drama-2864273-2026-02-06",
+      "headline": "Euphoria review: Strong themes, uneven storytelling in Gunasekhar's social dramaRelease Date:Fri Feb 06, 2026 Euphoria marks Gunasekhar's shift from visual spectacle to a hard-hitting social drama, but uneven execution keeps its powerful ideas from fully landing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mardaani-3-yrf-denies-claims-of-sensationalising-delhi-missing-girls-case-2864323-2026-02-06",
+      "headline": "Mardaani 3: YRF denies using reports of missing girls in Delhi to promote film Yash Raj Films responded to allegations that it used reports of missing girls in Delhi to amplify promotions for the film Mardaani 3, starring Rani Mukerji. It denied any deliberate sensationalism of the sensitive issue."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/steve-carell-returns-to-tv-with-hbo-campus-comedy-rooster-watch-trailer-2864293-2026-02-06",
+      "headline": "Steve Carell returns to TV with HBO campus comedy Rooster. Watch trailer HBO's new comedy series Rooster, starring Steve Carell and Charly Clive, is set to premiere on 8 March and will explore the dynamics between an author and his daughter on a college campus."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/rajinikanth-charity-controversy-lenin-bharathi-fake-philanthropist-sanitisation-worker-2864256-2026-02-06",
       "headline": "Director Lenin Bharathi labels Rajinikanth 'fake philanthropist' over charity act Filmmaker Lenin Bharathi has criticised Rajinikanth calling him a 'fake philanthropist' after gifting a gold chain to a sanitation worker. "
@@ -181,28 +196,13 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/story/ghooskhor-pandat-row-manoj-bajpayee-stresses-respect-for-public-sentiment-2864073-2026-02-06",
       "headline": "Manoj Bajpayee on Ghooskhor Pandat title row: This was never about a community Amid the backlash over the Ghooskhor Pandat title, actor Manoj Bajpayee issued a statement emphasising respect for public sentiment, and explained that his role was rooted in character and storytelling rather than commentary on any community."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/zayn-malik-konnakol-tour-announced-india-not-part-of-the-list-2864031-2026-02-06",
-      "headline": "Zayn Malik's Konnakol tour announced, India not part of the list British pop star Zayn Malik has announced his fifth studio album, Konnakol, with a release date of April 17. The tour excludes India despite strong South Asian musical influences, sparking disappointment among fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/konkona-sen-sharma-casts-aditi-rao-hydari-barun-sobti-in-amazon-prime-comedy-series-2864035-2026-02-06",
-      "headline": "Aditi Rao Hydari, Barun Sobti to lead Konkona Sen Sharma's 1st web series: Report Konkona Sen Sharma is directing her first long-form digital comedy series starring Aditi Rao Hydari and Barun Sobti. The contemporary romantic comedy is set in South Delhi and is expected to premiere by late 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/vadh-2-review-sanjay-mishra-neena-gupta-try-hard-to-elevate-a-tame-thriller-2863945-2026-02-06",
-      "headline": "Vadh 2 review: Sanjay Mishra, Neena Gupta try hard to elevate a tame thrillerRelease Date:Fri Feb 06, 2026 Vadh 2 benefits from its prison setting and dependable performances, but a familiar plot and uneven storytelling prevent it from delivering the tension it promises."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/explosion-at-islamabads-imam-bargah-mosque-casualties-feared-2864152-2026-02-06",
-      "headline": "31 killed, 169 injured in suicide attack in Islamabad during Friday prayersThe blast occurred while worshippers were offering Friday prayers at a Shia imambara on the outskirts of Islamabad. Videos from the site showed severed limbs strewn across the area, as locals and victims' family members gathered, desperately searching for their loved ones."
+      "headline": "50 killed, 169 injured in suicide attack in Islamabad during Friday prayersThe blast occurred while worshippers were offering Friday prayers at a Shia imambara on the outskirts of Islamabad. Videos from the site showed severed limbs strewn across the area, as locals and victims' family members gathered, desperately searching for their loved ones."
     },
     {
       "sentiment": "positive",
@@ -211,8 +211,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-elections-bnp-tarique-rahman-jamaat-india-poll-manifesto-2864222-2026-02-06",
-      "headline": "Bangladesh elections: What political parties promised on India, HindusThe February 12 Bangladesh elections will see a direct clash between Tarique Rahman's Bangladesh Nationalist Party (BNP) and the Jamaat. Both parties released their poll manifestos this week, outlining their stance towards India and Hindus."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mardaani-3-yrf-denies-claims-of-sensationalising-delhi-missing-girls-case-2864323-2026-02-06",
+      "headline": "Mardaani 3: YRF denies using reports of missing girls in Delhi to promote filmYash Raj Films responded to allegations that it used reports of missing girls in Delhi to amplify promotions for the film Mardaani 3, starring Rani Mukerji. It denied any deliberate sensationalism of the sensitive issue."
     },
     {
       "sentiment": "negative",
@@ -227,7 +227,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/u19-world-cup-final-live-score-india-vs-england-harare-updates-2864019-2026-02-06",
-      "headline": "IND vs ENG final Live: RS Ambrish removes Moores earlyIndia (IND) vs England (ENG) Live Score, U19 World Cup final: ENG (41/1 in 8 ov) India have struck early with the new ball as RS Ambrish made Joseph Moores drag one back onto his stumps. The required run rate is cilimbing for England as they n"
+      "headline": "IND vs ENG final Live: Devendran takes India to brink of winIndia (IND) vs England (ENG) Live Score, U19 World Cup final: ENG (184/7 in 23 ov), chasing 412, India are just three wickets away from clinching their sixth Under-19 World Cup title as Ayush Mhatre and Deepesh Devendran back-to-back double-wicket overs have piled on the misery on England."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-elections-bnp-tarique-rahman-jamaat-india-poll-manifesto-2864222-2026-02-06",
+      "headline": "Bangladesh elections: What political parties promised on India, HindusThe February 12 Bangladesh elections will see a direct clash between Tarique Rahman's Bangladesh Nationalist Party (BNP) and the Jamaat. Both parties released their poll manifestos this week, outlining their stance towards India and Hindus."
     },
     {
       "sentiment": "positive",
@@ -236,13 +241,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/delhi-man-dies-after-falling-into-jal-board-pit-family-alleges-negligence-2864058-2026-02-06",
-      "headline": "Delhi man falls to death in open Jal Board pit, 3 officials suspendedA young man from Delhi's Rohini went missing during his return home, leading to a frantic overnight search by his family and police. He was found dead in an uncovered water board pothole in Janakpuri. The Delhi Jal Board has suspended three officials following an initial probe. "
+      "url": "https://www.indiatoday.in/world/us-news/story/dhs-homeland-security-worst-of-the-worst-criminals-list-89-indian-offenders-names-donald-trump-2864171-2026-02-06",
+      "headline": "ICE's Worst of the Worst list has 89 Indians, most convicted of financial fraudThe US' Department of Homeland Security has released a database listing immigrants arrested by ICE and convicted for a variety of offences. The database, which has at least 25,000 entries, also lists the names of 89 India offenders arrested for crimes ranging from financial fraud to sexual offences. "
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/dhs-homeland-security-worst-of-the-worst-criminals-list-89-indian-offenders-names-donald-trump-2864171-2026-02-06",
-      "headline": "ICE's Worst of the Worst list has 89 Indians, most convicted of financial fraudThe US' Department of Homeland Security has released a database listing immigrants arrested by ICE and convicted for a variety of offences. The database, which has at least 25,000 entries, also lists the names of 89 India offenders arrested for crimes ranging from financial fraud to sexual offences. "
+      "url": "https://www.indiatoday.in/india/story/delhi-man-dies-after-falling-into-jal-board-pit-family-alleges-negligence-2864058-2026-02-06",
+      "headline": "Delhi man falls to death in open Jal Board pit, 3 officials suspendedA young man from Delhi's Rohini went missing during his return home, leading to a frantic overnight search by his family and police. He was found dead in an uncovered water board pothole in Janakpuri. The Delhi Jal Board has suspended three officials following an initial probe. "
     },
     {
       "sentiment": "positive",
@@ -256,13 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-hypocrisy-red-carpet-world-bank-chief-ajay-banga-india-t20-match-boycott-2863982-2026-02-06",
-      "headline": "Pak plays cricket politics, drops it for dollars from India-born World Bank headPakistan has decided to boycott the T20 World Cup match against India. However, on the other hand, it has rolled out the red carpet for Indian-origin World Bank chief Ajay Banga. Pakistan's mehman nawazi for Banga was not for nothing. We explain the reasons behind it."
+      "url": "https://www.indiatoday.in/history-of-it/story/tawang-integration-india-75-years-story-major-bob-khathing-ralengnao-1951-frontier-peaceful-expedition-northeast-2863753-2026-02-06",
+      "headline": "As Mao marched, India won Tawang without firing even a shot. Thanks to Bob KhatingIn the eastern Himalayas, Tawang used to be a loosely administered frontier region even after the 1914 Shimla Convention placed it in the British-Indian territory. Mao Zedong's annexation of Tibet in 1950 rang alarm bells for India. Then, Major Bob Khathing Ralengnao, a Manipuri Naga officer, achieved what the British could not. He hoisted the Indian Tricolour in Tawang on February 14, 1951, and integrated it with India, without firing a single shot."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/tawang-integration-india-75-years-story-major-bob-khathing-ralengnao-1951-frontier-peaceful-expedition-northeast-2863753-2026-02-06",
-      "headline": "As Mao marched, India won Tawang without firing even a shot. Thanks to Bob KhatingIn the eastern Himalayas, Tawang used to be a loosely administered frontier region even after the 1914 Shimla Convention placed it in the British-Indian territory. Mao Zedong's annexation of Tibet in 1950 rang alarm bells for India. Then, Major Bob Khathing Ralengnao, a Manipuri Naga officer, achieved what the British could not. He hoisted the Indian Tricolour in Tawang on February 14, 1951, and integrated it with India, without firing a single shot."
+      "url": "https://www.indiatoday.in/world/story/pakistan-hypocrisy-red-carpet-world-bank-chief-ajay-banga-india-t20-match-boycott-2863982-2026-02-06",
+      "headline": "Pak plays cricket politics, drops it for dollars from India-born World Bank headPakistan has decided to boycott the T20 World Cup match against India. However, on the other hand, it has rolled out the red carpet for Indian-origin World Bank chief Ajay Banga. Pakistan's mehman nawazi for Banga was not for nothing. We explain the reasons behind it."
     },
     {
       "sentiment": "positive",
@@ -276,13 +281,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/is-jeffrey-epstein-alive-or-dead-sparked-conspiracy-theory-jail-tier-entry-video-logs-cell-investigation-trump-2864102-2026-02-06",
-      "headline": "Is Epstein alive? Conspiracy theories get new life after release of filesEven years after his death, Jeffrey Epstein is still stoking conspiracy theories. From viral images to newly released documents, there are claims that the convicted sex offender who supplied minor girls to elite clients might still be alive. While official probes said he died by suicide, security lapses and contradictions in prison records are fuelling claims."
+      "url": "https://www.indiatoday.in/world/story/pakistan-news-basant-lahore-2026-kite-flying-festival-punjab-cm-maryam-nawaz-market-hotel-booking-concert-2864100-2026-02-06",
+      "headline": "Basant makes a stunning return to Pak's Lahore after a two-decade banAfter a 19-year ban, Basant festivities have returned to Lahore and set the city abuzz. Rooftops in the Pakistani city have come alive again with DJ music and hotels in Androon Lahore are fully booked. The Lahore sky is crowded with kites as the Maryam Nawaz government allowed three-day celebrations and promoted the festival."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-news-basant-lahore-2026-kite-flying-festival-punjab-cm-maryam-nawaz-market-hotel-booking-concert-2864100-2026-02-06",
-      "headline": "Basant makes a stunning return to Pak's Lahore after a two-decade banAfter a 19-year ban, Basant festivities have returned to Lahore and set the city abuzz. Rooftops in the Pakistani city have come alive again with DJ music and hotels in Androon Lahore are fully booked. The Lahore sky is crowded with kites as the Maryam Nawaz government allowed three-day celebrations and promoted the festival."
+      "url": "https://www.indiatoday.in/world/story/is-jeffrey-epstein-alive-or-dead-sparked-conspiracy-theory-jail-tier-entry-video-logs-cell-investigation-trump-2864102-2026-02-06",
+      "headline": "Is Epstein alive? Conspiracy theories get new life after release of filesEven years after his death, Jeffrey Epstein is still stoking conspiracy theories. From viral images to newly released documents, there are claims that the convicted sex offender who supplied minor girls to elite clients might still be alive. While official probes said he died by suicide, security lapses and contradictions in prison records are fuelling claims."
     },
     {
       "sentiment": "positive",
@@ -296,28 +301,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/ai-impact-on-it-jobs-in-tier-2-tier-3-cities-fresher-hiring-model-disrupted-2864202-2026-02-06",
+      "headline": "AI is breaking India's IT fresher pipeline, Tier-2 and Tier-3 talent hit hardestAI is tearing apart the decades-old IT fresher pipeline that Tier-2 and Tier-3 India depended on, experts warn. As automation eats routine work and hiring shifts to specialised roles, young engineers are squeezed. The fix isn't more courses; it's judgment, critical thinking, and AI-powered problem solving."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/bitcoin-crash-wipes-2-trillion-what-triggered-biggest-crypto-slump-since-trumps-election-2864179-2026-02-06",
       "headline": "Bitcoin crash stuns markets. Decoding biggest crypto slump since Trump electionBitcoin has witnessed one of its sharpest corrections in recent years, wiping out more than $2 trillion from the global cryptocurrency market in a single day. The fall is the steepest since Donald Trump's election. It comes amid rising global risk aversion, weakness in technology and AI stocks, and sustained institutional selling pressure.\u00a0"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/study-abroad/story/why-europe-is-emerging-as-top-study-visa-and-career-destination-for-indian-students-2863409-2026-02-05",
-      "headline": "Is Europe the escape route for Indians hit by tough western visa rules?The India-EU FTA and EU Legal Gateway are quietly transforming study-abroad opportunities by creating stronger links between education and employment. These initiatives aim to improve recognition of academic qualifications, simplify access to post-study work pathways, and enhance workforce mobility across European countries, making Europe an increasingly attractive and career-focused destination for Indian students."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/lashkar-terrorist-shake-delhi-agra-fire-kashmir-exposes-pakistan-2864140-2026-02-06",
-      "headline": "Will shake Delhi: Lashkar's open warning blows lid off Pakistan's terror nexusWhat is of particular concern is that the open call for terrorism by the Lashkar terrorist was delivered not from hiding or behind the camera, but from a public platform in Lahore."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/missing-people-case-delhi-girls-missing-delhi-police-incorrect-paid-promotion-2864001-2026-02-06",
-      "headline": "Delhi Police denies surge in missing girls, BJP alleges paid campaign to push filmDelhi Police has dismissed viral claims of a surge in missing girls, alleging paid promotion behind the panic after reports claimed a massive surge in missing people cases in the national capital in January. "
+      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-pir-panjal-remark-bjp-controversy-protests-2864092-2026-02-06",
+      "headline": "What is the Pir Panjal row that has rocked J&KPir Panjal row: BJP leader Sunil Sharma has stirred a hornet's nest by claiming that there is no such region as Pir Panjal in Jammu and Kashmir. Why has it triggered a controversy? Why has it become an emotive issue in J&K?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/ai-impact-on-it-jobs-in-tier-2-tier-3-cities-fresher-hiring-model-disrupted-2864202-2026-02-06",
-      "headline": "AI is breaking India's IT fresher pipeline, Tier-2 and Tier-3 talent hit hardestAI is tearing apart the decades-old IT fresher pipeline that Tier-2 and Tier-3 India depended on, experts warn. As automation eats routine work and hiring shifts to specialised roles, young engineers are squeezed. The fix isn't more courses; it's judgment, critical thinking, and AI-powered problem solving."
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/gen-z-millennial-iq-debate-is-gen-z-first-generation-not-smarter-than-parents-2863684-2026-02-06",
+      "headline": "I am a Gen Z and yes, Millennials might actually be smarter than usThe IQ debate has put Gen Z and Millennials side by side. Millennials grew up with limited technology and relied more on memory and focus, while Gen Z was shaped by constant digital access. Cognitive records suggest this shift matters, with Gen Z emerging as the first generation to score lower than its parents in attention, memory, problem-solving, and overall IQ."
     }
   ],
   "sports": [
@@ -369,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/u19-world-cup-final-live-score-india-vs-england-harare-updates-2864019-2026-02-06",
-      "headline": "IND vs ENG final Live: RS Ambrish removes Moores early India (IND) vs England (ENG) Live Score, U19 World Cup final: ENG (41/1 in 8 ov) India have struck early with the new ball as RS Ambrish made Joseph Moores drag one back onto his stumps. The required run rate is cilimbing for England as they n"
+      "headline": "IND vs ENG final Live: Devendran takes India to brink of win India (IND) vs England (ENG) Live Score, U19 World Cup final: ENG (184/7 in 23 ov), chasing 412, India are just three wickets away from clinching their sixth Under-19 World Cup title as Ayush Mhatre and Deepesh Devendran back-to-back double-wicket overs have piled on the misery on England."
     },
     {
       "sentiment": "positive",
