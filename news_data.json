@@ -2,6 +2,21 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-gdp-to-grow-64-percent-in-fy27-fastest-among-g20-nations-moodys-2865355-2026-02-09",
+      "headline": "India's GDP to grow 6.4% in FY27, fastest among G-20 nations: Moody'sThe global rating agency said steady economic growth will create a solid base for financial stability and support credit demand across sectors."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-rises-rs-3000-silver-up-rs-13000-will-prices-go-up-further-2865319-2026-02-09",
+      "headline": "Gold rises Rs 3,000, silver up Rs 13,000: Will prices go up further?A sudden spike in gold and silver prices has put bullion back in the spotlight. The rally has shifted focus to the next big question: are prices set to rise even further?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/think-budget-2026-ignored-the-middle-class-heres-what-you-missed-2864201-2026-02-09",
+      "headline": "Think the middle class got nothing in Budget 2026? Here are the hidden gainsMany middle-class taxpayers finished listening to Budget 2026 with a sense of disappointment. No big announcements, no instant tax relief. But look closer, and the Budget reveals a series of quieter reforms that could meaningfully ease everyday financial pressures."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/why-is-stock-market-rising-today-reasons-sensex-nifty-jump-fii-return-sbi-share-rise-india-us-trade-deal-2865276-2026-02-09",
       "headline": "Sensex jumps 500 points: 3 reasons why stock market is rising todayThe S&P BSE Sensex was trading 491.04 points higher at 84,071.44, while the NSE Nifty50 gained 168.40 points to trade at 25,862.10. The rise came after a mix of positive global cues, strong buying by foreign investors, and sharp gains in PSU banking stocks."
     },
@@ -84,24 +99,84 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/us-india-release-framework-for-interim-trade-deal-2864482-2026-02-07",
       "headline": "India, US unveil interim trade pact; cut tariffs, open $30 trillion marketThe India-US trade deal marks a reset in trade ties, cutting Trump tariffs to 18 per cent and setting the stage for a sweeping bilateral deal amid geopolitical recalibrations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/us-stocks-hit-historic-milestone-as-dow-jones-crosses-50000-points-for-first-time-ever-2864480-2026-02-07",
-      "headline": "US stocks hit historic milestone as Dow crosses 50,000 points for first timeUS stocks surged Friday as tech shares rebounded and bitcoin steadied, pushing the S&P 500, Dow and Nasdaq sharply higher despite lingering worries over heavy AI spending and market volatility."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/companies/story/google-ai-wave-q4-result-cross-400-billion-in-annual-revenue-ceo-sundar-pichai-gemini-cloud-services-2864278-2026-02-06",
-      "headline": "How Google rode the AI wave to cross $400 billion in annual revenue for 1st timeGoogle said that the Gemini app alone has crossed 750 million monthly active users, showing that AI adoption is no longer limited to developers or businesses."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/ipo/story/fractal-analytics-aye-finance-ipos-to-open-next-week-what-investors-should-know-2864265-2026-02-06",
-      "headline": "Fractal Analytics, Aye Finance IPOs to open next week: What investors should knowInvestors will have two fresh IPO opportunities next week as Fractal Analytics and Aye Finance open their public issues on February 9. The offerings span technology and finance, drawing attention from those looking to diversify their portfolios."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kendall-jenner-attends-super-bowl-2026-levis-stadium-bad-bunny-halftime-show-2865340-2026-02-09",
+      "headline": "Kendall Jenner attends ex Bad Bunny's halftime show at Super Bowl Kendall Jenner's Super Bowl appearance ahead of Bad Bunny's halftime performance sparked fresh chatter online. Here's why it caught attention."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/usha-uthup-praises-rambha-ho-comeback-in-dhurandhar-calls-it-fabulous-2865358-2026-02-09",
+      "headline": "Usha Uthup praises Rambha Ho's comeback in Dhurandhar, calls it fabulous Usha Uthup welcomed the rehashed version of her iconic song Rambha Ho in Dhurandhar, saying she was happy to see the track return with renewed popularity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/director-prem-files-complaint-against-producer-kanakapura-srinivas-derogatory-remarks-kannada-film-industry-2865306-2026-02-09",
+      "headline": "Director Prem files complaint against producer Srinivas over alleged insult Director Prem has formally filed a complaint against producer Kanakapura Srinivas after claiming Srinivas made highly derogatory statements at a recent film event, sparking controversy within the Kannada film community."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-craves-calm-in-abu-dhabi-ahead-of-dhurandhar-the-revenge-release-2865325-2026-02-09",
+      "headline": "Ranveer Singh craves calm in Abu Dhabi ahead of Dhurandhar: The Revenge release Ranveer Singh admitted that he craves for moments of serenity and calmness. Ahead of the release of Dhurandhar: The Revenge, he emphasised on the need to reconnect with his passions.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/sunil-grover-meriyaan-zulfaan-parody-viral-kapil-show-ap-dhillon-2865327-2026-02-09",
+      "headline": "After Baby Slowly Slowly, Sunil Grover drops another banger Meriyaan Zulfaan. Watch Sunil Grover's new parody song Meriyaan Zulfaan on hair loss has become a viral hit. His performance on The Great Indian Kapil Show left the audience and guests in splits."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ayesha-khan-calls-out-ai-misuse-says-morphed-content-is-becoming-normalised-2865342-2026-02-09",
+      "headline": "Ayesha Khan calls out AI misuse, says morphed content is becoming normalised Ayesha Khan spoke out against the misuse of artificial intelligence after morphed images and videos of her surfaced online, calling the trend \"very scary.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/shekhar-kapur-revisits-masoom-unlikely-journey-to-stardom-in-reflective-post-2865310-2026-02-09",
+      "headline": "Only two people watched Masoom on release day, recalls director Shekhar Kapur Shekhar Kapur reflected on the difficult opening days of his debut film Masoom, the hostile response from black marketeers, and how the film's fortunes changed unexpectedly, as he prepares for its spiritual sequel."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/prakash-raj-removed-from-sandeep-reddy-vangas-spirit-due-to-heated-argument-report-2865316-2026-02-09",
+      "headline": "Prakash Raj removed from Sandeep Vanga's Spirit due to heated argument: Report Reports suggest actor Prakash Raj is no longer part of the upcoming film Spirit due to disagreements with director Sandeep Reddy Vanga, leading to speculation about changes in the cast and production schedule."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/music/story/why-did-trump-criticise-bad-bunnys-super-bowl-show-of-history-identity-culture-2865308-2026-02-09",
+      "headline": "Why Trump slammed Bad Bunny's Super Bowl show - history, identity, culture explained Bad Bunny's Super Bowl halftime show was historic, not just for its music, but for what it represented. From Puerto Rican life to Latin American history, the performance sparked a political backlash from Donald Trump that revealed deeper anxieties around culture, language and belonging in America."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/konkona-sen-sharma-netflix-accused-trust-betrayal-sexual-misconduct-release-2865300-2026-02-09",
+      "headline": "Netflix announces Konkona Sen Sharma, Pratibha Rannta's Accused. Release date out Konkona Sen Sharma and Pratibha Rannta star in Netflix's Accused, premiering February 27. The film examines trust and betrayal amid serious allegations, raising complex moral questions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-producer-compares-films-success-to-sholay-no-greater-accolade-than-this-2865311-2026-02-09",
+      "headline": "Dhurandhar producer: After Sholay, can't think of a film as successful Producer Jyoti Deshpande compared the historic success of Dhurandhar to Sholay after the film crossed Rs 1000 crore at the domestic box office."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/music/story/bad-bunny-super-bowl-grammy-moment-liam-conejo-ramos-speculation-2865292-2026-02-09",
+      "headline": "Fact Check: Was boy in Bad Bunny's Super Bowl show ICE-detained Liam Conejo? Singer Bad Bunny's Super Bowl halftime show triggered an emotional theory across social media. A child, a Grammy and a viral claim. Here's what actually happened.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/leonardo-dicaprio-tobey-maguire-dance-off-turns-super-bowl-into-a-party-2865264-2026-02-09",
+      "headline": "Leonardo DiCaprio, Tobey Maguire's dance-off turns Super Bowl into a party Leonardo DiCaprio and Tobey Maguire were seen celebrating at a private Super Bowl party in San Francisco, surprising fans with their energy as they enjoyed a live performance by Ice Cube just hours before the big game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/project-hail-mary-final-trailer-ryan-gosling-and-his-alien-friend-try-to-save-earth-2865261-2026-02-09",
+      "headline": "Project Hail Mary final trailer: Ryan Gosling and his alien friend try to save earth Ryan Gosling and his alien friend try to save the earth from extinction in new science-fiction film, Project Hail Mary. The movie is based on Andy Weir's bestselling novel, titled The Martian."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/patriot-movie-fahadh-faasil-mohanlal-mammootty-release-april-23-2865267-2026-02-09",
+      "headline": "Fahadh Faasil shares major update about his role in Mammootty-Mohanlal's Patriot Fahadh Faasil has revealed that he will portray the antagonist in Mahesh Narayanan's film Patriot, which also stars Malayalam cinema icons Mohanlal and Mammootty. The film is set for release on April 23."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/netflix-teases-cliff-booths-next-chapter-with-brad-pitt-back-in-form-watch-here-2865229-2026-02-09",
@@ -121,103 +196,38 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/krrish-4-shooting-pushed-as-hrithik-roshan-aditya-chopra-discuss-budget-report-2865231-2026-02-09",
       "headline": "Krrish 4 shooting pushed as Hrithik Roshan-Aditya Chopra discuss budget: Report Significant budget disagreements between Hrithik Roshan and producer Aditya Chopra seem to have paused Krrish 4. The film was originally expected to begin filming later this year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/new-update-on-ranveer-singhs-dhurandhar-the-revenge-trailer-2865220-2026-02-09",
-      "headline": "New update on Ranveer Singh's Dhurandhar: The Revenge trailer Dhurandhar: The Revenge is gearing up for a grand trailer launch soon. The makers are planning a large-scale promotional push following the massive success of the first film. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/border-2-box-office-collection-day-17-detailed-report-new-record-sunny-deols-2nd-rs-300-crore-film-after-gadar-2-2865203-2026-02-09",
-      "headline": "Border 2 box office Day 17: Sunny Deol's 2nd Rs 300 crore film after Gadar 2\u00a0 Sunny Deol created a new record as Border 2 finished its third weekend run at the box office in India. The film has become the second Rs 300 crore grosser for Sunny, and first for Varun Dhawan. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/story/donald-trump-calls-bad-bunnys-super-bowl-performance-worst-ever-and-a-slap-in-the-face-to-us-2865194-2026-02-09",
-      "headline": "A slap in the face to US: Trump calls Bad Bunny's Super Bowl act worst ever US President Donald Trump has strongly criticised Bad Bunny's Super Bowl halftime show. He voiced concerns about the performance's content and its representation of American values."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/sunny-deol-kill-director-nikhil-nagesh-bhatt-team-up-for-action-project-report-2865193-2026-02-09",
-      "headline": "Sunny Deol, Kill director Nikhil Nagesh Bhatt team up for action project: Report Sunny Deol is set to star in a new action thriller directed by Nikhil Nagesh Bhatt, produced by a major South Indian studio and a well-known Hindi producer. The actor's latest release, Border 2, is still running in theatres."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/bad-bunny-headlines-super-bowl-halftime-with-first-spanish-led-set-lady-gaga-joins-2865171-2026-02-09",
-      "headline": "Bad Bunny headlines Super Bowl halftime with first Spanish-led set, Lady Gaga joins Bad Bunny was joined by Lady Gaga, Ricky Martin and other stars in a Super Bowl halftime show focused on Latin American culture and inclusivity, with direct calls for unity and love amid political tensions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shakti-mohan-says-dancers-have-no-fixed-hours-recalls-18-hour-workdays-2864200-2026-02-09",
-      "headline": "Shakti Mohan says dancers have no fixed hours, recalls 18-hour workdays Dancer-choreographer Shakti Mohan spoke about the realities of long working hours in the entertainment industry. In an exclusive interview, she also spoke about her journey after winning Dance India Dance, her dynamics with her sisters, and the changing landscape of dance opportunities in India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-wraps-varanasi-schedule-in-hyderabad-promotes-the-bluff-in-los-angeles-2865179-2026-02-09",
-      "headline": "Priyanka Chopra jets off to Los Angeles, carries a piece of Hyderabad with her After completing her schedule for Varanasi in Hyderabad, Priyanka Chopra left to Los Angeles to promote her upcoming action thriller, The Bluff, taking with her a piece of the city."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kim-kardashian-lewis-hamilton-make-relationship-official-super-bowl-2026-2865170-2026-02-09",
-      "headline": "Kim Kardashian, Lewis Hamilton confirm romance with Super Bowl debut. Viral pics Kim Kardashian and Lewis Hamilton seemed to have hard-launched their relationship public during Super Bowl LX at Levi's Stadium in California, marking their first official outing as a couple after recent travels together."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/arijit-singh-returns-to-the-stage-in-kolkata-days-after-quitting-playback-singing-2865169-2026-02-09",
-      "headline": "Arijit Singh returns to the stage in Kolkata days after quitting playback singing Singer Arijit Singh performed live in Kolkata for the first time since revealing he will no longer take up new playback singing assignments, joining Anoushka Shankar and Bickram Ghosh on stage and moving fans with his performance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/amid-jana-nayagan-row-vijay-attends-wedding-in-chennai-alongside-ys-jagan-reddy-pics-2865167-2026-02-09",
-      "headline": "Amid Jana Nayagan row, Vijay attends wedding in Chennai alongside Jagan Reddy. Pics Actor-politician Vijay made an appearance at a high-profile wedding in Chennai on Sunday, interacting warmly with guests and fans.  He also posed and engaged in conversations with YSR Congress Party Chief Jagan Reddy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sonam-kapoor-baby-shower-look-champions-effortless-indianwear-inside-pics-2865164-2026-02-09",
-      "headline": "Sonam Kapoor's baby shower look champions effortless Indianwear. Inside pics Sonam Kapoor, expecting her second child with Anand Ahuja, hosted an elegant godh bharai ceremony at her residence, marked by her distinctive maternity style and attended by figures from the film and fashion industries."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/brooklyn-beckham-nicola-peltz-planning-to-adopt-a-baby-amid-family-rift-report-2865138-2026-02-08",
-      "headline": "Brooklyn Beckham, Nicola Peltz planning to adopt a baby amid family rift: Report Brooklyn Beckham and Nicola Peltz are reportedly exploring adoption, even as their relationship with David and Victoria Beckham remains rocky. The couple's united stance on adoption stems from their desire to give back."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/directors-guild-awards-2026-paul-thomas-anderson-wins-best-director-for-one-battle-after-another-2865135-2026-02-08",
-      "headline": "Directors Guild Awards 2026: See the full list of winners The 78th Directors Guild Awards saw filmmaker Paul Thomas Anderson named Best Director for his film One Battle After Another. The ceremony also recognised new and established directors across categories."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kennedy-trailer-rahul-bhat-sunny-leone-anurag-kashyap-noir-world-2865122-2026-02-08",
-      "headline": "Kennedy trailer: Rahul Bhat turns lethal in Anurag Kashyap's noir world Anurag Kashyap's neo-noir drama Kennedy, starring Rahul Bhat and Sunny Leone, is set for a digital premiere, following its acclaimed festival run. The newly released trailer reveals a dark, morally complex tale of violence and redemption."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aasif-sheikh-salman-khan-connection-collaborations-films-bhabiji-ghar-par-hain-fun-on-the-run-2865111-2026-02-08",
-      "headline": "What is Aasif Sheikh's link with Salman Khan? Their bond explained Actors Aasif Sheikh and Salman Khan's connection goes back decades. Here's a look at their bond, film collaborations, and why their association is being discussed again."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-india-boycott-t20-world-cup-decision-confirm-24-hours-icc-meeting-bcb-reports-2865178-2026-02-09",
-      "headline": "ICC meeting with Pak done, Shehbaz Sharif to decide on India matchPakistan are expected to clarify their stance on boycotting the T20 World Cup 2026 match against India within 24 hours. The decision follows a key ICC meeting in Lahore as pressure mounts to resolve the tournament's biggest controversy."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/kanpur-lamborghini-crash-tobacco-tycoons-son-behind-wheels-drama-outside-police-station-fir-registered-2865289-2026-02-09",
-      "headline": "Kanpur Lamborghini crash: Tycoon's son behind wheels, drama outside police stationA Lamborghini crash in Kanpur has sparked controversy over police handling and the absence of the accused driver's name in the FIR. The incident has raised questions about preferential treatment and public safety in Uttar Pradesh.\r\n"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/ghaziabad-suicide-fresh-twist-in-sisters-suicide-case-father-chetans-third-wife-tina-was-his-employee-2865255-2026-02-09",
-      "headline": "Ghaziabad sisters' suicide: Father's lies about third wife surface amid probeThe tragic deaths of three minor sisters in Ghaziabad have revealed a complex family background marked by financial troubles and conflicting statements. The investigation is uncovering disturbing details about their home life and education, deepening the mystery."
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-cricket-board-icc-meeting-t20-world-cup-ind-vs-pak-2865299-2026-02-09",
+      "headline": "Pakistan ready to play India in T20 World Cup. Only if 3 conditions met: ReportPakistan have held a high-level meeting with the ICC over their boycott of the India match in the T20 World Cup 2026. According to a report, the PCB has placed three conditions for any U-turn on its stance."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/jeffrey-epstein-new-mexico-ranch-super-race-abuse-claims-glbs-2865160-2026-02-09",
-      "headline": "Epstein's 'baby ranch' plan to impregnate women with his sperm, create super raceThese conversations were rooted in Jeffrey Epstein's fascination with transhumanism, a movement focused on enhancing human capabilities through science and technology. Critics have long warned that such thinking can echo discredited ideas linked to eugenics."
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/kanpur-lamborghini-crash-tobacco-tycoons-son-behind-wheels-drama-outside-police-station-fir-registered-2865289-2026-02-09",
+      "headline": "Kanpur Lamborghini crash: FIR first says driver unknown, later names tycoon's sonThe Lamborghini crash in Kanpur has taken a significant turn with the driver, Shivam Mishra, now named in the FIR after initial police ambiguity. This update comes amid public outcry and scrutiny over the handling of the case.\r\n"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/student-shoots-classmate-dead-inside-classroom-in-punjabs-tarn-taran-murder-caught-on-cctv-2865343-2026-02-09",
+      "headline": "Video: Student shoots classmate dead, then turns gun on himself at Punjab collegePolice said Prince Raj shot Sandeep Kaur inside the classroom and then shot himself. The shooting was caught on CCTV camera."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/h1b-visa-news-ai-boom-drives-for-foreign-workers-google-amazon-meta-apple-us-immigration-limits-forbes-report-2865317-2026-02-09",
+      "headline": "Amid gloom, H-1B visas find new use as US tech giants hire AI talent amid crackdownAs US tech giants rush to expand their operations in the artificial intelligence (AI) sector, they are becoming increasingly dependent on hiring foreign workers via the H-1B visa route, according to a Forbes report. However, measures by the Trump administration to limit the H-1B programme might erode US's competitive edge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/associate-nations-disrupt-2026-t20-world-cup-fearless-performances-2865297-2026-02-09",
+      "headline": "March of the underdogs: How associate nations are adding flair to World CupT20 World Cup 2026: Last-ball drama and Associates have provided the thrill in the opening week of the tournament, exposing cricket's new reality: there are no minnows any more, only disruptors capable of rattling giants on the biggest stage globally."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/how-norway-turned-oil-into-a-2-trillion-fund-that-may-never-run-out-2865217-2026-02-09",
+      "headline": "How Norway turned oil into a $2 trillion fund that may never run outNorway is more often known as one of the happiest countries in the world which has the best Northern Lights, not as a financial powerhouse. Yet behind this image of calm and comfort sits one of the most powerful financial institutions on the planet. "
     },
     {
       "sentiment": "positive",
@@ -227,57 +237,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/parliament-budget-session-live-lok-sabha-rajya-sabha-rahul-gandhi-mallikarjun-kharge-trade-deal-pm-modi-naravane-book-congress-bjp-2865172-2026-02-09",
-      "headline": "Live: Parliament stalled due to Rahul Gandhi's stubbornness, says Kiren RijijuParliament Budget session Live Updates: Parliament will reconvene at 11 am today after a turbulent week marked by repeated disruptions over the Indo-US trade deal and references to an unpublished book by former Army chief Gen MM Naravane on the 2020 Galwan face-off with China. Opposition protests stalled proceedings in both Houses, forcing Prime Minister Narendra Modi to skip the Lok Sabha and instead reply to the President's address in the Rajya Sabha. Outside Parliament, Leader of the Opposition Rahul Gandhi touched off a row by branding Congress-turned-BJP MP Ravneet Bittu a \"traitor\" for switching parties. With most of last week's business lost to disruptions, opposition leaders are scheduled to meet at the office of Rajya Sabha Leader of the Opposition Mallikarjun Kharge at 10 am ahead of today's sitting. The first phase of the Budget Session is set to conclude on February 13. Parliament will then adjourn for a recess before resuming on March 9. Stay with IndiaToday.in for latest updates"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-live-streaming-day-3-italy-south-africa-zimbabwe-predicted-playing-xis-2865156-2026-02-09",
-      "headline": "Matchday Preview: Italy set for World Cup debut as SA, Zimbabwe begin campaignsT20 World Cup 2026, Matchday preview: Day 3 of the tournament features three key matches, including Italy's debut at the grand stage of the T20 World Cup as they take on Scotland in the first fixture. On the other hand, Zimbabwe will take on Oman while South Africa will lock horns with Canada in the third fixture."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/9-schools-in-delhi-get-bomb-threat-police-bomb-squads-rush-to-spot-2865214-2026-02-09",
-      "headline": "'Delhi will become Khalistan': Bomb threat to Parliament, 9 schoolsThe bomb threats via email come\u00a0amid a surge in hoaxes that have increasingly become routine in metros, stretching emergency services and causing widespread alarm among parents and school administrators."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/elon-musk-spacex-moon-city-mars-colonisation-nasa-artemis-starship-super-heavy-2865260-2026-02-09",
-      "headline": "Why Elon Musk wants a Moon city before his dream of colonising MarsElon Musk said his company SpaceX is prioritising plans to build a self-sustaining city on the Moon before attempting a permanent settlement on Mars. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/epstein-survivors-super-bowl-ad-demands-transparency-sex-trafficking-case-2865188-2026-02-09",
-      "headline": "Time for the truth: Epstein survivors release powerful ad on Super Bowl SundaySurvivors of Jeffrey Epstein have released a powerful Super Bowl advert demanding full transparency in his sex trafficking case. The ad urges Attorney General Pam Bondi to disclose all related records, highlighting ongoing calls for justice and truth."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/how-norway-turned-oil-into-a-2-trillion-fund-that-may-never-run-out-2865217-2026-02-09",
-      "headline": "How Norway turned oil into a $2 trillion fund that may never run outNorway is more often known as one of the happiest countries in the world which has the best Northern Lights, not as a financial powerhouse. Yet behind this image of calm and comfort sits one of the most powerful financial institutions on the planet. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/watch-prakash-ambedkars-party-workers-vandalise-builders-office-amid-remarks-row-2865212-2026-02-09",
-      "headline": "Watch: Prakash Ambedkar's party workers vandalise builder's office amid remarks rowAngered over the delay in the builder's arrest despite the FIR in the casteist slur matter, Prakash Ambedkar's party workers entered the office premises and allegedly carried out vandalism, damaging property. Police later detained several party workers in connection with the incident."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/in-depth/story/after-spending-time-with-evs-it-changed-my-driving-style-and-perception-2864844-2026-02-08",
-      "headline": "Spending time with EVs changed my driving style and perceptionI once dismissed electric cars for their silence, range worries and lack of soul, but living with EVs gradually reshaped my perceptions, habits and approach to driving in ways I didn't expect."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-bodybuilder-dies-suicide-girlfriend-shows-wedding-invite-new-saree-2865128-2026-02-08",
-      "headline": "Bodybuilder kills self after girlfriend of 3 years shows wedding invite, new sareeThe man was planning a Valentine's Day gift for his girlfriend when she revealed that her marriage had been finalised with another man and showed him her wedding invite."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/indias-sarvam-ai-beats-google-gemini-and-chatgpt-the-world-is-impressed-2865060-2026-02-08",
-      "headline": "India's Sarvam AI beats Google Gemini and ChatGPT, the world is impressedIndia finally has an AI model that seems to be world-class, at least for some India-specific tasks. Sarvam AI has come out with an OCR tool called Vision that beats the likes of Gemini and ChatGPT in reading documents in Indian languages, as well as Bulbul V3 that excels at AI voice generation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/amid-jana-nayagan-row-vijay-attends-wedding-in-chennai-alongside-ys-jagan-reddy-pics-2865167-2026-02-09",
-      "headline": "Amid Jana Nayagan row, Vijay attends wedding in Chennai alongside Jagan Reddy. PicsActor-politician Vijay made an appearance at a high-profile wedding in Chennai on Sunday, interacting warmly with guests and fans.  He also posed and engaged in conversations with YSR Congress Party Chief Jagan Reddy."
+      "headline": "Live: Opposition woman MPs allege defamatory allegations by Speaker over PM's speechParliament Budget session Live Updates: Parliament reconvened at 11 am today after a turbulent week marked by repeated disruptions over the India-US trade deal and references to an unpublished book by former Army chief Gen MM Naravane on the 2020 Galwan face-off with China. Opposition protests stalled proceedings in both Houses, forcing Prime Minister Narendra Modi to skip the Lok Sabha and instead reply to the President's address in the Rajya Sabha. Outside Parliament, Leader of the Opposition Rahul Gandhi touched off a row by branding Congress-turned-BJP MP Ravneet Bittu a \"traitor\" for switching parties. With most of last week's business lost to disruptions, opposition floor leaders met at the office of Rajya Sabha Leader of the Opposition Mallikarjun Kharge ahead of today's sitting. The first phase of the Budget Session is set to conclude on February 13. Parliament will then adjourn for a recess before resuming on March 9. Stay with IndiaToday.in for latest updates"
     },
     {
       "sentiment": "positive",
@@ -285,9 +245,24 @@
       "headline": "Sonam Kapoor's baby shower look champions effortless Indianwear. Inside picsSonam Kapoor, expecting her second child with Anand Ahuja, hosted an elegant godh bharai ceremony at her residence, marked by her distinctive maternity style and attended by figures from the film and fashion industries."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/9-schools-in-delhi-get-bomb-threat-police-bomb-squads-rush-to-spot-2865214-2026-02-09",
+      "headline": "'Delhi will become Khalistan': Bomb threat to Parliament, 9 schoolsThe bomb threats via email come\u00a0amid a surge in hoaxes that have increasingly become routine in metros, stretching emergency services and causing widespread alarm among parents and school administrators."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/hdfc-bank-employee-casteist-abuse-viral-kanpur-customer-dispute-2865309-2026-02-09",
+      "headline": "I'm a Thakur: Bank employee abuses customer, tries to hit him in viral videoA video of a Kanpur bank employee verbally abusing a customer with casteist remarks has gone viral. The incident has sparked widespread outrage and calls for accountability against the employee."
+    },
+    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/super-bowl-sundays-most-viral-star-was-a-180-monster-burger-2865244-2026-02-09",
-      "headline": "Super Bowl Sunday's most viral star was a monster burger worth Rs 16,298 The LX Hammer Burger drew attention for its size and pricing during the Super Bowl. It sparked mixed reactions online."
+      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/rs-3-lakh-then-rs-3-lakh-now-a-decade-of-unchanged-fresher-pay-at-tcs-infosys-2865254-2026-02-09",
+      "headline": "Rs 3 lakh then, Rs 3 lakh now: A decade of unchanged fresher pay at TCS, InfosysFor nearly two decades, entry-level salaries in India's IT giants have remained frozen around Rs 3\u20134 LPA, even as education costs, urban living expenses, and corporate profits have surged. The result is a quiet collapse in real purchasing power for fresh engineering graduates, turning once-secure campus placements into a prolonged struggle for financial stability. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/move-over-hba1c-the-plasma-glucose-test-that-could-spot-diabetes-better-2865350-2026-02-09",
+      "headline": "Move over HbA1c: The plasma glucose test that could spot diabetes betterThe consensus is emerging that public health surveys based solely on HbA1c may misrepresent India's diabetes burden.\r\n\r\n"
     },
     {
       "sentiment": "positive",
@@ -296,31 +271,76 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/face-of-fascism-congress-tmc-train-guns-at-bjp-over-assam-cm-himantas-point-blank-video-2864973-2026-02-08",
-      "headline": "Opposition trains guns at BJP over Himanta's now-deleted 'point-blank' videoThe Assam BJP's official video showing Himanta Biswa Sarma symbolically firing at Muslims sparked widespread outrage and political condemnation. The controversial post was removed after it drew accusations of inciting violence and communal hatred."
+      "url": "https://www.indiatoday.in/entertainment/music/story/why-did-trump-criticise-bad-bunnys-super-bowl-show-of-history-identity-culture-2865308-2026-02-09",
+      "headline": "Why Trump slammed Bad Bunny's Super Bowl show - history, identity, culture explainedBad Bunny's Super Bowl halftime show was historic, not just for its music, but for what it represented. From Puerto Rican life to Latin American history, the performance sparked a political backlash from Donald Trump that revealed deeper anxieties around culture, language and belonging in America."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-afterthought-why-isnt-there-a-great-villains-role-for-arjun-rampal-2864834-2026-02-08",
-      "headline": "Dhurandhar afterthought: Why isn't there a great villain's role for Arjun Rampal?Handcrafted ByOur Editors As Major Iqbal in Dhurandhar, Arjun Rampal aces the villain's act again, after Raajneeti and Om Shanti Om. Yet, Bollywood is still to create a memorable antagonist for the actor."
+      "url": "https://www.indiatoday.in/science/story/elon-musk-spacex-moon-city-mars-colonisation-nasa-artemis-starship-super-heavy-2865260-2026-02-09",
+      "headline": "Why Elon Musk wants a Moon city before his dream of colonising MarsElon Musk said his company SpaceX is prioritising plans to build a self-sustaining city on the Moon before attempting a permanent settlement on Mars. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/are-freshers-expected-to-be-job-ready-from-day-one-in-the-ai-era-2864997-2026-02-09",
-      "headline": "Are freshers expected to be job-ready from day one in the AI era?AI is reshaping entry-level IT roles faster than expected. As delivery models evolve and automation accelerates, leading technology companies are redefining what job readiness means while continuing to sustain fresher hiring at scale."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/jimmy-lai-pro-democracy-hong-kong-media-mogul-jailed-for-20-years-national-security-case-2865204-2026-02-09",
-      "headline": "Jimmy Lai, pro-democracy Hong Kong media mogul, jailed for 20 yearsMedia tycoon Jimmy Lai's sentencing caps a\u00a0legal saga\u00a0spanning almost five years, and Hong Kong's most high-profile national security hearing. "
+      "url": "https://www.indiatoday.in/auto/cars/story/tata-punch-ev-facelift-revealed-ahead-of-february-20-launch-2865314-2026-02-09",
+      "headline": "Tata Punch EV facelift revealed ahead of February 20 launchTata Motors has revealed the Punch EV facelift ahead of its February 20 launch, introducing subtle styling updates, a slightly reworked front-end design and potential feature upgrades, while retaining the same electric powertrain options."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/mutual-fund-portfolio-strategy-after-budget-trade-deals-volatility-silver-gold-etf-sgbs-2864926-2026-02-08",
       "headline": "Are mutual funds really the best place to invest your money right now?Headlines on the India\u2013US trade deal, India\u2013EU FTA, Budget 2026, swings in gold and silver and a sudden sell-off in IT stocks have followed one another in quick succession, and when so much unfolds at once, many investors end up reacting to every market move."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/ghaziabad-suicide-fresh-twist-in-sisters-suicide-case-father-chetans-third-wife-tina-was-his-employee-2865255-2026-02-09",
+      "headline": "Ghaziabad sisters' suicide: Father's lies about third wife surface amid probeThe tragic deaths of three minor sisters in Ghaziabad have revealed a complex family background marked by financial troubles and conflicting statements. The investigation is uncovering disturbing details about their home life and education, deepening the mystery."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/think-budget-2026-ignored-the-middle-class-heres-what-you-missed-2864201-2026-02-09",
+      "headline": "Think the middle class got nothing in Budget 2026? Here are the hidden gainsMany middle-class taxpayers finished listening to Budget 2026 with a sense of disappointment. No big announcements, no instant tax relief. But look closer, and the Budget reveals a series of quieter reforms that could meaningfully ease everyday financial pressures."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/bad-bunnys-super-bowl-zara-outfit-jersey-spanish-culture-watch-diamond-stud-2865315-2026-02-09",
+      "headline": "Bad Bunny's Super Bowl outfit: A style breakdownBad Bunny headlined Super Bowl's halftime show on Sunday and made it into a grand spectacle of fashion, music,and personal narratives. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/gurugram-ceo-hard-hitting-take-on-pressure-cooker-parenting-in-india-goes-viral-2865275-2026-02-09",
+      "headline": "Gurugram CEO's hard-hitting take on 'pressure cooker' parenting in India goes viralA post by a Gurugram-based CEO on \"pressure cooker parenting\" in India has triggered a discussion online, with many sharing personal stories and others calling for a more nuanced view. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/jeffrey-epstein-new-mexico-ranch-super-race-abuse-claims-glbs-2865160-2026-02-09",
+      "headline": "Epstein's 'baby ranch' plan to impregnate women with his sperm, create super raceThese conversations were rooted in Jeffrey Epstein's fascination with transhumanism, a movement focused on enhancing human capabilities through science and technology. Critics have long warned that such thinking can echo discredited ideas linked to eugenics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-live-streaming-day-3-italy-south-africa-zimbabwe-predicted-playing-xis-2865156-2026-02-09",
+      "headline": "Matchday Preview: Italy set for World Cup debut as SA, Zimbabwe begin campaignsT20 World Cup 2026, Matchday preview: Day 3 of the tournament features three key matches, including Italy's debut at the grand stage of the T20 World Cup as they take on Scotland in the first fixture. On the other hand, Zimbabwe will take on Oman while South Africa will lock horns with Canada in the third fixture."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-italy-captain-wayne-madsen-shoulder-injury-vs-scotland-kolkata-2865324-2026-02-09",
+      "headline": "Azzurri agony: Italy's 42-year-old captain dislocates shoulder on World Cup debut Italy's T20 World Cup debut was rocked as captain Wayne Madsen dislocated his shoulder against Scotland in Kolkata. The injury forced him off early, leaving Italy sweating on his availability for the rest of the tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/associate-nations-disrupt-2026-t20-world-cup-fearless-performances-2865297-2026-02-09",
+      "headline": "March of the underdogs: How associate nations are adding flair to World Cup T20 World Cup 2026: Last-ball drama and Associates have provided the thrill in the opening week of the tournament, exposing cricket's new reality: there are no minnows any more, only disruptors capable of rattling giants on the biggest stage globally."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-nepal-bilateral-series-more-tournaments-eng-vs-nep-aakash-chopra-urges-icc-2865307-2026-02-09",
+      "headline": "India vs Nepal bilateral? Ex-India batter urges ICC reward for T20 World Cup show Aakash Chopra has urged for more bilaterals and tournament opportunities for Nepal after their thrilling four-run fight against England in Mumbai. He said rising teams deserve sustained support, not fleeting World Cup attention."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-cricket-board-icc-meeting-t20-world-cup-ind-vs-pak-2865299-2026-02-09",
+      "headline": "Pakistan ready to play India in T20 World Cup. Only if 3 conditions met: Report Pakistan have held a high-level meeting with the ICC over their boycott of the India match in the T20 World Cup 2026. According to a report, the PCB has placed three conditions for any U-turn on its stance."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/iccc-u19-world-cup-should-vaibhav-sooryavanshi-fast-track-sachin-shashi-tharoor-x-2865249-2026-02-09",
@@ -354,22 +374,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/wanindu-hasaranga-maheesh-theekshana-sri-lankan-vs-ireland-t20-world-cup-2026-2865143-2026-02-08",
-      "headline": "Hasaranga, Theekshana turn Colombo into Irish nightmare, guide SL to 20-run win Sri Lanka spinners Wanindu Hasaranga and Maheesh Theekshana spun a web around Ireland as they guided the hosts to a 20-run victory in their opening fixture of the T20 World Cup 2026 in Colombo. "
+      "headline": "Hasaranga, Theekshana turn Colombo into Irish nightmare, guide SL to 20-run winSri Lanka spinners Wanindu Hasaranga and Maheesh Theekshana spun a web around Ireland as they guided the hosts to a 20-run victory in their opening fixture of the T20 World Cup 2026 in Colombo. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-hosts-team-dinner-delhi-india-namibia-t20-world-cup-2865141-2026-02-08",
-      "headline": "Watch: Gautam Gambhir hosts special dinner for T20 World Cup team in New Delhi T20 World Cup: Indian head coach Gautam Gambhir hosted the team for a special dinner at his Delhi residence ahead of their T20 World Cup clash against Namibia, continuing his tradition of building team unity."
+      "headline": "Watch: Gautam Gambhir hosts special dinner for T20 World Cup team in New DelhiT20 World Cup: Indian head coach Gautam Gambhir hosted the team for a special dinner at his Delhi residence ahead of their T20 World Cup clash against Namibia, continuing his tradition of building team unity."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-donald-trump-good-luck-usa-cricket-team-24-hours-india-defeat-mumbai-2865139-2026-02-08",
-      "headline": "Donald Trump's good luck message to USA cricket team 24 hours after loss to India T20 World Cup: Donald Trump posted a good luck message for Team USA's cricketers on Truth Social\u201424 hours after they'd already lost to India by 29 runs at the Wankhede Stadium."
+      "headline": "Donald Trump's good luck message to USA cricket team 24 hours after loss to IndiaT20 World Cup: Donald Trump posted a good luck message for Team USA's cricketers on Truth Social\u201424 hours after they'd already lost to India by 29 runs at the Wankhede Stadium."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-gautam-gambhir-fight-relationship-clarified-devajit-saikia-bcci-2865134-2026-02-08",
-      "headline": "Is there a rift between Kohli and Gambhir? BCCI secretary puts end to rumours BCCI secretary Devajit Saikia dispels rumours of discord between Virat Kohli and Gautam Gambhir in the dressing room. Several reports in the media have claimed that the duo is not in a good relationship with each other in recent times."
+      "headline": "Is there a rift between Kohli and Gambhir? BCCI secretary puts end to rumoursBCCI secretary Devajit Saikia dispels rumours of discord between Virat Kohli and Gautam Gambhir in the dressing room. Several reports in the media have claimed that the duo is not in a good relationship with each other in recent times."
     },
     {
       "sentiment": "positive",
@@ -450,26 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/icc-t20-world-cup-pakistan-boycott-india-match-2864962-2026-02-08",
       "headline": "Bangladesh, Pakistan bhai bhai: BCB head meets PCB head ahead of ICC meetingThe Bangladesh Cricket Board chief has flown to meet PCB boss Mohsin Naqvi. The visit comes right ahead of ICC crucial meeting with Pakistan over their boycott of match against India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/premier-league-manchester-united-vs-tottenham-michael-carrick-surge-arsenal-mikel-arteta-title-push-2864957-2026-02-08",
-      "headline": "Premier League: Carrick's United surge grows as Arsenal depth fuels title pushMichael Carrick's early impact at Manchester United is reshaping belief, while Arsenal face title-defining weeks ahead. With pressure mounting across the table, this Premier League run-in is quickly becoming a manager's survival test."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-vs-usa-suryakumar-yadav-arshdeep-singh-batting-promise-joke-viral-video-watch-2864936-2026-02-08",
-      "headline": "Watch: Suryakumar Yadav makes fun Arshdeep batting promise after USA thrillerSuryakumar Yadav and Arshdeep Singh shared a hilarious post-match moment after India's tense win over the USA. The skipper even jokingly promised Arshdeep a batting promotion following their late partnership."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/t20-world-cup-india-vs-usa-mohammed-siraj-wickets-ranji-trophy-line-length-mumbai-2864905-2026-02-08",
-      "headline": "Ranji Trophy plans worked in T20 World Cup: Siraj explains his heroics vs USAMohammed Siraj credited his Ranji Trophy rhythm for his match-winning spell against the USA in India's T20 World Cup opener. Drafted in as a late replacement, Siraj stepped up instantly, taking three crucial wickets under pressure."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/icc-t20-world-cup-sharda-ugra-criticism-social-media-cricket-twitter-2864874-2026-02-08",
-      "headline": "As T20 World Cup begins, Gen Z need to realise journalists are not cheerleadersJust days before the T20 World Cup, a familiar script played out online: outrage, accusation, erasure. This time, the target was not a player or an administrator, but a veteran journalist who asked a couple of inconvenient questions. So, at India Today, we tried to figure out: Has India's cricket discourse gone down the drain?"
     }
   ],
   "education": [
