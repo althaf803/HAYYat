@@ -1,6 +1,21 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-government-seeks-public-feedback-who-can-participate-2867699-2026-02-13",
+      "headline": "8th Pay Commission: Government seeks public feedback; who can participateThe recommendations of the 8th Pay Commission are expected to influence future salary structures, allowances and pension benefits for central government staff. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-prices-rise-slightly-rise-ahead-or-fall-on-the-cards-2867664-2026-02-13",
+      "headline": "Gold, silver prices rise slightly: Rise ahead or fall on the cards?After days of volatility, gold and silver have posted modest gains, catching the attention of investors. The small rise has reopened a familiar debate, i.e., are precious metals preparing for another climb, or is a fresh dip still possible?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-plans-to-stop-insurance-mis-selling-draft-proposal-is-it-enough-2867655-2026-02-13",
+      "headline": "RBI steps in to stop mis-selling by banks: Decoding what's good and what's not clearThe Reserve Bank of India has signalled its intent after years of rising mis-selling complaints. But will this draft protect ordinary customers before the next grievance is filed? In this article, we break down what changes, what remains unclear, and whether enforcement can finally make a difference."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/personal-finance/story/65-10-10-15-rule-how-a-4-asset-boring-thali-portfolio-helps-in-uncertain-markets-edelweiss-radhika-gupta-2867642-2026-02-13",
       "headline": "65-10-10-15 rule: How a 4-asset 'boring thali' portfolio helps in uncertain marketsWhen markets feel uncertain and investors struggle to decide where to put their money, a simple multi-asset strategy is drawing attention. Instead of chasing trends, the 65-10-10-15 \"boring thali\" approach focusses on balance and steady investing."
@@ -84,24 +99,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-mis-selling-rules-banks-refund-customers-dark-patterns-third-party-products-2026-insurance-ulip-2866966-2026-02-12",
       "headline": "RBI finally takes note of mis-selling, banks to refund if complaint is provedOver the past few years, concerns have been raised about customers being pushed into buying insurance, mutual funds or other third-party products without fully understanding them."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rolls-royce-ceo-meets-pm-modi-in-delhi-discusses-plans-to-scale-up-india-ops-2866918-2026-02-12",
-      "headline": "Rolls-Royce CEO meets PM in Delhi, discusses plans to scale up India opsRolls-Royce CEO Tufan Erginbilgic met Prime Minister Narendra Modi in Delhi to discuss plans to substantially expand the British engineering giant's operations in India in line with the government's Viksit Bharat vision."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/ubs-hire-3000-roles-india-credit-suisse-takeover-triggers-job-cuts-switzerland-glbs-2866915-2026-02-12",
-      "headline": "UBS to hire 3,000 roles in India as Credit Suisse takeover triggers Swiss job cutsUBS bought Credit Suisse in a state-engineered rescue in 2023, leaving it as Switzerland's sole major banking group. It has said around 3,000 Swiss jobs will be cut, most likely later this year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/gold-silver-or-bitcoin-will-crypto-steal-the-spotlight-2866745-2026-02-11",
-      "headline": "Gold, silver or Bitcoin? Will crypto steal the spotlightGold and silver have long been seen as safe havens for investors, a reliable store of value in uncertain times. But with the rise of Bitcoin and other cryptocurrencies, the question on everyone's mind is: could cryptos steal the spotlight?"
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shahid-kapoor-on-o-romeo-makeover-my-body-was-the-toughest-real-estate-2867702-2026-02-13",
+      "headline": "My body was the toughest real estate: Shahid Kapoor on O' Romeo makeover Shahid Kapoor revealed that O' Romeo demanded his \"toughest\" body makeover, with hours spent applying tattoos and filming challenging action sequences after hip surgery."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/o-romeo-movie-review-shahid-kapoor-vishal-bhardwaj-fail-to-recreate-haider-kaminey-magic-2867694-2026-02-13",
+      "headline": "O' Romeo review: Shahid Kapoor-Vishal Bhardwaj fail to recreate Haider, Kaminey magicRelease Date:Fri Feb 13, 2026 In O' Romeo, Vishal Bhardwaj crafts a visually stunning gangster-romance led by Shahid Kapoor. However, despite poetic frames and intense performances, the film struggles with an uneven screenplay and an underwhelming emotional pay-off."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/himani-shivpuri-reunites-salman-khan-recalls-hit-bollywood-films-2867666-2026-02-13",
+      "headline": "Himani Shivpuri reunites with Salman Khan, says his mischievous twinkle is intact Veteran actor Himani Shivpuri recently caught up with Salman Khan, sharing a nostalgic photo. Their reunion brought back memories of their popular films and left fans eager for more stories."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/sudhanshu-pandey-gives-tribute-to-lord-shiva-explains-why-he-avoided-playing-mahakaal-2867688-2026-02-13",
+      "headline": "Sudhanshu Pandey gives tribute to Lord Shiva, explains why he avoided playing Mahakaal Actor Sudhanshu Pandey paid a divine tribute to Lord Shiva by lending his voice for a devotional song. In his heartwarming social media note, the Anupamaa actor even explained why he skipped playing Mahakaal on screen. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aparshakti-khurana-says-interviewing-shah-rukh-khan-as-rj-was-a-turning-point-in-his-career-2867679-2026-02-13",
+      "headline": "Aparshakti Khurana says interviewing SRK as RJ was a turning point in his career Aparshakti Khurana reflected on his journey from radio jockey to Bollywood actor. He also revisited his memorable interview with Shah Rukh Khan, calling it a defining moment from a time when he hadn't planned an acting career."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/vadh-2-actor-amitt-k-singh-sanjay-mishras-praise-on-set-lifted-my-confidence-2867640-2026-02-13",
+      "headline": "Vadh 2 actor Amitt K Singh: Sanjay Mishra's praise on set lifted my confidence In an exclusive chat with India Today, Amitt K Singh reveals that Sanjay Mishra's unexpected praise on the sets of Vadh 2 boosted his confidence and strengthened his faith in his craft. The actor also describes the film as a turning point in his career."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/my-romeo-your-best-yet-mira-rajput-reviews-husband-shahid-kapoors-oromeo-2867631-2026-02-13",
+      "headline": "My Romeo, your best yet: Mira Rajput reviews husband Shahid Kapoor's O'Romeo Mira Rajput reviewed Shahid Kapoor's romantic-thriller O'Romeo. The film also features Triptii Dimri, Nana Patekar and Disha Patani and others in pivotal characters."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ranveer-singh-bets-big-on-rs-300-crore-zombie-film-amid-dhurandhar-success-report-2867636-2026-02-13",
@@ -115,7 +150,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/story/lawrence-bishnoi-gang-issues-fresh-threat-to-ranveer-singh-rohit-shetty-will-kill-your-entire-staff-2867641-2026-02-13",
-      "headline": "Bishnoi gang issues threat to Ranveer Singh, Rohit Shetty: Will kill your staff Lawrence Bishnoi gang issues fresh threat to Ranveer Singh, Rohit Shetty: Will kill your entire staff"
+      "headline": "Bishnoi gang issues threat to Ranveer Singh, Rohit Shetty: Will kill your staff In the unverified audio, a man identified himself as Hari Boxer and warned Ranveer Singh and Rohit Shetty to \"come back in line in time\" or face consequences. Hari Boxer was also involved in firing outside Rohit Shetty's home. "
     },
     {
       "sentiment": "positive",
@@ -161,88 +196,38 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/reviews/story/tu-yaa-main-review-shanaya-kapoo-adarsh-gourav-bejoy-nambiar-thriller-bites-when-you-least-expect-it-2867488-2026-02-13",
       "headline": "Tu Yaa Main Review: Shanaya-Adarsh Gourav's thriller bites when you least expect itRelease Date:Fri Feb 13, 2026 Tu Yaa Main movie review: Tu Yaa Main is a gripping thriller that fuses modern romance with edge-of-your-seat survival drama in Mumbai. With strong performances and a twist-filled story, it keeps you hooked, capturing fear, trust, and high-stakes tension in every scene."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ram-charan-upasana-name-twins-shivram-and-anveera-devi-explain-meaning-2867510-2026-02-13",
-      "headline": "Ram Charan, Upasana name twins Shivram and Anveera Devi, explain meaning Ram Charan and Upasana Konidela have announced the names of their newborn twins, Shivram and Anveera Devi, following a traditional naming ceremony that reflected both cultural significance and family involvement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/funky-matters-why-the-film-is-important-for-vishwak-sen-and-director-kv-anudeep-2867456-2026-02-13",
-      "headline": "Funky matters: Why the film is important for Vishwak Sen and director KV Anudeep An unusual collaboration brings together a director trying to prove his consistency and an actor searching for momentum, making Funky a crucial film for both KV Anudeep and Vishwak Sen."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/farhan-akhtar-to-play-pandit-ravi-shankar-in-sam-mendes-beatles-saga-2867508-2026-02-13",
-      "headline": "Farhan Akhtar to play Pandit Ravi Shankar in Sam Mendes' Beatles saga Farhan Akhtar is set for his Hollywood acting debut as Ravi Shankar in Sam Mendes' four-part cinematic event about The Beatles. The announcement coincides with ongoing developments surrounding the film Don 3."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/zeenat-aman-reflects-on-ageing-admits-shed-rot-in-bed-without-work-2867455-2026-02-12",
-      "headline": "Zeenat Aman reflects on ageing, admits she'd 'rot in bed' without work Zeenat Aman opened up about ageing at 74 and shared why work still gives her purpose, peace of mind and something to look forward to. The veteran actor also joked about what she'd do if projects ever dried up."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/adrian-lester-on-working-with-game-of-thrones-actor-emilia-clarke-in-ponies-2867442-2026-02-12",
-      "headline": "Adrian Lester on working with Game of Thrones actor Emilia Clarke in Ponies Actor Adrian Lester opened up about working with Emilia Clarke in Cold War spy series Ponies, and what made her process stand out. He also talked about the show's fresh tone, strong writing, and why the series feels different from typical spy dramas."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-teaser-controversy-calls-for-censor-board-review-2867423-2026-02-12",
-      "headline": "Yash's Toxic shouldn't be judged by teaser, says KFCC president Jayamala Karnataka Film Chamber of Commerce president Dr. Jayamala has called for restraint and highlighted the importance of waiting for censor board review before forming opinions amid Toxic: A Fairy Tale for Grown-Ups row."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/oromeo-vishal-bhardwaj-instagram-post-reflecting-note-love-violence-shahid-kapoor-triptii-dimri-2867427-2026-02-12",
-      "headline": "Ahead of O'Romeo, Vishal Bhardwaj writes of his capacity for love and violence Director Vishal Bhardwaj expressed great pride and gratitude ahead of O' Romeo's theatrical release. In an emotional note, the filmmaker shared personal insights behind the making of the film and acknowledged the dedication of his team."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/prime-minister-office-seva-teerth-kartavya-path-new-office-facility-inauguration-narendra-modi-ministries-2867548-2026-02-13",
+      "headline": "Prime Minister Modi inaugurates new PMO, 'Seva Teerth'In a transformative milestone for India's administrative governance architecture, the Prime Minister's Office got a new address today for the first time since Independence."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/tarique-rahman-bnp-bangladesh-election-results-pm-modi-india-2867632-2026-02-13",
-      "headline": "Dark Prince to Bangladesh PM: What Tarique Rahman 2.0 means for IndiaTarique Rahman is set to become the next prime minister of Bangladesh after his BNP swept the elections. For Tarique, repairing relations with India will be a priority. But the Hasina factor may well be an irritant. In this article, we explore what a new version of Tarique means for India."
+      "headline": "What Tarique Rahman 2.0 means for India, Hindus in BangladeshTarique Rahman is set to become the next prime minister of Bangladesh after his BNP swept the elections. For Tarique, repairing relations with India will be a priority. But the Hasina factor may well be an irritant. In this article, we explore what a new version of Tarique means for India."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-protests-us-map-pok-aksai-chin-indian-territory-2867522-2026-02-13",
-      "headline": "Left red-faced, Pak contacted US after trade deal post showed India map with POKPakistan said it contacted the United States after a US Trade Representative map incorrectly showed Pakistan-occupied Kashmir and Aksai Chin within Indian territory, after which Washington deleted the post. "
+      "url": "https://www.indiatoday.in/india/south/story/stalin-said-congress-alliance-wont-work-in-tamil-nadu-vijay-takes-a-dig-quotes-cms-india-today-interview-2867684-2026-02-13",
+      "headline": "Stalin said Congress alliance won't work: Vijay cites CM's India Today interviewTVK chief Vijay attacked Tamil Nadu CM MK Stalin, citing his India Today interview to question alliance dynamics and highlight strain in the ruling coalition. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/this-victory-shows-trust-of-people-of-bangladesh-pm-modi-to-bnps-tarique-rahman-on-bangladesh-poll-win-2867553-2026-02-13",
-      "headline": "India will back democratic Bangladesh: PM congratulates Tarique Rahman for winWith the BNP crossing the halfway mark in the Bangladesh national elections, PM Modi took to X and extended warm wishes to Tarique Rehman, signalling continued support for a democratic transition after the interim Yunus administration."
+      "url": "https://www.indiatoday.in/world/story/bangladesh-elections-2026-hasnat-abdullah-anti-india-seven-sisters-ncp-news-comilla-4-winner-2867653-2026-02-13",
+      "headline": "Bangladesh leader who threatened to cut off Seven Sisters, wins big. Who's he?The NCP's Hasnat Abdullah, who played a big role in bringing down the Sheikh Hasina regime and has a history of issuing inflammatory remarks on India, has won the Comilla-4 seat in Bangladesh elections by a huge margin. Here's all about Abdullah, who threatened to cut off India's northeastern states and demanded a ban on Iskcon. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/o-romeo-movie-review-shahid-kapoor-vishal-bhardwaj-fail-to-recreate-haider-kaminey-magic-2867694-2026-02-13",
+      "headline": "O' Romeo review: Shahid Kapoor-Vishal Bhardwaj fail to recreate Haider, Kaminey magicRelease Date:Fri Feb 13, 2026In O' Romeo, Vishal Bhardwaj crafts a visually stunning gangster-romance led by Shahid Kapoor. However, despite poetic frames and intense performances, the film struggles with an uneven screenplay and an underwhelming emotional pay-off."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/technology/news/story/claude-ai-was-told-it-would-be-switched-off-it-was-ready-to-blackmail-and-murder-engineer-to-avoid-that-2867368-2026-02-13",
       "headline": "When told about shutdown, Claude AI was ready to blackmail and murder engineerCall it smart. Or dangerous. Anthropic has again confirmed that its Claude AI can veer off the rails. The company notes this in its safety report for the latest Claude 4.6. Earlier, Claude 4.5 was willing to blackmail and even harm an engineer to avoid shutdown."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/valentines-day-2026-passphrase-password-vow-cloned-ai-voice-phishing-scams-couples-deepfakes-2867428-2026-02-13",
-      "headline": "SOS call from spouse for money? Having a passphrase can save your life's earningsWith scammers using AI tech to mimic the voices of partners and family members to swindle life's earnings, a passphrase should be the perfect Valentine's Day gift. This is how a simple pre-decided passphrase can save people from being swindled when it is difficult to tell real voices from AI-generated ones."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-general-election-2026-live-updates-voting-percentage-polling-dhaka-july-charter-glbs-2866900-2026-02-12",
-      "headline": "Live: BNP inches towards landmark victory, official results soonBangladesh General Election Live Updates: The Bangladesh Nationalist Party (BNP) under the leadership of Tarique Rahman is all set for a landslide victory in the recently concluded 13th general election of Bangladesh. The BNP and its allies have secured 209 seats and have crossed the two-thirds majority mark. Rahman himself has secured victory in two constituencies. The election has proved to be a disappointment for Jamaat-E-Islami and its allies, which have secured only 62 seats till now. The counting is underway, and for live updates, follow indiatoday.in. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/lawrence-bishnoi-gang-issues-fresh-threat-to-ranveer-singh-rohit-shetty-will-kill-your-entire-staff-2867641-2026-02-13",
-      "headline": "Bishnoi gang issues threat to Ranveer Singh, Rohit Shetty: Will kill your staffLawrence Bishnoi gang issues fresh threat to Ranveer Singh, Rohit Shetty: Will kill your entire staff"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/tcs-infosys-tech-mahindra-wipro-3-reasons-why-it-stocks-are-falling-2867565-2026-02-13",
-      "headline": "TCS, Infosys sink nearly 6%: 3 reasons why IT stocks are falling againShares of TCS and Infosys fell nearly 6% in early trade, dragging the Nifty IT index lower. The weakness was not driven by any one company-specific announcement. Instead, it reflects a mix of global triggers and rising uncertainty around how artificial intelligence will reshape the industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/alan-shepard-smuggled-golf-club-balls-moon-mission-apollo-13-artemis-ii-launch-2867383-2026-02-13",
-      "headline": "When an astronaut smuggled a club and played golf on the MoonAlan Shepard's playful experiment captured something equally important about exploration: the unmistakably human urge to improvise, joke, and celebrate achievement, even 3,80,000 kilometers from Earth."
     },
     {
       "sentiment": "negative",
@@ -251,13 +236,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangaldesh-election-result-tarique-rahmans-bnp-crosses-majority-mark-as-counting-continues-2867498-2026-02-13",
-      "headline": "BNP set for landslide win in Bangladesh, to form government after 20 yearsThe BNP's performance placed it beyond the 151-seat threshold required for a simple majority, putting the party in a strong position to form the next government. While vote counting continued in several constituencies, overall trends suggested little room for major changes in the final tally."
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-vs-pakistan-usman-tariq-ashwin-tip-move-away-if-he-pauses-pull-out-2867629-2026-02-13",
+      "headline": "If Usman Tariq pauses, you pull out: R Ashwin's bold take could spice up IND vs PAKT20 World Cup: Former India spinner R Ashwin has suggested a bold tactic to counter Pakistan's mystery spinner Usman Tariq ahead of the IND vs PAK clash on February 15. Ashwin believes it could unsettle Pakistan's biggest spin threat."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/siddaramaiah-loyalist-animal-husbandry-minister-k-venkatesh-backs-out-of-mlas-foreign-tour-amid-junket-row-2867637-2026-02-13",
-      "headline": "Siddaramaiah loyalist, leading MLAs foreign tour, backs out amid junket rowKarnataka Minister K Venkatesh said that neither his department is organising any foreign tour for MLAs nor is he leading any delegation to Australia and New Zealand, amid a massive controversy over the proposed visit."
+      "url": "https://www.indiatoday.in/india/story/valentines-day-2026-passphrase-password-vow-cloned-ai-voice-phishing-scams-couples-deepfakes-2867428-2026-02-13",
+      "headline": "SOS call from spouse for money? Having a passphrase can save your life's earningsWith scammers using AI tech to mimic the voices of partners and family members to swindle life's earnings, a passphrase should be the perfect Valentine's Day gift. This is how a simple pre-decided passphrase can save people from being swindled when it is difficult to tell real voices from AI-generated ones."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/tcs-infosys-tech-mahindra-wipro-3-reasons-why-it-stocks-are-falling-2867565-2026-02-13",
+      "headline": "TCS, Infosys sink nearly 6%: 3 reasons why IT stocks are falling againShares of TCS and Infosys fell nearly 6% in early trade, dragging the Nifty IT index lower. The weakness was not driven by any one company-specific announcement. Instead, it reflects a mix of global triggers and rising uncertainty around how artificial intelligence will reshape the industry."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-general-election-2026-live-updates-voting-percentage-polling-dhaka-july-charter-glbs-2866900-2026-02-12",
+      "headline": "Live: Mamata Banerjee congratulates BNP's Tarique Rahman after poll victoryBangladesh General Election Live Updates: The Bangladesh Nationalist Party (BNP) under the leadership of Tarique Rahman is all set for a landslide victory in the recently concluded 13th general election of Bangladesh. The BNP and its allies have secured 209 seats and have crossed the two-thirds majority mark. Rahman himself has secured victory in two constituencies. The election has proved to be a disappointment for Jamaat-E-Islami and its allies, which have secured only 62 seats till now. The counting is underway, and for live updates, follow indiatoday.in. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-protests-us-map-pok-aksai-chin-indian-territory-2867522-2026-02-13",
+      "headline": "Left red-faced, Pak contacted US after trade deal post showed India map with POKPakistan said it contacted the United States after a US Trade Representative map incorrectly showed Pakistan-occupied Kashmir and Aksai Chin within Indian territory, after which Washington deleted the post. "
     },
     {
       "sentiment": "positive",
@@ -266,18 +266,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/ahead-of-valentines-new-york-cafe-says-people-can-bring-their-ai-chatbot-on-dinner-dates-2867625-2026-02-13",
-      "headline": "New York cafe says people can bring their AI chatbot on dinner datesA New York cafe is inviting diners to celebrate Valentine's week by bringing their AI chatbot partners along for a real-world dinner date. Here are the details."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/market-crash-sensex-down-over-800-points-nifty-tumbles-ai-panic-hits-it-stocks-on-dalal-street-2867567-2026-02-13",
-      "headline": "Sensex tumbles over 800 points: Why is the stock market falling today?At 9:39 am, the Sensex was at 82,840.72, down 834.20 points, while the Nifty stood at 25,536.30, lower by 270.90 points. The fall was led by heavy selling in IT stocks, but the triggers lie largely in global developments."
+      "url": "https://www.indiatoday.in/elections/assembly/story/shashi-tharoor-congress-co-chairman-kerala-assembly-elections-campaign-ldf-cpm-2867512-2026-02-13",
+      "headline": "From dissent to frontline: Shashi Tharoor gets Congress's key Kerala election roleDays after reconciling with the party leadership, Shashi Tharoor has been appointed co-chairman of Congress's Kerala campaign committee."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/prime-minister-office-seva-teerth-kartavya-path-new-office-facility-inauguration-narendra-modi-ministries-2867548-2026-02-13",
-      "headline": "PMO gets new address today, Prime Minister to unveil Rs 100 commemorative coinIn a transformative milestone for India's administrative governance architecture, the Prime Minister's Office will get a new address today for the first time since Independence."
+      "url": "https://www.indiatoday.in/movies/story/lawrence-bishnoi-gang-issues-fresh-threat-to-ranveer-singh-rohit-shetty-will-kill-your-entire-staff-2867641-2026-02-13",
+      "headline": "Bishnoi gang issues threat to Ranveer Singh, Rohit Shetty: Will kill your staffIn the unverified audio, a man identified himself as Hari Boxer and warned Ranveer Singh and Rohit Shetty to \"come back in line in time\" or face consequences. Hari Boxer was also involved in firing outside Rohit Shetty's home. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/this-victory-shows-trust-of-people-of-bangladesh-pm-modi-to-bnps-tarique-rahman-on-bangladesh-poll-win-2867553-2026-02-13",
+      "headline": "India will back democratic Bangladesh: PM congratulates Tarique Rahman for winWith the BNP crossing the halfway mark in the Bangladesh national elections, PM Modi took to X and extended warm wishes to Tarique Rehman, signalling continued support for a democratic transition after the interim Yunus administration."
     },
     {
       "sentiment": "positive",
@@ -285,39 +285,39 @@
       "headline": "Tu Yaa Main Review: Shanaya-Adarsh Gourav's thriller bites when you least expect itRelease Date:Fri Feb 13, 2026Tu Yaa Main movie review: Tu Yaa Main is a gripping thriller that fuses modern romance with edge-of-your-seat survival drama in Mumbai. With strong performances and a twist-filled story, it keeps you hooked, capturing fear, trust, and high-stakes tension in every scene."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-namibia-gerhard-erasmus-story-arun-jaitley-stadium-2867562-2026-02-13",
-      "headline": "Cricket nerd from 6, Gerhard Erasmus lives up to the Namibian spirit in KotlaICC T20 World Cup, India vs Namibia: Gerhard Erasmus walked the talk for Namibia at the Arun Jaitley Stadium on Thursday. He registered his best ever figures in T20Is, but was not able to take his team over the line against India."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/lucknow/story/video-overspeeding-car-loses-control-hit-pedestrians-2867674-2026-02-13",
+      "headline": "Video: Overspeeding car loses control, hits several vehicles on busy Lucknow roadThe driver has been identified as Gaurav Singh (21). He was returning from his school farewell when the hit-and-run occurred."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/bihar/story/bihar-munger-woman-influencer-rose-day-celebration-wine-pistol-viral-videos-police-raid-fir-instagram-facebook-alcohol-banned-2867518-2026-02-13",
-      "headline": "Bihar woman's Rose Day celebration with husband invites FIR, police raidBihar woman Kanchan Devi's Rose Day celebration with her husband, wherein he gave him roses and a bottle of wine, has landed her in legal trouble, considering alcohol is banned in the eastern state."
+      "url": "https://www.indiatoday.in/trending-news/story/sholay-ai-video-stars-go-back-to-their-past-nostalgic-jai-veeru-radha-basanti-gabbar-singh-2867663-2026-02-13",
+      "headline": "Jai-Veeru to Radha, Sholay stars go back to their past in nostalgic AI videoAn AI-generated video depicting the stars and creators of the iconic film Sholay meeting their younger selves has gone viral on social media. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/the-ai-job-debate-alarm-optimism-and-the-real-threat-2867092-2026-02-12",
-      "headline": "The AI job debate: Alarm, optimism, and the real threatWill the arrival of AI result in a job crisis? Most predictions suggest May Day for entry level jobs across all fields.\r\n"
+      "url": "https://www.indiatoday.in/history-of-it/story/alan-shepard-smuggled-golf-club-balls-moon-mission-apollo-13-artemis-ii-launch-2867383-2026-02-13",
+      "headline": "When an astronaut smuggled a club and played golf on the MoonAlan Shepard's playful experiment captured something equally important about exploration: the unmistakably human urge to improvise, joke, and celebrate achievement, even 3,80,000 kilometers from Earth."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-italy-win-nepal-crishan-kalugamage-spin-pizza-job-2867523-2026-02-13",
-      "headline": "A slice of history: How a pizza-maker spun Italy to first T20 World Cup winCrishan Kalugamage once feared his cricket dream had ended in Italy's pizzerias. On Thursday, the leg-spinner delivered a spell for the ages, powering Italy to a landmark T20 World Cup win over Nepal at Wankhede Stadium in Mumbai. Here's his story. \r\n"
+      "url": "https://www.indiatoday.in/entertainment/television/story/former-cast-members-popular-tv-series-reunite-nostalgic-dinner-gathering-2867617-2026-02-13",
+      "headline": "Fun, food and nostalgia: Kyunki Saas Bhi Kabhi Bahu Thi cast reunites over dinnerThe cast of Kyunki Saas Bhi Kabhi Bahu Thi reunited for a special get-together, sparking excitement among their fanbase. The actors shared videos from the dinner on social media. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/unverified-reporting-causes-public-anxiety-aviation-body-on-italy-report-blaming-pilot-for-air-india-crash-2867408-2026-02-12",
-      "headline": "Incorrect, speculative: India on Italian report blaming pilot for Air India crashThe Aircraft Accident Investigation Bureau said the investigation is still ongoing, no final conclusions have been reached, and unverified reporting risks causing public anxiety and undermining the integrity of the process."
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/all-india-radio-legacy-world-radio-day-fm-nostalgia-2867635-2026-02-13",
+      "headline": "Yeh Akashvani Hai\u2026: The evenings we remember, the voice we never forgotYeh Akashvani hai\u2026 a sound that still lingers in memory. It was more than a broadcast; it was India listening together."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/microsoft-ai-boss-mustafa-suleyman-says-ai-will-replace-most-white-collar-jobs-in-12-months-2867182-2026-02-12",
-      "headline": "Microsoft AI boss says AI will replace most white-collar jobs in 12 monthsMicrosoft AI chief Mustafa Suleyman believes that AI could replace most white collar jobs including lawyers, accountants and more, within the next year. His comments come days after Anthropic's Claude Cowork shook the stocks of SaaS companies."
+      "url": "https://www.indiatoday.in/elections/story/tamil-nadu-polls-tvk-chief-vijay-rally-salem-slams-mk-stalin-operating-procedure-dmk-2867683-2026-02-13",
+      "headline": "SOP is Stalin Operating Procedure: Vijay attacks CM for blocking his ralliesAddressing a highly charged political rally in Salem, Vijay alleged that his party was denied rally permissions while other political outfits were allowed to hold public meetings across Tamil Nadu."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-prepare-pakistan-usman-tariq-ishan-kishan-explains-2867471-2026-02-12",
-      "headline": "How are India preparing for Pakistan's Usman Tariq? Ishan Kishan explainsT20 World Cup 2026: India's wicketkeeper-batter, Ishan Kishan, and mystery spinner explain how they prepare for the bowlers they are going to face. They are set to face Pakistan next and will be up against the mystery-spinner, Usman Tariq for the first time."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/my-romeo-your-best-yet-mira-rajput-reviews-husband-shahid-kapoors-oromeo-2867631-2026-02-13",
+      "headline": "My Romeo, your best yet: Mira Rajput reviews husband Shahid Kapoor's O'RomeoMira Rajput reviewed Shahid Kapoor's romantic-thriller O'Romeo. The film also features Triptii Dimri, Nana Patekar and Disha Patani and others in pivotal characters."
     }
   ],
   "sports": [
@@ -337,9 +337,14 @@
       "headline": "Italy's first T20 World Cup win left some guys with tears in eyes: Coach Davison T20 World Cup: Italy head coach John Davison revealed that emotions ran high in the camp, with players left in tears after scripting their first-ever World Cup win by triumphing over Nepal on February 12."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-australia-vs-zimbabwe-live-score-today-match-updates-colombo-2867580-2026-02-13",
+      "headline": "AUS vs ZIM Live: Maxwell rebuilds for Australia in 170 chase Australia (AUS) vs Zimbabwe (ZIM) Live score, T20 World Cup: AUS (42/4 in 7 ovs) chasing 170. Australia are in massive trouble in Colombo after suffering a top-order collapse, with skipper Travis Head becoming the latest dismissal. Glen Maxwell and Matt Renshaw are now rebuilding for the Aussies in this 170 chase."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-namibia-gerhard-erasmus-story-arun-jaitley-stadium-2867562-2026-02-13",
-      "headline": "Cricket nerd from 6, Gerhard Erasmus lives up to the Namibian spirit in Kotla ICC T20 World Cup, India vs Namibia: Gerhard Erasmus walked the talk for Namibia at the Arun Jaitley Stadium on Thursday. He registered his best ever figures in T20Is, but was not able to take his team over the line against India."
+      "headline": "Cricket nerd from 7, Gerhard Erasmus lives up to the Namibian spirit in Kotla ICC T20 World Cup, India vs Namibia: Gerhard Erasmus walked the talk for Namibia at the Arun Jaitley Stadium on Thursday. He registered his best ever figures in T20Is, but was not able to take his team over the line against India."
     },
     {
       "sentiment": "positive",
