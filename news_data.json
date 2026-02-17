@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/neena-gupta-on-marrying-husband-vivek-mehra-2869947-2026-02-17",
+      "headline": "Did it out of compulsion: Neena Gupta on marrying Vivek Mehra Actor Neena Gupta reveals in what way societal pressure shaped her decision to marry Vivek Mehra, and has a surprising take on love"
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sidharth-malhotra-father-sunil-malhotra-passes-away-delhi-family-mourns-loss-2869885-2026-02-17",
       "headline": "Sidharth Malhotra's father Sunil Malhotra dies; actor in Delhi with family Actor Sidharth Malhotra's father, Sunil Malhotra, died on Saturday, 14 February, in Delhi after a prolonged illness. "
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/adarsh-gourav-urges-viewers-to-back-tu-yaa-main-shanaya-kapoor-we-are-off-to-a-slow-start-2869628-2026-02-17",
       "headline": "Adarsh Gourav urges viewers to back Tu Yaa Main: We're off to a slow start Admitting Tu Yaa Main has had a slow start, actor Adarsh Gourav on Tuesday urged audiences to watch the film in theatres. He also stressed the need to support smaller commercial films."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/oscar-winning-ar-rahman-begins-40-day-digital-detox-to-focus-on-ramayana-film-score-2869623-2026-02-17",
-      "headline": "AR Rahman takes 40-day digital break before Ramayana event: Report Singer AR Rahman has stepped away from social media for 40 days as a major Ramayana milestone approaches. What's behind the sudden digital silence?\r\n"
     }
   ],
   "general news": [
@@ -211,8 +211,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/indo-french-strategic-partnership-emmanuel-macron-india-innovation-and-defence-cooperation-mumbai-2869937-2026-02-17",
+      "headline": "Jai Ho! Macron praises India-France strategic partnership at Mumbai innovation forumFrench President Emmanuel Macron and Prime Minister Narendra Modi highlighted deepening cooperation in technology, defence, and innovation at the India\u2013France Innovation Forum in Mumbai."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/days-after-resigning-as-assam-congress-chief-bhupen-borah-to-join-bjp-on-february-22-says-himanta-sarma-2869866-2026-02-17",
       "headline": "Ex-Assam Congress chief Bhupen Borah to join BJP on Feb 22: Himanta SarmaAssam CM Himanta Biswa Sarma announced that former Assam Congress chief Bhupen Borah will join the BJP on February 22, along with several other Congress leaders."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/tarique-rahman-takes-oath-as-bangladesh-pm-but-is-muhammad-yunus-real-winner-will-history-be-kind-explainer-2869334-2026-02-17",
+      "headline": "Tarique Rahman becomes PM, but is Yunus the real winner in Bangladesh?As BNP's Tarique Rahman takes oath today, Muhammad Yunus has emerged as the biggest winner in Bangladesh. He pulled off most things he set out to do in the last 18 months and conducted an election by barring his bete noire, Sheikh Hasina's Awami League, from it. How did an 85-year-old Yunus manage to get things done his way?"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/ai-startup-neosapien-founder-wearables-stolen-ai-summit-high-security-zone-delhi-police-files-case-2869887-2026-02-17",
+      "headline": "Lost and found in 24 hours: AI startup devices stolen from AI summit recoveredA Bengaluru-based AI startup founder alleged that the company's wearable devices were stolen when exhibitors were asked to vacate their stalls ahead of the PM's visit. The stolen devices were recovered on Tuesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-congressman-randy-fine-under-fire-over-dogs-preferable-to-muslims-post-glbs-2869943-2026-02-17",
+      "headline": "Dogs preferable to Muslims? US Congressman under fire for X postDespite the backlash, Florida Congressman Randy Fine doubled down, sharing images of dogs alongside a slogan linked to the historic Gadsden flag and accusing critics of hypocrisy in remarks about Islam and cultural norms."
     },
     {
       "sentiment": "positive",
@@ -221,13 +241,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/tarique-rahman-takes-oath-as-bangladesh-pm-but-is-muhammad-yunus-real-winner-will-history-be-kind-explainer-2869334-2026-02-17",
-      "headline": "Tarique Rahman becomes PM, but is Yunus the real winner in Bangladesh?As BNP's Tarique Rahman takes oath today, Muhammad Yunus has emerged as the biggest winner in Bangladesh. He pulled off most things he set out to do in the last 18 months and conducted an election by barring his bete noire, Sheikh Hasina's Awami League, from it. How did an 85-year-old Yunus manage to get things done his way?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ai-startup-neosapien-founder-wearables-stolen-ai-summit-high-security-zone-delhi-police-files-case-2869887-2026-02-17",
-      "headline": "AI startup founder claims wearables stolen from AI summit's 'high-security zone'A Bengaluru-based AI startup founder alleged that the company's wearable devices were stolen when exhibitors were asked to vacate their stalls ahead of the PM's visit."
+      "url": "https://www.indiatoday.in/trending-news/story/us-envoy-sergio-gor-first-bengaluru-visit-tejasvi-surya-dosa-coffee-namma-auto-ride-2869829-2026-02-17",
+      "headline": "US envoy's first Bengaluru visit with Tejasvi Surya features dosa, coffee and auto rideUS Ambassador Sergio Gor's first visit to Bengaluru included local experiences with BJP MP Tejasvi Surya and discussions on strengthening India-US ties in trade and technology."
     },
     {
       "sentiment": "positive",
@@ -240,14 +255,19 @@
       "headline": "India Today Group unveils Sutra, an AI news anchor, at India AI Impact SummitThe India Today Group has unveiled Sutra, an AI-assisted anchor, in partnership with BharatGen. The AI anchor has been deployed to provide contextual and relevant news from the India AI Impact Summit. \r\n"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/us-envoy-sergio-gor-first-bengaluru-visit-tejasvi-surya-dosa-coffee-namma-auto-ride-2869829-2026-02-17",
-      "headline": "US envoy's first Bengaluru visit with Tejasvi Surya features dosa, coffee and auto rideUS Ambassador Sergio Gor's first visit to Bengaluru included local experiences with BJP MP Tejasvi Surya and discussions on strengthening India-US ties in trade and technology."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/indore/story/indore-mba-student-murder-accused-raped-corpse-drank-alcohol-searched-occult-practice-youtube-2869680-2026-02-17",
       "headline": "Indore man killed girlfriend, abused corpse, searched YouTube to speak to spiritThe man who murdered his girlfriend in Indore admitted to violating her corpse afterwards. He later searched on YouTube for ways to communicate with spirits."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/emmanuel-macron-meets-manoj-bajpayee-anil-kapoor-shabana-azmi-zoya-akhtar-richa-chadha-alongside-legends-of-indian-cinema-2869758-2026-02-17",
+      "headline": "Alongside legends: Emmanuel Macron meets Manoj Bajpayee, Anil Kapoor and othersFrench President Emmanuel Macron met Bollywood celebrities including Shabana Azmi, Anil Kapoor, Manoj Bajpayee, Zoya Akhtar and Richa Chadha in Mumbai during his India visit. \"Alongside legends of Indian cinema,\" Macron wrote in the caption along with pictures he posted."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/cbse-board-exam-2026-live-class-10-12-last-minute-tips-paper-analysis-student-reactions-2869329-2026-02-17",
+      "headline": "CBSE Board Exam 2026 Live: Maths MCQs 'lengthy', check paper analysisThe CBSE Board Exams 2026 have officially commenced today for Class 10 and Class 12, with more than 43 lakh students appearing across examination centres nationwide. Exams are being held in a single shift from 10:30 am to 1:30 pm, so timely arrival at centres is crucial. Get complete exam day guidelines, last-minute preparation tips, dress code rules, and all essential updates to ensure a smooth and stress-free exam experience. Stay tuned for the latest news and live updates from the CBSE Board Exams 2026."
     },
     {
       "sentiment": "positive",
@@ -261,13 +281,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/emmanuel-macron-meets-manoj-bajpayee-anil-kapoor-shabana-azmi-zoya-akhtar-richa-chadha-alongside-legends-of-indian-cinema-2869758-2026-02-17",
-      "headline": "Alongside legends: Emmanuel Macron meets Manoj Bajpayee, Anil Kapoor and othersFrench President Emmanuel Macron met Bollywood celebrities including Shabana Azmi, Anil Kapoor, Manoj Bajpayee, Zoya Akhtar and Richa Chadha in Mumbai during his India visit. \"Alongside legends of Indian cinema,\" Macron wrote in the caption along with pictures he posted."
+      "url": "https://www.indiatoday.in/trending-news/story/iit-bombay-students-left-amused-as-dog-steals-the-spotlight-in-lecture-hall-2869872-2026-02-17",
+      "headline": "IIT Bombay students left amused as dog steals the spotlight in lecture hallA video shot at IIT Bombay featuring a dog confidently standing on a classroom table has left the internet giggling hard."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/cbse-board-exam-2026-live-class-10-12-last-minute-tips-paper-analysis-student-reactions-2869329-2026-02-17",
-      "headline": "CBSE Board Exam 2026 Live: NCERT, Algebra and Geometry in focus in Class 10 Maths paperThe CBSE Board Exams 2026 have officially commenced today for Class 10 and Class 12, with more than 43 lakh students appearing across examination centres nationwide. Exams are being held in a single shift from 10:30 am to 1:30 pm, so timely arrival at centres is crucial. Get complete exam day guidelines, last-minute preparation tips, dress code rules, and all essential updates to ensure a smooth and stress-free exam experience. Stay tuned for the latest news and live updates from the CBSE Board Exams 2026."
+      "url": "https://www.indiatoday.in/science/story/western-disturbance-to-bring-early-rain-on-wednesday-snow-in-the-himalayas-2869812-2026-02-17",
+      "headline": "Western disturbance to bring early rain, thunderstorms on WednesdayWeather activity may also extend into western Uttar Pradesh, with rainfall chances from Meerut to Lucknow and Bahraich, and possible showers in Agra, Kanpur, Mathura, Jhansi, and Lalitpur. "
     },
     {
       "sentiment": "positive",
@@ -281,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/iit-bombay-students-left-amused-as-dog-steals-the-spotlight-in-lecture-hall-2869872-2026-02-17",
-      "headline": "IIT Bombay students left amused as dog steals the spotlight in lecture hallA video shot at IIT Bombay featuring a dog confidently standing on a classroom table has left the internet giggling hard."
+      "url": "https://www.indiatoday.in/auto/cars/story/nissan-gravite-launched-at-rs-665-lakh-takes-on-the-triber-2869880-2026-02-17",
+      "headline": "Nissan Gravite launched at Rs 6.65 lakh, takes on the TriberNissan has launched the Gravite, a 7-seater compact MPV at Rs 6.65 lakh (ex-showroom) and it directly competes with the Renault Triber."
     },
     {
       "sentiment": "positive",
@@ -298,29 +318,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/prime-minister-narendra-modi-french-president-emmanuel-macron-deals-defence-partnership-ai-collaboration-free-trade-2869731-2026-02-17",
       "headline": "From defence to innovation, PM, Macron launch new chapter in India-France tiesFrench President Emmanuel Macron is on a three-day visit to India to attend the AI Summit 2026 in New Delhi and to hold high-level discussions with the Indian leadership."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/cars/story/nissan-gravite-launched-at-rs-665-lakh-takes-on-the-triber-2869880-2026-02-17",
-      "headline": "Nissan Gravite launched at Rs 6.65 lakh, takes on the TriberNissan has launched the Gravite, a 7-seater compact MPV at Rs 6.65 lakh (ex-showroom) and it directly competes with the Renault Triber."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/western-disturbance-to-bring-early-rain-on-wednesday-snow-in-the-himalayas-2869812-2026-02-17",
-      "headline": "Western disturbance to bring early rain, thunderstorms on WednesdayWeather activity may also extend into western Uttar Pradesh, with rainfall chances from Meerut to Lucknow and Bahraich, and possible showers in Agra, Kanpur, Mathura, Jhansi, and Lalitpur. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-man-speeding-suv-mother-teen-driver-making-reel-accident-dwarka-2869457-2026-02-17",
-      "headline": "Video shows SUV ramming Delhi biker head-on, mother says teen was filming reelsThe mother of a 23-year-old man who died in a road accident last week has released a video, claiming it captures the exact moment an SUV, driven by a 17-year-old, hit her son."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/andhra-pradesh-high-court-maintenance-right-not-charity-estranged-wife-son-order-2869745-2026-02-17",
-      "headline": "Not charity, but a right: Andhra High Court upholds maintenance to estranged wifeThe Andhra Pradesh High Court upheld a family court order granting maintenance to an estranged wife and her minor son, stressing that maintenance is a legal right, not charity.\r\n"
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-india-australia-t20-world-cup-kaif-comments-2869954-2026-02-17",
+      "headline": "India would have beaten Australia had Hardik Pandya played World Cup 2023 final: Kaif T20 World Cup: Mohammad Kaif said that Hardik Pandya would have made the difference for India against Australia had he played in the 2023 ODI World Cup. On Tuesday, the Aussies were eliminated at the group stage of the T20 World Cup."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/imran-khan-jail-sourav-ganguly-gavaskar-kapil-letter-2869934-2026-02-17",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-scotland-vs-nepal-live-score-today-match-update-mumbai-2869742-2026-02-17",
-      "headline": "Scotland vs Nepal Live Score T20 World Cup 2026 updates from Mumbai Scotland (SCO) vs Nepal (NEP) Live Score, T20 World Cup: Nepal have won the toss and opted to bowl first at the Wankhede Stadium in Mumbai. Both teams have been knocked out of the competition and will be looking to finish their campaign on a positive note. "
+      "headline": "Scotland vs Nepal Live Score T20 World Cup 2026 updates from MumbaiScotland (SCO) vs Nepal (NEP) Live Score, T20 World Cup: Nepal beat Scotland by 7 wickets after chasing down 171 with three balls to spare at the Wankhede Stadium in Mumbai. Dipendra Singh Airee made an unbeaten 50 off 23 balls. "
     },
     {
       "sentiment": "positive",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-sri-lanka-learned-australia-mistakes-super-8-spot-2869338-2026-02-17",
       "headline": "How Sri Lanka learned from Australia's mistakes to secure Super 8 spotT20 World Cup 2026: Pathum Nissanka said Sri Lanka knew Australia were 20 runs short, planned a calm 12-over approach and executed perfectly to seal an eight-wicket win and Super 8 spot."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-2026-australia-luck-of-the-irish-super-8-hopes-2869336-2026-02-17",
-      "headline": "How can Australia seal Super 8 spot after shock Sri Lanka defeat?T20 World Cup 2026: Australia's Super 8 hopes hang by a thread after Sri Lanka's win, with Mitchell Marsh admitting they now need \"the luck of the Irish\" to stay alive."
     }
   ],
   "education": [
