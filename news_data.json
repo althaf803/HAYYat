@@ -2,6 +2,36 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/video/bubble-or-boom-experts-discuss-ais-returns-and-real-world-impact-2870250-2026-02-18",
+      "headline": "Bubble or boom? Experts discuss AI's returns and real-world impactInvestment in artificial intelligence is accelerating rapidly, with billions being poured into data centres and advanced AI models. But as spending rises, one question is gaining attention: how soon will investors begin to see meaningful returns?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/is-the-ai-surge-a-bubble-or-a-breakthrough-experts-discuss-roi-and-impact-2870236-2026-02-18",
+      "headline": "Is the AI surge a bubble or a breakthrough? Experts discuss impact and investmentMoney is pouring into artificial intelligence at an unprecedented pace, especially into data centres and large language models. Yet amid the surge in funding, investors are increasingly asking when real financial rewards will follow."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/video/is-ai-reinforcing-gender-inequality-more-than-we-realise-2870227-2026-02-18",
+      "headline": "Is AI reinforcing gender inequality more than expected?Ivana Bartoletti, Global Chief Privacy & AI Governance Officer, Wipro, who is also the founder of Women Leading Artificial Intelligence, said the concern goes beyond participation in coding roles."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/ola-electric-share-price-down-over-21-percent-in-a-month-what-should-investors-do-2870216-2026-02-18",
+      "headline": "Ola Electric share price down over 21% in a month: What should investors do?Currently trading near the Rs 28 mark, the counter is hovering close to its recent lows, leaving retail investors wondering whether this is a buying opportunity or a signal to stay away."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/how-should-india-build-its-ai-governance-framework-ivana-bartoletti-wipro-ai-summit-2026-2870213-2026-02-18",
+      "headline": "How should India build its AI governance? Wipro's AI officer answersDuring a session at India Today AI Summit, Ivana Bartoletti, Global Chief Privacy and AI Governance Officer at Wipro, said governance should not be misunderstood as heavy state control."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/companies/story/qualcomm-bets-big-on-indias-ai-future-with-150-million-strategic-venture-fund-2870204-2026-02-18",
+      "headline": "Qualcomm bets big on India's AI future with $150 million strategic venture fundWith $150 million on the table, Qualcomm is betting that India's edge AI startups will help define the next global technology cycle, moving intelligence from distant clouds directly into everyday devices."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/income-tax-return-not-processed-here-is-what-could-have-gone-wrong-2870168-2026-02-18",
       "headline": "Still waiting for your income tax refund? Here's what could be holding it upIncome tax refund not credited yet? Before you panic, check the latest processing data and the common reasons that may be holding up your money this assessment season."
     },
@@ -69,39 +99,49 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/star-health-denies-lucknow-man-viral-allegation-mother-claim-rejection-pre-existing-condition-2869523-2026-02-17",
       "headline": "Star Health rejects Lucknow man's viral allegation over mother's claim rejectionIn a post, the man said he had been paying around Rs 50,000 every year as premium for his mother's health insurance policy. When she fell ill, he went to the Lucknow office of Star Health and Allied Insurance to seek claim support."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/commodities/story/gold-drops-over-rs-2500-silver-falls-rs-6000-are-bigger-price-cuts-on-the-way-2869510-2026-02-17",
-      "headline": "Gold drops over Rs 2,500, silver falls Rs 6,000: Are bigger price cuts on the way?Gold and silver have taken a sharp hit, shaking confidence after weeks of strong gains. As volatility rises, investors are trying to understand whether this decline signals a larger trend shift."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/changed-your-salary-account-heres-what-happens-to-your-pf-withdrawals-now-2869486-2026-02-17",
-      "headline": "Changed your salary account? Here's what happens to your PF withdrawals nowUpdating your account when there is no urgency is far easier than scrambling to fix it when you need funds quickly. Think of it as preventive maintenance for your finances."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/infosys-tcs-hcltech-share-price-up-why-it-stocks-are-rising-today-anthropic-ai-deal-nifty-it-rebound-2869458-2026-02-17",
-      "headline": "Infosys, TCS, HCLTech gain up to 3%: Why are IT stocks rising today?The main trigger for the rally was Infosys announcing a strategic partnership with artificial intelligence firm Anthropic. Investors reacted positively to the news, pushing Infosys shares nearly 3% higher to around Rs 1,407 during the session."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/infosys-anthropic-artificial-intelligence-ai-technology-complex-industry-advance-partnership-india-ai-2869430-2026-02-17",
-      "headline": "Infosys shares jump 3% today after announcing partnership with AnthropicThis new partnership will help companies in tough, rule-heavy sectors use AI better, and improve efficiency in providing essential services to the public."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-nifty-it-rally-shares-up-2869428-2026-02-17",
-      "headline": "Sensex, Nifty open lower but IT stocks rallyThe S&P BSE added 42.49 points to\u00a083,319.64, while the NSE Nifty50 lost 17.05 points to\u00a025,665.70 as of 10:10 am.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/global-tech-giants-lose-billions-ai-spending-concerns-microsoft-amazon-nvidia-2026-2869408-2026-02-17",
-      "headline": "Global tech giants see billions erased amid rising AI cost concernsInvestors who once rewarded bold AI plans are now asking tougher questions about spending, profits and competition. Several of the largest US technology firms have lost hundreds of billions of dollars in market value since the start of 2026."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-praised-by-vin-diesel-the-bluff-los-angeles-premiere-2870212-2026-02-18",
+      "headline": "Why Vin Diesel compared Priyanka Chopra to Nelson Mandela at The Bluff premiere kicker - At the Los Angeles premiere of The Bluff, Vin Diesel praised Priyanka Chopra's performance and compared her to Nelson Mandela. He highlighted how she is committed to making the world a better place."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/kohrra-actor-barun-sobti-calls-out-discomfort-around-strong-women-in-power-2870209-2026-02-18",
+      "headline": "Kohrra actor Barun Sobti calls out discomfort around strong women in power Kohrra 2 actor Barun Sobti discusses the persistent issue of patriarchy in the film industry, sharing his experience of playing a subordinate to a female superior and the wider impact of strong female leadership."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kichcha-sudeep-joins-ss-rajamouli-varanasi-film-mahesh-babu-priyanka-chopra-2870201-2026-02-18",
+      "headline": "Kichcha Sudeep to reunite with SS Rajamouli in Varanasi: Report Kichcha Sudeep is reportedly cast in SS Rajamouli's upcoming film Varanasi. The collaboration revives excitement after his roles in Eega and Baahubali, hinting at a significant part."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salim-khan-suffered-minor-brain-haemorrhage-underwent-procedure-doctor-shares-health-update-2870228-2026-02-18",
+      "headline": "Salim Khan suffered minor brain haemorrhage, underwent procedure: Doctor Salim Khan has been placed on a ventilator after suffering a minor brain haemorrhage, doctors at Lilavati Hospital have confirmed. A procedure was performed to stabilise his condition, and he is currently under observation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/sarvam-maya-succesriya-shibu-sarvam-mayas-ghost-delulu-elated-as-suriya-jyotika-praise-her-acts-riya-shibu-praised-impactful-performance-malayalam-horror-comedy-2870195-2026-02-18",
+      "headline": "Riya Shibu, Sarvam Maya's Delulu, elated as Suriya, Jyotika praise her act Actress Riya Shibu expressed her joy at receiving a congratulatory note and gift hamper from Suriya and Jyotika, recognising her memorable performance in the box office hit Sarvam Maya. The couple sent their wishes to the entire team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/nishaanchi-special-effects-better-than-sinners-says-anurag-kashyap-2870130-2026-02-18",
+      "headline": "Nishaanchi special effects better than Sinners, says Anurag Kashyap Anurag Kashyap has claimed that the special effects in his film Nishaanchi surpassed the Oscar-nominated Sinners. He highlighted debutant Aaishvary Thackeray's dual performance as Babloo and Dabloo, while emphasising the distinct, real-world execution that sets the two-part film series apart.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/shaktimaan-actor-vaishnavi-macdonald-on-casting-couch-and-why-she-quit-films-early-2870161-2026-02-18",
+      "headline": "Shaktimaan actor Vaishnavi MacDonald on casting couch and why she quit films early Actor Vaishnavi MacDonald, known for her role as Geeta Vishwas in the popular series Shaktimaan, has opened up about her early film career struggles and the casting couch incident that influenced her move from films to television."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-greets-namaste-shares-kiss-nick-jonas-the-bluff-premiere-pics-2870188-2026-02-18",
+      "headline": "Priyanka Chopra greets with namaste, shares kiss with Nick at The Bluff premiere Priyanka Chopra appeared with Nick Jonas at the Los Angeles premiere of her new film The Bluff on February 17. The couple engaged in PDA apart from posing for photo-ops in coordinated brown outfits."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/kiara-advani-tribute-late-father-in-law-sunil-malhotra-death-wedding-pictures-you-welcomed-me-with-open-arms-2870122-2026-02-18",
@@ -156,46 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/mammootty-speaks-out-on-health-scare-sensory-loss-that-paused-his-career-in-2025-2870047-2026-02-18",
       "headline": "Mammootty speaks out on health scare, sensory loss that paused his career in 2025 Malayalam actor Mammootty has revealed that he lost his sense of smell and taste during a health issue in 2025, sharing details of his experience and recovery process. He has since returned to acting, resuming work on major film projects."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kunal-nayyar-says-wealth-is-grace-as-he-donates-anonymously-to-medical-fundraisers-2870052-2026-02-18",
-      "headline": "The Big Bang Theory star Kunal Nayyar's old interview on money and grace goes viral Kunal Nayyar revealed that he secretly donates to families' medical fundraisers on GoFundMe, saying wealth gives him the freedom to change lives. An old interview of the actor discussing money, kindness and personal responsibility is now going viral on X."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ssunita-ahuja-says-ongoing-cheating-rumours-add-stress-during-her-menopause-phase-2870032-2026-02-18",
-      "headline": "Ssunita Ahuja says ongoing cheating rumours add stress during her menopause phase Ssunita Ahuja said she does not want to deal with added stress at this stage of her life, especially while going through menopause, as she addressed rumours about her marriage. She added that forgiveness is possible, but only if she feels heard and supported."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salim-khan-hospitalised-mumbai-sanjay-dutt-salman-khan-visit-icu-lilavati-2870025-2026-02-18",
-      "headline": "Sanjay Dutt visits Salim Khan at Mumbai hospital, extends support to family Actor Sanjay Dutt was seen visiting Salim Khan, admitted to Lilavati Hospital's ICU in Mumbai, where Salman Khan and family have also assembled amid concerns for the veteran screenwriter's health."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kohrra-2-barun-sobti-mona-singh-series-expose-social-faultlines-2869008-2026-02-18",
-      "headline": "Kohrra 2: Barun Sobti and Mona Singh's series exposes several social faultlines Plot-wise, Kohrra Season 2 is a thriller that explores bonded labour. However, the gritty screenplay of the show, starring Mona Singh and Barun Sobti, is a sharp commentary on several other societal ills. Read to know more. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/standpoint/story/trisha-condemns-bjp-chiefs-sexist-remark-weaponising-women-tamil-nadu-politics-2869635-2026-02-18",
-      "headline": "Trisha's stand in Vijay row is a refusal to be patriarchy's political weapon When Tamil Nadu BJP chief Nainar Nagendran invoked Trisha's name in a bid to discredit Vijay, he inadvertently sparked a larger conversation about women's agency in public discourse. Her swift and dignified response drew a firm line between political rivalry and personal dignity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/anil-kapoor-credits-wife-sunita-for-inspiring-subedaar-2870005-2026-02-18",
-      "headline": "Anil Kapoor credits wife Sunita for inspiring Subedaar: I dug into my relationship Actor Anil Kapoor shared that he drew inspiration from his marriage with Sunita Kapoor to portray the emotional conflict in Subedaar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/ethan-hawke-on-actors-speaking-out-politically-last-place-you-probably-want-advice-2870002-2026-02-18",
-      "headline": "Ethan Hawke says he's all for anything that fights fascism at Berlin film festival At the Berlin Film Festival, Ethan Hawke reflected on whether actors should speak on politics, saying celebrities aren't spiritual guides but cinema has the power to shape collective consciousness."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/angela-bassett-urges-hollywood-industry-to-choose-courage-over-comfort-2870001-2026-02-18",
-      "headline": "Angela Bassett urges Hollywood to choose courage over comfort: Be brave Honoured with the Excellence in the Arts award at the 9th Annual ABFF Honors, actor Angela Bassett delivered a stirring speech about resilience, representation and the responsibility of those in power."
     }
   ],
   "general news": [
@@ -205,17 +205,17 @@
       "headline": "Galgotias University asked to vacate AI Summit after Chinese robodog fiascoGalgotias University, located in Noida, was directed to pull out of the AI Summit after facing massive backlash on social media over the robodog row. Even its statement that it never claimed to have built the device was fact-checked on X."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/what-happend-happened-indore-man-smiles-when-asked-motive-for-girlfriend-murder-2870066-2026-02-18",
-      "headline": "What happened, happened: Indore man smiles when asked motive for girlfriend's murderDays after allegedly strangling his 24-year-old girlfriend and violating her body, accused Piyush Dhamnotia showed no remorse. Smiling, he told India Today, \"What had to happen has happened,\" and declined to explain further as police escorted him from a station in Indore."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/ammnad-shakeel-butt-australia-tour-controversy-lie-protect-pakistan-2870181-2026-02-18",
+      "headline": "Pak hockey captain admits lying about Sydney horror after videos surfaced in IndiaPakistan hockey captain Ammad Shakeel Butt has admitted he lieed about the recent Australia tour fiasco, during which players were made to do daily chores and left without proper hotel accommodation."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/ca-husband-kills-pregnant-bank-manager-wife-stages-robbery-valentines-day-affair-suspicion-haryana-2870023-2026-02-18",
-      "headline": "Man kills pregnant wife over affair suspicion day after celebrating Valentine's DayThe victim, Mehak, a bank manager from Haryana, who had been married for four months, was found dead near a canal after the accused called Dial 112 claiming unidentified men had attacked them."
+      "headline": "Man kills pregnant wife after celebrating Valentine's Day; suspected she was cheatingThe victim, Mehak, a bank manager from Haryana, who had been married for four months, was found dead near a canal after the accused called Dial 112 claiming unidentified men had attacked them."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/disorganised-pr-spectacle-rahul-gandhi-slams-ai-summit-over-glagotias-robodog-row-ai-summit-2870159-2026-02-18",
       "headline": "Disorganised PR spectacle: Rahul Gandhi slams AI Summit over Galgotias robodog rowFollowing the robodog controversy, Rahul Gandhi slammed the Narendra Modi government and the AI summit on X, calling it a disorganised PR spectacle that showcased Chinese products instead of leveraging India's talent and data."
     },
@@ -226,18 +226,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/untying-pyjama-strings-counts-as-rape-attempt-says-supreme-court-junks-allahabad-high-court-remark-2870102-2026-02-18",
-      "headline": "Untying pyjama strings counts as rape attempt, says SC, junks high court remarkThe Supreme Court disagreed with the High Court's view that the accused grabbing the breasts of an 11-year-old girl, breaking the string of her pyjamas, and trying to drag her beneath a culvert amounted only to preparation and not attempted rape."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/blinkit-faces-police-action-after-knives-sold-on-app-used-in-two-delhi-murders-2870173-2026-02-18",
-      "headline": "Blinkit faces police action after knives sold on app used in two Delhi murdersPolice verified the claim by posing as customers and successfully ordering similar prohibited knives. Subsequent raids at multiple Blinkit stores led to the recovery of over 50 button-operated knives."
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-uae-sohaib-khan-story-bihar-dubai-jamia-delhi-2870205-2026-02-18",
+      "headline": "Bihar to Dubai via Delhi: UAE star Sohaib Khan's long road to the T20 World CupAfter years of trying to break into India's domestic circuit, Bihar-born Sohaib Khan has finally found his stage. Now a core member of the UAE cricket team, the 27-year-old returned to Delhi and made a mark in the T20 World Cup. Here's his story. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/metallica-nothing-else-matters-uttar-pradesh-akhilesh-yadav-samajwadi-party-sp-chief-reel-amuses-puzzles-metalheads-2869641-2026-02-18",
-      "headline": "Akhilesh uses Metallica to boast of metalled highway, Reel baffles metalheadsSP chief Akhilesh Yadav's use of Metallica's Nothing Else Matters to counter Chief Minister Yogi Adityanath's development pitch amused many on the internet. Did the soundtrack carry an optics, or was it just a random choice for an Instagram Reel by Akhilesh, whose musical taste inclines toward rock and metal?"
+      "url": "https://www.indiatoday.in/world/story/pakistan-protests-imran-khan-eyesight-sisters-asim-munir-mohsin-naqvi-threats-2870225-2026-02-18",
+      "headline": "Fresh protests rock Pak over Imran Khan, sisters accuse Mohsin Naqvi of threatsThousands of Imran Khan's supporters occupied Pakistan's Attock Bridge on Wednesday, cutting off Khyber Pakhtunkhwa from the rest of the country. The fresh round of protests comes after a Supreme Court-appointed lawyer said Imran, lodged in jail since 2023, was going blind."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/government-extends-ai-summit-by-a-day-due-to-overwhelming-response-exhibition-to-continue-till-feb-21-2870200-2026-02-18",
+      "headline": "AI Summit extended by a day; event to continue till February 21The government has extended the India AI Impact Summit 2026 by a day until February 21, citing an overwhelming response from visitors and exhibitors. So far, over 2.5 lakh visitors have visited the event."
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sikandar-raza-zimbabwe-t20-world-cup-2026-super-8-redemption-story-2870059-2026-02-18",
-      "headline": "Muqaddar ka Sikandar: How Raza turned heartbreak into happiness for ZimbabweT20 World Cup: Zimbabwe missed out on qualifying for the tournament in 2024, but this time around, Sikandar Raza's men have secured their berth in the Super 8. It was Raza, with his inspirational leadership and attitude, aims to keep his side grounded and continue their journey towards bigger goals at the T20 World Cup 2026. "
+      "url": "https://www.indiatoday.in/technology/news/story/india-today-ai-summit-2026-vishal-sikka-says-talk-of-agi-is-nonsense-because-ai-is-just-a-tool-2870127-2026-02-18",
+      "headline": "Vishal Sikka says talk of AGI is nonsense because AI is just a toolAt India Today AI Summit 2026, Vishal Sikka, founder and CEO of Vianai, discussed how the AI landscape has changed over the years. Sikka also talked about the need for government regulation in AI. He was also part of Infosys' initial AI plans a decade ago."
     },
     {
       "sentiment": "positive",
@@ -256,8 +256,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-namibia-t20-world-cup-2026-must-win-clash-colombo-2870028-2026-02-18",
-      "headline": "PAK vs NAM weather forecast: Will Pakistan suffer Australia's fate?Pakistan takes on Namibia in a crucial Group A fixture at the Sinhalese Sports Club in Colombo, needing a win to stay alive in the T20 World Cup 2026. But will the weather play spoilsport during the contest?"
+      "url": "https://www.indiatoday.in/india/law-news/story/untying-pyjama-strings-counts-as-rape-attempt-says-supreme-court-junks-allahabad-high-court-remark-2870102-2026-02-18",
+      "headline": "Untying pyjama strings counts as rape attempt, says SC, junks high court remarkThe Supreme Court disagreed with the High Court's view that the accused grabbing the breasts of an 11-year-old girl, breaking the string of her pyjamas, and trying to drag her beneath a culvert amounted only to preparation and not attempted rape."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/surprise-shark-caught-on-camera-for-the-first-time-in-antarcticas-freezing-waters-2870244-2026-02-18",
+      "headline": "Watch: Shark caught on camera for the first time in AntarcticaThe shark, estimated to be 3 to 4 meters long, appeared at a depth of about 490 meters, where water temperatures hovered just above freezing at 1.27\u00b0C."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sikandar-raza-zimbabwe-t20-world-cup-2026-super-8-redemption-story-2870059-2026-02-18",
+      "headline": "Muqaddar ka Sikandar: How Raza turned heartbreak into happiness for ZimbabweT20 World Cup: Zimbabwe missed out on qualifying for the tournament in 2024, but this time around, Sikandar Raza's men have secured their berth in the Super 8. It was Raza, with his inspirational leadership and attitude, aims to keep his side grounded and continue their journey towards bigger goals at the T20 World Cup 2026. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salim-khan-suffered-minor-brain-haemorrhage-underwent-procedure-doctor-shares-health-update-2870228-2026-02-18",
+      "headline": "Salim Khan suffered minor brain haemorrhage, underwent procedure: DoctorSalim Khan has been placed on a ventilator after suffering a minor brain haemorrhage, doctors at Lilavati Hospital have confirmed. A procedure was performed to stabilise his condition, and he is currently under observation."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/what-happend-happened-indore-man-smiles-when-asked-motive-for-girlfriend-murder-2870066-2026-02-18",
+      "headline": "What happened, happened: Indore man smiles when asked motive for girlfriend's murderDays after allegedly strangling his 24-year-old girlfriend and violating her body, accused Piyush Dhamnotia showed no remorse. Smiling, he told India Today, \"What had to happen has happened,\" and declined to explain further as police escorted him from a station in Indore."
     },
     {
       "sentiment": "positive",
@@ -266,18 +286,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/metallica-nothing-else-matters-uttar-pradesh-akhilesh-yadav-samajwadi-party-sp-chief-reel-amuses-puzzles-metalheads-2869641-2026-02-18",
+      "headline": "Akhilesh uses Metallica to boast of metalled highway, Reel baffles metalheadsSP chief Akhilesh Yadav's use of Metallica's Nothing Else Matters to counter Chief Minister Yogi Adityanath's development pitch amused many on the internet. Did the soundtrack carry an optics, or was it just a random choice for an Instagram Reel by Akhilesh, whose musical taste inclines toward rock and metal?"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/blinkit-faces-police-action-after-knives-sold-on-app-used-in-two-delhi-murders-2870173-2026-02-18",
+      "headline": "Blinkit faces police action after knives sold on app used in two Delhi murdersPolice verified the claim by posing as customers and successfully ordering similar prohibited knives. Subsequent raids at multiple Blinkit stores led to the recovery of over 50 button-operated knives."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-namibia-t20-world-cup-2026-must-win-clash-colombo-2870028-2026-02-18",
+      "headline": "PAK vs NAM weather forecast: Will Pakistan suffer Australia's fate?Pakistan takes on Namibia in a crucial Group A fixture at the Sinhalese Sports Club in Colombo, needing a win to stay alive in the T20 World Cup 2026. But will the weather play spoilsport during the contest?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kiara-advani-tribute-late-father-in-law-sunil-malhotra-death-wedding-pictures-you-welcomed-me-with-open-arms-2870122-2026-02-18",
+      "headline": "Kiara Advani pays tribute to late father-in-law: You welcomed me with open armsActor Kiara Advani paid tribute to her father-in-law, Sunil Malhotra, a day after he died in Delhi. The actor shared wedding photos with actor-husband Sidharth Malhotra and remembered his warmth, wisdom and love."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/general-catalyst-ceo-hemant-taneja-ai-opportunities-india-today-ai-summit-2026-2870090-2026-02-18",
       "headline": "Businesses won't be competitive if they don't lean into AI: Hemant TanejaSpeaking at the India Today AI Summit 2026, General Catalyst CEO Hemant Taneja described AI as a \"transformative force\" and argued that even if the current moment carries elements of hype, it is laying the groundwork for long-term change."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/anthropic-launches-claude-sonnet-46-says-it-is-best-at-coding-and-reasoning-2870071-2026-02-18",
-      "headline": "Anthropic launches Claude Sonnet 4.6, says it is best at coding and reasoningAnthropic has introduced Claude Sonnet 4.6, saying it is its most powerful model yet for coding, reasoning and handling large volumes of data. The model is now available as the default option for users of its Claude chatbot and the Claude Cowork platform."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/delhi-ncr-rain-western-disturbances-hot-winter-showers-noida-gurgaon-cold-morning-sudden-rain-weather-pattern-2870060-2026-02-18",
-      "headline": "Delhi rain: Where did it come from?The IMD issued a yellow alert for the day, forecasting very light to light rainfall accompanied by isolated thunderstorms, lightning, and gusty winds reaching 30\u201340 kmph, particularly during the forenoon and afternoon."
     },
     {
       "sentiment": "positive",
@@ -286,45 +316,30 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/akhilesh-yadav-ai-impact-summit-traffic-jams-issues-delhi-bjp-centre-attack-2870082-2026-02-18",
-      "headline": "If AI managed summit instead of BJP...: Akhilesh Yadav slams 'mismanagement'SP chief Akhilesh Yadav slammed the Centre over what he termed \"mismanagement\" of the India AI Impact Summit in Delhi, alleging that the event had caused widespread chaos, particularly for children, who were stuck in traffic jams despite their board exams."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/galgotias-university-clarifies-chinese-robodog-controversy-ai-summit-delhi-learning-students-2870006-2026-02-18",
-      "headline": "Galgotias under fire for displaying Chinese robodog as own at AI Summit, clarifiesGalgotias University has addressed online criticism over claims of developing and showcasing a Chinese-made robotic dog as its own at the India AI Impact Summit in Delhi, clarifying it never claimed to have developed the technology."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-teen-driver-suv-crash-biker-killed-dead-ran-over-dwarka-accused-father-grief-apologises-forgiveness-shock-sahil-dhaneshra-2869913-2026-02-17",
-      "headline": "Grave mistake, very, very sorry: Father of Delhi teen who drove SUV over bikerThe father of the teen driver, whose SUV ran over a 23-year-old biker in Delhi's Dwarka on February 3, apologised for the incident and said their family is in deep shock in the aftermath."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/watch-satellite-captures-annular-solar-eclipse-turns-antarctic-day-into-night-2870112-2026-02-18",
-      "headline": "Watch: Satellite captures annular solar eclipse darkening AntarcticaThe \"ring of fire\" eclipse occurred as the moon passed centrally in front of the sun, blocking 96% of its disk and creating a glowing annulus visible solely over remote Antarctic ice sheets. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/standpoint/story/trisha-condemns-bjp-chiefs-sexist-remark-weaponising-women-tamil-nadu-politics-2869635-2026-02-18",
-      "headline": "Trisha's stand in Vijay row is a refusal to be patriarchy's political weaponWhen Tamil Nadu BJP chief Nainar Nagendran invoked Trisha's name in a bid to discredit Vijay, he inadvertently sparked a larger conversation about women's agency in public discourse. Her swift and dignified response drew a firm line between political rivalry and personal dignity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/india-today-ai-summit-kicks-off-today-promises-thought-provoking-discussions-from-global-ai-leaders-2870010-2026-02-18",
-      "headline": "India Today AI Summit kicks off todayOn the sidelines of the AI Impact Summit in Delhi, India Today Group is hosting the AI Summit 2026. The day-long summit will see thought-provoking and captivating discussions from global AI leaders on a diverse set of AI-related issues and aspects. \r\n"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/ai-startup-neosapien-founder-wearables-stolen-ai-summit-high-security-zone-delhi-police-files-case-2869887-2026-02-17",
-      "headline": "Lost and found in 24 hours: Startup devices stolen from AI Summit recoveredA Bengaluru-based AI startup founder alleged that the company's wearable devices were stolen when exhibitors were asked to vacate their stalls ahead of the PM's visit. The stolen devices were recovered on Tuesday."
+      "url": "https://www.indiatoday.in/technology/news/story/anthropic-launches-claude-sonnet-46-says-it-is-best-at-coding-and-reasoning-2870071-2026-02-18",
+      "headline": "Anthropic launches Claude Sonnet 4.6, says it is best at coding and reasoningAnthropic has introduced Claude Sonnet 4.6, saying it is its most powerful model yet for coding, reasoning and handling large volumes of data. The model is now available as the default option for users of its Claude chatbot and the Claude Cowork platform."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/vinicius-jr-racism-benfica-prestianni-ucl-controversy-2870264-2026-02-18",
+      "headline": "Vinicius Jr. racism row: What happened in Lisbon during Real Madrid vs Benfica The Real Madrid-Benfica clash in the UEFA Champions League ended in controversy as Vinicius Jr. alleged that Gianluca Prestianni racially abused him after he got the decisive goal in Lisbon. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-uae-sohaib-khan-story-bihar-dubai-jamia-delhi-2870205-2026-02-18",
+      "headline": "Bihar to Dubai via Delhi: UAE star Sohaib Khan's long road to the T20 World Cup After years of trying to break into India's domestic circuit, Bihar-born Sohaib Khan has finally found his stage. Now a core member of the UAE cricket team, the 27-year-old returned to Delhi and made a mark in the T20 World Cup. Here's his story. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jammu-kashmir-ranji-trophy-finals-2024-nabi-nine-wickets-samad-batting-2870187-2026-02-18",
+      "headline": "Ranji Trophy: Jammu and Kashmir script history, stun Bengal to reach maiden final Jammu and Kashmir reached the Ranji Trophy finals for the first time in 67 years after defeating Bengal in the semifinal. Auqib Nabi's stunning nine-wicket match haul and their IPL star Abdul Samad's fearless strokeplay ensured their passage into the final. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/ammnad-shakeel-butt-australia-tour-controversy-lie-protect-pakistan-2870181-2026-02-18",
-      "headline": "Stranded in Sydney, Pak hockey captain forced to lie after videos viral in India Pakistan hockey captain Ammad Shakeel Butt has confessed that he lied about the recent Australia tour fiasco, where the players were forced to do daily chores and left without a hotel to stay in. "
+      "headline": "Pak hockey captain admits lying about Sydney horror after videos surfaced in India Pakistan hockey captain Ammad Shakeel Butt has admitted he lieed about the recent Australia tour fiasco, during which players were made to do daily chores and left without proper hotel accommodation."
     },
     {
       "sentiment": "positive",
@@ -359,17 +374,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/video/usman-tariq-press-conference-pakistan-vs-namibia-t20-world-cup-2869989-2026-02-18",
-      "headline": "No panic in Pakistan camp: Usman Tariq on pressure before must-win Namibia clash T20 World Cup 2026, PAK vs NAM: Speaking to the reporters before Pakistan's must-win clash against Namibia, Usman Tariq opened up on the atmosphere inside the dressing room following the 61-run defeat to India on Sunday. "
+      "headline": "No panic in Pakistan camp: Usman Tariq on pressure before must-win Namibia clashT20 World Cup 2026, PAK vs NAM: Speaking to the reporters before Pakistan's must-win clash against Namibia, Usman Tariq opened up on the atmosphere inside the dressing room following the 61-run defeat to India on Sunday. "
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/usman-tariq-babar-azam-shaheen-afridi-pakistan-press-conference-t20-world-cup-2869987-2026-02-18",
-      "headline": "Babar Azam, Shaheen Afridi under pressure after India debacle? Usman Tariq opens up T20 World Cup, PAK vs NAM: Usman Tariq has backed Shaheen Shah Afridi and Babar Azam to bounce back following their disappointing performance against India, which saw Pakistan suffer a 61-run defeat at the R. Premadasa Stadium in Colombo."
+      "headline": "Babar Azam, Shaheen Afridi under pressure after India debacle? Usman Tariq opens upT20 World Cup, PAK vs NAM: Usman Tariq has backed Shaheen Shah Afridi and Babar Azam to bounce back following their disappointing performance against India, which saw Pakistan suffer a 61-run defeat at the R. Premadasa Stadium in Colombo."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/nepal-t20-world-cup-win-scotland-dipendra-airee-mumbai-2869974-2026-02-17",
-      "headline": "Nepal end 4352-day long wait to finish T20 World Cup campaign on a high T20 World Cup, SCO vs NEP: Rohit Paudel's Nepal finished their campaign on a positive note after beating Nepal by seven wickets on Tuesday at the Wankhede Stadium in Mumbai."
+      "headline": "Nepal end 4352-day long wait to finish T20 World Cup campaign on a highT20 World Cup, SCO vs NEP: Rohit Paudel's Nepal finished their campaign on a positive note after beating Nepal by seven wickets on Tuesday at the Wankhede Stadium in Mumbai."
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/new-zealand-vs-canada-t20-world-cup-match-report-glenn-phillips-yuvraj-samra-chennai-2869589-2026-02-17",
       "headline": "New Zealand storm into Super 8s, knock Afghanistan out of T20 World CupT20 World Cup: New Zealand stormed into the Super 8s with an eight-wicket win over Canada in Chennai. Glen Phillips and Rachin Ravindra's chase ended Afghanistan's campaign despite Yuvraj Samra's record-breaking century."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pratika-rawal-returns-india-odi-squad-ankle-injury-recovery-australia-series-2869570-2026-02-17",
-      "headline": "Pratika Rawal added to ODI squad for Australia tour after long injury lay offStar batter Pratika Rawal has been added to India's ODI squad after recovering from an ankle injury. India are set to take on Australia in a three-match ODI series beginning on February 24."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/imran-khan-pakistan-government-humane-treatment-custody-kapil-sunil-14-captains-2869563-2026-02-17",
-      "headline": "Treat Imran Khan fairly: Kapil, Gavaskar join 14 captains in appeal to Pak govtFormer India captains Kapil Dev and Sunil Gavaskar have joined a rare global cricketing appeal seeking better treatment for Imran Khan, the former Pakistan Prime Minister and 1992 World Cup-winning captain, who remains in jail amid growing health concerns.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/hardik-singh-india-captain-fih-pro-league-hobart-leg-2869539-2026-02-17",
-      "headline": "FIH Pro League: Hardik Singh to lead India in Hobart leg; Harmanpreet ruled outMidfielder Hardik Singh was named captain of the embattled Indian men's hockey team for its FIH Pro League matches in Hobart from February 20 to 25 after regular skipper Harmanpreet Singh opted out due to \"personal reasons.\""
     }
   ],
   "education": [
