@@ -104,6 +104,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/willie-colon-dies-legendary-salsa-musician-grammy-nominee-remembered-2872355-2026-02-22",
+      "headline": "Salsa legend Willie Colon dies at 75, family requests privacy in statement Grammy-nominated salsa musician Willie Colon died at the age of 75. His family confirmed his death in an official statement, asking for privacy as they mourn the huge loss. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/cbfc-denies-certification-to-sudipto-sens-charak-filmmaker-remains-clueless-on-reasons-2872346-2026-02-22",
+      "headline": "Sudipto Sen's Charak faces censor hurdle, director ready to trim visuals Filmmaker Sudipto Sen recently revealed that his latest production, Charak, has been refused certification by the Central Board of Film Certification. Sen expressed complete uncertainty about the reason for the board's decision."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/do-deewane-seher-mein-box-office-rises-saturday-rs-1-60-crore-collections-2872331-2026-02-22",
       "headline": "Do Deewane Seher Mein Box Office Day 2: Mrunal-Siddhant film earns Rs 3.42 crore Mrunal Thakur and Siddhant Chaturvedi's romantic drama Do Deewane Seher Mein recorded a rise in box office collections on its second day. The film earned Rs 1.60 crore on Saturday. "
     },
@@ -186,23 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/rajpal-yadav-attends-nieces-wedding-after-bail-expresses-gratitude-to-wife-2871942-2026-02-21",
       "headline": "Rajpal Yadav attends niece's wedding after bail, expresses gratitude to wife Rajpal Yadav attended his niece's wedding after being granted interim bail in the cheque bounce case. In an emotional statement, he expressed gratitude towards his wife."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/assi-box-office-collection-day-1-taapsee-pannus-film-opens-on-decent-note-2871955-2026-02-21",
-      "headline": "Assi box office collection day 1: Taapsee Pannu's film opens on decent note Taapsee Pannu's crime-drama, Assi had a slow opening on its first day. The film, directed by Anubhav Sinha, also features Kani Kusruti, Revathy, and Mohammed Zeeshan Ayyub."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/how-johnny-depp-eased-eric-danes-financial-burdens-before-his-death-from-als-2871918-2026-02-21",
-      "headline": "How Johnny Depp eased Eric Dane's financial burdens before his death from ALS Johnny Depp supported late actor Eric Dane by reportedlly providing a rent-free Los Angeles home during his final months. The Grey's Anatomy star died on Thursday at the age of 53 following a 10-month battle with ALS."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/6-held-in-tamil-nadu-for-plotting-terror-attack-in-india-links-to-paks-isi-and-bangladesh-uncovered-sources-2872323-2026-02-22",
-      "headline": "8 arrested for plotting terror attack in India; links to Pak, Bangladesh uncoveredThe terror module has links to Pakistan's ISI and Bangladesh-based extremist groups and was allegedly planning a major attack in India, police said."
+      "headline": "Delhi Police bust Lashkar-linked terror module; 8 arrested from Tamil Nadu, BengalThe terror module has links to Pakistan's ISI and Bangladesh-based extremist groups and was allegedly planning a major attack in India, police said."
     },
     {
       "sentiment": "negative",
@@ -241,8 +241,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/society/story/unsafe-no-footfall-delhis-og-mall-ansal-plaza-is-now-a-ghost-town-2871780-2026-02-22",
-      "headline": "Delhi's OG mall Ansal Plaza is now a ghost townHandcrafted ByOur Editors Not every generation might be able to relate to Ansal Plaza or its existence. But that doesn't change the fact that it was Delhi's OG mall. But today, its condition is as good as a ghost town."
+      "url": "https://www.indiatoday.in/news-analysis/story/jeffery-epstein-files-sex-trafficking-network-explained-2871708-2026-02-22",
+      "headline": "Inside Epstein empire: Sex abuse and the billionaire boys' clubHe built a glittering empire of wealth and influence, and hid a machinery of abuse behind its gates. When the walls finally cracked, the fallout reached presidents, princes and billionaires who once moved freely through his world. But how did Jeffrey Epstein build, finance and shield one of the most notorious sex-trafficking networks in modern history? Here is a detailed look inside the evil empire."
     },
     {
       "sentiment": "positive",
@@ -261,13 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/news-analysis/story/jeffery-epstein-files-sex-trafficking-network-explained-2871708-2026-02-22",
-      "headline": "Inside Epstein empire: Sex abuse and the billionaire boys' clubHe built a glittering empire of wealth and influence, and hid a machinery of abuse behind its gates. When the walls finally cracked, the fallout reached presidents, princes and billionaires who once moved freely through his world. But how did Jeffrey Epstein build, finance and shield one of the most notorious sex-trafficking networks in modern history? Here is a detailed look inside the evil empire."
+      "url": "https://www.indiatoday.in/lifestyle/society/story/unsafe-no-footfall-delhis-og-mall-ansal-plaza-is-now-a-ghost-town-2871780-2026-02-22",
+      "headline": "Delhi's OG mall Ansal Plaza is now a ghost townHandcrafted ByOur Editors Not every generation might be able to relate to Ansal Plaza or its existence. But that doesn't change the fact that it was Delhi's OG mall. But today, its condition is as good as a ghost town."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/pakistan-says-it-carried-out-strikes-targeting-militant-hideouts-along-afghan-border-after-surge-in-deadly-attacks-2872279-2026-02-22",
-      "headline": "Dozens killed in Afghanistan as Pakistan launches 'targeted strikes' along borderPakistan's 'targeted strikes' along the Afghan border have allegedly killed at least 17 members of the same family, while Islamabad maintained that the attacks were aimed at militant targets."
+      "url": "https://www.indiatoday.in/india/story/gunfight-erupts-between-security-forces-and-terrorists-in-jks-kishtwar-2872371-2026-02-22",
+      "headline": "Gunfight erupts between security forces and terrorists in J&K's KishtwarGunfight erupts between security forces and terrorists in J&K's Kishtwar"
     },
     {
       "sentiment": "positive",
@@ -291,8 +291,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/indian-origin-lawyer-neal-katyal-cites-doj-submission-to-claim-trump-15-per-cent-tariff-move-lacks-applicability-2872280-2026-02-22",
-      "headline": "Lacks legal teeth: Lawyer behind tariff setback flags flaws in Trump's planIndian-origin lawyer Neal Katyal, who successfully challenged Donald Trump's global tariffs in the US Supreme Court, has questioned the US President's plan to use Section 122, saying the law lacks legal force in this case. Section 122 permits a US president to levy tariffs of up to 15% for a maximum of 150 days to tackle balance-of-payments deficits, after which approval from Congress is required."
+      "url": "https://www.indiatoday.in/india/story/3-killed-many-injured-in-up-after-private-bus-collides-with-roadways-bus-head-on-2872365-2026-02-22",
+      "headline": "3 killed, many injured in UP after private bus collides with roadways bus head-onThe accident occurred at 5.30 am on Sunday in Uttar Pradesh's Badayun district."
     },
     {
       "sentiment": "negative",
@@ -316,11 +316,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-techie-builds-ai-powered-fan-that-auto-adjusts-speed-based-on-sleep-posture-2871961-2026-02-21",
-      "headline": "Bengaluru techie builds AI-powered fan that auto-adjusts speed based on sleep postureA Bengaluru techie developed an AI-powered fan that adjusted the speed automatically based on how he slept, which offers a personalised comfort solution and showcased practical AI applications in smart homes."
+      "url": "https://www.indiatoday.in/cities/pune/story/pune-railway-station-child-rape-suspect-arrested-maharashtra-2872307-2026-02-22",
+      "headline": "Four-year-old lured, raped at Pune railway station; suspect caught in 4 hoursWhile the girl was waiting for a train with her parents, a man approached the four-year-old with chocolates and biscuits, then took her to a corner of the station where he raped her."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-t20-world-cup-spin-threat-not-a-threat-neil-mckenzie-super-8-varun-chakravarthy-2872376-2026-02-22",
+      "headline": "India's spin power not a threat to South Africa: Neil McKenzie ahead of Super 8 clash T20 World Cup: Neil McKenzie believes India's spin attack will not automatically trouble South Africa in the Super 8 clash. The former Proteas batter feels match-ups and execution will matter more than variety in Ahmedabad."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-vs-south-africa-suryakumar-yadav-batting-approach-sanjay-manjrekar-2872373-2026-02-22",
+      "headline": "Surya taking it a bit too far: Manjrekar calls IND captain's approach dangerous T20 World Cup: Ahead of India's clash against South Africa in the Super 8, Sanjay Manjrekar criticised Suryakumar Yadav's batting approach in the tournament so far. Suryakumar has adopted a cautious approach during the tournament. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/albie-vs-morne-morkel-ind-vs-sa-t20-world-cup-2026-2872357-2026-02-22",
+      "headline": "From backyard rivalry to Ahmedabad: Morkel brothers ready for IND vs SA clash T20 World Cup: It may be India vs South Africa in Ahmedabad on Sunday, February 22, but the match will also feature two brothers on opposite camps. Albie and Morne Morkel open up about their backyard rivalry, job roles and more in a candid chat with the BCCI. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-t20-world-cup-super-8-match-preview-ahmedabad-2872343-2026-02-22",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-ind-vs-sa-predicted-xi-will-kuldeep-yadav-replace-arshdeep-singh-2872264-2026-02-22",
-      "headline": "T20 World Cup, IND vs SA Predicted XI: Will Kuldeep Yadav replace Arshdeep Singh? India will aim to continue their unbeaten run as they face South Africa in their first Super 8 fixture of the T20 World Cup 2026. The team management will have to make a choice between Kuldeep Yadav and Arshdeep Singh for the crucial encounter."
+      "headline": "T20 World Cup, IND vs SA Predicted XI: Will Kuldeep Yadav replace Arshdeep Singh?India will aim to continue their unbeaten run as they face South Africa in their first Super 8 fixture of the T20 World Cup 2026. The team management will have to make a choice between Kuldeep Yadav and Arshdeep Singh for the crucial encounter."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/formula-one/story/adani-group-formula-1-india-return-buddh-international-circuit-2872271-2026-02-22",
-      "headline": "Is F1 returning to India? Adani Group reveals plans to revive Buddh Circuit Karan Adani confirms the Adani Group is working on plans to bring Formula 1 back to India's Buddh International Circuit, more than a decade after the last race was held there."
+      "headline": "Is F1 returning to India? Adani Group reveals plans to revive Buddh CircuitKaran Adani confirms the Adani Group is working on plans to bring Formula 1 back to India's Buddh International Circuit, more than a decade after the last race was held there."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-pakistan-vs-new-zealand-super-8-rain-colombo-result-2872236-2026-02-21",
-      "headline": "PAK vs NZ: Pakistan get lucky as rain wipes out Super 8 clash after toss blunder T20 World Cup 2026: Rain washed out Pakistan's Super 8 opener against New Zealand at R Premadasa Stadium in Colombo, sparing them after a surprising decision to bat first.  "
+      "headline": "PAK vs NZ: Pakistan get lucky as rain wipes out Super 8 clash after toss blunderT20 World Cup 2026: Rain washed out Pakistan's Super 8 opener against New Zealand at R Premadasa Stadium in Colombo, sparing them after a surprising decision to bat first.  "
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-england-jacob-bethell-australia-group-stage-exit-good-to-see-enjoying-2872056-2026-02-21",
       "headline": "England's Jacob Bethell enjoying Australia's early T20 World Cup exit: Good to seeT20 World Cup: England's Jacob Bethell could not resist a cheeky dig at Australia after their group-stage exit from the T20 World Cup 2026. While England moved into the Super 8s, their Ashes rivals were left to reflect on a campaign that unravelled quickly."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/harry-brook-pakistan-players-the-hundred-2026-ipl-owned-teams-controversy-2872014-2026-02-21",
-      "headline": "No Pakistan players in the Hundred? Will be a shame: England captain Harry BrookT20 World Cup: England captain Harry Brook said that it would be a shame to see Pakistan players get snubbed during the auction for the upcoming season of The Hundred this year. The four IPL-owned franchises are reportedly planning not to buy Pakistan players during the auction. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/t20-world-cup-pre-seeding-adam-zampa-australia-vs-oman-2872007-2026-02-21",
-      "headline": "ICC's T20 World Cup pre-seeding: Australia's Adam Zampa not a fan of ideaT20 World Cup: Adam Zampa admitted that he isn't a fan of ICC's pre-seeding system during the T20 World Cup. Zampa also reflected on Australia's campaign in the ongoing tournament, expressing disappointment at their early exit from the tournament. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-vs-south-africa-abhishek-sharma-vs-aiden-markram-biggest-threat-super-8-2871996-2026-02-21",
-      "headline": "Abhishek vs Markram: Ex-India star flags opener's biggest threat vs SAT20 World Cup: Ahead of India's Super 8 clash against South Africa, Aakash Chopra warned that Abhishek Sharma must navigate smart match-ups rather than chase big shots. With Ngidi in form and Markram an option with the new ball, tactics could define the contest."
     }
   ],
   "education": [
