@@ -1,6 +1,21 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-jumps-400-points-nifty-above-25650-axis-bank-gains-2-perecnt-trump-tariff-down-2872707-2026-02-23",
+      "headline": "Sensex jumps 400 points, Nifty above 25,650; Axis Bank gains 2%The S&P BSE Sensex was up 630.25 points to\u00a083,444.96, while the NSE Nifty50 gained 190.55 points to\u00a025,761.80 as of 9:39 am.\u00a0"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/ipo/story/clean-max-enviro-energy-vs-shree-ram-twistex-ipo-where-to-invest-gmp-comparison-2872706-2026-02-23",
+      "headline": "Clean Max Enviro Energy vs Shree Ram Twistex IPO: Where to invest? Check GMPFor investors looking at listing gains, the grey market premium trend offers an early signal. But the two IPOs are very different in size, structure and current sentiment."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-opening-stock-market-today-us-trump-tariff-higher-rally-fii-oil-rupee-nse-bse-trading-setup-2872705-2026-02-23",
+      "headline": "Sensex, Nifty today: Why stock market is likely to open higher and rallyGift Nifty futures were trading at 25,744.5 at 7:51 am. This points to the benchmark Nifty50 opening above Friday's close of 25,571.25. The Sensex had also ended last week with modest gains."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/india-us-reschedule-chief-negotiations-meeting-on-interim-trade-deal-2872501-2026-02-22",
       "headline": "India, US reschedule chief negotiators meeting on interim trade deal: ReportThe Indian team was earlier scheduled to start the three-day meeting on February 23 in the US. Joint Secretary in the Commerce Ministry, Darpan Jain, is the chief negotiator of India for this agreement."
@@ -84,24 +99,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/companies/story/dutch-company-asml-jumps-90-last-si-months-global-tech-ecosystem-explained-2871359-2026-02-20",
       "headline": "Why has this Dutch company's stock gained over 90% on Nasdaq in six months?ASML Holding's stock has gained 94.66% in the past six months on the US stock exchange Nasdaq, where\u00a0many of the world's biggest technology companies list their shares.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/infosys-tech-mahindra-tcs-why-it-stocks-are-crashing-again-today-2871347-2026-02-20",
-      "headline": "Infosys, Tech Mahindra, TCS: Why IT stocks are falling again todayThe slide in IT stocks raises fresh questions about what is spooking investors and how long this uneasy phase could last. A closer look may reveal more than the morning numbers suggest."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-nifty-high-volatility-us-iran-tensions-2871341-2026-02-20",
-      "headline": "Sensex, Nifty open flat amid volatility, IT stocks continue to declineWith global cues expected to remain volatile, investors are likely to stay cautious. Movements in crude oil, the rupee and developments in the US\u2013Iran standoff will remain key drivers for market direction through the day."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/video/uk-and-india-must-shape-ai-together-says-kanishka-narayan-2871082-2026-02-19",
-      "headline": "UK and India must shape AI together, says Kanishka NarayanIn an exclusive conversation with India Today,\u00a0UK AI Minister Kanishka Narayan\u00a0highlighted the strengthening technological partnership between India and the United Kingdom."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/o-romeo-box-office-collection-day-10-detailed-report-shahid-kapoor-film-behind-tbmauj-after-2nd-weekend-2872710-2026-02-23",
+      "headline": "O' Romeo box office Day 10: Shahid Kapoor's film behind TBMAUJ after 2nd weekend Shahid Kapoor's O' Romeo completed 10 days at the box office with a steady second weekend but trails behind his previous hit, Teri Baaton Mein Aisa Uljha Jiya. Here's a detailed look at its growth trend, comparison, and how it performed amid new releases."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/assi-box-office-collection-day-3-detailed-report-taapsee-pannu-film-remains-steady-over-opening-weekend-2872704-2026-02-23",
+      "headline": "Assi box office Day 3: Taapsee Pannu's film remains steady over opening weekend Assi collected the same amount on its initial three days at the box office in India. However, it didn't fare as well as Taapsee Pannu and Anubhav Sinha's Thappad during the opening weekend. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rashmika-mandanna-andvijay-deverakonda-suit-up-head-to-udaipur-with-friends-family-for-grand-wedding-2872694-2026-02-23",
+      "headline": "Rashmika-Vijay suit up, head to Udaipur with friends, family for grand wedding Vijay Deverakonda and Rashmika Mandanna are set to marry on February 26. The two were seen at the Hyderabad airport with their close friends and family."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/bafta-film-awards-2026-john-davidson-tourettes-outburst-cinematic-triumphs-2872685-2026-02-23",
+      "headline": "Alan Cumming pauses BAFTAs after slur directed at Michael B Jordan Alan Cumming halted the BAFTAs after an unexpected on-air outburst. Here's what unfolded inside London's Royal Festival Hall.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/tamil-cinema-re-releases-ghilli-veeram-kadhalar-dhinam-box-office-2026-2870907-2026-02-23",
+      "headline": "Ghilli, Veeram, Kadhalar Dhinam: Tamil box office banks on reruns amidst crisis Tamil cinema is witnessing a surge in re-runs as new films face delays and low footfalls. Films from 1980s, 1990s and 2000s have been re-released in theatres over the past weeks and more movies are slated for in March."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/eric-dane-gofundme-campaign-raises-over-300000-celebrity-donations-family-support-2872668-2026-02-23",
+      "headline": "Hailey Bieber makes $20,000 donation to Eric Dane's grieving family Hailey Bieber has made a significant donation to support Eric Dane's family following his death, and she isn't the only high-profile name stepping forward.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/boong-director-lakshmipriya-devi-bafta-winning-speech-is-a-powerful-call-for-peace-in-manipur-2872672-2026-02-23",
+      "headline": "Boong director's BAFTA winning speech is a powerful call for peace in Manipur Boong director Lakshmipriya Devi highlighted the ongoing unrest in Manipur during her BAFTA acceptance speech, using the platform to appeal for peace and hope after her film won Best Children's and Family Film."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/timothee-chalamet-kylie-jenner-bafta-2026-marty-supreme-no-wins-2872667-2026-02-23",
@@ -115,7 +150,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/alia-bhatt-presents-award-hindi-bafta-2026-cinema-global-unity-2872664-2026-02-23",
-      "headline": "BAFTA Awards 2026: Alia Bhatt's Namaskar turns award night into a proud moment Actor Alia Bhatt's BAFTA 2026 debut took an unexpected turn when she opened her speech in Hindi. Here's why the moment has everyone talking.\r\n"
+      "headline": "BAFTA 2026: Alia Bhatt opens speech in Hindi as presenter, greets with Namaskar Actor Alia Bhatt's BAFTA 2026 debut took an unexpected turn when she opened her speech in Hindi. Here's why the moment has everyone talking.\r\n"
     },
     {
       "sentiment": "positive",
@@ -130,7 +165,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-calls-raha-her-inspiration-at-bafta-2026-farhan-akhtar-joins-boong-team-2872634-2026-02-22",
-      "headline": "Alia Bhatt calls Raha her inspiration at BAFTA 2026, Farhan Akhtar joins Boong team Alia Bhatt made her BAFTA 2026 red carpet debut in a silver gown. Boong director Lakshipriya Devi, producers Ritesh Sidhwani and Farhan Akhtar also graced the event."
+      "headline": "Alia Bhatt calls Raha her inspiration at BAFTA 2026, Farhan Akhtar joins Boong team Alia Bhatt made her BAFTA 2026 red carpet debut in a silver gown. Boong director Lakshmipriya Devi, producers Ritesh Sidhwani and Farhan Akhtar also graced the event."
     },
     {
       "sentiment": "positive",
@@ -161,41 +196,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/malaika-arora-harsh-mehta-valentines-week-romantic-italy-getaway-2872522-2026-02-22",
       "headline": "Malaika Arora dating Harsh Mehta? Viral pic from Italy trip sparks buzz Malaika Arora is reportedly in a relationship with diamond merchant Harsh Mehta, and the two are said to have celebrated Valentine's week with a romantic getaway to Italy. A picture of the two from the trip has surfaced online. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/taapsee-pannu-recalls-embarrassing-demands-to-wear-padded-bras-in-south-films-2872508-2026-02-22",
-      "headline": "Taapsee Pannu recalls embarrassing demands to wear padded bras in South films Taapsee Pannu opened up about certain uncomfortable realities female actors face at times in Southern cinema. She said filmmakers often make demands to cater to perceived audience fantasies."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jai-hanuman-film-launched-at-anjanadri-betta-with-rishab-shetty-2872494-2026-02-22",
-      "headline": "Jai Hanuman: Rishab Shetty, Teja Sajja, Bhushan Kumar begin shoot with puja ceremony The upcoming film Jai Hanuman, starring Rishab Shetty, was launched today with a grand mahurat ceremony. The film is envisioned as a high-scale cinematic tribute to the revered deity Hanuman.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kerala-story-2-controversy-film-certification-propaganda-claims-india-2872406-2026-02-22",
-      "headline": "The Kerala Story 2 filmmaker is greedy, wants to divide people: Anurag Kashyap Anurag Kashyap recently slammed the makers of The Kerala Story 2 and called it a propaganda film. The film has attracted controversy similar to its predecessor, prompting court involvement and public debate over its themes and portrayal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-2-toxic-box-office-clash-dhuroxic-ram-gopal-varma-2872366-2026-02-22",
-      "headline": "Dhurandhar 2 vs Toxic: RGV makes his choice, calls it a clash between two cultures Director Ram Gopal Varma reaffirmed support for Aditya Dhar's Dhurandhar and its sequel ahead of its highly anticipated box office clash with Yash's Toxic: A Fairytale for Grown-Ups."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/willie-colon-dies-legendary-salsa-musician-grammy-nominee-remembered-2872355-2026-02-22",
-      "headline": "Salsa legend Willie Colon dies at 75, family requests privacy in statement Grammy-nominated salsa musician Willie Colon died at the age of 75. His family confirmed his death in an official statement, asking for privacy as they mourn the huge loss. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/cbfc-denies-certification-to-sudipto-sens-charak-filmmaker-remains-clueless-on-reasons-2872346-2026-02-22",
-      "headline": "Sudipto Sen's Charak faces censor hurdle, director ready to trim visuals Filmmaker Sudipto Sen recently revealed that his latest production, Charak, has been refused certification by the Central Board of Film Certification. Sen expressed complete uncertainty about the reason for the board's decision."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/do-deewane-seher-mein-box-office-rises-saturday-rs-1-60-crore-collections-2872331-2026-02-22",
-      "headline": "Do Deewane Seher Mein Box Office Day 2: Mrunal-Siddhant film earns Rs 3.42 crore Mrunal Thakur and Siddhant Chaturvedi's romantic drama Do Deewane Seher Mein recorded a rise in box office collections on its second day. The film earned Rs 1.60 crore on Saturday. "
     }
   ],
   "general news": [
@@ -206,13 +206,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-t20-world-cup-super-8-miller-jansen-south-africa-beat-india-ahmedabad-2872626-2026-02-22",
-      "headline": "Ahmedabad heartbreak 2.0: SA bring India back to earth, hand massive Super 8 lossIndia vs South Africa, T20 World Cup: Ahmedabad continues to haunt India's unbeaten runs. On November 19, 2023, Australia ended their perfect ODI World Cup campaign at the final hurdle. On Sunday, South Africa repeated the script, snapping India's 12-match winning streak in the T20 World Cup, inflicting a crushing 76-run defeat on the hosts."
+      "url": "https://www.indiatoday.in/india/story/ex-railway-minister-and-trinamool-congress-leader-mukul-roy-once-partys-no-2-dies-in-kolkata-at-71-2872673-2026-02-23",
+      "headline": "'Chanakya' of Bengal politics, Mukul Roy, once Trinamool's No. 2, dies at 71Known as the \"Chanakya of Bengal politics,\" Mukul Roy rose to become the Trinamool Congress's national general secretary after co-founding the party in 1998. He later fell out of favour following his alleged links to the Saradha and Narada scams and was removed from the post in 2015."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/mexico-drung-leader-el-mencho-jalisco-cjng-cartel-leader-organised-crime-nemesio-ruben-oseguera-cervantes-2872671-2026-02-23",
+      "headline": "Ex-cop to Mexico's top drug boss: Who was El Mencho killed in US-backed raidNotorious Mexican drug lord El Mencho, the USD 15-million-bounty cartel boss who built one of the world's most violent criminal empires, has been killed. Here is his criminal legacy. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/another-tejas-fighter-jet-crashes-during-training-sortie-pilot-ejects-safely-2872595-2026-02-22",
-      "headline": "India loses another Tejas jet to suspected technical glitch, pilot ejects safelyUnder investigation, the Tejas fighter jet suffered severe damage during landing after a routine sortie, though the pilot ejected safely. Following the accident, the Indian Air Force has grounded its entire fleet of around 30 single-seat Tejas jets to carry out an intensive technical probe."
+      "url": "https://www.indiatoday.in/world/story/were-winning-too-much-trumps-cryptic-post-after-mexico-drug-boss-kill-2872695-2026-02-23",
+      "headline": "We're winning too much: Trump's cryptic post after Mexico drug boss killNemesio Oseguera, or \"El Mencho,\" the mastermind of the powerful Jalisco New Generation Cartel, died in custody after being injured in a military operation by Mexican special forces in Jalisco state."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-ahmedabad-t20-world-cup-loss-2872676-2026-02-23",
+      "headline": "How South Africa plotted India's downfall right under their eyes in AhmedabadIndia vs South Africa, T20 World Cup: The 100,000 fans in Ahmedabad fell silent again as India were defeated by South Africa in the Super 8s of the T20 World Cup. Ironically, the Proteas planned India's downfall right under their eyes, and the Men in Blue did not even see it coming."
     },
     {
       "sentiment": "negative",
@@ -226,18 +236,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-semi-final-chances-76-run-loss-to-south-africa-super-8-2872641-2026-02-22",
-      "headline": "T20 World Cup: Why India's semifinal chances look bleak after 76-run defeat to SASouth Africa handed India a crushing 76-run defeat at the Narendra Modi Stadium in the T20 World Cup 2026, pushing the Men in Blue into a tricky position with their semi-final spot now under serious threat. Here's a look at how they can still progress to the next round."
+      "url": "https://www.indiatoday.in/india/story/another-tejas-fighter-jet-crashes-during-training-sortie-pilot-ejects-safely-2872595-2026-02-22",
+      "headline": "India loses another Tejas jet to suspected technical glitch, pilot ejects safelyUnder investigation, the Tejas fighter jet suffered severe damage during landing after a routine sortie, though the pilot ejected safely. Following the accident, the Indian Air Force has grounded its entire fleet of around 30 single-seat Tejas jets to carry out an intensive technical probe."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/alia-bhatt-owns-the-bafta-night-in-custom-silver-gucci-gown-2872622-2026-02-22",
-      "headline": "Alia Bhatt owns the BAFTA night in custom silver Gucci gownAlia Bhatt stole the spotlight at the BAFTA Film Awards in a custom Gucci gown that shimmered effortlessly and matched her glow."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/tamil-cinema-re-releases-ghilli-veeram-kadhalar-dhinam-box-office-2026-2870907-2026-02-23",
+      "headline": "Ghilli, Veeram, Kadhalar Dhinam: Tamil box office banks on reruns amidst crisisTamil cinema is witnessing a surge in re-runs as new films face delays and low footfalls. Films from 1980s, 1990s and 2000s have been re-released in theatres over the past weeks and more movies are slated for in March."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/gujarat/story/blackmailed-by-lover-poonam-bhadauria-surat-businessman-tushar-ghelani-shoots-self-days-before-daughters-wedding-2872605-2026-02-22",
-      "headline": "Blackmailed by lover, Surat businessman shoots self days before daughter's weddingBuilder Tushar Ghelani's tragic suicide days before his daughter's wedding has unveiled a hidden relationship and disputed financial dealings. Police arrest Poonam Bhadauria, probing alleged abetment to suicide and property transfers."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nepal-election-2026-gyanendra-shah-king-video-kp-sharma-oli-balen-shah-gen-z-protests-monarchy-2872186-2026-02-23",
+      "headline": "Nepal former Hindu king calls for reset as pro-monarchy party takes on a weak OliNepal's election on March 5 comes after Gen Z protests ousted the government of PM KP Sharma Oli in September 2025. Loved by the Gen Zs, rapper-turned-Kathmandu mayor Balen Shah is challenging Oli on his turf in Jhapa. Amid this, Nepal's former king, Gyanendra, has re-entered the equation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-semi-final-chances-76-run-loss-to-south-africa-super-8-2872641-2026-02-22",
+      "headline": "T20 World Cup: Why India's semifinal chances look bleak after 76-run defeat to SASouth Africa handed India a crushing 76-run defeat at the Narendra Modi Stadium in the T20 World Cup 2026, pushing the Men in Blue into a tricky position with their semi-final spot now under serious threat. Here's a look at how they can still progress to the next round."
     },
     {
       "sentiment": "positive",
@@ -246,38 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-t20-world-cup-2026-super-8s-india-humbled-cupcake-ad-south-africa-win-2872661-2026-02-23",
-      "headline": "India served humble pie as South Africa smash the cupcake right back at usA playful dig is one thing. But when the broadcaster mocked South Africa's history of painful exits, they handed the opposition a motivation that no dressing room team talk ever could."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-sending-hospital-ship-to-greenland-gets-roasted-online-glbs-2872575-2026-02-22",
-      "headline": "Trump says US sending hospital ship to Greenland, gets roasted onlineUS President Donald Trump's claim that Greenlanders were \"not being taken care of\" triggered a wave of criticism on social media, where users contrasted the island's universal healthcare with gaps in the US itself."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/man-trying-to-unlawfully-enter-trumps-mar-a-lago-resort-shot-and-killed-by-us-secret-service-agents-2872583-2026-02-22",
-      "headline": "Man carrying shotgun and fuel can tries to enter Trump's Florida home, shot deadThe Secret Service said the man was seen near the resort's north gate carrying what appeared to be a shotgun and a fuel container, triggering an immediate armed response from security personnel."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sunday-special/story/dharavi-redevelopment-project-gautam-adani-gutter-but-of-gold-why-mumbai-slums-charge-rs-5-lakh-rent-shanties-2872188-2026-02-22",
       "headline": "Gutter, but of gold. Why Dharavi slums charge Rs 5 lakh rent a monthThe towers of Mumbai have seen kilometres of expanse of Dharavi's asbestos and tin roofs for decades. Most pity the slums as a place that is deprived of the basics, while others romanticise them. As Asia's largest shanty town stands at the cusp of a major overhaul, it's humming with enterprise. Beyond the filth, Dharavi runs businesses that generate a billion dollars a year."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pakistan-airstrikes-afghanistan-india-condemns-back-kabul-attack-islamabad-2872618-2026-02-22",
-      "headline": "India condemns Pak airstrikes in Afghanistan: Externalising internal failuresIndia condemned Pakistan's cross-border airstrikes in Afghanistan, citing civilian casualties. Meanwhile, Kabul has warned of a measured response after Islamabad said it targeted militant hideouts following recent attacks in Pakistan."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/washington-sundar-poor-performance-ind-vs-sa-t20-world-cup-gautam-gambhir-criticism-2872617-2026-02-22",
-      "headline": "Gambhir slammed as India's Washington Sundar experiment fails vs South AfricaIndia head coach Gautam Gambhir faced criticism after Washington Sundar's underwhelming performance against South Africa in the T20 World Cup. The tactical choice to include Sundar over Axar Patel sparked debate over team selection and strategy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/february-23-2026-monday-delhi-weather-forecast-imd-tomorrow-temperature-rise-rainfall-india-update-2872569-2026-02-22",
-      "headline": "Temperatures to rise in North India from Monday, rain to drench SouthThe IMD predicts a warm Monday across North India. Delhi is set to reach 31 degrees Celsius tomorrow. Rain is also expected in parts of Odisha, Bengal, and Kerala.\r\n"
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/alia-bhatt-owns-the-bafta-night-in-custom-silver-gucci-gown-2872622-2026-02-22",
+      "headline": "Alia Bhatt owns the BAFTA night in custom silver Gucci gownAlia Bhatt stole the spotlight at the BAFTA Film Awards in a custom Gucci gown that shimmered effortlessly and matched her glow."
     },
     {
       "sentiment": "positive",
@@ -286,41 +276,66 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/trending/weekly-quiz-574-20-02-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/science/story/india-today-daily-why-does-people-on-earth-dont-notice-the-rotation-planet-gravity-motion-observe-pendulum-show-2871581-2026-02-23",
+      "headline": "Earth rotates at 1,670 km per hour, so why don't we feel it?We examine why the Earth's constant spin goes completely unnoticed by the people living on it. We think about it and then forget."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sukhbir-singh-jaunapuria-former-bjp-mp-refuses-blankets-to-muslims-tonk-rajasthan-says-not-for-those-who-abuse-pm-modi-2872656-2026-02-23",
-      "headline": "Not for those who abuse PM Modi: Ex-BJP MP denies blankets to MuslimsEx-BJP MP Sukhbir Singh Jaunapuria also expressed displeasure towards his supporters for gathering people from the Muslim community for a charitable drive. When a villager objected to the BJP leader's behaviour, the latter asserted that the drive was not part of a government initiative and was sponsored by him in his personal capacity."
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/kate-middleton-bafta-2026-rewears-gucci-gown-prince-william-2872657-2026-02-23",
+      "headline": "Kate Middleton repeats dreamy Gucci gown for BAFTA 2026At the BAFTA Film Awards 2026, Kate Middleton marked her return in a royal, glamorous, and meaningful manner, rewearing her Gucci gown from 2019. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/take-shelter-india-issues-advisory-after-violence-in-several-mexican-states-over-drug-lord-el-manchos-death-2872677-2026-02-23",
+      "headline": "Take shelter: India warns citizens after unrest in Mexico over El Mencho's deathThe Indian Embassy in Mexico has advised its nationals to seek shelter, avoid crowds and limit movement after violence flared across several Mexican states following the killing of Mexican drug lord El Mencho in a US-backed military operation."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/man-who-tried-to-break-into-mar-a-lago-identified-as-21-year-old-austin-martin-was-carrying-shotgun-fuel-can-2872621-2026-02-22",
-      "headline": "21-year-old identified as Mar-a-Lago intruder, was reported missing by familyMartin drove through the north gate of the Palm Beach property at about 1:30 am as another vehicle exited and was confronted by two Secret Service agents and a Palm Beach County sheriff's deputy, authorities said. He was carrying a shotgun and a petrol canister."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/patents-filed-vs-patents-granted-truth-behind-indias-ranking-race-2872551-2026-02-22",
-      "headline": "The Indian patent story: Why private universities file more patents than IITs combinedHandcrafted ByOur Editors India has crossed 1 lakh patent filings in 2024\u201325, with educational institutes driving a 62% surge in a year. Private universities dominate filings, overtaking the IITs. But are these patents signs of real innovation or ranking strategy? This deep dive breaks down patent filings vs patent grants, incentives, reimbursements, and commercial impact to uncover what is really behind India's university patent boom."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-nuclear-enrichment-nears-weapons-grade-trump-on-edge-us-military-pressure-glbs-2872602-2026-02-22",
-      "headline": "Why hasn't Iran capitulated? Trump on edge as Tehran 'a week away' from nuclear bombWashington wants Iran to surrender highly enriched uranium stockpiles and accept tighter restrictions on enrichment, arguing the material could be used for nuclear weapons. Tehran maintains its programme is peaceful and rejects demands to end enrichment entirely."
+      "url": "https://www.indiatoday.in/india/gujarat/story/blackmailed-by-lover-poonam-bhadauria-surat-businessman-tushar-ghelani-shoots-self-days-before-daughters-wedding-2872605-2026-02-22",
+      "headline": "Blackmailed by lover, Surat businessman shoots self days before daughter's weddingBuilder Tushar Ghelani's tragic suicide days before his daughter's wedding has unveiled a hidden relationship and disputed financial dealings. Police arrest Poonam Bhadauria, probing alleged abetment to suicide and property transfers."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/abandoned-lolita-express-jet-still-bears-chilling-traces-of-jeffrey-epsteins-abuses-glbs-2872644-2026-02-23",
-      "headline": "Decaying 'Lolita Express' jet still bears chilling traces of Epstein's abusesLolita Express is one of the most disturbing proofs of Epstein's trafficking operation. Prosecutors said it was used to move underage girls between his private properties in New York, Florida and the Caribbean, while victims described abuse occurring during flights."
+      "url": "https://www.indiatoday.in/sports/cricket/story/washington-sundar-poor-performance-ind-vs-sa-t20-world-cup-gautam-gambhir-criticism-2872617-2026-02-22",
+      "headline": "Gambhir slammed as India's Washington Sundar experiment fails vs South AfricaIndia head coach Gautam Gambhir faced criticism after Washington Sundar's underwhelming performance against South Africa in the T20 World Cup. The tactical choice to include Sundar over Axar Patel sparked debate over team selection and strategy."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/uk-news/story/uk-looks-to-remove-ex-prince-andrew-british-royal-succession-line-arrest-epstein-files-case-2872565-2026-02-22",
-      "headline": "Insult on top of ignominy: Andrew could be axed from royal line of successionAndrew, 66, remains eighth in line to the throne despite having been stripped of his royal titles and stepping back from official duties."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/timothee-chalamet-kylie-jenner-bafta-2026-marty-supreme-no-wins-2872667-2026-02-23",
+      "headline": "BAFTA 2026: Timothee Chalamet and Kylie Jenner serve high-fashion couple goalsTimothee Chalamet and Kylie Jenner turned BAFTA 2026 into a high-fashion date night, but the evening didn't unfold exactly as expected.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-t20-world-cup-2026-super-8s-india-humbled-cupcake-ad-south-africa-win-2872661-2026-02-23",
+      "headline": "India served humble pie as South Africa smash the cupcake right back at usA playful dig is one thing. But when the broadcaster mocked South Africa's history of painful exits, they handed the opposition a motivation that no dressing room team talk ever could."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/art-of-keeping-it-minimal-at-bafta-2026-ft-farhan-akhtar-shibani-dandekar-boong-2872653-2026-02-23",
+      "headline": "The art of keeping it minimal at BAFTA 2026 ft. Farhan and Shibani AkhtarAt the BAFTA Film Awards 2026, Farhan and Shibani Akhtar leaned toward timeless elegance and minimal fashion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/monster-blizzard-in-us-new-york-paralysed-flights-cancelled-emergency-orders-2872684-2026-02-23",
+      "headline": "Monster blizzard in US: New York paralysed, flights cancelled, emergency ordersAs of Sunday, multiple airlines have cancelled more than 3,300 flights and pre-emptively scrapped over 4,800 flights for Monday, with delays topping 5,000, as airports across the US East Coast have shut down operations as a result of heavy snow and near-whiteout winds.\u00a0"
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-t20-world-cup-tilak-varma-disappointed-sunil-gavaskar-batting-approach-ahmedabad-2872702-2026-02-23",
+      "headline": "Tilak Varma disappointed me: Sunil Gavaskar slams batter's approach in SA loss T20 World Cup: Sunil Gavaskar questioned Tilak Varma's shot selection after India's heavy Super 8 defeat to South Africa. The former captain felt the chase required patience, not early risk-taking."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-david-miller-t20-world-cup-they-are-beatable-post-match-press-confernece-ahmedabad-loss-2872683-2026-02-23",
+      "headline": "Showed that India is beatable: David Miller proud of South Africa's Super 8 win T20 World Cup: David Miller said South Africa proved India are beatable after their 76-run Super 8 win in Ahmedabad. The Proteas veteran credited discipline, experience and sticking to simple plans for the statement victory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-ahmedabad-t20-world-cup-loss-2872676-2026-02-23",
+      "headline": "How South Africa plotted India's downfall right under their eyes in Ahmedabad India vs South Africa, T20 World Cup: The 100,000 fans in Ahmedabad fell silent again as India were defeated by South Africa in the Super 8s of the T20 World Cup. Ironically, the Proteas planned India's downfall right under their eyes, and the Men in Blue did not even see it coming."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sa-t20-world-cup-2026-super-8s-india-humbled-cupcake-ad-south-africa-win-2872661-2026-02-23",
@@ -364,17 +379,17 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/washington-sundar-poor-performance-ind-vs-sa-t20-world-cup-gautam-gambhir-criticism-2872617-2026-02-22",
-      "headline": "Gambhir slammed as India's Washington Sundar experiment fails vs South Africa India head coach Gautam Gambhir faced criticism after Washington Sundar's underwhelming performance against South Africa in the T20 World Cup. The tactical choice to include Sundar over Axar Patel sparked debate over team selection and strategy."
+      "headline": "Gambhir slammed as India's Washington Sundar experiment fails vs South AfricaIndia head coach Gautam Gambhir faced criticism after Washington Sundar's underwhelming performance against South Africa in the T20 World Cup. The tactical choice to include Sundar over Axar Patel sparked debate over team selection and strategy."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-ind-vs-sa-super-8-jasprit-bumrah-masterclass-ahmedabad-2872612-2026-02-22",
-      "headline": "Jasprit Bumrah stands out in Ahmedabad: 3 for 15 and a new T20 World Cup record T20 World Cup 2026, IND vs SA Super 8: Jasprit Bumrah delivered a masterclass in control and craft, claiming three crucial wickets and conceding just 15 runs in his quota of four overs, but South Africa's late surge denied India complete dominance in Ahmedabad."
+      "headline": "Jasprit Bumrah stands out in Ahmedabad: 3 for 15 and a new T20 World Cup recordT20 World Cup 2026, IND vs SA Super 8: Jasprit Bumrah delivered a masterclass in control and craft, claiming three crucial wickets and conceding just 15 runs in his quota of four overs, but South Africa's late surge denied India complete dominance in Ahmedabad."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-unlikely-to-play-all-matches-of-ipl-2026-csk-2872578-2026-02-22",
-      "headline": "MS Dhoni unlikely to play all matches of IPL 2026: Report MS Dhoni has confirmed his availability for the IPL 2026 season with Chennai Super Kings. However, his participation in all matches remains uncertain due to fitness and team strategy considerations."
+      "headline": "MS Dhoni unlikely to play all matches of IPL 2026: ReportMS Dhoni has confirmed his availability for the IPL 2026 season with Chennai Super Kings. However, his participation in all matches remains uncertain due to fitness and team strategy considerations."
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-india-vs-south-africa-suryakumar-yadav-batting-approach-sanjay-manjrekar-2872373-2026-02-22",
       "headline": "Surya taking it a bit too far: Manjrekar calls IND captain's approach dangerousT20 World Cup: Ahead of India's clash against South Africa in the Super 8, Sanjay Manjrekar criticised Suryakumar Yadav's batting approach in the tournament so far. Suryakumar has adopted a cautious approach during the tournament. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/albie-vs-morne-morkel-ind-vs-sa-t20-world-cup-2026-2872357-2026-02-22",
-      "headline": "From backyard rivalry to Ahmedabad: Morkel brothers ready for IND vs SA clashT20 World Cup: It may be India vs South Africa in Ahmedabad on Sunday, February 22, but the match will also feature two brothers on opposite camps. Albie and Morne Morkel open up about their backyard rivalry, job roles and more in a candid chat with the BCCI. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-t20-world-cup-super-8-match-preview-ahmedabad-2872343-2026-02-22",
-      "headline": "India, South Africa set for Super 8 showdown in 2024 final rematch Live updatesT20 World Cup: India take on South Africa in their first Super 8 clash in the T20 World Cup. In Ahmedabad's cricketing circles, this is being billed as the toughest challenge for India yet in this World Cup.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-pakistan-ahmed-shehzad-umar-akmal-2872341-2026-02-22",
-      "headline": "Chasing Virat Kohli, losing themselves: Pakistan stars who faded awayPakistan has produced several cricketers, including Babar Azam, who were compared to Virat Kohli. While many made impressive starts to their careers, most struggled to demonstrate the level of consistency and dedication that Kohli has maintained over the years at the highest level of cricket."
     }
   ],
   "education": [
