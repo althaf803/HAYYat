@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/warner-brothers-signs-110-billion-deal-with-paramount-its-executive-discloses-in-townhall-2875705-2026-02-28",
+      "headline": "Warner Bros Discovery signs $110 billion deal with Paramount SkydanceWarner Bros Discovery agreed to a $110 billion acquisition by Paramount Skydance after Netflix declined to match the offer, creating a media powerhouse set to reshape Hollywood and streaming competition. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/from-fds-to-mutual-funds-how-indians-are-changing-their-investment-behaviour-zerodha-nithin-kamath-2875570-2026-02-27",
       "headline": "From FDs to mutual funds: How Indians are changing their investment behaviourFor years, FDs and real estate were the first choice for Indian savers seeking safety and certainty. Now, mutual funds are steadily gaining popularity, especially among first-time investors looking for higher returns. Is this the beginning of a long-term shift in how Indians invest?"
     },
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-price-stellar-rally-last-year-will-the-momentum-conitnue-in-2026-2874762-2026-02-26",
       "headline": "Gold jumped 72% and silver soared 122% last year. Can 2026 deliver the same rally?Gold and silver may not climb the way they did in 2025, but the base remains firm. This year calls for clear judgement, realistic expectations and a focus on long-term signals."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/government-mandates-20-ethanol-blended-petrol-with-ron-95-from-april-1-2874756-2026-02-26",
-      "headline": "Government mandates 20% ethanol-blended petrol with RON 95 from April 1In a notification issued on February 17, the Ministry of Petroleum and Natural Gas directed oil marketing companies to supply ethanol-blended petrol, also called E20 petrol, across all states and Union Territories."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/television/story/balaji-telefilms-warns-fake-casting-calls-fraudulent-social-media-scams-2875641-2026-02-27",
+      "headline": "Ektaa Kapoor issues alert on fake casting scam in Balaji's name. Read statement Ektaa Kapoor's production house, Balaji Telefilms, issued a statement and clarified that all casting is managed through official channels. They urged the public not to pay for auditions or share personal data with unverified sources."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-shines-milan-fashion-week-gucci-debut-demna-gvasalia-2875682-2026-02-27",
@@ -191,11 +196,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/story/kerala-story-2-release-cleared-as-high-court-bench-lifts-stay-2875444-2026-02-27",
       "headline": "The Kerala Story 2 cleared for release after High Court bench lifts stay The Kerala High Court has lifted the interim stay on The Kerala Story 2: Goes Beyond, just hours after a single-judge bench had halted its release and questioned the CBFC's U/A certification."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/varanasi-film-ss-rajamouli-priyanka-chopra-mahesh-babu-imax-shoot-2875404-2026-02-27",
-      "headline": "Rajamouli's Varanasi: Watch update Priyanka Chopra shared on Jimmy Fallon's Show Priyanka Chopra spoke about her upcoming film Varanasi, directed by SS Rajamouli, during her appearance on The Tonight Show Starring Jimmy Fallon. She expressed enthusiasm for her first Indian movie in years. "
     }
   ],
   "general news": [
@@ -226,23 +226,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ex-muslim-youtuber-saleem-wastik-stabbed-ghaziabad-loni-news-latest-condition-serious-hospital-2875616-2026-02-27",
-      "headline": "Popular ex-Muslim YouTuber Saleem Wastik stabbed in Ghaziabad, condition criticalPopular ex-Muslim YouTuber Saleem Wastik was repeatedly stabbed in his neck and abdomen by two men on Friday. The men entered Wastik's home in Ghaziabad's Loni, attacked him and fled. Wastik, who appeared on several TV shows, is battling for life."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/fact-check/story/influencers-claim-cong-asked-them-to-defame-ai-summit-strangely-now-they-are-scrubbing-evidence-2875665-2026-02-27",
       "headline": "Paid to defame AI Summit? Influencers accusing Congress now deleting videosJust after it ended, at least 15 content creators on Instagram alleged that the Congress offered them money to malign the India AI Impact Summit. But what really happened?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/ex-us-president-bill-clinton-testifies-in-jeffrey-epstein-probe-2875681-2026-02-27",
-      "headline": "I saw nothing, did nothing wrong: Bill Clinton testifies in Jeffrey Epstein probeBill Clinton's testimony comes amid heightened partisan tensions, with Republicans pressing for answers about his past ties to Epstein and Democrats accusing the panel of political motivations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/taliban-air-force-pakistan-islamabad-afghanistan-nowshera-jamrud-abbottabad-durand-line-cross-border-strikes-2875420-2026-02-27",
-      "headline": "How ragtag Taliban Air Force is raining fire deep inside PakistanThe Taliban-led Afghan military, dismissed as fragmented and under-equipped, has claimed it carried out air and drone strikes on multiple Pakistani military targets, including sites near Islamabad. This is how the ragtag military rained fire and retaliated to Pakistani strikes from the sky."
     },
     {
       "sentiment": "positive",
@@ -251,28 +236,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/the-lowdown/story/pakistan-bombs-kabul-kandahar-afghanistan-retaliation-ttp-durand-line-hindu-kush-history-conflict-2875353-2026-02-27",
-      "headline": "Afghanistan: The graveyard of empires, and now Pakistan's nightmareTension had been brewing since February 21 when Pakistan launched airstrikes on Afghanistan's Nangarhar, Paktika, and Khost provinces, claiming to target seven militant camps linked to the TTP and Islamic State Khorasan. "
+      "url": "https://www.indiatoday.in/science/story/february-28-weather-india-weather-update-february-28-forecast-heat-rain-imd-devendra-tripathi-2875596-2026-02-27",
+      "headline": "North India to witness dry weather on Saturday, hills can expect rainIndia faces rising temperatures and humidity as February ends with a massive rain deficit. Experts predict heat waves in coastal areas and light snow in the Himalayas.\r\n"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-schedule-announcement-bcci-final-dates-2875617-2026-02-27",
-      "headline": "IPL 2026 likely to start on March 28, final to be played on May 31The Indian Premier League 2026 (IPL 2026) is likely to start on March 28 with the final of the competition to be played on May 31. The tournament was initially expected to get under way on March 26. However, the start date has now been pushed back by two days."
+      "url": "https://www.indiatoday.in/world/story/taliban-air-force-pakistan-islamabad-afghanistan-nowshera-jamrud-abbottabad-durand-line-cross-border-strikes-2875420-2026-02-27",
+      "headline": "How ragtag Taliban Air Force is raining fire deep inside PakistanThe Taliban-led Afghan military, dismissed as fragmented and under-equipped, has claimed it carried out air and drone strikes on multiple Pakistani military targets, including sites near Islamabad. This is how the ragtag military rained fire and retaliated to Pakistani strikes from the sky."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/video/watch-iaf-showcases-its-might-during-vayu-shakti-exercise-at-pokhran-firing-range-2875646-2026-02-27",
-      "headline": "Watch: IAF showcases its might during Vayu Shakti exercise at Pokhran firing rangeThe Indian Air Force (IAF) on Friday displayed its full spectrum of offensive and defensive capabilities in a simulated war environment during the 'Vayu Shakti\u20132026' exercise at the Pokhran Firing Range, Jaisalmer.\u00a0"
+      "url": "https://www.indiatoday.in/world/us-news/story/ex-us-president-bill-clinton-testifies-in-jeffrey-epstein-probe-2875681-2026-02-27",
+      "headline": "I saw nothing, did nothing wrong: Bill Clinton testifies in Jeffrey Epstein probeBill Clinton's testimony comes amid heightened partisan tensions, with Republicans pressing for answers about his past ties to Epstein and Democrats accusing the panel of political motivations."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/why-is-stock-market-falling-today-sensex-nifty-down-global-cues-uncertain-us-tariff-iran-nasdaq-selloff-nvidia-2875224-2026-02-27",
-      "headline": "Sensex closes 961 points lower: Why stock market fell todayThe S&P BSE Sensex tanked 961.42 points to close at\u00a081,287.19, while the NSE Nifty50 lost 317.90 points to end at\u00a025,178.65.\u00a0 Both indices lost over 1%."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/hold-polls-in-delhi-today-will-quit-politics-if-bjp-wins-more-than-10-seats-arvind-kejriwal-2875450-2026-02-27",
-      "headline": "Hold polls in Delhi, will quit politics if BJP wins over 10 seats: Arvind KejriwalEarlier on Friday, Arvind Kejriwal and former Deputy Chief Minister Manish Sisodia were discharged in the Delhi excise policy case as the Rouse Avenue noted that there was no sufficient evidence in the case."
+      "url": "https://www.indiatoday.in/india/story/ex-muslim-youtuber-saleem-wastik-stabbed-ghaziabad-loni-news-latest-condition-serious-hospital-2875616-2026-02-27",
+      "headline": "Popular ex-Muslim YouTuber Saleem Wastik stabbed in Ghaziabad, condition criticalPopular ex-Muslim YouTuber Saleem Wastik was repeatedly stabbed in his neck and abdomen by two men on Friday. The men entered Wastik's home in Ghaziabad's Loni, attacked him and fled. Wastik, who appeared on several TV shows, is battling for life."
     },
     {
       "sentiment": "positive",
@@ -281,13 +261,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/he-wrote-indias-first-constitution-draft-but-history-forgot-him-2874965-2026-02-26",
-      "headline": "He wrote India's first Constitution draft, but history forgot himIndia's Constitution had a long journey before being finalised, and it took the efforts of many individuals. BN Rau was one major figure behind it. He travelled to America and Europe to understand and discuss various aspects of law. As Constituional adviser to the Constituent Assembly of India, he penned the first draft."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-shines-milan-fashion-week-gucci-debut-demna-gvasalia-2875682-2026-02-27",
+      "headline": "Black, bold, Bhatt: Alia rocks Gucci's Primavera show. See picsAlia Bhatt appeared at Milan Fashion Week dressed in an all-black ensemble for Gucci's debut runway under new creative director Demna Gvasalia. Several pictures of the actor from the global event have gone viral. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/february-28-weather-india-weather-update-february-28-forecast-heat-rain-imd-devendra-tripathi-2875596-2026-02-27",
-      "headline": "North India to witness dry weather on Saturday, hills can expect rainIndia faces rising temperatures and humidity as February ends with a massive rain deficit. Experts predict heat waves in coastal areas and light snow in the Himalayas.\r\n"
+      "url": "https://www.indiatoday.in/business/story/warner-brothers-signs-110-billion-deal-with-paramount-its-executive-discloses-in-townhall-2875705-2026-02-28",
+      "headline": "Warner Bros Discovery signs $110 billion deal with Paramount SkydanceWarner Bros Discovery agreed to a $110 billion acquisition by Paramount Skydance after Netflix declined to match the offer, creating a media powerhouse set to reshape Hollywood and streaming competition. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/the-lowdown/story/pakistan-bombs-kabul-kandahar-afghanistan-retaliation-ttp-durand-line-hindu-kush-history-conflict-2875353-2026-02-27",
+      "headline": "Afghanistan: The graveyard of empires, and now Pakistan's nightmareTension had been brewing since February 21 when Pakistan launched airstrikes on Afghanistan's Nangarhar, Paktika, and Khost provinces, claiming to target seven militant camps linked to the TTP and Islamic State Khorasan. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/why-is-stock-market-falling-today-sensex-nifty-down-global-cues-uncertain-us-tariff-iran-nasdaq-selloff-nvidia-2875224-2026-02-27",
+      "headline": "Sensex closes 961 points lower: Why stock market fell todayThe S&P BSE Sensex tanked 961.42 points to close at\u00a081,287.19, while the NSE Nifty50 lost 317.90 points to end at\u00a025,178.65.\u00a0 Both indices lost over 1%."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/video/watch-iaf-showcases-its-might-during-vayu-shakti-exercise-at-pokhran-firing-range-2875646-2026-02-27",
+      "headline": "Watch: IAF showcases its might during Vayu Shakti exercise at Pokhran firing rangeThe Indian Air Force (IAF) on Friday displayed its full spectrum of offensive and defensive capabilities in a simulated war environment during the 'Vayu Shakti\u20132026' exercise at the Pokhran Firing Range, Jaisalmer.\u00a0"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-woman-boyfriend-learns-married-mix-intoxicating-substance-mutilate-cut-up-genitals-crime-news-2875690-2026-02-27",
+      "headline": "Woman learns boyfriend is married; drugs him, mutilates his genitals in DelhiThe injured man, identified as Visarjeet, a resident of Rampur district in Uttar Pradesh, had been in a relationship with the accused, Amina Khatoon, a resident of Wazirabad, for the past two years, police said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/he-wrote-indias-first-constitution-draft-but-history-forgot-him-2874965-2026-02-26",
+      "headline": "He wrote India's first Constitution draft, but history forgot himIndia's Constitution had a long journey before being finalised, and it took the efforts of many individuals. BN Rau was one major figure behind it. He travelled to America and Europe to understand and discuss various aspects of law. As Constituional adviser to the Constituent Assembly of India, he penned the first draft."
     },
     {
       "sentiment": "positive",
@@ -296,31 +301,31 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/history-of-it/story/delhi-name-change-praveen-khandelwal-mahabharata-pandava-history-mughal-british-2875028-2026-02-27",
+      "headline": "How Indraprastha became DelhiA BJP MP has demanded that New Delhi be named Indraprastha. But how did Indraprastha, associated with the Pandavas of Mahabharata, get the name Delhi? The etymological roots can be traced back to over 2,000 years ago to Raja Dhillu. Here's how India's National Capital got various names through the ages, till New Delhi stuck."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/hold-polls-in-delhi-today-will-quit-politics-if-bjp-wins-more-than-10-seats-arvind-kejriwal-2875450-2026-02-27",
+      "headline": "Hold polls in Delhi, will quit politics if BJP wins over 10 seats: Arvind KejriwalEarlier on Friday, Arvind Kejriwal and former Deputy Chief Minister Manish Sisodia were discharged in the Delhi excise policy case as the Rouse Avenue noted that there was no sufficient evidence in the case."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/law-news/story/economically-illiterate-courts-sharp-rebuke-of-cbi-in-delhi-liquor-policy-probe-2875341-2026-02-27",
       "headline": "Economically illiterate: CBI faces Delhi court ire over liquor policy case probeIn its order discharging all the 23 accused in the excise policy scam case, including former Delhi Chief Minister Arvind Kejriwal and his deputy Manish Sisodia, the Rouse Avenue Court said the CBI's probe narrative was speculative, legally untenable and driven by preconceived assumptions rather than evidence."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/delhi-name-change-praveen-khandelwal-mahabharata-pandava-history-mughal-british-2875028-2026-02-27",
-      "headline": "How Indraprastha became DelhiA BJP MP has demanded that New Delhi be named Indraprastha. But how did Indraprastha, associated with the Pandavas of Mahabharata, get the name Delhi? The etymological roots can be traced back to over 2,000 years ago to Raja Dhillu. Here's how India's National Capital got various names through the ages, till New Delhi stuck."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/tamil-nadu-o-panneerselvam-joins-dmk-to-fight-eps-in-palaniswami-assembly-polls-2875310-2026-02-27",
-      "headline": "Amma loyalist OPS pole vaults into the DMK as Stalin prepares for title defenceOPS, former AIADMK chief minister, joins DMK ahead of assembly elections. This move sets up a direct political battle with EPS and reshapes Tamil Nadu's political landscape."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/jobs/story/zoho-founder-sridhar-vembu-reveals-list-of-10-jobs-that-are-safe-from-ai-and-pay-well-tchc-2875448-2026-02-27",
       "headline": "Zoho founder Sridhar Vembu reveals list of 10 jobs that are safe from AI and pay wellZoho founder Sridhar Vembu says the AI era will force societies to rethink work, value, and purpose, with human-centred roles staying relevant even as machines take over productivity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/pakistan-wheat-crisis-usda-report-flour-shortage-afghanistan-conflict-2026-2875416-2026-02-27",
-      "headline": "Pakistan to run short of flour? Wheat output likely to fall amid Afghanistan warAccording to a report by the United States Department of Agriculture (USDA), Pakistan's wheat production is expected to decline by 2 to 2.2 million tonnes compared to last year."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/new-zealand-t20-world-cup-semi-final-hopes-pakistan-sri-lanka-clash-england-defeat-2875703-2026-02-28",
+      "headline": "New Zealand stare helplessly at Pakistan vs Sri Lanka after losing to England T20 World Cup, ENG vs NZ: New Zealand no longer have their fate in their own hands, and the Pakistan vs Sri Lanka clash on Saturday in Pallekele will determine the second semi-finalist from Group 2."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-issued-notice-by-jharkhand-housing-board-over-misuse-of-residential-plot-2875698-2026-02-27",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-new-zealand-live-score-super-8s-t20-world-cup-cololmbo-2875530-2026-02-27",
-      "headline": "ENG vs NZ Highlights Super 8: Ahmed, Jacks guide England home, keep Pakistan alive England (ENG) vs New Zealand (NZ) Highlights, T20 World Cup Super 8: England have beaten New Zealand by 4 wickets and kept Pakistan alive in the semi finals race. Will Jacks and Rehan Ahmed guided England home."
+      "headline": "ENG vs NZ Highlights Super 8: Ahmed, Jacks guide England home, keep Pakistan aliveEngland (ENG) vs New Zealand (NZ) Highlights, T20 World Cup Super 8: England have beaten New Zealand by 4 wickets and kept Pakistan alive in the semi finals race. Will Jacks and Rehan Ahmed guided England home."
     },
     {
       "sentiment": "positive",
@@ -460,11 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-shivam-dube-practice-after-ind-vs-zim-sunil-gavaskar-2875212-2026-02-27",
       "headline": "No days off: Hardik, Dube's post-match bowl-off leaves Sunil Gavaskar in aweT20 World Cup: Hardik Pandya and Shivam Dube decided to practise and work on their bowling right after India's win over Zimbabwe in Chennai. The work ethic and dedication from the all-rounder duo was praised by Sunil Gavaskar and Varun Aaron. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-ind-vs-zim-tilak-varma-batting-no-6-new-role-unfazes-press-confernece-2875173-2026-02-27",
-      "headline": "Tilak Varma unfazed by new batting role after Zimbabwe win: Will do what team needsT20 World Cup: Tilak Varma embraced a new role and delivered when India needed it most. His fearless cameo against Zimbabwe underlined his readiness to adapt for the team's cause."
     }
   ],
   "education": [
