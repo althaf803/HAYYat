@@ -99,8 +99,18 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/actor-sonal-chauhan-appeals-to-pm-modi-after-being-stranded-in-dubai-2876036-2026-03-01",
+      "headline": "Actor Sonal Chauhan appeals to PM Modi after being stranded in Dubai Indian citizens, including actor Sonal Chauhan and athlete PV Sindhu, are left stranded at Dubai airport following flight cancellations due to escalating tensions in the Middle East. Chauhan urged Prime Minister Narendra Modi for help. "
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/police-file-closure-report-in-vashu-bhagnani-fir-against-ali-abbas-zafar-others-2876033-2026-03-01",
+      "headline": "Police file closure report in Vashu Bhagnani's FIR against Ali Abbas Zafar, others Mumbai police have filed a closure report in producer Vashu Bhagnani's FIR against director Ali Abbas Zafar, pertaining to their 2024 film, Bade Miyan Chote Miyan. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/rashmika-mandanna-vijay-deverakonda-wedding-mithai-distribution-annadanam-2876019-2026-02-28",
-      "headline": "Annadanam drive: Rashmika-Vijay to send sweets across India as wedding celebration Actors Rashmika Mandanna and Vijay Deverakonda are set to mark their wedding by distributing sweets across major Indian cities and organising Annadanam at temples. They seek to turn their personal milestone into a gesture of gratitude for their supporters."
+      "headline": "Rashmika-Vijay's pan-India wedding celebration plan: Annadanam, sweet distribution Actors Rashmika Mandanna and Vijay Deverakonda are set to mark their wedding by distributing sweets across major Indian cities and organising Annadanam at temples. Amidst their personal celebration, they wish to thank their supporters."
     },
     {
       "sentiment": "positive",
@@ -181,16 +191,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/indias-finest-stories-are-waiting-why-wont-bollywood-read-2875555-2026-02-28",
       "headline": "India's finest stories are waiting. Why won't Bollywood book new scripts? Why is Bollywood not adapting more from India's rich literary canon? This week's Cinematic Saturday explores the gap that continues to exist between books and cinema in Hindi, and how the film industry may be ignoring some of India's greatest tales."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/sankalp-teaser-nana-patekar-leads-as-maat-saab-in-new-socio-political-series-2875741-2026-02-28",
-      "headline": "Sankalp teaser: Nana Patekar makes OTT debut in Prakash Jha's socio-political saga Filmmaker Prakash Jha's upcoming series Sankalp marks Nana Patekar's OTT debut and explores themes of power, ideology and control. The show will stream for free on Amazon MX Player, with the release date yet to be announced."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/television/story/balaji-telefilms-warns-fake-casting-calls-fraudulent-social-media-scams-2875641-2026-02-27",
-      "headline": "Ektaa Kapoor issues alert on fake casting scam in Balaji's name. Read statement Ektaa Kapoor's production house, Balaji Telefilms, issued a statement that all casting for the banner is managed through its official channels. They urged the public not to pay for auditions or share personal data with unverified sources."
     }
   ],
   "general news": [
@@ -202,12 +202,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-sri-lanka-t20-world-cup-knocked-out-net-run-rate-super-8-2876016-2026-02-28",
-      "headline": "NRR-error 404: Pakistan knocked out despite beating Sri Lanka, New Zealand in semisPAK vs SL, T20 World Cup Super 8: Sahibzada Farhan's record-breaking century was not enough to save Pakistan, as their narrow win over Sri Lanka left them short of the required run rate to leapfrog New Zealand into the semi-finals. Pakistan needed a victory margin of at least 65 runs, but managed only a five-run win despite posting 212 on the board on Saturday."
+      "headline": "NRR-error 404: Pak knocked out despite beating Sri Lanka, New Zealand in semisPAK vs SL, T20 World Cup Super 8: Sahibzada Farhan's record-breaking century was not enough to save Pakistan, as their narrow win over Sri Lanka left them short of the required run rate to leapfrog New Zealand into the semi-finals. Pakistan needed a victory margin of at least 65 runs, but managed only a five-run win despite posting 212 on the board on Saturday."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/khameneis-son-in-law-daughter-in-law-killed-in-us-israel-strikes-says-tehran-council-member-report-2876024-2026-02-28",
-      "headline": "Khamenei's son-in-law, daughter-in-law killed in US-Israel strikes, says Tehran council member: ReportKhamenei's son-in-law, daughter-in-law killed in US-Israel strikes, says Tehran council member: Report"
+      "headline": "Khamenei's son-in-law, daughter-in-law killed in strikes: Tehran Council memberKhamenei's son-in-law, daughter-in-law killed in US-Israel strikes, says Tehran council member: Report"
     },
     {
       "sentiment": "positive",
@@ -217,7 +217,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/dubai-landmark-palm-jumeirah-area-iran-shahed-drone-debris-strikes-viral-video-us-israel-middle-east-crisis-tension-2876004-2026-02-28",
-      "headline": "Video: Dubai's iconic Palm Jumeirah turns into fireball after Iran's strikesA viral video showed, in what appeared to be a drone, plummeting into the landmark Palm Jumeirah area in Dubai, as Iran continued to hit American bases across Gulf nations in retaliation for US \u2013 Israel's coordinated strikes."
+      "headline": "Video: Huge explosion at Dubai's iconic Palm Jumeirah after Iranian strikeA viral video showed, in what appeared to be a drone, plummeting into the landmark Palm Jumeirah area in Dubai, as Iran continued to hit American bases across Gulf nations in retaliation for US \u2013 Israel's coordinated strikes."
     },
     {
       "sentiment": "positive",
@@ -270,9 +270,9 @@
       "headline": "Siren and then 6-7 blasts: Indian recounts fear in Bahrain amid Iran strikesAs the US and Israel struck Iran, Tehran retaliated by targeting US military bases across the Middle East. In a video interaction with India Today, an Indian national shared firsthand details of the unfolding security situation in Bahrain."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-attack-us-israel-live-updates-trump-khamenei-what-we-know-2875818-2026-02-28",
-      "headline": "US, Israel attack Iran, explosions rock Gulf, 1 dead in UAE. What we know Live updatesMissiles criss-crossed the Middle East on Saturday as the US and Israel attacked Iran and struck its political leadership. Iran and its proxies retaliated by launching a barrage of drones and missiles towards Israel and US bases across the Middle East, plunging the region into a new conflict."
+      "headline": "US, Israel hit Iran, Tehran's retaliation plunges Mideast into crisis. What we know Live updatesMissiles criss-crossed the Middle East on Saturday as the US and Israel attacked Iran and struck its political leadership. Iran and its proxies retaliated by launching a barrage of drones and missiles towards Israel and US bases across the Middle East, plunging the region into a new conflict."
     },
     {
       "sentiment": "positive",
@@ -324,7 +324,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-sri-lanka-t20-world-cup-knocked-out-net-run-rate-super-8-2876016-2026-02-28",
-      "headline": "NRR-error 404: Pakistan knocked out despite beating Sri Lanka, New Zealand in semis PAK vs SL, T20 World Cup Super 8: Sahibzada Farhan's record-breaking century was not enough to save Pakistan, as their narrow win over Sri Lanka left them short of the required run rate to leapfrog New Zealand into the semi-finals. Pakistan needed a victory margin of at least 65 runs, but managed only a five-run win despite posting 212 on the board on Saturday."
+      "headline": "NRR-error 404: Pak knocked out despite beating Sri Lanka, New Zealand in semis PAK vs SL, T20 World Cup Super 8: Sahibzada Farhan's record-breaking century was not enough to save Pakistan, as their narrow win over Sri Lanka left them short of the required run rate to leapfrog New Zealand into the semi-finals. Pakistan needed a victory margin of at least 65 runs, but managed only a five-run win despite posting 212 on the board on Saturday."
     },
     {
       "sentiment": "positive",
