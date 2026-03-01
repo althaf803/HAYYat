@@ -99,6 +99,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rajpal-yadavs-lawyer-says-complainant-acted-out-of-revenge-wanted-him-jailed-2876117-2026-03-01",
+      "headline": "Rajpal Yadav's lawyer says complainant acted out of revenge, wanted him jailed Rajpal Yadav's lawyer accused businessman Madhav Gopal Agarwal of targeting the actor out of revenge in the Rs 9 crore loan case. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/prabhas-to-vijay-deverakonda-is-scale-swallowing-the-soul-in-telugu-films-2876106-2026-03-01",
       "headline": "Prabhas to Vijay Deverakonda: Is scale swallowing the soul in Telugu films? From pan-India stars like Prabhas and Allu Arjun  to local gods like Nani and Vijay Devarakonda, the obsession for scale and spectacle has made the traditional family entertainer a rare spectacle in Telugu cinema."
     },
@@ -186,23 +191,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/yash-toxic-builds-buzz-as-makers-announce-trailer-release-date-see-here-2875860-2026-02-28",
       "headline": "Yash's Toxic builds buzz as makers announce trailer release date. See here The much-awaited trailer of Yash's upcoming film Toxic will be unveiled on March 8 in Bengaluru. Directed by National Award winner Geetu Mohandas, the stylish action drama will release on March 19. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/rajpal-yadav-launches-youtube-channel-after-release-on-bail-seeks-fans-support-2875833-2026-02-28",
-      "headline": "Rajpal Yadav launches YouTube channel after release on bail, seeks fans' support Rajpal Yadav has launched his official YouTube channel shortly after being released on interim bail in a cheque-bounce case."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/israel-iran-conflict-attack-state-of-emergency-explosions-tehran-us-warnings-2875811-2026-02-28",
-      "headline": "Live: Loud explosions in Tehran hours after Iran's fresh strikes on US, Israel basesUS-Israel's Iran Strikes Live Updates: Iran on Sunday confirmed that Supreme Leader Ayatollah Ali Khamenei was killed at his office in US\u2013Israeli strikes on Tehran, a development that marks a major escalation in the conflict that began on Saturday. The claim followed coordinated attacks by the US and Israel, with Israel saying the US-led operation \u2014 codenamed Epic Fury \u2014 involved pre-emptive strikes. US President Donald Trump confirmed a \"major combat operation\" as explosions were reported across Iran. Tehran, which vowed a \"crushing\" response to the strikes, targeted US bases across the Middle East, including in the UAE, Bahrain, Qatar and Jordan. Several countries in the region shut their airspace, while governments issued advisories urging citizens to stay indoors and avoid unnecessary movement. Follow indiatoday.in for live updates."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/mob-attacks-us-consulate-with-sticks-stones-in-paks-karachi-over-khameneis-death-2876115-2026-03-01",
+      "headline": "10 killed in Karachi as American troopers at US consulate fire at pro-Khamenei mobThe protests erupted following reports of the killing of Iran's Supreme Leader Ayatollah Ali Khamenei in joint US-Israel strikes, triggering anger among Shia groups across the city. Authorities used tear gas and imposed road closures as security forces prevented protesters from reaching the diplomatic mission."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/mob-attacks-us-consulate-with-sticks-stones-in-paks-karachi-over-khameneis-death-2876115-2026-03-01",
-      "headline": "Mob attacks US consulate with sticks, stones in Pak's Karachi over Khamenei's deathAuthorities used tear gas and imposed road closures as security forces prevented protesters from reaching the diplomatic mission."
+      "url": "https://www.indiatoday.in/world/story/israel-iran-conflict-attack-state-of-emergency-explosions-tehran-us-warnings-2875811-2026-02-28",
+      "headline": "Live: Israel launches fresh waves of missiles in 'heart' of TehranUS-Israel's Iran Strikes Live Updates: Iran on Sunday confirmed that Supreme Leader Ayatollah Ali Khamenei was killed at his office in US\u2013Israeli strikes on Tehran, a development that marks a major escalation in the conflict that began on Saturday. The claim followed coordinated attacks by the US and Israel, with Israel saying the US-led operation \u2014 codenamed Epic Fury \u2014 involved pre-emptive strikes. US President Donald Trump confirmed a \"major combat operation\" as explosions were reported across Iran. Tehran, which vowed a \"crushing\" response to the strikes, targeted US bases across the Middle East, including in the UAE, Bahrain, Qatar and Jordan. Several countries in the region shut their airspace, while governments issued advisories urging citizens to stay indoors and avoid unnecessary movement. Follow indiatoday.in for live updates."
     },
     {
       "sentiment": "positive",
@@ -255,9 +255,9 @@
       "headline": "Loud blasts heard in Kabul amid clashes between Afghanistan, Pakistan forcesPakistan targeted multiple Afghan cities alleging militant safe havens, while the Taliban denied the claims and expressed willingness to resolve the crisis through dialogue. Both sides have reported casualties, though figures remain unverified."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/twenty-four-hours-conflict-west-asia-what-is-confirmed-so-far-israel-iran-tensions-us-strikes-khamenei-dead-osint-updates-2876102-2026-03-01",
-      "headline": "24 Hours of conflict in west Asia: What is confirmed so farIndia Today's OSINT team answers the most-asked questions on the widening West Asia conflict, separating verified facts from speculation."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-content-creators-cringe-david-miller-reel-cupcake-ad-influencers-journalists-access-2876094-2026-03-01",
+      "headline": "When cricket took a backseat as cringe ads and influencers took overT20 World Cup: This is not about influencers versus journalists. It is about why access is being decided by follower count instead of understanding of the game."
     },
     {
       "sentiment": "positive",
@@ -267,7 +267,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/brigadier-general-ahmad-vahidi-appointed-as-irans-elite-military-force-irgcs-new-commander-in-chief-report-2876073-2026-03-01",
-      "headline": "Brigadier General Ahmad Vahidi appointed as IRGC's new Commander-in-Chief: ReportPrior to this, Vahidi served as the nation's Minister of Defence and Minister of Interior."
+      "headline": "Brigadier General Ahmad Vahidi appointed as IRGC's new Commander-in-ChiefPrior to this, Vahidi served as the nation's Minister of Defence and Minister of Interior. He also held the position of Deputy Commander-in-Chief at the IRGC."
     },
     {
       "sentiment": "positive",
@@ -275,9 +275,9 @@
       "headline": "Travel chaos erupts as airlines cancel flights after US-Israel strikes on IranTravel chaos erupts as airlines cancel flights after US-Israel strikes on Iran, with Middle East airspace closures forcing widespread disruptions at Delhi IGI Airport and leaving thousands of passengers across South Asia stranded. Europe and gulf routes impacted as well. "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-content-creators-cringe-david-miller-reel-cupcake-ad-influencers-journalists-access-2876094-2026-03-01",
-      "headline": "When cricket took a backseat as cringe ads and influencers took overT20 World Cup: This is not about influencers versus journalists. It is about why access is being decided by follower count instead of understanding of the game."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/twenty-four-hours-conflict-west-asia-what-is-confirmed-so-far-israel-iran-tensions-us-strikes-khamenei-dead-osint-updates-2876102-2026-03-01",
+      "headline": "24 Hours of conflict in west Asia: What is confirmed so farIndia Today's OSINT team answers the most-asked questions on the widening West Asia conflict, separating verified facts from speculation."
     },
     {
       "sentiment": "positive",
@@ -316,6 +316,11 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/basit-ali-criticises-pakistan-cricket-management-after-t20-world-cup-exit-2876123-2026-03-01",
+      "headline": "Don't call it Pakistan's team: Ex-batter's scathing attack after T20 World Cup exit ICC T20 World Cup: Former Pakistan batter Basit Ali launched a strong attack on team management following Pakistan's early exit from the ongoing ICC tournament."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-content-creators-cringe-david-miller-reel-cupcake-ad-influencers-journalists-access-2876094-2026-03-01",
@@ -364,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-wi-t20-world-cup-eden-gardens-practice-kolkata-2876042-2026-03-01",
-      "headline": "India search for length as another high-scoring knockout looms in T20 World Cup IND vs WI, T20 World Cup 2026 Super 8s: India held a relatively short but interesting practice session in Kolkata on Saturday, February 28. Jasprit Bumrah and Varun Chakravarthy trained separately under the watchful eyes of the team management."
+      "headline": "India search for length as another high-scoring knockout looms in T20 World CupIND vs WI, T20 World Cup 2026 Super 8s: India held a relatively short but interesting practice session in Kolkata on Saturday, February 28. Jasprit Bumrah and Varun Chakravarthy trained separately under the watchful eyes of the team management."
     },
     {
       "sentiment": "positive",
@@ -455,11 +460,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bcci-president-mithun-manhas-hoisted-by-players-jammu-kashmir-ranji-trophy-win-2875874-2026-02-28",
       "headline": "Why BCCI president Manhas was hoisted by players after J&K's Ranji Trophy winJammu & Kashmir secured their first-ever Ranji Trophy title with a historic win over Karnataka. Mithun Manhas' vision and introduction of red-soil wickets played a crucial role in this transformation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/auqib-nabi-ranji-trophy-jammu-kashmir-historic-win-2875857-2026-02-28",
-      "headline": "Ranji Trophy final: Auqib Nabi turns title dream into history for Jammu and KashmirAuqib Nabi started his cricketing journey with the dream of winning the Ranji Trophy one day. On Saturday, February 28, Nabi became the big game player that propelled J&K to their first-ever title with an impressive five-wicket haul. "
     }
   ],
   "education": [
