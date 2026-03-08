@@ -200,9 +200,14 @@
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/mojtaba-khamenei-son-of-ayatollah-ali-khamenei-named-iran-new-supreme-leader-state-media-reports-2879175-2026-03-09",
+      "headline": "Iran names Mojtaba, son of Ayatollah Ali Khamenei, new Supreme LeaderMojtaba, a mid-ranking cleric with close ties to the elite Islamic Revolutionary Guard Corps, had long been viewed by elements of Iran's ruling establishment as a potential successor to his father."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/indian-killed-iranian-missile-hits-residential-neighbourhood-saudi-al-kharj-middle-east-war-2879131-2026-03-08",
-      "headline": "Indian among 2 killed as missile hits residential locality in Saudi Arabia Live Updates Two people, including an Indian national, were killed and 12 Bangladeshi residents injured after a projectile struck a residential compound in Al-Kharj, Saudi Arabia. Saudi Civil Defense said the incident caused casualties and property damage, while officials have yet to release the identities of the victims."
+      "headline": "Indian among 2 killed as missile hits residential locality in Saudi Arabia  Live Updates Two people, including an Indian national, were killed and 12 Bangladeshi residents injured after a projectile struck a residential compound in Al-Kharj, Saudi Arabia. Saudi Civil Defense said the incident caused casualties and property damage, while officials have yet to release the identities of the victims."
     },
     {
       "sentiment": "positive",
@@ -216,23 +221,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-final-ind-vs-nz-arshdeep-singh-hits-daryl-mitchell-refuses-to-apologise-2879130-2026-03-08",
-      "headline": "Watch: Arshdeep throws ball at Mitchell, warned after refusing to apologiseT20 World Cup final IND vs NZ: Arshdeep Singh hit Daryl Mitchell with a throw during the 11th over of the second innings but didn't apologise to the Kiwi batter, forcing umpires and the captain Suryakumar Yadav to intervene."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-war-middle-east-water-security-desalination-threat-gulf-nations-oil-gas-supplies-hormuz-2879106-2026-03-08",
       "headline": "Drinking water latest target of Iran war: Rivals strike desalination plantsRecent attacks and allegations surrounding desalination facilities in the Gulf have revived fears that the Iran war could spill over into the Middle East's fragile water systems, triggering a humanitarian crisis. Not just oil, drinking water could be in the crosshairs too."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-hardik-pandya-maheika-sharma-2879160-2026-03-09",
-      "headline": "With Maheika by his side, Hardik wants to win 10 more trophiesIndia all-rounder Hardik Pandya is confident that he will win 5 or 6 more ICC trophies in his career. After the T20 World Cup win, Hardik thanked his partner, Maheika Sharma, stating that since she came into his life, he has been winning everything."
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-final-ind-vs-nz-arshdeep-singh-hits-daryl-mitchell-refuses-to-apologise-2879130-2026-03-08",
+      "headline": "Watch: Arshdeep throws ball at Mitchell, warned after refusing to apologiseT20 World Cup final IND vs NZ: Arshdeep Singh hit Daryl Mitchell with a throw during the 11th over of the second innings but didn't apologise to the Kiwi batter, forcing umpires and the captain Suryakumar Yadav to intervene."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-new-supreme-leader-to-succeed-khamenei-selected-assembly-of-experts-war-2879006-2026-03-08",
-      "headline": "Khamenei name to continue: Iran hints at Mojtaba's election as Supreme LeaderA mid-ranking hardline cleric, Mojtaba Khamenei maintains close ties with Iran's elite Revolutionary Guards and is widely regarded as one of the most influential figures in the country's clerical establishment."
+      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-hardik-pandya-maheika-sharma-2879160-2026-03-09",
+      "headline": "With Maheika by his side, Hardik wants to win 10 more trophiesIndia all-rounder Hardik Pandya is confident that he will win 5 or 6 more ICC trophies in his career. After the T20 World Cup win, Hardik thanked his partner, Maheika Sharma, stating that since she came into his life, he has been winning everything."
     },
     {
       "sentiment": "negative",
@@ -323,6 +323,11 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-t20-world-cup-final-instagram-post-gautam-gambhir-jasprit-bumrah-2879173-2026-03-09",
+      "headline": "MS Dhoni breaks Insta silence, tells coach saab 'the smile looks great on you' T20 World Cup 2026 final: MS Dhoni breaks his social media hiatus with a poignant tribute to Gautam Gambhir and Jasprit Bumrah after India crushed New Zealand by 96 runs in the final in Ahmedabad. "
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/video/suryakumar-gambhir-jay-shah-visit-hanuman-temple-hours-after-t20-world-cup-win-2879171-2026-03-09",
       "headline": "Suryakumar, Gambhir, Jay Shah visit Hanuman temple hours after T20 World Cup win India captain Suryakumar Yadav, head coach Gautam Gambhir, and ICC chief Jay Shah took the T20 World Cup trophy to a Hanuman temple only hours after India's win over New Zealand. The trio offered their prayers in the temple."
     },
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-completes-rare-t20-world-cup-player-coach-double-india-beat-new-zealand-final-2879132-2026-03-08",
-      "headline": "Gautam Gambhir silences critics, completes rare T20 World Cup player\u2013coach double Gautam Gambhir completed a rare player\u2013coach double in the T20 World Cup as India defeated New Zealand in the 2026 final at the Narendra Modi Stadium. Having been part of India's title-winning side in 2007, Gambhir has now lifted the trophy as head coach, answering critics who had questioned his aggressive tactics and bold selections."
+      "headline": "Gautam Gambhir silences critics, completes rare T20 World Cup player\u2013coach doubleGautam Gambhir completed a rare player\u2013coach double in the T20 World Cup as India defeated New Zealand in the 2026 final at the Narendra Modi Stadium. Having been part of India's title-winning side in 2007, Gambhir has now lifted the trophy as head coach, answering critics who had questioned his aggressive tactics and bold selections."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-sanju-samson-viral-clip-pep-talk-t20-world-cup-ind-vs-nz-2878943-2026-03-08",
       "headline": "IND vs NZ: Rohit Sharma explains reason behind his viral pep-talk to SamsonT20 World Cup final: Rohit Sharma explained the reason why he decided to give a pep-talk to Sanju Samson at the start of the T20 World Cup. Samson completed a sensational turnaround and guided India to the final of the T20 World Cup 2026. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-t20-world-cup-2026-final-how-much-is-enough-ahmedabad-2878940-2026-03-08",
-      "headline": "India favourites for T20 World Cup final, but how much is enough to seal the title?T20 World Cup, IND vs NZ: Suryakumar Yadav's side will enter the final against New Zealand as favourites, with an opportunity to become the first team in the tournament history to successfully defend the title."
     }
   ],
   "education": [
