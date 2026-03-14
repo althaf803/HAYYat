@@ -103,6 +103,16 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/anurag-dobhals-health-worsens-after-return-from-icu-pray-for-him-says-manager-2881868-2026-03-14",
+      "headline": "Anurag Dobhal's health worsens after return from ICU. Pray for him, says manager Anurag Dobhal's condition has reportedly worsened after a recent car accident. His manager confirmed that he has been diagnosed with severe pneumonia and remains under medical supervision."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-is-my-favourite-actor-sri-lankan-mp-namal-rajapaksa-2881888-2026-03-14",
+      "headline": "Vijay is my favourite actor: Sri Lankan MP Namal Rajapaksa Sri Lankan MP Namal Rajapaksa shared at the India Today Conclave 2026 that Vijay is his favourite actor. He said he plans to watch one of his films with his father."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/entertainment/music/story/singer-amit-jadhav-claims-saiyaara-copied-his-short-film-khwabon-seeks-credit-2881850-2026-03-14",
       "headline": "Singer Amit Jadhav claims Saiyaara copied his short film Khwabon, seeks credit Singer Amit Jadhav has alleged that the 2025 film Saiyaara is similar to his short film Khwabon and said he did not receive any response from Yash Raj Films despite reaching out.\r\n"
@@ -186,23 +196,13 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/bollywood/story/swara-bhaskar-mother-ira-slams-dhurandhar-for-violent-portrayal-of-muslims-pakistan-2881519-2026-03-13",
       "headline": "Swara Bhaskar's mother Ira slams Dhurandhar for violent portrayal of Muslims, Pakistan Ira Bhaskar, mother of actor Swara Bhaskar, criticised Aditya Dhar's Dhurandhar for its violent and stereotypical portrayal of Muslims, highlighting concerns over ideological bias in contemporary Indian cinema. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/santhosh-narayanan-arivu-row-5-year-beef-resurfaces-over-enjoy-enjaami-rights-2881487-2026-03-13",
-      "headline": "Santhosh Narayanan-Arivu row: 5-year beef resurfaces over Enjoy Enjaami rights The long-standing conflict between music composer Santhosh Narayanan and rapper Arivu regarding the global hit Enjoy Enjaami has resurfaced, with both artists making renewed claims over credit, compensation, and creative ownership."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/cocktail-2-teaser-release-dhurandhar-2-theatres-first-look-poster-out-2881475-2026-03-13",
-      "headline": "Cocktail 2 teaser to release with Dhurandhar 2 in theatres, first-look poster out The teaser of Cocktail 2, starring Rashmika Mandanna, Shahid Kapoor, and Kriti Sanon, will release in theatres with Dhurandhar: The Revenge. The makers announced the film's release date along with first-look posters. "
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/elections/assembly/story/pm-modi-congress-iran-war-spreading-panic-being-puppet-of-anti-india-forces-prime-minister-asssam-silchar-2881875-2026-03-14",
-      "headline": "Spreading panic amid war, puppet of anti-India forces: PM tears into CongressSpreading panic amid war, puppet of anti-India forces: PM Modi tears into Congress"
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pakistan-biggest-export-terrorism-trump-aide-laura-loomer-2881880-2026-03-14",
+      "headline": "Pak's biggest export is terrorism, US shouldn't cosy up to it: Laura LoomerAmid warming of ties between the US and Pakistan, far-right activist and staunch Donald Trump loyalist Laura Loomer warned Washington against closer engagement with Islamabad, calling it the 'biggest exporter' of Islamic terrorism."
     },
     {
       "sentiment": "positive",
@@ -211,13 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/i-love-india-love-modi-will-be-visiting-soon-laura-loomer-reads-message-from-trump-at-conclave-2026-2881876-2026-03-14",
-      "headline": "I love India, Modi: Trump loyalist reads out US President's message at Conclave 2026I love India, love Modi, will be visiting soon: Laura Loomer reads message from Trump at Conclave 2026"
+      "url": "https://www.indiatoday.in/india/story/shouldnt-have-said-some-of-the-things-i-did-trump-ally-laura-loomer-apologises-for-some-anti-india-x-posts-2881894-2026-03-14",
+      "headline": "Shouldn't have said: Trump ally Laura Loomer apologises for some anti-India X postsTrump loyalist Laura Loomer apologised for some of her earlier anti-India social media posts after they sparked outrage, saying she would not regret her stance on the H-1B visa programme. "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-fm-says-us-now-begging-india-to-buy-russian-oil-after-pressuring-it-2881743-2026-03-14",
-      "headline": "Begging the world, including India, to buy Russian oil: Iran hits out at USIran's Foreign Minister Abbas Araghchi accused the US of double standards on Russian oil, saying Washington once pressured India to cut imports but is now urging countries to buy Russian crude."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/elections/assembly/story/pm-modi-congress-iran-war-spreading-panic-being-puppet-of-anti-india-forces-prime-minister-asssam-silchar-2881875-2026-03-14",
+      "headline": "Spreading panic amid war, puppet of anti-India forces: PM tears into CongressPM Modi accused the Congress of trying to create panic among Indians amid the Middle East war and alleged the party has become a puppet of forces hostile to India's development. "
     },
     {
       "sentiment": "positive",
@@ -225,29 +225,9 @@
       "headline": "Communists Lose Nepal Too: If Not Marx, Then Who In South Asia?"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/europe-doesnt-like-us-lifting-sanctions-on-russian-oil-german-envoy-at-india-today-conclave-2881841-2026-03-14",
-      "headline": "Europe doesn't like US lifting sanctions on Russian oil: German envoyEuropean diplomats warned that the escalating US\u2013Israel\u2013Iran conflict in the Middle East could further disrupt global energy markets and divert attention from the Russia\u2013Ukraine war. They said Europe has been impacted by the crisis despite not participating in it and stressed the need for diplomacy over military action."
-    },
-    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/centre-revokes-sonam-wangchuks-detention-under-national-security-act-months-after-leh-violence-2881846-2026-03-14",
-      "headline": "Govt set to release Sonam Wangchuk from detention months after Leh violenceThe government said the move aims to restore peace and enable constructive dialogue with stakeholders in Ladakh. The detention came in the backdrop of a serious law and order situation that arose in the peace-loving town of Leh on September 24, 2025.\r\n\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/can-be-argued-iris-dena-sinking-was-illegal-sri-lankan-mp-namal-rajapaksa-at-india-today-conclave-2881858-2026-03-14",
-      "headline": "Can be argued IRIS Dena sinking was illegal: Sri Lankan MP Namal RajapaksaFollowing the incident which claimed 87 lives, Sri Lanka's Foreign Minister Vijitha Herath told parliament that around 180 people were on board the Moudge-class frigate IRIS Dena when it went down about 40 nautical miles off the island."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/bank-locker-insurance-india-jewellery-insurance-bank-locker-liability-rbi-rules-locker-safety-2881819-2026-03-14",
-      "headline": "If valuables vanish from your locker, can insurance cover the loss?This is the second story in Lock & Key, a series examining how India's bank locker system works and what customers should know before trusting their valuables to a steel vault."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/iran-envoy-confirms-tehran-giving-safe-passage-to-indian-ships-in-strait-of-hormuz-says-india-is-a-friend-2881603-2026-03-13",
-      "headline": "For 'friend' India, Iran clears passage of 2 LPG tankers through HormuzIran's Ambassador to India, Mohammad Fathali, signalled that Indian vessels could receive safe passage through the Strait of Hormuz. He described India as a friend and pointed to shared interests between the two countries amid the Middle East war."
+      "url": "https://www.indiatoday.in/world/story/iran-fm-says-us-now-begging-india-to-buy-russian-oil-after-pressuring-it-2881743-2026-03-14",
+      "headline": "Begging the world, including India, to buy Russian oil: Iran hits out at USIran's Foreign Minister Abbas Araghchi accused the US of double standards on Russian oil, saying Washington once pressured India to cut imports but is now urging countries to buy Russian crude."
     },
     {
       "sentiment": "negative",
@@ -256,8 +236,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/centre-revokes-sonam-wangchuks-detention-under-national-security-act-months-after-leh-violence-2881846-2026-03-14",
+      "headline": "Govt set to release Sonam Wangchuk from detention months after Leh violenceThe government said the move aims to restore peace and enable constructive dialogue with stakeholders in Ladakh. The detention came in the backdrop of a serious law and order situation that arose in the peace-loving town of Leh on September 24, 2025.\r\n\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/bank-locker-insurance-india-jewellery-insurance-bank-locker-liability-rbi-rules-locker-safety-2881819-2026-03-14",
+      "headline": "If valuables vanish from your locker, can insurance cover the loss?This is the second story in Lock & Key, a series examining how India's bank locker system works and what customers should know before trusting their valuables to a steel vault."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ram-gopal-varma-says-industry-is-waiting-for-aditya-dhar-yami-gautam-to-fumble-and-fall-2881818-2026-03-14",
+      "headline": "RGV says industry is waiting for Aditya Dhar, Yami Gautam to fumble and fallRam Gopal Varma praised Aditya Dhar for transforming the grammar of storytelling in Indian cinema with Dhurandhar. He also claimed the director's success has made many in the industry envious."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/europe-doesnt-like-us-lifting-sanctions-on-russian-oil-german-envoy-at-india-today-conclave-2881841-2026-03-14",
+      "headline": "Europe doesn't like US lifting sanctions on Russian oil: German envoyEuropean diplomats warned that the escalating US\u2013Israel\u2013Iran conflict in the Middle East could further disrupt global energy markets and divert attention from the Russia\u2013Ukraine war. They said Europe has been impacted by the crisis despite not participating in it and stressed the need for diplomacy over military action."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-crisis-crude-oil-west-asia-tension-strait-of-hormuz-lebanon-trump-irgc-hezbollah-2881192-2026-03-13",
-      "headline": "Live: US Embassy in Baghdad hit, Iran-backed groups vow to target American facilitiesUS-Israel-Iran War Live Updates: As the war enters its 15th day, regional tensions in the Middle East intensified as fresh strikes and security incidents were reported across multiple countries. In Lebanon, local authorities said the death toll from recent Israeli attacks has climbed to 773. Israel also issued an evacuation warning for an industrial zone in Iran's Tabriz, signalling the possibility of imminent strikes amid ongoing missile and drone exchanges. In Iraq, a missile struck a helipad inside the US Embassy compound in Baghdad's heavily fortified Green Zone, with smoke seen rising from the complex. Meanwhile, rockets and missiles launched toward northern Israel were either intercepted or landed in open areas in the Upper Galilee region. Iran's Fars News Agency reported strikes on military facilities on Kharg Island, including a maritime base and helicopter infrastructure, warning of potential retaliation if oil sites are targeted. In Dubai, debris from an interception hit a building fa\u00e7ade without causing injuries. Stay tuned to indiatoday.in for the latest updates."
+      "headline": "Live: Deadly US attack on warship won't go unanswered, says Iran army chiefUS-Israel-Iran War Live Updates: As the war enters its 15th day, regional tensions in the Middle East intensified as fresh strikes and security incidents were reported across multiple countries. In Lebanon, local authorities said the death toll from recent Israeli attacks has climbed to 773. Israel also issued an evacuation warning for an industrial zone in Iran's Tabriz, signalling the possibility of imminent strikes amid ongoing missile and drone exchanges. In Iraq, a missile struck a helipad inside the US Embassy compound in Baghdad's heavily fortified Green Zone, with smoke seen rising from the complex. Meanwhile, rockets and missiles launched toward northern Israel were either intercepted or landed in open areas in the Upper Galilee region. Iran's Fars News Agency reported strikes on military facilities on Kharg Island, including a maritime base and helicopter infrastructure, warning of potential retaliation if oil sites are targeted. In Dubai, debris from an interception hit a building fa\u00e7ade without causing injuries. Stay tuned to indiatoday.in for the latest updates."
     },
     {
       "sentiment": "positive",
@@ -266,18 +266,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-threatens-strikes-us-supported-oil-facilities-middle-east-kharg-island-bombed-2881760-2026-03-14",
-      "headline": "Will turn US-linked oil infra into ashes: Iran vows retaliation after Kharg bombedIranian armed forces threatened to launch retaliatory strikes on oil facilities operated by companies cooperating with the US in the Middle East, after President Donald Trump said American forces had destroyed military targets on the strategic Kharg Island."
+      "url": "https://www.indiatoday.in/india/story/can-be-argued-iris-dena-sinking-was-illegal-sri-lankan-mp-namal-rajapaksa-at-india-today-conclave-2881858-2026-03-14",
+      "headline": "Can be argued IRIS Dena sinking was illegal: Sri Lankan MP Namal RajapaksaFollowing the incident which claimed 87 lives, Sri Lanka's Foreign Minister Vijitha Herath told parliament that around 180 people were on board the Moudge-class frigate IRIS Dena when it went down about 40 nautical miles off the island."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/anil-kapoor-reveals-how-much-he-still-earns-from-2008-film-slumdog-millionaire-2881694-2026-03-13",
-      "headline": "Anil Kapoor still earns from 2008 film Slumdog Millionaire. Know how muchActor Anil Kapoor revealed he still receives royalties for his role in the 2008 film Slumdog Millionaire. The actor shared the anecdote during his session at the India Today Conclave 2026 in New Delhi."
+      "url": "https://www.indiatoday.in/india/story/iran-envoy-confirms-tehran-giving-safe-passage-to-indian-ships-in-strait-of-hormuz-says-india-is-a-friend-2881603-2026-03-13",
+      "headline": "For 'friend' India, Iran clears passage of 2 LPG tankers through HormuzIran's Ambassador to India, Mohammad Fathali, signalled that Indian vessels could receive safe passage through the Strait of Hormuz. He described India as a friend and pointed to shared interests between the two countries amid the Middle East war."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-comeback-ishan-kishan-sanju-samson-shivam-dube-rinku-singh-2881709-2026-03-14",
-      "headline": "The T20 World Cup of comebacksIf the 2024 T20 World Cup win came as a huge relief, the 2026 victory feels relatable. From Sanju Samson, to Ishan Kishan to Rinku Singh, each player fought their own personal battles en route to create history for India."
+      "url": "https://www.indiatoday.in/world/story/geopolitical-expert-adelle-nazarian-how-iran-war-likely-benefit-us-india-ties-global-order-power-shifts-2881882-2026-03-14",
+      "headline": "Geopolitical expert on how Iran war is going to benefit US-India tiesAt the India Today Conclave 2026, geopolitical consultant Adelle Nazarian said the ongoing US\u2013Iran war is accelerating shifts in the global order and could strengthen US\u2013India ties while pushing Gulf nations closer to the West."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/harish-rana-case-supreme-court-has-more-humanity-than-indias-legislators-2881791-2026-03-14",
+      "headline": "Harish Rana case: Supreme Court has more humanity than India's legislatorsAfter spending 13 years in a persistent vegetative state, the Supreme Court has allowed 32-year-old Harish Rana to die with dignity. The Supreme Court's decision highlights the absence of clear euthanasia laws in India. The legislature has repeatedly failed to enact comprehensive legislation despite longstanding calls and precedents."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-582-13-03-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -286,8 +296,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-582-13-03-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+      "url": "https://www.indiatoday.in/jobs/story/hackathons-are-indias-new-fresher-hiring-arena-for-high-paying-tech-jobs-educ-2881310-2026-03-13",
+      "headline": "Hackathons are the new placements: Code your way into top tech jobsWith campus placements slowing and tech hiring evolving, Indian students are turning to hackathons as live recruitment arenas. Backed by government and institutes, India's vast hackathon ecosystem is creating real pathways to high-paying jobs and start-ups, making skill, speed and execution more powerful than just degrees. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-naman-awards-2026-dravid-binny-mithali-raj-lifetime-achievement-2881892-2026-03-14",
+      "headline": "BCCI to honour Rahul Dravid, Roger Binny, Mithali Raj with Lifetime Achievement AwardRahul Dravid, Roger Binny and Mithali Raj headline the BCCI Naman Awards 2026 in New Delhi, as Indian cricket celebrates its legends and a historic run of ICC trophy wins."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-threatens-strikes-us-supported-oil-facilities-middle-east-kharg-island-bombed-2881760-2026-03-14",
+      "headline": "Will turn US-linked oil infra into ashes: Iran vows retaliation after Kharg bombedIranian armed forces threatened to launch retaliatory strikes on oil facilities operated by companies cooperating with the US in the Middle East, after President Donald Trump said American forces had destroyed military targets on the strategic Kharg Island."
     },
     {
       "sentiment": "positive",
@@ -298,29 +318,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/middle-east-war-us-president-donald-trump-claims-iran-is-totally-defeated-and-wants-a-deal-he-wont-accept-2881840-2026-03-14",
       "headline": "Iran is totally defeated, wants a deal I won't accept, claims TrumpThe Republican leader's remarks come as tensions remain high across the Middle East after two weeks into a widening conflict involving the United States, Israel and Iran."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/raulane-festival-2026-himachal-pradesh-social-media-overtourism-2880807-2026-03-14",
-      "headline": "Social media put Himachal's Raulane festival on the map, but not without drawbacksLast year, photos and videos from the Raulane festival left the internet mesmerised. This year, many travellers made their way to Himachal Pradesh to witness the spectacle for themselves."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/hackathons-are-indias-new-fresher-hiring-arena-for-high-paying-tech-jobs-educ-2881310-2026-03-13",
-      "headline": "Hackathons are the new placements: Code your way into top tech jobsWith campus placements slowing and tech hiring evolving, Indian students are turning to hackathons as live recruitment arenas. Backed by government and institutes, India's vast hackathon ecosystem is creating real pathways to high-paying jobs and start-ups, making skill, speed and execution more powerful than just degrees. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abrar-ahmed-hundred-auction-sunrisers-leeds-backlash-ipl-shadow-ban-pakistan-2881774-2026-03-14",
-      "headline": "What's the fuss? IPL-linked teams have used Pak players even with shadow banSunrisers Leeds ensured that the first-ever Hundred auction was a memorable one as they swooped in to get Pakistan's Abrar Ahmed. Amidst all the talk of the shadow ban, they are not the first team with IPL roots to use Pakistan players.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/harish-rana-case-supreme-court-has-more-humanity-than-indias-legislators-2881791-2026-03-14",
-      "headline": "Harish Rana case: Supreme Court has more humanity than India's legislatorsAfter spending 13 years in a persistent vegetative state, the Supreme Court has allowed 32-year-old Harish Rana to die with dignity. The Supreme Court's decision highlights the absence of clear euthanasia laws in India. The legislature has repeatedly failed to enact comprehensive legislation despite longstanding calls and precedents."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/indias-historic-eden-gardens-comeback-against-australia-2001-test-cricket-2881879-2026-03-14",
+      "headline": "On This Day: Laxman-Dravid heroics power India's Kolkata miracle vs Australia On this day on March 14, 2001, India overcame a massive first-innings deficit to script a remarkable 171-run victory against Australia in the 2001 Kolkata Test, powered by the record-breaking partnership of Rahul Dravid and VVS Laxman and a dominant display by Harbhajan Singh on the final day."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-naman-awards-2026-dravid-binny-mithali-raj-lifetime-achievement-2881892-2026-03-14",
+      "headline": "BCCI to honour Rahul Dravid, Roger Binny, Mithali Raj with Lifetime Achievement Award Rahul Dravid, Roger Binny and Mithali Raj headline the BCCI Naman Awards 2026 in New Delhi, as Indian cricket celebrates its legends and a historic run of ICC trophy wins."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-pass-baton-csk-next-gen-stars-ipl-2026-irfan-pathan-2881862-2026-03-14",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-comeback-ishan-kishan-sanju-samson-shivam-dube-rinku-singh-2881709-2026-03-14",
-      "headline": "The T20 World Cup of comebacks If the 2024 T20 World Cup win came as a huge relief, the 2026 victory feels relatable. From Sanju Samson, to Ishan Kishan to Rinku Singh, each player fought their own personal battles en route to create history for India."
+      "headline": "The T20 World Cup of comebacksIf the 2024 T20 World Cup win came as a huge relief, the 2026 victory feels relatable. From Sanju Samson, to Ishan Kishan to Rinku Singh, each player fought their own personal battles en route to create history for India."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ban-vs-pak-2nd-odi-maaz-sadaqats-all-round-show-pakistan-level-series-with-128-run-win-2881705-2026-03-13",
-      "headline": "Maaz Sadaqat's all-round show helps Pakistan level series with 128-run win Pakistan hammered Bangladesh by 128 runs in the second ODI of the three-match series on Friday, March 13 at Shere Bangla National Stadium, Dhaka to draw level in the rubber. Maaz Sadaqat's all-round brilliance in just his second ODI helped his team make a comeback in the series."
+      "headline": "Maaz Sadaqat's all-round show helps Pakistan level series with 128-run winPakistan hammered Bangladesh by 128 runs in the second ODI of the three-match series on Friday, March 13 at Shere Bangla National Stadium, Dhaka to draw level in the rubber. Maaz Sadaqat's all-round brilliance in just his second ODI helped his team make a comeback in the series."
     },
     {
       "sentiment": "positive",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/ramit-tandon-finance-job-squash-olympics-journey-indian-open-2026-2881272-2026-03-13",
       "headline": "Suit, stocks and squash: Ramit Tandon now eyes the Olympic dream for IndiaSwapping the world of finance for the Squash court, Ramit Tandon now eyes the Olympic dream for India. In an exclusive with India Today, the World No.38 talks about his journey from the cubicle to chasing his love for the sport, major goals in 2026 and more.\u00a0"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/england-cricket-ecb-lifts-media-ban-ashes-controversy-noosa-review-2881261-2026-03-13",
-      "headline": "England lifts media ban on Ashes stars despite ongoing performance reviewECB has lifted the temporary restriction on centrally contracted England players speaking to the media. The move comes amid scrutiny following England's Ashes defeat and a series of off-field controversies involving players during recent tours."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sunrisers-leeds-x-account-suspended-abrar-ahmed-hundred-auction-backlash-2881260-2026-03-13",
-      "headline": "Sunrisers Leeds X account suspended after backlash over Abrar Ahmed Hundred signingHours after making the signing of Abrar Ahmed during the Hundred auction, Sunrisers Leeds' X account was suspended on Thursday, March 12. The Leeds team is fully owned by the Sun Group, who are the owners of Sunrisers Hyderabad in the IPL. "
     }
   ],
   "education": [
