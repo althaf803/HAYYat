@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/us-new-general-license-russian-crude-oil-sales-excluding-north-korea-cuba-crimea-2884459-2026-03-20",
+      "headline": "US issues fresh 30-day sanctions waiver for purchase of Russian oil at seaThe license, which expires on April 11, replaces and supersedes a similar 30-day sanctions waiver issued on March 12."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-remove-sanctions-iranian-oil-boost-global-supply-reduce-prices-2884408-2026-03-19",
       "headline": "US may lift sanctions on Iranian oil stranded in tankers to calm prices: Team TrumpUS Treasury Secretary Scott Bessent said the addition of sanctioned Iranian oil into global supplies would help keep oil prices down for the next 10 to 14 days. Oil prices have been above $100 per barrel for much of the past two weeks as Iran has closed the Strait of Hormuz to shipping and has attacked tankers."
     },
@@ -94,11 +99,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-crash-sensex-nifty-down-sharply-middle-east-iran-israel-us-energy-crisis-2884014-2026-03-19",
       "headline": "Sensex crashes 2,500 points on oil shock, investors lose Rs 14 lakh croreMarkets slid sharply as rising oil prices, global tensions, and fresh worries around HDFC Bank spooked investors, triggering a broad sell-off and wiping out Rs 14 lakh crore in wealth."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/lpg-cylinder-shortage-live-updates-gas-supply-crisis-iran-war-online-booking-impacted-png-crude-oil-2884013-2026-03-19",
-      "headline": "Highlights: LPG supply intact, but concerns remain, Centre urges vigilanceLPG crisis Highlights: The government has flagged that the LPG supply situation continues to be under pressure and has urged consumers to use cooking gas carefully. At the same time, efforts are underway to expand piped natural gas networks to reduce reliance on LPG. In a major nationwide crackdown, officials said over 12,000 raids have been conducted and more than 15,000 cylinders seized to curb hoarding and black marketing under the Essential Commodities Act. Authorities are also encouraging commercial users in cities to shift to PNG, with simplified connections and incentives being offered. Online LPG bookings have climbed to around 94%, while commercial supplies are gradually resuming in several states with government support. Despite the arrival of fresh shipments like Shivalik and Nanda Devi, the effects of earlier disruptions are still being seen across sectors. Follow this live blog for the latest updates on LPG supply, government action and the situation across cities and industries in India."
     }
   ],
   "entertainment": [
@@ -201,13 +201,18 @@
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-cant-enrich-uranium-or-build-missiles-anymore-claims-israeli-prime-minister-netanyahu-after-strikes-2884461-2026-03-20",
+      "headline": "Iran can't enrich uranium or build missiles anymore, claims Netanyahu after strikesNetanyahu says Iran can no longer enrich uranium or build missiles after US-Israel strikes, claims major military gains, hints at ground action, and points to instability within Iran's leadership."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/european-nations-japan-ready-to-help-safe-passage-of-vessels-through-hormuz-condemn-iran-for-attacks-2884374-2026-03-19",
       "headline": "European nations, Japan pledge efforts to ensure safe passage of vessels in HormuzIn a joint statement, five European nations and Japan said they would take coordinated steps to stabilise energy markets as tensions disrupt one of the world's most critical shipping routes."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-tension-dubai-tehran-strait-of-hormuz-trump-mojtaba-khamenei-ali-larijani-irgc-beirut-lebanon-gulf-2883469-2026-03-18",
-      "headline": "Live: Netanyahu says Iran can no longer enrich uranium or make ballistic missilesUS-Israel-Iran War Live Updates: The United States was informed in advance of Israel's strike on Iran's South Pars gas field but did not take part, as global oil prices surged on fears of retaliation. Hours later, a missile hit Qatar's key gas facility, causing significant damage and prompting Doha to expel some Iranian embassy officials. Israel also killed Iran's intelligence minister, further destabilising its leadership, as Tehran warned of retaliation. Meanwhile, an Iranian missile struck a building in the occupied West Bank, killing three people and injuring at least 13 \u2014 the first fatalities there since the Iran war began. Stay tuned to IndiaToday.in for the latest updates."
+      "headline": "Live: Netanyahu says Israel will not hit South Pars gas field again after Trump callUS-Israel-Iran War Live Updates: The United States was informed in advance of Israel's strike on Iran's South Pars gas field but did not take part, as global oil prices surged on fears of retaliation. Hours later, a missile hit Qatar's key gas facility, causing significant damage and prompting Doha to expel some Iranian embassy officials. Israel also killed Iran's intelligence minister, further destabilising its leadership, as Tehran warned of retaliation. Meanwhile, an Iranian missile struck a building in the occupied West Bank, killing three people and injuring at least 13 \u2014 the first fatalities there since the Iran war began. Stay tuned to IndiaToday.in for the latest updates."
     },
     {
       "sentiment": "positive",
@@ -216,13 +221,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-will-see-biggest-strikes-again-today-pete-hegseth-says-gulf-war-will-end-on-uss-terms-2884263-2026-03-19",
-      "headline": "Iran to face biggest strikes today: Trump aide says US to end Gulf war on its termsUS Defence Secretary Pete Hegseth said Iran will face the \"largest strike package\" again, asserting the Gulf war will end on US terms. He claimed major damage to Iran's military capabilities and vowed to continue operations until objectives are fully achieved.\r\n"
+      "url": "https://www.indiatoday.in/world/interactive/story/a-world-of-pars-and-pain-doomsday-picture-iran-us-israel-war-oil-fields-lng-facility-attacked-2884373-2026-03-19",
+      "headline": "With Pars on fire, humanity enters world of pain"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/interactive/story/a-world-of-pars-and-pain-doomsday-picture-iran-us-israel-war-oil-fields-lng-facility-attacked-2884373-2026-03-19",
-      "headline": "With Pars on fire, humanity enters world of pain"
+      "url": "https://www.indiatoday.in/world/story/iran-will-see-biggest-strikes-again-today-pete-hegseth-says-gulf-war-will-end-on-uss-terms-2884263-2026-03-19",
+      "headline": "Iran to face biggest strikes today: Trump aide says US to end Gulf war on its termsUS Defence Secretary Pete Hegseth said Iran will face the \"largest strike package\" again, asserting the Gulf war will end on US terms. He claimed major damage to Iran's military capabilities and vowed to continue operations until objectives are fully achieved.\r\n"
     },
     {
       "sentiment": "positive",
@@ -236,13 +241,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pune-three-friends-returning-jammu-leh-ladakh-trip-toyota-fortuner-overturns-plunges-flyover-dead-2884424-2026-03-19",
-      "headline": "3 friends, returning from Ladakh trip, die after car plunges 30 feet off flyoverThe three friends were part of a group of 12 people, all from Pune, who were returning from a Jammu and Leh-Ladakh trip. The remaining friends were in two other cars and were at a toll plaza at the time of the incident."
+      "url": "https://www.indiatoday.in/elections/assembly/story/bjp-strategic-poaching-congress-leaders-pradyut-bordoloi-bhupen-borah-crisis-assam-assembly-elections-2884355-2026-03-19",
+      "headline": "Decoding Congress's Assam crisis: How BJP's strategic poaching deepens electoral woesBJP's first list of candidates for the upcoming Assam Assembly elections also featured the names of two former Congress turncoats, Pradyut Bordoloi and Bhupen Borah."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bjp-strategic-poaching-congress-leaders-pradyut-bordoloi-bhupen-borah-crisis-assam-assembly-elections-2884355-2026-03-19",
-      "headline": "Decoding Congress's Assam crisis: How BJP's strategic poaching deepens electoral woesBJP's first list of candidates for the upcoming Assam Assembly elections also featured the names of two former Congress turncoats, Pradyut Bordoloi and Bhupen Borah."
+      "url": "https://www.indiatoday.in/india/story/pune-three-friends-returning-jammu-leh-ladakh-trip-toyota-fortuner-overturns-plunges-flyover-dead-2884424-2026-03-19",
+      "headline": "3 friends, returning from Ladakh trip, die after car plunges 30 feet off flyoverThe three friends were part of a group of 12 people, all from Pune, who were returning from a Jammu and Leh-Ladakh trip. The remaining friends were in two other cars and were at a toll plaza at the time of the incident."
     },
     {
       "sentiment": "positive",
@@ -256,13 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-2026-uss-gerald-r-ford-out-of-action-going-to-souda-bay-greec-did-american-soldiers-clog-toilets-set-fire-to-bedding-to-skip-war-duty-2884193-2026-03-19",
-      "headline": "Did US soldiers set fire to bedding, clog toilets of warship to skip war duty?Amid the war in Iran, the US aircraft carrier Gerald R Ford is retreating to a port in Greece for repairs. The ship was plagued by clogged toilets, and a fire that burnt through the vessel's laundry system and sleeping quarters. While the first has been blamed on the crew, the other could also be their handiwork of soldiers trying to skip war duty."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-the-revenge-box-office-day-1-collection-report-rs-100-crore-opening-for-ranveer-singh-tops-jawan-kalki-2884427-2026-03-19",
+      "headline": "Dhurandhar 2 box office Day 1: Rs 100 crore opening for Ranveer; tops Jawan, KalkiAditya Dhar's Dhurandhar: The Revenge opened at the box office like the juggernaut that it is. Initial trade reports suggested that the film touched the benchmark of Rs 100 crore nett on Thursday, taking the two-day total to near Rs 150 crore nett in India. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-the-revenge-box-office-day-1-collection-report-rs-100-crore-opening-for-ranveer-singh-tops-jawan-kalki-2884427-2026-03-19",
-      "headline": "Dhurandhar 2 box office Day 1: Rs 100 crore opening for Ranveer; tops Jawan, KalkiAditya Dhar's Dhurandhar: The Revenge opened at the box office like the juggernaut that it is. Initial trade reports suggested that the film touched the benchmark of Rs 100 crore nett on Thursday, taking the two-day total to near Rs 150 crore nett in India. "
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-2026-uss-gerald-r-ford-out-of-action-going-to-souda-bay-greec-did-american-soldiers-clog-toilets-set-fire-to-bedding-to-skip-war-duty-2884193-2026-03-19",
+      "headline": "Did US soldiers set fire to bedding, clog toilets of warship to skip war duty?Amid the war in Iran, the US aircraft carrier Gerald R Ford is retreating to a port in Greece for repairs. The ship was plagued by clogged toilets, and a fire that burnt through the vessel's laundry system and sleeping quarters. While the first has been blamed on the crew, the other could also be their handiwork of soldiers trying to skip war duty."
     },
     {
       "sentiment": "positive",
@@ -276,13 +281,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/israeli-officials-contradict-trump-say-us-knew-of-iran-gas-strike-2884402-2026-03-19",
-      "headline": "Israeli officials contradict Trump, say US knew of Iran gas strikeIsraeli officials said the United States was informed in advance of the strike on Iran's South Pars gas field, contradicting Donald Trump, who claimed Washington had no prior knowledge. The attack triggered Iranian retaliation across Gulf energy infrastructure, escalating regional tensions despite efforts to limit further strikes.\r\n"
+      "url": "https://www.indiatoday.in/sports/athletics/story/india-world-indoor-athletics-championships-2884397-2026-03-19",
+      "headline": "Mondo Duplantis in India? Bhubaneshwar set to host World Indoor Champs' 2028Indian athletics fans could get a chance to watch pole vault superstar Mondo Duplantis on home soil, with Bhubaneswar set to host the 2028 World Indoor Athletics Championships."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/india-world-indoor-athletics-championships-2884397-2026-03-19",
-      "headline": "Mondo Duplantis in India? Bhubaneshwar set to host World Indoor Champs' 2028Indian athletics fans could get a chance to watch pole vault superstar Mondo Duplantis on home soil, with Bhubaneswar set to host the 2028 World Indoor Athletics Championships."
+      "url": "https://www.indiatoday.in/world/story/israeli-officials-contradict-trump-say-us-knew-of-iran-gas-strike-2884402-2026-03-19",
+      "headline": "Israeli officials contradict Trump, say US knew of Iran gas strikeIsraeli officials said the United States was informed in advance of the strike on Iran's South Pars gas field, contradicting Donald Trump, who claimed Washington had no prior knowledge. The attack triggered Iranian retaliation across Gulf energy infrastructure, escalating regional tensions despite efforts to limit further strikes.\r\n"
     },
     {
       "sentiment": "positive",
@@ -296,13 +301,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/saudi-arabia-military-threat-iran-strikes-riyadh-war-expansion-pakistan-defence-pact-middle-east-2884125-2026-03-19",
-      "headline": "Pak to get sucked into war? Saudi issues military threat as Iran strikes RiyadhThree weeks into the war in the Middle East, the Saudi Arabian capital, Riyadh, was targeted by Iranians using ballistic missiles. Riyadh has said that it might abandon the restraint and get involved militarily. With a defence pact in place, Pakistan could get sucked into the war, adding a nuclear dimension to the already volatile war."
+      "url": "https://www.indiatoday.in/jobs/story/the-sandwich-generation-layoff-when-parents-lose-jobs-and-children-start-earning-educ-2883618-2026-03-19",
+      "headline": "The sandwich generation layoff: When parents lose jobs and children start earningThe script of the Indian household is silently flipping. As layoffs hit professionals in their early 50s, parents who once carried families for decades are now depending on their children to hold things together."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/the-sandwich-generation-layoff-when-parents-lose-jobs-and-children-start-earning-educ-2883618-2026-03-19",
-      "headline": "The sandwich generation layoff: When parents lose jobs and children start earningThe script of the Indian household is silently flipping. As layoffs hit professionals in their early 50s, parents who once carried families for decades are now depending on their children to hold things together."
+      "url": "https://www.indiatoday.in/world/story/saudi-arabia-military-threat-iran-strikes-riyadh-war-expansion-pakistan-defence-pact-middle-east-2884125-2026-03-19",
+      "headline": "Pak to get sucked into war? Saudi issues military threat as Iran strikes RiyadhThree weeks into the war in the Middle East, the Saudi Arabian capital, Riyadh, was targeted by Iranians using ballistic missiles. Riyadh has said that it might abandon the restraint and get involved militarily. With a defence pact in place, Pakistan could get sucked into the war, adding a nuclear dimension to the already volatile war."
     },
     {
       "sentiment": "positive",
@@ -313,11 +318,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/reporter-cameraman-correspondent-steve-sweeney-ali-rada-rt-israeli-strike-lebanon-caught-on-camera-middle-east-iran-war-2884343-2026-03-19",
       "headline": "Video: Reporter escapes just in time as Israeli strike lands metres awayThe strike landed less than ten metres from the location where RT correspondent Steve Sweeney and his cameraman Ali Rada were filming in Lebanon."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/oil-gas-supplies-cut-strait-of-hormuz-red-sea-houthi-attacks-internet-undersea-cables-iran-2883908-2026-03-19",
-      "headline": "Can Iran shut down global internet by cutting Hormuz undersea cables?The world is facing an energy crisis as Iran blocked supplies passing through the Strait of Hormuz after strikes by the US and Israel. Vital subsea cables that carry global internet traffic also pass through Hormuz. Any damage to them could trigger internet outages and hit financial systems across countries, including in India."
     }
   ],
   "sports": [
