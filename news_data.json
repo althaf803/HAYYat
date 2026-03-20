@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/buying-insurance-online-risks-dark-patterns-80-percent-users-difficulty-survey-localcircles-india-2884703-2026-03-20",
+      "headline": "Buying insurance online? 8 in 10 users say it can lead to problemsA nationwide survey has found that more than 80% of users faced issues such as hidden charges, difficulty with cancelling policies, forced data sharing and misleading pricing while using online insurance platforms."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/commodities/story/gold-rate-india-today-why-are-prices-rising-after-a-sharp-fall-and-should-you-buy-2884582-2026-03-20",
       "headline": "Gold prices today: Why are rates rising after a steep fall and should you buy?Gold prices are edging higher after a sharp fall, but the trend remains uncertain as global cues and a strong dollar continue to drive volatility."
     },
@@ -94,18 +99,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/is-crypto-the-new-market-favourite-amid-ongoing-west-asia-conflict-2884101-2026-03-19",
       "headline": "Is crypto the new market favourite amid ongoing West Asia conflict?As tensions in West Asia push oil prices higher and keep global markets on edge, investors are once again looking for safety. But this time, alongside gold and the dollar, crypto is gaining attention \u2014 is it becoming the new market favourite? Let's have a look."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/companies/story/hdfc-bank-chairman-sudden-exit-buy-sell-wait-explained-2884097-2026-03-19",
-      "headline": "HDFC Bank shares drop after chairman's exit. Should investors buy, sell or wait?HDFC Bank's fall has left investors at a crossroads. With strong fundamentals but lingering uncertainty, the big question now is simple: should you buy the dip, sell, or just wait?"
     }
   ],
   "entertainment": [
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ram-gopal-varma-praises-dhurandhar-2-criticises-mainstream-cinema-2884588-2026-03-20",
-      "headline": "RGV calls Dhurandhar 2 a horror, takes aim at gravity-defying action films Ram Gopal Varma called Dhurandhar 2 a horror for filmmakers relying on unrealistic action and exaggerated storytelling. He praised the film's grounded approach and Ranveer Singh's portrayal of a flawed hero."
+      "headline": "RGV calls Dhurandhar 2 a horror, takes a dig at 'gravity-defying action films' Ram Gopal Varma called Dhurandhar 2 a horror for filmmakers relying on unrealistic action and exaggerated storytelling. He praised the film's grounded approach and Ranveer Singh's portrayal of a flawed hero."
     },
     {
       "sentiment": "positive",
@@ -206,8 +206,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-jokes-about-japanese-pms-english-then-sparks-awkward-moment-with-pearl-harbor-remark-2884465-2026-03-20",
-      "headline": "From English praise to Pearl Harbor jab, Trump leaves Japan PM visibly uneasyTrump praised Japan PM's English in a light moment, but sparked discomfort with a Pearl Harbor joke during talks on Iran strikes, highlighting the mix of humour and tension in diplomacy."
+      "url": "https://www.indiatoday.in/health/story/semaglutide-reaches-patent-cliff-in-two-days-india-set-for-50-brand-launch-storm-2883648-2026-03-18",
+      "headline": "Tsunami of weight-loss drugs to take over India todayThe patent expiry on the global blockbuster drug could reshape obesity and diabetes care, but raises fresh questions on safety, access and regulation."
     },
     {
       "sentiment": "positive",
@@ -216,13 +216,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/govt-wants-to-put-aadhaar-app-on-every-new-smartphone-samsung-and-apple-push-back-2884488-2026-03-20",
-      "headline": "Government wants to put Aadhaar on all new smartphonesThe Government of India privately asked smartphone makers such as Apple and Samsung to preload the Aadhaar app on all phones. However, as per reports, the smartphone manufacturers have opposed this move. This comes just weeks after Apple and other companies pushed back against a similar mandate for the Sanchar Saathi app. Here are the details."
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-tension-dubai-tehran-strait-of-hormuz-trump-mojtaba-khamenei-ali-larijani-irgc-beirut-lebanon-gulf-2883469-2026-03-18",
+      "headline": "Live: Another blow for Iran as Revolutionary Guards Spokesperson killed in strikesUS-Israel-Iran War Live Updates: Iran struck major energy sites in Saudi Arabia, Qatar and Kuwait, triggering fires and sending oil prices sharply higher, with Brent crude up more than 60% since the war began. Israeli Prime Minister Benjamin Netanyahu said Iran can no longer enrich uranium or build missiles, and confirmed Israel would pause further strikes on Iranian gas fields at US President Donald Trump's request. The Pentagon is seeking an additional $200 billion in war funding. Casualties continue to mount, with deaths reported in Iran, Israel, Lebanon and the West Bank, and over one million people displaced in Lebanon alone. More than 1,300 people in Iran have been killed during the war and at least 13 US military members have been killed. Stay tuned to IndiaToday.in for the latest updates."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/rare-rain-western-disturbance-cold-weather-showers-delhi-punjab-rajasthan-climate-change-weather-system-2884558-2026-03-20",
-      "headline": "Watch: 1,000-km-long rain band covering North India begins moving EastModerate to heavy rain will keep falling in North India till afternoon. After the rain showers subside, conditions will improve by evening.\u00a0But why is it happening in the first place?"
+      "url": "https://www.indiatoday.in/science/story/satellite-shows-india-shrouded-in-massive-cloud-cover-as-rain-hits-see-pics-2884562-2026-03-20",
+      "headline": "Massive cloud cover engulfs India as seen from space. See picsThe next 6-8 hours remain critical for northern states as the most intense segment of the trough lies in close proximity to the region. \r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-jokes-about-japanese-pms-english-then-sparks-awkward-moment-with-pearl-harbor-remark-2884465-2026-03-20",
+      "headline": "From English praise to Pearl Harbor jab, Trump leaves Japan PM visibly uneasyTrump praised Japan PM's English in a light moment, but sparked discomfort with a Pearl Harbor joke during talks on Iran strikes, highlighting the mix of humour and tension in diplomacy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/govt-wants-to-put-aadhaar-app-on-every-new-smartphone-samsung-and-apple-push-back-2884488-2026-03-20",
+      "headline": "Government wants to put Aadhaar on all new smartphonesThe Government of India privately asked smartphone makers such as Apple and Samsung to preload the Aadhaar app on all phones. However, as per reports, the smartphone manufacturers have opposed this move. This comes just weeks after Apple and other companies pushed back against a similar mandate for the Sanchar Saathi app. Here are the details."
     },
     {
       "sentiment": "positive",
@@ -231,23 +241,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-the-revenge-box-office-day-1-collection-report-rs-100-crore-opening-for-ranveer-singh-tops-jawan-kalki-2884427-2026-03-19",
-      "headline": "Dhurandhar 2 box office Day 1: Rs 100 crore opening for Ranveer; tops Jawan, KalkiAditya Dhar's Dhurandhar: The Revenge opened at the box office like the juggernaut that it is. Initial trade reports suggested that the film touched the benchmark of Rs 100 crore nett on Thursday, taking the two-day total to near Rs 150 crore nett in India. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-bulandshahr-husband-leaves-wife-threatens-to-kill-family-blue-drum-meerut-murder-boyfriend-affair-ends-marriage-lets-go-2884161-2026-03-19",
-      "headline": "UP man lets wife go with lover after she threatens him with blue drum murderRajkumar, a daily wage labourer, opposed his wife's extramarital affair. However, she refused to break up with her boyfriend and also allegedly threatened to kill Rajkumar and stuff him in a blue drum with cement. The threat was in reference to the infamous 2025 Meerut murder case."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/history-of-it/story/iran-israel-us-war-middle-east-1991-gulf-war-iraq-burnt-750-kuwait-oil-wells-black-rain-himalayas-2884387-2026-03-20",
       "headline": "When Kuwait's 750 oil wells burnt for 9 months, black rain poured on HimalayasCritical oil and gas infrastructure is being targeted in the war in the Middle East. It raises fears of an environmental crisis, much like during the Gulf War of 1991, when Iraqi forces set fire to more than 750 Kuwaiti oil wells. The soot and smoke travelled thousands of kilometres and resulted in black rain as far as the Himalayas."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-tension-dubai-tehran-strait-of-hormuz-trump-mojtaba-khamenei-ali-larijani-irgc-beirut-lebanon-gulf-2883469-2026-03-18",
-      "headline": "Live: Iran says missile production continues, claims no stockpile shortageUS-Israel-Iran War Live Updates: Iran struck major energy sites in Saudi Arabia, Qatar and Kuwait, triggering fires and sending oil prices sharply higher, with Brent crude up more than 60% since the war began. Israeli Prime Minister Benjamin Netanyahu said Iran can no longer enrich uranium or build missiles, and confirmed Israel would pause further strikes on Iranian gas fields at US President Donald Trump's request. The Pentagon is seeking an additional $200 billion in war funding. Casualties continue to mount, with deaths reported in Iran, Israel, Lebanon and the West Bank, and over one million people displaced in Lebanon alone. More than 1,300 people in Iran have been killed during the war and at least 13 US military members have been killed. Stay tuned to IndiaToday.in for the latest updates."
+      "url": "https://www.indiatoday.in/world/interactive/story/a-world-of-pars-and-pain-doomsday-picture-iran-us-israel-war-oil-fields-lng-facility-attacked-2884373-2026-03-19",
+      "headline": "With Pars on fire, humanity enters world of pain"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-bulandshahr-husband-leaves-wife-threatens-to-kill-family-blue-drum-meerut-murder-boyfriend-affair-ends-marriage-lets-go-2884161-2026-03-19",
+      "headline": "UP man lets wife go with lover after seeing her 'cement and blue drum' postRajkumar, a daily wage labourer, opposed his wife's extramarital affair. However, she refused to break up with her boyfriend and also allegedly threatened to kill Rajkumar and stuff him in a blue drum with cement. The threat was in reference to the infamous 2025 Meerut murder case."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-the-revenge-box-office-day-1-collection-report-rs-100-crore-opening-for-ranveer-singh-tops-jawan-kalki-2884427-2026-03-19",
+      "headline": "Dhurandhar 2 box office Day 1: Rs 100 crore opening for Ranveer; tops Jawan, KalkiAditya Dhar's Dhurandhar: The Revenge opened at the box office like the juggernaut that it is. Initial trade reports suggested that the film touched the benchmark of Rs 100 crore nett on Thursday, taking the two-day total to near Rs 150 crore nett in India. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/theatres-erupt-as-pm-modi-appears-in-dhurandhar-2-internet-cant-keep-calm-2884132-2026-03-19",
+      "headline": "Theatres erupt as PM Modi appears in Dhurandhar 2, internet can't keep calmDhurandhar: The Revenge screenings saw loud cheers for the scenes where Prime Minister Narendra Modi appears. While theatres reacted positively, the moment also drew responses online, too."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/rare-rain-western-disturbance-cold-weather-showers-delhi-punjab-rajasthan-climate-change-weather-system-2884558-2026-03-20",
+      "headline": "Watch: 1,000-km-long rain band covering North India begins moving EastModerate to heavy rain will keep falling in North India till afternoon. After the rain showers subside, conditions will improve by evening.\u00a0But why is it happening in the first place?"
     },
     {
       "sentiment": "negative",
@@ -261,13 +281,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/theatres-erupt-as-pm-modi-appears-in-dhurandhar-2-internet-cant-keep-calm-2884132-2026-03-19",
-      "headline": "Theatres erupt as PM Modi appears in Dhurandhar 2, internet can't keep calmDhurandhar: The Revenge screenings saw loud cheers for the scenes where Prime Minister Narendra Modi appears. While theatres reacted positively, the moment also drew responses online, too."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/satellite-shows-india-shrouded-in-massive-cloud-cover-as-rain-hits-see-pics-2884562-2026-03-20",
-      "headline": "Massive cloud cover engulfs India as seen from space. See picsThe next 6-8 hours remain critical for northern states as the most intense segment of the trough lies in close proximity to the region. \r\n"
+      "url": "https://www.indiatoday.in/lifestyle/wellness/story/castor-oil-belly-patch-trend-is-everywhere-but-does-it-really-work-2883581-2026-03-20",
+      "headline": "Castor oil belly patch trend is everywhere, but does it really work?If you've been wondering why everyone is pouring castor oil into their belly button or rubbing it on their abdomen, it's all part of a wellness trend that's been doing the rounds lately."
     },
     {
       "sentiment": "positive",
@@ -281,23 +296,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/wellness/story/castor-oil-belly-patch-trend-is-everywhere-but-does-it-really-work-2883581-2026-03-20",
-      "headline": "Castor oil belly patch trend is everywhere, but does it really work?If you've been wondering why everyone is pouring castor oil into their belly button or rubbing it on their abdomen, it's all part of a wellness trend that's been doing the rounds lately."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/charles-de-gaulle-aircraft-carrier-location-strava-app-leak-france-navy-officer-workout-iran-middle-east-2884474-2026-03-20",
-      "headline": "How a sailor's daily workout gave away French aircraft carrier's locationA French sailor accidentally compromised the location of the aircraft carrier Charles de Gaulle by logging his workout on the fitness app Strava. The app's geolocation feature allowed real-time tracking of the carrier and its fleet."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/16-of-worlds-ai-workforce-is-now-in-india-educ-2884326-2026-03-19",
-      "headline": "16% of world's AI workforce is now in IndiaThe world's 16% AI workforce is now in India. Organisations are rapidly adopting AI, and colleges are doing the same. This upward rise is placing India among the leading nations advancing in this space."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/semaglutide-reaches-patent-cliff-in-two-days-india-set-for-50-brand-launch-storm-2883648-2026-03-18",
-      "headline": "Tsunami of weight-loss drugs to take over India todayThe patent expiry on the global blockbuster drug could reshape obesity and diabetes care, but raises fresh questions on safety, access and regulation."
+      "url": "https://www.indiatoday.in/science/story/why-the-world-is-running-out-of-helium-and-how-it-could-disrupt-modern-life-2884680-2026-03-20",
+      "headline": "Running out of helium: The invisible crisis threatening modern lifeUnlike most industrial gases, helium is finite, non-renewable on human timescales, and once released, it is gone forever. The shortage of this major element will be equally challenging to meet as the ongoing gas or oil crisis. "
     },
     {
       "sentiment": "negative",
@@ -306,8 +306,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-cant-enrich-uranium-or-build-missiles-anymore-claims-israeli-prime-minister-netanyahu-after-strikes-2884461-2026-03-20",
-      "headline": "Iran being decimated: Netanyahu says war could end faster than people thinkNetanyahu says Iran can no longer enrich uranium or build missiles after US-Israel strikes, claims major military gains, hints at ground action, and points to instability within Iran's leadership."
+      "url": "https://www.indiatoday.in/world/story/charles-de-gaulle-aircraft-carrier-location-strava-app-leak-france-navy-officer-workout-iran-middle-east-2884474-2026-03-20",
+      "headline": "How a sailor's daily workout gave away French aircraft carrier's locationA French sailor accidentally compromised the location of the aircraft carrier Charles de Gaulle by logging his workout on the fitness app Strava. The app's geolocation feature allowed real-time tracking of the carrier and its fleet."
     },
     {
       "sentiment": "positive",
@@ -315,12 +315,22 @@
       "headline": "Watch: 1,000-km-long rain band covers India, Pakistan, AfghanistanThis straight formation is very rare, unlike the usual curved troughs seen in such systems. Such shape and straight structure often builds up into intense thunderstorms with heavy rain, lightning, and strong gusty winds."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/deliberate-attack-to-kill-how-russian-journalist-responds-to-israeli-airstrike-2884485-2026-03-20",
-      "headline": "Israel tried to kill me: Journo alleges 'deliberate' attack to hide war crimesJournalist Steve Sweney and his cameraman, Ali Rida, were filming near Lebanon's Al-Qasmiya Bridge when an Israeli missile hit metres away from the filming spot on Thursday."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/story/16-of-worlds-ai-workforce-is-now-in-india-educ-2884326-2026-03-19",
+      "headline": "16% of world's AI workforce is now in IndiaThe world's 16% AI workforce is now in India. Organisations are rapidly adopting AI, and colleges are doing the same. This upward rise is placing India among the leading nations advancing in this space."
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-kkr-harshit-rana-ipl-replacement-2884697-2026-03-20",
+      "headline": "KKR audition ex-MI and RCB pacers as Harshit Rana replacements Kolkata Knight Riders have called up a host of fast bowlers for late trials, in the hopes of replacing Harshit Rana in the IPL 2026 season. Rana was injured in February and is yet to recover."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-vaibhav-sooryavanshi-riyan-parag-no-media-rajasthan-royals-spotlight-2884670-2026-03-20",
+      "headline": "No media: How RR plans to shield Sooryavanshi from spotlight ahead of IPL 2026 IPL 2026: Rajasthan Royals will look to shield Vaibhav Sooryavanshi from media spotlight to ensure that the youngster can freely play his natural game ahead of the new season."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sanju-samson-shashi-tharoor-ms-dhoni-remark-ipl-2026-csk-2884581-2026-03-20",
@@ -364,12 +374,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-rcb-ipl-2884375-2026-03-19",
-      "headline": "Watch: Virat Kohli effortlessly takes down spinners in RCB nets IPL: RCB talisman Virat Kohli has started training at the M Chinnaswamy Stadium. Ahead of the IPL opener, Kohli was seen in some solid touch in the RCB nets."
+      "headline": "Watch: Virat Kohli effortlessly takes down spinners in RCB netsIPL: RCB talisman Virat Kohli has started training at the M Chinnaswamy Stadium. Ahead of the IPL opener, Kohli was seen in some solid touch in the RCB nets."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/chennai-super-kings-nathan-ellis-hamstring-injury-ipl-2026-2884360-2026-03-19",
-      "headline": "CSK scamper for replacements as star pacer ruled out due to hamstring injury IPL: Chennai Super Kings are hunting for a replacement for their star fast bowler Nathan Ellis. CSK CEO has confirmed that Ellis, has been ruled out of the season due to a hamstring injury."
+      "headline": "CSK scamper for replacements as star pacer ruled out due to hamstring injuryIPL: Chennai Super Kings are hunting for a replacement for their star fast bowler Nathan Ellis. CSK CEO has confirmed that Ellis, has been ruled out of the season due to a hamstring injury."
     },
     {
       "sentiment": "negative",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-iran-boycott-threat-usa-donald-trump-2883998-2026-03-19",
       "headline": "Iran withdraws FIFA World Cup boycott threat, but refuses to play matches in USAIran have said that they will not boycott the upcoming FIFA World Cup 2026 but remained firm on their stance that they will not play any of the matches in the USA amid the ongoing West Asia conflict. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ishan-kishan-interim-captain-sunrisers-hyderabad-ipl-2026-comeback-t20-world-cup-2883990-2026-03-19",
-      "headline": "Ishan Kishan keeps rewriting his story, from India outcast to SRH captainIPL 2026: Ishan Kishan faces the challenging task of leading Sunrisers Hyderabad in Pat Cummins' absence, but given the kind of 2026 he has enjoyed so far, all eyes will be on how the Jharkhand batter rises to the occasion in the IPL."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-virat-kohli-ab-de-villiers-title-defence-2883961-2026-03-18",
-      "headline": "Virat Kohli has a squad of fighters: AB de Villiers backs RCB to defend IPL crownIPL 2026: Former South African batter AB de Villiers backed RCB to win consecutive titles, praising their strong, balanced squad and saying the team is no longer solely reliant on Virat Kohli.\r\n"
     }
   ],
   "education": [
