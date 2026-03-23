@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-1836-points-lower-nifty-below-22600-titan-down-7-percent-iran-war-crude-oil-2885879-2026-03-23",
+      "headline": "Sensex ends 1,836 points lower, Nifty below 22,600; Titan down 7%The S&P BSE Sensex lost 1,836 points to close at\u00a072,696.39, while the NSE Nifty50 tanked 601.85 points to end at 22,512.65.\u00a0"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-price-today-crash-what-should-investors-do-buy-sell-explained-2885859-2026-03-23",
+      "headline": "Gold crashes Rs 10,000 in a day, silver down Rs 18,000: Should you buy now?Precious metals have taken a hit, with gold and silver prices falling sharply. While corrections are not unusual, investors are now wondering \u2014 is this a buying opportunity or a signal to stay on the sidelines?"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/why-it-stocks-rising-today-when-market-falling-nifty-it-outperforms-rupee-impact-2885856-2026-03-23",
       "headline": "Share market crash: Why are IT stocks shining when Dalal Street is in red?A look at Sensex stocks shows that IT names such as HCLTech, Tech Mahindra, and TCS were trading in the green, even as heavyweights across banking, auto, metal and consumption sectors saw sharp declines. "
     },
@@ -89,19 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/airlines-warn-of-airfare-hike-over-dgca-60-per-cent-free-seat-allocation-rule-2885157-2026-03-21",
       "headline": "May lead to spike in fares: Airlines oppose 60% free seat ruleA new government directive on free seat allocation has triggered sharp opposition from airlines, who warn it could push up fares, hurt affordability and reshape how tickets are priced across India's aviation sector."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/why-bank-lockers-are-hard-to-get-in-india-locker-shortage-alternatives-private-locker-options-2885100-2026-03-21",
-      "headline": "Why bank lockers are hard to get and what you can do insteadThis is the third part of Lock & Key, a series that looks at how India's bank locker system works, the risks involved, and what customers need to know. After examining safety and insurance in the first two parts, this story focusses on a new problem \u2013 access. "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/former-reserve-bank-of-india-governor-raghuram-rajan-world-economy-india-oil-crisis-iran-war-strait-of-hormuz-middle-east-conflict-2885057-2026-03-21",
-      "headline": "World economy in serious trouble, India vulnerable: Raghuram Rajan on oil crisisThe former RBI Govenor said a 15\u201320% global energy disruption would require sharp demand cuts, pushing oil to $150\u2013$200 per barrel, risking severe economic stress if the conflict continues another month."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-madras-high-court-plea-seeks-ban-on-tamil-nadu-release-says-report-2885823-2026-03-23",
+      "headline": "Dhurandhar 2: Madras High Court plea seeks ban on Tamil Nadu release, says report Election code concerns reportedly hit Aditya Dhar's Dhurandhar: The Revenge in Tamil Nadu as Madras High Court hears plea seeking a ban ahead of state elections."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-cameraman-reflection-sparks-debate-homage-or-mistake-2885866-2026-03-23",
+      "headline": "Dhurandhar 2 scene with cameraman in mirror: Tribute to The Dark Knight or gaffe? A viral moment in Dhurandhar: The Revenge had fans debating whether a visible cameraman in a key scene was a clever tribute or a major oversight. Here's why the internet was divided.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/anushka-sharma-to-join-allu-arjun-and-deepika-padukone-in-atlees-aa22xa6-report-2885817-2026-03-23",
+      "headline": "Anushka Sharma to join Allu Arjun and Deepika Padukone in Atlee's AA22xA6: Report Actor Anushka Sharma is in talks to join Allu Arjun-Deepika Padukone's upcoming sci-fi film A22xA6, according to reports. The film is directed by Atlee and aims for a visual scale and world-building comparable to the Avatar franchise."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-reduces-dawood-ibrahim-to-footnote-real-peak-detailing-by-aditya-dhar-2885837-2026-03-23",
@@ -181,28 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-the-revenge-gaurav-gera-digs-up-1998-letter-to-parents-on-early-struggling-days-2885664-2026-03-23",
       "headline": "Dhurandhar's Gaurav Gera digs up 1998 letter to parents on early struggling days Dhurandhar actor Gaurav Gera revisited a letter that he sent to his parents in 1998. The emotional note offered a glimpse into his journey before making it into films."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kajal-aggarwal-calls-ranveer-singh-a-legend-after-dhurandhar-2-shares-review-2885663-2026-03-23",
-      "headline": "Kajal Aggarwal calls Ranveer Singh a legend after Dhurandhar 2; shares review Kajal Aggarwal called Ranveer Singh a 'legend of our times' while reviewing Dhurandhar The Revenge. The actor also praised Aditya Dhar's direction, the cast's performances, and the music as the film dominates the box office."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-the-revenge-box-office-collection-day-4-detailed-report-ranveer-singh-film-beats-gadar-2-worldwide-chhaava-next-2885644-2026-03-22",
-      "headline": "Dhurandhar 2 hurtles towards a historic Rs 1,000 crore in Week 1 itself Ranveer Singh's Dhurandhar: The Revenge has wrapped up its first weekend with an impressive worldwide total. The spy thriller is now eyeing Chhaava and Stree 2, while also targeting entry into the Rs 1,000 crore club within its first week."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-cheers-for-dhurandhar-2-calls-ranveer-singh-aditya-dhar-magic-in-sync-2885643-2026-03-22",
-      "headline": "Alia Bhatt cheers for Dhurandhar 2, calls Ranveer Singh-Aditya Dhar magic in sync Alia Bhatt praised Ranveer Singh's performance in Dhurandhar: The Revenge, highlighting a powerful moment from the film.\r\n"
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/india-has-53-lakh-mt-strategic-petroleum-reserve-importing-energy-from-41-countries-pm-amid-hormuz-crisis-2885828-2026-03-23",
-      "headline": "India has 53 lakh MT strategic oil reserve, targets 65 lakh MT: PM ModiPM Modi said India, with a 53 lakh MT strategic petroleum reserve and energy imports from 41 countries, is well-prepared to meet its needs despite rising West Asia tensions and concerns over disruptions in the Strait of Hormuz."
+      "headline": "Hormuz closure unacceptable: PM reveals India's response to energy crisisPM Modi said India, with a 53 lakh MT strategic petroleum reserve and energy imports from 41 countries, is well-prepared to meet its needs despite rising West Asia tensions and concerns over disruptions in the Strait of Hormuz."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/nda-finalises-seat-sharing-pact-for-tamil-nadu-polls-aiadmk-to-contest-on-178-seats-bjp-on-27-out-of-234-2885883-2026-03-23",
+      "headline": "NDA seals Tamil Nadu seat deal: AIADMK to contest on 178, BJP 27 out of 234The NDA has finalised its seat-sharing arrangement for the upcoming Tamil Nadu Assembly polls, with the AIADMK set to contest 178 seats and the BJP 27 out of the total 234 constituencies."
     },
     {
       "sentiment": "positive",
@@ -215,24 +220,19 @@
       "headline": "Armed group warns foreign players to skip PSL, says Pakistan not safe for sportsAn armed group has warned overseas players to skip the 2026 edition of Pakistan Super League, citing a volatile security situation and calling Pakistan unfit for peaceful sporting activity. "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-outsmarted-china-smartphone-exports-foxconn-tata-electronics-iphone-manufacturers-fareed-zakaria-2885810-2026-03-23",
-      "headline": "Your iPhone's India-made: Fareed Zakaria's US lecture highlights India pipping ChinaSmartphone shipments from India became its top export while it displaced China as the biggest supplier of iPhones to the US. The feat is being lauded yet again with analyst Fareed Zakaria highlighting it in his lecture. Where does India stand vis a vis China in the smartphones game?"
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/pakistan-army-chief-asim-munir-warn-shia-can-go-to-iran-clerics-attack-coas-us-iran-war-israel-2885773-2026-03-23",
       "headline": "Shias can go to Iran: Pak clerics furious over Army Chief Munir's warningPakistan Army chief Asim Munir said Shias who \"love Iran so much\" should \"go to Iran\". His remarks triggered a row with prominent Shia clerics of Pakistan accusing Munir of insulting the community and the military establishment of serving America and Israel as a \"servant\"."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/parliament-budget-session-live-updates-lok-sabha-rajya-sabha-corporate-laws-amendment-bill-2885686-2026-03-23",
-      "headline": "Live: Closure of Hormuz, attack on merchant vessels not acceptable, says PMBudget Session Live Updates: Proceedings in both Houses of Parliament resumed at 11 am today. Finance Minister Nirmala Sitharaman is set to introduce the Corporate Laws (Amendment) Bill in the Lok Sabha to further amend the Limited Liability Partnership Act, 2008 and the Companies Act, 2013. Last week, Lok Sabha Speaker Om Birla revoked the suspension of eight Opposition MPs, who had been barred for the remainder of the Budget Session over \"unruly behaviour. On Wednesday, the Rajya Sabha bid farewell to 59 members from 20 states. Addressing the House, Prime Minister Narendra Modi said their contributions to parliamentary democracy would always be remembered. Following his remarks, Parliament was adjourned till Monday, March 23. Stay with IndiaToday.in for the latest updates."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/former-punjab-minister-laljit-bhullar-arrested-in-connection-with-warehousing-officials-suicide-case-2885894-2026-03-23",
+      "headline": "Ex-Punjab minister arrested in connection with warehousing official's suicide caseFormer Punjab minister Laljit Bhullar arrested in connection with warehousing official's suicide case"
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/iran-warns-against-land-invasion-threatens-to-deploy-naval-mines-across-the-entire-persian-gulf-2885803-2026-03-23",
-      "headline": "Will lay sea mines across Gulf if...: Iran's big warning as US moves MarinesIran's warning of mining of all access routes in the Persian Gulf came hours after United States President Donald Trump issued a deadline to reopen the Strait of Hormuz, a crucial passage for energy transportation."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/story/indians-in-germany-labour-shortage-demographic-decline-ageing-population-skilled-indian-workers-2885832-2026-03-23",
+      "headline": "Ageing Germany looks to India to fill job slots, from healthcare to IT to plumbingEurope's largest economy, Germany, has been dealing with a persistent shortage of skilled workers in sectors like healthcare and IT, among others. The crisis is driven by a decline in native Germans entering the workforce. Employers are now looking to plug the gaps with skilled workers from India."
     },
     {
       "sentiment": "positive",
@@ -246,28 +246,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/rupee-at-record-low-will-it-hit-rs-95-against-the-us-dollar-2885829-2026-03-23",
-      "headline": "Rupee in free fall: Will it hit Rs 95 against the US dollar?The currency weakened to around Rs 93.9 against the US dollar on Monday, marking its weakest level ever and bringing the Rs 94\u201395 range into focus."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-the-revenge-box-office-collection-day-4-detailed-report-ranveer-singh-film-beats-gadar-2-worldwide-chhaava-next-2885644-2026-03-22",
       "headline": "Dhurandhar 2 hurtles towards a historic Rs 1,000 crore in Week 1 itselfRanveer Singh's Dhurandhar: The Revenge has wrapped up its first weekend with an impressive worldwide total. The spy thriller is now eyeing Chhaava and Stree 2, while also targeting entry into the Rs 1,000 crore club within its first week."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/air-canada-plane-slams-truck-at-new-yorks-laguardia-airport-multiple-injuries-reported-2885725-2026-03-23",
-      "headline": "Pilots dead after plane rams truck at New York's LaGuardia airport ATC audioAccording to preliminary reports, the Air Canada plane collided with a fire truck while heading to a gate amid inclement weather conditions. The pilot and co-pilot, who were badly injured in the crash, succumbed later."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/bhopal-university-rgpv-canteen-lizard-in-food-staff-claims-it-is-capsicum-eats-it-2885824-2026-03-23",
-      "headline": "'Lizard' in food at Bhopal university canteen? Staff claims it's capsicum, eats itThe incident occurred when some students of Rajiv Gandhi Proudyogiki Vishwavidyalaya in Bhopal were eating at the campus canteen and noticed what appeared to be a dead lizard in a vegetable preparation. They immediately alerted the canteen staff. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/martyrdom-in-iran-karbala-legacy-shapes-resistance-middle-east-conflict-2885797-2026-03-23",
-      "headline": "From Karbala to conflict zones: How martyrdom fuels Iran warFrom Karbala's sacrifice to modern warfare, martyrdom remains Iran's source of strength and resistance amid the ongoing war with Israel and the US."
     },
     {
       "sentiment": "negative",
@@ -276,8 +256,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/pune-eatery-blames-orange-haired-man-donald-trump-for-lpg-price-hike-puts-up-notice-amid-us-iran-war-2885820-2026-03-23",
-      "headline": "Pune eatery blames 'orange-haired man' for LPG price hike, puts up noticeA Pune eatery's notice linking the LPG price increase to international fuel costs has gone viral. In the notice, the eatery bashed one 'dumb orange-haired man'."
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-price-today-crash-what-should-investors-do-buy-sell-explained-2885859-2026-03-23",
+      "headline": "Gold crashes Rs 10,000 in a day, silver down Rs 18,000: Should you buy now?Precious metals have taken a hit, with gold and silver prices falling sharply. While corrections are not unusual, investors are now wondering \u2014 is this a buying opportunity or a signal to stay on the sidelines?"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/bhopal-university-rgpv-canteen-lizard-in-food-staff-claims-it-is-capsicum-eats-it-2885824-2026-03-23",
+      "headline": "'Lizard' in food at Bhopal university canteen? Staff claims it's capsicum, eats itThe incident occurred when some students of Rajiv Gandhi Proudyogiki Vishwavidyalaya in Bhopal were eating at the campus canteen and noticed what appeared to be a dead lizard in a vegetable preparation. They immediately alerted the canteen staff. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/parliament-budget-session-live-updates-lok-sabha-rajya-sabha-corporate-laws-amendment-bill-2885686-2026-03-23",
+      "headline": "Live: Closure of Hormuz, attack on merchant vessels not acceptable, says PMBudget Session Live Updates: Proceedings in both Houses of Parliament resumed at 11 am today. Finance Minister Nirmala Sitharaman is set to introduce the Corporate Laws (Amendment) Bill in the Lok Sabha to further amend the Limited Liability Partnership Act, 2008 and the Companies Act, 2013. Last week, Lok Sabha Speaker Om Birla revoked the suspension of eight Opposition MPs, who had been barred for the remainder of the Budget Session over \"unruly behaviour. On Wednesday, the Rajya Sabha bid farewell to 59 members from 20 states. Addressing the House, Prime Minister Narendra Modi said their contributions to parliamentary democracy would always be remembered. Following his remarks, Parliament was adjourned till Monday, March 23. Stay with IndiaToday.in for the latest updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-outsmarted-china-smartphone-exports-foxconn-tata-electronics-iphone-manufacturers-fareed-zakaria-2885810-2026-03-23",
+      "headline": "Your iPhone's India-made: Fareed Zakaria's US lecture highlights India pipping ChinaSmartphone shipments from India became its top export while it displaced China as the biggest supplier of iPhones to the US. The feat is being lauded yet again with analyst Fareed Zakaria highlighting it in his lecture. Where does India stand vis a vis China in the smartphones game?"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-warns-against-land-invasion-threatens-to-deploy-naval-mines-across-the-entire-persian-gulf-2885803-2026-03-23",
+      "headline": "Will lay sea mines across Gulf if...: Iran's big warning as US moves MarinesIran's warning of mining of all access routes in the Persian Gulf came hours after United States President Donald Trump issued a deadline to reopen the Strait of Hormuz, a crucial passage for energy transportation."
     },
     {
       "sentiment": "positive",
@@ -291,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/sanjay-bangar-daughter-anaya-undergoes-gender-affirming-surgery-what-is-it-2885746-2026-03-23",
-      "headline": "Sanjay Bangar's daughter Anaya undergoes gender-affirming surgery: What is it?Anaya Bangar, daughter of former cricketer Sanjay Bangar, recently underwent gender-affirming surgery in Thailand. This surgery refers to a set of medical procedures that helps a person align their physical characteristics with their gender identity.\u00a0"
+      "url": "https://www.indiatoday.in/trending-news/story/pune-eatery-blames-orange-haired-man-donald-trump-for-lpg-price-hike-puts-up-notice-amid-us-iran-war-2885820-2026-03-23",
+      "headline": "Pune eatery blames 'orange-haired man' for LPG price hike, puts up noticeA Pune eatery's notice linking the LPG price increase to international fuel costs has gone viral. In the notice, the eatery bashed one 'dumb orange-haired man'."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/professor-jiang-xueqin-chinese-nostradamus-high-school-teacher-predicts-us-iran-conflict-trump-win-2885694-2026-03-23",
-      "headline": "Meet Professor Jiang: The Chinese Nostradamus who doesn't talk about China\u00a0Tucker Carlson says he might cry listening to him. Millions call him a prophet. But who exactly is \"Professor Jiang\", and what is he not telling you?"
+      "url": "https://www.indiatoday.in/world/story/martyrdom-in-iran-karbala-legacy-shapes-resistance-middle-east-conflict-2885797-2026-03-23",
+      "headline": "From Karbala to conflict zones: How martyrdom fuels Iran warFrom Karbala's sacrifice to modern warfare, martyrdom remains Iran's source of strength and resistance amid the ongoing war with Israel and the US."
     },
     {
       "sentiment": "positive",
@@ -306,13 +306,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/artemis-missions/story/nasa-artemis-ii-astronauts-wristband-monitors-deep-space-mission-2885795-2026-03-23",
-      "headline": "Artemis-II crew to wear special wristbands to the Moon: What is it?As Artemis II inches closer to launch, the tiny wristband on each astronaut's arm may become one of the most consequential scientific instruments of the mission. But how?"
+      "url": "https://www.indiatoday.in/india/story/ram-setu-national-heritage-in-manifestos-nil-in-asi-records-rti-finds-exclusive-2885893-2026-03-23",
+      "headline": "Ram Setu 'national heritage' in manifestos, 'nil' in ASI records, RTI findsFor years, Ram Setu has been invoked as \"national heritage\" in political discourse. But an RTI response reveals that, in official records, its status remains \"nil\"."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/market-falling-today-sensex-nifty-crash-nse-bse-down-iran-us-israel-war-crude-oil-prices-investors-impact-2885709-2026-03-23",
-      "headline": "Sensex crashes 1,500 points: Why is the stock market falling today?As of 1:10 pm, the S&P BSE Sensex was down 1,923.51 points at 72,609.45, while the NSE Nifty50 slipped 625.70 points to 22,488.80. Both indices were down around 2.6\u20132.7%, reflecting broad-based selling across sectors."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/air-canada-plane-slams-truck-at-new-yorks-laguardia-airport-multiple-injuries-reported-2885725-2026-03-23",
+      "headline": "Pilots dead after plane rams truck at New York's LaGuardia airport ATC audioAccording to preliminary reports, the Air Canada plane collided with a fire truck while heading to a gate amid inclement weather conditions. The pilot and co-pilot, who were badly injured in the crash, succumbed later."
     },
     {
       "sentiment": "positive",
