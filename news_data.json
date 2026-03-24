@@ -104,8 +104,13 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/divyanka-tripathi-celebrates-surprise-baby-shower-with-vivek-dahiya-close-2886645-2026-03-24",
+      "headline": "Mom-to-be Divyanka Tripathi walks into 'room full of love', shares baby shower pic Divyanka Tripathi beams at a surprise baby shower with Vivek Dahiya by her side, as the couple prepares for parenthood in June 2026.\r\n"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/video-of-kim-kardashian-lewis-hamilton-arm-in-arm-in-japan-goes-viral-2886586-2026-03-24",
-      "headline": "Video of Kim Kardashian, Lewis Hamilton arm-in-arm in Japan goes viral Kim Kardashian and Lewis Hamilton were seen together in Tokyo, fueling fresh speculation about their relationship. A viral video adds a new twist to the ongoing dating rumours, keeping fans and media abuzz.\r\n"
+      "headline": "Kim Kardashian, Lewis Hamilton walk arm-in-arm in Japan. Watch viral video Kim Kardashian and Lewis Hamilton were seen together in Tokyo, fueling fresh speculation about their relationship. A viral video adds a new twist to the ongoing dating rumours, keeping fans and media abuzz.\r\n"
     },
     {
       "sentiment": "positive",
@@ -191,14 +196,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/pics-priyanka-chopra-joins-anne-hathaway-dua-lipa-and-jake-gyllenhaal-in-milan-2886268-2026-03-24",
       "headline": "Pics: Priyanka Chopra joins Anne Hathaway, Dua Lipa and Jake Gyllenhaal in Milan Priyanka Chopra attended a high-profile jewellery event in Milan alongside stars like Anne Hathaway and Dua Lipa. She posed for photos and mingled with fellow celebrities at the event. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/understanding-arjun-rampal-major-iqbal-why-dhurandhar-chilling-villain-loses-edge-by-climax-2886230-2026-03-24",
-      "headline": "Understanding Major Iqbal: Why Dhurandhar's chilling villain loses edge by climax Arjun Rampal's Major Iqbal is equal parts menacing and vulnerable. Aditya Dhar's Dhurandhar: The Revenge gives him the kind of arc that breaks the usual Bollywood template of a villain, and yet just when it reaches a high, the film does something unthinkable. "
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-gave-go-ahead-iran-strike-netanyahu-call-flagged-closing-window-hit-khamenei-report-2886646-2026-03-24",
+      "headline": "Trump gave nod to Iran strike as Netanyahu flagged 'closing window' to hit KhameneiA last-minute phone call between US President Donald Trump and Israeli Prime Minister Benjamin Netanyahu helped shape Washington's decision to launch strikes on Iran, as intelligence pointed to a rare opportunity to target Supreme Leader Ali Khamenei."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/sonia-gandhi-admitted-to-hospital-rahul-and-priyanka-present-there-sources-2886649-2026-03-24",
+      "headline": "Sonia Gandhi admitted to hospital, Rahul and Priyanka present there: SourcesSonia Gandhi admitted to hospital, Rahul and Priyanka present there: Sources"
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/trump-speaks-with-pm-modi-ongoing-middle-east-situation-including-strait-of-hormuz-discussed-us-envoy-2886491-2026-03-24",
@@ -206,18 +216,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/harish-rana-indias-1st-person-to-be-allowed-passive-euthanasia-dies-in-aiims-delhi-after-13-years-in-coma-2886445-2026-03-24",
-      "headline": "Harish Rana, allowed passive euthanasia by Supreme Court, dies after 13 years of painHarish Rana's case marked a landmark moment in India's legal and medical history, with doctors carrying out the Supreme Court-mandated withdrawal of life support under a supervised and dignity-focused protocol."
+      "url": "https://www.indiatoday.in/sports/cricket/story/rcb-ipl-team-sale-aditya-birla-group-toi-rs-16000-crore-2886630-2026-03-24",
+      "headline": "IPL champions RCB sold to Aditya Birla Group-led consortium for Rs 16,660 croreIPL franchise, Royal Challengers Bengaluru, has been sold to a consortium, led by Aditya Birla Group, for a record sum of over Rs 16,000 crore, marking the league's most expensive franchise takeover ever."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/kamal-haasan-mnm-opts-out-of-2026-tamil-nadu-polls-backs-dmk-2886575-2026-03-24",
-      "headline": "Kamal Haasan's MNM opts out of 2026 Tamil Nadu polls, backs DMK-led frontKamal Haasan's Makkal Needhi Maiam (MNM) has opted out of the 2026 Tamil Nadu Assembly elections, citing differences over seat-sharing terms with the DMK-led alliance. The party, however, has pledged unconditional support to the alliance."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rajasthan-royals-sale-rs-13600-crore-kal-somani-2886376-2026-03-24",
-      "headline": "Rajasthan Royals sold for Rs 15,000 crore to US-based entrepreneur: ReportA US-led consortium has reportedly acquired Rajasthan Royals for USD 1.63 billion, setting a new benchmark in the Indian Premier League. Meanwhile, bidding for RCB intensifies, with valuations expected to cross USD 2 billion following their historic 2025 title and massive global demand."
+      "url": "https://www.indiatoday.in/india/story/harish-rana-indias-1st-person-to-be-allowed-passive-euthanasia-dies-in-aiims-delhi-after-13-years-in-coma-2886445-2026-03-24",
+      "headline": "Harish Rana, allowed passive euthanasia by Supreme Court, dies after 13 years of painHarish Rana's case marked a landmark moment in India's legal and medical history, with doctors carrying out the Supreme Court-mandated withdrawal of life support under a supervised and dignity-focused protocol."
     },
     {
       "sentiment": "positive",
@@ -231,8 +236,33 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/kamal-haasan-mnm-opts-out-of-2026-tamil-nadu-polls-backs-dmk-2886575-2026-03-24",
+      "headline": "Kamal Haasan's MNM opts out of 2026 Tamil Nadu polls, backs DMK-led frontKamal Haasan's Makkal Needhi Maiam (MNM) has opted out of the 2026 Tamil Nadu Assembly elections, citing differences over seat-sharing terms with the DMK-led alliance. The party, however, has pledged unconditional support to the alliance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-ben-duckett-pulls-out-delhi-capitals-2-year-ban-england-cricket-2886529-2026-03-24",
+      "headline": "Ben Duckett pulls out of IPL 2026, apologises to Delhi Capitals, faces 2-year banIPL 2026: Ben Duckett withdraws from IPL 2026 to focus on England duty, apologises to Delhi Capitals, and could face a ban under league rules for pulling out after being picked at the auction."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-lpg-atm-bpcl-gas-vending-machine-india-2886634-2026-03-24",
+      "headline": "No queue, no long waits: Gas cylinders now dispensed like cash at this LPG ATMWhat if getting a gas cylinder was as quick as withdrawing cash? BPCL is testing exactly that, with the rollout of India's first 'LPG ATM' in a residential society in Gurugram."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/form-16-gone-from-april-2026-what-will-your-employer-give-you-instead-itr-filing-2886310-2026-03-24",
       "headline": "Form 16 gone from April 2026: What will your employer give you instead?A key document for salaried taxpayers is set to change. Starting April 2026, Form 16 may no longer be issued, with a new format stepping in to reshape how your income details are reported."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rajasthan-royals-sale-rs-13600-crore-kal-somani-2886376-2026-03-24",
+      "headline": "Rajasthan Royals sold for Rs 15,000 crore to US-based entrepreneur: ReportA US-led consortium has reportedly acquired Rajasthan Royals for USD 1.63 billion, setting a new benchmark in the Indian Premier League. Meanwhile, bidding for RCB intensifies, with valuations expected to cross USD 2 billion following their historic 2025 title and massive global demand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/trump-desperate-end-iran-war-tehran-no-hurry-energy-crisis-2886390-2026-03-24",
+      "headline": "Why Trump is desperate to end the war and Iran is in no hurryDonald Trump is keen to cut losses and end the Iran war before it becomes even a bigger liability for him and the United States. However, Iran is reluctant to play ball.Its reluctance stems from its experience negotiating with the Trump administration."
     },
     {
       "sentiment": "negative",
@@ -241,28 +271,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/r-madhavan-on-dhurandhar-2-the-revenge-smoking-scene-row-no-intention-to-hurt-sikh-sentiments-2886518-2026-03-24",
-      "headline": "R Madhavan on Dhurandhar 2 smoking scene row: No intention to hurt Sikh sentimentsR Madhavan responded to the controversy around a Dhurandhar: The Revenge scene, clarifying that there was no disrespect intended towards the Dasam Granth. The actor called it a misunderstanding."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/ghaziabad-delhi-ncr-pollution-world-china-india-pakistan-delhi-birnagar-meghalaya-air-pollution-climate-change-2886351-2026-03-24",
       "headline": "This Indian city is the most polluted in the world. It's not DelhiAll 25 cities in the global bottom tier in terms of pollution were located in India, Pakistan, or China."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/karnataka-high-court-ranveer-singh-kantara-remarks-apology-delay-2886428-2026-03-24",
-      "headline": "Called Chamundi Daiva a demon: Court asks Ranveer Singh to apologise, visit templeBollywood star Ranveer Singh is set to apologise in court and visit the Chamundi temple following allegations of mimicking a deity during interaction with Kantara star Rishab Shetty. The Karnataka High Court emphasised the responsibility of public figures to respect religious sentiments."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/r-madhavan-on-dhurandhar-2-the-revenge-smoking-scene-row-no-intention-to-hurt-sikh-sentiments-2886518-2026-03-24",
+      "headline": "R Madhavan on Dhurandhar 2 smoking scene row: No intention to hurt Sikh sentimentsR Madhavan responded to the controversy around a Dhurandhar: The Revenge scene, clarifying that there was no disrespect intended towards the Dasam Granth. The actor called it a misunderstanding."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/trump-desperate-end-iran-war-tehran-no-hurry-energy-crisis-2886390-2026-03-24",
-      "headline": "Why Trump is desperate to end the war and Iran is in no hurryDonald Trump is keen to cut losses and end the Iran war before it becomes even a bigger liability for him and the United States. However, Iran is reluctant to play ball.Its reluctance stems from its experience negotiating with the Trump administration."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/even-fake-collections-dont-reach-rs-100-crore-kunal-kohli-on-dhurandhars-success-2886494-2026-03-24",
+      "headline": "Even fake collections don't reach Rs 100 crore: Kunal Kohli on Dhurandhar's successKunal Kohli praised the box office success of Dhurandhar: The Revenge. He expressed admiration for Ranveer Singh and Aditya Dhar for showing the true potential of Indian cinema."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-ben-duckett-pulls-out-delhi-capitals-2-year-ban-england-cricket-2886529-2026-03-24",
-      "headline": "Ben Duckett pulls out of IPL 2026, apologises to Delhi Capitals, faces 2-year banIPL 2026: Ben Duckett withdraws from IPL 2026 to focus on England duty, apologises to Delhi Capitals, and could face a ban under league rules for pulling out after being picked at the auction."
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-conflict-donald-trump-netanyahu-strait-of-hormuz-lebanon-uae-dubai-gulf-iraq-west-asia-2885659-2026-03-23",
+      "headline": "Live: Pentagon's order to deploy 3,000 US troops to Middle East expected shortlyUS-Israel-Iran War Live Updates: The Middle East conflict is in its fourth week with no let-up, even as tentative signs of de-escalation emerge alongside continued military posturing. Iran launched multiple waves of missiles at Israel on Monday, setting off air raid sirens in Tel Aviv and beyond, even as US President Donald Trump delayed a planned strike on Iranian energy infrastructure citing \"productive\" talks with Tehran. The attacks, which caused damage to homes in northern Israel but no reported deaths, came amid heightened tensions after Iran moved to effectively shut the Strait of Hormuz, a vital global energy route. Meanwhile, at a roundtable in Tennessee, Trump suggested Defence Secretary Pete Hegseth was the first to push for military action. Stay with IndiaToday.in for live updates on the Middle East crisis."
     },
     {
       "sentiment": "positive",
@@ -275,31 +300,6 @@
       "headline": "Can ED go to cops if CM barges in during raid? Supreme Court asks BengalThe Supreme Court was hearing West Bengal's objections to the maintainability of the ED plea filed under Article 32. The ED has sought a CBI probe into the alleged obstruction of its raids on I-PAC by Mamata Banerjee and her government."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/commodities/story/indias-strategic-oil-reserves-cover-just-95-days-of-demand-rti-2886410-2026-03-24",
-      "headline": "India's strategic oil reserves cover less than 10 days of demand: RTIAn RTI reply has suggested that India's strategic oil reserves cover less than 10 days of demand, even as global supply risks rise amid the ongoing conflict in West Asia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/even-fake-collections-dont-reach-rs-100-crore-kunal-kohli-on-dhurandhars-success-2886494-2026-03-24",
-      "headline": "Even fake collections don't reach Rs 100 crore: Kunal Kohli on Dhurandhar's successKunal Kohli praised the box office success of Dhurandhar: The Revenge. He expressed admiration for Ranveer Singh and Aditya Dhar for showing the true potential of Indian cinema."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-conflict-donald-trump-netanyahu-strait-of-hormuz-lebanon-uae-dubai-gulf-iraq-west-asia-2885659-2026-03-23",
-      "headline": "Live: Trump shares Shehbaz's post on Pakistan's willingness to mediateUS-Israel-Iran War Live Updates: The Middle East conflict is in its fourth week with no let-up, even as tentative signs of de-escalation emerge alongside continued military posturing. Iran launched multiple waves of missiles at Israel on Monday, setting off air raid sirens in Tel Aviv and beyond, even as US President Donald Trump delayed a planned strike on Iranian energy infrastructure citing \"productive\" talks with Tehran. The attacks, which caused damage to homes in northern Israel but no reported deaths, came amid heightened tensions after Iran moved to effectively shut the Strait of Hormuz, a vital global energy route. Meanwhile, at a roundtable in Tennessee, Trump suggested Defence Secretary Pete Hegseth was the first to push for military action. Stay with IndiaToday.in for live updates on the Middle East crisis."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/lebanon-expels-iranian-envoy-middle-east-conflict-and-hezbollah-israel-war-2886554-2026-03-24",
-      "headline": "Lebanon expels Iranian envoy, becomes third Gulf nation to act against TehranLebanon's Ministry of Foreign Affairs said the decision was formally conveyed after Secretary-General Abdul Sattar Issa summoned Iran's charg\u00e9 d'affaires in Beirut, Tawfiq Samadi Khoshkho. The ministry confirmed that Sheibani must leave Lebanese territory no later than March 29."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lok-sabha-clears-transgender-persons-protection-of-rights-amendment-bill-2026-2886555-2026-03-24",
-      "headline": "Lok Sabha clears transgender bill that redefines eligibility for legal protectionThe Lok Sabha has cleared a key amendment to India's transgender rights law, marking a significant shift in how the community is defined."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/interactive/story/time-tide-and-tamil-the-jj-juggernaut-peak-of-puratchi-politics-2886011-2026-03-24",
       "headline": "The JJ Juggernaut: Peak of 'Puratchi' Politics | Part 36"
@@ -307,20 +307,40 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/india-air-pollution-sixth-most-polluted-country-2025-world-air-quality-report-2886336-2026-03-24",
-      "headline": "This country has the most polluted air in the world. It's not IndiaOnly 14% of global cities met the WHO's annual PM2.5 guideline in 2025, down from 17% the year before."
+      "headline": "India has the most polluted city, but Pakistan is the most polluted countryOnly 14% of global cities met the WHO's annual PM2.5 guideline in 2025, down from 17% the year before."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/rbse-rajasthan-board-class-5th-8th-result-2026-live-updates-direct-link-marksheet-rajshaladarpannicin-pass-percentage-2886195-2026-03-24",
-      "headline": "Girls lead by 1.05% in Class 8Rajasthan Board has declared the Class 5 and Class 8 results today, March 24, 2026. Students can check their scores online through the official Shala Darpan portal, the link for which is rajshaladarpan.rajasthan.gov.in. More than 26 lakh students reportedly appeared for the RBSE Class 5 and Class 8 examinations this year."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/karnataka-high-court-ranveer-singh-kantara-remarks-apology-delay-2886428-2026-03-24",
+      "headline": "Called Chamundi Daiva a demon: Court asks Ranveer Singh to apologise, visit templeBollywood star Ranveer Singh is set to apologise in court and visit the Chamundi temple following allegations of mimicking a deity during interaction with Kantara star Rishab Shetty. The Karnataka High Court emphasised the responsibility of public figures to respect religious sentiments."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/aiadmk-manifesto-rs-10000-cash-aid-welfare-schemes-tamil-nadu-assembly-elections-2024-2886470-2026-03-24",
-      "headline": "Free LPG cylinders, refrigerator, Rs 10,000 aid: AIADMK's Tamil Nadu manifestoParty General Secretary Edappadi K Palaniswami released the document at the party headquarters in Chennai, highlighting economic relief and social welfare as central themes of the campaign."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/commodities/story/indias-strategic-oil-reserves-cover-just-95-days-of-demand-rti-2886410-2026-03-24",
+      "headline": "India's strategic oil reserves cover less than 10 days of demand: RTIAn RTI reply has suggested that India's strategic oil reserves cover less than 10 days of demand, even as global supply risks rise amid the ongoing conflict in West Asia."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rcb-ipl-team-sale-aditya-birla-group-toi-rs-16000-crore-2886630-2026-03-24",
+      "headline": "IPL champions RCB sold to Aditya Birla Group-led consortium for Rs 16,660 crore IPL franchise, Royal Challengers Bengaluru, has been sold to a consortium, led by Aditya Birla Group, for a record sum of over Rs 16,000 crore, marking the league's most expensive franchise takeover ever."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/andre-russell-ipl-2026-kkr-jersey-retire-ceremony-kolkata-2886619-2026-03-24",
+      "headline": "Andre Russell emotional after KKR retire his No. 12 jersey in special ceremony IPL 2026: Kolkata Knight Riders on Tuesday retired Andre Russell's No. 12 jersey in honour of his contributions to the team. Russell, who retired from IPL last year, joined the backroom staff for the upcoming season, starting March 28. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rinku-singh-shah-rukh-khan-kolkata-knight-riders-ajinkya-rahane-2886606-2026-03-24",
+      "headline": "When you think of KKR, it's Shah Rukh Khan first and then Rinku Singh: Ajinkya Rahane IPL 2026: Rinku Singh named KKR vice-captain as Rahane and Nayar praised his growth, leadership and impact, with the T20 World Cup winner now taking on a bigger role."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/koneru-humpy-withdraws-womens-candidates-cyprus-chess-reaction-2886604-2026-03-24",
+      "headline": "Chess great Koneru Humpy slammed for pulling out of Candidates over security fears Cyprus Chess Federation chief Criton Tornaritis has criticised Koneru Humpy's withdrawal from the Women's Candidates over safety concerns, calling it a bad move that harms the sport and organisers."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rinku-singh-named-kkr-vice-captain-ipl-2026-rahane-captain-2886548-2026-03-24",
@@ -359,22 +379,22 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rajasthan-royals-sale-rs-13600-crore-kal-somani-2886376-2026-03-24",
-      "headline": "Rajasthan Royals sold for Rs 15,000 crore to US-based entrepreneur: Report A US-led consortium has reportedly acquired Rajasthan Royals for USD 1.63 billion, setting a new benchmark in the Indian Premier League. Meanwhile, bidding for RCB intensifies, with valuations expected to cross USD 2 billion following their historic 2025 title and massive global demand."
+      "headline": "Rajasthan Royals sold for Rs 15,000 crore to US-based entrepreneur: ReportA US-led consortium has reportedly acquired Rajasthan Royals for USD 1.63 billion, setting a new benchmark in the Indian Premier League. Meanwhile, bidding for RCB intensifies, with valuations expected to cross USD 2 billion following their historic 2025 title and massive global demand."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/jurgen-klopp-denies-real-madrid-approach-no-contact-coaching-rumours-2886381-2026-03-24",
-      "headline": "Klopp rubbishes Real links, leaves door open for return to football management Former Liverpool manager Jurgen Klopp has strongly dismissed repeated speculation linking him with the managerial position at Real Madrid, labelling the reports as complete \"nonsense\" invented by \"idiots\"."
+      "headline": "Klopp rubbishes Real links, leaves door open for return to football managementFormer Liverpool manager Jurgen Klopp has strongly dismissed repeated speculation linking him with the managerial position at Real Madrid, labelling the reports as complete \"nonsense\" invented by \"idiots\"."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-bcci-bans-match-day-practice-stricter-rules-guidelines-2886362-2026-03-24",
-      "headline": "BCCI bans match-day practice, announces stricter rules in updated guidelines IPL 2026: The Board of Control for Cricket in India (BCCI) has expanded its operational guidelines for this season, introducing stricter regulations, including a complete ban on match-day practice sessions, according to a report by Cricbuzz."
+      "headline": "BCCI bans match-day practice, announces stricter rules in updated guidelinesIPL 2026: The Board of Control for Cricket in India (BCCI) has expanded its operational guidelines for this season, introducing stricter regulations, including a complete ban on match-day practice sessions, according to a report by Cricbuzz."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/icc-womens-t20i-rankings-smriti-mandhana-no2-harmanpreet-kaur-14th-2886335-2026-03-24",
-      "headline": "Smriti Mandhana retains 2nd spot, Harmanpreet rises to 14th in ICC T20I rankings India batter Smriti Mandhana retained her second spot, while skipper Harmanpreet Kaur moved up to 14th in the latest ICC women's T20I rankings for batters on Tuesday."
+      "headline": "Smriti Mandhana retains 2nd spot, Harmanpreet rises to 14th in ICC T20I rankingsIndia batter Smriti Mandhana retained her second spot, while skipper Harmanpreet Kaur moved up to 14th in the latest ICC women's T20I rankings for batters on Tuesday."
     },
     {
       "sentiment": "positive",
@@ -455,26 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mayank-yadav-jasprit-bumrah-surgery-recovery-injurie-surgery-2886065-2026-03-23",
       "headline": "Bumrah's words, painful lessons: Mayank Yadav's road to recovery for IPL 2026From skipping recovery sessions to surgery and back, Mayank Yadav opens up on his painful road to IPL 2026 and the conversations with Bumrah that kept him going."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-cristiano-ronaldo-injury-update-portugal-social-media-post-2886027-2026-03-23",
-      "headline": "Cristiano Ronaldo shares positive injury update, eases World Cup 2026 fearsCristiano Ronaldo shared a positive recovery update after his injury setback. The Portugal captain is expected to be fit for the 2026 World Cup."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-sahibzada-farhan-icc-player-of-month-award-2885992-2026-03-23",
-      "headline": "Fined by Pakistan board, Sahibzada Farhan wins ICC award for T20 World Cup showOpener Sahibzada Farhan became the first Pakistan cricketer to win the ICC Player of the Month award since November 2024. Farhan scored 383 runs, including two hundreds, in the T20 World Cup 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-vaibhav-sooryavansi-not-professional-jitesh-sharma-ice-cream-2885947-2026-03-23",
-      "headline": "Vaibhav Sooryavanshi is not professional: Jitesh Sharma lifts lid on prodigyIPL 2026: Jitesh Sharma says Sooryavanshi is 'not professional' off the field. The reason? He can't stop eating ice cream at night. Cricket's brightest teen is just being a teenager."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-dasun-shanaka-sam-curran-rajasthan-royals-confirm-replacement-psl-lose-players-2885925-2026-03-23",
-      "headline": "PSL loses another star as Rajasthan Royals confirm Sam Curran's replacementIPL 2026: Dasun Shanaka replaced injured Sam Curran in Rajasthan Royals' IPL 2026 squad. The Sri Lankan all-rounder joined the franchise for Rs 2 crore after ditching PSL."
     }
   ],
   "education": [
