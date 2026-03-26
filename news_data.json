@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/saudi-aramco-oil-exports-india-china-decline-april-middle-east-iran-war-2887353-2026-03-26",
+      "headline": "Saudi oil flows to India and China likely to dip next month: ReportFor April, exports to India are estimated at around 23 million barrels. This is slightly lower compared to recent months, when shipments ranged between 25 million and 28 million barrels, according to data from Kpler Ltd and Vortexa Ltd."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/crude-oil-supply-fully-secured-india-has-60-days-of-stock-government-says-theres-no-supply-gap-2887361-2026-03-26",
+      "headline": "Got 60 days of fuel for everyone: Govt says India energy secure for months to comeThe Ministry of Petroleum and Natural Gas said crude oil supplies have already been secured for the next 60 days. Oil Marketing Companies (OMCs) have tied up imports in advance, ensuring there is no gap in supply."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/nayara-fuel-petrol-diesel-price-hike-rs-5-first-increase-middle-east-conflict-iran-war-2887330-2026-03-26",
       "headline": "Petrol, diesel costlier: Nayara raises prices by up to Rs 5 per litrePublic sector oil marketing companies (OMCs) such as Indian Oil and Hindustan Petroleum have raised premium petrol prices by 2.09 to 2.35 per litre since March 20. "
     },
@@ -89,19 +99,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-can-government-salaries-finally-match-private-sector-perks-2886792-2026-03-25",
       "headline": "8th Pay Commission: Can government salaries finally match private sector perks?For years, government employees have measured their pay against private sector packages. Now, with the 8th Pay Commission seeking feedback, will it lead to a more balanced pay structure? Let's have a look."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-jumps-900-points-why-stock-market-is-rising-today-reasons-iran-war-trump-crude-oil-price-fall-2886738-2026-03-25",
-      "headline": "Sensex jumps 1,300 points: Why is stock market rising today despite Iran war?Sensex, Nifty jump: The main trigger for today's rally is growing hope that tensions in the Iran conflict may ease. Reports suggest that the United States is working on a possible month-long ceasefire and has shared a 15-point plan with Iran."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-opening-today-will-markets-rise-as-crude-oil-prices-fall-2886728-2026-03-25",
-      "headline": "Sensex, Nifty opening today: Will stock markets rise as crude oil prices fall?Early signals suggest that investors may return to equities after a volatile phase driven by war concerns and rising energy costs. GIFT Nifty futures were trading at 23,095 as of 8:03 am, indicating that the Nifty may open above Tuesday's close of 22,912.40."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/reble-northeast-hip-hop-star-dhurandhar-soundtrack-sonu-nigam-collaboration-2887357-2026-03-26",
+      "headline": "Meet Reble: Northeast rapper who dominated Dhurandhar's soundtrack  Meghalaya-born rapper Reble is making waves with her powerhouse performances on Dhurandhar's soundtrack. Discover how she's redefining Indian hip-hop.\r\n"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kannada-superstar-shiva-rajkumar-reviews-dhurandhar-2-highlights-vintage-music-2887347-2026-03-26",
+      "headline": "Kannada superstar Shiva Rajkumar reviews Dhurandhar 2, highlights vintage music Kannada superstar Shiva Rajkumar wrote a note appreciating Aditya Dhar's Dhurandhar: The Revenge. He also highlighted Ranveer Singh's performance and the choice of music in the film."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-ranveer-singhs-jaskirat-just-redefined-bollywoods-defeatist-hero-2887276-2026-03-26",
@@ -120,7 +130,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-is-the-picture-of-new-india-kangana-ranaut-at-iffd-2026-2887290-2026-03-26",
-      "headline": "Dhurandhar 2 is the picture of New India: Kangana Ranaut at IFFD 2026 Kangana Ranaut called Aditya Dhar's Dhurandhar: The Revenge the picture of a \"New India\" at International Film Festival of Delhi (IFFD) 2026. She highlighted the need to encourage such films on platforms as IFFD.\r\n"
+      "headline": "Dhurandhar 2 is the picture of new India: Kangana Ranaut at IFFD 2026 Kangana Ranaut called Aditya Dhar's Dhurandhar: The Revenge the picture of a \"new India\" at International Film Festival of Delhi (IFFD) 2026. She highlighted the need to encourage such films on platforms as IFFD.\r\n"
     },
     {
       "sentiment": "positive",
@@ -186,38 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/jimmy-fallon-racist-remark-bts-army-backlash-north-korea-comment-2887210-2026-03-26",
       "headline": "Racist remarks against BTS? ARMY slams Jimmy Fallon show over North Korea remark BTS' return to American television was marred by a controversial and xenophobic remark during a special taping of Jimmy Fallon's show. Fans expressed deep disappointment over mismanagement and cultural insensitivity at the event."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/how-satinder-sartaajs-15-second-magic-hijacked-dhurandhar-2-buzz-online-2887035-2026-03-26",
-      "headline": "How Satinder Sartaaj's 15-second magic hijacked Dhurandhar 2 buzz online A closer look at how Satinder Sartaaj's 15-second Sufi verse in Dhurandhar: The Revenge transformed Jaiye Sajana into a viral Sufi-pop sensation. It shifted the film's buzz and redefined a key moment in Bollywood's 2026 soundtrack scene.\r\n"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/vicky-kaushal-cant-wait-to-watch-dhurandhar-2-calls-aditya-dhar-a-great-filmmaker-2887195-2026-03-26",
-      "headline": "Vicky Kaushal can't wait to watch Dhurandhar 2, calls Aditya Dhar a great filmmaker Vicky Kaushal praised Aditya Dhar's Dhurandhar franchise, expressing happiness over its massive success. He added that he can't wait to watch the second part."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/crude-oil-supply-fully-secured-india-has-60-days-of-stock-government-says-theres-no-supply-gap-2887361-2026-03-26",
+      "headline": "Got 60 days of fuel for everyone: Govt says India energy secure for months to comeThe Ministry of Petroleum and Natural Gas said crude oil supplies have already been secured for the next 60 days. Oil Marketing Companies (OMCs) have tied up imports in advance, ensuring there is no gap in supply."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/london-bound-air-india-flight-returns-to-delhi-after-technical-issue-2887336-2026-03-26",
+      "headline": "Air India London flight makes U-turn over Saudi, lands in Delhi after 7 hoursFlightradar data showed that the Air India A350 aircraft (AI 111), en route to London's Heathrow airport from Delhi, made a turnaround while it was flying over Saudi Arabian airspace."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/israel-claims-alireza-tangsiri-commander-of-irgc-navy-killed-in-strikes-iran-2887303-2026-03-26",
       "headline": "Chief of Iran's elite naval force, responsible for Hormuz blockade, killed: IsraelIf confirmed, the killing of IRGC Navy commander Alireza Tangsiri would deal a major blow to Iran's military leadership, particularly its naval operations in the strategically vital Persian Gulf."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/london-bound-air-india-flight-returns-to-delhi-after-technical-issue-2887336-2026-03-26",
-      "headline": "London-bound Air India flight makes U-turn over Saudi, returns after 7 hoursFlightradar data showed that the Air India A350 aircraft, en route to London's Heathrow airport from Delhi, made a turnaround while it was flying over Saudi Arabian airspace."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/turkey-oil-tanker-russian-crude-hit-black-sea-crew-unharmed-iran-war-2887300-2026-03-26",
-      "headline": "Tanker loaded with Russian oil struck by drone boat in Black Sea, says TurkeyThe broadcaster said there was an explosion on the bridge of the ship, owned by Turkish firm Besiktas. It added that the explosion caused water to enter the oil tanker's engine room.\u00a0"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-iran-supreme-leader-winning-war-leadership-fear-killed-negotiations-talks-2887201-2026-03-26",
-      "headline": "Trump claims Iran proposed making him Supreme Leader: I said, 'No, thank you'US President Donald Trump made the extraordinary claim that Iran's leadership had informally floated the idea of him becoming the Islamic Republic's next Supreme Leader, but he turned them down."
+      "url": "https://www.indiatoday.in/india/story/pm-modi-to-meet-chief-ministers-via-video-conferencing-tomorrow-to-review-preparedness-amid-iran-war-2887369-2026-03-26",
+      "headline": "PM to speak to Chief Ministers tomorrow to review preparedness amid Iran warThe meeting will focus on preparedness measures, including supply chains, energy security, and the safety of Indian citizens abroad."
     },
     {
       "sentiment": "positive",
@@ -226,13 +226,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-american-air-campaign-usaf-16-aircraft-lost-radar-sites-hit-thaad-f35-f15-kc135-mq9b-reaper-2887294-2026-03-26",
-      "headline": "16 US aircraft lost in Iran war, radar defences ripped openAs the US-Israel-Iran war nears its first month, American air losses are rising. Over the course of the conflict, the US has lost at least 16 aircraft, with several more damaged, while key radar sites have also been hit. Here's what we know."
+      "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-timeline-clear-salary-hike-and-arrears-details-explained-2887280-2026-03-26",
+      "headline": "8th Pay Commission: Timeline clear, salary hike and arrears details explainedWith the 8th Pay Commission timeline clearer, the big question remains: when will employees see the real benefit?"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/turkey-oil-tanker-russian-crude-hit-black-sea-crew-unharmed-iran-war-2887300-2026-03-26",
+      "headline": "Tanker loaded with Russian oil struck by drone boat in Black Sea, says TurkeyThe broadcaster said there was an explosion on the bridge of the ship, owned by Turkish firm Besiktas. It added that the explosion caused water to enter the oil tanker's engine room.\u00a0"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-timeline-clear-salary-hike-and-arrears-details-explained-2887280-2026-03-26",
-      "headline": "8th Pay Commission: Timeline clear, salary hike and arrears details explainedWith the 8th Pay Commission timeline clearer, the big question remains: when will employees see the real benefit?"
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-conflict-donald-trump-netanyahu-strait-of-hormuz-lebanon-uae-dubai-gulf-iraq-west-asia-2886676-2026-03-25",
+      "headline": "Live: Get serious before it's too late, Trump warns Iran over truce planUS-Israel-Iran War Live Updates: In the fourth week of the conflict, Washington has sent a 15-point truce proposal to Tehran aimed at ending hostilities in the Middle East. The US is also pushing for a month-long ceasefire to facilitate negotiations. Iran says it is reviewing the proposal but maintains that no formal talks with Washington are underway. With Iran's military dismissing former US President Donald Trump's claims of ongoing negotiations, the likelihood of Tehran accepting any deal that compromises its nuclear programme appears slim. Meanwhile, hostilities continue unabated, with Israel launching fresh airstrikes targeting multiple locations in Tehran on Wednesday. In response, Iran has carried out retaliatory strikes on US and Israeli military bases in the Gulf region. Follow all the latest updates on the ongoing Middle East conflict on IndiaToday.in."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bangalore-medical-college-professor-proposes-to-student-assault-incident-nelamangala-video-2887318-2026-03-26",
+      "headline": "Video: Professor proposes to student inside classroom, she slaps him with slipperA professor at a medical college near Bengaluru was allegedly thrashed by students after he publicly proposed to a student during class, leading to a heated confrontation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-iran-supreme-leader-winning-war-leadership-fear-killed-negotiations-talks-2887201-2026-03-26",
+      "headline": "Trump claims Iran proposed making him Supreme Leader: I said, 'No, thank you'US President Donald Trump made the extraordinary claim that Iran's leadership had informally floated the idea of him becoming the Islamic Republic's next Supreme Leader, but he turned them down."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-american-air-campaign-usaf-16-aircraft-lost-radar-sites-hit-thaad-f35-f15-kc135-mq9b-reaper-2887294-2026-03-26",
+      "headline": "16 US aircraft lost in Iran war, radar defences ripped openAs the US-Israel-Iran war nears its first month, American air losses are rising. Over the course of the conflict, the US has lost at least 16 aircraft, with several more damaged, while key radar sites have also been hit. Here's what we know."
     },
     {
       "sentiment": "positive",
@@ -240,9 +260,9 @@
       "headline": "Hormuz opens for India: Iran says 5 'friendly nations' won't face blockadeIn an interview with Iranian state TV, Abbas Araghchi said that the Strait of Hormuz is not entirely closed, as several friendly nations are allowed to pass through."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/bangalore-medical-college-professor-proposes-to-student-assault-incident-nelamangala-video-2887318-2026-03-26",
-      "headline": "Video: Professor proposes to student inside classroom, she slaps him with slipperA professor at a medical college near Bengaluru was allegedly thrashed by students after he publicly proposed to a student during class, leading to a heated confrontation."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/vande-bharat-passenger-finds-worms-in-curd-food-irctc-fined-rs-10-lakh-after-complaint-video-2887260-2026-03-26",
+      "headline": "Vande Bharat passenger finds worms in food, IRCTC fined Rs 10 lakh after complaintThe incident came to light after Ritesh Kumar Singh recorded a video shortly after being served his meal on the Patna\u2013Tatanagar Vande Bharat Express on March 15. "
     },
     {
       "sentiment": "positive",
@@ -260,14 +280,9 @@
       "headline": "More ODIs for Virat and Rohit as BCCI announces 2026-27 home season scheduleThe BCCI announced the schedule for the senior men's team's 2026-27 home season on Thursday, 26 March. A total of nine ODIs will be played in this period, offering fans ample opportunities to watch Virat Kohli and Rohit Sharma in action."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/vande-bharat-passenger-finds-worms-in-curd-food-irctc-fined-rs-10-lakh-after-complaint-video-2887260-2026-03-26",
-      "headline": "Vande Bharat passenger finds worms in food, IRCTC fined Rs 10 lakh after complaintThe incident came to light after Ritesh Kumar Singh recorded a video shortly after being served his meal on the Patna\u2013Tatanagar Vande Bharat Express on March 15. "
-    },
-    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-conflict-donald-trump-netanyahu-strait-of-hormuz-lebanon-uae-dubai-gulf-iraq-west-asia-2886676-2026-03-25",
-      "headline": "Live: Land warfare will be more dangerous and costly for enemy, warns IranUS-Israel-Iran War Live Updates: In the fourth week of the conflict, Washington has sent a 15-point truce proposal to Tehran aimed at ending hostilities in the Middle East. The US is also pushing for a month-long ceasefire to facilitate negotiations. Iran says it is reviewing the proposal but maintains that no formal talks with Washington are underway. With Iran's military dismissing former US President Donald Trump's claims of ongoing negotiations, the likelihood of Tehran accepting any deal that compromises its nuclear programme appears slim. Meanwhile, hostilities continue unabated, with Israel launching fresh airstrikes targeting multiple locations in Tehran on Wednesday. In response, Iran has carried out retaliatory strikes on US and Israeli military bases in the Gulf region. Follow all the latest updates on the ongoing Middle East conflict on IndiaToday.in."
+      "url": "https://www.indiatoday.in/auto/reviews/story/river-indie-review-first-ride-is-this-really-an-suv-in-scooter-clothing-2887231-2026-03-26",
+      "headline": "River Indie review, first ride: Is this really an SUV in scooter clothingThe River Indie stands out as a distinctive offering in the electric scooter market. While most manufacturers highlight performance as their primary USP, River positions its scooter as the SUV of the segment, a claim that immediately sparks curiosity."
     },
     {
       "sentiment": "positive",
@@ -281,28 +296,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/reviews/story/river-indie-review-first-ride-is-this-really-an-suv-in-scooter-clothing-2887231-2026-03-26",
-      "headline": "River Indie review, first ride: Is this really an SUV in scooter clothingThe River Indie stands out as a distinctive offering in the electric scooter market. While most manufacturers highlight performance as their primary USP, River positions its scooter as the SUV of the segment, a claim that immediately sparks curiosity."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/yami-gautam-dhurandhar-2-the-revenge-cameo-a-smart-nod-to-uri-and-haq-2887117-2026-03-26",
       "headline": "Yami Gautam's Dhurandhar 2 cameo: A smart nod to Uri and HaqYami Gautam's short cameo in Dhurandhar: The Revenge has grabbed viewers' attention because it reminds them of her earlier roles. From the name \"Shazia Bano\" to the undercover nurse angle, the scene brings back memories of Haq and Uri: The Surgical Strike."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/protests-in-bengal-basirhat-as-names-of-all-muslim-voters-deleted-from-one-booth-2887242-2026-03-26",
-      "headline": "340 Muslim voters under scrutiny deleted from Bengal booth, BLO also in listOne of the affected voters, Kajirul Mondal, pointed out that although the Election Commission requires only one of eleven valid documents, many submitted three or four, yet their names were still deleted."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/congress-leaders-defections-bjp-assam-pradyut-bordoloi-elections-2887111-2026-03-26",
-      "headline": "From Congress-mukt Bharat to Congress-yukt BJP?Congress MPs and MLAs switching sides just before elections is a script that is so familiar that it barely surprises anymore. Over the past decade, over 200 MLAs and MPs have joined the BJP, with Congress accounting for around 40% of the defectors. It is not merely the decline of one party and the rise of another. It is something more layered: the absorption of a political ecosystem. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bjp-parvesh-varma-accuses-arvind-kejriwal-lavish-sheesh-mahal-rahman-dakait-dhurandhar-2887301-2026-03-26",
-      "headline": "Watch: Parvesh Verma's 'Rahman Dakait' dig at Kejriwal during Sheeshmahal tourBJP leader Parvesh Verma escalated his attack on Arvind Kejriwal by showcasing the former CM's residence as a lavish 'Sheesh Mahal', calling him Delhi's Rahman Dakait, who looted public money. "
+      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/blood-diamonds-fund-wars-child-labour-illicit-diamond-trade-2887342-2026-03-26",
+      "headline": "How blood diamonds became secret war currency, and trapped children in minesBlood diamonds are more than rare gemstones. Mined in conflict zones and sold through hidden networks, they have funded wars, armed militias and relied on child labour. As global tensions rise again, here's how diamonds became part of the machinery of conflict, and why the debate keeps returning during wars."
     },
     {
       "sentiment": "positive",
@@ -311,16 +311,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rcb-sold-value-vijay-mallya-ipl-2026-2887204-2026-03-26",
-      "headline": "Madness paid off: Vijay Mallya on RCB's Rs 450 crore to Rs 16,500 crore journeyIPL 2026: Former Royal Challengers Bengaluru owner Vijay Mallya took a victory lap on X after the team was sold for Rs 16,500 crore. Mallya revealed that he had originally bought the franchise for Rs 450 crore, an investment that has multiplied to 37 times its original value."
+      "url": "https://www.indiatoday.in/india/story/bjp-parvesh-varma-accuses-arvind-kejriwal-lavish-sheesh-mahal-rahman-dakait-dhurandhar-2887301-2026-03-26",
+      "headline": "Watch: Parvesh Verma's 'Rahman Dakait' dig at Kejriwal during Sheeshmahal tourBJP leader Parvesh Verma escalated his attack on Arvind Kejriwal by showcasing the former CM's residence as a lavish 'Sheesh Mahal', calling him Delhi's Rahman Dakait, who looted public money. "
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/rahul-gandhi-praises-kerala-nurse-care-sonia-gandhi-hospitalisation-kerala-election-rally-congress-udf-2887199-2026-03-26",
-      "headline": "Rahul Gandhi shares emotional Kerala story after mother Sonia hospitalisedRahul Gandhi struck an emotional chord at a poll rally in Kerala, describing how a nurse's quiet, tireless care through the night came to symbolise for him the enduring \"spirit of Keralam\"."
+      "url": "https://www.indiatoday.in/elections/assembly/story/protests-in-bengal-basirhat-as-names-of-all-muslim-voters-deleted-from-one-booth-2887242-2026-03-26",
+      "headline": "340 Muslim voters under scrutiny deleted from Bengal booth, BLO also in listOne of the affected voters, Kajirul Mondal, pointed out that although the Election Commission requires only one of eleven valid documents, many submitted three or four, yet their names were still deleted."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/rodri-vinicius-jr-rift-ballon-dor-real-madrid-transfer-2887358-2026-03-26",
+      "headline": "Rodri denies feud with Vinicius Jr, open to La Liga transfer Manchester City midfielder Rodri denies any rift with Vin\u00edcius Junior after the Ballon d'Or controversy and hints at a possible move to Madrid, potentially in La Liga, as his Manchester City contract nears expiry."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/border-gavaskar-trophy-2027-five-test-series-india-vs-australia-schedule-2887331-2026-03-26",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rcb-sold-value-vijay-mallya-ipl-2026-2887204-2026-03-26",
-      "headline": "Madness paid off: Vijay Mallya on RCB's Rs 450 crore to Rs 16,500 crore journey IPL 2026: Former Royal Challengers Bengaluru owner Vijay Mallya took a victory lap on X after the team was sold for Rs 16,500 crore. Mallya revealed that he had originally bought the franchise for Rs 450 crore, an investment that has multiplied to 37 times its original value."
+      "headline": "Madness paid off: Vijay Mallya on RCB's Rs 450 crore to Rs 16,500 crore journeyIPL 2026: Former Royal Challengers Bengaluru owner Vijay Mallya took a victory lap on X after the team was sold for Rs 16,500 crore. Mallya revealed that he had originally bought the franchise for Rs 450 crore, an investment that has multiplied to 37 times its original value."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/laxman-sivaramakrishnan-racism-details-india-teammates-sunil-gavaskar-2886842-2026-03-25",
       "headline": "Dark chocolate for dark boy: L Sivaramakrishnan says he faced racism from teammatesLaxman Sivaramakrishnan revealed how teenage encounters with racism and systemic bias shattered his confidence, offering a haunting new perspective on why one of India's greatest bowling prodigies saw his career unravel."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/liam-livingstone-rob-key-england-selection-comeback-row-ipl-2026-2886846-2026-03-25",
-      "headline": "Livingstone still up for England selection despite explosive interview: Rob KeyRob Key said that Liam Livingstone is still under consideration for England selection despite his public outburst against the board and the current team management. Livingstone has been out of the England setup since 2025. "
     }
   ],
   "education": [
