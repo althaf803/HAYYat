@@ -1,6 +1,16 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/commodities/video/government-cuts-excise-duty-on-petrol-diesel-amid-west-asia-war-2887888-2026-03-27",
+      "headline": "Government cuts excise duty on petrol, diesel amid West Asia warThe government has sharply cut the additional excise duty on petrol and diesel amid the West Asia conflict and rising global fuel prices."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-ends-1690-points-lower-nifty-below-22900-reliance-tumbles-over-4-2887896-2026-03-27",
+      "headline": "Sensex ends nearly 1,700 points lower, investors lose over 8.5 lakh croreThe sharp fall on Dalal Street wiped out nearly Rs 8.5 lakh crore in investor wealth, underlining the intensity of the sell-off amid rising uncertainty over the West Asia conflict."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/commodities/story/gold-price-today-rises-rs-3000-silver-up-rs-6000-should-you-buy-now-2887870-2026-03-27",
       "headline": "Gold up Rs 3,000, silver rises Rs 6,000: Should you buy now?Gold and silver prices have inched up but expert also pointed out that the macroeconomic environment is currently mixed, which is limiting the upside in gold and silver."
@@ -26,9 +36,9 @@
       "headline": "Anthropic eyes $60 billion IPO: Here's all you need to knowBeyond the headline numbers, Anthoropic's IPO could become a key test for the AI sector, revealing whether strong growth and investor optimism can outweigh rising costs and ongoing concerns around profitability."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/sensex-falls-1000-points-crude-oil-spikes-geopolitical-tensions-indian-markets-2887712-2026-03-27",
-      "headline": "Sensex crashes 1,700 points: 3 reasons why markets are falling todayThe Sensex was down over 1,150 points, or around 1.5%, hovering near 74,100 around 10:54 am, while the Nifty 50 fell close to 350 points, or about 1.5%, slipping below the 23,000 mark to around 22,960."
+      "headline": "Sensex crashes 1,700 points: 3 reasons why markets are falling todayThe Sensex ended 1,690 points, or 2.25%, lower at 73,581, while the Nifty 50 fell 478 points, or 2.05%, to 22,828. The sharp fall wiped out nearly Rs 8.5 lakh crore in investor wealth compared to the previous close, underlining the intensity of the sell-off."
     },
     {
       "sentiment": "negative",
@@ -89,19 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-timeline-clear-salary-hike-and-arrears-details-explained-2887280-2026-03-26",
       "headline": "8th Pay Commission: Timeline clear, salary hike and arrears details explainedWith the 8th Pay Commission timeline clearer, the big question remains: when will employees see the real benefit?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/dalal-street-recovery-uncertain-us-iran-conflict-talks-stall-2887245-2026-03-26",
-      "headline": "Will Dalal Street's recovery run end as US, Iran fail to end war?With domestic markets shut today, Friday's opening becomes the first real test of whether the recent rally can hold as investors react to fresh geopolitical developments and global market cues."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/nse-bse-holiday-march-26-ram-navami-stock-market-closed-open-today-mcx-timings-2026-iran-war-2887207-2026-03-26",
-      "headline": "NSE, BSE holiday: Is stock market open or closed today for Ram Navami?The Bombay Stock Exchange (BSE) and the National Stock Exchange (NSE) will remain closed on March 26 due to Ram Navami. There will be no trading activity across segments on both exchanges for the day."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shobhaa-de-hit-first-gabriella-hit-back-shots-fired-over-arjun-rampals-speech-2887872-2026-03-27",
+      "headline": "Shobhaa De hit first, Gabriella hit back: Shots fired over Arjun Rampal's speech Shobhaa De had a lot to say about Arjun Rampal invoking \"Bharat Mata Ki Jai\" at an awards ceremony. Turns out, the real performance began after the awards ended, with his partner Gabriella Demetriades entering the spotlight. "
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/never-in-two-minds-aamir-khan-says-ott-was-always-the-plan-for-sitaare-zameen-par-2887818-2026-03-27",
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/rakesh-bedi-arjun-rampal-gaurav-gera-how-dhurandhar-reinvents-familiar-faces-2887485-2026-03-27",
       "headline": "Rakesh Bedi, Arjun Rampal, Gaurav Gera: How Dhurandhar reinvents familiar faces What's really heartening about the Dhurandhar franchise is how it's quietly giving a second wind to several seasoned actors who had been pushed to the sidelines in recent years. Instead of relying only on fresh faces or big stars, the films have smartly tapped into experienced talent. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/the-end-of-oak-street-trailer-anne-hathaway-ewan-mcgregor-lead-eerie-sci-fi-drama-2887661-2026-03-27",
-      "headline": "The End of Oak Street trailer: Anne Hathaway, Ewan McGregor lead eerie sci-fi drama The trailer of The End of Oak Street, starring Anne Hathaway and Ewan McGregor, offers a glimpse into a mysterious sci-fi story set in a strange new world. The film will release in August this year."
     }
   ],
   "general news": [
@@ -211,13 +211,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/iran-warns-hotels-sheltering-american-soldiers-us-military-bases-strikes-2887841-2026-03-27",
-      "headline": "Gulf hotels housing US troops forced into hiding to be targets, Iran warnsUS soldiers who have been forced into hiding in hotels across the Gulf after strikes on military sites have come in Iran's crosshairs. Iran's military has now warned that hotels sheltering American troops would be targeted as well. "
-    },
-    {
-      "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/commodities/story/excise-duty-cut-petrol-diesel-prices-government-relief-oil-companies-crude-costs-2887698-2026-03-27",
       "headline": "Will petrol, diesel prices fall after government's excise duty cut?The government has sharply reduced excise duty on petrol and diesel. Does this mean retail fuel prices will fall? Here's all you need to know."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-signature-to-appear-on-all-new-us-currency-in-historic-shift-ending-165-year-tradition-2887655-2026-03-27",
+      "headline": "Trump signature to appear on all new US currency in historic shiftThe move also breaks with a 165-year tradition by removing the Treasurer of the United States' signature from federal currency for the first time since the system began in 1861.\r\n"
     },
     {
       "sentiment": "positive",
@@ -230,9 +230,9 @@
       "headline": "Live: We'll defend ourselves, Iran's Abbas Araghchi says amid escalating conflictUS-Israel-Iran War Live Updates: The Middle East conflict showed no signs of easing as fresh strikes were reported in Iran, Israel and Lebanon. Israel struck key infrastructure at multiple locations inside Iran, while Iranian missiles targeted not just Israel but also the UAE. At least two people were killed in the UAE from the debris of an intercepted missile. Israel also claimed it killed Alireza Tangsiri, the commander of Iran's IRGC navy, in a strike. Israel also intensified operations in Lebanon. On the diplomatic front, US President Donald Trump said Iran's leaders are begging to make a deal, while warning Washington could escalate further if needed. He also halted strikes on Iran's energy sites until April 6. The US has put forward a 15-point peace plan, with Pakistan acting as a mediator, but Iran has rejected the proposal as \"one-sided and unfair\". Follow all the latest updates on the ongoing Middle East conflict on indiatoday.in."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-signature-to-appear-on-all-new-us-currency-in-historic-shift-ending-165-year-tradition-2887655-2026-03-27",
-      "headline": "Trump signature to appear on all new US currency in historic shiftThe move also breaks with a 165-year tradition by removing the Treasurer of the United States' signature from federal currency for the first time since the system began in 1861.\r\n"
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-warns-hotels-sheltering-american-soldiers-us-military-bases-strikes-2887841-2026-03-27",
+      "headline": "Gulf hotels housing US troops forced into hiding to be targets, Iran warnsUS soldiers who have been forced into hiding in hotels across the Gulf after strikes on military sites have come in Iran's crosshairs. Iran's military has now warned that hotels sheltering American troops would be targeted as well. "
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/interactive/story/time-tide-and-tamil-part-37-1996-summer-karunanidhi-springs-jayalalithaa-winter-and-legal-chills-2887520-2026-03-27",
+      "headline": "Karunanidhi Springs, Jayalalithaa's Winter & Legal Chills | Part 37"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-war-trump-deadline-ceasefire-us-troops-kharg-island-strait-of-hormuz-2887433-2026-03-27",
       "headline": "Trump extends Iran pause but US military build-up tells another storyDonald Trump has extended the pause in attacking Iran's energy facilities by 10 days. Such a large-hearted gesture by Trump has not only taken Iran by surprise, but has, at the same time, made it sceptical whether it was a ruse to buy time to amass thousands of additional troops near Tehran. However, several experts have predicted Saturday to be D-day, with a high likelihood that the US will put boots on the ground. "
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/news-analysis/story/bengaluru-professor-proposes-student-mid-lecture-viral-video-2887492-2026-03-27",
+      "headline": "The old man and the she: Why older men pursue far younger womenA viral video captures a professor proposing to a student during class, raising discussions on classroom behaviour and societal dynamics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shobhaa-de-hit-first-gabriella-hit-back-shots-fired-over-arjun-rampals-speech-2887872-2026-03-27",
+      "headline": "Shobhaa De hit first, Gabriella hit back: Shots fired over Arjun Rampal's speechShobhaa De had a lot to say about Arjun Rampal invoking \"Bharat Mata Ki Jai\" at an awards ceremony. Turns out, the real performance began after the awards ended, with his partner Gabriella Demetriades entering the spotlight. "
     },
     {
       "sentiment": "positive",
@@ -255,14 +270,19 @@
       "headline": "Indian football coach and players denied entry into Kochi StadiumIndia's Asian Cup qualifier build-up was disrupted after coach Khalid Jamil and players were denied entry to Kochi stadium over a payment delay. The incident halted their scheduled pre-match press conference."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/sensex-falls-1000-points-crude-oil-spikes-geopolitical-tensions-indian-markets-2887712-2026-03-27",
-      "headline": "Sensex crashes 1,700 points: 3 reasons why markets are falling todayThe Sensex was down over 1,150 points, or around 1.5%, hovering near 74,100 around 10:54 am, while the Nifty 50 fell close to 350 points, or about 1.5%, slipping below the 23,000 mark to around 22,960."
+      "headline": "Sensex crashes 1,700 points: 3 reasons why markets are falling todayThe Sensex ended 1,690 points, or 2.25%, lower at 73,581, while the Nifty 50 fell 478 points, or 2.05%, to 22,828. The sharp fall wiped out nearly Rs 8.5 lakh crore in investor wealth compared to the previous close, underlining the intensity of the sell-off."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/news-analysis/story/bengaluru-professor-proposes-student-mid-lecture-viral-video-2887492-2026-03-27",
-      "headline": "The old man and the she: Why older men pursue far younger womenA viral video captures a professor proposing to a student during class, raising discussions on classroom behaviour and societal dynamics."
+      "url": "https://www.indiatoday.in/elections/assembly/story/aiadmk-second-list-tamil-nadu-assembly-polls-candidates-2887901-2026-03-27",
+      "headline": "AIADMK releases 2nd list of 127 candidates, DMK claims internal riftAIADMK on Thursday released its second list of 127 candidates for the Tamil Nadu Assembly polls, taking its total tally to 150 so far. The DMK was quick to react, claiming the selections expose infighting and a \"shadow war\" within the party."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/bengal-assembly-polls-2024-fish-controversy-bjp-endorses-non-vegetarian-food-habits-2887865-2026-03-27",
+      "headline": "'Maach' ado about nothing: How Bengal leaders are fishing for votesIn multiple interviews, rallies and posts over the past few days, senior BJP leaders have either publicly endorsed non-vegetarian food habits or directly responded to allegations that the party would restrict them.\u00a0"
     },
     {
       "sentiment": "positive",
@@ -281,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bengal-assembly-polls-2024-fish-controversy-bjp-endorses-non-vegetarian-food-habits-2887865-2026-03-27",
-      "headline": "'Maach' ado about nothing: How Bengal leaders are fishing for votesIn multiple interviews, rallies and posts over the past few days, senior BJP leaders have either publicly endorsed non-vegetarian food habits or directly responded to allegations that the party would restrict them.\u00a0"
+      "url": "https://www.indiatoday.in/trending-news/story/miss-grand-thailand-contestant-teeth-fall-out-stage-she-calmly-fixes-them-continues-video-2887739-2026-03-27",
+      "headline": "Beauty pageant contestant's teeth fall out on stage, she calmly fixes them, continuesMiss Grand Thailand contestant Kamolwan Chanago was delivering her introduction when the incident briefly disrupted her time on stage, as it unfolded in front of judges and a live audience. "
     },
     {
       "sentiment": "positive",
@@ -298,26 +318,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/rupee-record-low-oil-prices-capital-outflows-impact-india-economy-2887823-2026-03-27",
       "headline": "Rupee nears 95 against US dollar: Why is it falling and how does it impact you?On Friday, it slipped past Rs 94.7 against the US dollar, its weakest level yet. That number may not seem dramatic, but it reflects pressures that have been building for weeks and are now becoming harder to ignore."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/miss-grand-thailand-contestant-teeth-fall-out-stage-she-calmly-fixes-them-continues-video-2887739-2026-03-27",
-      "headline": "Beauty pageant contestant's teeth fall out on stage, she calmly fixes them, continuesMiss Grand Thailand contestant Kamolwan Chanago was delivering her introduction when the incident briefly disrupted her time on stage, as it unfolded in front of judges and a live audience. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/us-failed-military-operations-bay-of-pigs-invasion-cuba-1961-lessons-iran-conflict-middle-east-war-2887653-2026-03-27",
-      "headline": "When the US invaded a small nation, and lost bigHistory says that military might cannot guarantee victory, especially when leaders misread a nation's resolve. Amid the US' war with Iran, let's take a look back at one of America's most humiliating defeats, in which the force it backed surrendered within 72 hours."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/5-cities-where-job-opportunities-are-growing-faster-than-salaries-is-it-a-smart-bet-educ-2887761-2026-03-27",
-      "headline": "5 cities where job opportunities are growing faster than salariesA new job map is emerging in India, and it is not centred on its biggest cities. Across Indore, Coimbatore, Jaipur, Bhubaneswar and Lucknow, hiring is expanding rapidly even as salary growth remains measured. This divergence is revealing a deeper shift where opportunity is no longer defined by the highest pay, but where jobs are growing fastest and most sustainably"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/north-bengal-battleground-bjp-trinamool-congress-assembly-elections-darjeeling-siliguri-2887775-2026-03-27",
-      "headline": "54 seats, one outcome: Tea-growing North Bengal at heart of brewing poll battleIn the tea belt of North Bengal, the political brew is once again heating up, with 54 Assembly seats set to play a decisive role in shaping the next government in West Bengal."
     }
   ],
   "sports": [
