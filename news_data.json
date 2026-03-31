@@ -200,9 +200,14 @@
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-denies-negotiations-with-us-amid-ongoing-iran-us-israel-war-since-february-28-says-only-requests-proposals-via-intermediaries-no-talks-held-2889373-2026-03-31",
+      "headline": "Only received requests, no negotiations since war began: Iran rejects Trump' claimsIran denies engaging in talks with the US as the war enters its second month, rejecting Washington's claims of progress. Conflicting narratives reveal deep mistrust, while both sides struggle to find a path toward peace.\r\n"
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/india-bound-iranian-aircraft-carrying-medical-aid-hit-by-us-mashhad-airport-iran-calls-attack-war-crime-violation-international-law-2889329-2026-03-30",
-      "headline": "US strike hits India-bound aircraft at Mashhad airport; Iran calls it war crimeThe plane was stationed at Mashhad International Airport when it was struck during the reported airstrike, disrupting the planned aid operation. The aircraft was expected to be part of efforts linked to ongoing humanitarian coordination between India and Iran."
+      "headline": "US strike hits India-bound aircraft at Mashhad airport, Iran calls it war crimeThe plane was stationed at Mashhad International Airport when it was struck during the reported airstrike, disrupting the planned aid operation. The aircraft was expected to be part of efforts linked to ongoing humanitarian coordination between India and Iran."
     },
     {
       "sentiment": "positive",
@@ -211,13 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-puts-face-iran-talks-us-negotiating-with-parliamentary-speaker-bagher-ghalibaf-2889357-2026-03-31",
-      "headline": "Trump puts a face to Iran talks, says US negotiating with parliamentary speakerThe US President said Washington would soon determine whether Iran's Parliament Speaker Mohammad Bagher Ghalibaf is willing to engage with the administration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/why-didnt-tribals-grow-under-you-amit-shah-attacks-congress-says-modi-govt-behind-end-of-naxalism-2889202-2026-03-30",
-      "headline": "Why didn't tribals grow? Amit Shah shreds Congress, says Modi govt ended NaxalismNaxalism is in its \"last breath\" and has nearly been wiped out under the Narendra Modi-led government, Home Minister Amit Shah said, while also accusing the Congress of sympathising with Maoist elements."
+      "url": "https://www.indiatoday.in/world/story/israel-passes-death-penalty-law-palestinians-deadly-attacks-military-courts-2889370-2026-03-31",
+      "headline": "Israel passes death penalty law for Palestinians convicted of lethal attacksIsrael's new law mandates death penalty for Palestinians convicted in military courts, sparking widespread criticism and calls for resistance."
     },
     {
       "sentiment": "positive",
@@ -226,18 +226,58 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-puts-face-iran-talks-us-negotiating-with-parliamentary-speaker-bagher-ghalibaf-2889357-2026-03-31",
+      "headline": "Trump puts a face to Iran talks, says US negotiating with parliamentary speakerThe US President said Washington would soon determine whether Iran's Parliament Speaker Mohammad Bagher Ghalibaf is willing to engage with the administration."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/lpg-shortage-india-middle-east-war-fuel-crisis-indane-asked-me-to-have-patience-png-iran-war-2888927-2026-03-30",
+      "headline": "Indane asked me to have patience. Now, I am gameMy LPG supplier sent me a terse message amid the war in the Middle East. But the message from fellow Indians that I got on a short driving trip was one of resilience and hope."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/why-didnt-tribals-grow-under-you-amit-shah-attacks-congress-says-modi-govt-behind-end-of-naxalism-2889202-2026-03-30",
+      "headline": "Why didn't tribals grow? Amit Shah shreds Congress, says Modi govt ended NaxalismNaxalism is in its \"last breath\" and has nearly been wiped out under the Narendra Modi-led government, Home Minister Amit Shah said, while also accusing the Congress of sympathising with Maoist elements."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/hailstorm-blankets-pune-in-white-whats-driving-the-sudden-rain-in-maharashtra-2889165-2026-03-30",
+      "headline": "Hailstorm blankets Pune: Why is it raining so heavily in Maharashtra?The weather shift is linked to a combination of moisture incursion from the Arabian Sea and instability in the lower atmosphere."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/heavy-rain-hailstorms-to-hit-india-as-western-disturbance-hits-on-tuesday-imd-2889183-2026-03-30",
+      "headline": "Heavy rain, hailstorms on Tuesday as western disturbance hits IndiaUnder the influence of these systems, isolated heavy rainfall is likely over the Kashmir Valley, while hailstorms are forecast across northwest India on March 30 and over central and eastern India on March 31."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-tension-strait-of-hormuz-haifa-oil-refinery-hormuz-2889354-2026-03-31",
+      "headline": "Live: Saudi intercepts 3 ballistic missiles launched toward Riyadh provinceUS-Israel-Iran War Live Updates: As the Iran-US-Israel conflict intensifies, multiple flashpoints are emerging across the region, signalling a dangerous escalation. White House Press Secretary Karoline Leavitt said President Donald Trump is open to asking Middle Eastern allies to help finance ongoing military operations against Iran, even as Tehran insists it will not step back without compensation. Meanwhile, thousands of US Army troops from the elite 82nd Airborne Division have begun arriving in the region, deepening Washington's military footprint.  Iranian sources also claimed a Mahan Air civilian plane bound for New Delhi on a humanitarian medicines mission was struck at Mashhad airport. In Tehran, Supreme Leader Ayatollah Mojtaba Khamenei, in a fourth written statement, hailed Revolutionary Guard Navy chief Alireza Tangsiri as a brave symbol of Iran's Gulf presence. He was killed last week in a strike. Stay with IndiaToday.in for the latest and live updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-beat-csk-riyan-parag-reaction-vaibhav-sooryavanshi-guwahati-2889344-2026-03-30",
+      "headline": "How is Vaibhav doing this? RR captain amazed by youngster's power-hitting vs CSKRajasthan Royals captain Riyan Parag admitted he was left wondering \"how is he doing this?\" as teenage sensation Vaibhav Sooryavanshi blazed a breathtaking 15-ball half-century, powering RR to a commanding eight-wicket win over Chennai Super Kings in their IPL 2026 opener in Guwahati on Monday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-punjab-kings-vs-gujarat-titans-preview-predicted-xi-pitch-report-2889057-2026-03-31",
+      "headline": "IPL 2026: Gill, Iyer eye T20 redemption as PBKS test GT in season openerIPL 2026: Shubman Gill and Shreyas Iyer headline a clash where both captains are eager to stamp their authority in T20 cricket. While PBKS will be keen to prove last season was no fluke, GT will look to lean on their overall balance and iron out lingering middle-order concerns."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/open-hormuz-or-will-obliterate-power-plants-oil-wells-kharg-island-trumps-fresh-warning-to-iran-amid-talks-2889142-2026-03-30",
       "headline": "Open Hormuz or will obliterate power plants, oil wells: Trump's fresh warning to IranUS President Donald Trump has once again warned Iran to make a deal and reopen the Strait of Hormuz, saying failure to do so could trigger American strikes on key infrastructure."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/spicejet-passenger-smoking-airport-ramp-offloaded-misbehaving-staff-2889337-2026-03-30",
+      "headline": "SpiceJet flyer smokes on airport ramp, misbehaves with airline staff, offloadedA SpiceJet passenger was offloaded and handed over to police after he was caught smoking on an airport ramp and misbehaving with staff. A viral video showing his misconduct surfaced online."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-army-82nd-airborne-division-deploys-middle-east-iran-tensions-2889363-2026-03-31",
       "headline": "War footing: Thousands of US troops arrive in Middle East as Trump weighs Iran war moveThe troop build-up signals expanding US readiness, as officials weigh high-risk scenarios that could deepen involvement in the conflict and raise political and operational stakes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-tension-strait-of-hormuz-haifa-oil-refinery-hormuz-2889354-2026-03-31",
-      "headline": "Live: UAE responds as drone targets Thuraya telecom site in SharjahUS-Israel-Iran War Live Updates: As the Iran-US-Israel conflict intensifies, multiple flashpoints are emerging across the region, signalling a dangerous escalation. White House Press Secretary Karoline Leavitt said President Donald Trump is open to asking Middle Eastern allies to help finance ongoing military operations against Iran, even as Tehran insists it will not step back without compensation. Meanwhile, thousands of US Army troops from the elite 82nd Airborne Division have begun arriving in the region, deepening Washington's military footprint.  Iranian sources also claimed a Mahan Air civilian plane bound for New Delhi on a humanitarian medicines mission was struck at Mashhad airport. In Tehran, Supreme Leader Ayatollah Mojtaba Khamenei, in a fourth written statement, hailed Revolutionary Guard Navy chief Alireza Tangsiri as a brave symbol of Iran's Gulf presence. He was killed last week in a strike. Stay with IndiaToday.in for the latest and live updates."
     },
     {
       "sentiment": "positive",
@@ -247,27 +287,12 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/student-shoots-teacher-then-himself-at-texas-high-school-2889367-2026-03-31",
-      "headline": "Student shoots teacher, then himself at Texas high schoolThe police said that the student shot the teacher before turning the gun on himself. Investigators were working to understand the relationship between the student and the teacher and looking into how the firearm was obtained."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/nepal-news-balen-shah-prime-minister-bans-student-politics-nepal-gen-z-revolution-elections-2889204-2026-03-30",
-      "headline": "Balen-tine Day Surprise in Nepal. Kashto chhau, irony asksBalen Shah, the rebel, has banned rebellion. The protest singer has silenced the protest. The Gen Z icon has looked at Gen Z and said, essentially: now go study. The DJ has pulled the plug."
+      "headline": "15-year-old student shoots teacher, then himself at Texas high schoolThe police said that the student shot the teacher before turning the gun on himself. Investigators were working to understand the relationship between the student and the teacher and looking into how the firearm was obtained."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/spain-shuts-airspace-to-us-planes-linked-to-iran-strikes-denies-use-of-military-bases-too-2889093-2026-03-30",
-      "headline": "Spain shuts airspace to US planes linked to Iran war, denies military base use tooSpain has barred US military aircraft involved in strikes on Iran from using both its airspace and jointly operated bases, signalling a firm refusal to support the conflict. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/hailstorm-blankets-pune-in-white-whats-driving-the-sudden-rain-in-maharashtra-2889165-2026-03-30",
-      "headline": "Hailstorm blankets Pune: Why is it raining so heavily in Maharashtra?The weather shift is linked to a combination of moisture incursion from the Arabian Sea and instability in the lower atmosphere."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/amit-shah-lok-sabha-naxalism-political-debate-timeline-roadmap-left-extremism-speech-congress-2889321-2026-03-30",
-      "headline": "How Amit Shah built and unleashed a 90-minute takedown on Naxalism debateAmit Shah listened in silence, sharpened his arguments, and rose to unleash a calculated political offensive that would dominate the Lok Sabha for the next 90 minutes."
+      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-nightclub-fight-four-drunk-women-brawl-injured-party-2889256-2026-03-30",
+      "headline": "Video: 4 drunk women land punches, pull each other's hair outside nightclubFour women were caught on camera engaged in a violent brawl outside a nightclub after a party in Bhopal. One woman suffered injuries during the fight, but no case was registered."
     },
     {
       "sentiment": "positive",
@@ -276,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-powers-rajasthan-royals-eight-wicket-win-csk-ipl-2026-opener-2889307-2026-03-30",
-      "headline": "Sooryavanshi storm blows in Guwahati, familiar woes haunt new-look ChennaiIPL 2026, RR vs CSK: Rajasthan Royals kickstarted their campaign with a statement win as Vaibhav Sooryavanshi backed up a clinical bowling effort with a ferocious 52 in an eight-wicket thrashing of Chennai Super Kings."
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/scream-clubs-are-having-a-moment-because-were-all-barely-holding-it-together-2887275-2026-03-30",
+      "headline": "Scream clubs are having a moment because we're all barely holding it togetherIn 2026, people are ready to give in to everything and anything. From hobbies to finally getting work done, it's all a shared effort now. Screaming with strangers is one of them now."
     },
     {
       "sentiment": "positive",
@@ -286,41 +311,31 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/heavy-rain-hailstorms-to-hit-india-as-western-disturbance-hits-on-tuesday-imd-2889183-2026-03-30",
-      "headline": "Heavy rain, hailstorms on Tuesday as western disturbance hits IndiaUnder the influence of these systems, isolated heavy rainfall is likely over the Kashmir Valley, while hailstorms are forecast across northwest India on March 30 and over central and eastern India on March 31."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/elections/assembly/story/vijay-tvk-alleges-police-denial-kolathur-rally-mk-stalin-2026-assembly-elections-2889238-2026-03-30",
-      "headline": "Stalin wants another stampede: TVK's dig over no police deployment at Vijay's rallyTVK alleged that MK Stalin deliberately withheld police deployment at Vijay's Kolathur rally to trigger a Karur-like stampede and obstruct its campaign. "
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lpg-shortage-india-middle-east-war-fuel-crisis-indane-asked-me-to-have-patience-png-iran-war-2888927-2026-03-30",
-      "headline": "Indane asked me to have patience. Now, I am gameMy LPG supplier sent me a terse message amid the war in the Middle East. But the message from fellow Indians that I got on a short driving trip was one of resilience and hope."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/scream-clubs-are-having-a-moment-because-were-all-barely-holding-it-together-2887275-2026-03-30",
-      "headline": "Scream clubs are having a moment because we're all barely holding it togetherIn 2026, people are ready to give in to everything and anything. From hobbies to finally getting work done, it's all a shared effort now. Screaming with strangers is one of them now."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/hari-singh-rally-driver-gypsy-king-madlives-speed-boat-accident-body-search-raymond-md-2889043-2026-03-30",
-      "headline": "No trace of rally icon Hari Singh after Maldives crash; family holds final prayersMaldivian authorities conducted a massive eight-day search for Hari Singh following the speedboat accident, but no trace of him was found."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/balen-shah-nepal-prime-minister-bans-student-politics-reforms-education-arrests-rivals-2888977-2026-03-30",
-      "headline": "Campus politics ban, KP Oli arrest: 3 days into office, Balen Shah shakes up NepalBalen Shah, who stormed to power on the back of a Gen Z revolution, has dived headfirst into major political and institutional reforms, signalling a tenure as disruptive as his unconventional rise to Nepal's top job."
-    },
-    {
-      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/man-murders-girlfriend-in-gruesome-attack-with-knives-chops-body-into-3-parts-stores-in-freezer-in-visakhapatnam-2888976-2026-03-30",
       "headline": "Married Navy staffer kills lover, chops body into 3 parts, stores in freezerA private meeting, a violent fallout, and a crime that unfolded behind closed doors. What police found inside the flat, and what the accused did after, has left a city shaken."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/mohammad-tahir-anwar-death-pakistan-jaish-e-mohammed-funeral-bahawalpur-2889359-2026-03-31",
+      "headline": "Jaish chief Masood Azhar's brother dies under mysterious circumstances in PakistanTahir Anwar was closely associated with Jaish-e-Mohammed and had been active in the outfit's operations for years. His death was confirmed through the group's official channel, which said his funeral would be held late Monday night at Jamia Masjid Usman Wali in Bahawalpur."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shaheen-afridi-fined-lahore-qalandars-psl-security-breach-2889372-2026-03-31",
+      "headline": "More chaos in PSL: Shaheen Afridi fined for breaching security protocol Lahore Qalandars impose strict fine on Afridi to uphold PSL security standards"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-vs-csk-vaibhav-sooryavanshi-guwahati-analysis-2889371-2026-03-31",
+      "headline": "Second-season syndrome? Vaibhav Sooryavanshi is a glitch in the matrix RR vs CSK: Conventional wisdom says a sophomore slump is inevitable for young cricketing sensations. But as his latest blitz against Chennai Super Kings in IPL 2026 shows, Vaibhav Sooryavanshi is defying that notion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-punjab-kings-vs-gujarat-titans-preview-predicted-xi-pitch-report-2889057-2026-03-31",
+      "headline": "IPL 2026: Gill, Iyer eye T20 redemption as PBKS test GT in season opener IPL 2026: Shubman Gill and Shreyas Iyer headline a clash where both captains are eager to stamp their authority in T20 cricket. While PBKS will be keen to prove last season was no fluke, GT will look to lean on their overall balance and iron out lingering middle-order concerns."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-vs-csk-memes-chennai-super-kings-ms-dhoni-ruturaj-gaikwad-2889341-2026-03-30",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rr-vs-csk-live-score-ipl-2026-rajasthan-royals-chennai-super-kings-match-2889117-2026-03-30",
-      "headline": "RR vs CSK Highlights: Rajasthan Royals smash Chennai Super Kings, win by 8 wickets Rajasthan (RR) vs Chennai (CSK) Highlights, IPL 2026: Rajasthan Royals complete a dominant victory as Riyan Parag's captaincy era begins with a statement win in his hometown in Guwahati."
+      "headline": "RR vs CSK Highlights: Rajasthan Royals smash Chennai Super Kings, win by 8 wicketsRajasthan (RR) vs Chennai (CSK) Highlights, IPL 2026: Rajasthan Royals complete a dominant victory as Riyan Parag's captaincy era begins with a statement win in his hometown in Guwahati."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-ipl-2026-rajasthan-royals-opener-title-aim-2889087-2026-03-30",
-      "headline": "Vaibhav Sooryavanshi sets title goal for Rajasthan Royals after breakout season IPL 2026: Rajasthan Royals opener Vaibhav Sooryavanshi is eyeing a title-winning campaign after his breakout season, as the teenage prodigy reflects on his rise and sets his sights on leading from the front."
+      "headline": "Vaibhav Sooryavanshi sets title goal for Rajasthan Royals after breakout seasonIPL 2026: Rajasthan Royals opener Vaibhav Sooryavanshi is eyeing a title-winning campaign after his breakout season, as the teenage prodigy reflects on his rise and sets his sights on leading from the front."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/lahore-qalandars-fakhar-zaman-ban-psl-ball-tampering-2889086-2026-03-30",
-      "headline": "Fakhar Zaman guilty of ball tampering. Will Lahore Qalandars be banned from PSL? PSL: Lahore Qalandars' batter Fakhar Zaman has been charged of ball tampering by the Pakistan Cricket Board. Will he or Lahore Qalandars be banned from the league?"
+      "headline": "Fakhar Zaman guilty of ball tampering. Will Lahore Qalandars be banned from PSL?PSL: Lahore Qalandars' batter Fakhar Zaman has been charged of ball tampering by the Pakistan Cricket Board. Will he or Lahore Qalandars be banned from the league?"
     },
     {
       "sentiment": "positive",
@@ -460,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-beat-kkr-wankhede-rohit-ryan-season-opener-shardul-2888823-2026-03-29",
       "headline": "Vintage Rohit Sharma shreds KKR as MI break 13-year season-opener jinxIPL 2026: Mumbai Indians rode on a vintage Rohit Sharma knock and a commanding display from Ryan Rickelton to register a dominant six-wicket win over Kolkata Knight Riders and end a 13-year wait for a winning start to their IPL campaign."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ajinkya-rahane-injury-kkr-ipl-2026-opener-mumbai-indians-2888819-2026-03-29",
-      "headline": "Ajinkya Rahane walks off injured; Rinku Singh steps in as stand-in skipperKolkata Knight Riders skipper Ajinkya Rahane was forced off the field after suffering an apparent foot injury during their IPL 2026 season opener against Mumbai Indians at the Wankhede Stadium on March 29."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/psl-security-breach-shaheen-afridi-sikandar-raza-hotel-visitors-controversy-2888813-2026-03-29",
-      "headline": "Shaheen, Raza accused of escorting visitors to hotel room, security breachPSL: Lahore Qalandar's Shaheen Shah Afridi and Sikandar Raza have been alleged to have breached Pakistan Super League security protocols after reportedly escorting unauthorised visitors to their hotel room, according to a report by ESPNcricinfo."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/premier-league-tottenham-hotspur-igor-tudor-sacking-relegation-battle-2888801-2026-03-29",
-      "headline": "Tottenham Hotspur sack interim manager Igor Tudor amid relegation threatTottenham Hotspur decided to sack interim manager Igor Tudor after a poor run of results that sees the club sit just one point above the relegation zone in the Premier League. Tudor survived for just six weeks at the helm. "
     }
   ],
   "education": [
