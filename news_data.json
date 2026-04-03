@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/your-friends-and-neighbors-s2-first-impression-slick-sharp-and-slightly-stretched-2891399-2026-04-03",
+      "headline": "Your Friends and Neighbors S2 first impression: Slick, sharp and slightly stretched Jon Hamm's Andrew \"Coop\" Cooper is once again back in the second season of Your Friends and Neighbors. The arrival of James Marsden injects fresh energy in a cocktail of existential dread and dark comedy."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/mukesh-chhabra-says-3-major-actors-said-no-to-akshaye-khannas-role-in-dhurandhar-2891357-2026-04-03",
       "headline": "Mukesh Chhabra says 3 major actors said no to Akshaye Khanna's role in Dhurandhar Casting director Mukesh Chhabra shared insights into the casting challenges for Aditya Dhar's Dhurandhar (2025). He opened up on the actors who turned down Akshaye Khanna's Rehman Dakait role."
     },
@@ -191,18 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/xo-kitty-season-3-review-jenny-han-netflix-series-kitty-song-covey-min-ho-moon-anna-cathcart-sang-heon-lee-2891057-2026-04-03",
       "headline": "XO, Kitty 3 review: Jenny Han's series needed a little bit\u2026more of MooncoveyRelease Date:Thu Apr 02, 2026 XO, Kitty Season 3 follows Kitty's senior year as she navigates love, friendships, and life-changing decisions. It is set against the backdrop of new beginnings and returning relationships."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sonam-kapoor-shares-gratitude-note-after-welcoming-second-child-thanks-hospital-staff-2891048-2026-04-03",
-      "headline": "Sonam Kapoor shares gratitude note after welcoming second child Sonam Kapoor shared the first glimpse of her newborn son and thanked the team at HN Reliance Hospital for their care. Sonam and her husband Anand Ahuja welcomed their second son on March 29."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/earthquake-tremors-felt-in-delhi-ncr-north-india-2891394-2026-04-03",
-      "headline": "5.9 earthquake hits Afghanistan; tremors felt in Delhi-NCR, North IndiaStrong earthquake tremors were felt across Delhi-NCR and several parts of North India around 9:50 pm on Friday."
+      "headline": "5.9 earthquake hits Afghanistan; tremors felt in Delhi-NCR, North IndiaStrong earthquake tremors were felt across Delhi-NCR and several parts of North India around 9.50 pm on Friday."
     },
     {
       "sentiment": "positive",
@@ -232,7 +232,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-conflict-strait-of-hormuz-ceasefire-donald-trump-2890414-2026-04-02",
-      "headline": "Live: Trump briefed on reports about US jet shot down over IranUS-Israel-Iran War Live Updates: The Iran-US-Israel conflict is intensifying, with tensions spreading across the region and new flashpoints emerging. Iran says the war will continue until its enemies face \"humiliation\" and \"surrender,\" warning against any US ground invasion, while also claiming unverified strikes on the USS Abraham Lincoln and US drone units at Ali Al Salem Air Base. US President Donald Trump said Iran's largest bridge had been hit and urged Tehran to reach a deal \"before it is too late,\" as US and Israeli attacks intensified, targeting sites in Tehran and key infrastructure. Despite Trump's claim that Iran sought a ceasefire, Tehran has denied it, with the IRGC adding that the Strait of Hormuz will remain closed to its enemies. Iran says more than 2,000 people have been killed and over 26,000 wounded since February 28. Stay with IndiaToday.in for the latest and live updates."
+      "headline": "Live: Pentagon email says US aircraft shot down in Middle EastUS-Israel-Iran War Live Updates: The Iran-US-Israel conflict is intensifying, with tensions spreading across the region and new flashpoints emerging. Iran says the war will continue until its enemies face 'humiliation' and 'surrender,' warning against any US ground invasion, while also claiming unverified strikes on the USS Abraham Lincoln and US drone units at Ali Al Salem Air Base. US President Donald Trump said Iran's largest bridge had been hit and urged Tehran to reach a deal \"before it is too late,\" as US and Israeli attacks intensified, targeting sites in Tehran and key infrastructure. Despite Trump's claim that Iran sought a ceasefire, Tehran has denied it, with the IRGC adding that the Strait of Hormuz will remain closed to its enemies. Iran says more than 2,000 people have been killed and over 26,000 wounded since February 28. Stay with IndiaToday.in for the latest and live updates."
     },
     {
       "sentiment": "negative",
@@ -247,7 +247,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/csk-vs-pbks-live-score-ipl-2026-chennai-super-kings-punjab-kings-match-chepauk-2891240-2026-04-03",
-      "headline": "CSK vs PBKS Live: Priyansh Arya off to aggressive start in 210-run chaseChennai (CSK) vs Punjab (PBKS) Live Score, IPL 2026: Shivam Dube smashes 13 runs in the final over to take CSK to 209/5 at the end of the innings. The game can still swing both ways but Punjab Kings will fancy their chances."
+      "headline": "CSK vs PBKS Live: Onus on Shreyas Iyer, Nehal Wadhera to lead PBKS' chase homeChennai (CSK) vs Punjab (PBKS) Live Score, IPL 2026: Punjab Kings find themselves on the backfoot after the dismissals of Priyansh Arya, Prabhsimran Singh and now Cooper Connolly. They have Shreyas Iyer still out there and he will have to see this chase through to the end."
     },
     {
       "sentiment": "negative",
@@ -369,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/csk-vs-pbks-live-score-ipl-2026-chennai-super-kings-punjab-kings-match-chepauk-2891240-2026-04-03",
-      "headline": "CSK vs PBKS Live: Mhatre, Dube send Chepauk in a frenzy, set 210-run target Chennai (CSK) vs Punjab (PBKS) Live Score, IPL 2026: Shivam Dube smashes 13 runs in the final over to take CSK to 209/5 at the end of the innings. The game can still swing both ways but Punjab Kings will fancy their chances."
+      "headline": "CSK vs PBKS Live: Onus on Shreyas Iyer to lead Punjab Kings' chase home Chennai (CSK) vs Punjab (PBKS) Live Score, IPL 2026: Punjab Kings find themselves on the backfoot after the dismissals of Priyansh Arya, Prabhsimran Singh and now Cooper Connolly. They have Shreyas Iyer still out there and he will have to see this chase through to the end."
     },
     {
       "sentiment": "positive",
