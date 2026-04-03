@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-mpc-april-iran-war-impact-on-home-loans-india-oil-prices-rupee-stock-market-2891127-2026-04-03",
+      "headline": "Markets down, rupee weak. Why Iran war may now hit your home loanThe impact of Iran war has not been limited to Dalal Street. The rupee has also come under pressure as oil prices moved higher. Now, the ripple effect of the conflict could reach households, especially those with home loans."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/iran-war-market-signals-ship-insurance-premiums-oil-prices-supply-timelines-investors-2891085-2026-04-03",
       "headline": "Iran war hit your portfolio? Track these 4 signals to stay ahead on Dalal StreetFor investors, the bigger challenge is not just falling markets, but the confusion around what to track. Headlines are changing rapidly, with mixed signals on escalation, oil prices and supply disruptions. This makes it difficult to take clear investment decisions."
     },
@@ -94,18 +99,13 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/india-exempts-customs-duty-on-40-petrochemicals-amid-west-asia-conflict-2890489-2026-04-02",
       "headline": "Government waives customs duty on key petrochemical imports amid West Asia warThe Finance Ministry has reduced duty to nil on 40 petrochemical products, with the exemption coming into effect from April 2 and remaining in force till June 30, 2026."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-crash-sensex-nifty-down-trump-speech-iran-war-explained-2890484-2026-04-02",
-      "headline": "Sensex crashes after Trump's speech on Iran war; Rs 10 lakh crore wiped outThe stock market saw a sharp sell-off, with the Sensex falling over 1,500 points and the Nifty dropping over2%, slipping below the 22,200 mark."
     }
   ],
   "entertainment": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/dont-want-to-be-in-marriage-where-my-wife-has-to-stop-abhishek-bachchan-2891076-2026-04-03",
-      "headline": "Don't want to be in marriage where my wife has to stop...: Abhishek Bachchan Actor Abhishek Bachchan opens up about ego, masculinity, and why he rejects traditional gender roles in his marriage to Aishwarya Rai Bachchan. He also explains why he believes a partner should never have to \"stop\" for the other to feel successful."
+      "headline": "It comes from ego: Abhishek Bachchan rejects gender roles in marriage with Aishwarya Actor Abhishek Bachchan opened up about ego, masculinity, and why he rejected traditional gender roles in his marriage to Aishwarya Rai Bachchan. He also explained why he believes a partner should never have to \"stop\" for the other to feel successful."
     },
     {
       "sentiment": "positive",
@@ -201,6 +201,16 @@
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-news-middle-east-war-regime-change-not-in-theran-trump-cabinet-purge-us-armed-forces-purge-donald-trump-pete-hegseth-2891074-2026-04-03",
+      "headline": "Not Iran, Trump's USA is seeing a regime changeThe US launched the war against Iran, promising a regime change in Tehran. Instead, a regime change might be unfolding in Washington DC. Trump is firing top officers in what looks like an escalating purge. Experts say more heads might roll soon."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iranian-crude-oil-tanker-reroutes-from-india-to-china-amid-payment-issues-middle-east-war-2891111-2026-04-03",
+      "headline": "Tanker carrying Iranian crude diverts to China after signalling IndiaAn Eswatini-flagged crude oil tanker Ping Shun, with 6 lakh barrels of Iranian oil, which was India-bound, to deliver India's first shipment in seven years, has changed course to China near Gujarat's Vadinar port."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-israeli-strike-destroys-iran-karaj-bridge-regional-tensions-middle-east-war-2891069-2026-04-03",
       "headline": "8 Gulf bridges on Iran's hit list after US attacks its biggest B1 bridgeIranian media listed key regional bridges as potential targets after US-Israeli strikes destroyed Karaj's B1 bridge, escalating tensions amid ongoing retaliatory drone and missile attacks across West Asia."
     },
@@ -208,16 +218,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/youre-afraid-to-speak-against-pm-modi-aap-hits-back-after-raghav-chadhas-video-message-against-party-2891037-2026-04-03",
       "headline": "Raised samosa issue in Parliament: AAP fires back after Raghav Chadha's attackThe rift within Aam Aadmi Party is now out in the open, with party MPs openly lashing out at Raghav Chadha for not speaking out against PM Modi. This comes a day after the party dropped Chadha as Rajya Sabha deputy leader."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-defense-secretary-pete-hegseth-asks-army-chief-randy-george-to-step-down-retire-immediately-reuters-2890943-2026-04-03",
-      "headline": "Pete Hegseth asks US Army chief Randy George to step down, retire immediatelyWhile the Pentagon has not given a reason for the firing, sources told CBS News that the move was driven by the Defence Secretary's desire for \"someone who will implement President Donald Trump's vision for the Army.\""
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-15-day-run-rs-1492-crore-box-office-collection-worldwide-still-far-behind-pushpa-2-2890998-2026-04-03",
-      "headline": "Dhurandhar 2's 15-day run: Rs 1,492 crore box office; behind Pushpa 2, Baahubali 2Dhurandhar: The Revenge has finished its two-week run at the box office, creating new records and breaking the existing ones - both globally and domestically. It is just behind Pushpa 2, Baahubali 2 and Dangal on the list of top Indian films of all-time worldwide."
     },
     {
       "sentiment": "positive",
@@ -230,9 +230,9 @@
       "headline": "Live: BJP's list for Tamil Nadu out, ex-party chief Annamalai not includedAssembly Election News 2026 Live Updates: Election campaigning across four states and one Union Territory is in full swing. The counting of votes in Tamil Nadu, Kerala, Assam, West Bengal and Puducherry will be held on May 4 (Monday). Elections have taken a curious turn in West Bengal, with the TMC alleging that voters from Bihar have been added to the state's electoral roll. In Kerala, the Congress has accused the ruling Left Front government of being the BJP's B-team. Meanwhile, the entry of Vijay-led TVK could change the electoral dynamics in Tamil Nadu, where the DMK and the AIADMK have taken turns to rule the state. In Assam, the Congress is looking to dislodge the BJP after being out of power for 10 years. On April 3, Home Minister Amit Shah will hold rallies in Assam while PM Narendra Modi will undertake a roadshow in Puducherry. Follow indiatoday.in for all the latest updates."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/iran-war-claims-to-have-hit-us-f-35-jet-second-such-claim-since-conflict-began-2891040-2026-04-03",
-      "headline": "Iran claims to have hit second F-35 jet since conflict with US & Israel beganWhile there was no independent confirmation of the claim, the Iranian military officials said that the pilot may have been killed after the jet exploded on impact in Central Iran."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-15-day-run-rs-1492-crore-box-office-collection-worldwide-still-far-behind-pushpa-2-2890998-2026-04-03",
+      "headline": "Dhurandhar 2's 15-day run: Rs 1,492 crore box office; behind Pushpa 2, Baahubali 2Dhurandhar: The Revenge has finished its two-week run at the box office, creating new records and breaking the existing ones - both globally and domestically. It is just behind Pushpa 2, Baahubali 2 and Dangal on the list of top Indian films of all-time worldwide."
     },
     {
       "sentiment": "positive",
@@ -241,38 +241,33 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dont-want-to-be-in-marriage-where-my-wife-has-to-stop-abhishek-bachchan-2891076-2026-04-03",
+      "headline": "It comes from ego: Abhishek Bachchan rejects gender roles in marriage with AishwaryaActor Abhishek Bachchan opened up about ego, masculinity, and why he rejected traditional gender roles in his marriage to Aishwarya Rai Bachchan. He also explained why he believes a partner should never have to \"stop\" for the other to feel successful."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-war-claims-to-have-hit-us-f-35-jet-second-such-claim-since-conflict-began-2891040-2026-04-03",
+      "headline": "Iran claims to have hit second F-35 jet since conflict with US, Israel beganWhile there was no independent confirmation of the claim, the Iranian military officials said that the pilot may have been killed after the jet exploded on impact in Central Iran."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-teaser-ranbir-kapoor-nitesh-tiwari-remind-predecessors-2890606-2026-04-03",
       "headline": "The good, the sub-par, the OG: Ranbir's Ramayana teaser reminds of its predecessorsRanbir Kapoor's Ramayana teaser has sparked widespread nostalgia and debate, reminding audiences of the epic's rich cinematic history from Ramanand Sagar's devotional classic to Japan's acclaimed animation and the controversial Adipurush."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/always-spoke-for-aam-aadmi-am-silenced-not-defeated-raghav-chadha-message-to-aap-after-rajya-sabha-demotion-2891001-2026-04-03",
-      "headline": "Silenced, not defeated: Raghav Chadha's video message blows the lid off AAP riftRaghav Chadha's outburst came a day after Aam Aadmi Party (AAP) replaced him as its deputy leader of the party in Rajya Sabha with Punjab MP Ashok Mittal amid buzz over his differences with the top leadership."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-compared-jesus-white-house-easter-controversy-2891054-2026-04-03",
-      "headline": "They call me king: Trump compares himself to Jesus Christ, pastor backs himAt a White House Easter lunch, Trump compared himself to Jesus Christ, a remark that was echoed and amplified by White House spiritual adviser Paula White-Cain, drawing sharp criticism."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-middle-east-conflict-strait-of-hormuz-ceasefire-donald-trump-2890414-2026-04-02",
-      "headline": "Live: Defence systems responding to Iranian missiles, drones, says UAEUS-Israel-Iran War Live Updates: The Iran-US-Israel conflict is intensifying, with tensions spreading across the region and new flashpoints emerging. Iran says the war will continue until its enemies face \"humiliation\" and \"surrender,\" warning against any US ground invasion, while also claiming unverified strikes on the USS Abraham Lincoln and US drone units at Ali Al Salem Air Base. US President Donald Trump said Iran's largest bridge had been hit and urged Tehran to reach a deal \"before it is too late,\" as US and Israeli attacks intensified, targeting sites in Tehran and key infrastructure. Despite Trump's claim that Iran sought a ceasefire, Tehran has denied it, with the IRGC adding that the Strait of Hormuz will remain closed to its enemies. Iran says more than 2,000 people have been killed and over 26,000 wounded since February 28. Stay with IndiaToday.in for the latest and live updates."
+      "headline": "Live: Debris from intercepted threat hit Habshan gas facilities, says Abu DhabiUS-Israel-Iran War Live Updates: The Iran-US-Israel conflict is intensifying, with tensions spreading across the region and new flashpoints emerging. Iran says the war will continue until its enemies face \"humiliation\" and \"surrender,\" warning against any US ground invasion, while also claiming unverified strikes on the USS Abraham Lincoln and US drone units at Ali Al Salem Air Base. US President Donald Trump said Iran's largest bridge had been hit and urged Tehran to reach a deal \"before it is too late,\" as US and Israeli attacks intensified, targeting sites in Tehran and key infrastructure. Despite Trump's claim that Iran sought a ceasefire, Tehran has denied it, with the IRGC adding that the Strait of Hormuz will remain closed to its enemies. Iran says more than 2,000 people have been killed and over 26,000 wounded since February 28. Stay with IndiaToday.in for the latest and live updates."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/rishi-sunak-congratulates-11-year-old-indian-origina-bodhana-sivanandan-england-top-female-chess-player-2891047-2026-04-03",
-      "headline": "Rishi Sunak congratulates Indian-origin chess player, 11, on England's top rankIn a post on X, Rishi Sunak shared a picture with Bodhana Sivanandan, saying that her achievement did not come as a surprise to him."
+      "url": "https://www.indiatoday.in/jobs/story/former-apple-employee-rakesh-quits-corporate-world-drives-autorickshaw-finds-purpose-educ-2891065-2026-04-03",
+      "headline": "From Apple to auto-rickshaw: How Rakesh found freedom beyond the corporate worldA former Apple and corporate professional walked away from high-paying jobs to find peace and purpose in a very different way. His Instagram reel went viral as he explained why he chose freedom over pressure."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/relationship/story/four-million-indians-on-this-extramarital-dating-app-bengaluru-leads-the-way-2890720-2026-04-02",
-      "headline": "Four million Indians on this extramarital dating app, and Bengaluru leads the wayA growing number of Indians are turning to discreet digital platforms to seek companionship, validation, or simply something missing in their existing relationships. And this is not just hearsay. Numbers are beginning to reflect that change."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/ncert-becomes-deemed-university-powers-risks-education-impact-2891051-2026-04-03",
-      "headline": "NCERT gets university status: Is this expansion or deeper control over education?NCERT is now a deemed university with powers to offer degrees and courses. While this could boost research and teacher training, the timing and recent controversies raise key questions about control, independence, and how education in India may be shaped going forward."
+      "url": "https://www.indiatoday.in/world/us-news/story/us-defense-secretary-pete-hegseth-asks-army-chief-randy-george-to-step-down-retire-immediately-reuters-2890943-2026-04-03",
+      "headline": "Pete Hegseth asks US Army chief Randy George to step down, retire immediatelyWhile the Pentagon has not given a reason for the firing, sources told CBS News that the move was driven by the Defence Secretary's desire for \"someone who will implement President Donald Trump's vision for the Army.\""
     },
     {
       "sentiment": "positive",
@@ -281,23 +276,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/always-spoke-for-aam-aadmi-am-silenced-not-defeated-raghav-chadha-message-to-aap-after-rajya-sabha-demotion-2891001-2026-04-03",
+      "headline": "Silenced, not defeated: Raghav Chadha's video message blows the lid off AAP riftRaghav Chadha's outburst came a day after Aam Aadmi Party (AAP) replaced him as its deputy leader of the party in Rajya Sabha with Punjab MP Ashok Mittal amid buzz over his differences with the top leadership."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/fashion/story/does-a-luxury-bag-made-from-dinosaur-collagen-interest-you-its-up-for-auction-2891020-2026-04-03",
       "headline": "Does a luxury handbag made from dinosaur collagen interest you? It's up for auctionWho knew that a fragment of the prehistoric past could be reimagined as a future luxury product! Although it's not without raising a few scientific eyebrows."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-strikes-iran-civilian-targets-gulf-retaliation-middle-east-war-missiles-trump-2890984-2026-04-03",
-      "headline": "Schools to hotels: How civilian sites have come under attack during Middle East warSince February 28, US-Israeli strikes in Iran and Tehran's retaliation across the Gulf nations have hit several civilian sites, including schools, hospitals, airports, and residential areas, with thousands reported dead and injured."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/raghav-chadha-removed-aap-deputy-leader-rajya-sabha-niche-issues-reddit-mantri-upper-house-social-media-2890803-2026-04-02",
-      "headline": "How Raghav Chadha brought Reddit sabha to Rajya Sabha with chai, samosaRaghav Chadha, the youngest Rajya Sabha MP, built a brand by raising issues that clicked with the urban middle-class. He debated issues in the Rajya Sabha that people generally discuss on Reddit. The AAP MP has a huge social media following."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/vijay-election-affidavit-discrepancies-pending-cases-assets-divorce-tvk-tamil-nadu-polls-ec-2891032-2026-04-03",
-      "headline": "Vijay's poll affidavits under scanner over discrepancies in pending casesDiscrepancies emerge in Vijay's poll affidavits, with conflicting disclosures on pending cases between Perambur and Tiruchy East filings, and omission of a 2025 Peravallur police case raising compliance concerns."
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/ncert-becomes-deemed-university-powers-risks-education-impact-2891051-2026-04-03",
+      "headline": "NCERT gets university status: Is this expansion or deeper control over education?NCERT is now a deemed university with powers to offer degrees and courses. While this could boost research and teacher training, the timing and recent controversies raise key questions about control, independence, and how education in India may be shaped going forward."
     },
     {
       "sentiment": "positive",
@@ -306,21 +296,36 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/tiger-woods-dui-arrest-bodycam-footage-call-donald-trump-florida-crash-2890967-2026-04-03",
-      "headline": "I was just talking with President, Tiger Woods is heard telling cops in videoTiger Woods' DUI arrest has taken a fresh turn after bodycam footage revealed he claimed to have spoken with Donald Trump moments after the crash. The golf legend has since stepped away from the sport to focus on his health."
+      "url": "https://www.indiatoday.in/world/story/donald-trump-compared-jesus-white-house-easter-controversy-2891054-2026-04-03",
+      "headline": "They call me king: Trump compares himself to Jesus Christ, pastor backs himAt a White House Easter lunch, Trump compared himself to Jesus Christ, a remark that was echoed and amplified by White House spiritual adviser Paula White-Cain, drawing sharp criticism."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/pakistan-diesel-petrol-price-hike-middle-east-conflict-oil-surge-iran-war-2890944-2026-04-03",
-      "headline": "Pakistan hit by global oil crisis, diesel prices up by 55%, petrol 42%Pakistan has sharply raised fuel prices for the second time in a month, with diesel up 54.9% and petrol up 42.7%, citing surging global oil prices amid the US-Iran conflict."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/when-saare-jahan-se-achha-echoed-in-space-as-rakesh-sharma-made-history-2891110-2026-04-03",
+      "headline": "On this day: When Rakesh Sharma took India to space 42 years agoThe mission, conducted under the Soviet Union's Intercosmos programme, was as much a diplomatic milestone as a scientific one."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/relationship/story/four-million-indians-on-this-extramarital-dating-app-bengaluru-leads-the-way-2890720-2026-04-02",
+      "headline": "Four million Indians on this extramarital dating app, and Bengaluru leads the wayA growing number of Indians are turning to discreet digital platforms to seek companionship, validation, or simply something missing in their existing relationships. And this is not just hearsay. Numbers are beginning to reflect that change."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/expect-rain-satellite-captures-1000-km-long-cloud-build-up-over-india-pakistan-2891031-2026-04-03",
       "headline": "Satellite captures 1000-km-long cloud build-up over India, PakistanThe satellite imagery shows thick, multi-layered cloud cover extending across regions including Jammu and Kashmir, Himachal Pradesh, Punjab, Haryana, and parts of Rajasthan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/tiger-woods-dui-arrest-bodycam-footage-call-donald-trump-florida-crash-2890967-2026-04-03",
+      "headline": "I was just talking with President, Tiger Woods is heard telling cops in videoTiger Woods' DUI arrest has taken a fresh turn after bodycam footage revealed he claimed to have spoken with Donald Trump moments after the crash. The golf legend has since stepped away from the sport to focus on his health."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-virat-kohli-clarity-yuvraj-singh-india-team-management-2027-odi-world-cup-2891119-2026-04-03",
+      "headline": "Rohit-Kohli deserve clarity from India management: Yuvraj Singh on 2027 WC plans Yuvraj Singh has called for clarity from India's management on Rohit Sharma and Virat Kohli's ODI futures. The former all-rounder stressed that clear planning is key ahead of the 2027 World Cup."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-pbks-preview-predicted-xi-pitch-report-weather-injury-update-2891035-2026-04-03",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/nitish-kumar-reddy-redemption-srh-vs-kkr-ipl-2026-2890936-2026-04-03",
-      "headline": "Nitish's redemption night at Eden: From injury blues to SRH hero in Kolkata Nitish Kumar Reddy overcame self-doubt and injury woes to emerge as SRH'S hero at the Eden Gardens as they beat KKR. Nitish starred with both bat and ball to change the course of the game and get the win."
+      "headline": "Nitish's redemption night at Eden: From injury blues to SRH hero in KolkataNitish Kumar Reddy overcame self-doubt and injury woes to emerge as SRH'S hero at the Eden Gardens as they beat KKR. Nitish starred with both bat and ball to change the course of the game and get the win."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/australia-zimbabwe-odi-series-world-cup-2890755-2026-04-02",
       "headline": "Australia set for first Zimbabwe visit in 8 years to prepare for ODI World CupAustralian cricket team will return to Zimbabwe for the first time in 8 years to play a 3-match ODI series. This series will act as key preparation for Australia's ODI World Cup defence."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mumbai-1-lakh-capacity-cricket-stadium-maharashtra-sports-infrastructure-2890608-2026-04-02",
-      "headline": "After Ahmedabad, India to get second 1 lakh capacity cricket stadiumMaharashtra's proposed 1 lakh-capacity stadium in the Mumbai Metropolitan Region aims to transform cricket infrastructure, boost tourism, and position the state as a global sporting hub. The initiative will be undertaken in collaboration with CIDCO and the Mumbai Cricket Association"
     }
   ],
   "education": [
