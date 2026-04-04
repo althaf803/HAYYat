@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-brings-full-bollywood-chaos-at-nmacc-bash-dances-to-gallan-goodiyan-2891494-2026-04-04",
+      "headline": "Ranveer Singh brings full Bollywood chaos at NMACC bash, dances to Gallan Goodiyan Ranveer Singh's impromptu dance with Shreya Ghoshal and Shankar Mahadevan stole the show at NMACC's third anniversary. The trio danced to the popular track, Gallan Goodiyan."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/bloodhounds-2-review-woo-do-hwans-show-lands-like-a-clean-decisive-knockout-2891482-2026-04-04",
       "headline": "Bloodhounds 2 review: Woo Do-hwan's show lands like a clean, decisive knockoutRelease Date:Fri Apr 03, 2026 Bloodhounds Season 2 returns with sharper action and stronger emotions, exploring brotherhood in the brutal world of underground boxing. The Korean thriller blends intense fights with heartfelt moments, keeping viewers hooked."
     },
@@ -191,18 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/honey-singh-postpones-sold-out-pune-concert-due-to-weather-new-date-out-2891135-2026-04-03",
       "headline": "Honey Singh postpones sold-out Pune concert due to weather, new date out Honey Singh has postponed his much-awaited Pune concert due to heavy rain and thunderstorms, as per government advisory. The concert, scheduled for April 4, has now been pushed to April 18."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/amol-parashar-female-fans-thirst-messages-social-media-safe-space-2885708-2026-04-03",
-      "headline": "Amol Parashar reflects on female fans' thirsty messages and social media space Actor Amol Parashar shared his evolving view on receiving 'thirsty messages' from female fans. He emphasises creating a safe and respectful social media space where women can openly express desire without fear of judgement."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-missiles-shooting-down-us-fighter-jets-helicopters-war-2891484-2026-04-04",
-      "headline": "How Iran is suddenly knocking US fighter jets out of the skyOver the past 24 hours, two US military aircraft were shot down, and Iran struck two Black Hawk helicopters. It punctured Donald Trump's claims of complete dominance by the US over Iran's skies. But how is Iran managing to target such advanced fighter jets?"
+      "headline": "How Iran is suddenly shooting US fighter jets out of the skyOver the past 24 hours, two US military aircraft were shot down, and Iran struck two Black Hawk helicopters. It punctured Donald Trump's claims of complete dominance by the US over Iran's skies. But how is Iran managing to target such advanced fighter jets?"
     },
     {
       "sentiment": "positive",
@@ -227,7 +227,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/elections/assembly/story/bjp-tamil-nadu-elections-annamalai-seat-allocation-decision-aiadmk-stalin-bjp-candidate-list-2891474-2026-04-04",
-      "headline": "Didn't want to contest: Annamalai on his name missing from BJP Tamil Nadu listThe clarification came a day after the BJP released its list of 27 candidates for the Tamil Nadu Assembly elections under the AIADMK-led NDA, with Annamalai's absence emerging as the biggest talking point."
+      "headline": "Wasn't denied ticket by BJP, chose not to contest Tamil Nadu polls: AnnamalaiThe clarification came a day after the BJP released its list of 27 candidates for the Tamil Nadu Assembly elections under the AIADMK-led NDA, with Annamalai's absence emerging as the biggest talking point."
     },
     {
       "sentiment": "negative",
@@ -241,8 +241,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/mounjaro-brides-glp-1-drugs-wedding-weight-loss-india-2891202-2026-04-04",
-      "headline": "Band, Baaja\u2026 and weekly injections? The rise of the Mounjaro BrideHandcrafted ByOur Editors A slimmer waist before the wedding day is nothing new. But a growing number of brides are now turning to weekly injections to get there faster, and doctors say the risks are only beginning to surface."
+      "url": "https://www.indiatoday.in/education-today/study-abroad/story/indian-students-rethink-studying-abroad-rising-visa-fees-economic-challenges-2891498-2026-04-04",
+      "headline": "The visa trap: Rising fees, risky returns shake Indian study abroad dreamRising visa fees and stricter rules are making study abroad a costlier and riskier decision for Indian students. Experts say the focus is shifting from dreams to outcomes, as families rethink return on investment, job prospects, and whether staying in India may offer a smarter, more stable career path."
     },
     {
       "sentiment": "positive",
@@ -251,13 +251,33 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iranian-parliament-speaker-mocks-us-fighter-jet-shot-down-middle-east-war-2891490-2026-04-04",
+      "headline": "Can anyone find our pilots, please?: Iran mocks US after fighter jets downedIran ridiculed the United States after American jets were downed, with Parliament Speaker Ghalibaf mocking Washington's \"no-strategy war\" and highlighting the scramble to locate missing pilots."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/april-4-india-saturday-weather-update-delhi-ncr-haryana-rajasthan-rain-hail-forecast-2891501-2026-04-04",
+      "headline": "1000-km cloud band over Delhi NCR to trigger severe hail and rain todayNorth and Central India will face severe hailstorms and intense rain today. Learn the science behind the Western Disturbance affecting Delhi NCR and Rajasthan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/mounjaro-brides-glp-1-drugs-wedding-weight-loss-india-2891202-2026-04-04",
+      "headline": "Band, Baaja\u2026 and weekly injections? The rise of the Mounjaro BrideHandcrafted ByOur Editors A slimmer waist before the wedding day is nothing new. But a growing number of brides are now turning to weekly injections to get there faster, and doctors say the risks are only beginning to surface."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/to-gain-political-mileage-congress-slams-government-special-parliament-session-2891493-2026-04-04",
+      "headline": "To gain political mileage: Congress slams govt's special Parliament sessionThe three-day session will pass key Constitution amendment bills aimed at increasing the number of Lok Sabha seats from 543 to 816, enabling the implementation of the women's reservation law at the earliest."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/shashi-tharoor-convoy-stopped-staff-member-attacked-by-group-of-men-in-kerala-2891443-2026-04-04",
       "headline": "Shashi Tharoor's convoy stopped, staff member attacked by group of men in KeralaWhile local police officials did not find any political angle to the incident, they registered a case and took two people into custody."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/interactive/story/time-tide-and-tamil-part-40-centre-stable-chennai-countdown-law-and-outlaw-amma-comeback-2891325-2026-04-03",
-      "headline": "Centre Stable, Chennai Countdown, Law & Outlaw, Amma's Comeback | Part 40"
+      "url": "https://www.indiatoday.in/sports/cricket/story/punjab-vs-csk-ruturaj-gaikwad-excuse-losing-match-chepauk-2891425-2026-04-04",
+      "headline": "CSK captain throws bowlers under the bus after 6th straight defeat at ChepaukChennai Super Kings captain Ruturaj Gaikwad blamed his bowlers after the hosts failed to defend 210 runs against Punjab Kings on Friday. Gaikwad, who played a horror knock today, said that the total was enough to win the game."
     },
     {
       "sentiment": "positive",
@@ -266,8 +286,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/punjab-vs-csk-ruturaj-gaikwad-excuse-losing-match-chepauk-2891425-2026-04-04",
-      "headline": "CSK captain throws bowlers under the bus after 6th straight defeat at ChepaukChennai Super Kings captain Ruturaj Gaikwad blamed his bowlers after the hosts failed to defend 210 runs against Punjab Kings on Friday. Gaikwad, who played a horror knock today, said that the total was enough to win the game."
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-590-03-04-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -286,23 +306,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-590-03-04-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/who-is-anjali-sardana-founder-of-100m-startup-pronto-after-us-graduation-educ-2891246-2026-04-03",
-      "headline": "23-year-old builds $100 million startup in a year: Anjali Sardana's Pronto storyAnjali Sardana, a recent Georgetown University graduate, has built Pronto into a $100 million startup within a year of launch. The platform is reshaping India's domestic services market with trained workers, rapid bookings, and strong investor backing, emerging as one of the fastest-growing young startups in the country."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/kyc-everywhere-india-ckyc-explained-why-kyc-again-dpi-aadhaar-upi-digilocker-duplication-problem-2891487-2026-04-04",
       "headline": "Why KYC is everywhere and why it frustrates so many IndiansCKYC was meant to make identity verification a one-time process, but for most Indians, KYC remains a repeated, unavoidable step across platforms. This story unpacks why a system built to simplify verification still leaves users proving who they are, again and again."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-jerseys-sponsor-logos-design-aaquib-wani-2891359-2026-04-04",
-      "headline": "Shirts or sponsor boards? Why IPL jerseys do not look good at allAn overload of sponsor logos, inconsistency in designs and sticking to two colours have made the IPL jerseys look functional and not iconic. The fans feel the disconnect and opt for counterfeit ones, rather than investing heavily on current IPL jerseys."
     },
     {
       "sentiment": "positive",
@@ -313,11 +318,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/pranos-fusion-artificial-sun-nuclear-fusion-technology-india-clean-energy-lpg-crisis-2891192-2026-04-04",
       "headline": "This Indian startup wants to create an artificial Sun in BengaluruUnlike fossil fuels or conventional nuclear power, it does not rely on burning or splitting atoms. Instead, it fuses light elements like hydrogen to release enormous amounts of energy, just as happens inside the Sun."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/society/story/a-day-in-the-life-of-two-women-cab-drivers-in-delhi-ncr-2891215-2026-04-04",
-      "headline": "A day in the life of two women cab drivers in Delhi-NCRHandcrafted ByOur Editors Five years of daily cab rides, and not once did I see a woman behind the wheel. It's still rare. But that's beginning to change. Here's a glimpse into the lives of women driving for Uber and Rapido."
     }
   ],
   "sports": [
