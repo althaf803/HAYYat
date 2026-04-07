@@ -98,9 +98,14 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-joins-lewis-hamilton-for-tokyo-drift-sparks-official-romance-buzz-2892506-2026-04-07",
+      "headline": "Couple hard launch? Lewis Hamilton's Tokyo drift with Kim Kardashian Kim Kardashian and Lewis Hamilton appear to confirm their relationship with a Tokyo drift video shared on Instagram. The clip marks their first public acknowledgement after months of dating rumours."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/anushka-sharma-praises-dhurandhar-the-revenge-original-direction-flawless-acting-2892479-2026-04-06",
-      "headline": "Anushka Sharma calls Dhurandhar: The Revenge gripping, lauds cast Anushka Sharma reviews Dhurandhar: The Revenge, praising its scale and performances as the film crosses Rs 1000 crore in India. Read on to know her full reaction."
+      "headline": "Anushka-Virat bowled over by Dhurandhar 2, praise Aditya Dhar, Ranveer Singh Anushka Sharma and Virat Kohli praised Dhurandhar: The Revenge for its gripping storytelling and scale. She called it \"fantastic,\" while he said the film kept him hooked throughout."
     },
     {
       "sentiment": "positive",
@@ -186,14 +191,34 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/screen-awards-2026-full-winners-list-ranveer-singh-dhurandhar-dominates-show-2892137-2026-04-06",
       "headline": "Screen Awards 2026 full winners list: Dhurandhar dominates, Homebound is Best Film At the Screen Awards 2026, the spy thriller Dhurandhar dominated with 14 wins, including Best Director for Aditya Dhar and Best Actor for Ranveer Singh. Neeraj Ghaywan's Homebound was adjudged Best Film."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/chand-mera-dil-ananya-panday-lakshyas-new-posters-talk-first-love-second-chances-2892109-2026-04-06",
-      "headline": "Chand Mera Dil: Ananya Panday-Lakshya's new posters talk first love, second chances Karan Johar announced the release date of Chand Mera Dil with new posters featuring Ananya Panday and Lakshya. The film explores themes of first love and second chances."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-war-trump-hunts-mole-in-us-ranks-warns-media-of-jail-over-middle-east-military-campaign-2892470-2026-04-06",
+      "headline": "Trump hunts 'sick' mole in US, warns journalist to reveal source or go to jailTrump revealed that the leak exposed the presence of a second US airman still stranded in Iran following an initial rescue. He noted that this information was previously unknown to Iranian forces, and its disclosure complicated the mission."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/nasa-astronauts-regain-contact-with-earth-after-historic-lunar-flyby-2892504-2026-04-07",
+      "headline": "It is so great to hear from Earth again: Artemis 2 crew after lunar flybyThe four-member crew had been out of touch for approximately 40 minutes while the bulk of the Moon physically blocked all communication with Earth."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/will-enter-their-home-and-kill-them-abhishek-banerjee-on-paks-threat-to-kolkata-2892442-2026-04-06",
+      "headline": "Will enter their homes and kill: Abhishek Banerjee responds to Pak's Kolkata threatAbhishek Banerjee was referring to remarks by Pakistan's Defence Minister Khawaja Asif, who recently warned that Kolkata could be targeted in the event of future hostilities between the two neighbours."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/western-disturbance-triggers-widespread-rain-thunderstorms-hailstorms-in-north-india-with-gusty-winds-2892508-2026-04-07",
+      "headline": "North India hit by rain, hailstorm today as Western Disturbance peaksA powerful Western Disturbance is battering north India today with hailstorms, thunderstorms, and winds gusting up to 70 kilometres per hour, as IMD issues orange alerts for Rajasthan, Bihar, and Jharkhand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/tejas-light-combat-aircraft-lca-crashes-iaf-landing-mishap-dubai-air-show-hal-challenges-resolved-2892120-2026-04-07",
+      "headline": "Tejas back in the skies. Did HAL waste years and crores to deliver a dud?LCA Tejas fleets are set to return to the skies after a two-month pause following a rude landing in February. But with decades of delays, cost overruns and repeated setbacks for the LCA Tejas, has Hindustan Aeronautics Limited (HAL) spent years and thousands of crores on a dud?"
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/trump-says-iran-could-be-taken-out-in-one-night-and-that-might-be-tuesday-2892457-2026-04-06",
@@ -201,53 +226,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-war-trump-hunts-mole-in-us-ranks-warns-media-of-jail-over-middle-east-military-campaign-2892470-2026-04-06",
-      "headline": "Trump hunts 'sick' mole in US, warns journalist: Reveal source or go to jailTrump revealed that the leak exposed the presence of a second US airman still stranded in Iran following an initial rescue. He noted that this information was previously unknown to Iranian forces, and its disclosure complicated the mission."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/artemis-2-crew-begins-flying-around-moon-set-to-witness-the-far-side-2892490-2026-04-07",
-      "headline": "Artemis 2 crew begins historic flyby around Moon. They will witness the far sideThe Artemis 2 crew has officially started their journey around the Moon. They will soon witness the mysterious far side."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/air-india-ceo-campbell-wilson-resigns-amid-losses-operational-setbacks-reports-reuters-2892497-2026-04-07",
-      "headline": "Air India CEO Campbell Wilson resigns, board begins search for successor: ReportThe leadership change had been in motion for some time. The search for a successor reportedly began earlier this year after Wilson indicated he did not wish to continue beyond his contract period. He had taken charge in September 2022, shortly after the airline returned to the Tata Group following privatisation."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/us-rescue-mission-iran-risks-for-donsld-trump-ground-invasion-plan-2892119-2026-04-06",
-      "headline": "Danger at every step: Airman's rescue mission is red flag for Trump's Iran plansThe US might have succeeded in rescuing a wounded F-15E airman from within Iran, but the risk and cost involved in the mission might be the biggest red flag for President Trump's plan to launch a ground operation. This is why."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/artemis-2-breaks-record-for-farthest-human-spaceflight-in-history-2892475-2026-04-06",
-      "headline": "Artemis 2: Four Astronauts have now travelled farther than anyone in spaceHumanity has reached a new frontier as Artemis 2 breaks the record for the furthest distance travelled. The crew is now further from Earth than any human ever."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/i-am-very-upset-they-are-going-to-pay-big-prize-says-trump-after-iran-rejects-ceasefire-proposal-2892397-2026-04-06",
-      "headline": "Very upset, they will pay big price: Trump after Iran rejects ceasefire proposalUS President Donald Trump warned Iran it would \"pay a big price\" after rejecting a US ceasefire proposal, setting a firm Tuesday deadline for a deal. While Iran pushed for a permanent end to the conflict with broader conditions, Trump signalled severe consequences if no agreement is reached."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/artemis-missions/story/artemis-2-live-updates-nasa-moon-mission-astronauts-reid-wiseman-christina-koch-jeremy-hansen-victor-glover-apollo-13-science-news-2892381-2026-04-06",
-      "headline": "LIVE: President Trump hails 'fantastic crew' and Nasa leadershipNasa Artemis 2 Moon Mission LIVE: The four Artemis 2 astronauts have broken the record for the farthest human spaceflight. Follow this live blog for all updates on Artemis 2."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/interactive/story/time-tide-and-tamil-part-41-an-arresting-personality-as-jayalalithaa-reigned-and-raged-2892339-2026-04-06",
-      "headline": "An Arresting Personality: As Jayalalithaa Reigned and Raged | Part 41"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-strait-of-hormuz-donald-trump-netanyahu-middle-east-conflict-2892018-2026-04-06",
-      "headline": "Live: Hegseth warns of largest volume of strikes against Iran tonightUS-Israel-Iran War Live Updates: US President Donald Trump has escalated tensions with Iran, warning that \"power plants and bridges\" could be targeted if the Strait of Hormuz is not reopened by Tuesday evening, saying \"Tuesday will be Power Plant Day, and Bridge Day, all wrapped up in one.\" Trump's abusive threat drew a sharp from Iranian parliament speaker Mohammad Bagher Ghalibaf, who warned that Trump's \"reckless moves\" risk dragging the country into living hell and insisting \"you won't gain anything through war crimes.\" Behind the scenes, Oman has held urgent talks with Iran to ensure smooth flow of transit through war-hit Hormuz, while Pakistan and Egypt have kept diplomatic channels open between Washington and Tehran. At the same time, violence has intensified elsewhere, with Israeli strikes in Beirut killing at least four people and Hezbollah launching retaliatory attacks, escalating the conflict further. Follow IndiaToday.in for the latest updates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/will-enter-their-home-and-kill-them-abhishek-banerjee-on-paks-threat-to-kolkata-2892442-2026-04-06",
-      "headline": "Will enter their homes and kill: Abhishek Banerjee responds to Pak's Kolkata threatAbhishek Banerjee was referring to remarks by Pak Defence Minister Khawaja Asif, who recently warned that Kolkata could be targeted in the event of future hostilities between India and Pakistan."
+      "headline": "LIVE: Artemis II astronauts regain connection with Nasa after Moon fly-byNasa Artemis 2 Moon Mission LIVE: The four Artemis 2 astronauts have broken the record for the farthest human spaceflight. Follow this live blog for all updates on Artemis 2."
     },
     {
       "sentiment": "negative",
@@ -256,23 +236,43 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/rakesh-bedi-sachin-tendulkar-call-dhurandhar-the-revenge-2892443-2026-04-06",
-      "headline": "You hit sixes in India, mine's in Pakistan: Dhurandhar 2's Rakesh Bedi to TendulkarActor Rakesh Bedi shared an amusing anecdote involving Sachin Tendulkar at The Nukkad Talks, sparking fresh curiosity around Dhurandhar: The Revenge."
+      "url": "https://www.indiatoday.in/science/artemis-missions/story/artemis-2-crew-moon-crater-carroll-wiseman-distance-record-2892502-2026-04-07",
+      "headline": "Artemis 2 crew cries while naming Moon crater after Commander's late wifeOn April 6, 2026, the Artemis 2 crew broke down in tears aboard Orion while proposing to name an unnamed lunar crater after their Commander's late wife, who died of cancer in 2020."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-rescue-mission-iran-risks-for-donsld-trump-ground-invasion-plan-2892119-2026-04-06",
+      "headline": "Danger at every step: Airman's rescue mission is red flag for Trump's Iran plansThe US might have succeeded in rescuing a wounded F-15E airman from within Iran, but the risk and cost involved in the mission might be the biggest red flag for President Trump's plan to launch a ground operation. This is why."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-rejects-ceasefire-in-response-to-us-proposal-sent-via-pakistan-says-irna-2892384-2026-04-06",
-      "headline": "Iran rejects US ceasefire plan via Pakistan, sets 10 conditions to end warIran's reply is structured as a 10-clause framework that goes beyond an immediate ceasefire. It includes demands for an end to conflicts across the region, protocols to ensure safe passage through the Strait of Hormuz, the lifting of sanctions, and provisions for reconstruction."
+      "url": "https://www.indiatoday.in/business/story/air-india-ceo-campbell-wilson-resigns-amid-losses-operational-setbacks-reports-reuters-2892497-2026-04-07",
+      "headline": "Air India CEO Campbell Wilson resigns, board begins search for successor: ReportThe leadership change had been in motion for some time. The search for a successor reportedly began earlier this year after Wilson indicated he did not wish to continue beyond his contract period. He had taken charge in September 2022, shortly after the airline returned to the Tata Group following privatisation."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/us-news/story/indians-in-us-news-urolologist-dr-jitesh-patel-14-million-dollars-medical-procedures-medicare-fraud-2892278-2026-04-06",
+      "headline": "Indian-origin doctor in US to pay $14 million to settle medical fraud caseAn Indian-origin doctor and his facility have agreed to pay $14 million after being sued for performing unnecessary and overly complex procedures on patients. According to whistle-blowers, Dr Jitendra Patel carried out needless invasive treatments and manipulated data to defraud the US public insurance programme, Medicaid."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/cant-place-self-so-high-must-apologise-to-cji-sc-tears-into-bengal-chief-secretary-over-malda-response-2892328-2026-04-06",
-      "headline": "Can't place yourself so high: SC raps top Bengal officers over Malda responseJustice Bagchi rebuked the Chief Secretary for inaccessibility, saying the Chief Justice must be reachable. The CJI ordered a written apology from top officials, calling it an administrative failure. The court noted hours of failed contact as judicial officers were held hostage, terming it evidence of bureaucratic chaos."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/anushka-sharma-praises-dhurandhar-the-revenge-original-direction-flawless-acting-2892479-2026-04-06",
+      "headline": "Anushka-Virat bowled over by Dhurandhar 2, praise Aditya Dhar, Ranveer SinghAnushka Sharma and Virat Kohli praised Dhurandhar: The Revenge for its gripping storytelling and scale. She called it \"fantastic,\" while he said the film kept him hooked throughout."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/assassinations-wont-disrupt-iranian-armed-forces-mojtaba-khamenei-signals-defiance-amid-trump-threats-2892441-2026-04-06",
-      "headline": "Assassinations won't disrupt Iran: Mojtaba Khamenei's defiant response to TrumpMojtaba Khamenei denounced what he described as Donald Trump's threats to push Iran back to the \"Stone Age\", saying \"the enemy is recklessly saying that it wants to return Iran to the Stone Age\" through its attacks."
+      "url": "https://www.indiatoday.in/science/story/artemis-2-astronauts-witness-rare-solar-eclipse-from-behind-the-moon-2892505-2026-04-07",
+      "headline": "Artemis 2 crew sees rare solar eclipse while behind the Moon. WatchThe Artemis 2 crew is currently behind the Moon, using the darkness to study the Sun's mysterious corona. This solar eclipse is a view no one on Earth can see."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/i-am-very-upset-they-are-going-to-pay-big-prize-says-trump-after-iran-rejects-ceasefire-proposal-2892397-2026-04-06",
+      "headline": "Very upset, they will pay big price: Trump after Iran rejects ceasefire proposalUS President Donald Trump warned Iran it would \"pay a big price\" after rejecting a US ceasefire proposal, setting a firm Tuesday deadline for a deal. While Iran pushed for a permanent end to the conflict with broader conditions, Trump signalled severe consequences if no agreement is reached."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/artemis-2-breaks-record-for-farthest-human-spaceflight-in-history-2892475-2026-04-06",
+      "headline": "Artemis 2: Four Astronauts have now travelled farther than anyone in spaceHumanity has reached a new frontier as Artemis 2 breaks the record for the furthest distance travelled. The crew is now further from Earth than any human ever."
     },
     {
       "sentiment": "positive",
@@ -281,38 +281,38 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/cant-place-self-so-high-must-apologise-to-cji-sc-tears-into-bengal-chief-secretary-over-malda-response-2892328-2026-04-06",
+      "headline": "Can't place yourself so high: SC raps top Bengal officers over Malda responseJustice Bagchi rebuked the Chief Secretary for inaccessibility, saying the Chief Justice must be reachable. The CJI ordered a written apology from top officials, calling it an administrative failure. The court noted hours of failed contact as judicial officers were held hostage, terming it evidence of bureaucratic chaos."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/western-disturbance-april-north-india-cold-wave-hail-rajasthan-arabian-sea-moisture-2892150-2026-04-06",
+      "headline": "Why April will feel like February in North India from todayA powerful Western Disturbance, fed by Arabian Sea moisture and a circulation forming over Rajasthan, is set to bring unseasonal cold, hailstorms, and heavy rain to Delhi and North India between April 7 and 10."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kkr-vs-pbks-score-ipl-2026-rain-kolkata-ajinkya-rahane-toss-2892427-2026-04-06",
       "headline": "Heavenly intervention: Rain washes away KKR's toss blunder vs PBKS in KolkataIPL 2026, KKR vs PBKS: Kolkata Knight Riders were reeling at 25 for 2 in the fourth over when rain intervened, forcing a no-result in Kolkata. Ajinkya Rahane's decision to win the toss and opt to bat under overcast skies drew sharp criticism."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/f15e-shot-down-iran-uranium-extraction-pilot-eject-conspiracy-theory-trump-us-botched-special-operations-2892183-2026-04-06",
-      "headline": "Did US forces try to snatch Iran's nuclear material in guise of airman rescue?The sheer scale of the operation to rescue the American crew member of the downed F-15E in Iran and the blowing up of two US aircraft have led to theories online. People are alleging that it was a decoy to carry out a special operation to extract highly enriched uranium from Iran. Here's more about it"
+      "url": "https://www.indiatoday.in/movies/bollywood/story/rakesh-bedi-sachin-tendulkar-call-dhurandhar-the-revenge-2892443-2026-04-06",
+      "headline": "You hit sixes in India, mine's in Pakistan: Dhurandhar 2's Rakesh Bedi to TendulkarActor Rakesh Bedi shared an amusing anecdote involving Sachin Tendulkar at The Nukkad Talks, sparking fresh curiosity around Dhurandhar: The Revenge."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/iran-or-india-which-civilisation-came-first-experts-break-it-down-2892156-2026-04-06",
-      "headline": "Iran or India: Which civilisation came first? Experts break it downIs Iran really older than India? The debate is gaining traction online, but experts say the answer depends on how civilisation itself is defined, not just on timelines."
+      "url": "https://www.indiatoday.in/world/story/how-china-quietly-prepared-for-iran-war-year-early-middle-east-conflict-2892489-2026-04-07",
+      "headline": "How China quietly prepared for Iran war a year earlyChina steadily built up oil stockpiles, expanded renewable energy at scale, and pushed technological shifts to cut reliance on imported raw materials. Together, these moves have begun to reshape its vulnerability to global supply shocks."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/bikes/story/triumph-launches-new-350cc-range-in-india-prices-and-specs-revealed-2892229-2026-04-06",
-      "headline": "Triumph launches new 350cc range in India, prices and specs revealedTriumph Motorcycles has introduced a new 350cc version of its mid-capacity lineup in India, aiming to boost affordability."
+      "url": "https://www.indiatoday.in/world/story/iran-rejects-ceasefire-in-response-to-us-proposal-sent-via-pakistan-says-irna-2892384-2026-04-06",
+      "headline": "Iran rejects US ceasefire plan via Pakistan, sets 10 conditions to end warIran's reply is structured as a 10-clause framework that goes beyond an immediate ceasefire. It includes demands for an end to conflicts across the region, protocols to ensure safe passage through the Strait of Hormuz, the lifting of sanctions, and provisions for reconstruction."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/impeachment-motion-chief-election-commissioner-rejected-rajya-sabha-2026-gyanesh-kumar-2892383-2026-04-06",
-      "headline": "Impeachment motion to remove CEC Gyanesh Kumar rejected by both HousesThe impeachment motion seeking the removal of Chief Election Commissioner Gyanesh Kumar has been rejected by both the Rajya Sabha Chairman and Lok Sabha Speaker after due consideration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/security-breach-at-delhi-assembly-as-unidentified-car-breaks-gate-enters-and-escapes-probe-on-2892178-2026-04-06",
-      "headline": "Delhi assembly security breach: Car rams barricade, drops bouquet, drives outA Tata Sierra with a Uttar Pradesh registration spent about five minutes inside the Assembly complex before exiting through Gate No. 2. While the bouquet left behind inside the Assembly Speaker's car was found to be harmless, authorities have since traced the vehicle and taken the driver into custody."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/indians-in-us-news-urolologist-dr-jitesh-patel-14-million-dollars-medical-procedures-medicare-fraud-2892278-2026-04-06",
-      "headline": "Indian-origin doctor in US to pay $14 million to settle medical fraud caseAn Indian-origin doctor and his facility have agreed to pay $14 million after being sued for performing unnecessary and overly complex procedures on patients. According to whistle-blowers, Dr Jitendra Patel carried out needless invasive treatments and manipulated data to defraud the US public insurance programme, Medicaid."
+      "url": "https://www.indiatoday.in/world/story/assassinations-wont-disrupt-iranian-armed-forces-mojtaba-khamenei-signals-defiance-amid-trump-threats-2892441-2026-04-06",
+      "headline": "Assassinations won't disrupt Iran: Mojtaba Khamenei's defiant response to TrumpMojtaba Khamenei denounced what he described as Donald Trump's threats to push Iran back to the \"Stone Age\", saying \"the enemy is recklessly saying that it wants to return Iran to the Stone Age\" through its attacks."
     }
   ],
   "sports": [
