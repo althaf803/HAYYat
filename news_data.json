@@ -200,6 +200,16 @@
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-delegation-led-by-parliament-speaker-mohammad-baqer-qalibaf-arrives-in-pakistan-for-us-talks-2894612-2026-04-11",
+      "headline": "Iran delegation lands in Pakistan, says talks start only if US meets preconditionsIranian delegation led by Speaker Mohammad Baqer Qalibaf arrives in Islamabad for US talks, saying negotiations will begin only if Washington accepts Tehran's preconditions, signaling a firm stance ahead of discussions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/lebanon-israel-hold-first-contact-agree-to-us-mediated-meeting-on-april-14-2894614-2026-04-11",
+      "headline": "Lebanon, Israel hold first contact, agree to US-mediated meeting on April 14The exchange involved ambassadors in Washington with U.S. participation, reflecting active mediation efforts, as both sides prepare to outline terms for a ceasefire and broader negotiations at an upcoming meeting."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-warships-ready-to-strike-iran-if-pakistan-talks-fail-trump-says-in-ny-post-interview-2894561-2026-04-10",
       "headline": "No cards: Trump issues warning, says Iran alive only to negotiate as talks loomThe remarks came hours after Trump signalled a potential military escalation in an interview, where he had said that US warships were being reloaded with 'the best ammunition' and were ready to resume strikes if peace talks in Pakistan fail."
@@ -208,6 +218,11 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/political-scientist-ian-bremmer-us-iran-ceasefire-talks-pakistan-donald-trump-buying-time-ground-operation-kharg-island-2894598-2026-04-10",
       "headline": "Trump buying time before ground op: Ian Bremmer on US-Iran ceasefire talks in PakBremmer suggested Trump may prefer de-escalation amid mounting domestic scrutiny, seeking to deflect blame for rising geopolitical tensions and economic fallout caused by the ongoing US-Iran conflict."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/story/i-worked-9-am-to-9-pm-6-days-a-week-how-it-changed-my-work-mind-and-body-educ-2894180-2026-04-10",
+      "headline": "I worked 9 am to 9 pm, 6 days a week: How it changed my work, mind and bodyMy mornings already begin with a one-year-old, a corporate-working husband, and a house that never really slows down. So, I pushed it further... I worked from 9 am to 9 pm, six days a week, and it changed more than just my schedule."
     },
     {
       "sentiment": "positive",
@@ -221,23 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/i-worked-9-am-to-9-pm-6-days-a-week-how-it-changed-my-work-mind-and-body-educ-2894180-2026-04-10",
-      "headline": "I worked 9 am to 9 pm, 6 days a week: How it changed my work, mind and bodyMy mornings already begin with a one-year-old, a corporate-working husband, and a house that never really slows down. So, I pushed it further... I worked from 9 am to 9 pm, six days a week, and it changed more than just my schedule."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mukul-choudhary-father-jail-ipl-lsg-vs-kkr-2894307-2026-04-10",
       "headline": "Mukul Choudhary's father took loans, went to jail to fund son's cricket dreamLSG hero Mukul Choudhary's father Dalip Choudhary revealed an astonishing story of what went behind funding his son's cricket journey. Dalip said that he went to jail, took loans, sold his house in a bid to make his son a professional cricketer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/melania-trump-denies-ties-jeffrey-epstein-avoids-defence-donald-trump-amanda-ungaro-2894557-2026-04-10",
-      "headline": "The biggest silence in Melania's Epstein presser everyone missedFirst Lady of the US, Melania Trump, denied any links to convicted paedophile and sex trafficker Jeffrey Epstein in a surprise presser. She didn't once defend her husband, President Donald Trump. In fact, Trump was unaware of Melania's presser until it happened."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/elections/story/tmc-humayun-kabir-sting-video-bjp-links-bengal-elections-mamata-banerjee-aimim-2894082-2026-04-10",
-      "headline": "Trinamool's sting of Humayun Kabir goes viral, AIMIM calls off allianceThe video purportedly shows Humayun Kabir claiming links with BJP leaders and discussing a plan to divert minority votes in Bengal in return for large funds, including an alleged advance payment of Rs 200 crore."
     },
     {
       "sentiment": "positive",
@@ -251,8 +251,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pak-pm-shehbaz-sharif-says-us-iran-talks-are-make-or-break-as-leaders-meet-in-islamabad-2894600-2026-04-10",
-      "headline": "Make-or-break moment: Pak PM bets on US-Iran peace talks to deliver breakthroughPakistan PM Shehbaz Sharif calls US-Iran talks in Islamabad make or break for ceasefire, while announcing major fuel price cuts, including sharp diesel reduction, to ease economic pressure at home."
+      "url": "https://www.indiatoday.in/world/us-news/story/melania-trump-denies-ties-jeffrey-epstein-avoids-defence-donald-trump-amanda-ungaro-2894557-2026-04-10",
+      "headline": "The biggest silence in Melania's Epstein presser everyone missedFirst Lady of the US, Melania Trump, denied any links to convicted paedophile and sex trafficker Jeffrey Epstein in a surprise presser. She didn't once defend her husband, President Donald Trump. In fact, Trump was unaware of Melania's presser until it happened."
     },
     {
       "sentiment": "positive",
@@ -265,9 +265,24 @@
       "headline": "Did Chahal smoke while driving and toss cigarette on the road? Video goes viralA viral video allegedly shows Yuzvendra Chahal driving while smoking. Its authenticity remains unverified as Punjab Kings gear up to face Sunrisers Hyderabad in their next IPL 2026 clash."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/elections/story/tmc-humayun-kabir-sting-video-bjp-links-bengal-elections-mamata-banerjee-aimim-2894082-2026-04-10",
+      "headline": "Trinamool's sting of Humayun Kabir goes viral, AIMIM calls off allianceThe video purportedly shows Humayun Kabir claiming links with BJP leaders and discussing a plan to divert minority votes in Bengal in return for large funds, including an alleged advance payment of Rs 200 crore."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pak-pm-shehbaz-sharif-says-us-iran-talks-are-make-or-break-as-leaders-meet-in-islamabad-2894600-2026-04-10",
+      "headline": "Make-or-break moment: Pak PM bets on US-Iran peace talks to deliver breakthroughPakistan PM Shehbaz Sharif calls US-Iran talks in Islamabad make or break for ceasefire, while announcing major fuel price cuts, including sharp diesel reduction, to ease economic pressure at home."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-humility-praised-by-wheelchair-cricketer-bhima-at-anant-ambani-birthday-2894603-2026-04-10",
       "headline": "Real star: Wheelchair cricketer Bhima Khunti hails Ranveer Singh's humilityWheelchair cricketer Bhima Khunti shared his memorable meeting with Ranveer Singh, praising the actor's humility. Here's what he said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/samay-raina-challenge-pushes-children-to-say-i-love-you-dad-in-viral-trend-emotional-videos-2894153-2026-04-10",
+      "headline": "Samay Raina Challenge pushes children to say 'I love you, dad' in viral trendThe Samay Raina Challenge, which went viral on social media, saw children approaching their fathers, telling them \"I love you\" on camera, and capturing their often unfiltered reactions."
     },
     {
       "sentiment": "positive",
@@ -281,8 +296,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/samay-raina-challenge-pushes-children-to-say-i-love-you-dad-in-viral-trend-emotional-videos-2894153-2026-04-10",
-      "headline": "Samay Raina Challenge pushes children to say 'I love you, dad' in viral trendThe Samay Raina Challenge, which went viral on social media, saw children approaching their fathers, telling them \"I love you\" on camera, and capturing their often unfiltered reactions."
+      "url": "https://www.indiatoday.in/science/artemis-missions/story/artemis-2-crew-will-enter-earth-faster-than-any-astronaut-the-reason-behind-the-risk-2894266-2026-04-10",
+      "headline": "Speed, heat, blackout: Artemis 2 faces its most dangerous moment tonightAs Orion plunges into the atmosphere, it encounters intense heating, but not in the way most people imagine. The heat is not caused primarily by friction, but by compression."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/history-of-it/story/genghis-khan-invasion-khwarazmian-empire-iran-war-trump-netanyahu-baghdad-india-islamic-world-mongol-history-2894066-2026-04-10",
+      "headline": "Genghis Khan was not a Muslim. In fact, he massacred themThe Iranian Embassy in South Africa likened Donald Trump and Benjamin Netanyahu to Genghis Khan, invoking him to condemn the destruction caused by the war on Iran. It was Mongol leader Genghis Khan and his armies, who ran over and destroyed much of the early Islamic kingdoms, massacring millions of Muslims across Iran and Central Asia."
     },
     {
       "sentiment": "positive",
@@ -295,32 +315,17 @@
       "headline": "Why Pakistan scrambled fighter jets to Middle East ahead of US-Iran talksAll eyes will be on Islamabad this weekend as it hosts the most consequential diplomatic meeting in recent years - talks between the US and Iran to end the war. Pakistan has left no stone unturned, deploying an air armada to the Middle East. Here's why."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/artemis-missions/story/artemis-2-crew-will-enter-earth-faster-than-any-astronaut-the-reason-behind-the-risk-2894266-2026-04-10",
-      "headline": "Speed, heat, blackout: Artemis 2 faces its most dangerous moment tonightAs Orion plunges into the atmosphere, it encounters intense heating, but not in the way most people imagine. The heat is not caused primarily by friction, but by compression."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/genghis-khan-invasion-khwarazmian-empire-iran-war-trump-netanyahu-baghdad-india-islamic-world-mongol-history-2894066-2026-04-10",
-      "headline": "Genghis Khan was not a Muslim. In fact, he massacred themThe Iranian Embassy in South Africa likened Donald Trump and Benjamin Netanyahu to Genghis Khan, invoking him to condemn the destruction caused by the war on Iran. It was Mongol leader Genghis Khan and his armies, who ran over and destroyed much of the early Islamic kingdoms, massacring millions of Muslims across Iran and Central Asia."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/rajinikanth-reacts-to-jana-nayagan-leak-2894540-2026-04-10",
       "headline": "Systemic failure: Rajinikanth, Kamal Haasan denounce Jana Nayagan leakSystemic failure: Rajinikanth and Kamal Haasan slam the Jana Nayagan leak, highlighting certification delays and the growing threat of piracy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/probe-kumbh-fame-monalisa-minor-pocso-case-against-husband-2894289-2026-04-10",
-      "headline": "Probe finds Kumbh-fame Monalisa is a minor, Pocso case filed against husbandMonalisa first came into the spotlight during the Kumbh Mela in Prayagraj, Uttar Pradesh, where she was seen selling rudraksh garlands. A video of her, captured by a content creator, went viral on social media, turning her into an internet sensation almost overnight."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/story/what-is-viral-push-pop-sushi-and-why-are-delhiites-suddenly-obsessed-2894428-2026-04-10",
-      "headline": "What is push-pop sushi, and why are Delhiites suddenly obsessed?Stripped of its usual formality, sushi is now being served in a tube, pushed up bite by bite, and eaten on the go. And Delhites are loving it."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-powers-rajasthan-royals-78-against-top-bowlers-2894611-2026-04-11",
+      "headline": "Look at the ball, not the bowler: Sooryavanshi's mantra vs Bumrah, Hazlewood Vaibhav Sooryavanshi revealed that his mantra is to \"play the ball\" and \"not the bowler\" after taking apart Josh Hazlewood in a successful 202-run chase against RCB on Friday, days after doing the same to Jasprit Bumrah."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/story/ipl-2026-rr-vs-rcb-vaibhav-sooryavanshi-dhruv-jurel-guwahati-2894607-2026-04-11",
@@ -374,7 +379,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/nuwan-thushara-apologises-sri-lanka-cricket-ipl-noc-dispute-2894426-2026-04-10",
-      "headline": "Nuwan Thushara apologies for legal action against Sri Lanka Cricket over IPL NOC Sri Lanka pacer Nuwan Thushara has apologised to Sri Lanka Cricket for initiating legal action after being denied a No Objection Certificate (NOC) for IPL participation, and is now considering withdrawing his case."
+      "headline": "Nuwan Thushara apologies for legal action against Sri Lanka Cricket over IPL NOCSri Lanka pacer Nuwan Thushara has apologised to Sri Lanka Cricket for initiating legal action after being denied a No Objection Certificate (NOC) for IPL participation, and is now considering withdrawing his case."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/story/mukul-choudhary-jhunjhunu-soldier-spirit-fathers-dream-kkr-lsg-2894063-2026-04-10",
       "headline": "Living his father's dream, Jhunjhunu's Mukul fights like a jawan vs KKRJhunjhunu's Mukul Choudhary channels a soldier's grit to lead Lucknow Super Giants to a memorable last-ball thrilling win over Kolkata Knight Riders at the Eden Gardens on Thursday, April 9."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/story/ipl-2026-kkr-vs-lsg-match-report-mukul-choudhary-ajinkya-rahane-2894055-2026-04-09",
-      "headline": "Heartbreak at Eden: Mukul Choudhary's epic heist seals KKR's fate in KolkataKKR vs LSG: An epic rescue act from Mukul Choudhary helped Lucknow Super Giants snatch victory from Kolkata Knight Riders on Thursday. KKR lost their third game of the season, and remain winless in IPL 2026."
     }
   ],
   "education": [
