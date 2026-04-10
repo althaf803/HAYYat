@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-permits-iranian-oil-tankers-to-berth-at-sikka-port-says-report-2894549-2026-04-10",
+      "headline": "India allows 4 sanctioned tankers carrying Iranian oil to berth at Sikka: ReportIranian oil is often transported by a so-called shadow fleet of vessels that lack internationally recognised insurance and safety certifications. But this requires special permission from the government as exemptions are required under Indian rules for the berthing of ships."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/commodities/story/gold-dips-silver-slips-is-this-the-right-time-to-invest-or-wait-2894479-2026-04-10",
       "headline": "Gold dips, silver slips: Is this the right time to invest or wait?Prices of gold and silver have cooled off after recent highs, but the bigger question remains, is this the right entry point, or is there more downside ahead?"
     },
@@ -94,18 +99,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/market-opening-bell-sensex-opens-500-points-higher-nifty-above-23900-tcs-down-it-stocks-2894112-2026-04-10",
       "headline": "Markets rally over improved global cues driven by financials; IT stocks downThe S&P BSE Sensex climbed 442.82 points to 77,074.48, while the NSE Nifty50 added 144.95 points to 23,920.05 as of 9:28 am."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/tcs-stock-focus-q4-results-should-you-buy-tcs-shares-brokerage-ratings-target-price-2894110-2026-04-10",
-      "headline": "TCS posts solid Q4, but growth concerns remain. Should you buy?TCS reported a consolidated net profit of Rs 13,718 crore for Q4 FY26, marking a sharp rise of nearly 29% from the previous quarter. Revenue from operations increased 5.4% quarter-on-quarter to Rs 70,698 crore."
     }
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/varun-dhawan-hai-jawani-toh-ishq-hona-hai-release-date-advance-may-22-2894504-2026-04-10",
+      "headline": "Hai Jawani Toh Ishq Hona Hai may hit theatres sooner than planned: Report Varun Dhawan's Hai Jawani Toh Ishq Hona Hai may release earlier than planned. Here's why the makers are considering a date change."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/rajinikanth-reacts-to-jana-nayagan-leak-2894540-2026-04-10",
-      "headline": "Rajinikanth reacts to Jana Nayagan leak, says he feels 'shock and pain' Rajinikanth responds to the recent leak of Jana Nayagan."
+      "headline": "Rajinikanth reacts to Jana Nayagan leak, says he feels 'shock and pain' Rajinikanth reacted strongly to the Jana Nayagan leak, calling it \"shock and pain\", as more actors speak out and the film faces mounting challenges."
     },
     {
       "sentiment": "positive",
@@ -191,14 +196,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-sings-dooba-dooba-with-mohit-chauhan-anant-ambani-birthday-jamnagar-2894264-2026-04-10",
       "headline": "Ranveer Singh bonds over Dooba Dooba with Mohit Chauhan in viral video. Watch Ranveer Singh won hearts with a viral video of him singing Dooba Dooba with Mohit Chauhan at Anant Ambani's birthday celebration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ranjith-granted-bail-in-sexual-harassment-case-2894270-2026-04-10",
-      "headline": "Filmmaker Ranjith gets bail in sexual harassment case Filmmaker Ranjith has been granted bail by the Magistrate Court in a sexual harassment case, with conditions to ensure a fair investigation."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-warships-ready-to-strike-iran-if-pakistan-talks-fail-trump-says-in-ny-post-interview-2894561-2026-04-10",
+      "headline": "We're loading up ships: Trump readies military as Iran talks hang by a threadDonald Trump warned that US warships are being reloaded and ready to strike Iran if ongoing peace talks in Islamabad fail, expressing doubts over Tehran's nuclear commitments, according to an interview with the New York Post."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-demands-lebanon-ceasefire-release-of-blocked-assets-before-negotiations-with-us-begin-2894533-2026-04-10",
@@ -206,13 +211,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/middle-east-war-us-vice-president-jd-vance-heads-pak-iran-talks-donald-trump-guidelines-on-negotiations-2894447-2026-04-10",
-      "headline": "JD Vance heads to Pak for peace talks, warns Iran against trying to play USThe visit to Islamabad marks a rare, high-stakes diplomatic engagement between Washington and Tehran, with talks potentially shaping a fragile ceasefire and regional stability."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/melania-trump-denies-jeffrey-epstein-files-links-amanda-ungaro-threatens-exposure-2894445-2026-04-10",
-      "headline": "Who's Amanda Ungaro and is she linked to Melania's Epstein denial?Soon after the surprise presser by Melania Trump, in which she denied links to sex offender Jeffrey Epstein, an X account named Amanda Ungaro threatened to 'expose' the FLOTUS. Who is Ungaro, and how is she linked to Epstein and Melania?"
+      "url": "https://www.indiatoday.in/world/us-news/story/melania-trump-denies-ties-jeffrey-epstein-avoids-defence-donald-trump-amanda-ungaro-2894557-2026-04-10",
+      "headline": "The biggest silence in Melania's Epstein presser everyone missedFirst Lady of the US, Melania Trump, denied any links to convicted paedophile and sex trafficker Jeffrey Epstein in a surprise presser. She didn't once defend her husband, President Donald Trump. In fact, Trump was unaware of Melania's presser until it happened."
     },
     {
       "sentiment": "positive",
@@ -225,24 +225,24 @@
       "headline": "I worked 9 am to 9 pm, 6 days a week: How it changed my work, mind and bodyMy mornings already begin with a one-year-old, a corporate-working husband, and a house that never really slows down. So, I pushed it further... I worked from 9 am to 9 pm, six days a week, and it changed more than just my schedule."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/melania-trump-denies-jeffrey-epstein-files-links-amanda-ungaro-threatens-exposure-2894445-2026-04-10",
+      "headline": "Who's Amanda Ungaro and is she linked to Melania's Epstein denial?Soon after the surprise presser by Melania Trump, in which she denied links to sex offender Jeffrey Epstein, an X account named Amanda Ungaro threatened to 'expose' the FLOTUS. Who is Ungaro, and how is she linked to Epstein and Melania?"
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/elections/story/tmc-humayun-kabir-sting-video-bjp-links-bengal-elections-mamata-banerjee-aimim-2894082-2026-04-10",
       "headline": "Trinamool's sting of Humayun Kabir goes viral, AIMIM calls off allianceThe video purportedly shows Humayun Kabir claiming links with BJP leaders and discussing a plan to divert minority votes in Bengal in return for large funds, including an alleged advance payment of Rs 200 crore."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-paf-fighter-jets-air-defence-us-iran-peace-talks-islamabad-2894187-2026-04-10",
-      "headline": "Why Pakistan scrambled fighter jets to Middle East ahead of US-Iran talksAll eyes will be on Islamabad this weekend as it hosts the most consequential diplomatic meeting in recent years - talks between the US and Iran to end the war. Pakistan has left no stone unturned, deploying an air armada to the Middle East. Here's why."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/iran-new-regime-more-deadly-israel-analysis-trump-us-iran-war-regime-change-2894370-2026-04-10",
-      "headline": "Bingo! Iran's new regime is more extreme, says IDF after 40 days of warUS President Trump has insisted that a new regime was in place in Iran. The IDF gave a bleak assessment to the Knesset that the Khamenei Jr regime was more extreme than the previous one. This ironic assessment comes after destruction in Iran and fuel-producing countries of the Middle East."
+      "url": "https://www.indiatoday.in/world/story/middle-east-war-us-vice-president-jd-vance-heads-pak-iran-talks-donald-trump-guidelines-on-negotiations-2894447-2026-04-10",
+      "headline": "JD Vance heads to Pak for peace talks, warns Iran against trying to play USThe visit to Islamabad marks a rare, high-stakes diplomatic engagement between Washington and Tehran, with talks potentially shaping a fragile ceasefire and regional stability."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/melania-trump-jeffrey-epstein-address-iran-war-distraction-wild-theories-donald-trump-2894367-2026-04-10",
-      "headline": "Distraction or something else? The wild timing of Melania's Epstein addressWhy did Melania Trump choose this exact moment, amid war headlines and zero fresh allegations, to revive the Epstein narrative with a five-minute statement? The timing feels less like coincidence and more like a calculated move, raising questions about what might be coming next."
+      "url": "https://www.indiatoday.in/information/story/what-is-an-electric-flame-plasma-stove-price-and-availability-in-india-2894301-2026-04-10",
+      "headline": "What is a plasma electric stove? The gas-free flame tech explainedA new electric flame plasma stove is grabbing attention for creating real flame-like cooking without LPG. Here's what this technology is, how it works, and whether it could change the way Indian kitchens cook."
     },
     {
       "sentiment": "positive",
@@ -251,13 +251,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rr-vs-rcb-ipl-2026-live-score-updates-rajasthan-royals-royal-challengers-bengaluru-updates-guwahati-2894395-2026-04-10",
-      "headline": "RR vs RCB Live: RCB (62/4 in 6.2 ov), Virat Kohli departs as RR seal controlRR vs RCB, Live Score IPL 2026 Match Today: Ravi Bishnoi has two wickets in his first two overs. He got the big wicket of Virat Kohli and then has followed it up with the one of Krunal Pandya. After a strong start, RCB are losing momentum. Jitesh Sharma has joined captain Rajat Patidar in the middle."
+      "url": "https://www.indiatoday.in/world/story/pakistan-paf-fighter-jets-air-defence-us-iran-peace-talks-islamabad-2894187-2026-04-10",
+      "headline": "Why Pakistan scrambled fighter jets to Middle East ahead of US-Iran talksAll eyes will be on Islamabad this weekend as it hosts the most consequential diplomatic meeting in recent years - talks between the US and Iran to end the war. Pakistan has left no stone unturned, deploying an air armada to the Middle East. Here's why."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/victory-subu-vedam-judge-indian-american-jailed-43-years-stay-america-2894323-2026-04-10",
-      "headline": "Subu Vedam can stay in US; Green Card-holder spent 43 years in jail for no crimeA US immigration judge has ruled that Subu Vedam, who was wrongfully jailed for four decades in a false murder case, can stay in the US. ICE had arrested him soon after his release last year and reopened an old drug peddling case to deport him."
+      "url": "https://www.indiatoday.in/world/story/melania-trump-jeffrey-epstein-address-iran-war-distraction-wild-theories-donald-trump-2894367-2026-04-10",
+      "headline": "Melania's Epstein address and the wild timingWhy did Melania Trump choose this exact moment, amid war headlines and zero fresh allegations, to revive the Epstein narrative with a five-minute statement? The timing feels less like coincidence and more like a calculated move, raising questions about what might be coming next."
     },
     {
       "sentiment": "positive",
@@ -270,14 +270,14 @@
       "headline": "Live: Trump praises 'world's most powerful reset' as Vance heads to PakUS-Israel-Iran War Live Updates: US President Donald Trump's push to steady the Middle East crisis is colliding with hard realities on the ground, as calls for restraint and negotiations struggle to match the pace of military action. The US has quietly urged Israel to tone down its campaign and move towards dialogue, with Trump emphasising a more \"low-key\" approach even as signals from Tel Aviv remain mixed. Prime Minister Benjamin Netanyahu has opened the door to talks, but continues to maintain that operations against Hezbollah will not pause. The fallout has been severe, with more than 300 people killed in Lebanon. At the same time, Beirut has begun indicating a shift in its own stance, with moves targeting armed groups seen as part of a broader attempt to align with diplomatic efforts. Iran has responded with sharp warnings, arguing that ongoing attacks undermine the very basis of negotiations and risk collapsing an already fragile truce. In a defiant statement, Iran's Supreme Leader Mojtaba Khamenei said on Thursday that Iran would be \"resolute in avenging\" the deaths of his father Ayatollah Ali Khamenei and the country's \"martyrs\" and \"will take management of the Strait of Hormuz into a new phase.\" Meanwhile, the United States is preparing for crucial talks in Pakistan, which will be held on April 11. Catch all the live updates at Indiatoday.in."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/probe-kumbh-fame-monalisa-minor-pocso-case-against-husband-2894289-2026-04-10",
-      "headline": "Probe finds Kumbh-fame Monalisa is a minor, Pocso case filed against husbandMonalisa first came into the spotlight during the Kumbh Mela in Prayagraj, Uttar Pradesh, where she was seen selling rudraksh garlands. A video of her, captured by a content creator, went viral on social media, turning her into an internet sensation almost overnight."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-new-regime-more-deadly-israel-analysis-trump-us-iran-war-regime-change-2894370-2026-04-10",
+      "headline": "Bingo! Iran's new regime is more extreme, says IDF after 40 days of warUS President Trump has insisted that a new regime was in place in Iran. The IDF gave a bleak assessment to the Knesset that the Khamenei Jr regime was more extreme than the previous one. This ironic assessment comes after destruction in Iran and fuel-producing countries of the Middle East."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/information/story/what-is-an-electric-flame-plasma-stove-price-and-availability-in-india-2894301-2026-04-10",
-      "headline": "What is a plasma electric stove? The gas-free flame tech explainedA new electric flame plasma stove is grabbing attention for creating real flame-like cooking without LPG. Here's what this technology is, how it works, and whether it could change the way Indian kitchens cook."
+      "url": "https://www.indiatoday.in/world/us-news/story/victory-subu-vedam-judge-indian-american-jailed-43-years-stay-america-2894323-2026-04-10",
+      "headline": "Subu Vedam can stay in US; Green Card-holder spent 43 years in jail for no crimeA US immigration judge has ruled that Subu Vedam, who was wrongfully jailed for four decades in a false murder case, can stay in the US. ICE had arrested him soon after his release last year and reopened an old drug peddling case to deport him."
     },
     {
       "sentiment": "positive",
@@ -286,13 +286,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/artemis-missions/story/artemis-2-crew-will-enter-earth-faster-than-any-astronaut-the-reason-behind-the-risk-2894266-2026-04-10",
-      "headline": "Speed, heat, blackout: Artemis 2 faces its most dangerous moment tonightAs Orion plunges into the atmosphere, it encounters intense heating, but not in the way most people imagine. The heat is not caused primarily by friction, but by compression."
+      "url": "https://www.indiatoday.in/india/story/probe-kumbh-fame-monalisa-minor-pocso-case-against-husband-2894289-2026-04-10",
+      "headline": "Probe finds Kumbh-fame Monalisa is a minor, Pocso case filed against husbandMonalisa first came into the spotlight during the Kumbh Mela in Prayagraj, Uttar Pradesh, where she was seen selling rudraksh garlands. A video of her, captured by a content creator, went viral on social media, turning her into an internet sensation almost overnight."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-electric-stove-innovation-lpg-crisis-gulf-energy-supplies-lpg-burners-pralhad-joshi-2894291-2026-04-10",
-      "headline": "Could be game changer: Union Minister backs electric stove amid LPG crisisAmid LPG supply disruptions caused by tensions in the Strait of Hormuz, India curtailed LPG supplies before partially restoring them after a fragile ceasefire between the United States and Iran."
+      "url": "https://www.indiatoday.in/science/artemis-missions/story/artemis-2-crew-will-enter-earth-faster-than-any-astronaut-the-reason-behind-the-risk-2894266-2026-04-10",
+      "headline": "Speed, heat, blackout: Artemis 2 faces its most dangerous moment tonightAs Orion plunges into the atmosphere, it encounters intense heating, but not in the way most people imagine. The heat is not caused primarily by friction, but by compression."
     },
     {
       "sentiment": "positive",
@@ -305,22 +305,27 @@
       "headline": "Genghis Khan was not a Muslim. In fact, he massacred themThe Iranian Embassy in South Africa likened Donald Trump and Benjamin Netanyahu to Genghis Khan, invoking him to condemn the destruction caused by the war on Iran. It was Mongol leader Genghis Khan and his armies, who ran over and destroyed much of the early Islamic kingdoms, massacring millions of Muslims across Iran and Central Asia."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rr-vs-rcb-ipl-2026-live-score-updates-rajasthan-royals-royal-challengers-bengaluru-updates-guwahati-2894395-2026-04-10",
+      "headline": "RR vs RCB Live: RCB (180/8 in 19 ov), Venkatesh eyes late pushRR vs RCB, Live Score IPL 2026 Match Today: Rajat Patidar has fallen for 63. It was a sensational knock under pressure. The onus now is on Impact Player Venkatesh Iyer, who is struggling to get a move on."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-electric-stove-innovation-lpg-crisis-gulf-energy-supplies-lpg-burners-pralhad-joshi-2894291-2026-04-10",
+      "headline": "Could be game changer: Union Minister backs electric stove amid LPG crisisAmid LPG supply disruptions caused by tensions in the Strait of Hormuz, India curtailed LPG supplies before partially restoring them after a fragile ceasefire between the United States and Iran."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/yamuna-river-boat-capsizes-keshighat-vrindavan-mathura-pilgrims-dead-chief-minister-yogi-adityanath-cognisance-2894405-2026-04-10",
       "headline": "10 dead, 14 rescued as boat capsizes in Yamuna near Mathura; search for missing onSearch operations are ongoing amid concerns that a dozen passengers may still be unaccounted for."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-war-us-drone-triton-shot-down-secret-mission-strait-of-hormuz-2894430-2026-04-10",
-      "headline": "US's Rs 1,800 crore drone goes missing during secret mission in HormuzThe MQ-4C Triton, the US's most expensive surveillance drone, went missing over the Strait of Hormuz, which remains largely blocked by Iran despite a ceasefire agreement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bengal-elections-pm-modi-mamata-fish-hilsa-imports-reality-data-2894305-2026-04-10",
-      "headline": "Uganda to Bengal? The reality of PM Modi's claim on fish importsFish has become a key issue in Bengal's election campaign. PM Modi has said that Bengal, despite its huge demand, was not 'atmanirbhar' in fish production and had to import from other states. We dug up data to find out the reality."
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/icc-world-test-championship-one-off-tests-expansion-12-teams-zimbabwe-afghanistan-ireland-2027-2894558-2026-04-10",
+      "headline": "ICC considering one-off Tests in next WTC cycle, eyes expansion to 12 teams ICC is reportedly considering including one-off Tests in the World Test Championship cycle while also considering expansion to 12 teams from 2027, adding Zimbabwe, Ireland and Afghanistan to the competition."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/misbah-ul-haq-psl-controversy-pcb-conflict-of-interest-babar-azam-2894531-2026-04-10",
@@ -359,7 +364,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rr-vs-rcb-ipl-2026-live-score-updates-rajasthan-royals-royal-challengers-bengaluru-updates-guwahati-2894395-2026-04-10",
-      "headline": "RR vs RCB Live: RCB (58/3 in 4.5 ov), Ravi Bishnoi removes Virat Kohli RR vs RCB, Live Score IPL 2026 Match Today: Virat Kohli is out bowled in the powerplay. He was looking good after a scratchy start. But, he was dismissed by a Ravi Bishnoi googly. RCB have gone past 50, but they have lost three wickets in the first five overs. Krunal Pandya has joined Rajat Patidar in the middle."
+      "headline": "RR vs RCB Live: RCB (150/7 in 16 ov), Rajat Patidar hits a fighting fifty RR vs RCB, Live Score IPL 2026 Match Today: Rajat Patidar has hit a fighting fifty. RCB have lost seven wickets, but they have used Venkatesh Iyer as Impact Player. Can the visitors go past 200?"
     },
     {
       "sentiment": "positive",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-devdutt-padikkal-confident-ahead-rcb-rr-clash-2894225-2026-04-10",
-      "headline": "RCB ready for Jofra Archer and Nandre Burger: Devdutt Padikkal on RR cash Devdutt Padikkal says Royal Challengers Bengaluru are confident and well-prepared ahead of their IPL clash against Rajasthan Royals after an unbeaten start to the season. He credited his strong form to a successful domestic campaign for his back-to-back fifties, while emphasising the team's focus on sticking to their strengths and continuing their winning momentum."
+      "headline": "RCB ready for Jofra Archer and Nandre Burger: Devdutt Padikkal on RR cashDevdutt Padikkal says Royal Challengers Bengaluru are confident and well-prepared ahead of their IPL clash against Rajasthan Royals after an unbeaten start to the season. He credited his strong form to a successful domestic campaign for his back-to-back fifties, while emphasising the team's focus on sticking to their strengths and continuing their winning momentum."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-media-rights-unsold-india-reasons-2893979-2026-04-09",
       "headline": "Will India miss FIFA World Cup? Broadcast rights unsold 2 months before eventIndian football fans face uncertainty as FIFA World Cup 2026 media rights remain unsold just two months before the tournament, raising doubts over live broadcast in India. Here's the reasons why there is no interest in getting the media rights for the tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kkr-vs-lsg-digvesh-rathi-catch-controversy-finn-allen-2893963-2026-04-09",
-      "headline": "Finn Allen given out despite Digvesh Rathi touching rope during catchYet another umpiring howler took place in the Indian Premier League this season during KKR's match against LSG. The incident occurred in the 2nd over of the match, where Finn Allen was given caught out, despite Digvesh Rathi touching the rope while catching the ball."
     }
   ],
   "education": [
