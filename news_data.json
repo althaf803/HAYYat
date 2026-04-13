@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-crash-explained-crude-oil-price-surge-us-iran-hormuz-blockade-2895274-2026-04-13",
+      "headline": "Sensex tumbles 1,600 points: What you should know about today's market crashMarkets are reacting to oil above $100 and rising Hormuz tensions. If the US blockade begins and shipping risks escalate, banks, the rupee and foreign flows could face sustained pressure."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-tumbles-over-1600-points-nifty-below-23600-bank-stocks-hit-hard-2895267-2026-04-13",
+      "headline": "Sensex tumbles 1,600 points as US Hormuz blockade threat pushes crude above $100Stock market crash: The main indices on Dalal Street opened sharply lower as the Sensex and Nifty crashed ahead of a US blockade in the Strait of Hormuz, with crude oil already surging above $100 per barrel."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/unclaimed-assets-india-rs-2-lakh-crore-bank-shares-insurance-epf-2894983-2026-04-12",
       "headline": "Forgotten fortune: Why assets worth Rs 2 lakh crore remain unclaimed in IndiaUnclaimed assets across bank deposits, shares, insurance policies and retirement funds have crossed Rs 2 lakh crore. This article explains why this money remains out of reach and what makes it so hard to recover."
     },
@@ -89,19 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/tcs-share-price-falls-why-stock-down-despite-strong-q4-results-it-sector-outlook-2894137-2026-04-10",
       "headline": "TCS shares down 3%: Why the IT giant's stock fell despite strong Q4 result?TCS shares down: The stock was trading at around Rs 2,515.00, down 2.81% as of 10:15 am. It was also among the top losers on both the Nifty50 and the IT index."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/wipro-share-buyback-proposal-boosts-investor-sentiment-2894128-2026-04-10",
-      "headline": "Wipro shares rise as board considers buyback after three yearsWipro has informed exchanges that its board will evaluate a share buyback alongside its fourth-quarter results on April 16, bringing the focus back on shareholder returns."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-gains-today-why-stock-market-rising-reasons-oil-prices-financial-stocks-it-drag-2894126-2026-04-10",
-      "headline": "Sensex ends 900 points higher: 3 reasons why stock market rose todayThe S&P BSE Sensex climbed 687.99 points to 77,319.64, while the NSE Nifty50 added 211.60 points to 23,986.70 as of 9:58 am."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/asha-bhosle-state-funeral-in-mumbai-fans-to-pay-last-respects-at-residence-2895287-2026-04-13",
+      "headline": "State funeral for Asha Bhosle in Mumbai; fans to pay last respects at residence The death of Asha Bhosle marks the end of a defining voice in Indian music. As the nation prepares to bid farewell with state honours in Mumbai, here's a look at the final journey of the legendary singer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-leak-6-people-arrested-300-links-removed-in-cyber-wing-crackdown-2895250-2026-04-13",
+      "headline": "Jana Nayagan leak: 6 people arrested, 300 links removed in cyber wing crackdown The Tamil Nadu Cyber Crime Wing has arrested six individuals for leaking the movie Jana Nayagan online in high-definition. Authorities continue to block over 300 infringing links and warn against piracy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/britney-spears-hits-rock-bottom-enters-rehab-following-dui-arrest-report-2895249-2026-04-13",
+      "headline": "Britney Spears goes to rehab after arrest in driving under influence case Britney Spears has reportedly checked into a treatment facility following her arrest for driving under the influence. The pop star is said to have entered a voluntary rehab programme amid legal pressure and growing concern from her inner circle."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/asha-bhosle-last-public-appearance-arjun-tendulkar-wedding-mumbai-video-viral-2895234-2026-04-13",
@@ -181,28 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-vs-ranbir-kapoor-who-is-bollywoods-real-shape-shifter-2894946-2026-04-12",
       "headline": "Ranveer Singh vs Ranbir Kapoor: Who is Bollywood's real shape-shifter? The Ranveer Singh-Ranbir Kapoor debate is back, sparked by Dhurandhar: The Revenge and Ramayana Part I. But this time, it goes beyond stardom - into two radically different ideas of what it means to transform on screen."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/prime-minister-narendra-modi-prays-for-asha-bhosle-recovery-amid-health-scare-deeply-concerned-2894992-2026-04-12",
-      "headline": "Deeply concerned: PM Modi prays for Asha Bhosle's recovery amid health scare Prime Minister Narendra Modi said he was deeply concerned about Asha Bhosle's health after her hospitalisation in Mumbai. The 92-year-old singer is under treatment after suffering from extreme exhaustion and chest infection."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/ranveer-allahbadia-responds-to-samay-raina-still-alive-special-india-got-latent-controversy-2894989-2026-04-12",
-      "headline": "Ranveer Allahbadia reacts to Samay Raina's jabs on Still Alive: Kaun Samay? Podcaster Ranveer Allahbadia reacted to comedian Samay Raina's jokes in his comedy special Still Alive. His remarks came amid renewed chatter around the India's Got Latent controversy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-grooves-at-anant-ambanis-birthday-bhajan-sandhya-viral-video-2894982-2026-04-12",
-      "headline": "Viral: Shah Rukh Khan grooves at Anant Ambani's birthday bhajan sandhya Shah Rukh Khan's dance from Anant Ambani's Bhajan Sandhya in Jamnagar has taken over social media. Videos from the night show a host of celebrities, including Ranveer Singh and Janhvi Kapoor, dancing at the event."
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/us-to-begin-a-blockade-of-all-maritime-traffic-entering-and-exiting-iranian-ports-from-april-13-2895229-2026-04-13",
-      "headline": "US to block all maritime traffic to Iranian ports from today after talks fail Live UpdatesThe US military said the blockade, starting April 13, would be enforced \"impartially against vessels of all nations\" using Iranian ports and coastal areas, including facilities along the Arabian Gulf and Gulf of Oman."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-iran-ceasefire-talks-collapse-islamabad-middle-east-war-trump-dont-care-2895242-2026-04-13",
+      "headline": "Don't care if they come back or not: Trump shrugs off Iran after talks collapse Live UpdatesPresident Donald Trump's remarks came a day after the US and Iran sat for a permanent peace agreement in Islamabad which failed to yield any result."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/strait-of-hormuz-blockade-iran-us-naval-confrontation-war-trump-2895266-2026-04-13",
+      "headline": "Iran's choke point trump card vs Trump's counter-blockade: Who will win?The US sets the stage for an armed maritime confrontation with Iran near the Strait of Hormuz."
     },
     {
       "sentiment": "positive",
@@ -211,13 +216,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-us-talks-collapse-inches-from-deal-us-blockade-announcement-islamabad-araghchi-trump-2895230-2026-04-13",
-      "headline": "Zero lessons earned, was inches away from deal: Iran blames US for talks collapseIran says US 'maximalism' derailed near-final Islamabad MoU as talks collapsed after 21 hours, with tensions escalating amid fresh blockade threats."
+      "url": "https://www.indiatoday.in/science/story/elon-musk-pfizer-toxicologist-covid-vaccine-bundestag-germany-60000-deaths-mrna-approval-2895204-2026-04-13",
+      "headline": "Felt like I was dying: Musk backs claim on Covid vaccine killing thousandsElon Musk says his second Covid shot nearly hospitalised him, after a former Pfizer toxicologist told Germany's parliament the vaccine should never have been approved and may have killed up to 60,000 people. Here is what is verified and what is not."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/did-us-warships-transit-strait-of-hormuz-iran-releases-footage-of-standoff-amid-trump-blockade-2895209-2026-04-12",
-      "headline": "US warships fled Hormuz after IRGC's warning? Iran releases footage of standoffThe episode, captured in footage aired by Iran's state broadcaster IRIB, claimed to show a radio exchange between Iranian naval forces and a US Navy destroyer. The visuals and audio point to a tense exchange at sea, where repeated warnings were issued over open radio channels."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-rcb-virat-kohli-fifty-autorickshaw-mumbai-ferrari-2895233-2026-04-13",
+      "headline": "Virat Kohli takes an autorickshaw on a Mumbai highway meant for FerrarisIPL 2026, MI vs RCB: Virat Kohli found himself out of sync during a run-fest in Mumbai on Sunday. While his teammates struck at 200-plus, the King's 38-ball fifty left him frustrated."
     },
     {
       "sentiment": "positive",
@@ -225,19 +230,39 @@
       "headline": "Did Trump throw JD Vance under the Iran bus?US Vice President JD Vance, who Donald Trump tasked with getting a deal done with Iran in Islamabad, could be thrown under the bus for not achieving it. Trump, who had earlier joked about blaming Vance for a potential deal failure, and has blamed his colleagues publicly, could place the onus for failed talks squarely on JD Vance's shoulders."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/30-karnataka-congress-mlas-make-beeline-to-delhi-seek-rahul-gandhi-meet-for-berths-2895169-2026-04-12",
-      "headline": "30 Karnataka Congress MLAs make beeline for Delhi, seek Rahul Gandhi meet for berthsAround 30 Karnataka Congress MLAs are heading to Delhi to meet Rahul Gandhi, seeking ministerial berths and pressing for a Cabinet reshuffle. The move follows a strategy meeting in March and comes amid growing demands within the party after recent by-elections, with leaders collectively pushing for inclusion in the ministry."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-to-begin-a-blockade-of-all-maritime-traffic-entering-and-exiting-iranian-ports-from-april-13-2895229-2026-04-13",
+      "headline": "US to block all maritime traffic to Iranian ports from today after talks failThe US military said the blockade, set to begin on Monday, would be enforced 'impartially against vessels of all nations' accessing Iranian ports and coastal areas, including facilities along the Arabian Gulf and the Gulf of Oman."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/india-weather-update-heatwave-delhi-40-degrees-central-india-peninsula-temperature-2026-2895060-2026-04-12",
-      "headline": "Central India braces for 45\u00b0C, Delhi nears its first 40\u00b0C day of 2026Central India and the Peninsula are bracing for a sharp 45\u00b0C heat surge this week. Delhi is also on track to hit its first 40\u00b0C of the season as the cooling effect of rain fades."
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-crash-explained-crude-oil-price-surge-us-iran-hormuz-blockade-2895274-2026-04-13",
+      "headline": "Sensex tumbles 1,600 points: What you should know about today's market crashMarkets are reacting to oil above $100 and rising Hormuz tensions. If the US blockade begins and shipping risks escalate, banks, the rupee and foreign flows could face sustained pressure."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trumps-ally-victor-orban-loses-hungary-polls-after-16-years-2895228-2026-04-13",
-      "headline": "Trump's ally Victor Orban loses Hungary polls after 16 yearsThe result marks a major setback for nationalist and right-wing allies of both US President Donald Trump and Russian President Vladimir Putin, with Orban also long seen as Moscow's closest partner inside the European Union."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/athiya-shetty-trolled-for-sharing-lata-mangeshkars-pic-to-mourn-asha-bhosle-2895213-2026-04-12",
+      "headline": "Athiya Shetty trolled for sharing Lata Mangeshkar's pic to mourn Asha BhosleAthiya Shetty faced social media backlash over sharing Lata Mangeshkar's picture in her tribute to late singer Asha Bhosle."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/impact-feature/story/amity-ashoka-join-iits-in-shaping-the-cognitive-science-revolution-driving-artificial-intelligence-2892151-2026-04-06",
+      "headline": "Amity, Ashoka join IITs in shaping the Cognitive Science revolution, driving Artificial IntelligenceCognitive science is, by its very nature, a field that requires the simultaneous presence of psychology, neuroscience, computer science, linguistics and philosophy."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-peace-talks-ceasefire-islamabad-jd-vance-mohammad-baqer-qalibaf-pakistan-2894921-2026-04-11",
+      "headline": "Live: Trump says US spending on NATO going to be under serious examinationUS-Israel-Iran War Live Updates: Talks between Iran and the US faltered on Sunday after US Vice President JD Vance said that Tehran did not accept the US's terms to end the war. Vance left for the US after the talks hit a roadblock. Iran, on the other hand, dubbed the talks a failure and alleged that the US tried to demand excessively. The first phase of US-Iran talks in Islamabad concluded with both sides exchanging written texts to confirm agreements, even as earlier face-to-face meetings marked the start of direct negotiations. Limited progress was reported on key issues, including possible restrictions on strikes in southern Lebanon and movement on unfreezing Iranian assets. Iran has maintained hard red lines, insisting on a Lebanon ceasefire and broader conditions, while tensions remain high with US mine-clearing operations underway in the Strait of Hormuz and warnings issued to American vessels."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/jd-vance-us-iran-talks-pakistan-no-deal-2895261-2026-04-13",
+      "headline": "21 hours in Pak, no deal: How JD Vance's Iran mission collapsed under pressureUS Vice President JD Vance's rapid-fire mission to Islamabad, assembled under pressure and cloaked in secrecy, quickly descended into confusion and unmet expectations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/ayush-shetty-badminton-asia-championships-final-result-2895284-2026-04-13",
+      "headline": "Tall boy, tall hopes: Ayush Shetty's run in China shows he is here to stayBadminton Asia Championships 2026: At 6ft 4in, Ayush Shetty is no longer just a prospect. His sensational run in China proved he belongs at the top, signalling his arrival as a serious contender."
     },
     {
       "sentiment": "negative",
@@ -246,53 +271,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/amity-ashoka-join-iits-in-shaping-the-cognitive-science-revolution-driving-artificial-intelligence-2892151-2026-04-06",
-      "headline": "Amity, Ashoka join IITs in shaping the Cognitive Science revolution, driving Artificial IntelligenceCognitive science is, by its very nature, a field that requires the simultaneous presence of psychology, neuroscience, computer science, linguistics and philosophy."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/asha-bhosle-death-live-updates-bollywood-singer-dies-at-92-breach-candy-hospital-mumbai-multi-organ-failure-2895033-2026-04-12",
+      "headline": "Asha Bhosle funeral: Singer draped in blue saree, public homage beginsAsha Bhosle Last Rites Live Updates: Legendary Indian singer Asha Bhosle died at 92 in Mumbai on Sunday, April 12, leaving behind an unparalleled legacy of music. Her funeral is set to take place at Shivaji Park at 4 pm on April 13."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-peace-talks-ceasefire-islamabad-jd-vance-mohammad-baqer-qalibaf-pakistan-2894921-2026-04-11",
-      "headline": "Live: Hormuz traffic halts after US blockade call, ships turn backUS-Israel-Iran War Live Updates: Talks between Iran and the US faltered on Sunday after US Vice President JD Vance said that Tehran did not accept US's terms to end the war. Vance left for the US after the talks hit a roadblock. Iran, on the other hand, dubbed the talks a failure and alleged that the US tried to demand excessively. The first phase of US-Iran talks in Islamabad concluded with both sides exchanging written texts to confirm agreements, even as earlier face-to-face meetings marked the start of direct negotiations. Limited progress was reported on key issues, including possible restrictions on strikes in southern Lebanon and movement on unfreezing Iranian assets. Iran has maintained hard red lines, insisting on a Lebanon ceasefire and broader conditions, while tensions remain high with US mine-clearing operations underway in the Strait of Hormuz and warnings issued to American vessels."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-leak-6-people-arrested-300-links-removed-in-cyber-wing-crackdown-2895250-2026-04-13",
+      "headline": "Jana Nayagan leak: 6 people arrested, 300 links removed in cyber wing crackdownThe Tamil Nadu Cyber Crime Wing has arrested six individuals for leaking the movie Jana Nayagan online in high-definition. Authorities continue to block over 300 infringing links and warn against piracy."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/india-oil-lpg-supply-impact-us-hormuz-blockade-2895291-2026-04-13",
+      "headline": "What a US Hormuz blockade could mean for India's oil and LPG supplyIndia's energy supply chain faces uncertainty as US naval blockade escalates tensions in West Asia"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/nyt-editorial-trump-iran-war-strategic-defeat-us-military-alliance-damage-2895295-2026-04-13",
+      "headline": "NYT editorial slams Trump's reckless Iran war approachThe New York Times editorial highlights four main criticisms of Trump's approach, focusing on his disregard for military planning, damage to alliances, depletion of military resources, and erosion of the US's moral authority."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rcb-vs-mi-vijay-mallya-reaction-wankhede-rcb-win-suyash-sharma-kohli-salt-patidar-ipl-2026-2895224-2026-04-13",
-      "headline": "RCB namma Sinhagulu, Lions of Bengaluru: Vijay Mallya reacts after Wankhede winVijay Mallya praised RCB after their win over MI at Wankhede, where strong batting performances and key wickets in the middle overs helped secure a comfortable victory."
+      "url": "https://www.indiatoday.in/india/story/delimitation-not-womens-reservation-core-issue-sonia-gandhi-warns-centre-2895296-2026-04-13",
+      "headline": "Delimitation, not women's reservation, is real issue: Sonia Gandhi attacks CentreDelimitation and not women's reservation is at the heart of the Centre's move to convene a special Parliament session from April 16 to 18, Congress Parliamentary Party chairperson Sonia Gandhi said. She warned that the delimitation proposal amounts to an \"assault on the Constitution.\""
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-warns-us-naval-blockade-strait-of-hormuz-will-fail-middle-east-war-trump-2895286-2026-04-13",
+      "headline": "Have untapped leverage to counter: Iran warns Trump on naval blockade moveThe Iranian official's warning came shortly after Trump announced that the US Navy would move to blockade ships entering or exiting the Strait of Hormuz, following the collapse of ceasefire talks between Washington and Tehran."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/katy-perry-justin-trudeau-enjoy-at-coachella-but-joke-on-justin-bieber-steals-spotlight-2895231-2026-04-13",
-      "headline": "Katy Perry-Justin Trudeau enjoy at Coachella, her joke on Bieber steals spotlightKaty Perry and Justin Trudeau shared candid moments at Coachella with a playful remark on Justin Bieber's set. The couple's photos and videos from the date night are now taking social media by a storm."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-iran-talks-islamabad-pakistan-failed-why-strait-of-hormuz-explained-key-points-2895048-2026-04-12",
-      "headline": "Why US-Iran talks in Islamabad failed. Explained in 5 pointsThe 21-hour marathon talks in Pakistan between the US and Iran ended with no deal. From the rigid red lines to Israel's Lebanon strikes and the standoff at the Strait of Hormuz, here are five key factors that doomed the talks in Islamabad."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/fight-us-we-fight-back-bring-logic-we-deal-with-logic-iran-to-trumps-hormuz-blockade-warning-2895219-2026-04-12",
-      "headline": "Fight us, we will fight back: Iran's blunt warning to Trump after talks fail in PakIn remarks carried by Iranian state media, the Iranian Parliamentary Speaker dismissed Trump's recent threats, saying they would have no impact on the Iranian nation. He also stressed that Iran had approached recent talks with the United States in good faith."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/uganda-army-chief-muhoozi-kainerugaba-demand-1-billion-dollars-turkey-most-beautiful-woman-marriage-giorgia-meloni-2895003-2026-04-12",
-      "headline": "Most beautiful bride, $1 bn: Uganda army chief's bizarre demand from TurkeyIn a bizarre demand, Uganda's army chief, Muhoozi Kainerugaba, has asked Turkey for $1 billion for its role in Somalia and also demanded that the most beautiful Turkish woman be given to him as his wife. In 2022, Kainerugaba had demanded the hand of Italian Prime Minister Giorgia Meloni in marriage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/mahindra-mahindra-journey-partition-1947-steel-trading-automobile-manufacturing-2895149-2026-04-12",
-      "headline": "From Mahindra & Mohammed to M&M: The Partition story behind the brandThe journey from Mahindra & Mohammed to Mahindra & Mahindra became a story of resilience, where even after the departure of a founding partner, the Mahindra brothers carried the company forward. They went on to build one of India's leading automobile groups, shaping a legacy that continues to evolve."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/india-today-quiz-news-current-affairs-upsc-entertainment-technology-movies-pop-culture-sports-592-11-04-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-targets-china-with-tariffs-over-iran-weapons-supply-amid-strait-of-hormuz-blockade-offers-cheaper-oil-deal-2895225-2026-04-13",
-      "headline": "Trump warns China of 50% tariffs for aiding Iran. Then offers cheaper oil dealThe threat follows intelligence assessments reportedly claiming Beijing could be preparing shipments of air defence systems to Iran, possibly routed through third countries to avoid detection. The US President is scheduled to visit Beijing next month for talks with Chinese President Xi Jinping."
+      "url": "https://www.indiatoday.in/science/story/wifi-passes-through-walls-radio-waves-hedy-lamarr-science-wireless-technology-daily-why-2895163-2026-04-13",
+      "headline": "Why Wi-Fi passes through walls, and the Hollywood actress behind it allThe Daily Why, a new series from India Today Science, explores the why and how behind everyday phenomena we notice, wonder about, but often overlook. This week, we look at why Wi-Fi passes through walls, and the Hollywood actress behind it all."
     },
     {
       "sentiment": "positive",
@@ -301,30 +311,40 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/asha-bhosle-dies-delighted-bollywood-maa-ki-daal-biryani-kebab-lata-mangeshkar-resteaurant-chain-uk-dubai-2895050-2026-04-12",
-      "headline": "Not just songs, Asha Bhosle's cooking won hearts too; founded restaurant chainLegendary singer Asha Bhosle, who delighted fans with her melodies, was also a passionate cook. Her sister Lata Mangeshkar swore by the shami kebabs Asha Bhosle prepared. This is how, with her signature maa ka daal and biryani, Bhosle won hearts and ran restaurants abroad."
+      "url": "https://www.indiatoday.in/world/story/iran-parliament-speaker-mocks-donald-trump-us-naval-blockade-threat-fuel-price-warning-2895245-2026-04-13",
+      "headline": "You'll miss $4 gas: Iran mocks Trump as US moves to blockade shippingIn a post on X, Iran's Parliament Speaker Mohammad Bagher Ghalibaf ridiculed the US warning of a naval blockade targeting ships entering or leaving Iranian ports, suggesting the move could backfire economically on American consumers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-crime-news-canteen-guard-rapes-five-year-old-boy-slits-his-throat-jehanabad-school-hostel-arrested-2895150-2026-04-12",
-      "headline": "Canteen guard rapes 5-year-old boy, slits his throat at Bihar hostel; arrestedThe accused allegedly told police that he was living alone after his wife left him and was under mental stress. He also claimed to have had strained relations with the hostel operator and that he wanted to defame the hostel and get it closed."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/pakistan-financial-aid-saudi-arabia-qatar-billion-uae-debt-repayment-imf-2895071-2026-04-12",
-      "headline": "Pakistan to receive $5 bn aid from Saudi Arabia, Qatar amid debt pressureCash-strapped Pakistan is set to receive $5 billion in financial support from Saudi Arabia and Qatar to ease pressure on its foreign exchange reserves as it prepares to repay $3.5 billion to the UAE."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/extraordinary-men-trump-praises-munir-sharif-repeats-averting-india-pakistan-war-claim-2895185-2026-04-12",
-      "headline": "Extraordinary men: Trump lauds Munir, Sharif over India-Pakistan ceasefire creditUS President Donald Trump on Sunday stitched together Iran, the Strait of Hormuz, and South Asia in a single sweeping message. However, it was his familiar claim on India and Pakistan, and unusually warm praise for Pakistan's top leadership, that stood out."
+      "url": "https://www.indiatoday.in/world/story/us-president-trump-attacks-pope-leo-xiv-on-crime-foreign-policy-iran-war-2895240-2026-04-13",
+      "headline": "Be a great Pope, not a politician: Trump attacks pontiff, calls him weak on crimeDonald Trump launched a blistering personal attack on Pope Leo, calling him \"weak on crime\" and \"terrible for foreign policy\" while accusing him of being soft on Iran, and even claiming the pontiff owed his position to Trump's presidency."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-rcb-sherfane-rutherford-over-tilak-varma-batting-order-press-conference-2895298-2026-04-13",
+      "headline": "Should MI play Rutherford ahead of out-of-form Tilak? RCB loss raises questions IPL 2026: Mumbai Indians' team balance is under the spotlight after another setback, with Tilak Varma's form raising questions. Even as calls grow for change, Sherfane Rutherford has backed the top order to deliver."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/ayush-shetty-badminton-asia-championships-final-result-2895284-2026-04-13",
+      "headline": "Tall boy, tall hopes: Ayush Shetty's run in China shows he is here to stay Badminton Asia Championships 2026: At 6ft 4in, Ayush Shetty is no longer just a prospect. His sensational run in China proved he belongs at the top, signalling his arrival as a serious contender."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-rcb-phil-salt-no-concern-batting-form-impact-focus-2895265-2026-04-13",
+      "headline": "Phil Salt not overthinking IPL 2026 form: Focused on impact over milestones IPL 2026: Phil Salt's return to form was not about numbers, but about impact when it mattered most. After a slow start, his Wankhede blitz showed exactly why RCB back him at the top."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-krunal-pandya-shines-brother-hardik-rcb-defeat-mumbai-indians-wankhede-2895251-2026-04-13",
+      "headline": "One Pandya had to win: Krunal relishing RCB's win over MI on Wankhede homecoming IPL 2026: Krunal Pandya's Wankhede homecoming turned into a statement night as he got the better of brother Hardik. In a high-scoring clash, his control with the ball made the difference for RCB."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-rcb-suyash-sharma-lesson-learnt-impact-sub-play-of-the-day-2895243-2026-04-13",
-      "headline": "IPL Play of the Day: Lessons learnt, as RCB's Suyash Sharma fuels Wankhede conquest IPL 2026: RCB's smarter use of Impact Subs keeps their bowling intact as Suyash Sharma's attacking spell breaks MI's chase and powers a statement win at Wankhede"
+      "headline": "IPL Play of the Day: Lessons learnt as RCB's Suyash Sharma fuels Wankhede conquest IPL 2026: RCB's smarter use of Impact Subs keeps their bowling intact as Suyash Sharma's attacking spell breaks MI's chase and powers a statement win at Wankhede"
     },
     {
       "sentiment": "positive",
@@ -359,22 +379,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/man-city-vs-chelsea-title-race-tottenham-relegation-sunderland-result-2895214-2026-04-12",
-      "headline": "Manchester City step closer to Arsenal in PL title race, with crushing 3-0 vs Chelsea Manchester City thrash Chelsea 3-0 to boost title hopes, closing gap on Arsenal, while Tottenham sink deeper into relegation trouble after defeat to Sunderland."
+      "headline": "Manchester City step closer to Arsenal in PL title race, with crushing 3-0 vs ChelseaManchester City thrash Chelsea 3-0 to boost title hopes, closing gap on Arsenal, while Tottenham sink deeper into relegation trouble after defeat to Sunderland."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/tottenham-relegation-roberto-de-zerbi-mentality-sunderland-defeat-2895208-2026-04-12",
-      "headline": "More than style of play, Tottenham need to change their mentality: De Zerbi Roberto De Zerbi urges mentality shift at Tottenham after defeat to Sunderland extends winless run to 14 games, leaving Spurs in deep relegation trouble with six matches remaining."
+      "headline": "More than style of play, Tottenham need to change their mentality: De ZerbiRoberto De Zerbi urges mentality shift at Tottenham after defeat to Sunderland extends winless run to 14 games, leaving Spurs in deep relegation trouble with six matches remaining."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jannik-sinner-wins-monte-carlo-masters-regains-world-number-one-ranking-2895207-2026-04-12",
-      "headline": "Jannik Sinner beats Carlos Alcaraz in Monte Carlo final to return as World No.1 Jannik Sinner beats Carlos Alcaraz in Monte Carlo final to win his first clay Masters title, reclaim world No.1 and extend his dominant run with a fourth straight Masters 1000 crown."
+      "headline": "Jannik Sinner beats Carlos Alcaraz in Monte Carlo final to return as World No.1Jannik Sinner beats Carlos Alcaraz in Monte Carlo final to win his first clay Masters title, reclaim world No.1 and extend his dominant run with a fourth straight Masters 1000 crown."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/mi-vs-rcb-rohit-sharma-retires-hurt-against-royal-challengers-bengaluru-ipl-2026-2895206-2026-04-12",
-      "headline": "MI vs RCB: Rohit Sharma walks off injured after pulling his hamstring MI vs RCB, IPL 2026: Rohit Sharma was forced to leave the field after picking up an injury during their chase against the Royal Challengers Bengaluru at the Wankhede Stadium in Mumbai."
+      "headline": "MI vs RCB: Rohit Sharma walks off injured after pulling his hamstringMI vs RCB, IPL 2026: Rohit Sharma was forced to leave the field after picking up an injury during their chase against the Royal Challengers Bengaluru at the Wankhede Stadium in Mumbai."
     },
     {
       "sentiment": "positive",
@@ -455,26 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rajasthan-royals-romi-bhinder-mobile-phone-breach-ipl-dugout-2895035-2026-04-12",
       "headline": "BCCI's anti-corruption unit to probe RR manager for using phone in dugoutBCCI's anti-corruption unit will launch an investigation into Rajasthan Royals manager Romi Bhinder after he was found using a phone in the dugout during the match against RCB in Guwahati."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/bundesliga-marie-louise-eta-first-female-coach-union-berlin-history-2895030-2026-04-12",
-      "headline": "History made: Union Berlin appoint first-ever female coach in BundesligaUnion Berlin have turned to Marie-Louise Eta in a historic move as they fight to stay in the Bundesliga. The first-ever female head coach now has five games to deliver survival and make her mark."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/payal-nag-para-archery-sheetal-devi-story-coach-2895022-2026-04-12",
-      "headline": "Impossible imagined. Impossible achieved: Inside para-archer Payal Nag's riseLimbless archer Payal Nag's journey from tragedy to world champion is not a miracle but a method, shaped by relentless training and a coach who envisioned what sport had never seen before and built it from scratch."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/gout-gout-fastest-200m-sprint-timing-usain-bolt-2895004-2026-04-12",
-      "headline": "Gout Gout shatters Usain Bolt's record, runs 200m sprint in 19.67 secondsGout Gout clocked 19.67 seconds to win the 200m at the Australian Championships, becoming the first Australian to break the 20-second barrier. He has also shattered Usain Bolt's U23 timing by a big margin."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-dc-nitish-rana-fined-umpire-argument-glove-change-tristan-stubbs-2894999-2026-04-12",
-      "headline": "Nitish Rana fined after heated spat with umpires during CSK vs DC clashIPL 2026: Nitish Rana's frustration in a high-pressure moment ended up costing him more than just momentum in the game. While the controversy centred around a glove change, it was his reaction that ultimately drew disciplinary action from the IPL."
     }
   ],
   "education": [
