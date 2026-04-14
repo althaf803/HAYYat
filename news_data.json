@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/unclaimed-assets-recovery-india-bank-shares-epf-insurance-2895792-2026-04-14",
+      "headline": "Unclaimed assets: How to recover your money from banks, shares, EPF and insuranceUnclaimed money is not lost, but recovering it requires awareness, documentation and persistence, making early action crucial before delays and low returns quietly erode its real value over time."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/adani-power-shares-hit-all-time-high-strong-electricity-demand-stable-coal-supply-2895770-2026-04-14",
+      "headline": "Markets fall, Adani Power hits all-time high: What's driving the surge?Adani Power's rally highlights how strong demand outlook and defensive positioning can drive select stocks higher, even as broader markets struggle with uncertainty and lack of sustained momentum."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/from-april-to-march-here-are-all-the-key-fy27-tax-deadlines-you-must-track-2895621-2026-04-13",
       "headline": "From April to March: Here are all the key FY27 tax deadlines you must trackThe tax calendar may seem long, but staying aware of these dates can make things much simpler. Instead of rushing at the last minute, spreading out your compliance and investments across the year can help you avoid stress and penalties."
     },
@@ -89,19 +99,64 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/unclaimed-assets-india-rs-2-lakh-crore-bank-shares-insurance-epf-2894983-2026-04-12",
       "headline": "Forgotten fortune: Why assets worth Rs 2 lakh crore remain unclaimed in IndiaUnclaimed assets across bank deposits, shares, insurance policies and retirement funds have crossed Rs 2 lakh crore. This article explains why this money remains out of reach and what makes it so hard to recover."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/buying-car-or-bike-insurance-from-dealer-not-mandatory-hidden-truth-motor-insurance-mis-selling-india-2894700-2026-04-11",
-      "headline": "Buying a car or bike? The hidden truth behind insurance sold at dealershipsWhen you buy a car or bike, the final bill usually comes as an 'on-road price' that includes insurance. For most buyers, this is accepted without much thought, as it appears to be a standard part of the purchase. But what often goes unnoticed is that this insurance is not mandatory to buy from the dealer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/world-bank-warns-middle-east-war-impact-global-economy-inflation-growth-world-bank-2894626-2026-04-11",
-      "headline": "Middle East war to cut global growth, spike inflation despite truce: World BankThe World Bank's baseline estimate now projects growth in emerging markets and developing economies of 3.65 per cent in 2026, compared to 4 per cent in October, dropping as low as 2.6 per cent in an adverse scenario with a longer-lasting war."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/nobody-supported-dhurandhar-kunal-kohli-on-biggest-directors-expecting-aditya-dhar-film-to-fail-2895781-2026-04-14",
+      "headline": "Nobody supported Dhurandhar: Kunal Kohli on 'biggest directors' expecting it to fail Director Kunal Kohli revealed how top filmmakers doubted Dhurandhar: The Revenge and expected it to falter after its opening weekend. The film, however, flipped the narrative with a surprising box office surge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/asha-bhosle-south-indian-cinema-legacy-tamil-telugu-kannada-malayalam-2895668-2026-04-14",
+      "headline": "Asha Bhosle beyond Bollywood: Her gems from the South that are not to be missed Asha Bhosle's contribution to Indian music is immeasurable. The legend, who died on April 12, is best known for her iconic tracks in Bollywood. However, she also delivered unforgettable hits in South Indian cinema."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-the-revenge-box-office-collection-day-26-report-collections-show-major-drop-in-4th-week-worldwide-2895760-2026-04-14",
+      "headline": "Dhurandhar 2 box office Day 26: Collections show major drop in 4th week worldwide Dhurandhar 2 sees a noticeable dip as it enters its fourth week at the box office. Despite the slowdown, the Ranveer Singh-starrer continues its record-breaking global run."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/spider-man-brand-new-day-teaser-posters-put-spotlight-on-zendaya-2895757-2026-04-14",
+      "headline": "Spider-Man: Brand New Day teaser posters put spotlight on Zendaya Amid heightened anticipation for Spider-Man: Brand New Day, the makers have unveiled new teaser posters. Zendaya features prominently in one of the new posters, which was showcased at CinemaCon 2026."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/thalapathy-vijay-unreleased-film-jana-nayagan-illegally-aired-on-coimbatore-cable-channel-tv-operator-arrested-2895743-2026-04-14",
+      "headline": "Vijay's Jana Nayagan illegally aired on local cable channel, TV operator arrested Thalapathy Vijay's unreleased film, Jana Nayagan, was illegally telecast on a Coimbatore local channel. After a member of his political party reported the illegal airing, Coimbatore police took swift action."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/dibyendu-bhattacharya-maamla-legal-hai-season-2-kailash-shubhkela-2895603-2026-04-14",
+      "headline": "Dibyendu Bhattacharya on Maamla Legal Hai 2: People praise me like I'm the lead Actor Divyendu Bhattacharya spoke about playing the quietly explosive Kailash Shubhkela and working with Ravi Kishan in Mamla Legal Hai 2, and why the second season of the show is deeper than it looks."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/hailey-bieber-justin-bieber-baby-jack-coachella-performance-rare-moments-photos-videos-2895740-2026-04-14",
+      "headline": "Hailey Bieber posts rare moments of Justin, son Jack from Coachella Hailey Bieber shared a behind-the-scenes look at Justin Bieber's Coachella performance. From sweet shoutouts on stage to rare glimpses of their son Jack, the post captured both the show and their family time."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/zanai-bhosle-gratitude-after-asha-bhosle-funeral-state-honours-mumbai-2895733-2026-04-14",
+      "headline": "She lives in us: Zanai shares emotional parting note for grandmother Asha Bhosle Legendary singer Asha Bhosle was cremated in Mumbai with full state honours attended by family, political leaders, and celebrities. Her granddaughter, Zanai Bhosle, expressed heartfelt gratitude for the overwhelming support and love shown during the funeral."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/katy-perry-reacts-to-ruby-rose-sexual-assault-allegations-categorically-false-2895726-2026-04-14",
+      "headline": "Categorically false: Katy Perry reacts to Ruby Rose's sexual assault allegations A representative of singer Katy Perry has refuted Australian actor Ruby Rose's decade-old assault allegations amid social media uproar. Rose recently detailed the alleged incident, saying it took years for her to speak publicly about the experience."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/is-vaazha-3-in-pipeline-heres-what-writer-and-co-producer-vipin-das-said-2895514-2026-04-14",
+      "headline": "Is Vaazha 3 in pipeline? Here's what writer and co-producer Vipin Das said Writer-co-producer Vipin Das has opened up about a possible third instalment in the franchise even as Vaazha II continues its strong box office run. Read what he said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/vayuputra-animation-film-paused-budget-technology-costs-telugu-2895558-2026-04-14",
+      "headline": "Vayuputra, animated film on Lord Hanuman, on hold amid budget concerns: Report Reports suggest Telugu producer Naga Vamsi's ambitious animation film, Vayuputra, has been put on hold due to high production costs."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-leak-vijay-threatens-theatrical-release-ott-deals-political-controversy-2895482-2026-04-14",
@@ -141,83 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-comforts-asha-bhosle-grieving-granddaughter-zanai-at-last-rites-2895637-2026-04-13",
       "headline": "Ranveer Singh comforts Asha Bhosle's grieving granddaughter Zanai at last rites An emotional scene at Asha Bhosle's funeral in Mumbai saw actor Ranveer Singh consoling her granddaughter Zanai. The legendary singer was honoured with state rites on Monday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/big-mistakes-review-dan-levy-family-comedy-is-a-messy-mix-that-mostly-works-2895512-2026-04-13",
-      "headline": "Big Mistakes review: Dan Levy's family comedy is a messy mix that mostly worksRelease Date:Thu Apr 09, 2026 Big Mistakes brings Dan Levy back in full chaotic form. This time, he plays a small-town pastor juggling secrets, a wildly dysfunctional family, and a crime mess that spirals fast. With spot-on performances, and biting humour, it's a messy, twisted, and very bingeable ride."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/when-will-you-live-shocked-sadhguru-questions-alia-bhatt-9-hour-sleep-habit-2895607-2026-04-13",
-      "headline": "When will you live: Sadhguru questions Alia Bhatt's 9-hour sleep habit Actor Alia Bhatt's candid chat with Sadhguru turned into an unexpected debate on sleep and living fully. The spiritual leader also urged her to take cues from her daughter's joyful approach to life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/priya-sachdev-kapur-marks-first-anniversary-after-sunjay-kapur-death-our-story-isnt-over-2895613-2026-04-13",
-      "headline": "Priya Sachdev marks 1st anniversary after Sunjay Kapur's death: Our story isn't over Priya Sachdev Kapur marked her ninth wedding anniversary with late husband Sunjay Kapur by sharing emotional memories on Instagram. She posted wedding photos and a handwritten note, expressing that their bond continues beyond his death."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sitarist-rishabh-rikhiram-sharma-abhi-na-jao-tribute-to-asha-bhosle-in-kolkata-2895560-2026-04-13",
-      "headline": "Sitarist Rishabh Rikhiram Sharma's Abhi Na Jao tribute to Asha Bhosle in Kolkata Rishab Rikhiram Sharma delivered an emotional tribute to Asha Bhosle during a live concert in Kolkata, leaving audiences visibly moved."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/how-asha-bhosle-helped-padmini-kolhapure-land-her-first-film-ishk-ishk-ishk-2895567-2026-04-13",
-      "headline": "How Asha Bhosle helped Padmini Kolhapure land her first film Padmini Kolhapure fondly recalled how the late singer Asha Bhosle, a family member, helped her land her first film role. Asha Bhosle, honoured with state awards, died at 92, on April 12."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/asha-bhosle-cremated-full-state-honours-mumbai-2895480-2026-04-13",
-      "headline": "Rest in peace, Asha tai: Iconic singer cremated with full state honours in Mumbai Thousands gathered on the streets of Mumbai to bid a final farewell to Asha Bhosle. The legendary singer was cremated at the Shivaji Park Crematorium."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/vaazha-ii-malayalam-film-box-office-collection-rs-163-crore-2895446-2026-04-13",
-      "headline": "Vaazha 2 enters top 6 Malayalam grossers with over Rs 150-crore haul The recent Malayalam sensation Vaazha II continues its steady run at the global box office. It has now entered the top 6 Malayalam grossers with over Rs 150 crore."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/asha-bhosle-once-revealed-her-last-wish-and-it-sums-up-her-83-years-in-music-2895475-2026-04-13",
-      "headline": "Asha Bhosle once revealed her last wish, and it sums up her 83 years in music Asha Bhosle once shared a deeply personal wish about how she wanted to say goodbye, a sentiment that now feels especially poignant. As the legendary voice falls silent at 92, her words offer a moving glimpse into a life devoted entirely to music."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/amitabh-bachchan-pays-tribute-to-asha-bhosle-left-us-an-entire-encyclopedia-of-eternal-music-2895456-2026-04-13",
-      "headline": "Left us an entire encyclopedia of eternal music: Big B's tribute to Asha Bhosle Amitabh Bachchan led tributes to Asha Bhosle, calling her death the end of an era. The legendary singer died at the age of 92."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saaz-film-asha-bhosle-lata-mangeshkar-bond-2895399-2026-04-13",
-      "headline": "Saaz, the film that triggered talk around Asha Bhosle's bond with Lata didi Sai Paranjpye's 1998 film, Saaz, traced the relationship between two sisters who become successful singers. Were Aruna Irani and Shabana Azmi's roles inspired by Lata Mangeshkar and Asha Bhosle in any way?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ilaiyaraaja-mourns-asha-bhosle-tribute-musical-bond-2895422-2026-04-13",
-      "headline": "Ilaiyaraaja calls Asha Bhosle sister in video tribute: Great talent, unique voice Veteran music composer Ilaiyaraaja expressed deep grief over the loss of iconic singer Asha Bhosle. He fondly remembered their collaborations and prayed for her lasting legacy."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/how-us-navy-is-choking-iran-through-strait-of-hormuz-blockade-middle-east-crisis-2895714-2026-04-14",
-      "headline": "How US is choking Iran through Hormuz blockade and at what costThe blockade is a calculated attempt by President Donald Trump to squeeze Iran's economy at its core by cutting off oil exports, one of its last major sources of revenue and leverage."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/china-warning-shot-us-over-strait-of-hormuz-blockade-dont-interfere-2895652-2026-04-13",
-      "headline": "Don't interfere: China fires warning shot at US over Hormuz blockadeDefence Minister Admiral Dong Jun's warning coincided with the start of the US naval blockade on Monday."
+      "url": "https://www.indiatoday.in/cities/story/fresh-protest-in-noida-workers-agitating-over-low-wages-clash-with-police-throw-stones-2895799-2026-04-14",
+      "headline": "Fresh protests in Noida as workers clash with cops, throw stones over low wagesBefore the protests took a violent turn, the police were explaining the next wage hike to the workers, who were demanding monthly wages of not less than Rs 20,000. The police said that miscreants were trying to take advantage of the situation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/kejriwal-seeks-withdrawal-delhi-high-court-judge-rss-event-liquor-case-2895509-2026-04-13",
-      "headline": "You attended RSS-linked events 4 times: Arvind Kejriwal to judge in courtFormer Delhi Chief Minister Arvind Kejriwal alleged that Delhi High Court judge Justice Swarana Kanta Sharma had attended events organised by the Adhivakta Parishad, a lawyers' body affiliated with the RSS, on four occasions. He further said he strongly opposed the BJP-RSS ideology."
+      "url": "https://www.indiatoday.in/cities/noida/story/noida-violence-workers-labour-protest-arrests-planned-conspiracy-arson-police-response-uttar-pradesh-2895720-2026-04-14",
+      "headline": "Pak link under scanner in Noida violence, 350 arrested; probe suggests conspiracyUP Labour Minister described Monday's workers' protest in Noida a part of a coordinated conspiracy involving \"anti-national forces\" and said investigators are looking into a possible Pakistan link."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/jd-vance-iran-key-middle-east-peace-progress-pakistan-talks-2895719-2026-04-14",
-      "headline": "After failed talks in Pak, Vance puts the ball in Iran's court on Gulf's futureVice President JD Vance, who led the US delegation in Islamabad, said the talks ended without an agreement as Iranian negotiators could not finalise a deal, adding that the meeting offered insight into who is calling the shots in Tehran."
+      "url": "https://www.indiatoday.in/world/story/us-proposes-20-year-uranium-enrichment-moratorium-in-iran-nuclear-talks-2895713-2026-04-14",
+      "headline": "US's 20-year uranium freeze demand vs Iran's 5: Deadlock that derailed truce talksA disagreement over Iran's nuclear programme emerged as the central sticking point in weekend talks between Iran and the United States in Pakistan, with Washington seeking a 20-year freeze on uranium enrichment while Tehran countered with a five-year limit."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/hungary-election-2026-fidesz-pm-viktor-orban-defeated-by-tizsa-leader-peter-magyar-why-explained-2895571-2026-04-14",
+      "headline": "Hungary was hungry for change. How Orban's former aide brought down his govt?After 16 years of iron-fisted rule, Hungarian PM Viktor Orban has been ousted by his own former aide, Peter Magyar. This is who the Hungarian opposition leader is, and how he channelled public anger over corruption, economic stress, and a pro-Russia tilt, into a poll verdict in his party's favour."
     },
     {
       "sentiment": "positive",
@@ -226,13 +226,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-us-negotiations-pakistan-mediation-progress-2895718-2026-04-14",
-      "headline": "Iran-US truce talks likely to resume soon, Pakistan says after initial setbackPakistan's Defence Minister Khawaja Asif said the diplomatic engagement had so far produced \"only positive progress\" and noted there had been no negative developments since the talks concluded. The next round of Iran-US negotiations was expected soon, he added."
+      "url": "https://www.indiatoday.in/india/story/day-after-noida-violence-up-govt-approves-wage-hikes-of-up-to-rs-3000-for-workers-2895791-2026-04-14",
+      "headline": "UP govt approves wage hikes of up to Rs 3,000 for workers day after Noida violenceAfter violent protests by factory workers in Noida, the Uttar Pradesh government has approved a wage hike of up to Rs 3,000 across worker categories."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/ed-arrests-i-pac-co-founder-vinesh-chandel-west-bengal-coal-scam-probe-assembly-polls-2895705-2026-04-14",
-      "headline": "ED arrests I-PAC co-founder in Bengal coal scam probe ahead of assembly pollsThe case stems from a CBI FIR on illegal mining and alleged hawala transactions, and comes amid heightened political activity ahead of the state Assembly elections."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/nitish-kumar-resignation-bihar-chief-minister-today-bjp-new-leader-transition-samrat-choudhary-cabinet-oath-2895731-2026-04-14",
+      "headline": "Nitish Kumar to resign as Bihar CM today, successor will take oath tomorrow Live UpdatesThe BJP, which has long been a dominant partner in the alliance, is now poised to lead the government in the state for the first time with its own chief minister."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/how-us-navy-is-choking-iran-through-strait-of-hormuz-blockade-middle-east-crisis-2895714-2026-04-14",
+      "headline": "How US is choking Iran through Hormuz blockade and at what costThe blockade is a calculated attempt by President Donald Trump to squeeze Iran's economy at its core by cutting off oil exports, one of its last major sources of revenue and leverage."
     },
     {
       "sentiment": "positive",
@@ -241,23 +246,38 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/story/cbse-class-10th-12th-board-results-2026-live-updates-class-10-result-2026-on-april-14-direct-link-time-on-resultscbsenicin-2895374-2026-04-13",
+      "headline": "Live: Class 10 results on April 14? Official notice soonCBSE Class 10 Result 2026 Live Updates: The Central Board of Secondary Education may declare results for its recently held Class X board exams today. Once delcared, students will be able to check their results on the official website results.cbse.nic.in by entering their roll number, date of birth, and required details. The marksheets will also be available via DigiLocker and the UMANG app."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/mahila-factor-bengal-assembly-polls-trinamool-bjp-pm-modi-mamata-banerjee-women-voters-2895617-2026-04-14",
+      "headline": "The M-factor that may tip BengalThe Bengal elections could well be defined by M \u2013 Mahila \u2013 as both Chief Minister Mamata Banerjee and Prime Minister Narendra Modi sharpen their strategies to win over Bengal's women voters."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/information/story/bengaluru-mumbai-vande-bharat-sleeper-train-approved-launch-soon-2895785-2026-04-14",
+      "headline": "Bengaluru\u2013Mumbai Vande Bharat sleeper train approved, launch soonBengaluru Mumbai Vande Bharat sleeper train gets approval from Indian Railways, promising faster overnight travel. Full schedule and fare details are expected soon, making this route more convenient for passengers."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/when-will-you-live-shocked-sadhguru-questions-alia-bhatt-9-hour-sleep-habit-2895607-2026-04-13",
       "headline": "When will you live: Sadhguru questions Alia Bhatt's 9-hour sleep habitActor Alia Bhatt's candid chat with Sadhguru turned into an unexpected debate on sleep and living fully. The spiritual leader also urged her to take cues from her daughter's joyful approach to life."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-oil-storage-us-naval-blockade-strait-of-hormuz-exports-2895527-2026-04-13",
-      "headline": "Can US last 3 months, asks Iran, says has oil for sale in tankers for 90 daysIran mocked the US, asking whether Washington and its allies could \"endure three months\" of blockade of the Strait of Hormuz. The Iranian Embassy in Bulgaria in a post on X said Tehran had oil in tankers on high seas that was enough to sell for 90 days."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/agra/story/rs-90-lakh-or-no-wedding-night-agra-up-bride-says-family-tries-to-burn-groom-alive-2895599-2026-04-13",
-      "headline": "Rs 90 lakh or no wedding night, UP bride says; family tries to burn groom aliveThe demand left the groom's family stunned. When the money was not given, the bride allegedly took her jewellery and returned to her parents' home."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-iran-israel-war-live-updates-ceasefire-talks-strait-of-hormuz-blockade-donald-trump-middle-east-tension-lebanon-conflict-2895708-2026-04-14",
-      "headline": "Live: Saudi urges US to lift Hormuz blockade, warns Iran may strike backUS-Israel-Iran War Live Updates: The unfolding crisis in the Strait of Hormuz marks a dangerous escalation in already fragile US-Iran relations, with a sweeping American naval blockade of Iranian ports taking effect at 7:30 IST. President Donald Trump has threated that Iran wants a deal \"very badly\" and revealing that he was contacted by the \"appropriate people\" seeking negotiations, even as he warned that any Iranian \"fast attack ships\" approaching the blockade \"will be immediately ELIMINATED\". The blockade follows failed weekend talks in Pakistan, where both sides blamed each other for the collapse, with the US citing Iran's refusal to abandon its nuclear ambitions and Tehran accusing Washington of \"maximalism, shifting goalposts and blockade\", further deepening mistrust. Meanwhile, Iran has rejected the move outright, calling restrictions on maritime movement an illegal act, while its leadership has signalled it will not surrender under threats. On the ground, the situation remains tense, with Iran's armed forces placed on maximum combat alert. The ripple effects are already visible, as oil prices surge past $100 per barrel. France, United Kingdom and European Union called for efforts to restore freedom of navigation in one of the world's most critical trade routes. At the same time, ongoing exchanges of attacks between the Israeli military and Hezbollah in Lebanon have stalled diplomatic efforts. Some US officals inducted that as of now diplomatic channels remain strained but not entirely closed. Follow indiatoday.in for live updates."
+      "headline": "Live: First impact of US blockade, 2 tankers reverse course near HormuzUS-Israel-Iran War Live Updates: The unfolding crisis in the Strait of Hormuz marks a dangerous escalation in already fragile US-Iran relations, with a sweeping American naval blockade of Iranian ports taking effect at 7:30 IST. President Donald Trump has threated that Iran wants a deal \"very badly\" and revealing that he was contacted by the \"appropriate people\" seeking negotiations, even as he warned that any Iranian \"fast attack ships\" approaching the blockade \"will be immediately ELIMINATED\". The blockade follows failed weekend talks in Pakistan, where both sides blamed each other for the collapse, with the US citing Iran's refusal to abandon its nuclear ambitions and Tehran accusing Washington of \"maximalism, shifting goalposts and blockade\", further deepening mistrust. Meanwhile, Iran has rejected the move outright, calling restrictions on maritime movement an illegal act, while its leadership has signalled it will not surrender under threats. On the ground, the situation remains tense, with Iran's armed forces placed on maximum combat alert. The ripple effects are already visible, as oil prices surge past $100 per barrel. France, United Kingdom and European Union called for efforts to restore freedom of navigation in one of the world's most critical trade routes. At the same time, ongoing exchanges of attacks between the Israeli military and Hezbollah in Lebanon have stalled diplomatic efforts. Some US officals inducted that as of now diplomatic channels remain strained but not entirely closed. Follow indiatoday.in for live updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/unclaimed-assets-recovery-india-bank-shares-epf-insurance-2895792-2026-04-14",
+      "headline": "Unclaimed assets: How to recover your money from banks, shares, EPF and insuranceUnclaimed money is not lost, but recovering it requires awareness, documentation and persistence, making early action crucial before delays and low returns quietly erode its real value over time."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/eric-swalwell-sexual-misconduct-allegations-legal-threats-influencers-ally-sammarco-husband-2895727-2026-04-14",
+      "headline": "Be careful: Influencer's husband warns US lawmaker Eric Swalwell amid sex rowDemocratic Rep Eric Swalwell of California announced that he will resign from Congress following sexual assault and misconduct allegations by multiple women."
     },
     {
       "sentiment": "positive",
@@ -266,18 +286,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/john-cena-remembers-asha-bhosle-in-tribute-post-fans-react-with-love-2895696-2026-04-13",
-      "headline": "John Cena honours Asha Bhosle in viral post, fans pour in their loveWWE star John Cena paid heartfelt tribute to the legendary Indian singer Asha Bhosle following her death. His post on Instagram earned him warm responses from his Indian fans appreciating his respect for the music icon."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/explosion-came-from-us-side-jd-vance-call-netanyahu-reveals-why-iran-talks-fell-flat-2895665-2026-04-13",
-      "headline": "A call from JD Vance, then an explosion: Netanyahu on why Islamabad talks failedBenjamin Netanyahu told his cabinet he had spoken with US Vice President JD Vance, who briefed him from his plane while returning from Pakistan after the talks ended without agreement."
+      "url": "https://www.indiatoday.in/jobs/story/artificial-intelligence-job-disruption-opportunity-mini-business-rise-india-educ-2895452-2026-04-13",
+      "headline": "Fired by AI? Perplexity CEO says it's part of a 'Glorious Future'As Artificial Intelligence begins to reshape how people work, Aravind Srinivas said most individuals do not enjoy their jobs and argued that AI tools are opening a new path, one where people can learn, adapt, and build their own mini businesses, even if it means navigating short-term job losses on the way to what he described as a \"glorious future.\""
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/story/intel-failure-thin-policing-how-noida-cops-let-protests-spiral-into-chaos-2895684-2026-04-13",
-      "headline": "Intel failure, thin policing: How Noida cops let protests spiral into chaosThe strike began on April 9, with workers staging sit-ins outside factories across Noida and Greater Noida over rising living costs and stagnant wages. Despite the scale of the protests, police deployment remained inadequate, and intelligence gathering was reportedly ineffective."
+      "url": "https://www.indiatoday.in/world/story/us-iran-talks-possible-second-round-ceasefire-war-deadline-pakistan-2895749-2026-04-14",
+      "headline": "US, Iran likely to begin new round of talks this week as truce deadline loomsAfter marathon talks in Islamabad failed to produce a breakthrough, the US and Iran are considering a fresh round of direct negotiations, the Associated Press reported, adding that key details including venue and timing have not been finalised yet."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/china-warning-shot-us-over-strait-of-hormuz-blockade-dont-interfere-2895652-2026-04-13",
+      "headline": "Don't interfere: China fires warning shot at US over Hormuz blockadeDefence Minister Admiral Dong Jun's warning coincided with the start of the US naval blockade on Monday."
     },
     {
       "sentiment": "positive",
@@ -285,42 +305,47 @@
       "headline": "Did team leads run religious conversion racket, prey on women at TCS Nashik?Allegations of sexual exploitation and forced religious conversion have surfaced from IT major TCS's Nashik facility. Multiple FIRs have been lodged, and several people, including team leads and engineers, have been arrested. The alleged harassment is said to have continued for two to three years."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/thought-i-was-doctor-trump-defends-now-deleted-ai-pic-of-him-as-jesus-calls-row-fake-news-watch-video-2895693-2026-04-13",
-      "headline": "Thought I was a doctor: Trump defends now-deleted AI pic of him as JesusUS President Donald Trump said he posted the viral AI-generated image widely seen as depicting him as a Jesus-like figure himself, but claimed it was meant to show him as a doctor or Red Cross worker \"making people better\"."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/kejriwal-seeks-withdrawal-delhi-high-court-judge-rss-event-liquor-case-2895509-2026-04-13",
+      "headline": "You attended RSS-linked events 4 times: Arvind Kejriwal to judge in courtFormer Delhi Chief Minister Arvind Kejriwal alleged that Delhi High Court judge Justice Swarana Kanta Sharma had attended events organised by the Adhivakta Parishad, a lawyers' body affiliated with the RSS, on four occasions. He further said he strongly opposed the BJP-RSS ideology."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/aiadmk-leader-palaniswami-criticises-tamil-nadu-cm-stalins-governance-corruption-2895712-2026-04-14",
-      "headline": "EPS attacks Stalin, says 'cricket watching' CM has lost focus on governancePalaniswami said the election would be a referendum on the DMK government's performance. He claimed the scale of public turnout reflected growing dissatisfaction with what he described as a \"detached and directionless\" administration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/eric-swalwell-resigns-house-sexual-misconduct-allegations-2895715-2026-04-14",
-      "headline": "US Representative Eric Swalwell to resign amid sexual misconduct allegationsFour women had accused him of sexual misconduct. One former staffer told CNN she was sexually assaulted, while others detailed conduct from Swalwell ranging from sending unsolicited images to non-consensual sexual contact."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/interactive/story/time-tide-and-tamil-part-45-sangam-spectrum-scandals-and-the-poes-surge-2895568-2026-04-13",
-      "headline": "Sangam, Spectrum, Scandals and The Poes SurgeThe DMK had not yet fallen. But it had begun to look like a banyan tree whose roots were now tripping its own devotees."
+      "url": "https://www.indiatoday.in/world/story/us-naval-blockade-iranian-ports-uss-tripoli-stealth-jets-arabian-sea-2895725-2026-04-14",
+      "headline": "Stealth jets, 15 warships: US's show of strength near Iran waters amid blockadeThe US Central Command offered a rare glimpse into its night-time operations, showcasing some of its most lethal assets, including the amphibious assault ship USS Tripoli ploughing through the Arabian Sea near the Strait of Hormuz under the cover of darkness."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/noida/video/noida-it-company-vandalised-during-workers-protest-in-sector-63-cctv-surfaces-2895691-2026-04-13",
-      "headline": "Caught on CCTV: Striking workers break Noida IT firm's gate, go on rampageTension gripped Noida's Sector 63 after a workers' protest turned violent, with an IT company coming under attack and CCTV footage capturing widespread vandalism inside the premises. The footage shows a group entering the office and causing damage to property during the incident, leaving staff members shaken. According to details, employees and security personnel at the IT firm were misbehaved with during the chaos. The situation escalated quickly, with workers inside the premises caught off guard as the crowd turned aggressive. A female employee was also present inside the office at the time of the attack. She, along with other staff members, managed to take cover and escape harm during the unrest. The company staff remains in a state of fear following the incident. The CCTV footage of the vandalism has now surfaced, showing the extent of damage caused during the protest-related violence. Authorities are expected to examine the footage as part of the ongoing assessment of the situation, while the company continues to deal with the aftermath of the attack."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/asha-bhosle-pakistan-notice-to-tv-channel-for-airing-tribute-2895676-2026-04-13",
-      "headline": "Pakistan's notice to TV channel for airing tribute to Asha BhosleAccording to Dawn, PEMRA's notice charged the broadcaster with wilfully defying Pakistan Supreme Court's order banning Indian content on TV channels. In 2018, Pakistan's Supreme Court had ordered a ban on airing Indian content on TV channels, arguing that it damages local culture."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/video-trump-gets-mcdonalds-delivery-to-oval-office-to-promote-no-tax-on-tips-2895706-2026-04-14",
-      "headline": "Watch: Trump gets McDonald's delivery to Oval Office to promote no tax on tipsTrump received a DoorDash McDonald's delivery at the Oval Office, turning it into a political moment to promote his \"No Tax on Tips\" policy while hosting an impromptu press interaction."
+      "url": "https://www.indiatoday.in/india/story/ed-arrests-i-pac-co-founder-vinesh-chandel-west-bengal-coal-scam-probe-assembly-polls-2895705-2026-04-14",
+      "headline": "ED arrests I-PAC co-founder in Bengal coal scam probe ahead of assembly pollsThe case stems from a CBI FIR on illegal mining and alleged hawala transactions, and comes amid heightened political activity ahead of the state Assembly elections."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/national-sports-awards-delay-tejaswin-shankar-criticism-arjuna-khel-ratna-sports-ministry-2895786-2026-04-14",
+      "headline": "Disrespectful: Star athlete blasts delay in National Sports Awards announcement The National Sports Awards have been delayed this year, with reports suggesting that the government is considering a re-evaluation of the nomination process to ensure that only the most deserving athletes are honoured. Tejaswin Shankar is among the 24 athletes recommended for the Arjuna Award."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-srh-vs-rr-praful-hinge-vaibhav-sooryavanshi-wicket-varun-aaron-plan-2895774-2026-04-14",
+      "headline": "How Aaron, Praful Hinge's plan trapped Sooryavanshi and sparked RR collapse IPL 2026: One clear plan, one early wicket, and the game flipped instantly in SRH's favour. Varun Aaron and Praful Hinge's strategy to dismiss Sooryavanshi set up a collapse RR never recovered from."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-vaibhav-sooryavanshi-india-debut-ireland-t20i-series-reports-2895746-2026-04-14",
+      "headline": "Sooryavanshi's India debut loading? 15-year-old in talks for Ireland series IPL 2026: Vaibhav Sooryavanshi's IPL rise could soon fast-track him into India colours. With selectors watching closely, the 15-year-old now reportedly stands on the brink of a historic international debut."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-praful-hinge-instagram-followers-increase-debut-srh-vs-rr-2895736-2026-04-14",
+      "headline": "4 wickets, 181k followers: Praful Hinge's IPL debut night breaks the internet IPL 2026: Praful Hinge turned his debut into a viral moment with a record-breaking spell. The SRH pacer's four-wicket burst not only dismantled RR but also saw his Instagram following explode from 4K to 185K overnight."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-srh-vs-rr-praful-hinge-four-wickets-debut-play-of-the-day-vaibhav-sooryavanshi-2895728-2026-04-14",
+      "headline": "IPL Play Of The Day: Hinge swipes left on RR after baiting them into temptations IPL 2026: Praful Hinge decided to swipe right on SRH's request and decided to bait the RR batters into giving away their wickets and ghost them in the end. Hinge finished with four wickets for 34 runs in his spell, helping Hyderabad claim their second win of the season."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/riyan-parag-jadeja-bowling-decision-srh-vs-rr-ipl-2026-2895710-2026-04-14",
@@ -354,27 +379,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/abhishek-sharma-most-ducks-indian-t20-record-ipl-2026-vaibhav-sooryavanshi-form-2895643-2026-04-13",
-      "headline": "Replace him with Sooryavanshi for India: Fans slam Abhishek after duck vs RR Fans called for Abhishek Sharma to be axed from the Indian T20I setup and replace him with Vaibhav Sooryavanshi in the side. Abhishek was dismissed for a first-ball duck during the match at Uppal."
+      "headline": "Replace him with Sooryavanshi for India: Fans slam Abhishek after duck vs RRFans called for Abhishek Sharma to be axed from the Indian T20I setup and replace him with Vaibhav Sooryavanshi in the side. Abhishek was dismissed for a first-ball duck during the match at Uppal."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/srh-vs-rr-playing-xis-pretorious-hinge-headline-major-uppal-showdown-2895616-2026-04-13",
-      "headline": "SRH vs RR Playing XIs: Pretorious, Hinge headline shake-up for Uppal showdown SRH vs RR: Both teams ring in major changes with three debutants set to feature, including Pretorious, Hinge and Sakib, as Rajasthan opt to bowl first in their IPL clash in Hyderabad."
+      "headline": "SRH vs RR Playing XIs: Pretorious, Hinge headline shake-up for Uppal showdownSRH vs RR: Both teams ring in major changes with three debutants set to feature, including Pretorious, Hinge and Sakib, as Rajasthan opt to bowl first in their IPL clash in Hyderabad."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-kkr-varun-chakravarthy-return-chepauk-matheesha-pathirana-2895610-2026-04-13",
-      "headline": "Will Varun be ready for CSK clash? KKR provides update ahead of Chepauk tie Kolkata Knight Riders have provided an update on the fitness of Varun Chakravarthy ahead of their clash against the Chennai Super Kings on Tuesday, April 14. Varun has been out of action for the last two games for KKR."
+      "headline": "Will Varun be ready for CSK clash? KKR provides update ahead of Chepauk tieKolkata Knight Riders have provided an update on the fitness of Varun Chakravarthy ahead of their clash against the Chennai Super Kings on Tuesday, April 14. Varun has been out of action for the last two games for KKR."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-gt-vs-csk-fixtures-swapped-due-to-ahmedabad-civic-polls-2895596-2026-04-13",
-      "headline": "IPL 2026: GT vs CSK fixtures swapped due to Ahmedabad civic polls The Board of Control for Cricket in India has tweaked the Indian Premier League schedule, swapping fixtures between Gujarat Titans and Chennai Super Kings due to civic polls in Gujarat."
+      "headline": "IPL 2026: GT vs CSK fixtures swapped due to Ahmedabad civic pollsThe Board of Control for Cricket in India has tweaked the Indian Premier League schedule, swapping fixtures between Gujarat Titans and Chennai Super Kings due to civic polls in Gujarat."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/dominic-frimpong-shot-dead-armed-robbery-berekum-chelsea-team-bus-ghana-2895577-2026-04-13",
-      "headline": "Ghanaian footballer killed in team bus after armed robbery attack A Ghanian footballer, Dominic Frimpong was shot dead after armed robbers attacked the team bus in Ghana. The incident has raised fresh concerns over player safety during domestic travel."
+      "headline": "Ghanaian footballer killed in team bus after armed robbery attackA Ghanian footballer, Dominic Frimpong was shot dead after armed robbers attacked the team bus in Ghana. The incident has raised fresh concerns over player safety during domestic travel."
     },
     {
       "sentiment": "positive",
@@ -450,31 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/asha-bhosle-death-brett-lee-tribute-instagram-post-song-collaboration-2895429-2026-04-13",
       "headline": "Her legacy will live on for generations: Brett Lee's tribute to Asha BhosleBrett Lee paid a heartfelt tribute to Asha Bhosle after her passing, remembering her warmth beyond her legendary voice. Reflecting on their collaboration, he said her legacy will live on for generations and continue to inspire countless artists worldwide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/chess-vaishali-candidates-tournament-2895421-2026-04-13",
-      "headline": "Candidates: Vaishali's slip-up throws title race open, will she hold her nerve?Candidates 2026: Vaishali Rameshbabu had a golden chance to cement her lead and head into the final rest day of the Candidates 2026 tournament. But her 12th-round loss has ensured that there is everything to play for in the last two rounds, and her chances of featuring in the World Chess Championship have taken a bit of a jolt."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/psl-vs-ipl-comparison-jacob-oram-reacts-rossouw-movie-comment-2895417-2026-04-13",
-      "headline": "IPL a movie? PSL batter's remark leaves Jacob Oram in splits at presserJacob Oram was left in splits during a Pakistan Super League press conference after being asked about Rilee Rossouw's recent remark that the IPL is \"more of a movie than actual cricket,\" struggling to hold back his laughter at the comparison."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-jasprit-bumrah-no-wickets-mi-vs-rcb-2895365-2026-04-13",
-      "headline": "Why is Jasprit Bumrah not taking wickets, and should Mumbai Indians be worried?Jasprit Bumrah's 122-ball wicketless stretch in the Indian Premier League has caused concern among the Mumbai Indians fans. What's causing it? We at India Today, took a deepdive."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/italy-world-cup-2026-fifa-contingency-iran-participation-uncertainty-2895352-2026-04-13",
-      "headline": "Can Italy still qualify for World Cup? Iran-US feud sparks hope for Gli AzzuriItaly's World Cup hopes may be hanging by a thread, but an unexpected global twist has kept the door slightly open. With uncertainty around Iran, the Azzurri are suddenly back in the conversation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-vs-srh-match-preview-vaibhav-sooryavanshi-2895247-2026-04-13",
-      "headline": "Struggling Sunrisers brace for Sooryavanshi challenge against in-form RoyalsIPL 2026, SRH vs RR: Rajasthan Royals have won all their matches thus far and will be looking to carry their winning run when they face an indifferent-looking Sunrisers Hyderabad on Monday."
     }
   ],
   "education": [
