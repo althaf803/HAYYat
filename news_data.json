@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/iea-slashes-oil-demand-and-supply-view-as-iran-war-rattles-markets-report-2895933-2026-04-14",
+      "headline": "IEA slashes oil demand and supply view as Iran war rattles markets: ReportThe ongoing conflict in Iran has forced the IEA to revise global oil market predictions, signalling reduced supply and demand growth amid geopolitical tensions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/sips-are-rising-but-is-retail-conviction-in-equities-slowing-heres-the-answer-2895918-2026-04-14",
+      "headline": "SIPs are rising, but is retail conviction in equities slowing? Here's the answerRecord SIP numbers suggest confidence, yet other signals point to caution. Retail investors are not exiting equities \u2014 they are simply investing with greater care and clarity."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/new-traces-portal-launched-how-will-it-change-your-tds-filing-experience-2895869-2026-04-14",
       "headline": "New TRACES portal launched: How will it change your TDS filing experience?The Income Tax Department has rolled out a new TRACES portal aimed at improving usability and speeding up processes. But how much difference will it actually make to your TDS filing experience?"
     },
@@ -89,19 +99,39 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/stagflation-fears-are-back-how-should-investors-position-their-money-in-2026-2895328-2026-04-13",
       "headline": "Stagflation fears are back: How should investors position their money in 2026?During stagflation, money gets re-allocated in the market hence few of the asset classes which usually do not come across as attractive options may become the flavour of the season."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/india-oil-lpg-supply-impact-us-hormuz-blockade-2895291-2026-04-13",
-      "headline": "US plans Hormuz blockade: Will India's crude oil and LPG supply be hit?India is already facing pressure on fuel and LPG supplies amid the West Asia conflict. With the US now planning a Hormuz blockade, could the situation worsen?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-crash-explained-crude-oil-price-surge-us-iran-hormuz-blockade-2895274-2026-04-13",
-      "headline": "Sensex tumbles 1,600 points: What you should know about today's market crashMarkets are reacting to oil above $100 and rising Hormuz tensions. If the US blockade begins and shipping risks escalate, banks, the rupee and foreign flows could face sustained pressure."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-receives-wedding-pic-with-sangeetha-from-fan-amid-divorce-watch-his-reaction-2895940-2026-04-14",
+      "headline": "Vijay receives wedding pic with Sangeetha from fan amid divorce. Watch his reaction Thalapathy Vijay is actively campaigning across Tamil Nadu as he prepares for his party's first assembly election. At a rally, a fan gifted a photo frame of Vijay and Sangeetha along with Vijayakanth."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/who-is-juhi-bhatt-dating-ranveer-allahbadia-profession-influencer-details-2895934-2026-04-14",
+      "headline": "Who is Juhi Bhatt? All about Ranveer Allahbadia's partner and influencer Ranveer Allahbadia has confirmed his relationship with content creator Juhi Bhatt during an IPL outing. The couple's appearance at the MI vs RCB match quickly caught social media's attention."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/is-hanumankind-collaborating-with-bts-label-hybe-heres-what-we-know-2895904-2026-04-14",
+      "headline": "Is Hanumankind collaborating with BTS label HYBE? Here's what we know Indian rapper Hanumankind sparked collaboration buzz after attending BTS' concert in Seoul and interacting with HYBE chairman Bang Si-hyuk. While talks with HYBE Corporation are still at an early stage, a potential collaboration with its newer K-pop groups is being explored."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/not-that-lewis-singer-lewis-capaldi-linked-to-kim-kardashian-at-coachella-reacts-2895870-2026-04-14",
+      "headline": "Not that Lewis: Singer Lewis Capaldi linked to Kim Kardashian at Coachella, reacts Singer Lewis Capaldi had a laugh over a Coachella mix-up after being mistaken for Lewis Hamilton. The confusion began when a fan account incorrectly identified him as Kim Kardashian's date in a viral video."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/hai-jawani-toh-ishq-hona-hai-teaser-and-varun-dhawans-return-to-romance-watch-2895916-2026-04-14",
+      "headline": "Hai Jawani Toh Ishq Hona Hai teaser and Varun Dhawan's return to romance. Watch Varun Dhawan returns to his signature romantic-comedy space with Hai Jawani Toh Ishq Hona Hai. The teaser hints at a lively love triangle set in a vibrant, high-energy world."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/pakistan-news-media-regulator-pulls-up-geo-tv-channel-asha-bhosle-tribute-song-dhurandhar-the-revenge-track-tops-spotify-charts-2895866-2026-04-14",
+      "headline": "Pak pulls up TV channel for Asha Bhosle songs. But Dhurandhar 2 tops its Spotify A tribute to Asha Bhosle triggered regulatory action in Pakistan, with the government citing a ban on Indian content on television. Yet Indian songs continue to trend on streaming platforms like Spotify, exposing a paradox between broadcast restrictions and digital access."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/kendall-jenner-and-jacob-elordi-coachella-vibes-or-something-more-2895784-2026-04-14",
@@ -166,88 +196,48 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/hailey-bieber-justin-bieber-baby-jack-coachella-performance-rare-moments-photos-videos-2895740-2026-04-14",
       "headline": "Hailey Bieber posts rare moments of Justin, son Jack from Coachella Hailey Bieber shared a behind-the-scenes look at Justin Bieber's Coachella performance. From sweet shoutouts on stage to rare glimpses of their son Jack, the post captured both the show and their family time."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/zanai-bhosle-gratitude-after-asha-bhosle-funeral-state-honours-mumbai-2895733-2026-04-14",
-      "headline": "She lives in us: Zanai shares emotional parting note for grandmother Asha Bhosle Legendary singer Asha Bhosle was cremated in Mumbai with full state honours attended by family, political leaders, and celebrities. Her granddaughter, Zanai Bhosle, expressed heartfelt gratitude for the overwhelming support and love shown during the funeral."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/katy-perry-reacts-to-ruby-rose-sexual-assault-allegations-categorically-false-2895726-2026-04-14",
-      "headline": "Categorically false: Katy Perry reacts to Ruby Rose's sexual assault allegations A representative of singer Katy Perry has refuted Australian actor Ruby Rose's decade-old assault allegations amid social media uproar. Rose recently detailed the alleged incident, saying it took years for her to speak publicly about the experience."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/is-vaazha-3-in-pipeline-heres-what-writer-and-co-producer-vipin-das-said-2895514-2026-04-14",
-      "headline": "Is Vaazha 3 in pipeline? Here's what writer and co-producer Vipin Das said Writer-co-producer Vipin Das has opened up about a possible third instalment in the franchise even as Vaazha II continues its strong box office run. Read what he said."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/vayuputra-animation-film-paused-budget-technology-costs-telugu-2895558-2026-04-14",
-      "headline": "Vayuputra, animated film on Lord Hanuman, on hold amid budget concerns: Report Reports suggest Telugu producer Naga Vamsi's ambitious animation film, Vayuputra, has been put on hold due to high production costs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-leak-vijay-threatens-theatrical-release-ott-deals-political-controversy-2895482-2026-04-14",
-      "headline": "Why Vijay's Jana Nayagan leak could actually be worse than it seems for the actor Jana Nayagan, Thalapathy Vijay's final film, has already battled certification delay. With the film leaked online, theatrical release, OTT deal and satellite rights are at risk, besides the film's box office prospects."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/jennifer-lopez-brett-goldstein-office-romance-netflix-film-first-look-release-date-2895717-2026-04-14",
-      "headline": "Office Romance: First look, release date out for J.Lo-Brett Goldstein's rom-com Actors Jennifer Lopez and Brett Goldstein are set to headline Office Romance, a workplace rom-com that blends corporate rules with unexpected love. The first look teases the chemistry between the lead pair. See the release date here."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/story/fresh-protest-in-noida-workers-agitating-over-low-wages-clash-with-police-throw-stones-2895799-2026-04-14",
-      "headline": "Violence in Noida again, workers protesting over wages throw stones, clash with copsBefore the protests turned violent, police were explaining the next hike to workers, who were demanding monthly pay of not less than Rs 20,000. The police said miscreants were trying to take advantage of the situation."
+      "url": "https://www.indiatoday.in/cities/noida/story/noida-salary-protest-industries-wage-hike-police-coordinated-online-mobilisation-police-2895886-2026-04-14",
+      "headline": "WhatsApp groups, QR codes, call centre-like ops: How Noida protests were plannedNoida witnessed large-scale, and at times violent, protests over wage hike demands, with police arresting nearly 400 people so far."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-war-china-tanker-crosses-strait-hormuz-trump-us-blockade-2895935-2026-04-14",
+      "headline": "Chinese ship sails through Trump's Hormuz blockade, Iran taunts USA Chinese tanker became one of the first ships to make its way through the Strait of Hormuz after the US military began a blockade of Iran's ports. The incident was used by Iran to mock Trump."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/rs-2000-for-women-3-lpg-cylinders-a-year-jp-nadda-unveils-bjps-tamil-nadu-manifesto-ahead-of-polls-2895871-2026-04-14",
-      "headline": "BJP promises Rs 2,000 for women, 3 LPG cylinders in Tamil Nadu manifestoJP Nadda said it was \"auspicious\" to unveil the manifesto on Tamil New Year and noted that the day also marks the 150th birth anniversary of BR Ambedkar. He said Tamil Nadu represents \"the cradle of the world's oldest civilisation\" and expressed pride in its cultural legacy, invoking figures such as Thiruvalluvar and Subramania Bharati."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/how-us-navy-is-choking-iran-through-strait-of-hormuz-blockade-middle-east-crisis-2895714-2026-04-14",
-      "headline": "How US is choking Iran through Hormuz blockade and at what costThe blockade is a calculated attempt by President Donald Trump to squeeze Iran's economy at its core by cutting off oil exports, one of its last major sources of revenue and leverage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/arvind-kejriwal-challenges-justice-swarna-kanta-sharma-rss-event-liquor-policy-case-2895787-2026-04-14",
-      "headline": "Arvind Kejriwal-judge exchange in liquor policy case goes viral. Who said what?Arvind Kejriwal alleged that Justice Swarana Kanta Sharma attended Adhivakta Parishad events four times, adding he firmly opposes the Rashtriya Swayamsevak Sangh-BJP ideology."
+      "headline": "Rs 2,000 for women, 3 LPG cylinders annually headline BJP's Tamil Nadu manifestoJP Nadda said it was \"auspicious\" to unveil the manifesto on Tamil New Year and noted that the day also marks the 150th birth anniversary of BR Ambedkar. He said Tamil Nadu represents \"the cradle of the world's oldest civilisation\" and expressed pride in its cultural legacy, invoking figures such as Thiruvalluvar and Subramania Bharati."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-war-us-trump-eyeing-malacca-strait-near-india-hormuz-blockade-2895880-2026-04-14",
-      "headline": "Amid Hormuz war, is US now eyeing key strait vital to India?All eyes are on the Strait of Hormuz as the US flexes its military muscle to enforce a blockade on Iranian ports. However, a hush-hush meeting between the US defence secretary and his Indonesian counterpart has set off fresh speculation. Is Donald Trump now turning his focus toward another vital chokepoint closer to India?"
+      "headline": "Trump eyeing key trade route vital to India as Hormuz burns?All eyes are on the Strait of Hormuz as the US flexes its military muscle to enforce a blockade on Iranian ports. However, a hush-hush meeting between the US defence secretary and his Indonesian counterpart has set off fresh speculation. Is Donald Trump now turning his focus toward another vital chokepoint closer to India?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/mamata-banerjee-spotted-wearing-3-fitness-trackers-heres-why-its-not-unusual-2895773-2026-04-14",
-      "headline": "Mamata Banerjee spotted wearing 3 fitness trackers, here's why it's not unusualA photo of West Bengal Chief Minister Mamata Banerjee wearing multiple fitness trackers sparked a whole lot of buzz online, with users reacting to her \"full wearable ecosystem.\""
+      "url": "https://www.indiatoday.in/world/story/donald-trump-clashes-pope-leo-xiv-iran-war-religious-authority-iran-war-2895604-2026-04-14",
+      "headline": "Why Trump the Christ has opened a war front against Pope LeoAmid the war on Iran, US President Donald Trump has attacked Pope Leo XIV, calling him \"weak on crime\" and \"terrible for foreign policy\". But why is Trump, who faced backlash for projecting himself as Jesus Christ, attacking the Pope, the leader of more than half of the world's Christians?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/noida/story/noida-violence-workers-labour-protest-arrests-planned-conspiracy-arson-police-response-uttar-pradesh-2895720-2026-04-14",
-      "headline": "Pak link under scanner in Noida violence, 350 arrested; probe suggests conspiracyUP Labour Minister described Monday's workers' protest in Noida a part of a coordinated conspiracy involving \"anti-national forces\" and said investigators are looking into a possible Pakistan link."
+      "url": "https://www.indiatoday.in/world/story/us-mine-clearance-strict-hormuz-iran-conflict-shipping-lanes-2895937-2026-04-14",
+      "headline": "The mines of Hormuz and what it will take to sweep themA blockade can be declared quickly. Clearing a mined strait is slower, riskier and far more technical. And that is exactly what is likely to happen in the Strait of Hormuz, where Iran is believed to have laid mines in response to the US-Israeli military operations against it."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/drug-overdose-deaths-mumbai-music-event-police-investigation-nesco-goregaon-2895816-2026-04-14",
-      "headline": "Two students die of drug overdose at Mumbai music event, five arrestedTwo people died of suspected drug overdoses at a Mumbai music event, with five arrests made as police continue their investigation."
+      "url": "https://www.indiatoday.in/world/story/iran-mumbai-consulate-strait-of-hormuz-trump-blockade-bollywood-dialogue-picture-baaki-hai-tehran-oil-price-2895922-2026-04-14",
+      "headline": "Picture abhi baki hai: Iran's Bollywood-style warning to US on HormuzIran issued a Bollywood-style warning to the US amid Hormuz blockage, saying 'Abhi toh sirf trailer hai, picture abhi baaki hai'."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-kkr-ms-dhoni-injury-news-return-chennai-2895835-2026-04-14",
-      "headline": "Chepauk waits: Will MS Dhoni finally take the field for CSK against KKR?IPL 2026, CSK vs KKR: MS Dhoni has been training with the Chennai Super Kings after being ruled out of the first two weeks of the season due to a calf injury. Will he feature in Tuesday's home game against the Kolkata Knight Riders in Chennai?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/cbse-class-10th-12th-board-results-2026-live-updates-class-10-result-2026-on-april-14-direct-link-time-on-resultscbsenicin-2895374-2026-04-13",
-      "headline": "Live: Class 10 results on April 14? Create DigiLocker accountCBSE Board Class 10 Result 2026 Live Updates: The Central Board of Secondary Education is expected to release the Class 10 results today. This year, about 25,08,319 students appeared for the exam, including 14,08,546 boys and 10,99,773 girls, across 83 subjects and 8,075 centres. Once declared, students can check their results on cbseresults.nic.in, cbse.gov.in, and results.cbse.nic.in using their roll number and date of birth. Marksheets will also be available on DigiLocker and the UMANG App."
+      "url": "https://www.indiatoday.in/india/story/noida-workers-protest-news-live-updates-traffic-jam-today-labours-violence-salary-hike-2895901-2026-04-14",
+      "headline": "Live: 'Bring chilli powder' chats, audio point to planned escalation in Noida protestsNoida Labour Protest Live Updates: Fresh protests erupted across Noida's sectors 80, 70, 63 and 121 on Tuesday, as workers demanding higher wages clashed with police, with some protesters also throwing stones at police vehicles. Police intervened to disperse the crowd, chasing away demonstrators and restoring order. Gautam Buddh Nagar Police said 396 people have been arrested and seven FIRs registered in connection with the violent protests. Meanwhile, the Uttar Pradesh government has increased interim minimum wages for unskilled, semi-skilled and skilled workers. Despite this, workers continued their sit-in protest. Follow indiatoday.in for live updates."
     },
     {
       "sentiment": "positive",
@@ -256,23 +246,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/middle-east-war-strait-of-hormuz-blockade-us-president-donald-trump-punish-china-india-japan-south-korea-iran-2895341-2026-04-14",
-      "headline": "With a blockade over a blockade, is Trump dragging the world into Iran war?After the peace talks with Iran failed, US President Donald Trump has imposed a blockade on the Strait of Hormuz. This measure isn't just to pressurise Iran. Trump might be trying to force countries into joining the Iran war after his appeals failed to get the desired results."
+      "url": "https://www.indiatoday.in/world/story/16-injured-after-ex-student-opens-fire-inside-school-in-turkey-turns-gun-on-himself-2895946-2026-04-14",
+      "headline": "16 injured after ex-student opens fire in Turkey school, then shoots selfThe 19-year-old attacker, armed with a shotgun, fired randomly at his former vocational high school in Turkey's Siverek before hiding inside the building."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/earn-rs-12-lakh-or-rs-30-lakh-see-how-your-gratuity-changes-with-50-basic-pay-2895814-2026-04-14",
-      "headline": "Earn Rs 12 lakh or Rs 30 lakh? See how your gratuity changes with 50% basic payIn Part 1, we explained how take-home may fall despite the same CTC. Here, we look at how the 50% rule impacts long-term benefits like gratuity."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/us-iran-israel-war-live-updates-ceasefire-talks-strait-of-hormuz-blockade-donald-trump-middle-east-tension-lebanon-conflict-2895708-2026-04-14",
-      "headline": "Live: Iran says oil sales favourable, vows part of revenue for reconstructionUS-Israel-Iran War Live Updates: The unfolding crisis in the Strait of Hormuz marks a dangerous escalation in already fragile US-Iran relations, with a sweeping American naval blockade of Iranian ports taking effect at 7:30 IST. President Donald Trump has threated that Iran wants a deal \"very badly\" and revealing that he was contacted by the \"appropriate people\" seeking negotiations, even as he warned that any Iranian \"fast attack ships\" approaching the blockade \"will be immediately ELIMINATED\". The blockade follows failed weekend talks in Pakistan, where both sides blamed each other for the collapse, with the US citing Iran's refusal to abandon its nuclear ambitions and Tehran accusing Washington of \"maximalism, shifting goalposts and blockade\", further deepening mistrust. Meanwhile, Iran has rejected the move outright, calling restrictions on maritime movement an illegal act, while its leadership has signalled it will not surrender under threats. On the ground, the situation remains tense, with Iran's armed forces placed on maximum combat alert. The ripple effects are already visible, as oil prices surge past $100 per barrel. France, United Kingdom and European Union called for efforts to restore freedom of navigation in one of the world's most critical trade routes. At the same time, ongoing exchanges of attacks between the Israeli military and Hezbollah in Lebanon have stalled diplomatic efforts. Some US officals inducted that as of now diplomatic channels remain strained but not entirely closed. Follow indiatoday.in for live updates."
+      "url": "https://www.indiatoday.in/cities/story/fresh-protest-in-noida-workers-agitating-over-low-wages-clash-with-police-throw-stones-2895799-2026-04-14",
+      "headline": "Violence in Noida again, workers protesting over wages throw stones, clash with copsBefore the protests turned violent, police were explaining the next hike to workers, who were demanding monthly pay of not less than Rs 20,000. The police said miscreants were trying to take advantage of the situation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-proposes-20-year-uranium-enrichment-moratorium-in-iran-nuclear-talks-2895713-2026-04-14",
-      "headline": "US wanted 20-year uranium freeze, Iran offered 5: The story of the almost dealA disagreement over Iran's nuclear programme emerged as the central sticking point in weekend talks between Iran and the United States in Pakistan, with Washington seeking a 20-year freeze on uranium enrichment while Tehran countered with a five-year limit."
+      "url": "https://www.indiatoday.in/entertainment/music/story/pakistan-news-media-regulator-pulls-up-geo-tv-channel-asha-bhosle-tribute-song-dhurandhar-the-revenge-track-tops-spotify-charts-2895866-2026-04-14",
+      "headline": "Pak pulls up TV channel for Asha Bhosle songs. But Dhurandhar 2 tops its SpotifyA tribute to Asha Bhosle triggered regulatory action in Pakistan, with the government citing a ban on Indian content on television. Yet Indian songs continue to trend on streaming platforms like Spotify, exposing a paradox between broadcast restrictions and digital access."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/auto/cars/story/volkswagen-taigun-launched-price-starts-at-rs-1099-lakh-2895950-2026-04-14",
+      "headline": "Volkswagen Taigun launched, price starts at Rs 10.99 lakhVolkswagen India has launched the updated Volkswagen Taigun with refreshed styling, new features, and an 8-speed automatic, while retaining its turbo-petrol engines, priced from Rs 10.99 lakh."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/story/cbse-class-10th-12th-board-results-2026-live-updates-class-10-result-2026-on-april-14-direct-link-time-on-resultscbsenicin-2895374-2026-04-13",
+      "headline": "Live: Class 10 results on April 14? Create DigiLocker accountCBSE Board Class 10 Result 2026 Live Updates: The Central Board of Secondary Education is expected to release the Class 10 results today. Once declared, students can check their results on cbseresults.nic.in, cbse.gov.in, and results.cbse.nic.in using their roll number and date of birth. Marksheets will also be available on DigiLocker and the UMANG App."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/how-us-navy-is-choking-iran-through-strait-of-hormuz-blockade-middle-east-crisis-2895714-2026-04-14",
+      "headline": "How US is choking Iran through Hormuz blockade and at what costThe blockade is a calculated attempt by President Donald Trump to squeeze Iran's economy at its core by cutting off oil exports, one of its last major sources of revenue and leverage."
     },
     {
       "sentiment": "positive",
@@ -281,8 +281,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/mahila-factor-bengal-assembly-polls-trinamool-bjp-pm-modi-mamata-banerjee-women-voters-2895617-2026-04-14",
-      "headline": "The M-factor that may tip BengalThe Bengal elections could well be defined by M \u2013 Mahila \u2013 as both Chief Minister Mamata Banerjee and Prime Minister Narendra Modi sharpen their strategies to win over Bengal's women voters."
+      "url": "https://www.indiatoday.in/world/story/us-proposes-20-year-uranium-enrichment-moratorium-in-iran-nuclear-talks-2895713-2026-04-14",
+      "headline": "US wanted 20-year uranium freeze, Iran offered 5: The story of the almost dealA disagreement over Iran's nuclear programme emerged as the central sticking point in weekend talks between Iran and the United States in Pakistan, with Washington seeking a 20-year freeze on uranium enrichment while Tehran countered with a five-year limit."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-iran-israel-war-live-updates-ceasefire-talks-strait-of-hormuz-blockade-donald-trump-middle-east-tension-lebanon-conflict-2895708-2026-04-14",
+      "headline": "Live: Iran says oil sales favourable, vows part of revenue for reconstructionUS-Israel-Iran War Live Updates: The unfolding crisis in the Strait of Hormuz marks a dangerous escalation in already fragile US-Iran relations, with a sweeping American naval blockade of Iranian ports taking effect at 7:30 IST. President Donald Trump has threated that Iran wants a deal \"very badly\" and revealing that he was contacted by the \"appropriate people\" seeking negotiations, even as he warned that any Iranian \"fast attack ships\" approaching the blockade \"will be immediately ELIMINATED\". The blockade follows failed weekend talks in Pakistan, where both sides blamed each other for the collapse, with the US citing Iran's refusal to abandon its nuclear ambitions and Tehran accusing Washington of \"maximalism, shifting goalposts and blockade\", further deepening mistrust. Meanwhile, Iran has rejected the move outright, calling restrictions on maritime movement an illegal act, while its leadership has signalled it will not surrender under threats. On the ground, the situation remains tense, with Iran's armed forces placed on maximum combat alert. The ripple effects are already visible, as oil prices surge past $100 per barrel. France, United Kingdom and European Union called for efforts to restore freedom of navigation in one of the world's most critical trade routes. At the same time, ongoing exchanges of attacks between the Israeli military and Hezbollah in Lebanon have stalled diplomatic efforts. Some US officals inducted that as of now diplomatic channels remain strained but not entirely closed. Follow indiatoday.in for live updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-kkr-ms-dhoni-injury-news-return-chennai-2895835-2026-04-14",
+      "headline": "Chepauk waits: Will MS Dhoni finally take the field for CSK against KKR?IPL 2026, CSK vs KKR: MS Dhoni has been training with the Chennai Super Kings after being ruled out of the first two weeks of the season due to a calf injury. Will he feature in Tuesday's home game against the Kolkata Knight Riders in Chennai?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/arvind-kejriwal-challenges-justice-swarna-kanta-sharma-rss-event-liquor-policy-case-2895787-2026-04-14",
+      "headline": "Arvind Kejriwal-judge exchange in liquor policy case goes viral. Who said what?Arvind Kejriwal alleged that Justice Swarana Kanta Sharma attended Adhivakta Parishad events four times, adding he firmly opposes the Rashtriya Swayamsevak Sangh-BJP ideology."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/younger-indians-without-diabetes-lose-weight-faster-on-glp-1-shots-kicker-as-glp-1-drugs-gain-ground-in-india-age-diabetes-status-and-drug-choice-could-shape-who-benefits-most-and-how-quickly-results-2895936-2026-04-14",
+      "headline": "Younger Indians without diabetes lose weight faster on GLP-1 shotsAs GLP-1-based drugs gain ground in India, age, diabetes status, and drug choice could shape who benefits most \u2013 and how quickly results appear."
     },
     {
       "sentiment": "positive",
@@ -291,36 +311,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-leak-vijay-threatens-theatrical-release-ott-deals-political-controversy-2895482-2026-04-14",
-      "headline": "Why Vijay's Jana Nayagan leak could actually be worse than it seems for the actorJana Nayagan, Thalapathy Vijay's final film, has already battled certification delay. With the film leaked online, theatrical release, OTT deal and satellite rights are at risk, besides the film's box office prospects."
+      "url": "https://www.indiatoday.in/cities/mumbai/story/drug-overdose-deaths-mumbai-music-event-police-investigation-nesco-goregaon-2895816-2026-04-14",
+      "headline": "Two students die of drug overdose at Mumbai music event, five arrestedTwo people died of suspected drug overdoses at a Mumbai music event, with five arrests made as police continue their investigation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/lululemon-under-probe-over-forever-chemicals-in-its-activewear-pfa-investigation-2895834-2026-04-14",
-      "headline": "Lululemon under probe over 'forever chemicals' in its activewearThe probe will specifically look into whether Lululemon's apparel contains PFAS, a group of synthetic compounds often used to make fabrics water, or stain-resistant. Research has shown that PFAS could cause infertility and cancer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/artemis-missions/story/four-green-moment-artemis-2-crew-made-first-human-contact-after-moon-trip-2895812-2026-04-14",
-      "headline": "Four green: Moment Artemis-2 crew made first contact after Moon tripThe video shows divers securing the Orion capsule before initiating procedures to assist the astronauts out one by one."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/day-after-noida-violence-up-govt-approves-wage-hikes-of-up-to-rs-3000-for-workers-2895791-2026-04-14",
-      "headline": "UP govt approves wage hikes of up to Rs 3,000 for workers day after Noida violenceAfter violent protests by factory workers in Noida, the Uttar Pradesh government has approved a wage hike of up to Rs 3,000 across worker categories."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/nasir-ahmed-dct-inventor-jpeg-mp3-compression-indian-origin-engineer-streaming-netflix-photos-spotify-2895790-2026-04-14",
-      "headline": "This Indian genius is behind the photos and videos saved on your phoneHis mathematical prowess is what powers JPEG, MP3 and video compression, enabling the way we store, share and stream digital media today."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/unclaimed-assets-recovery-india-bank-shares-epf-insurance-2895792-2026-04-14",
-      "headline": "Unclaimed assets: How to recover your money from banks, shares, EPF and insuranceUnclaimed money is not lost, but recovering it requires awareness, documentation and persistence, making early action crucial before delays and low returns quietly erode its real value over time."
+      "url": "https://www.indiatoday.in/trending-news/story/mamata-banerjee-spotted-wearing-3-fitness-trackers-heres-why-its-not-unusual-2895773-2026-04-14",
+      "headline": "Mamata Banerjee spotted wearing 3 fitness trackers, here's why it's not unusualA photo of West Bengal Chief Minister Mamata Banerjee wearing multiple fitness trackers sparked a whole lot of buzz online, with users reacting to her \"full wearable ecosystem.\""
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sanju-samson-icc-player-of-the-month-t20-world-cup-heroics-csk-vs-kkr-2895947-2026-04-14",
+      "headline": "Sanju Samson beats Jasprit Bumrah to win ICC award for T20 World Cup heroics Sanju Samson's T20 World Cup brilliance has earned him ICC's top monthly honour. From bench to match-winner, his rise defined India's title-winning campaign."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/csk-vs-kkr-prediction-team-news-chepauk-pitch-and-conditions-2895861-2026-04-14",
@@ -329,7 +334,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-sakib-hussain-srh-vs-rr-debut-mom-sold-jewellery-spikes-viral-video-2895860-2026-04-14",
-      "headline": "Meet Sakib Hussain: SRH debutant whose mother sold her jewellery for his dream IPL 2026: From selling jewellery for shoes to shining on the IPL stage, Sakib Hussain's journey hits hard. His four-wicket debut for SRH is more than a performance, it is a story of belief finally paying off."
+      "headline": "Mother sold jewellery to buy him shoes, Bihar's Sakib Hussain is now an IPL star IPL 2026: From selling jewellery for shoes to shining on the IPL stage, Sakib Hussain's journey hits hard. His four-wicket debut for SRH is more than a performance, it is a story of belief finally paying off."
     },
     {
       "sentiment": "positive",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/praful-hinge-four-wickets-sunrisers-hyderabad-vs-rajasthan-royals-ipl-2026-2895707-2026-04-14",
-      "headline": "Art of manifestation: How Praful Hinge called Sooryavanshi's scalp in SRH vs RR Praful Hinge revealed how he planned the wicket of Vaibhav Sooryavanshi well ahead of the SRH vs RR clash at the Uppal on Monday, April 13. Hinge picked up four wickets to rock the RR batting order and hand SRH their second win of the season."
+      "headline": "Art of manifestation: How Praful Hinge called Sooryavanshi's scalp in SRH vs RRPraful Hinge revealed how he planned the wicket of Vaibhav Sooryavanshi well ahead of the SRH vs RR clash at the Uppal on Monday, April 13. Hinge picked up four wickets to rock the RR batting order and hand SRH their second win of the season."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/formula-one/story/formula-one-return-india-2027-buddh-international-circuit-tax-relaxations-2895460-2026-04-13",
       "headline": "Formula 1 will return to India in 2027: Sports Minister Mansukh MandaviyaIndia is pushing hard for Formula 1's return, but the road back remains complicated. While Mansukh Mandaviya is confident of 2027, the final call still rests with Formula One."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/neymar-world-cup-boost-ancelotti-brazil-selection-door-open-2895449-2026-04-13",
-      "headline": "Neymar gets World Cup boost as Carlo Ancelotti keeps Brazil door openNeymar received a timely boost in his bid to make Brazil's FIFA World Cup squad, as head coach Carlo Ancelotti insisted that the door remains open for the veteran forward."
     }
   ],
   "education": [
