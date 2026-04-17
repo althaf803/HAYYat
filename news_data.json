@@ -2,6 +2,21 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-gdp-rank-falls-to-6th-due-to-rupee-depreciation-2897672-2026-04-17",
+      "headline": "Explained: Why India slipped to 6th-largest economy despite strong growthIndia has slipped to the 6th-largest economy in the IMF's latest outlook. Why did it happen despite strong growth? IndiaToday.in spoke to economists to find out."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-closing-bell-sensex-gains-500-points-nifty-near-24400-hul-rises-2897682-2026-04-17",
+      "headline": "Sensex ends 500 points higher as HUL leads market rally with 5% riseThe S&P BSE Sensex added 504.86 points to end at 78,493.54, while the NSE Nifty50 gained 156.80 points to close at 24,353.55."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sebi-ipo-size-reduction-50-percent-rule-impact-on-investors-us-iran-war-2897651-2026-04-17",
+      "headline": "Sebi allows 50% IPO size cut without refiling: What it means for investorsThe regulator has taken this step as market participants are finding it difficult to mobilise resources and access capital markets in the current geopolitical environment."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/real-estate/story/akshay-tritiya-property-plans-dont-miss-these-5-key-checks-2897639-2026-04-17",
       "headline": "Akshay Tritiya property plans? Don't miss these 5 key checksAkshay Tritiya is seen as the perfect day to make big financial moves, and property is high on many buyers' lists, but before you take the plunge, are you checking the right things?"
     },
@@ -84,24 +99,39 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/sensex-falls-nifty-down-today-why-stock-market-fell-profit-booking-what-investors-should-do-2897060-2026-04-16",
       "headline": "Sensex falls 1,000 points after early gains: What should investors do?The BSE Sensex moved within a wide range of 1,055.39 points, touching a high of 78,730.32 and a low of 77,674.93. The NSE Nifty 50 also saw similar movement, trading in a range of 298.15 points between a high of 24,400.95 and a low of 24,102.80."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/income-below-exemption-limit-these-3-transactions-make-itr-filing-compulsory-2897046-2026-04-16",
-      "headline": "Income below exemption limit? These 3 transactions make ITR filing compulsoryNo taxable income doesn't always mean no ITR. Certain transactions can bring you under the tax net, even if your earnings are below the basic limit."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/from-rs-50-to-rs-200-how-you-can-save-up-to-rs-105-lakh-with-meal-vouchers-2897038-2026-04-16",
-      "headline": "From Rs 50 to Rs 200: How you can save up to Rs 1.05 lakh with meal vouchersWhat if your daily lunch could help you save tax? With the limit rising from Rs 50 to Rs 200 per meal, meal vouchers are suddenly becoming a powerful tax-saving tool for salaried employees."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/da-hike-has-been-delayed-but-will-you-get-it-this-year-2896984-2026-04-16",
-      "headline": "DA hike has been delayed, but will you get it this year?If you've been waiting for the DA hike announcement, you might have noticed the silence this time. It hasn't come when expected, but does that mean trouble, or just a delay?"
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/hansika-motwani-on-divorce-from-sohael-khaturiya-better-to-get-off-the-wrong-train-2897678-2026-04-17",
+      "headline": "Hansika Motwani on divorce from Sohael Khaturiya: Better to get off the wrong train Actor Hansika Motwani has opened up about her divorce from Sohael Khaturiya. She shared that she is in a better emotional space and grateful for her family's support during this personal phase."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-revived-bollywood-kangana-praises-film-madhavans-ajit-doval-act-2897671-2026-04-17",
+      "headline": "Dhurandhar revived Bollywood: Kangana praises film, Madhavan's Ajit Doval act Kangana Ranaut doubled down on her praise for Dhurandhar 2. She appreciated R Madhavan's performance in Dhurandhar: The Revenge, while also crediting the film with bringing audiences back to Hindi cinema."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/video/interview-woo-do-hwan-on-bloodhounds-2-bond-with-lee-min-ho-kim-min-jae-mrplankton-india-remake-2897687-2026-04-17",
+      "headline": "Interview: Woo Do-hwan on Bloodhounds 2, Bond with Lee Min-ho, Kim Min-jae, Mr.Plankton India Remake In an exclusive chat with India Today, actor Woo Do-hwan reflected on the pressure, success, and growing worldwide reach of K-dramas as Bloodhounds Season 2 topped the charts."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/rss-role-in-gandhi-death-babri-events-sanjay-dutts-aakhri-sawal-raises-questions-2897643-2026-04-17",
+      "headline": "RSS role in Gandhi death, Babri events? Sanjay Dutt's Aakhri Sawal raises questions Sanjay Dutt shared new posters of his upcoming film Aakhri Sawal, which question the truth behind India's historical events, including Mahatma Gandhi's assisination and Babri Masjid demolition."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/sydney-sweeney-scooter-braun-make-romance-insta-official-his-reaction-says-it-all-2897579-2026-04-17",
+      "headline": "Sydney Sweeney, Scooter Braun make romance Insta-official. His reaction says it all Actor Sydney Sweeney and music producer Scooter Braun went public with their romance on Instagram. After months of speculation, their relationship is now out in the open."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/reviews/story/mr-x-tamil-review-failed-attempt-at-spy-thrillers-arya-gautham-karthik-sarathkumar-manu-anand-2897628-2026-04-17",
+      "headline": "Mr X review: All guns and no glory in Arya-Gautham Karthik's spy thrillerRelease Date:Fri Apr 17, 2026 Mr X movie review: Director Manu Anand's Mr X, starring Arya, Gautham Karthik and Sarathkumar, is a spy thriller that aims to be Tamil cinema's answer to Mission: Impossible, Bourne and Bond films. It ends up being a spoof of all three."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/love-and-war-on-republic-day-sanjay-leela-bhansali-makes-new-announcement-2897635-2026-04-17",
@@ -166,73 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/matka-king-review-vijay-varma-kritika-kamra-gulshan-grover-siddharth-jadhav-jamie-lever-sai-tamhankar-2897474-2026-04-17",
       "headline": "Matka King review: Vijay Varma wins big, but the series misses the jackpotRelease Date:Fri Apr 17, 2026 Matka King is a gripping tale of gambling and integrity in the 1970s Bombay. Directed by Nagraj Manjule, the series is led by actor Vijay Varma."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/bhooth-bangla-box-office-decent-business-in-paid-previews-for-akshay-kumars-film-2897475-2026-04-17",
-      "headline": "Bhooth Bangla box office: Decent paid preview numbers to boost Akshay Kumar film A strong preview turnout boosts Bhooth BanBhooth Bangla has opened stronger than expected with impressive paid preview numbers, surpassing early trade projections. Check out the detailed report inside."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/siddharth-jadhav-on-rohit-shetty-simmba-i-started-getting-more-work-2897459-2026-04-17",
-      "headline": "Siddharth Jadhav on Rohit Shetty's Simmba: I started getting more work Actor Siddharth Jadhav reflected on his unplanned journey from Marathi theatre to films. He said Simmba marked a turning point and brought more work opportunities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-trailer-debuts-at-cinemacon-2026-thor-stormbreaker-doctor-doom-2897449-2026-04-17",
-      "headline": "Avengers: Doomsday trailer: Thor attacks Stormbreaker, Doom blocks him Marvel Studios revealed the first trailer for Avengers: Doomsday at CinemaCon 2026, generating huge excitement among fans. The film promises intense battles, a multiverse storyline, and the return of beloved characters along with new recruits."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/i-try-not-to-judge-my-characters-kritika-kamra-returns-in-crime-drama-matka-king-2896458-2026-04-17",
-      "headline": "I try not to judge my characters: Kritika Kamra returns in crime drama Matka King Kritika Kamra prefers not to be boxed in \"good girl\" and \"bad girl\" roles, and says it doesn't matter if her characters are likeable to all. The actor returns in the crime drama series Matka King."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ramayana-producer-namit-malhotra-praise-ranbir-kapoor-no-one-better-to-play-lord-rama-2897447-2026-04-17",
-      "headline": "No one better to play Lord Rama: Ramayana producer's praise for Ranbir Kapoor Ramayana producer Namit Malhotra heaped praise on Ranbir Kapoor, calling him the finest actor of our generation. He also backed his casting as Lord Rama in Ramayana."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-adipurush-mahadev-our-screen-gods-look-straight-out-of-the-gym-lately-2896610-2026-04-17",
-      "headline": "Ramayana, Adipurush, Mahadev: Our screen gods look straight out of the gym lately From films to soaps, Indian pop culture is increasingly portraying male gods from Ramayana, Mahabharata and Puranas as gym-toned hunks who could give Chris Hemsworth's Thor a run for his money."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/parliament-session-live-updates-womens-reservation-bill-lok-sabha-rajya-sabha-deputy-chairman-election-delimitation-congress-bjp-2897446-2026-04-17",
-      "headline": "Live: PM and I don't have wife issues, quips Rahul Gandhi amid women's quota debateSpecial Parliament Session Live Updates: The Lok Sabha witnessed chaotic scenes on Friday as members of the Opposition and Treasury benches clashed during discussions on the Women's Reservation and Delimitation Bills. The House erupted in protests and counter-arguments, disrupting proceedings as debate on the contentious legislation continued. All DMK MPs wore black in protest against the notification of the Women's Reservation Bill. Meanwhile, Congress MP Rahul Gandhi is scheduled to address the Lok Sabha at 3 pm today. In Rajya Sabha, Harivansh Narayan Singh was elected Deputy Chairman of the Upper house following a formal selection in the Upper House. Union Minister Arjun Ram Meghwal is expected to move the passage of the Constitution (One Hundred and Thirty-First Amendment) Bill, 2026 and the Delimitation Bill, 2026 in the Lok Sabha later in the day. Follow indiatoday.in for live updates."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-calls-pm-modi-as-magician-jibe-bjp-reacts-bills-special-session-2897690-2026-04-17",
+      "headline": "Rahul Gandhi's magician of Balakot, Sindoor swipe at PM in Parliament, BJP fumesCongress MP Rahul Gandhi on Friday sparked a row when he sarcastically referred to Prime Minister Narendra Modi as a \"magician of Balakot, demonetisation and Operation Sindoor\", sparking an outcry from the BJP members."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/narendra-modi-supports-women-reservation-bill-nari-shakti-vandan-adhiniyam-amendment-lok-sabha-2897633-2026-04-17",
-      "headline": "PM's last-minute appeal to MPs to back women's quota ahead of key votePM Modi urged all MPs to support the Women's Reservation Bill, saying crores of women across India are watching as the Lok Sabha prepares to vote on this crucial bill and appealed the lawmakers to come together to \"create history\" today."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/women-reservation-bill-opposition-priyanka-gandhi-caste-census-bjp-pm-modi-2897516-2026-04-17",
-      "headline": "BJP laid 'anti-women' trap. Opposition was ready with caste plankThe BJP sought to position itself as a champion of women's empowerment as it pushed through the women's reservation and delimitation bills. However, the opposition was equally shrewd. It raised the caste census bogey to avoid the BJP's trap of being labelled anti-women if the bills fail to clear the Lok Sabha."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/raghav-chadha-criticises-aap-leaders-absence-in-rajya-sabha-session-2897640-2026-04-17",
-      "headline": "Leader not present, deputy missing: Raghav Chadha's dig at AAP in Rajya SabhaRaghav Chadha took a sharp dig at his party's Rajya Sabha leadership by highlighting their absence while noting his own presence despite being recently removed as deputy leader."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/indian-railways-anniversary-bombay-to-thane-first-passenger-train-ship-wreck-australia-ship-calcutta-hoogly-2897591-2026-04-17",
-      "headline": "How a wrong turn gave Bombay, not capital Calcutta, India's first passenger trainThe Indian Railways network, which marked its 173rd anniversary on Thursday, started with a 33-km Bombay-Thane line. Calcutta, the British Raj's capital, would have got India's first passenger train, but everything changed after a wrong turn by a ship and a shipwreck."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nida-khan-seeks-bail-tcs-nashik-conversion-harassment-case-2897556-2026-04-17",
-      "headline": "TCS Nashik case accused Nida Khan claims she is pregnant, seeks court reliefEight people have been arrested so far in the BPO harassment and conversion case, while one of the accused, Nida Khan, remained on the run. Her lawyer now says she is in Mumbai and has moved court for anticipatory bail, with the plea likely to be heard in Nashik."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/pakistan-fortifies-nur-khan-air-base-india-operation-sindoor-2897636-2026-04-17",
-      "headline": "Wary of India, Pakistan's Nur Khan air base gets surveillance shieldRecent satellite images show new construction at Pakistan's vital Nur Khan air base. Experts said it points to bigger military concerns after India's Operation Sindoor last year, which targeted 11 militray sites."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-number-16-riddle-parliament-delimitation-bill-women-reservation-bill-modi-2897692-2026-04-17",
+      "headline": "What is the Number 16 riddle that Rahul Gandhi referred to in Parliament?Rahul Gandhi left Parliament guessing after mentioning in his speech the 'number 16' riddle. With no explanation offered, social media erupted in speculation over what exactly the Congress leader was hinting at."
     },
     {
       "sentiment": "negative",
@@ -241,23 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/bhooth-bangla-review-priyadarshan-akshay-kumar-disappoints-few-laughs-fewer-scenes-2897467-2026-04-17",
-      "headline": "Bhooth Bangla review: Akshay Kumar-Priyadarshan's film has few laughs, fewer scaresRelease Date:Fri Apr 17, 2026Bhooth Bangla movie review: The much-anticipated Bhooth Bangla, starring Akshay Kumar and directed by Priyadarshan, falls short of delivering the expected blend of horror and comedy. The film struggles with outdated humour, weak storytelling, and lacks the excitement audiences hoped for."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/women-reservation-quota-notification-nari-shakti-vandan-adhiniyam-parliament-lok-sabha-2897599-2026-04-17",
-      "headline": "Govt goes from fast-tracking women's quota to saving the very law, all in one dayA late-night Law Ministry notification, enforcing the 2023 Act on women's reservation, has sparked questions about its timing considering it comes as Parliament debates a contentious amendment to that very Act."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sukesh-chandrashekhar-case-jacqueline-fernandez-seeks-to-turn-approver-in-court-2897615-2026-04-17",
-      "headline": "Twist in conman Sukesh's case, actor Jacqueline Fernandez seeks to turn approverUpon hearing the request, the court informed Jacqueline Fernandez that she would have to make a formal request to the Enforcement Directorate (ED) for the same. The development came months after the Supreme Court refused to cancel the criminal proceedings against Jacqueline in the case."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/h1b-visa-programme-news-selection-rates-jump-record-level-donald-trump-100000-fee-wage-based-lottery-2897511-2026-04-17",
-      "headline": "H-1B visa selection rates hit a high of 75%, thanks to TrumpThe selection rate in the H-1B visa lottery has improved sharply this year, hitting 75% in some instances. The jump from 33% H-1B visa approvals is being reported due to the steep drop in applications, driven by the Donald Trump administration's changes to the visa programme."
+      "url": "https://www.indiatoday.in/india/story/women-reservation-bill-voting-parliament-numbers-stack-up-2897649-2026-04-17",
+      "headline": "Women's quota bill to be put to vote. How numbers stack up in ParliamentConstitutional amendment bills like the one on women's reservation require a special majority of two-thirds to be passed in the Lok Sabha. The NDA, with 293 MPs, doesn't have the requisite numbers to get its passed on its own."
     },
     {
       "sentiment": "positive",
@@ -266,33 +226,63 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/raghav-chadha-criticises-aap-leaders-absence-in-rajya-sabha-session-2897640-2026-04-17",
+      "headline": "Leader not present, deputy missing: Raghav Chadha's dig at AAP in Rajya SabhaRaghav Chadha took a sharp dig at his party's Rajya Sabha leadership by highlighting their absence while noting his own presence despite being recently removed as deputy leader."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/video-rahul-gandhi-pm-modi-wife-remark-women-reservation-act-delimitation-parliament-special-session-2897663-2026-04-17",
+      "headline": "PM and I don't have wife issues: Rahul Gandhi's quip draws laughs in ParliamentWhile speaking in the Lok Sabha, Congress MP Rahul Gandhi was admitting how nearly everyone has had a major female influence in their lives, in the form of relations such as a mother, a sister, or a wife."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rajasthan-royals-manager-romi-bhinder-bcci-phone-dugout-2897689-2026-04-17",
+      "headline": "IPL 2026: Rajasthan Royals manager escapes ban, fined Rs 1 lakh for using phone at dugoutIPL 2026: BCCI fined RR manager Romi Bhinder Rs 1 lakh and issued a strict warning for using a phone in the dugout during an IPL match, after the ACU found his explanation unsatisfactory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/history-of-it/story/indian-railways-anniversary-bombay-to-thane-first-passenger-train-ship-wreck-australia-ship-calcutta-hoogly-2897591-2026-04-17",
+      "headline": "How a wrong turn gave Bombay, not capital Calcutta, India's first passenger trainThe Indian Railways network, which marked its 173rd anniversary on Thursday, started with a 33-km Bombay-Thane line. Calcutta, the British Raj's capital, would have got India's first passenger train, but everything changed after a wrong turn by a ship and a shipwreck."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bjp-womens-reservation-bill-lok-sabha-special-session-opposition-backlash-delimitation-2897603-2026-04-17",
+      "headline": "The BJP game plan is to win big even in defeatThe BJP-led NDA will fall short of the votes required for the passage of the three bills linked to reserving 33% of seats for women. PM Narendra Modi himself spoke about the lack of numbers. So, why is the BJP pushing for the passage of the bills? The plan is a larger victory despite the defeat in Parliament. This is how."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-gdp-rank-falls-to-6th-due-to-rupee-depreciation-2897672-2026-04-17",
+      "headline": "Explained: Why India slipped to 6th-largest economy despite strong growthIndia has slipped to the 6th-largest economy in the IMF's latest outlook. Why did it happen despite strong growth? IndiaToday.in spoke to economists to find out."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/bhooth-bangla-review-priyadarshan-akshay-kumar-disappoints-few-laughs-fewer-scenes-2897467-2026-04-17",
+      "headline": "Bhooth Bangla review: Akshay Kumar-Priyadarshan's film has few laughs, fewer scaresRelease Date:Fri Apr 17, 2026Bhooth Bangla movie review: The much-anticipated Bhooth Bangla, starring Akshay Kumar and directed by Priyadarshan, falls short of delivering the expected blend of horror and comedy. The film struggles with outdated humour, weak storytelling, and lacks the excitement audiences hoped for."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/pakistan-fortifies-nur-khan-air-base-india-operation-sindoor-2897636-2026-04-17",
+      "headline": "Wary of India, Pakistan's Nur Khan air base gets surveillance shieldRecent satellite images show new construction at Pakistan's vital Nur Khan air base. Experts said it points to bigger military concerns after India's Operation Sindoor last year, which targeted 11 militray sites."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/india-lok-sabha-seats-increase-who-needs-307-mps-parliament-delimitation-2897601-2026-04-17",
+      "headline": "Who the freak needs these extra MPs?India doesn't need 307 more MPs to crowd a bigger chamber. What India needs at this moment is the right policies to drive growth, and not more policymakers. It is nothing that 307 additional MPs can achieve that the existing 543 can't."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/parliament-session-live-updates-womens-reservation-bill-lok-sabha-rajya-sabha-deputy-chairman-election-delimitation-congress-bjp-2897446-2026-04-17",
+      "headline": "Live: Congress responsible for South losing seats under delimitation, says BJP MPSpecial Parliament Session Live Updates: Chaos erupted in the Lok Sabha as Rahul Gandhi attacked the government over amendments to the Women's Reservation Act, alleging it aims to sideline the caste census and reshape India's electoral map. He also took a swipe at Narendra Modi, calling him the \"magician of Balakot, demonetisation and Operation Sindoor,\" sparking protests from BJP members. Gandhi questioned the intent behind three bills to operationalise 33 per cent reservation for women in Parliament and Assemblies, alongside a proposed delimitation exercise that could expand Lok Sabha seats to 850. Voting is expected around 4 pm. In the Rajya Sabha, Harivansh Narayan Singh was re-elected Deputy Chairman for the third consecutive time. Follow indiatoday.in for live updates."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/supreme-court-pauses-interim-bail-for-pawan-khera-in-case-by-assam-cms-wife-for-second-time-2897598-2026-04-17",
       "headline": "Am I a criminal? Pawan Khera asks as SC pauses bail in case by Assam CM's wifeThe Supreme Court paused Pawan Khera's interim bail in a defamation case, refused to extend his protection till Tuesday, and directed him to seek anticipatory bail before a competent Assam court."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-godman-bhondu-baba-arrested-exploiting-women-gym-trainer-rhythm-panchal-spiritual-healing-2897625-2026-04-17",
-      "headline": "Chicken, liquor, cigarettes: 60 women complain against gym trainer-turned godmanMumbai Police arrested a self-styled godman 'Bhondu Baba', a former gym trainer, for allegedly luring and sexually exploiting over 60 women under the guise of spiritual healing."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-pbks-jasprit-bumrah-hardik-pandya-fight-mumbai-2897430-2026-04-17",
-      "headline": "Trouble in MI? Jasprit Bumrah's reaction to Hardik Pandya's captaincy call goes viralThings don't seem to be good inside the Mumbai Indians camp as a viral video shows Jasprit Bumrah being unhappy at the call made by Hardik Pandya during the loss to Punjab Kings at the Wankhede Stadium on Thursday, April 16."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatts-sister-shaheen-gets-engaged-to-fitness-instructor-ishaan-mehra-pics-2897587-2026-04-17",
-      "headline": "Alia Bhatt's sister Shaheen engaged to fitness instructor Ishaan Mehra. PicsAlia Bhatt's sister Shaheen got engaged to fitness trainer Ishaan Mehra. The couple shared the update on social media with a series of pictures."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-reacts-to-chirag-paswan-dating-buzz-with-a-witty-remark-2897505-2026-04-17",
-      "headline": "Kangana Ranaut reacts to Chirag Paswan dating buzz with a witty remarkActor-politician Kangana Ranaut has set the record straight on her bond with her fellow parliamentarian Chirag Paswan. She clarified that Chirag is her friend and there is no romantic relationship between them."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-slips-to-6th-largest-economy-what-imfs-latest-data-shows-2897483-2026-04-17",
-      "headline": "India slips to 6th-largest economy: What IMF's latest data showsIndia has slipped out of the world's top five economies in nominal GDP terms, going by the IMF's latest World Economic Outlook estimates. The change says more about currency than growth, with projections suggesting the loss in ranking may not last long."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dhurandhar-revived-bollywood-kangana-praises-film-madhavans-ajit-doval-act-2897671-2026-04-17",
+      "headline": "Dhurandhar revived Bollywood: Kangana praises film, Madhavan's Ajit Doval actKangana Ranaut doubled down on her praise for Dhurandhar 2. She appreciated R Madhavan's performance in Dhurandhar: The Revenge, while also crediting the film with bringing audiences back to Hindi cinema."
     },
     {
       "sentiment": "positive",
@@ -301,26 +291,61 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/interactive/story/time-tide-and-tamil-part-45-sangam-spectrum-scandals-and-the-poes-surge-2895568-2026-04-13",
-      "headline": "Sangam, Spectrum, Scandals and The Poes SurgeThe DMK had not yet fallen. But it had begun to look like a banyan tree whose roots were now tripping its own devotees."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-pbks-jasprit-bumrah-hardik-pandya-fight-mumbai-2897430-2026-04-17",
+      "headline": "Trouble in MI? Jasprit Bumrah's reaction to Hardik Pandya's captaincy call goes viralThings don't seem to be good inside the Mumbai Indians camp as a viral video shows Jasprit Bumrah being unhappy at the call made by Hardik Pandya during the loss to Punjab Kings at the Wankhede Stadium on Thursday, April 16."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/women-reservation-bill-opposition-priyanka-gandhi-caste-census-bjp-pm-modi-2897516-2026-04-17",
+      "headline": "BJP laid 'anti-women' trap. Opposition was ready with caste plankThe BJP sought to position itself as a champion of women's empowerment as it pushed through the women's reservation and delimitation bills. However, the opposition was equally shrewd. It raised the caste census bogey to avoid the BJP's trap of being labelled anti-women if the bills fail to clear the Lok Sabha."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/priyanka-gandhi-delimitation-impactful-lok-sabha-debut-nehru-womens-rights-amit-shah-2897478-2026-04-17",
-      "headline": "Calm, witty and razor-sharp - Priyanka Gandhi pulled no punches in ParliamentWithout resorting to bitterness or name-calling, Priyanka Gandhi, while speaking on delimitation, delivered barbs with a smile -- drawing laughter from Home Minister Amit Shah, energising Opposition benches, and earning praise from Rahul Gandhi."
+      "url": "https://www.indiatoday.in/lifestyle/society/story/why-do-indians-love-sleep-shaming-so-much-2896491-2026-04-16",
+      "headline": "'Still sleeping?' The most annoying question in Indian homesTell us you've never been judged for sleeping a little extra or taking an additional nap, and we'll stop right here. The truth is, Indians love shaming others for sleep, even though it is one of the most essential things the body needs to function properly."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/shashi-tharoor-warns-against-linking-womens-reservation-bill-to-delimitation-parliament-congress-2897610-2026-04-17",
-      "headline": "Women's quota ready, but held hostage: Tharoor slams linkage to delimitationCongress MP Shashi Tharoor criticised the government for linking women's reservation to delimitation, calling it a move that holds the aspirations of women \"hostage\" and delays an idea that already has broad political consensus."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/trichy-law-school-vc-sexist-remarks-women-attire-protests-2897646-2026-04-17",
+      "headline": "Women in shorts invite harassment: Trichy law school VC's remarks spark protestsClass representatives present at the meeting with the NLU Trichy Vice Chancellor revealed that he had observed women students at the university wearing shorts to class, and that such clothing \"invites sexual harassment\" and is \"a distraction\" for other students. He further suggested that faculty members may also be tempted by such clothing."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/gautam-adani-overtakes-mukesh-ambani-asia-richest-bloomberg-billionaires-list-2897597-2026-04-17",
-      "headline": "Gautam Adani overtakes Mukesh Ambani to become Asia's richestThe latest ranking places Gautam Adani at the top spot in Asia, with Mukesh Ambani now in second place. Both remain among the top 25 richest people globally, even as their wealth levels have seen changes this year."
+      "url": "https://www.indiatoday.in/india/story/narendra-modi-supports-women-reservation-bill-nari-shakti-vandan-adhiniyam-amendment-lok-sabha-2897633-2026-04-17",
+      "headline": "PM's last-minute appeal to MPs to back women's quota ahead of key votePM Modi, just hours before the crucial vote on the Women's Reservation Bill, urged all MPs to support the legislation, saying \"crores of women across India are watching,\" and appealed to lawmakers to come together to \"create history\" today."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/sukesh-chandrashekhar-case-jacqueline-fernandez-seeks-to-turn-approver-in-court-2897615-2026-04-17",
+      "headline": "Twist in conman Sukesh's case, actor Jacqueline Fernandez seeks to turn approverUpon hearing the request, the court informed Jacqueline Fernandez that she would have to make a formal request to the Enforcement Directorate (ED) for the same. The development came months after the Supreme Court refused to cancel the criminal proceedings against Jacqueline in the case."
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rajasthan-royals-manager-romi-bhinder-bcci-phone-dugout-2897689-2026-04-17",
+      "headline": "IPL 2026: Rajasthan Royals manager escapes ban, fined Rs 1 lakh for using phone at dugout IPL 2026: BCCI fined RR manager Romi Bhinder Rs 1 lakh and issued a strict warning for using a phone in the dugout during an IPL match, after the ACU found his explanation unsatisfactory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-women-vs-india-women-t20-series-world-cup-preparations-2897658-2026-04-17",
+      "headline": "India Women begin T20 World Cup prep with a five-match series against South Africa SA-W vs IND-W: India Women begin their ICC Women's T20 World Cup preparations with a five-match series against South Africa in Durban. Captain Harmanpreet Kaur stressed the series is crucial for building combinations and momentum, with the team entering the contest in strong form after recent series wins over Australia and Sri Lanka."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-pbks-rohit-sharma-captaincy-return-manoj-tiwary-hardik-pandya-leadership-2897645-2026-04-17",
+      "headline": "MI must return captaincy to Rohit: Ex-India star says Hardik lacking leadership IPL 2026: Former India cricketer Manoj Tiwary has questioned Hardik Pandya's leadership amid MI's poor run this season. He believes handing the captaincy back to Rohit Sharma could be the solution."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mi-vs-pbks-shreyas-iyer-catch-sachin-tendulkar-reaction-2897653-2026-04-17",
+      "headline": "Sachin Tendulkar breaks down the genius of Shreyas Iyer's gravity-defying catch Sachin Tendulkar hailed Shreyas Iyer's stunning relay catch against Mumbai Indians as one of the greatest he has ever seen. The Punjab Kings captain continues his imperious, unbeaten run in IPL 2026."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-chinnaswamy-ticket-racket-busted-ksca-canteen-worker-arrested-2897648-2026-04-17",
+      "headline": "IPL 2026: Canteen worker arrested for selling 100 RCB tickets in black market IPL 2026: A Chinnaswamy stadium canteen worker was arrested in Bengaluru after 100 IPL tickets were seized in a black marketing crackdown. The incident adds to growing concerns over transparency in ticket distribution in Karnataka."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/icc-investigates-cricket-canada-t20-world-cup-corruption-allegations-2897634-2026-04-17",
@@ -354,27 +379,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kkr-vs-gujarat-titans-preview-predicted-xi-pitch-report-weather-forecast-2897496-2026-04-17",
-      "headline": "More misery for KKR? Rahane's side set to face spin test vs Gujarat Titans IPL 2026: Kolkata Knight Riders travel to Ahmedabad to play Shubman Gill's Gujarat Titans. It will not be easy for Ajinkya Rahane's side who face in-form Rashid Khan and Prasidh Krishna."
+      "headline": "More misery for KKR? Rahane's side set to face spin test vs Gujarat TitansIPL 2026: Kolkata Knight Riders travel to Ahmedabad to play Shubman Gill's Gujarat Titans. It will not be easy for Ajinkya Rahane's side who face in-form Rashid Khan and Prasidh Krishna."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mumbai-indians-ipl-2026-ashwin-world-cup-fatigue-warning-2897495-2026-04-17",
-      "headline": "Fatigue post-T20 World Cup? Ashwin flags concern for Mumbai Indians' IPL season R Ashwin warns that T20 World Cup fatigue is hitting Mumbai Indians' stars after a 4th IPL 2026 loss. Hardik Pandya hints at \"tough calls\" as MI struggles to find answers with the ball."
+      "headline": "Fatigue post-T20 World Cup? Ashwin flags concern for Mumbai Indians' IPL seasonR Ashwin warns that T20 World Cup fatigue is hitting Mumbai Indians' stars after a 4th IPL 2026 loss. Hardik Pandya hints at \"tough calls\" as MI struggles to find answers with the ball."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kolkata-knight-riders-ajinkya-rahane-captaincy-disaster-2896958-2026-04-17",
-      "headline": "Kolkata disaster: Is Rahane only one to be blamed for KKR's IPL 2026 flopshow KKR are in turmoil and the blame currently seems to be firmly on Ajinkya Rahane and his methods. But is the KKR skipper just the only reason that they find themselves at the bottom of the IPL points table?"
+      "headline": "Kolkata disaster: Is Rahane only one to be blamed for KKR's IPL 2026 flopshowKKR are in turmoil and the blame currently seems to be firmly on Ajinkya Rahane and his methods. But is the KKR skipper just the only reason that they find themselves at the bottom of the IPL points table?"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-pbks-no-pressure-jasprit-bumrah-wicketless-run-bowling-unit-lacking-2897481-2026-04-17",
-      "headline": "No pressure on Bumrah: Coach Jayawardene says MI bowling lacking collectively IPL 2026: MI head coach Mahela Jayawardene has backed Jasprit Bumrah despite his wicketless run this season. However, he admitted Mumbai Indians' bowling struggles are a collective issue, not an individual one."
+      "headline": "No pressure on Bumrah: Coach Jayawardene says MI bowling lacking collectivelyIPL 2026: MI head coach Mahela Jayawardene has backed Jasprit Bumrah despite his wicketless run this season. However, he admitted Mumbai Indians' bowling struggles are a collective issue, not an individual one."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-pbks-preity-zinta-elated-post-social-media-unbeaten-run-2897461-2026-04-17",
-      "headline": "Grinning ear to ear: Preity Zinta relishing PBKS's dominant win over MI IPL 2026: Preity Zinta couldn't hide her joy after PBKS' dominant win over MI, saying she was \"grinning ear to ear.\" The co-owner celebrated the performance with a heartfelt post as Punjab Kings continued their unbeaten run."
+      "headline": "Grinning ear to ear: Preity Zinta relishing PBKS's dominant win over MIIPL 2026: Preity Zinta couldn't hide her joy after PBKS' dominant win over MI, saying she was \"grinning ear to ear.\" The co-owner celebrated the performance with a heartfelt post as Punjab Kings continued their unbeaten run."
     },
     {
       "sentiment": "positive",
@@ -450,31 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-usa-travel-tickets-cost-fans-2897294-2026-04-16",
       "headline": "FIFA hits back at USA for asking world body to subsidise travel costs for fansFIFA has hit back at the United States after local authorities asked the governing body to subsidise fan travel costs for the FIFA World Cup 2026. Tension has been rising over reports that matchday transport could cost close to $100."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-the-overlap-new-sports-league-ipl-2897259-2026-04-16",
-      "headline": "In IPL exile, Lalit Modi places his bet on oldest sport in the worldIPL founder Lalit Modi is working on his next big idea, the former cricket administrator revealed in a chat with former England captain Michael Vaughan. Modi explained his vision of creating a new sporting league, which he believed would find guaranteed success all over the world."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-ashwin-endorses-umesh-yadav-khaleel-ahmed-replacement-2897237-2026-04-16",
-      "headline": "R Ashwin backs ex-RCB pacer to be CSK's replacement for Khaleel AhmedR Ashwin has endorsed former RCB pacer Umesh Yadav as CSK's replacement for Khaleel Ahmed in the ongoing IPL 2026 season. Khaleel was injured during the KKR win and will miss the remainder of the IPL 2026 campaign."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mi-vs-pbks-live-score-today-match-ipl-2026-updates-mumbai-rohit-sharma-shreyas-iyer-2897244-2026-04-16",
-      "headline": "MI vs PBKS Highlights: Punjab Kings thrash Mumbai Indians by 7 wicketsMumbai (MI) vs Punjab (PBKS) Highlights, IPL 2026: PBKS (198/3 in 16.3 ovs). Shreyas Iyer and Prabhsimran Singh have guided Punjab Kings to a terrific victory over Mumbai Indians at the Wankhede Stadium. With the win, Punjab remain unbeaten in the tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sunrisers-hyderabad-david-payne-ruled-out-ipl-2026-cummins-return-2897193-2026-04-16",
-      "headline": "After Cummins return news, SRH dealt new injury blow as pacer ruled of IPL 2026Sunrisers Hyderabad have been dealt a new injury blow as overseas pacer David Payne has been ruled out of the remainder of the IPL 2026 season. Hyderabad are set to welcome back Pat Cummins into the mix after his back issue was resolved."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/lalit-modi-political-tensions-india-pakistan-cricket-2897146-2026-04-16",
-      "headline": "Lalit Modi explains why IND vs PAK bilaterals may never happenLalit Modi says political tensions and a \"politicised\" PCB are key reasons behind the absence of India vs Pakistan bilaterals, adding he does not see a revival happening anytime soon."
     }
   ],
   "education": [
