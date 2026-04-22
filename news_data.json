@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/haryanvi-actor-divyanka-sirohi-dies-at-30-after-sudden-illness-at-ghaziabad-home-2900150-2026-04-22",
+      "headline": "Haryanvi actor Divyanka Sirohi dies at 30 after sudden illness at Ghaziabad home Haryanvi actor Divyanka Sirohi, known for her work in over 50 music videos, died suddenly at her Ghaziabad home. Her family said she felt unwell before collapsing. The exact cause of death is yet to be confirmed."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/deven-bhojani-recalls-whistling-cheering-for-ranveer-singh-while-watching-dhurandhar-2900122-2026-04-22",
       "headline": "Deven Bhojani recalls whistling, cheering for Ranveer while watching Dhurandhar Actor Deven Bhojani recalled his experience of watching Dhurandhar and said he felt like a frontbencher cheering and whistling throughout the film. He also praised Ranveer Singh's performance, calling it brilliant and deeply engaging."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/strict-rules-and-rising-caution-how-nesco-drug-case-reshapes-mumbais-live-events-2899844-2026-04-22",
       "headline": "Strict rules and rising caution: How NESCO drug case reshapes Mumbai's live events Mumbai's live events industry is bracing for unprecedented scrutiny following the NESCO incident, where two youngsters allegedly died of a drug overdose. It is set to redefine safety protocols and regulatory oversight across the city's entertainment landscape in the coming months."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/akshay-kumar-reacts-to-criticism-over-samrat-prithvirajs-fake-moustache-2899854-2026-04-22",
-      "headline": "Akshay Kumar reacts to criticism over Samrat Prithviraj's fake moustache Akshay Kumar addressed the criticism over his fake moustache in Samrat Prithviraj. He said that the look was required for the role and couldn't be achieved naturally."
     }
   ],
   "general news": [
@@ -207,7 +207,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/delhi/story/ex-servant-accused-of-strangling-irs-officers-daughter-with-charger-cable-at-delhi-home-caught-2900106-2026-04-22",
-      "headline": "Ex-servant accused of strangling IRS officer's daughter arrested, was in debtRahul Meena, 19, was caught from the Dwarka region of Delhi. Police said he was staying at a hotel and was addicted to online games besides being drowned in debts."
+      "headline": "Ex-servant accused of strangling IRS officer's daughter arrested, was in debtRahul Meena, 23, was caught from the Dwarka region of Delhi. Police said he was staying at a hotel and was addicted to online games besides being drowned in debts."
     },
     {
       "sentiment": "negative",
@@ -322,6 +322,11 @@
   ],
   "sports": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/chelsea-sack-liam-rosenior-after-poor-premier-league-run-2900146-2026-04-22",
+      "headline": "Chelsea sack manager Liam Rosenior after five straight Premier League defeats Chelsea FC have dismissed head coach Liam Rosenior after a tenure of less than four months, following a run of five consecutive defeats in the Premier League without scoring, a sequence not seen at the club since 1912."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/story/mayank-yadav-bowling-lsg-vs-rr-highlights-ipl-2900131-2026-04-22",
       "headline": "Every ball Mayank Yadav bowled on his IPL return Mayank Yadav made his return to the Indian Premier League after a hiatus of 353 days. Back from a serious injury break, Mayank bowled his full quota of 4 overs on Wednesday. Here's how it went for the tearaway fast bowler."
@@ -349,12 +354,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mi-vs-csk-ms-dhoni-rohit-sharma-face-late-fitness-tests-ahead-of-el-clasico-2900073-2026-04-22",
-      "headline": "MI vs CSK: MS Dhoni, Rohit Sharma face late fitness tests ahead of El Clasico IPL 2026, MI vs CSK: MS Dhoni and Rohit Sharma are set to undergo late fitness tests ahead of the much-anticipated Mumbai Indians vs Chennai Super Kings clash."
+      "headline": "MI vs CSK: MS Dhoni, Rohit Sharma face late fitness tests ahead of El Clasico IPL 2026, MI vs CSK: MS Dhoni and Rohit Sharma are set to undergo late fitness tests after the two stalwarts batted in tandem during a nets session on Wednesday, ahead of the much-anticipated Mumbai Indians vs Chennai Super Kings clash."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/lsg-vs-rr-live-score-ipl-2026-lucknow-super-giants-rajasthan-royals-match-2900007-2026-04-22",
-      "headline": "LSG vs RR Live: LSG (22/3 in 5 ov), chasing 160. Pant and Markram fail again Lucknow (LSG) vs Rajasthan (RR) Live Score, IPL 2026: Early trouble for Lucknow Super Giants. After Ayush Badoni was run-out for 0, Rishabh Pant has thrown it away for 0. Pressure on Mitchell Marsh and Aiden Markram. Earlier, Rajasthan recovered from an early slump to post 159 on the board."
+      "headline": "LSG vs RR Live: Jofra Archer leads Rajasthan to epic comeback win at Ekana Lucknow (LSG) vs Rajasthan (RR) Live Score, IPL 2026: LSG (119-all-out in 18 ovs), chasing 160. Rajasthan Royals stage an epic comeback at the Ekana Stadium in Lucknow. Defending just 159, with no luxury of an Impact Sub, the Rajasthan bowling attack bowled out the hosts for just 119 runs."
     },
     {
       "sentiment": "positive",
@@ -369,7 +374,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/andy-murray-reflects-on-coaching-novak-djokovic-2899912-2026-04-22",
-      "headline": "Probably learnt nothing: Andy Murray reflects on coaching Novak Djokovic Andy Murray reflects on his coaching stint with Novak Djokovic, calling it insightful despite no major wins, while backing the Serbian to bounce back from injury and contend for another Grand Slam."
+      "headline": "Probably learnt nothing: Andy Murray reflects on coaching Novak DjokovicAndy Murray reflects on his coaching stint with Novak Djokovic, calling it insightful despite no major wins, while backing the Serbian to bounce back from injury and contend for another Grand Slam."
     },
     {
       "sentiment": "positive",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-srh-vs-dc-report-abhishek-sharma-hundred-axar-patel-captaincy-uppal-2899687-2026-04-21",
       "headline": "Abhishek's Hyderabadi special gives DC bitter aftertaste of tactical errorsAbhishek Sharma's unbeaten 135 powered SRH to victory over Delhi Capitals as DC were left regretting poor tactical calls and a slow start in the chase in IPL 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/deepti-sharma-form-dip-for-india-women-vs-south-africa-2899665-2026-04-21",
-      "headline": "India Women unfazed by Deepti Sharma form slump ahead of T20 World CupSAW vs INDW, 3rd T20I: India Women remain confident in Deepti Sharma despite her prolonged slump, with coach Aavishkar Salvi backing her to bounce back soon. Deepti has scored only two runs and gone wicketless in the series against South Africa."
     }
   ],
   "education": [
