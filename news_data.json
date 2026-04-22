@@ -2,8 +2,13 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-reshaping-central-staff-salaries-2899815-2026-04-22",
+      "headline": "8th Pay Commission meetings begin soon: What should you expect?With the 8th Pay Commission meetings set to begin soon, government employees are watching closely for updates on salaries and pensions. Will these discussions bring any big changes to your pay package?"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-auto-debit-payments-limit-raise-rs-15000-no-otp-rule-explained-how-does-it-work-2899775-2026-04-22",
-      "headline": "RBI hikes auto-debit limit to Rs 15,000: What it means for youThe Reserve Bank of India has raised the no-OTP auto-debit limit to Rs 15,000, making recurring payments like subscriptions, SIPs, insurance premiums and bills smoother, faster and less prone to failure."
+      "headline": "RBI changes auto-debit rules: Your Netflix, SIPs and bill payments may get easierThe RBI has raised the no-OTP auto-debit limit to Rs 15,000, making recurring payments like subscriptions, SIPs, insurance premiums and bills smoother, faster and less prone to failure."
     },
     {
       "sentiment": "positive",
@@ -33,7 +38,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/aluminium-supply-problem-causes-diet-coke-shortage-in-indian-markets-summer-middle-east-war-sugarfree-drink-2899741-2026-04-22",
-      "headline": "Summer of missing Diet Coke: Why your go-to drink is suddenly hard to findStep out in the afternoon heat, walk into a store, and reach for that familiar cold, silver can, only to find it isn't there. For many, that's becoming a reality this summer. Diet Coke, a staple for those avoiding sugar, is quietly disappearing from shelves."
+      "headline": "Why your favourite Diet Coke is suddenly disappearing from stores this summerSupply bottlenecks, delayed shipments and a summer demand surge are making Diet Coke harder to find on store shelves and quick-commerce apps across several cities."
     },
     {
       "sentiment": "positive",
@@ -94,14 +99,64 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/who-is-john-ternus-replace-tim-cook-as-apple-ceo-history-work-experience-share-price-2899231-2026-04-21",
       "headline": "Who is John Ternus, the man set to replace Tim Cook at AppleTernus will take over from September 1, while Cook will move into the role of executive chairman, marking a shift in leadership at one of the world's most valuable companies."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/why-did-da-increase-by-only-2-this-time-heres-the-real-reason-2899010-2026-04-21",
-      "headline": "Why did DA increase by only 2% this time? Here's the real reasonThe latest DA hike has come in at just 2%, leaving many employees surprised. With expectations going up to 4%, why did the increase stay at the lower end?"
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ranbir-kapoor-nailed-lord-ramas-look-in-ramayana-says-director-anurag-basu-2899596-2026-04-22",
+      "headline": "Ranbir Kapoor nailed Lord Rama's look in Ramayana, says director Anurag Basu Director Anurag Basu, who has collaborated with Ranbir Kapoor on Jagga Jasoos and Barfi!, praised his look in Ramayana while highlighting the challenge of the role. Ramayana will release in theatres on Diwali this year."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/panchayat-actor-vinod-suryavanshi-recalls-caste-abuse-colour-bias-in-raw-account-2899833-2026-04-22",
+      "headline": "Panchayat actor Vinod Suryavanshi recalls caste abuse, colour bias in raw account Vinod Suryavanshi, known for Panchayat, opened up about growing up amid caste discrimination in his village. From rejection over his looks to deeply personal struggles, his journey to the screen is far more layered than it appears."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/priyadarshan-to-team-up-with-pankaj-tripathi-for-comedy-before-100th-film-report-2899608-2026-04-22",
+      "headline": "Priyadarshan likely to team up with Pankaj Tripathi for comedy before 100th film Reports suggest director Priyadarshan is planning a comedy film with actor Pankaj Tripathi ahead of his 100th film with Mohanlal."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/television/story/parth-samthaan-takes-break-social-media-harassment-2899798-2026-04-22",
+      "headline": "Parth Samthaan takes social media break after trolls target his family: I'm fuming Television actor Parth Samthaan has taken a temporary break from social media after facing harsh trolling and personal attacks targeting his family through fake accounts."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/suresh-triveni-teases-maa-behan-says-fans-will-rediscover-madhuri-dixit-exclusive-2899804-2026-04-22",
+      "headline": "Suresh Triveni teases Maa-Behan, says fans will rediscover Madhuri Dixit | Exclusive Suresh Triveni, in an interview with India Today, spoke about Madhuri Dixit's comedic turn in his next directorial Maa Behan. He also opened up on his professional rapport with Vidya Balan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/patriot-in-censor-limbo-over-villain-name-that-resembles-politicians-son-2899800-2026-04-22",
+      "headline": "Patriot in censor limbo over villain name resembling a politician's son Mohanlal and Mammootty's Patriot has now encountered issues with the Censor Board over a character's name resembling a politician's son. The film has been re-edited and resubmitted ahead of its May 1 theatrical release."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/music/story/babul-supriyo-on-how-himesh-reshammiyas-rise-hit-his-career-after-hum-tum-2899799-2026-04-22",
+      "headline": "Babul Supriyo on how Himesh Reshammiya's rise hit his career after Hum Tum Babul Supriyo said the rise of Himesh Reshammiya and changing music trends impacted his career after Hum Tum. He also spoke about industry politics, lack of recognition, and how the phase that followed was personally and professionally difficult."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/bharathanatyam-2-mohiniyattam-success-amidst-vaazha-2-dominance-2899576-2026-04-22",
+      "headline": "As Vaazha 2 dominates, another Malayalam film makes its mark Bharathanatyam 2 Mohiniyattam records steady growth at the box office, performing strongly despite competition from Vaazha 2."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/harry-styles-zoe-kravitz-engaged-actor-diamond-ring-adds-fuel-to-rumours-2899717-2026-04-22",
+      "headline": "Are Harry Styles, Zoe Kravitz engaged? Actor's diamond ring adds fuel to rumours Harry Styles and Zoe Kravitz have sparked engagement rumours after being seen together in London, with Kravitz seen wearing a striking diamond ring."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/k-pop-group-cortis-sharpens-focus-with-redred-ahead-of-greengreen-2899790-2026-04-22",
+      "headline": "K-pop group CORTIS sharpens focus with REDRED ahead of GREENGREEN K-pop group CORTIS, under BigHit Music, revealed REDRED as a pre-release track for their second project, GREENGREEN. The track highlights their evolving sound and hands-on involvement in production."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rajpal-yadav-addresses-9-crore-debt-case-complexities-2899774-2026-04-22",
+      "headline": "I wasn't jailed because of money: Rajpal Yadav opens up on Rs 9 crore case Actor Rajpal Yadav clarified that his jail term was not due to financial inability but a matter of principle in a Rs 9 crore case, highlighting complexities beyond money."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/bhooth-bangla-box-office-collection-day-5-akshay-kumar-2899777-2026-04-22",
@@ -110,7 +165,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-lewis-hamilton-seen-kissing-during-romantic-malibu-getaway-2899771-2026-04-22",
-      "headline": "Kim Kardashian, Lewis Hamilton seen kissing during romantic Malibu getaway Kim Kardashian and Lewis Hamilton were seen sharing a kiss during a Malibu beach outing, with several photos and videos going viral."
+      "headline": "Kim Kardashian, Lewis Hamilton seen kissing during romantic Malibu getaway Kim Kardashian and Lewis Hamilton were seen sharing PDA during a Malibu beach outing, with photos and videos going viral."
     },
     {
       "sentiment": "positive",
@@ -141,68 +196,13 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/matka-king-dahaad-darlings-mirzapur-vijay-varma-aces-being-evil-next-door-2898798-2026-04-22",
       "headline": "Matka King, Dahaad, Darlings, Mirzapur: Vijay Varma aces being evil next door Vijay Varma is reorganising the way evil is shown on Hindi screen by bringing alive unsettling traits in everyday men. His roles in Darlings, Dahaad and Matka King show the scariest kind of evil is often hidden in those that we deem normal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/ben-affleck-matt-damon-to-receive-robin-williams-legacy-of-laughter-award-2899720-2026-04-22",
-      "headline": "Ben Affleck, Matt Damon to receive Robin Williams Legacy of Laughter Award Ben Affleck and Matt Damon will receive the Robin Williams Legacy of Laughter Award, honouring their bond with the late Robin Williams. The award is to be presented by Williams' children at a San Francisco event."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/aditya-dhar-to-release-dhurandhar-bts-documentary-in-theatres-report-2899716-2026-04-22",
-      "headline": "New Dhurandhar film in theatres? Aditya Dhar likely to release BTS documentary After the massive success of Dhurandhar and its sequel, Aditya Dhar is reportedly planning a first-of-its-kind theatrical release of a behind-the-scenes (BTS) film based on the franchise. The project will feature exclusive BTS footage and first interviews of stars like Ranveer Singh and Arjun Rampal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/father-to-be-ranveer-singh-beams-as-paps-congratulate-him-on-deepika-padukone-pregnancy-2899688-2026-04-21",
-      "headline": "Father-to-be Ranveer beams as paps congratulate him on Deepika's pregnancy Ranveer Singh is beaming with joy as he receives warm wishes from fans following Deepika Padukone's second pregnancy announcement. The couple shared the joyous news on April 19."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/citadel-2-trailer-priyanka-chopra-richard-madden-face-new-threats-betrayals-2899679-2026-04-21",
-      "headline": "Citadel 2 trailer: Priyanka Chopra, Richard Madden face new threats, betrayals The trailer for Citadel Season 2 has been unveiled, promising thrilling action and intricate global conspiracies with Priyanka Chopra Jonas and Richard Madden returning to lead."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/anne-hathaway-says-inshallah-during-interview-watch-video-here-2899655-2026-04-21",
-      "headline": "Anne Hathaway says Inshallah during interview. Watch video here Anne Hathaway recently spoke about ageing and life in an interview, where her use of the phrase \"Inshallah\" caught attention online. She will be seen next in The Devil Wears Prada 2."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/sydney-sweeney-cameo-cut-from-the-devil-wears-prada-2-2899649-2026-04-21",
-      "headline": "Sydney Sweeney's cameo cut from The Devil Wears Prada 2. Here's why Sydney Sweeney's cameo in The Devil Wears Prada 2 has been cut from the final film, despite being shot. The sequel, starring Anne Hathaway and Meryl Streep, is set to release in theatres on May 1."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/director-abhishek-shah-on-national-award-pressure-every-film-has-its-own-fate-2899624-2026-04-21",
-      "headline": "Director Abhishek Shah on National Award pressure: Every film has its own fate Abhishek Shah, National Award-winning director of Hellaro, is all set to release his new film, Dhabkaaro. In an interview with India Today, Shah said he prioritises reaching wider audiences over chasing box office numbers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-back-on-set-post-pregnancy-news-director-punit-malhotra-shares-pic-2899628-2026-04-21",
-      "headline": "Deepika Padukone back on set post pregnancy news, director Punit Malhotra shares pic Looks like Deepika Padukone has resumed work days after announcing her second pregnancy with Ranveer Singh. The actor was recently seen on set for a maternity campaign, with director Punit Malhotra."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-films-aaradhya-airport-return-from-summer-trip-video-melts-intenet-2899594-2026-04-21",
-      "headline": "Aishwarya films Aaradhya's airport return from summer trip, video melts intenet Aishwarya Rai was recently seen at Mumbai Airport welcoming her daughter Aaradhya Bachchan in a warm moment. The video has since been widely shared online, with fans praising the actor."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatts-morphed-ai-photos-used-by-pakistani-clothing-brand-internet-reacts-2899500-2026-04-21",
-      "headline": "Alia Bhatt's morphed AI photos used by Pakistani clothing brand; internet reacts Social media users called out a Pakistani brand for using morphed pictures of Alia Bhatt, sparking concerns about AI misuse."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/zeenat-amans-dum-maro-dum-trivia-is-an-ode-to-asha-bhosles-golden-times-2899420-2026-04-21",
-      "headline": "Zeenat Aman: Asha Bhosle's Dum Maro Dum was to be a Lata Mangeshkar-Usha Uthup duet Zeenat Aman honoured Asha Bhosle's legacy by dedicating an emotional note to the late singer. The veteran actor revealed that the iconic song was not originally meant to be sung by Bhosle."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-president-donald-trump-said-that-he-was-extending-the-iran-ceasefire-until-an-iranian-proposal-is-submitted-2899708-2026-04-22",
-      "headline": "Trump credits Pak's Asim Munir, cites fractured Iran as he extends ceasefireUS President Donald Trump extended the Iran ceasefire after a request from Pakistan, citing appeals by Asim Munir and Shehbaz Sharif, while maintaining the Hormuz blockade and military readiness until a unified proposal is submitted."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-war-trump-ceasefire-oil-fields-kharg-island-hormuz-blockade-2899805-2026-04-22",
+      "headline": "Trump didn't extend Iran ceasefire. He launched an economic weaponTrump's move to extend the Iran ceasefire is widely being seen as a softening of his stance, especially after earlier threats to resume bombing. However, behind it is a calculated strategy to permanently damage Iran's oil fields - its economic lifeline."
     },
     {
       "sentiment": "positive",
@@ -211,33 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/indian-air-force-intercepts-pakistani-missile-over-haryana-averting-delhi-strike-2899738-2026-04-22",
-      "headline": "How air defence unit in Sirsa foiled Pak ballistic missile threat during Op SindoorA Pakistani ballistic missile, believed to be from the Fateh or Shaheen series, was intercepted mid-air over Haryana during May last year before it could reach Delhi. The neutralisation was carried out by an IAF unit stationed at Sirsa, led by Air Commodore Rohit Kapil."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/story/mumbai-traffic-jam-bjp-womens-reservation-bill-protest-rally-commuter-confronts-minister-girish-mahajan-2899721-2026-04-22",
-      "headline": "Get out, you are causing jam: Frustrated woman berates BJP minister at rallyFrustrated by the standstill, a Mumbai woman stepped out of her vehicle, walked into the middle of the march, confronted the BJP minister and got into a heated argument with police officers."
+      "url": "https://www.indiatoday.in/india/story/indus-waters-treaty-abeyance-pakistan-pressure-media-victim-narrative-chatham-house-dawn-pahalgam-attack-2899696-2026-04-22",
+      "headline": "An insidious bid to get Pakistan water under Indus treaty?As summer temperatures rise, the pressure on Pakistan is mounting due to India keeping the Indus Waters Treaty in abeyance after the Pahalgam terror attack. But an insidious game is on to make India relent even as the West plays along Pakistan's latest peacemaker farce."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/women-reservation-bill-reopens-south-north-trust-deficit-2899502-2026-04-22",
-      "headline": "South vs North: When Nari Shakti politics re-opened a dangerous trust deficitWhat began as a debate over women's representation in Parliament last week quickly reopened a far more contentious question: delimitation, and with it, the spectre of a North-South divide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/tcs-nashik-faces-harassment-religious-discrimination-allegations-2899726-2026-04-22",
-      "headline": "TCS Nashik survivor recalls horror, says colleague groped her, abused her godsThe survivor alleged a \"scary\" workplace where accused employees acted with impunity under senior officials' protection. She cited an instance where one accused made derogatory religious remarks, questioning how many wives a god had and how a god could not know about his own child."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/iphone-is-now-more-affordable-in-india-full-credit-goes-to-apple-ceo-tim-cook-2899531-2026-04-21",
-      "headline": "iPhone is now more affordable in India, full credit goes to Apple CEO Tim CookThe iPhone has become more affordable in India. Yes, hear us out. Tim Cook, who is going to be replaced by John Ternus as CEO from September 1, has indeed made it easier for Apple users in this country."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/us-tourist-raped-in-kodagu-homestay-two-arrested-karnataka-washington-american-woma-2899753-2026-04-22",
-      "headline": "US tourist raped, confined to room at Karnataka homestay; owner, staff arrestedAn American tourist was allegedly raped by a homestay worker in Karnataka's Kodagu, with the owner accused of confining and threatening her."
+      "url": "https://www.indiatoday.in/world/story/us-president-donald-trump-said-that-he-was-extending-the-iran-ceasefire-until-an-iranian-proposal-is-submitted-2899708-2026-04-22",
+      "headline": "Trump credits Pak's Asim Munir, cites fractured Iran as he extends ceasefireUS President Donald Trump extended the Iran ceasefire after a request from Pakistan, citing appeals by Asim Munir and Shehbaz Sharif, while maintaining the Hormuz blockade and military readiness until a unified proposal is submitted."
     },
     {
       "sentiment": "positive",
@@ -247,57 +227,77 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/aluminium-supply-problem-causes-diet-coke-shortage-in-indian-markets-summer-middle-east-war-sugarfree-drink-2899741-2026-04-22",
-      "headline": "Why Diet Coke is suddenly disappearing from stores this summerStep out in the afternoon heat, walk into a store, and reach for that familiar cold, silver can, only to find it isn't there. For many, that's becoming a reality this summer. Diet Coke, a staple for those avoiding sugar, is quietly disappearing from shelves."
+      "headline": "Why your favourite Diet Coke is suddenly disappearing from stores this summerSupply bottlenecks, delayed shipments and a summer demand surge are making Diet Coke harder to find on store shelves and quick-commerce apps across several cities."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/delhi-heatwave-alert-imd-yellow-warning-rising-temperatures-april-climate-change-2899769-2026-04-22",
-      "headline": "Yellow alert in Delhi, heatwaves to hit these states from todayHeatwave conditions are sweeping across large parts of India, with the IMD warning that temperatures will continue to rise in the days ahead. Is your state on the list?"
+      "url": "https://www.indiatoday.in/world/story/irans-power-shift-irgc-ahmad-vahidi-tehran-leadership-us-war-ceasefire-security-chief-2899787-2026-04-22",
+      "headline": "Supreme Leader no longer supreme? Who is calling the shots in Iran?Far from fractured, Iran's power structure appears to be hardening under a unified military-security command."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/meta-starts-tracking-employee-computer-use-as-ai-takeover-fears-grow-before-layoffs-story-in-5-points-2899734-2026-04-22",
-      "headline": "AI Zuckerberg to PC tracking: Meta ramps AI push ahead of layoffsMeta is implementing new measures to track employee mouse movements and keystrokes to train AI. This move comes at a time when the Mark Zuckerberg-led firm is rumoured to be planning to layoff as many as 15,000 employees. Here are all the details."
+      "url": "https://www.indiatoday.in/trending-news/story/boston-marathon-runner-collapses-near-finish-line-2-participants-help-him-complete-video-viral-2899842-2026-04-22",
+      "headline": "Runner collapses near finish line, 2 participants help him complete Boston MarathonAt the Boston Marathon, a video recorded by spectators captured Ajay Haridasse stumbling multiple times on the final stretch. He fell, tried to get back up, and faltered again, clearly struggling to stay on his feet."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/trending-news/story/mumbai-man-explains-why-gen-z-wont-be-the-reliable-employee-anymore-2899763-2026-04-22",
-      "headline": "Has Gen Z cracked the 'do more, get more work' cycle? Mumbai man's post goes viralA man from Mumbai explained why Gen Z employees avoid going \"above and beyond,\" emphasising how high performers often faced burnout instead of rewards."
+      "headline": "High performers at work are punished: Mumbai man says Gen Z has spotted the trapA man from Mumbai explained why Gen Z employees avoid going \"above and beyond,\" emphasising how high performers often faced burnout instead of rewards."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/virat-kohli-bengaluru-one8-commune-pub-restaurant-shut-rent-dues-legal-issues-case-2899739-2026-04-22",
+      "headline": "After Virat Kohli cut ties, Bengaluru's One8 Commune outlet shuts over rent duesVirat Kohli had already severed ties with the outlet and withdrawn his brand name from the restaurant after repeated compliance issues."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/story/mumbai-traffic-jam-bjp-womens-reservation-bill-protest-rally-commuter-confronts-minister-girish-mahajan-2899721-2026-04-22",
+      "headline": "Get out, you are causing jam: Frustrated woman berates BJP minister at rallyFrustrated by the standstill, a Mumbai woman stepped out of her vehicle, walked into the middle of the march, confronted the BJP minister and got into a heated argument with police officers."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-iran-israel-war-live-upadates-ceasefire-talks-strait-of-hormuz-blockade-donald-trump-pakistan-jd-vance-middle-east-hezbollah-lebanon-2899707-2026-04-22",
-      "headline": "Live: US blocks dollar shipments to Iraq to pressure Iran-backed militiasThe fragile ceasefire in the US-Israel war on Iran has been extended, offering a narrow window for diplomacy even as uncertainty persists over whether talks can prevent a return to conflict. US President Donald Trump has indicated he remains prepared to resume military action if negotiations fail, while simultaneously calling for a unified proposal from Tehran. Efforts to restart dialogue, however, remain uneven. Iran has yet to confirm participation in proposed talks in Pakistan, and US Vice President JD Vance's planned visit to Islamabad has now been indefinitely cancelled. Tensions continue to simmer around the Strait of Hormuz, where the US naval blockade remains a key flashpoint, viewed by Tehran as a breach of ceasefire terms. Beyond the diplomatic impasse, the wider region remains volatile. Israeli operations have continued in Lebanon despite a ceasefire, with Beirut calling for internal unity ahead of fresh engagements with Israel in Washington. As the extended deadline unfolds, the risk of escalation remains high if diplomatic momentum fails to translate into a concrete agreement. Catch all the live updates at indiatoday.in."
+      "headline": "Live: Israeli drone attack kills 2 in Bekaa Valley, demolition of Lebanese homes continuesThe fragile ceasefire in the US-Israel war on Iran has been extended, offering a narrow window for diplomacy even as uncertainty persists over whether talks can prevent a return to conflict. US President Donald Trump has indicated he remains prepared to resume military action if negotiations fail, while simultaneously calling for a unified proposal from Tehran. Efforts to restart dialogue, however, remain uneven. Iran has yet to confirm participation in proposed talks in Pakistan, and US Vice President JD Vance's planned visit to Islamabad has now been indefinitely cancelled. Tensions continue to simmer around the Strait of Hormuz, where the US naval blockade remains a key flashpoint, viewed by Tehran as a breach of ceasefire terms. Beyond the diplomatic impasse, the wider region remains volatile. Israeli operations have continued in Lebanon despite a ceasefire, with Beirut calling for internal unity ahead of fresh engagements with Israel in Washington. As the extended deadline unfolds, the risk of escalation remains high if diplomatic momentum fails to translate into a concrete agreement. Catch all the live updates at indiatoday.in."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/indian-tourists-caught-stealing-hotel-items-in-bali-staff-check-luggage-video-sparks-outrage-2899812-2026-04-22",
+      "headline": "Indian tourists caught stealing hotel items in Bali, staff check luggageThe controversy gained traction after an X user, Tarun Gautam, shared a video criticising the Indian tourists and called the episode embarrassing. The clip appears to show Bali hotel staff inspecting luggage during checkout as the Indian tourists waited in the vicinity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-engineer-shashidhar-arrested-cultivating-ganja-cannabis-rooftop-job-loss-2899813-2026-04-22",
+      "headline": "Ganja-addict techie loses job, grows cannabis plant at home; arrestedA former software engineer in Hyderabad was arrested for growing cannabis on his terrace after losing his job due to marijuana addiction. Police seized 17 plants estimated to yield nearly 10 kg of ganja during the raid."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-auto-debit-payments-limit-raise-rs-15000-no-otp-rule-explained-how-does-it-work-2899775-2026-04-22",
-      "headline": "RBI hikes auto-debit limit to Rs 15,000: What it means for youThe Reserve Bank of India has raised the no-OTP auto-debit limit to Rs 15,000, making recurring payments like subscriptions, SIPs, insurance premiums and bills smoother, faster and less prone to failure."
+      "headline": "RBI changes auto-debit rules: Your Netflix, SIPs and bill payments may get easierThe RBI has raised the no-OTP auto-debit limit to Rs 15,000, making recurring payments like subscriptions, SIPs, insurance premiums and bills smoother, faster and less prone to failure."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/mumtaz-questions-zeenat-aman-stardom-acting-sanjeev-kumar-2899754-2026-04-22",
-      "headline": "Zeenat Aman is not a good actor: Mumtaz asks 'how many awards did she get?'Veteran actor Mumtaz recently commented that Zeenat Aman is not a very good actor and questioned the number of awards she received."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/climate-change-india-litchi-season-bihar-muzaffarpur-heat-wave-crop-damage-2899765-2026-04-22",
-      "headline": "Shrinking, drying, fading: Bihar's beloved litchi is changing foreverClimate on My Plate is India Today Science's series on how the climate crisis is reshaping the everyday things you eat, drink, buy and own. This week, it is the litchi you reach for every summer, but the beloved fruit is being devoured by the climate crisis."
+      "url": "https://www.indiatoday.in/science/story/hottest-cities-india-bihar-west-bengal-heatwave-global-ranking-uttar-pradesh-indo-gangetic-plains-2899792-2026-04-22",
+      "headline": "20 hottest cities today are in India: Why most are from Bihar, BengalLearn how heat in these regions is a mix of geography, seasonal weather patterns, and human activity."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/india-will-not-bow-to-any-form-of-terror-says-pm-modi-on-pahalgam-attack-anniversary-2899725-2026-04-22",
-      "headline": "India will not bow to any form of terror: PM Modi on Pahalgam attack anniversaryPM Modi, in a post on X, paid tribute to the victims of the Pahalgam terror attack, in which terrorists killed 26 people, mostly tourists, saying they \"will never be forgotten.\""
+      "url": "https://www.indiatoday.in/lifestyle/food/story/chicken-65-kathi-roll-and-4-other-indian-chicken-dishes-make-it-to-worlds-top-100-2899811-2026-04-22",
+      "headline": "Chicken 65, Kathi Roll and 4 other Indian chicken dishes make it to World's Top 100Food guide TastAtlas has released it's Top 100 Chicken Dishes in the World list and six Indian dishes have been featured."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/miffed-at-lover-for-ignoring-her-bengaluru-woman-ties-him-up-burns-him-alive-2899625-2026-04-21",
-      "headline": "Bengaluru woman ties up lover to 'propose in western style', burns him aliveAccording to police, Prema told Kiran she would propose to him in a \"western style,\" where one partner gets down on one knee and expresses their love. She then tied his hands and legs with a rope and blindfolded him."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kagiso-rabada-smoking-gujarat-titans-video-viral-2899810-2026-04-22",
+      "headline": "Was Kagiso Rabada smoking in Gujarat Titans team hotel? Viral video sparks buzzA video clip has gone viral on social media which allegedly shows Gujarat Titans' Kagiso Rabada smoking what looked to be a cigarette."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/jee-mains-2026-rs-25-lakh-for-coaching-99-percentile-yet-no-iit-2899408-2026-04-21",
-      "headline": "Rs 25 lakh for coaching, 99 percentile in JEE Mains, yet no IITEvery year, lakhs of students chase the IIT dream, armed with years of preparation and immense family sacrifice. Now, more than a lakh score above 90 percentile, and thousands score 99. Yet for most, even that still isn't enough."
+      "url": "https://www.indiatoday.in/india/story/indian-air-force-intercepts-pakistani-missile-over-haryana-averting-delhi-strike-2899738-2026-04-22",
+      "headline": "How air defence unit in Sirsa foiled Pak ballistic missile threat during Op SindoorA Pakistani ballistic missile, believed to be from the Fateh or Shaheen series, was intercepted mid-air over Haryana during May last year before it could reach Delhi. The neutralisation was carried out by an IAF unit stationed at Sirsa, led by Air Commodore Rohit Kapil."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/plea-delhi-high-court-action-arvind-kejriwal-court-hearing-videos-2899514-2026-04-21",
+      "headline": "Plea in High Court seeks action against Kejriwal for leaked court hearing videosThe PIL came a day after Justice Swarna Kanta Sharma refused to withdraw from the liquor policy case, rejecting AAP national convenor Arvind Kejriwal's allegations of bias in hearing the matter."
     },
     {
       "sentiment": "positive",
@@ -305,21 +305,41 @@
       "headline": "MBA graduate ditches Rs 25 LPA job to become taxi driver, earns Rs 6.5 lakh monthlyAn MBA graduate from a Tier-2 college left behind a Rs 25 lakh job offer to become a taxi driver. Three years later, his journey took an unexpected turn."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/5-indore-cops-enter-businessmans-home-disable-cctv-steal-gold-suspended-2899662-2026-04-21",
-      "headline": "5 Indore cops break into businessman's home, steal jewellery worth over Rs 35 lakhAccording to Additional DCP Amrendra Singh, Sub-Inspector Sanjay Bishnoi and four others \u2014 Praveen Bhadoria, Dinesh Jat, Ravindra Kushwaha and a head constable \u2014 have been suspended. The move follows a complaint linked to the execution of a warrant and alleged misconduct during the operation."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/kim-kardashian-lewis-hamilton-seen-kissing-during-romantic-malibu-getaway-2899771-2026-04-22",
+      "headline": "Kim Kardashian, Lewis Hamilton seen kissing during romantic Malibu getawayKim Kardashian and Lewis Hamilton were seen sharing PDA during a Malibu beach outing, with photos and videos going viral."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/aditya-dhar-to-release-dhurandhar-bts-documentary-in-theatres-report-2899716-2026-04-22",
-      "headline": "New Dhurandhar film in theatres? Aditya Dhar likely to release BTS documentaryAfter the massive success of Dhurandhar and its sequel, Aditya Dhar is reportedly planning a first-of-its-kind theatrical release of a behind-the-scenes (BTS) film based on the franchise. The project will feature exclusive BTS footage and first interviews of stars like Ranveer Singh and Arjun Rampal."
+      "url": "https://www.indiatoday.in/education-today/story/jee-mains-2026-rs-25-lakh-for-coaching-99-percentile-yet-no-iit-2899408-2026-04-21",
+      "headline": "Rs 25 lakh for coaching, 99 percentile in JEE Mains, yet no IITEvery year, lakhs chase the IIT dream. More than a lakh now cross 90 percentile and thousands hit 99, once a near guarantee. While JEE Main is only the first step before JEE Advanced, even these soaring scores show how mark inflation has made the IIT dream harder than ever."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/features/story/iphone-is-now-more-affordable-in-india-full-credit-goes-to-apple-ceo-tim-cook-2899531-2026-04-21",
+      "headline": "iPhone is now more affordable in India, full credit goes to Apple CEO Tim CookThe iPhone has become more affordable in India. Yes, hear us out. Tim Cook, who is going to be replaced by John Ternus as CEO from September 1, has indeed made it easier for Apple users in this country."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-srh-vs-dc-axar-patel-criticism-captaincy-bowling-nitish-rana-2899809-2026-04-22",
+      "headline": "What was Axar Patel thinking? DC captain slammed for tactical blunders vs SRH IPL 2026: Axar Patel faces heavy criticism after Delhi Capitals' tactical missteps vs SRH. Overusing a part-timer while underutilising key spinners proved costly as DC lost control in a high-scoring clash on Tuesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kagiso-rabada-smoking-gujarat-titans-video-viral-2899810-2026-04-22",
+      "headline": "Was Kagiso Rabada smoking in Gujarat Titans team hotel? Viral video sparks buzz A video clip has gone viral on social media which allegedly shows Gujarat Titans' Kagiso Rabada smoking what looked to be a cigarette."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/leicester-city-relegated-league-one-hull-city-draw-premier-league-2899780-2026-04-22",
+      "headline": "Premier League glory in 2016, Leicester City relegated to England's 3rd division Leicester City have been relegated to League One after a draw against Hull City. The 2016 Premier League champions complete a stunning fall, dropping to England's third tier after back-to-back relegations and a troubled campaign."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-fast-track-india-debut-ipl-2026-kris-srikkanth-2899764-2026-04-22",
-      "headline": "Next demi-god of cricket? BCCI urged to act fast on Vaibhav Sooryavanshi Kris Srikkanth urges BCCI to fast-track 15-year-old Vaibhav Sooryavanshi into the senior team, calling the IPL 2026 sensation the \"next demi-god\" following his dominant run-scoring form."
+      "headline": "Next demi-god of cricket? BCCI urged to act fast on Vaibhav Sooryavanshi Kris Srikkanth urged the BCCI to fast-track 15-year-old Vaibhav Sooryavanshi into the Indian senior team, suggesting that he could be the next legendary figure in the sport after Sachin Tendulkar."
     },
     {
       "sentiment": "positive",
@@ -359,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kl-rahul-intent-wicketkeeping-dc-vs-srh-ipl-2026-aakash-chopra-2899705-2026-04-22",
-      "headline": "Rahul's batting intent, wicketkeeping skills questioned after DC stumble vs SRH Aakash Chopra criticised KL Rahul's batting intent and wicketkeeping after Delhi Capitals' heavy defeat to Sunrisers Hyderabad in IPL 2026, questioning his approach in the 243-run chase. Rahul struggled with the bat and behind the stumps in the loss."
+      "headline": "Rahul's batting intent, wicketkeeping skills questioned after DC stumble vs SRHAakash Chopra criticised KL Rahul's batting intent and wicketkeeping after Delhi Capitals' heavy defeat to Sunrisers Hyderabad in IPL 2026, questioning his approach in the 243-run chase. Rahul struggled with the bat and behind the stumps in the loss."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-srh-vs-dc-axar-patel-calls-defeat-just-an-off-day-2899694-2026-04-22",
-      "headline": "An off-day: Axar Patel downplays Delhi Capitals' heavy loss to Sunrisers Hyderabad IPL 2026: Delhi Capitals captain Axar Patel termed the 47-run loss to Sunrisers Hyderabad as an \"off day,\" while admitting that fielding lapses cost his side despite Abhishek Sharma's explosive unbeaten 135 powering SRH to 242."
+      "headline": "An off-day: Axar Patel downplays Delhi Capitals' heavy loss to Sunrisers HyderabadIPL 2026: Delhi Capitals captain Axar Patel termed the 47-run loss to Sunrisers Hyderabad as an \"off day,\" while admitting that fielding lapses cost his side despite Abhishek Sharma's explosive unbeaten 135 powering SRH to 242."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-abhishek-sharma-century-father-ritual-srh-vs-dc-2899703-2026-04-22",
-      "headline": "Put a camera on him: Abhishek Sharma reveals father's match ritual after 135 vs DC IPL 2026, SRH vs DC: Abhishek Sharma revealed a touching father-son ritual after his unbeaten 135 against Delhi Capitals where he won the Player of the Match award after the Sunrisers Hyderabad won by 47 runs."
+      "headline": "Put a camera on him: Abhishek Sharma reveals father's match ritual after 135 vs DCIPL 2026, SRH vs DC: Abhishek Sharma revealed a touching father-son ritual after his unbeaten 135 against Delhi Capitals where he won the Player of the Match award after the Sunrisers Hyderabad won by 47 runs."
     },
     {
       "sentiment": "positive",
@@ -455,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-cricket-board-build-stadium-jeddah-saudi-arabia-2899448-2026-04-21",
       "headline": "Pakistan Cricket Board in talks to build a stadium in Saudi ArabiaPCB explores plans to build a stadium in Jeddah with Saudi cricket body, aiming to expand the game in the kingdom and potentially host PSL matches amid growing interest in cricket."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-ayush-mhatre-injury-hamstring-ruled-out-2899441-2026-04-21",
-      "headline": "IPL 2026: CSK's Ayush Mhatre ruled out of the season due to hamstring injuryIPL 2026: Chennai Super Kings suffer a major setback as Ayush Mhatre is ruled out of IPL 2026 with injury. The youngster's absence leaves CSK searching for answers in an already struggling campaign."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/canada-cricket-t20-world-cup-match-fixing-scandal-lawrence-bishnoi-gang-links-2899404-2026-04-21",
-      "headline": "Bishnoi gang linked to Canada cricket match-fixing scandal at T20 World CupLawrence Bishnoi gang's alleged links to Cricket Canada have triggered a major scandal. Claims of threats, intimidation and possible match-fixing during the ICC Men's T20 World Cup are now under investigation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-gt-vs-mi-kris-srikkanth-deepak-chahar-shardul-thakur-back-in-shed-ahmedabad-win-2899376-2026-04-21",
-      "headline": "Lucky they were back in the shed: Srikkanth rips into MI veterans after GT winGT vs MI: Kris Srikkanth takes a humorous swipe at MI veterans Shardul Thakur and Deepak Chahar, praising Mumbai's youth revolution after a massive 99-run win over Gujarat Titans in IPL 2026."
     }
   ],
   "education": [
