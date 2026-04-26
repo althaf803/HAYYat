@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/riteish-deshmukh-slams-distorted-nonsense-chhatrapati-shivaji-maharaj-godman-bageshwar-baba-raja-shivaji-2901918-2026-04-26",
+      "headline": "Riteish Deshmukh slams 'distorted nonsense' about Raja Shivaji Actor Riteish Deshmukh on Sunday strongly criticised what he termed as distorted nonsense about Chhatrapati Shivaji Maharaj."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/selena-gomez-benny-blanco-to-divorce-heres-what-we-know-about-the-viral-claim-2901924-2026-04-26",
       "headline": "Selena Gomez-Benny Blanco to divorce? Here's what we know about the viral claim Viral posts have claimed Selena Gomez and Benny Blanco are heading for a divorce. Read on to know what led to the speculation about the couple, who got married on September 27, 2025."
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/mohanlal-viral-moment-with-the-chainsmokers-cinema-meets-the-sound-of-music-2901545-2026-04-25",
       "headline": "Mohanlal's viral moment with The Chainsmokers: Cinema meets the sound of music Actor Mohanlal shared a picture with The Chainsmokers, after meeting the American DJ duo in Dallas. The unexpected crossover quickly caught the attention of fans online. The duo called the actor a friend."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/karan-johar-confirms-kabhi-alvida-naa-kehna-series-koffee-with-karan-season-9-2901540-2026-04-25",
-      "headline": "KJo's double bonanza for fans: Kabhi Alvida Na Kehna series, Koffee with Karan 9 Filmmaker and show host Karan Johar will adapt his 2006 film, Kabhi Alvida Naa Kehna, into a long-form series for a streaming platform. He also confirmed Koffee with Karan would return this year with Season 9."
     }
   ],
   "general news": [
@@ -205,9 +205,9 @@
       "headline": "Shots fired, guests duck, Vance whisked away: A blow-by-blow of press gala chaosA gunman opened fire outside the White House press dinner and was taken into custody. The breach triggered panic, evacuations and a sweeping security lockdown at the venue."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/kash-patel-fbi-director-removal-trump-drinking-allegations-2901883-2026-04-26",
-      "headline": "Only matter of time: Bombshell report claims FBI chief Kash Patel to be fired soonA report says Donald Trump is likely to back the removal of FBI director Kash Patel after weeks of damaging coverage and allegations, including his alleged excessive drinking habit."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/pm-modi-thanthania-kalibari-kolkata-non-veg-prasad-roadshow-2901956-2026-04-26",
+      "headline": "Amid fish ban row, PM offers prayers at Kolkata Kalibari known for non-veg prasadNarendra Modi offered prayers at Kolkata's Thanthania Kalibari before his roadshow. The visit drew attention to the 300-year-old shrine's rare non-vegetarian prasad tradition and Ramakrishna link."
     },
     {
       "sentiment": "positive",
@@ -226,13 +226,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-likely-target-in-white-house-dinner-shooting-says-blanche-2901897-2026-04-26",
-      "headline": "Gunman likely targeted Trump, officials; stayed in hotel hosting White House eventA gunman opened fire at a security checkpoint during the White House Correspondents' Association dinner in Washington. Investigators said President Donald Trump and other administration officials were likely the intended targets."
+      "url": "https://www.indiatoday.in/world/story/mojtaba-khamenei-hidden-irgc-generals-steer-major-decisions-us-iran-conflict-2901946-2026-04-26",
+      "headline": "Mojtaba not supreme: The shadow guard steering IranInstead of being driven by a single, all-powerful leader, Iran is now being guided by a tight circle of senior figures from the Islamic Revolutionary Guards Corps, who are shaping major decisions on war, diplomacy and internal strategy."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/society/story/on-demand-house-help-services-india-can-they-replace-maids-2901692-2026-04-26",
-      "headline": "Can instant house help services really replace your 'didi'?Can hiring an app-based house help become the new normal? We spoke to several families as well as domestic workers in and around Delhi-NCR and beyond. What we found out was very interesting."
+      "headline": "Your traditional domestic help vs app-based house help, which one would you choose?Can hiring an app-based house help become the new normal? We spoke to several families as well as domestic workers in and around Delhi-NCR and beyond. What we found out was very interesting."
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/elections/assembly/story/arvind-kejriwal-bengal-trinamool-election-rally-attacks-bjp-central-forces-deployment-2901894-2026-04-26",
-      "headline": "Do terrorists live in Bengal? Kejriwal jabs BJP over central forces' deploymentCampaigning for the TMC candidate in Kolkata, Arvind Kejriwal questioned why the BJP had sent paramilitary forces to Bengal and framed the election as a battle to protect democracy and Bengali identity."
+      "url": "https://www.indiatoday.in/world/story/kash-patel-fbi-director-removal-trump-drinking-allegations-2901883-2026-04-26",
+      "headline": "Only matter of time: Bombshell report claims FBI chief Kash Patel to be fired soonA report says Donald Trump is likely to back the removal of FBI director Kash Patel after weeks of damaging coverage and allegations, including his alleged excessive drinking habit."
     },
     {
       "sentiment": "positive",
@@ -256,8 +256,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/lsg-vs-kkr-angkrish-raghuvanshi-dismissal-controversy-lucknow-2901929-2026-04-26",
-      "headline": "Angkrish Raghuvanshi run-out controversy: Was it out or not out?LSG vs KKR: Kolkata Knight Riders were left fuming after the TV umpire gave Angkrish Raghuvanshi run-out for obstructing the field. KKR coaches Shane Watson and Abhishek Nayar were seen arguing with the umpire after their batter was given out for obstructing the field."
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-likely-target-in-white-house-dinner-shooting-says-blanche-2901897-2026-04-26",
+      "headline": "Gunman likely targeted Trump, officials; stayed in hotel hosting White House eventA gunman opened fire at a security checkpoint during the White House Correspondents' Association dinner in Washington. Investigators said President Donald Trump and other administration officials were likely the intended targets."
     },
     {
       "sentiment": "positive",
@@ -266,8 +266,28 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/elections/assembly/story/arvind-kejriwal-bengal-trinamool-election-rally-attacks-bjp-central-forces-deployment-2901894-2026-04-26",
+      "headline": "Do terrorists live in Bengal? Kejriwal jabs BJP over central forces' deploymentCampaigning for the TMC candidate in Kolkata, Arvind Kejriwal questioned why the BJP had sent paramilitary forces to Bengal and framed the election as a battle to protect democracy and Bengali identity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/lsg-vs-kkr-angkrish-raghuvanshi-dismissal-controversy-lucknow-2901929-2026-04-26",
+      "headline": "Angkrish Raghuvanshi run-out controversy: Was it out or not out?LSG vs KKR: Kolkata Knight Riders were left fuming after the TV umpire gave Angkrish Raghuvanshi run-out for obstructing the field. KKR coaches Shane Watson and Abhishek Nayar were seen arguing with the umpire after their batter was given out for obstructing the field."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/us-president-donald-trump-white-house-event-shooting-assassination-bid-abraham-lincoln-comparison-2901884-2026-04-26",
       "headline": "Trump on his 'dangerous profession' and an Abraham Lincoln comparisonA night of panic at the White House Correspondents' dinner was followed by a familiar Trump refrain. Back at the White House, he invoked Abraham Lincoln again, tying danger to presidential greatness."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-robin-singh-bhojpuri-commentator-bihar-cricket-vaibhav-sooryavanshi-sakib-2901702-2026-04-26",
+      "headline": "Meet Robin Singh, the Bhojpuri commentator who is giving Bihar cricket its voiceFrom dusty fields to floodlit stadiums, Bihar's cricketing voice is finally being heard. Robin Singh, a coach-turned Bhojpuri commentator, who first built cricketers in silence and now tells their stories to millions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-595-24-04-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "negative",
@@ -285,29 +305,9 @@
       "headline": "Why Indians are spending up to Rs 50,000 to run on JUST ONE DAYThousands of runners are spending heavily on travelling and participating in marathons in India like the TCS World 10K Bengaluru, and Wipro Bengaluru Marathon. Marathons have mushroomed and the number of participants has grown manifold. A simple sport like running has become a part of corporate India's fitness ritual."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-595-24-04-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/raghu-rai-photography-legacy-raj-chengappa-recalls-magic-instinct-and-presence-2901746-2026-04-26",
-      "headline": "Photojournalist Raghu Rai dies at 83: The eye that found a soul in every frameA tribute to Raghu Rai's meditative approach to photography, tracing his India Today years and how presence, instinct, and a keen eye turned ordinary moments into enduring images, as recalled by a colleague who worked closely with him."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/us-news/story/white-house-dinner-shooting-cole-tomas-allen-donald-trump-jd-vance-2901673-2026-04-26",
       "headline": "Teacher of the Month to White House event shooter: Who is Cole Tomas AllenThe attacker intended to target Donald Trump officials who were present at the dinner event in the White House, a report by CBS News said."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/man-stays-seated-eats-as-gunshot-scare-sparks-chaos-at-white-house-dinner-memes-follow-2901733-2026-04-26",
-      "headline": "Man stays seated, eats as gunshot scare sparks chaos at White House dinnerA viral video from the White House Correspondents' Dinner shows a man continuing to eat as reports of gunshots sparked panic nearby."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/rain-coming-multiple-western-disturbances-to-hit-india-break-intense-heat-cycle-2901712-2026-04-26",
-      "headline": "Rain alert: Multiple western disturbances to hit India. Here's whenBack-to-back western disturbances are expected to bring dust storms, thunderstorms and rain across north India over the next few days. The change could push temperatures below 42\u00b0C in some areas, while also causing localised disruption."
     },
     {
       "sentiment": "positive",
@@ -316,8 +316,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-election-modi-attacks-tmc-maa-mati-manush-slogan-mamata-banerjee-2901825-2026-04-26",
-      "headline": "Maa crying, mati given to infiltrators, manush fled: PM shreds TMC in BengalAt an election rally in North 24 Parganas, PM Modi accused the TMC of abandoning its founding slogan and failing Bengal. He said the first-phase turnout had dented the ruling party's confidence."
+      "url": "https://www.indiatoday.in/trending-news/story/man-stays-seated-eats-as-gunshot-scare-sparks-chaos-at-white-house-dinner-memes-follow-2901733-2026-04-26",
+      "headline": "Man stays seated, eats as gunshot scare sparks chaos at White House dinnerA viral video from the White House Correspondents' Dinner shows a man continuing to eat as reports of gunshots sparked panic nearby."
     }
   ],
   "sports": [
@@ -354,7 +354,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/lsg-vs-kkr-live-score-ipl-2026-lucknow-super-giants-kolkata-knight-riders-match-today-2901892-2026-04-26",
-      "headline": "LSG vs KKR Live: Rishabh Pant, Aiden Markram steady Lucknow in 156 chase Lucknow (LSG) vs Kolkata (KKR) Live Score, IPL 2026: LSG (32/1 in 5.4 ovs), chasing 156. Rishabh Pant and Aiden Markram have steadied the ship after Lucknow Super Giants lost the early wicket of Mitchell Marsh."
+      "headline": "LSG vs KKR Live: Kolkata strike big as spinners put Lucknow in a bind Lucknow (LSG) vs Kolkata (KKR) Live Score, IPL 2026: LSG (93/5 in 15.2 ovs), chasing 156. Sunil Narine gets the big wicket for Kolkata. Rishabh Pant has to walk back, leaving the chase in the hands of Nicholas Pooran."
     },
     {
       "sentiment": "positive",
