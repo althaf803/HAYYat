@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/archana-puran-singhs-son-recovers-rs-87k-hed-lost-in-scam-heres-how-family-joked-2903532-2026-04-30",
+      "headline": "Archana Puran Singh's son recovers Rs 87k he'd lost in scam. Here's how family joked Archana Puran Singh's son Ayushmaan Sethi has recovered the Rs 87,000 he said was lost in an alleged credit card fraud. The update came with family banter in a recent vlog."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-son-junaid-twin-in-mi-jerseys-at-wankhede-stadium-for-ipl-match-2903516-2026-04-29",
       "headline": "Aamir Khan, son Junaid twin in MI jerseys at Wankhede Stadium for IPL match Aamir Khan attended the IPL 2026 match between Mumbai Indians and Sunrisers Hyderabad at Wankhede Stadium with son Junaid Khan."
     },
@@ -191,11 +196,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/allu-arjun-lokesh-kanagaraj-films-script-work-begins-writer-rathna-kumar-2903181-2026-04-29",
       "headline": "Allu Arjun-Lokesh Kanagaraj film's script work begins: Writer Rathna Kumar Writer-director Rathna Kumar said script work has begun on AA23, starring Allu Arjun and directed by Lokesh Kanagaraj. He also addressed the Jana Nayagan leak and said Leo 2 is not on the cards now."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/annu-kapoor-intimate-scenes-actors-ignored-cut-calls-actress-left-shaken-2903149-2026-04-29",
-      "headline": "Male actors didn't stop after cut: Annu Kapoor on Bollywood intimate scene shoots Annu Kapoor recently spoke about actors losing control during intimate scenes, and recalled one case where a co-actor did not stop even after the director said \"cut\"."
     }
   ],
   "general news": [
@@ -216,13 +216,93 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-rejects-iran-offer-doubles-down-on-strait-of-hormuz-blockade-until-nuclear-deal-2903523-2026-04-30",
-      "headline": "Iranians are choking like stuffed pig: Trump says blockade stays until nuclear dealDonald Trump rejected Iran's proposal and said US will keep Strait of Hormuz blockade in place. He believes Iran's energy infrastructure is nearing a breaking point, with its oil storage and pipelines getting close to exploding."
+      "url": "https://www.indiatoday.in/world/story/zohran-mamdani-kohinoor-diamond-british-king-charles-should-return-to-india-us-visit-2903534-2026-04-30",
+      "headline": "Return the Kohinoor: Mamdani says he'd urge King Charles to hand diamond to IndiaNew York City Mayor Zohran Mamdani said he would encourage King Charles to return the Kohinoor Diamond during the monarch's US visit."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-solar-news-peak-demand-electricity-april-heatwave-solar-energy-thermal-energy-2903439-2026-04-30",
+      "headline": "India pulls off a power miracle. A big thanks to the SunIndia touched an all-time peak power demand without any shortage, and it was solar that stepped up at the most critical hour, supplying nearly 21% of the electricity. This moment underscores a quiet but decisive shift that the sun is no longer just a supplement but a key driver of India's energy resilience."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/aadhaar-fraud-ahmedabad-police-arrest-four-ai-deepfake-video-biometric-bypass-loan-2903506-2026-04-29",
+      "headline": "No OTP, no problem: Ahmedabad gang uses AI deepfakes to bypass Aadhaar checksThe case came to light after an Ahmedabad businessman noticed he had stopped receiving OTPs from his bank for two days. He approached the police after noticing something was amiss."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-srh-play-of-the-day-death-overs-bowling-wankhede-stadium-2903548-2026-04-30",
+      "headline": "IPL Play of the Day: SRH prove T20 is a bowlers' game too with Wankhede masterclassMI vs SRH, IPL 2026: Sunrisers turned the game at the death, restricting Mumbai Indians to 243 when the home side looked set to cross 260. Ehsan Malinga shone in the final overs, while Travis Head and Abhishek Sharma later laid the foundation for a record chase at Wankhede Stadium on Wednesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/story/in-godhra-a-rare-result-hindu-independent-sweeps-muslim-dominated-ward-7-2902959-2026-04-29",
+      "headline": "Hindu Independent wins Muslim-majority ward in Godhra as BJP secures majorityIndependent candidate Apekshaben Naineshbhai Soni won Godhra's Muslim-majority Ward 7 in the 2026 municipal polls. The result drew attention amid the BJP's first full majority in the civic body and sparked discussion on changing local voter priorities."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/narendra-modi-poll-election-silence-strategy-football-ganga-expressway-west-bengal-solence-2903375-2026-04-29",
+      "headline": "Why Modi's silence during elections screamsAs West Bengal voted, Narendra Modi's football outing in Sikkim and the Ganga Expressway launch in Uttar Pradesh drew national attention. During election campaigns, Modi often does something distinctive. Here's a look at his appearances through the polls, that carry political and cultural signalling."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/stolen-artefacts-returned-to-india-us-hands-back-657-antiquities-worth-14-million-2903536-2026-04-30",
+      "headline": "US returns 657 stolen artefacts worth $14 million to IndiaThe Manhattan District Attorney's Office has returned 657 stolen artefacts worth nearly $14 million to India after trafficking investigations. The restitution highlights the scale of cultural theft linked to international smuggling networks."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/impact-feature/story/godrej-industries-lays-out-2031-growth-ambitions-2903242-2026-04-29",
+      "headline": "Godrej Industries lays out 2031 growth ambitionsThe purpose statement, 'Crafting tomorrow since 1897', celebrates the Godrej Group's legacy while clearly positioning the new, refreshed Godrej Industries for the future."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bridget-brink-julie-davis-us-kyiv-ambassador-retirement-ukraine-ceasefire-pause-2903537-2026-04-30",
+      "headline": "Siding with dictators not who we are: Ex-US envoy says Trump favoured PutinFormer US Ambassador to Ukraine Bridget Brink said she resigned from her post because Donald Trump repeatedly sided with Russian President Vladimir Putin, whom she described as a dictator, while reacting to an X post about her successor Julie Davis's departure."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/delhi-man-offers-water-to-food-delivery-rider-amid-heatwave-her-reply-brings-focus-to-privilege-2903225-2026-04-29",
+      "headline": "Delhi man offers water to food delivery rider. Her reply brings focus to privilegeThe story comes as Delhi and surrounding areas continue to reel in soaring temperatures, with outdoor workers facing the harshest conditions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-day-1-what-happened-inside-salary-hike-govt-employee-demands-da-union-meeting-2902955-2026-04-29",
+      "headline": "8th Pay Commission meeting: Inside details of closed-door talks on key pay demandsI visited the 8th Pay Commission office to find out what was on the agenda of the closed-door consultations that began in Delhi yesterday. Here are the exclusive details."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-srh-hardik-pandya-fans-rival-chants-srh-loss-wankhede-2903522-2026-04-30",
+      "headline": "After teammates, Hardik Pandya snaps at MI fans for supporting opponentsIPL 2026: Hardik Pandya has now turned his focus from teammates to the stands, calling out Mumbai Indians fans for backing opposition teams during this season. The MI captain admitted it \"hurts\" hearing rival chants at Wankhede after another disappointing home defeat."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nasa-artemis-ii-astronauts-overshadowed-as-trump-fields-iran-and-russia-questions-2903531-2026-04-30",
+      "headline": "Artemis II crew's White House moment eclipsed by Trump's Iran-Russia briefingA White House event meant to celebrate the Artemis II astronauts took an unexpected turn as US President Donald Trump focused on Iran tensions and Russia-Ukraine war, leaving the crew standing in the background during a geopolitics-heavy media briefing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/uae-opec-exit-india-oil-imports-fujairah-habshan-pipeline-strait-of-hormuz-bypass-abu-dhabi-energy-fuel-crisis-2903134-2026-04-29",
+      "headline": "Good news for India: UAE can now send more oil via Fujairah, bypassing HormuzThe exit from the OPEC grouping has freed the UAE from Saudi-decided production caps. It can raise petroleum output and route more crude to India, using the Habshan-Fujairah oil pipeline, bypassing the Strait of Hormuz. The weakening of the oil cartel will strengthen India's energy security."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/don-colossus-trump-golden-statue-sparks-buzz-and-backlash-2903526-2026-04-30",
+      "headline": "Don Colossus: 22-foot gold Trump statue sparks buzz and backlashSeveral social media users drew comparisons between the statue and monuments dedicated to North Korean leaders Kim Il-sung and Kim Jong-il. Critics argued that the imagery, a towering gold figure with a raised fist, echoed the aesthetics of authoritarian iconography."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/ethanol-blending-india-water-crisis-rice-fuel-policy-groundwater-depletion-niti-aayog-warning-2903103-2026-04-29",
       "headline": "1 litre of ethanol needs 10,000 litres water: Hidden cost of India's fuel pushIndia's total ethanol production capacity stands at 1,822 crore litres, with a disproportionate share concentrated in already water-stressed states like Delhi and Maharashtra."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-rejects-iran-offer-doubles-down-on-strait-of-hormuz-blockade-until-nuclear-deal-2903523-2026-04-30",
+      "headline": "Iranians are choking like stuffed pig: Trump says blockade stays until nuclear dealDonald Trump rejected Iran's proposal and said US will keep Strait of Hormuz blockade in place. He believes Iran's energy infrastructure is nearing a breaking point, with its oil storage and pipelines getting close to exploding."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/bengaluru-hailstorm-turns-sree-kanteerava-stadium-white-amid-april-heat-2903455-2026-04-29",
+      "headline": "Kanteerava Stadium turns white after intense hailstorm sweeps BengaluruA sudden hailstorm in Bengaluru turned Sree Kanteerava Stadium white within minutes. Viral videos had fans joking it looked like snowfall in summer."
     },
     {
       "sentiment": "positive",
@@ -235,92 +315,17 @@
       "headline": "Wedding DJ noise blamed for death of 140 chickens in UP's Sultanpur, case filedA wedding procession in Sultanpur allegedly triggered panic at a poultry farm, where 140 chickens died. The incident has led to a police case and renewed concern over loud music's impact on animals."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/already-a-mother-of-4-mp-woman-delivers-triplets-all-stable-2903527-2026-04-30",
-      "headline": "Mother of 4 welcomes triplets in rare normal delivery in MP's Satna, all stableThe case has also sparked discussion around family planning awareness. Kanchan Soni already has four children aged 11, 9, 7, and 5. With the birth of the triplets, the family now has seven children."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/bengaluru-rain-forecast-april-29-thunderstorm-yellow-alert-karnataka-heatwave-relief-imd-2903319-2026-04-29",
-      "headline": "Hailstorm turns parts of Bengaluru white, brings sudden relief from heatThe sudden weather event comes amid a prolonged spell of above-normal temperatures across Karnataka."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/madhya-pradesh-dhar-road-accident-12-dead-13-critical-after-labourers-pickup-truck-overturns-2903519-2026-04-29",
-      "headline": "12 workers killed, 13 injured as pickup truck overturns in Madhya PradeshEyewitnesses reported a scene of chaos and panic as the vehicle, which was reportedly overloaded beyond capacity, flipped multiple times."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/godrej-industries-lays-out-2031-growth-ambitions-2903242-2026-04-29",
-      "headline": "Godrej Industries lays out 2031 growth ambitionsThe purpose statement, 'Crafting tomorrow since 1897', celebrates the Godrej Group's legacy while clearly positioning the new, refreshed Godrej Industries for the future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-talks-news-live-updates-ceasefire-strait-of-hormuz-blockade-crude-oil-lebanon-hezbollah-trump-middle-east-conflict-2903525-2026-04-30",
-      "headline": "Live: Trump, Putin discuss Iran nuclear issue, Ukraine truce planUS-Iran War Live Updates: US President Donald Trump has rejected Iran's proposal to reopen the Strait of Hormuz and lift the blockade, choosing to tighten pressure instead of easing it. He argued the blockade is more effective than military strikes, signalling that Washington is relying on economic strain rather than immediate escalation to force Tehran's hand. That pressure is already showing. Iran's currency has slipped to a record low of 1,810,000 rials to the dollar, according to state-linked media, highlighting the growing toll on its economy. Behind the scenes, the US appears to be settling in for a longer standoff. Trump and his aides have held talks with energy executives on how to keep the blockade in place for months while trying to shield American consumers from rising costs. The political heat is rising at home as well. Defence Secretary Pete Hegseth defended the war during a congressional hearing, brushing aside criticism and calling opponents \"the biggest adversary\" as he faced lawmakers for the first time since the conflict began. Diplomacy, meanwhile, remains stuck. Pakistan is expected to receive a revised Iranian proposal, but Trump has shown little patience, warning Tehran to \"better get smart soon.\" He also spoke with Russian President Vladimir Putin, who offered to help address Iran's uranium stockpiles, adding another layer to the ongoing negotiations. At the same time, Israel has launched fresh strikes in southern Lebanon, killing emergency workers and soldiers. Israeli forces have made it clear there is \"no ceasefire\" in their campaign against Hezbollah, despite ongoing efforts for direct talks. Catch all the live updates at indiatoday.in."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-2-sfx-supervisor-says-no-cgi-used-for-climax-blast-read-how-they-did-it-2903481-2026-04-29",
-      "headline": "Dhurandhar 2 SFX supervisor says no CGI used for climax blast. Read how they did itSFX supervisor Vishal Tyagi revealed that the climax explosion sequence in Dhurandhar: The Revenge was filmed without the use of CGI, unlike most new films. Read on to know how the challenging sequence was executed."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bjp-breaches-fort-trinamool-in-bengal-say-three-exit-polls-one-predicts-mamata-banerjee-win-2903391-2026-04-29",
-      "headline": "BJP edge in Bengal, say 4 exit polls, two predict Mamata Banerjee winFifteen years is a long time in holding power in a state. The 2026 election was billed by the BJP as a make-or-break battle. Four exit polls gave the BJP anywhere between 146-175 seats, while two pollsters predicted a return of Mamata Banerjee."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/don-colossus-trump-golden-statue-sparks-buzz-and-backlash-2903526-2026-04-30",
-      "headline": "Don Colossus: 22-foot gold Trump statue sparks buzz and backlashSeveral social media users drew comparisons between the statue and monuments dedicated to North Korean leaders Kim Il-sung and Kim Jong-il. Critics argued that the imagery, a towering gold figure with a raised fist, echoed the aesthetics of authoritarian iconography."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/exit-poll-result-2026-live-updates-poll-of-polls-tamil-nadu-west-bengal-kerala-puducherry-assam-when-where-to-watch-full-coverage-2903215-2026-04-29",
-      "headline": "BJP leaders confident of victory, Opposition urges caution ahead of resultsExit Poll Results Highlights: Exit polls for the 2026 Assembly elections indicate a mixed but decisive mandate across key states, with regional dynamics shaping outcomes. In Assam, the NDA is projected to sweep comfortably, while Kerala appears set for a change in power with the UDF gaining a clear edge over the LDF. In Tamil Nadu, the DMK+ alliance is likely to retain power with a solid majority, as TVK+ emerges as a notable third force. West Bengal remains a close contest, though exit polls give the BJP a slight advantage. While these projections offer early signals, the final verdict will be known on counting day."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/narendra-modi-poll-election-silence-strategy-football-ganga-expressway-west-bengal-solence-2903375-2026-04-29",
-      "headline": "Why Modi's silence during elections screamsAs West Bengal voted, Narendra Modi's football outing in Sikkim and the Ganga Expressway launch in Uttar Pradesh drew national attention. During election campaigns, Modi often does something distinctive. Here's a look at his appearances through the polls, that carry political and cultural signalling."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uae-opec-exit-india-oil-imports-fujairah-habshan-pipeline-strait-of-hormuz-bypass-abu-dhabi-energy-fuel-crisis-2903134-2026-04-29",
-      "headline": "Good news for India: UAE can now send more oil via Fujairah, bypassing HormuzThe exit from the OPEC grouping has freed the UAE from Saudi-decided production caps. It can raise petroleum output and route more crude to India, using the Habshan-Fujairah oil pipeline, bypassing the Strait of Hormuz. The weakening of the oil cartel will strengthen India's energy security."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rs-40-crore-retirement-corpus-dezerv-sandeep-jethwani-math-explained-lifestyle-inflation-2903203-2026-04-29",
-      "headline": "A wealth start-up founder breaks down the Rs 40-crore retirement ruleDezerv co-founder Sandeep Jethwani said on a podcast that a metro retiree may need Rs 40 crore by 60. His calculation hinges on urban inflation, longer lifespans and the gap between nominal returns and real gains."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/deadly-storm-in-uttar-pradeshs-sultanpur-kills-7-including-two-children-over-20-injured-2903524-2026-04-30",
-      "headline": "Deadly storm in UP's Sultanpur kills 7, including two children; over 20 injuredThe storm also caused significant damage to infrastructure. A toll plaza on the Purvanchal Expressway suffered heavy damage, leading to disruptions for several hours."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/india-dairy-sector-climate-change-heatwave-milk-production-decline-fodder-crisis-prices-2026-climate-on-my-plate-2902753-2026-04-29",
-      "headline": "No sweets, no ghee: India's milk industry is fighting an invisible warThis week's edition of Climate On My Plate explores how rising global temperatures could threaten India's deep reliance on milk, affecting production levels, supply stability and prices as climate change puts increasing stress on dairy farming."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-day-1-what-happened-inside-salary-hike-govt-employee-demands-da-union-meeting-2902955-2026-04-29",
-      "headline": "8th Pay Commission meeting: Inside details of closed-door talks on key pay demandsI visited the 8th Pay Commission office to find out what was on the agenda of the closed-door consultations that began in Delhi yesterday. Here are the exclusive details."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-srh-match-report-wankhede-heinrich-klaasen-abhishek-travis-2903520-2026-04-29",
-      "headline": "No respite for MI as 243 not enough against rampant SRH at WankhedeIPL 2026: SunRisers Hyderabad extended their winning run in the Indian Premier League by recording the 4th highest chase in the history of the tournament. Chasing 244, Heinrich Klaasen anchored the SRH innings and took the team over the line in just 18.4 overs on Wednesday."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/chennai/story/chennai-instagram-influencer-nagalakshmi-dead-husband-subramanian-suicide-sree-sai-silks-2903352-2026-04-29",
-      "headline": "Chennai man kills influencer wife with 3 lakh followers. Then dies by suicideAfter their separation, Nagalakshmi built an independent livelihood by launching Sree Sai Silks, a saree business, in Nanganallur, and expanded it through Instagram promotions. The business grew enough for her to open a larger store in Chennai."
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-wall-collapse-bowring-hospital-dead-injured-ex-gratia-siddaramaiah-2903447-2026-04-29",
+      "headline": "7 killed after wall collapses near Bengaluru hospital, compensation announcedA wall of an adjoining building collapsed near Bowring and Lady Curzon Medical College in Bengaluru, killing seven people and injuring seven others."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-srh-play-of-the-day-death-overs-bowling-wankhede-stadium-2903548-2026-04-30",
+      "headline": "IPL Play of the Day: SRH prove T20 is a bowlers' game too with Wankhede masterclass MI vs SRH, IPL 2026: Sunrisers turned the game at the death, restricting Mumbai Indians to 243 when the home side looked set to cross 260. Ehsan Malinga shone in the final overs, while Travis Head and Abhishek Sharma later laid the foundation for a record chase at Wankhede Stadium on Wednesday."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mi-vs-srh-hardik-pandya-fans-rival-chants-srh-loss-wankhede-2903522-2026-04-30",
@@ -369,7 +374,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/vijay-kumar-dies-indian-open-2002-winner-heart-attack-lucknow-2903210-2026-04-29",
-      "headline": "Golfer Vijay Kumar, former India Open champion, dies at 57 Veteran Indian golfer Vijay Kumar died of a heart attack in Lucknow at 57. The 2002 Indian Open winner and four-time Order of Merit champion leaves behind a lasting legacy in Indian golf."
+      "headline": "Golfer Vijay Kumar, former India Open champion, dies at 57Veteran Indian golfer Vijay Kumar died of a heart attack in Lucknow at 57. The 2002 Indian Open winner and four-time Order of Merit champion leaves behind a lasting legacy in Indian golf."
     },
     {
       "sentiment": "positive",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/story/fifa-president-gianni-infantino-security-request-denied-canada-2902879-2026-04-28",
       "headline": "FIFA boss asks Canada for higher security than sitting PM. Country refusesFIFA president Gianni Infantino reportedly requested a security arrangement in Canada that exceeded the protection given to Prime Minister Mark Carney. However, Vancouver police turned down the proposal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/story/vinesh-phogat-wfi-registration-row-viral-timestamp-screenshot-lie-2902872-2026-04-28",
-      "headline": "Did WFI lie on Vinesh Phogat registration row? Fans spot big detailVinesh Phogat's registration for the National Open Ranking tournament triggered a fresh row after a viral screenshot showed a late-night entry on the WFI portal. The timestamp drew scrutiny because it matched the night she complained of delays."
     }
   ],
   "education": [
