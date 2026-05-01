@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/video/how-best-to-tackle-oil-shock-dr-sajjid-z-chinoy-responds-2904511-2026-05-01",
+      "headline": "How best to tackle oil shock? Dr Sajjid Z Chinoy respondsIn an interview with India Today, Dr Sajjid Z Chinoy, Chief India Economist at JP Morgan, discussed the global energy shock and its impact on the Indian economy following the recent hikes in commercial LPG and anticipated domestic fuel price increases."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/not-complying-with-our-agreed-trade-deal-trump-increases-tariffs-on-cars-trucks-from-eu-to-25-2904495-2026-05-01",
       "headline": "Not complying with trade deal: Trump hikes tariffs on cars, trucks from EU to 25%The move comes months after Trump and European Commission President Ursula von der Leyen agreed to a new trade deal in July 2025, which set a 15 per cent tariff on most goods, including automobiles and auto parts."
@@ -94,11 +99,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-demands-rs-69000-minimum-pay-pension-changes-2903698-2026-04-30",
       "headline": "8th Pay Commission: What worker bodies have demanded ahead of salary reviewWorker representatives laid out pay, pension and service demands in the first 8th Pay Commission meeting in Delhi. The staff side said the talks ended positively but pressed for wider consultation and more meetings."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/ipo/story/onemi-technology-ipo-is-it-a-good-long-term-bet-or-should-you-wait-2903696-2026-04-30",
-      "headline": "OnEMI Technology IPO: Weak Day 1 response, is it risky for long-term investors?Kissht IPO was subscribed just 0.25 times on Day 1, indicating a slow start. The retail portion saw particularly weak interest, with subscriptions at only 0.06 times."
     }
   ],
   "entertainment": [
@@ -200,11 +200,6 @@
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/tmc-moves-supreme-court-ec-rule-govt-staff-bengal-vote-counting-mamata-banerjee-bjp-2904461-2026-05-01",
-      "headline": "TMC goes to Supreme Court over EC's counting supervisor move, hearing tomorrowThe TMC approached the Supreme Court against the Election Commission's decision to appoint only central government and PSU employees as counting supervisors and assistants for the May 4 vote count. The party sought an urgent hearing, which will take place on Saturday."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/fuel-prices-may-go-up-by-rs-4-5litre-lpg-price-by-rs-40-50cylinder-decision-likely-soon-govt-sources-2904423-2026-05-01",
       "headline": "Fuel, LPG prices may go up, decision likely within 5-7 days: Government sourcesPetrol, diesel prices may rise by Rs 4\u20135 per litre and LPG by Rs 40\u201350 per cylinder, following a sharp jump in global crude oil prices driven by West Asia war."
@@ -221,13 +216,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/advantage-trinamool-tmc-what-turnout-spike-in-west-bengal-muslim-dominated-seats-tells-2904450-2026-05-01",
+      "headline": "Advantage Trinamool? What turnout spike in Bengal's Muslim-dominated seats tellsCounting for the West Bengal Assembly elections will take place on Monday, May 4. Before the results, one clear trend has emerged. Voter turnout is up across all 85 Muslim-dominated seats in Murshidabad, Malda, Uttar Dinajpur, Birbhum, and South 24 Parganas. The big question heading into Monday: who does that surge belong to?"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-send-off-kyle-jamieson-rr-vs-dc-ipl-2026-reaction-2904460-2026-05-01",
       "headline": "Sooryavanshi shown no mercy: Kyle Jamieson gives fiery send-off to RR prodigyRR vs DC, IPL 2026: Kyle Jamieson's fiery send-off to Vaibhav Sooryavanshi stole the spotlight in Jaipur after the Delhi Capitals quick dismissed the Rajasthan Royals teenager with a sharp yorker."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/cocaine-seized-mumbai-ncb-349-kg-drug-op-white-strike-contraband-in-gloves-pads-2904494-2026-05-01",
-      "headline": "Hidden in cricket gloves and pads, cocaine worth Rs 1,745 crore seized in MumbaiThe NCB seized 349 kg of high-grade cocaine hidden in cricket gear during raids across Mumbai. The haul, among India's biggest, exposed a transnational network using warehouses and concealed transport systems."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/tmc-moves-supreme-court-ec-rule-govt-staff-bengal-vote-counting-mamata-banerjee-bjp-2904461-2026-05-01",
+      "headline": "TMC goes to Supreme Court over EC's counting supervisor move, hearing tomorrowThe TMC approached the Supreme Court against the Election Commission's decision to appoint only central government and PSU employees as counting supervisors and assistants for the May 4 vote count. The party sought an urgent hearing, which will take place on Saturday."
     },
     {
       "sentiment": "positive",
@@ -235,9 +235,9 @@
       "headline": "Rough weather, no life jacket: Video shows moments before Jabalpur cruise tragedyA video shows tourists aboard the Bargi Dam cruise boat shortly before it overturned in strong winds in Jabalpur. The footage has sharpened focus on safety lapses as the death toll reached nine."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/advantage-trinamool-tmc-what-turnout-spike-in-west-bengal-muslim-dominated-seats-tells-2904450-2026-05-01",
-      "headline": "Advantage Trinamool? What turnout spike in Bengal's Muslim-dominated seats tellsCounting for the West Bengal Assembly elections will take place on Monday, May 4. Before the results, one clear trend has emerged. Voter turnout is up across all 85 Muslim-dominated seats in Murshidabad, Malda, Uttar Dinajpur, Birbhum, and South 24 Parganas. The big question heading into Monday: who does that surge belong to?"
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/law-news/story/allahabad-high-court-namaz-sambhal-public-land-not-right-plea-dismissed-2904520-2026-05-01",
+      "headline": "Offering namaz on public land not a right, rules Allahabad High CourtThe Allahabad High Court dismissed a plea seeking permission to offer namaz on public land in a village in Uttar Pradesh's Sambhal. It said religious freedom does not extend to using public land as a matter of right where public order and others' rights may be affected."
     },
     {
       "sentiment": "positive",
@@ -250,14 +250,14 @@
       "headline": "Godrej Industries lays out 2031 growth ambitionsThe purpose statement, 'Crafting tomorrow since 1897', celebrates the Godrej Group's legacy while clearly positioning the new, refreshed Godrej Industries for the future."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/cocaine-seized-mumbai-ncb-349-kg-drug-op-white-strike-contraband-in-gloves-pads-2904494-2026-05-01",
+      "headline": "Hidden in cricket gloves and pads, cocaine worth Rs 1,745 crore seized in MumbaiThe NCB seized 349 kg of high-grade cocaine hidden in cricket gear during raids across Mumbai. The haul, among India's biggest, exposed a transnational network using warehouses and concealed transport systems."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-us-talks-abbas-araghchi-ouster-pezeshkian-vahidi-rift-2904237-2026-05-01",
       "headline": "Iran president pushes to sack Abbas Araghchi over IRGC tilt in US talks: ReportIran's leadership is facing sharp internal divisions as President Masoud Pezeshkian and Speaker Mohammad Bagher Ghalibaf push to remove Foreign Minister Abbas Araghchi, accusing him of sidelining the government and aligning with the Revolutionary Guards during US talks."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hera-pheri-remake-rights-dispute-firoz-nadiadwala-fraud-complaint-2904493-2026-05-01",
-      "headline": "Producer Firoz Nadiadwala files fraud case over Hera Pheri rights, claims extortionFilm producer Firoz Nadiadwala has filed a fraud complaint in Mumbai over the copyright and remake rights of Hera Pheri. He has alleged an attempt to usurp his rights, extort money and disrupt his company's public listing."
     },
     {
       "sentiment": "positive",
@@ -265,9 +265,9 @@
       "headline": "Rajiv Rudy's warm welcome for Ashwini Vaishnaw, Jitendra Singh while piloting flightFormer Union Minister and IndiGo pilot Rajiv Pratap Rudy gave Union Ministers Ashwini Vaishnaw, Jitendra Singh and other political figures a special welcome on the Jammu-Delhi flight. A video of the announcement was shared by Northern Railways on X."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/not-complying-with-our-agreed-trade-deal-trump-increases-tariffs-on-cars-trucks-from-eu-to-25-2904495-2026-05-01",
-      "headline": "Not complying with trade deal: Trump hikes tariffs on cars, trucks from EU to 25%The move comes months after Trump and European Commission President Ursula von der Leyen agreed to a new trade deal in July 2025, which set a 15 per cent tariff on most goods, including automobiles and auto parts."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/hera-pheri-remake-rights-dispute-firoz-nadiadwala-fraud-complaint-2904493-2026-05-01",
+      "headline": "Producer Firoz Nadiadwala files fraud case over Hera Pheri rights, claims extortionFilm producer Firoz Nadiadwala has filed a fraud complaint in Mumbai over the copyright and remake rights of Hera Pheri. He has alleged an attempt to usurp his rights, extort money and disrupt his company's public listing."
     },
     {
       "sentiment": "negative",
@@ -276,8 +276,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/h-1b-visa-programme-us-news-texas-attorney-general-ken-paxton-probe-30-business-h-1b-visa-fraud-abuse-2904395-2026-05-01",
-      "headline": "H-1B scam with ghost offices? IT firms among 30 entities to be probed by TexasTexas Attorney General Ken Paxton has launched a wide-ranging investigation into nearly 30 North Texas entities, including IT firms, alleging misuse of the H-1B visa programme through fake offices and dubious operations. This follows pressure from conservative activists and viral social media claims."
+      "url": "https://www.indiatoday.in/business/story/not-complying-with-our-agreed-trade-deal-trump-increases-tariffs-on-cars-trucks-from-eu-to-25-2904495-2026-05-01",
+      "headline": "Not complying with trade deal: Trump hikes tariffs on cars, trucks from EU to 25%The move comes months after Trump and European Commission President Ursula von der Leyen agreed to a new trade deal in July 2025, which set a 15 per cent tariff on most goods, including automobiles and auto parts."
     },
     {
       "sentiment": "positive",
@@ -286,8 +286,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/india-beat-chinese-taipei-badminton-quarterfinals-thomas-cup-2026-2904397-2026-05-01",
-      "headline": "Lakshya Sen, Ayush Shetty star as India crush Chinese Taipei to reach semisThomas Cup 2026: India booked their place in the semifinals of the tournament with a dominant 3\u20130 victory over Chinese Taipei. Lakshya Sen and Ayush Shetty secured wins in their singles matches, while the doubles pair of Satwiksairaj Rankireddy and Chirag Shetty triumphed in their match to power India into the top four."
+      "url": "https://www.indiatoday.in/world/us-news/story/h-1b-visa-programme-us-news-texas-attorney-general-ken-paxton-probe-30-business-h-1b-visa-fraud-abuse-2904395-2026-05-01",
+      "headline": "H-1B scam with ghost offices? IT firms among 30 entities to be probed by TexasTexas Attorney General Ken Paxton has launched a wide-ranging investigation into nearly 30 North Texas entities, including IT firms, alleging misuse of the H-1B visa programme through fake offices and dubious operations. This follows pressure from conservative activists and viral social media claims."
     },
     {
       "sentiment": "positive",
@@ -301,21 +301,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/womans-body-found-clutching-4-year-old-son-after-boat-sinks-in-madhya-pradeshs-jabalpur-2904082-2026-05-01",
-      "headline": "Jabalpur tragedy: Woman and son tied to same life jacket, minister breaks downRescuers at Jabalpur boat tragedy site recovered the bodies of a mother and her young son, still locked in their final embrace."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/oscar-winner-trophy-goes-missing-us-airport-security-flags-it-weapon-pavel-talankin-lufthansa-2904379-2026-05-01",
       "headline": "Oscar winner's trophy goes missing after US airport security flags it as 'weapon'A Russian filmmaker's Oscar statuette was confiscated by US airport security, who deemed it a potential weapon, leading to its disappearance after being checked into Lufthansa's hold."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bhagwant-mann-punjab-assembly-session-labour-day-inebriation-allegation-2904239-2026-05-01",
-      "headline": "Punjab Speaker rejects Opposition's alcohol test demand on Bhagwant Mann; CM reactsThe Punjab Assembly descended into chaos after Opposition MLAs claimed that Chief Minister Bhagwant Mann attended the special one-day Labour Day session in the House under the influence of alcohol. The Congress staged a walkout from the House as the Speaker rejected the Opposition's demand for an alcohol test for Mann."
+      "url": "https://www.indiatoday.in/india/story/womans-body-found-clutching-4-year-old-son-after-boat-sinks-in-madhya-pradeshs-jabalpur-2904082-2026-05-01",
+      "headline": "Jabalpur tragedy: Woman and son tied to same life jacket, minister breaks downRescuers at Jabalpur boat tragedy site recovered the bodies of a mother and her young son, still locked in their final embrace."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/india-beat-chinese-taipei-badminton-quarterfinals-thomas-cup-2026-2904397-2026-05-01",
+      "headline": "Lakshya Sen, Ayush Shetty star as India crush Chinese Taipei to reach semisThomas Cup 2026: India booked their place in the semifinals of the tournament with a dominant 3\u20130 victory over Chinese Taipei. Lakshya Sen and Ayush Shetty secured wins in their singles matches, while the doubles pair of Satwiksairaj Rankireddy and Chirag Shetty triumphed in their match to power India into the top four."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-mi-ms-dhoni-rohit-sharma-suryakumar-yadav-viral-photo-2904532-2026-05-01",
+      "headline": "3 T20 World Cup winning captains in 1 frame: Dhoni, Rohit, Suryakumar reunite IPL 2026: MS Dhoni, Rohit Sharma and Suryakumar Yadav were photographed together during a practice session before the CSK vs MI match at Chepauk. The image drew attention as India's three T20 World Cup-winning captains head into IPL 2026 with injury and form concerns."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-madrid-open-final-youngest-atp-masters-1000-finalist-2904510-2026-05-01",
@@ -460,11 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gt-vs-rcb-ipl-2026-virat-kohli-angry-jason-holder-catch-rajat-patidar-ahmedabad-2903962-2026-04-30",
       "headline": "Virat Kohli hits out at umpires after Jason Holder's catch to dismiss Rajat PatidarGT vs RCB, IPL 2026: Virat Kohli was not happy after Rajat Patidar's controversial dismissal against Gujarat Titans, with replays raising questions over Jason Holder's catch and the third umpire's review."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-kagiso-rabada-ipl-2026-fours-gt-vs-rcb-ahmedabad-2903958-2026-04-30",
-      "headline": "Virat Kohli dominates Kagiso Rabada with boundary blitz, GT pacer answers with revengeIPL 2026, GT vs RCB: Virat Kohli dominated Kagiso Rabada early with a stunning burst of five consecutive boundaries in IPL 2026, but the GT pacer fought back strongly. Rabada had the last laugh by dismissing Kohli for 28."
     }
   ],
   "education": [
