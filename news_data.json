@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/air-india-to-cut-international-flights-till-july-amid-rising-fuel-costs-airspace-curbs-internal-memo-2904645-2026-05-02",
+      "headline": "Air India to cut international flights till July amid fuel surge, airspace curbsAir India will cut international flights from June to July as rising ATF prices, airspace restrictions, and longer routes make several operations unprofitable, CEO Campbell Wilson said."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/video/how-best-to-tackle-oil-shock-dr-sajjid-z-chinoy-responds-2904511-2026-05-01",
       "headline": "How best to tackle oil shock? Dr Sajjid Z Chinoy respondsIn an interview with India Today, Dr Sajjid Z Chinoy, Chief India Economist at JP Morgan, discussed the global energy shock and its impact on the Indian economy following the recent hikes in commercial LPG and anticipated domestic fuel price increases."
@@ -94,14 +99,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/india-nz-fta-trade-deal-prepared-msmes-benefit-ai-import-jobs-impact-fta-2903735-2026-04-30",
       "headline": "India-NZ FTA opens doors, but only prepared firms will benefitSiddharth Shankar says the India-New Zealand FTA offers big openings for trade and talent. He argues only firms with strong systems, compliance and execution will truly benefit."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-demands-rs-69000-minimum-pay-pension-changes-2903698-2026-04-30",
-      "headline": "8th Pay Commission: What worker bodies have demanded ahead of salary reviewWorker representatives laid out pay, pension and service demands in the first 8th Pay Commission meeting in Delhi. The staff side said the talks ended positively but pressed for wider consultation and more meetings."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/patriot-box-office-day-1-mohanlal-mammootty-film-earns-rs-29-37-crore-worldwide-2904652-2026-05-02",
+      "headline": "Patriot box office Day 1: Mohanlal-Mammootty film posts strong global debut Patriot opened strongly in theatres, earning Rs 29.37 crore worldwide on its first day. The Mohanlal and Mammootty reunion, backed by solid Kerala and overseas numbers, drove the opening."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/raja-shivaji-box-office-day-1-riteish-deshmukh-film-opens-at-rs-11-crore-2904643-2026-05-02",
+      "headline": "Raja Shivaji box office Day 1: Riteish's film records strong Marathi opening Raja Shivaji opened strongly on Maharashtra Day, collecting around Rs 11.35 crore domestically. Led by its Marathi version, the film set a new opening benchmark and drew solid occupancy across the state."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/raja-shivaji-box-office-ram-gopal-varma-praises-riteish-deshmukh-2904625-2026-05-02",
@@ -186,23 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/raja-shivaji-review-riteish-deshmukh-grand-ode-has-scale-needs-sharper-edges-2904315-2026-05-01",
       "headline": "Raja Shivaji review: Riteish Deshmukh's grand ode has scale, needs sharper edgesRelease Date:Fri May 01, 2026 Riteish Deshmukh's Raja Shivaji stages Chhatrapati Shivaji Maharaj's rise with scale and conviction. The film draws strength from its action and performances, even as the screenplay lacks precision."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/allu-arjun-birthday-video-sneha-reddy-photo-dump-raaka-first-look-2904306-2026-05-01",
-      "headline": "Allu Arjun's wife Sneha Reddy gives peek into actor's 44th birthday in April dump Sneha Reddy shared glimpses from Allu Arjun's intimate 44th birthday celebration in an April photo dump, pairing it with personal family moments that have delighted fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ajith-kumar-turns-55-vivek-oberoi-recalls-touching-vivegam-memory-with-his-anna-2904288-2026-05-01",
-      "headline": "Ajith Kumar turns 55: Vivek Oberoi recalls touching Vivegam memory with his 'anna' On Ajith Kumar's 55th birthday, Vivek Oberoi recalled his warmth on the Vivegam set in Bulgaria, while Adhik Ravichandran shared an unseen Good Bad Ugly picture."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/central-government-employees-can-stay-as-counting-staff-rules-sc-in-major-setback-for-mamata-banerjee-2904635-2026-05-02",
-      "headline": "Central government employees can stay as counting staff, rules SC in major setback for Mamata BanerjeeCentral government employees can stay as counting staff, rules SC in major setback for Mamata Banerjee"
+      "headline": "EC circular not incorrect: SC setback for Mamata Banerjee before Bengal resultsThe TMC had moved the apex court on Friday seeking the appointment of state government nominees as counting supervisors, alleging this was being denied. The party argued that central government employees could be influenced by the ruling party at the Centre, affecting the level playing field during counting of votes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-election-result-mamata-banerjee-evm-tampering-exit-poll-election-commission-rahul-gandhi-vote-chori-2904425-2026-05-02",
+      "headline": "Why Mamata is pressing the EVM panic buttonThe Mamata Banerjee-led Trinamool Congress, which rarely raised questions on alleged EVM malfunctions, has sounded the alarm over \"EVM tampering and swapping\". Is it caution, strategy, or a sign of nervousness ahead of counting in Bengal on May 4?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-chabahar-port-strategy-iran-trump-sanctions-2904519-2026-05-02",
+      "headline": "India didn't abandon Chabahar dream. It's playing long game with eye on TrumpHandcrafted ByOur Editors For India, the strategic Chabahar port project was a dream, allowing it to bypass Pakistan and reach Afghanistan and Central Asia. Now, those hopes are on the brink after a US sanctions waiver expired. But India seems to have a trick up its sleeve. Read on to find out."
     },
     {
       "sentiment": "positive",
@@ -211,8 +221,78 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-election-result-mamata-banerjee-evm-tampering-exit-poll-election-commission-rahul-gandhi-vote-chori-2904425-2026-05-02",
-      "headline": "Why Mamata is pressing the EVM panic buttonThe Mamata Banerjee-led Trinamool Congress, which rarely raised questions on alleged EVM malfunctions, has sounded the alarm over \"EVM tampering and swapping\". Is it caution, strategy, or a sign of nervousness ahead of counting in Bengal on May 4?"
+      "url": "https://www.indiatoday.in/jobs/story/rs-40-crore-retirement-fund-vs-india-salaries-harsh-mismatch-2904411-2026-05-02",
+      "headline": "Forget Rs 40 crore retirement fund, Indian students can't even save Rs 3 croreHandcrafted ByOur Editors India's Rs 40 crore retirement estimate by Sandeep Jethwani may be mathematically sound, but salary data tells a different story. With most graduates earning modest incomes and job stability still a concern, reports from PLFS, Unstop, and income surveys reveal a widening gap between what Indians earn and what they need to retire."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-assembly-elections-2026-repolling-begins-15-booths-evm-tampering-complaints-tmc-bjp-election-commission-2904573-2026-05-02",
+      "headline": "EVM glitch reported at Diamond Harbour booth as repolling continues on 2 seats Live UpdatesRepolling began at 7 am in 15 booths in West Bengal after the Election Commission received 77 complaints of EVM tampering. The move followed concerns over the credibility of voting at the affected stations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/who-is-shivon-zilis-a-punjabi-mother-to-elon-musks-four-kids-and-key-witness-in-openai-trial-2904436-2026-05-02",
+      "headline": "Who is Shivon Zilis, a Punjabi, mother to Elon Musk kids, witness in OpenAI trial?In the ongoing high-stakes battle between Elon Musk and Sam Altman over OpenAI, the name of Shivon Zilis was mentioned within minutes the trial opened in a US court. But who is Zilis, who also happens to have Punjabi connection."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/india-tests-new-emergency-alert-sms-for-all-citizens-it-works-even-without-sim-card-explained-2904663-2026-05-02",
+      "headline": "India tests emergency alert SMS that works without SIM card: ExplainedMillions of users across India received a loud government test alert on phones as part of a new disaster warning system. Here is how it works, why some phones got it without a SIM card, and why others may have missed it."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/delhi-gk-gathering-fashion-exchange-ditching-fast-fashion-2904428-2026-05-02",
+      "headline": "At this GK gathering, Delhi's best-dressed women are ditching fast fashionIn GK II, four women are hosting a 'vintage exchange' where nothing is bought or sold. Wondering what that is? Read here"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/air-india-to-cut-international-flights-till-july-amid-rising-fuel-costs-airspace-curbs-internal-memo-2904645-2026-05-02",
+      "headline": "Air India to cut international flights till July amid fuel surge, airspace curbsAir India will cut international flights from June to July as rising ATF prices, airspace restrictions, and longer routes make several operations unprofitable, CEO Campbell Wilson said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/impact-feature/story/godrej-industries-lays-out-2031-growth-ambitions-2903242-2026-04-29",
+      "headline": "Godrej Industries lays out 2031 growth ambitionsThe purpose statement, 'Crafting tomorrow since 1897', celebrates the Godrej Group's legacy while clearly positioning the new, refreshed Godrej Industries for the future."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-re-poll-15-booths-evm-tampering-diamond-harbour-magrahat-paschim-election-commission-live-updates-bjp-tmc-2904572-2026-05-02",
+      "headline": "Live: 38.2% turnout in Magrahat Paschim, 35.92% in Diamond Harbour till 11 amWest Bengal Re-Polling Live Updates: The Election Commission ordered re-polling today at 15 booths across Diamond Harbour and Magrahat Paschim on May 2 in West Bengal's South 24 Parganas after allegations of EVM tampering, including claims that buttons were covered with tape. Voting will take place from 7 am to 6 pm, with officials invoking provisions to void the earlier April 29 polling amid complaints of booth jamming and rigging."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/thomas-cup-semifinals-live-streaming-india-vs-france-start-time-line-ups-2904657-2026-05-02",
+      "headline": "Can India beat giant-slayers France? All you need to know about Thomas Cup semisThomas Cup 2026 semi-finals: India will have their work cut out on Saturday, May 2, as they take on giant-killers France in the semi-final of the Thomas Cup 2026. With a strong singles line-up, France will be up for the test but India will once again bank on Lakshya Sen, Ayush Shetty and Satwik-Chirag to step up and deliver the win."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/more-rains-coming-strong-weather-system-hits-rajasthan-delhi-on-watch-2904660-2026-05-02",
+      "headline": "Rain alert: Strong weather system hits Rajasthan, Delhi on watchA strong weather system has brought heavy rain, lightning and gusty winds to parts of Rajasthan and nearby states. Forecasters say Delhi-NCR remains clear for now, but the strengthening trough could change conditions quickly."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/niharika-vashisht-social-media-income-athletics-acl-rehab-2904598-2026-05-02",
+      "headline": "Train, post and repeat: A survival guide for India's up-and-coming athletesFor India's unsung athletes, fame is rare, and sponsorships are rarer. The ones you have never heard of are finding a new way to survive, one post at a time."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/indigo-pilot-gives-warm-welcome-to-ashwini-vaishnav-jitendra-singh-on-delhi-flight-2904171-2026-05-01",
+      "headline": "Rajiv Rudy's warm welcome for Ashwini Vaishnaw, Jitendra Singh while piloting flightFormer Union Minister and IndiGo pilot Rajiv Pratap Rudy gave Union Ministers Ashwini Vaishnaw, Jitendra Singh and other political figures a special welcome on the Jammu-Delhi flight. A video of the announcement was shared by Northern Railways on X."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/mental-health-awareness-study-warns-social-media-may-heighten-anxiety-in-young-people-2904420-2026-05-02",
+      "headline": "Why mental health awareness can be harmfulMental health awareness can sometimes have unintended effects. While awareness remains vital, it should not blur the line between ordinary emotions and disorders."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-598-01-05-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/technology/news/story/mobile-disaster-alert-system-trial-makes-phones-buzz-across-india-2904656-2026-05-02",
+      "headline": "Govt tests nationwide emergency alert system, triggers pop-up message on phonesThe Department of Telecommunications (DoT), in collaboration with the National Disaster Management Authority (NDMA), is actively enhancing mobile-based disaster communication systems across the country to ensure the timely dissemination of critical information to its citizens."
     },
     {
       "sentiment": "positive",
@@ -226,68 +306,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-chabahar-port-strategy-iran-trump-sanctions-2904519-2026-05-02",
-      "headline": "India didn't abandon Chabahar dream. It's playing long game with eye on TrumpHandcrafted ByOur Editors For India, the strategic Chabahar port project was a dream, allowing it to bypass Pakistan and reach Afghanistan and Central Asia. Now, those hopes are on the brink after a US sanctions waiver expired. But India seems to have a trick up its sleeve. Read on to find out."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-assembly-elections-2026-repolling-begins-15-booths-evm-tampering-complaints-tmc-bjp-election-commission-2904573-2026-05-02",
-      "headline": "Repolling begins in 15 booths in West Bengal after EVM tampering complaints Live UpdatesRepolling began in 15 booths in West Bengal after the Election Commission received 77 complaints of EVM tampering. The move followed concerns over the credibility of voting at the affected stations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-vs-dc-mitchell-starc-comeback-yashasvi-jaiswal-2904588-2026-05-02",
-      "headline": "IPL Play of the Day: Mitchell Starc's big-game aura saw DC cash in on experienceMitchell Starc's well-timed strikes broke RR's momentum at key moments. His experience shaped DC's comeback win in Jaipur."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jabalpur-boat-capsize-viral-video-shows-ship-rocking-dangerously-overturning-strong-winds-madhya-pradesh-2904590-2026-05-02",
-      "headline": "Video shows Jabalpur cruise boat rocking dangerously, overturning amid strong windsOver 30 revellers were on board the ill-fated boat when the tragedy struck them at Bargi Dam in the Narmada River backwaters on Thursday, leaving nine people dead and several others missing."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-assembly-elections-exit-polls-mamata-banerjee-trinamool-congress-2904362-2026-05-02",
       "headline": "Pollsters have a Mamata challenge in Bengal. Will they prove her wrong?At least three exit polls have said that the BJP has an edge over Mamata Banerjee's Trinamool Congress in the Assembly election. Mamata has had a habit of proving pollsters wrong, again and again. Will they prove her wrong this time?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/godrej-industries-lays-out-2031-growth-ambitions-2903242-2026-04-29",
-      "headline": "Godrej Industries lays out 2031 growth ambitionsThe purpose statement, 'Crafting tomorrow since 1897', celebrates the Godrej Group's legacy while clearly positioning the new, refreshed Godrej Industries for the future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-re-poll-15-booths-evm-tampering-diamond-harbour-magrahat-paschim-election-commission-live-updates-bjp-tmc-2904572-2026-05-02",
-      "headline": "Live: 16.68% turnout in Magrahat Paschim, 15.83% in Diamond Harbour till 9 amWest Bengal Re-Polling Live Updates: The Election Commission ordered re-polling today at 15 booths across Diamond Harbour and Magrahat Paschim on May 2 in West Bengal's South 24 Parganas after allegations of EVM tampering, including claims that buttons were covered with tape. Voting will take place from 7 am to 6 pm, with officials invoking provisions to void the earlier April 29 polling amid complaints of booth jamming and rigging."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/the-devil-wears-prada-2-karan-johar-says-sequel-captures-media-upheaval-2904600-2026-05-02",
-      "headline": "KJo goes gaga over The Devil Wears Prada 2: This sequel speaks of our timeKaran Johar shared an Instagram note after watching The Devil Wears Prada 2 in theatres. He said the sequel revives nostalgia while reflecting anxieties around journalism, print and corporate power."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/blast-the-hell-out-of-them-or-make-a-deal-trump-lays-out-stark-choice-for-iran-2904602-2026-05-02",
-      "headline": "Blast the hell out of them or make a deal: Trump lays out stark choice for IranUS President Donald Trump has rejected Iran's latest proposal for talks, sharply framing Washington's options as either escalating militarily or pursuing a deal. While backchannel negotiations continue, the standoff persists over Iran's nuclear programme and control of the Strait of Hormuz."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/maharashtra-board-hsc-result-2026-direct-link-check-msbshse-class-12-marksheet-toppers-list-pass-percentage-mahahsscboard-in-hscresult-mkcl-org-2904603-2026-05-02",
-      "headline": "Live: Press conference to begin soonMaharashtra HSC 12th Result Live Updates: Maharashtra Board HSC Result 2026 is set to be declared today with students awaiting official confirmation on timing and access links. The MSBSHSE will first announce key highlights before activating the result link online. Students will be able to check their marks on the official websites,i.e., mahahsscboard.in and hscresult.mkcl.org."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/indigo-pilot-gives-warm-welcome-to-ashwini-vaishnav-jitendra-singh-on-delhi-flight-2904171-2026-05-01",
-      "headline": "Rajiv Rudy's warm welcome for Ashwini Vaishnaw, Jitendra Singh while piloting flightFormer Union Minister and IndiGo pilot Rajiv Pratap Rudy gave Union Ministers Ashwini Vaishnaw, Jitendra Singh and other political figures a special welcome on the Jammu-Delhi flight. A video of the announcement was shared by Northern Railways on X."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/delhi-gk-gathering-fashion-exchange-ditching-fast-fashion-2904428-2026-05-02",
-      "headline": "At this GK gathering, Delhi's best-dressed women are ditching fast fashionIn GK II, four women are hosting a 'vintage exchange' where nothing is bought or sold. Wondering what that is? Read here"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-598-01-05-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -295,32 +315,27 @@
       "headline": "Does Orry shower with Bisleri? His cheeky reply on influencer's reel sparks buzzOrry reacted with a cheeky comment to an influencer's reel claiming that a Bollywood actor bathes only in Bisleri water on set. His response sparked online speculation, amused reactions, and curiosity about the actor."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/niharika-vashisht-social-media-income-athletics-acl-rehab-2904598-2026-05-02",
-      "headline": "Train, post and repeat: A survival guide for India's up-and-coming athletesFor India's unsung athletes, fame is rare, and sponsorships are rarer. The ones you have never heard of are finding a new way to survive, one post at a time."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/rs-40-crore-retirement-fund-vs-india-salaries-harsh-mismatch-2904411-2026-05-02",
-      "headline": "Forget Rs 40 crore retirement fund, Indian students can't even save Rs 3 croreHandcrafted ByOur Editors India's Rs 40 crore retirement estimate by Sandeep Jethwani may be mathematically sound, but salary data tells a different story. With most graduates earning modest incomes and job stability still a concern, reports from PLFS, Unstop, and income surveys reveal a widening gap between what Indians earn and what they need to retire."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/tmc-moves-supreme-court-ec-rule-govt-staff-bengal-vote-counting-mamata-banerjee-bjp-2904461-2026-05-01",
-      "headline": "TMC goes to Supreme Court over EC's counting supervisor move, hearing todayThe TMC approached the Supreme Court against the Election Commission's decision to appoint only central government and PSU employees as counting supervisors and assistants for the May 4 vote count. The party sought an urgent hearing, which will take place on Saturday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/tmc-supreme-court-hearing-live-updates-trinamool-congress-mamata-banerjee-ec-bengal-staff-rule-vote-counting-2904610-2026-05-02",
-      "headline": "Live: No orders required, SC says concluding hearing on TMC plea against EC moveTMC SC Hearing Live Updates: The Supreme Court has begun hearing on Trinamool Congress plea challenging the Election Commission's directive mandating that counting supervisors and assistants for the May 4 vote counting be drawn from central government departments or Public Sector Undertakings (PSUs). Seeking urgent relief, the party's plea will be heard by a special bench comprising Justices PS Narasimha and Joymalya Bagchi. The challenge came amid heightened political tensions during the second phase of polling in West Bengal, with Chief Minister Mamata Banerjee alleging that \"observers from outside\" and police personnel unfamiliar with the state were being deployed in a manner that disadvantaged TMC workers. The controversy stems from a recent communication by the state's Additional Chief Electoral Officer, which stated that at least one official at every counting table must be from central services or a PSU. The TMC has argued that such a directive exceeds the authority of the Additional CEO and can only be issued by the Election Commission itself. Stay tuned for the latest updates."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hera-pheri-remake-rights-dispute-firoz-nadiadwala-fraud-complaint-2904493-2026-05-01",
-      "headline": "Producer Firoz Nadiadwala files fraud case over Hera Pheri rights, claims extortionFilm producer Firoz Nadiadwala has filed a fraud complaint in Mumbai over the copyright and remake rights of Hera Pheri. He has alleged an attempt to usurp his rights, extort money and disrupt his company's public listing."
+      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-elections-2026-bjp-alleges-wrongdoing-trinamool-congress-strongroom-opened-10-times-mamata-banerjee-2904608-2026-05-02",
+      "headline": "Strongroom opened at least 10 times: Now BJP alleges wrongdoing after TMCBJP leaders have complained to the Bidhannagar SDO over the alleged unauthorised opening of a strong room. The complaint has been followed by the suspension of six officials."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/thomas-cup-semifinals-live-streaming-india-vs-france-start-time-line-ups-2904657-2026-05-02",
+      "headline": "Can India beat giant-slayers France? All you need to know about Thomas Cup semis Thomas Cup 2026 semi-finals: India will have their work cut out on Saturday, May 2, as they take on giant-killers France in the semi-final of the Thomas Cup 2026. With a strong singles line-up, France will be up for the test but India will once again bank on Lakshya Sen, Ayush Shetty and Satwik-Chirag to step up and deliver the win."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/pep-guardiola-stockport-county-psg-bayern-manchester-city-everton-2904653-2026-05-02",
+      "headline": "PSG-Bayern, What a disaster game: Guardiola attends Stockport game, mocks UCL clash Pep Guardiola joked about skipping PSG vs Bayern's 9-goal thriller, calling it a \"disaster game\" as he instead watched Stockport County in League One. He also brushed off fixture congestion talk as Manchester City chase Arsenal in the Premier League title race."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-jos-inglis-joins-lsg-before-mi-clash-2904633-2026-05-02",
+      "headline": "Josh Inglis back for bottom-of-the-table LSG, boosts morale ahead of MI clash IPL 2026: Jos Inglis has reportedly rejoined Lucknow Super Giants before their clash with Mumbai Indians. His return comes as LSG battle poor form with Matthew Breetzke heading home for personal reasons."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/athletics/story/niharika-vashisht-social-media-income-athletics-acl-rehab-2904598-2026-05-02",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-delhi-capitals-beat-rajasthan-royals-record-chase-match-report-2904525-2026-05-01",
-      "headline": "Riyan Parag's heroics in vain as Delhi Capitals break the shackles with record chase IPL 2026, RR vs DC: Delhi Capitals snapped their three-match losing streak on Friday, beating the Rajasthan Royals by seven wickets in Jaipur after recording their highest run-chase in the history of the tournament."
+      "headline": "Riyan Parag's heroics in vain as Delhi Capitals break the shackles with record chaseIPL 2026, RR vs DC: Delhi Capitals snapped their three-match losing streak on Friday, beating the Rajasthan Royals by seven wickets in Jaipur after recording their highest run-chase in the history of the tournament."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-mi-ms-dhoni-rohit-sharma-suryakumar-yadav-viral-photo-2904532-2026-05-01",
-      "headline": "3 T20 World Cup winning captains in 1 frame: Dhoni, Rohit, Suryakumar reunite IPL 2026: MS Dhoni, Rohit Sharma and Suryakumar Yadav were photographed together during a practice session before the CSK vs MI match at Chepauk. The image drew attention as India's three T20 World Cup-winning captains head into IPL 2026 with injury and form concerns."
+      "headline": "3 T20 World Cup winning captains in 1 frame: Dhoni, Rohit, Suryakumar reuniteIPL 2026: MS Dhoni, Rohit Sharma and Suryakumar Yadav were photographed together during a practice session before the CSK vs MI match at Chepauk. The image drew attention as India's three T20 World Cup-winning captains head into IPL 2026 with injury and form concerns."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-madrid-open-final-youngest-atp-masters-1000-finalist-2904510-2026-05-01",
-      "headline": "Jannik Sinner surpasses Big 3 to create history with Madrid Open final berth Jannik Sinner continued his dominant 2026 form by defeating Arthur Fils 6-2, 6-4 to reach the Madrid Open final, becoming the youngest player ever to qualify for the final of all nine ATP Masters 1000 tournaments."
+      "headline": "Jannik Sinner surpasses Big 3 to create history with Madrid Open final berthJannik Sinner continued his dominant 2026 form by defeating Arthur Fils 6-2, 6-4 to reach the Madrid Open final, becoming the youngest player ever to qualify for the final of all nine ATP Masters 1000 tournaments."
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-trump-approves-iran-us-matches-after-infantino-confirmation-2904130-2026-05-01",
       "headline": "Trump backs Iran's 2026 World Cup entry in USA after FIFA president's confirmationDonald Trump said he was fine with Iran playing their 2026 World Cup matches in the United States after Gianni Infantino confirmed FIFA's position. The decision keeps a politically charged schedule intact despite Tehran's venue concerns and its delegation's absence from FIFA Congress."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-gt-vs-rcb-bhuvneshwar-kumar-purple-cap-team-first-2904113-2026-05-01",
-      "headline": "Not young anymore: Bhuvneshwar Kumar plays down Purple Cap milestone focuses on teamIPL 2026: Bhuvneshwar Kumar returned with figures of 3/28 against GT, taking his tally to 17 wickets from nine matches and regaining the Purple Cap as the tournament's leading wicket-taker."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-instagram-post-rcb-gujarat-titans-virat-kohli-banter-2904096-2026-05-01",
-      "headline": "After CSK jibe, Shubman Gill makes play bold dig at RCB with Virat Kohli pictureShubman Gill followed Gujarat Titans' win over Royal Challengers Bengaluru with an Instagram post praising Jason Holder and appearing to needle RCB. The post extended the night's playful edge, which also featured banter with Virat Kohli before the two embraced after the match."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rr-vs-dc-ipl-2026-riyan-parag-vaping-controversy-mitchell-starc-return-jaipur-2904091-2026-05-01",
-      "headline": "RR vs DC Preview: Time for Riyan Parag to step up amidst myriad of controversiesRR vs DC Preview: Riyan Parag faces mounting pressure in Jaipur as Rajasthan Royals seek stability, while Delhi Capitals arrive searching for inspiration, clarity and a much-needed spark."
     }
   ],
   "education": [
