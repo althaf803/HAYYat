@@ -103,6 +103,16 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/actor-producer-sudesh-kumar-dies-at-95-in-mumbai-prayer-meet-on-may-4-2905951-2026-05-03",
+      "headline": "Actor-producer Sudesh Kumar dies at 95 in Mumbai, prayer meet on May 4 Veteran actor and producer Sudesh Kumar died at 95 in Mumbai after health complications. He is survived by his wife and daughter. A prayer meet is scheduled for the late artiste on May 4."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rahul-roy-urges-fans-not-to-believe-fake-videos-seeking-money-in-his-name-2905478-2026-05-03",
+      "headline": "Rahul Roy urges fans not to believe fake videos seeking money in his name Rahul Roy asked viewers not to believe or engage with fake videos seeking money in his name. He clarified that he is safe, well cared for by his family and his lifestyle choices are personal."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/jaafar-jackson-reacts-to-bharatanatyam-fusion-tribute-to-michael-jackson-track-2905052-2026-05-03",
       "headline": "Viral: Jaafar Jackson reacts to Bharatanatyam fusion on Michael Jackson song Jaafar Jackson reacted to a viral Indian classical fusion dance video set to a Michael Jackson song. His comment on dancer Swetha Warrier's tribute reel drew wider attention online."
@@ -150,7 +160,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-jimmy-fallon-appearance-punjab-calgary-protesters-2904918-2026-05-03",
-      "headline": "Diljit stops Canada show, confronts pro-Khalistans: Jinne jhande dikhane... Diljit Dosanjh paused his concert in Calgary, Canada, to address pro-Khalistani protesters waving flags during his show. The singer asked those disrupting the show to leave the act aside."
+      "headline": "Diljit stops Canada show, confronts pro-Khalistanis: Jinne jhande dikhane... Diljit Dosanjh paused his concert in Calgary, Canada, to address pro-Khalistani protesters waving flags during his show. The singer asked those disrupting the show to leave the act aside."
     },
     {
       "sentiment": "positive",
@@ -186,16 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/priyadarshan-dismisses-tabus-bhooth-bangla-role-cut-buzz-denies-akshay-kumar-link-2904795-2026-05-02",
       "headline": "Factcheck: Tabu upset with Akshay, Priyadarshan for edited role in Bhooth Bangla? Bhooth Bangla director Priyadarshan has cleared the air over reports that Tabu was displeased with him and lead actor Akshay Kumar for alleged edits in her role. Read here what he said."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kiara-advani-maldives-trip-with-sidharth-malhotra-is-about-love-laughs-and-mother-duties-for-saraayah-2904744-2026-05-02",
-      "headline": "Kiara Advani shares sun-kissed Maldives moments with Sidharth, daughter Saraayah Kiara Advani's Maldives trip with Sidharth Malhotra is all about love, laughter and motherhood, as she shares family moments with daughter Saraayah. From beach time to reading sessions, the actor offers a glimpse into her life as a new mother."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-calgary-concert-death-remarks-trigger-fans-concern-2904736-2026-05-02",
-      "headline": "Diljit Dosanjh says I don't fear death at Canada concert, video sparks concern A video from Diljit Dosanjh's Canada concert captured him speaking about death, detachment and Punjab. His remarks drew concern online, as fans discussed trolling, pressure, and mental health."
     }
   ],
   "general news": [
@@ -222,7 +222,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-jimmy-fallon-appearance-punjab-calgary-protesters-2904918-2026-05-03",
-      "headline": "Diljit stops Canada show, confronts pro-Khalistans: Jinne jhande dikhane...Diljit Dosanjh paused his concert in Calgary, Canada, to address pro-Khalistani protesters waving flags during his show. The singer asked those disrupting the show to leave the act aside."
+      "headline": "Diljit stops Canada show, confronts pro-Khalistanis: Jinne jhande dikhane...Diljit Dosanjh paused his concert in Calgary, Canada, to address pro-Khalistani protesters waving flags during his show. The singer asked those disrupting the show to leave the act aside."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/story/asansol-strongroom-evm-security-row-sealed-envelope-phone-before-bengal-count-2905643-2026-05-03",
+      "headline": "Sealed envelope with phone seized outside Asansol strongroom, BJP cries foulOn the eve of the counting of votes in Bengal, a sealed envelope with documents and a switched-off phone was found in a vehicle on poll duty near the strongroom at Asansol Engineering College. The recovery triggered protests and a police probe."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/india-heatwave-2026-ac-boom-power-demand-climate-crisis-urban-heat-island-impact-climate-change-2904516-2026-05-03",
+      "headline": "India's AC dilemma: How it cools the heat and heats the planetThere lies a painful paradox at the heart of India's cooling crisis. The very machines helping people survive extreme heat also contribute to the warming, making that heat worse."
     },
     {
       "sentiment": "negative",
@@ -231,8 +241,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/india-heatwave-2026-ac-boom-power-demand-climate-crisis-urban-heat-island-impact-climate-change-2904516-2026-05-03",
-      "headline": "India's AC dilemma: How it cools the heat and heats the planetThere lies a painful paradox at the heart of India's cooling crisis. The very machines helping people survive extreme heat also contribute to the warming, making that heat worse."
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/iit-iim-nit-funding-3-percent-students-get-half-of-higher-education-budget-2904685-2026-05-03",
+      "headline": "Only 3% in IITs, IIMs, NITs but they take 50% of India's higher education budgetHandcrafted ByOur Editors A tiny elite in IITs, IIMs and NITs commands nearly half of India's higher education budget. The remaining 96% of students are left to navigate a vastly underfunded system spread across hundreds of institutions. This isn't just unequal spending, it's a pipeline that decides whose futures get priority."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/marco-rubio-dj-video-us-secretary-of-everything-spins-tracks-family-wedding-watch-2905347-2026-05-03",
+      "headline": "DJ Marco Rubio: Trump's 'Secretary of Everything' spins tracks at wedding. WatchThe visuals show Marco Rubio leaning over a laptop, one side of his headphones pressed to his ear as he concentrates on the track. Every so often, he glances at the DJ next to him and gives a quick signal, as guests drift towards the dance floor."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/impact-feature/story/godrej-industries-lays-out-2031-growth-ambitions-2903242-2026-04-29",
+      "headline": "Godrej Industries lays out 2031 growth ambitionsThe purpose statement, 'Crafting tomorrow since 1897', celebrates the Godrej Group's legacy while clearly positioning the new, refreshed Godrej Industries for the future."
     },
     {
       "sentiment": "positive",
@@ -241,13 +261,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/iit-iim-nit-funding-3-percent-students-get-half-of-higher-education-budget-2904685-2026-05-03",
-      "headline": "Only 3% in IITs, IIMs, NITs but they take 50% of India's higher education budgetHandcrafted ByOur Editors A tiny elite in IITs, IIMs and NITs commands nearly half of India's higher education budget. The remaining 96% of students are left to navigate a vastly underfunded system spread across hundreds of institutions. This isn't just unequal spending, it's a pipeline that decides whose futures get priority."
+      "url": "https://www.indiatoday.in/trending-news/story/men-rip-off-the-train-seat-covers-for-fun-in-viral-video-sparks-outrage-2905446-2026-05-03",
+      "headline": "Men rip off train seat covers for fun. Viral video sparks outrageA viral video showed a man ripping a train bench seat as another filmed him inside a moving coach. The clip drew angry reactions online."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sunday-special/story/rooftop-solar-panel-home-neighbour-effect-zero-bills-big-savings-pm-surya-ghar-muft-bijli-yojana-2904833-2026-05-03",
       "headline": "Zero electricity bill, credit for selling surplus: Neighbour's envy driving solar in IndiaHouseholds across India are turning to rooftop solar through an unusual mix of triggers. From Varanasi to Greater Noida to a village in Maharashtra, neighbours are inspiring each other to go solar. Backed by government subsidies, growing awareness, and most importantly, lower electricity bills, solar is now powering more middle-class households in India than ever."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/resort-politics-buzz-vijay-asks-tvk-winners-tomorrow-to-gather-amid-poaching-fears-2905011-2026-05-03",
+      "headline": "Vijay asks TVK winners to gather at resort after results amid poaching fearsAmid strong exit poll projections, Vijay has told winning TVK candidates to reach Panaiyur as soon as results are declared. The move reflects the party's effort to keep its elected members together after a candidate went missing during scrutiny."
     },
     {
       "sentiment": "negative",
@@ -256,8 +281,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/resort-politics-buzz-vijay-asks-tvk-winners-tomorrow-to-gather-amid-poaching-fears-2905011-2026-05-03",
-      "headline": "Vijay asks TVK winners to gather at resort after results amid poaching fearsAmid strong exit poll projections, Vijay has told winning TVK candidates to reach Panaiyur as soon as results are declared. The move reflects the party's effort to keep its elected members together after a candidate went missing during scrutiny."
+      "url": "https://www.indiatoday.in/lifestyle/society/story/reddit-or-chatgpt-who-gets-you-more-2904401-2026-05-03",
+      "headline": "Reddit or ChatGPT, who should you turn to for life advice?With Reddit and AI tools like ChatGPT becoming go-to sources for life advice, we explore which one people should turn to."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-598-01-05-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -271,8 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/ranveer-allahbadia-samay-raina-kapil-show-reunion-indias-got-latent-row-2905046-2026-05-03",
-      "headline": "Ranveer Allahbadia takes cheeky dig at past row after Kapil Sharma show. See postRanveer Allahbadia grabbed attention with his post after The Kapil show appearance, taking a cheeky dig at India's Got Latent row while also dedicating the moment to his late grandfather."
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/diet-coke-party-delhi-gen-z-alcohol-free-nightlife-shortage-2904752-2026-05-03",
+      "headline": "What made Delhiites spend thousands on a Diet Coke party?Handcrafted ByOur Editors A Diet Coke party at a happening club? Well..Delhi showed up, and how."
     },
     {
       "sentiment": "positive",
@@ -281,38 +311,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/society/story/reddit-or-chatgpt-who-gets-you-more-2904401-2026-05-03",
-      "headline": "Reddit or ChatGPT, who should you turn to for life advice?With Reddit and AI tools like ChatGPT becoming go-to sources for life advice, we explore which one people should turn to."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-598-01-05-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-fire-video-vivek-vihar-building-blaze-clip-shows-tragic-aftermath-watch-2904951-2026-05-03",
-      "headline": "Charred remains, blackened walls: Video reveals tragic aftermath of Delhi fireA video from inside the residential building shows the charred remains of the victims and the burnt interior of the structure. The bodies of five of the nine people killed in the blaze were recovered from the second floor of the building."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/godrej-industries-lays-out-2031-growth-ambitions-2903242-2026-04-29",
-      "headline": "Godrej Industries lays out 2031 growth ambitionsThe purpose statement, 'Crafting tomorrow since 1897', celebrates the Godrej Group's legacy while clearly positioning the new, refreshed Godrej Industries for the future."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/video-man-dragged-car-bonnet-two-kilometers-ranga-reddy-road-rage-accident-confrontation-driver-flees-2904985-2026-05-03",
-      "headline": "Video: Telangana man dragged on car bonnet for 2 km after accident, confrontationA car driver allegedly hit a two-wheeler in Meerpet and dragged a man on the bonnet while trying to flee. The incident, captured on video, has sparked outrage as police search for the absconding driver."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-peace-proposal-trump-signals-tehrans-new-plan-may-be-rejected-war-2904947-2026-05-03",
-      "headline": "Ball in US court, says Iran after Trump hints he may reject Tehran's new proposalIran has sent a new 14-point peace proposal to the United States via Pakistan. Trump said he would review it but suggested Tehran had not yet paid a big enough price."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-brij-bhushan-harassment-case-wrestler-says-asian-games-trials-2904990-2026-05-03",
-      "headline": "I was harassed by Brij Bhushan, I am one of the six victims: Vinesh PhogatOlympian Vinesh Phogat, a key face of the 2023 New Delhi protests, has identified herself as one of the six women harassed by Brij Bhushan Sharan Singh, alleging upcoming trials for Asian Games 2026 are rigged to block her comeback."
+      "url": "https://www.indiatoday.in/movies/story/ranveer-allahbadia-samay-raina-kapil-show-reunion-indias-got-latent-row-2905046-2026-05-03",
+      "headline": "Ranveer Allahbadia takes cheeky dig at past row after Kapil Sharma show. See postRanveer Allahbadia grabbed attention with his post after The Kapil show appearance, taking a cheeky dig at India's Got Latent row while also dedicating the moment to his late grandfather."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,21 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/india-doping-crisis-2036-olympics-bid-benjamin-cohen-ita-warning-2905953-2026-05-03",
+      "headline": "India must tackle doping crisis to host Olympics: International Testing Agency India must urgently reform its anti-doping system to strengthen its 2036 Olympics bid, with ITA chief Benjamin Cohen warning that testing lapses and weak governance remain major concerns."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/story/kkr-vs-srh-varun-chakravarthy-raghuvanshi-kolkata-knight-riders-win-hyderabad-2905950-2026-05-03",
+      "headline": "Spin twins Varun and Narine halt SRH juggernaut in Hyderabad as KKR hang on IPL 2026: Varun Chakravarthy and Sunil Narine spun SunRisers Hyderabad into submission, restricting them to 165 before Angkrish Raghuvanshi and Ajinkya Rahane completed a controlled chase. Three wins from three. KKR's unlikely revival has a heartbeat now."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-gt-vs-pbks-today-match-ahmedabad-2905472-2026-05-03",
+      "headline": "GT vs PBKS live: Punjab in trouble as Holder removes Wadhera GT (Gujarat) vs PBKS (Punjab) live score, IPL 2026: Punjab Kings (36/4 in 6.3 overs). Jason Holder has taken the wicket of Nehal Wadhera as Gujarat Titans are on top in their clash against the Punjab Kings."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-pv-sindhu-kaviya-maran-srh-vs-kkr-photos-2905279-2026-05-03",
@@ -359,17 +374,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-kris-srikkanth-plastic-captain-csk-vs-mi-18-off-23-2904989-2026-05-03",
-      "headline": "Hardik is a plastic captain: Ex-selector slams MI skipper's intent in CSK loss Kris Srikkanth tore into Hardik Pandya after Mumbai Indians' outing against Chennai Super Kings at Chepauk. The criticism centred on Pandya's 18 off 23 balls and CSK's method of tying him down through the middle overs."
+      "headline": "Hardik is a plastic captain: Ex-selector slams MI skipper's intent in CSK lossKris Srikkanth tore into Hardik Pandya after Mumbai Indians' outing against Chennai Super Kings at Chepauk. The criticism centred on Pandya's 18 off 23 balls and CSK's method of tying him down through the middle overs."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/vibhuti-effect-chess-players-india-gukesh-praggnanandhaa-vaishali-2904945-2026-05-03",
-      "headline": "The Vibhuti Effect: Why do India's chess prodigies swear by the sacred ash? Why India's chess prodigies carry an ancient ritual into the world's most cerebral arena, and what it's doing to their game."
+      "headline": "The Vibhuti Effect: Why do India's chess prodigies swear by the sacred ash?Why India's chess prodigies carry an ancient ritual into the world's most cerebral arena, and what it's doing to their game."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-mi-dressing-room-manoj-tiwary-csk-loss-2904959-2026-05-03",
-      "headline": "Has Hardik lost MI dressing room?EX-IND batter's big claim after CSK defeat Manoj Tiwary said Hardik Pandya appears to have lost the Mumbai Indians dressing room after the defeat to Chennai Super Kings. He said the side looked fundamentally unsettled, with limited backing for the captain and inconsistent performances damaging the campaign."
+      "headline": "Has Hardik lost MI dressing room?EX-IND batter's big claim after CSK defeatManoj Tiwary said Hardik Pandya appears to have lost the Mumbai Indians dressing room after the defeat to Chennai Super Kings. He said the side looked fundamentally unsettled, with limited backing for the captain and inconsistent performances damaging the campaign."
     },
     {
       "sentiment": "positive",
@@ -455,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-vs-dc-lockie-ferguson-backs-kyle-jamieson-sooryavanshi-celebration-2904750-2026-05-02",
       "headline": "Ferguson sees no wrong in Jamieson's wicket celebration of Vaibhav SooryvanshiIPL 2026: Lockie Ferguson defended Kyle Jamieson after the IPL cautioned him for his send-off to Vaibhav Sooryavanshi. The caution fed a wider debate over on-field aggression, while Ferguson also addressed Punjab Kings' bowling inconsistencies."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-india-squad-announcement-harmanpreet-kaur-2904754-2026-05-02",
-      "headline": "Radha, Yastika return in India's strong 15-member squad for Women's T20 World CupYastika Bhatia and Radha Yadav have returned as India named a strong 15-member squad for the Women's T20 World Cup and the T20I series against England. Kashvee Gautam and Amanjot Kaur missed out due to injuries. Nandani Sharma earned her maiden India call-up after her impressive showing for DC in WPL 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/matheesha-pathirana-kkr-vs-srh-selection-call-tim-southee-conditions-2904728-2026-05-02",
-      "headline": "Will Pathirana play for KKR against SRH? Bowling coach Southee revealsKolkata Knight Riders are yet to decide whether Matheesha Pathirana will play against Sunrisers Hyderabad. Tim Southee said the call will depend on conditions, overseas balance and matchday selection."
     }
   ],
   "education": [
