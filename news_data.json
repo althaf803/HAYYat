@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/onemi-tech-ipo-subscription-weak-day-2-brokerages-flag-lending-risks-2906704-2026-05-05",
+      "headline": "OnEMI Tech IPO far from fully booked; brokerage flags key risksOnEMI Technology Solutions' IPO remained underbooked on the second day, with weak retail and NII demand. The muted grey market premium and brokerage warnings have kept the issue in a cautious zone."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/nse-introduces-electronic-gold-receipts-to-digitise-gold-trading-2906556-2026-05-04",
       "headline": "NSE introduces electronic gold receipts to digitise gold tradingEach EGR is backed by real gold, ensuring that investors still own physical value, just without the need to store it themselves."
@@ -73,7 +78,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/onemi-technology-ipo-gmp-subscription-weak-demand-high-risk-investors-2906125-2026-05-04",
-      "headline": "OnEMI Technology IPO struggles with low demand, weak GMP: Why it's high-risk betOnEMI Technology Solutions' IPO opened to soft demand, with weak retail participation and a muted GMP. The response underlines investor caution around credit risk, partner dependence and the company's ongoing transition."
+      "headline": "OnEMI Technology IPO Day 2: Check latest subscription, GMP, listing detailsThe public issue was subscribed 0.63 times by the end of Day 2. While retail participation remained modest at 0.17 times, demand from qualified institutional buyers (QIBs) stood strong at 1.51 times, indicating confidence from large investors. The non-institutional investor (NII) segment was subscribed 0.53 times."
     },
     {
       "sentiment": "negative",
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/ai-investing-india-is-it-safe-to-trust-ai-stock-market-trading-apps-sebi-rules-2904962-2026-05-03",
       "headline": "AI is helping you invest. But should you trust it?From picking stocks to timing trades, AI is becoming your new investment guide. The real question is, should you trust it with your money?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/third-party-motor-insurance-claims-india-accident-victims-delayed-wait-years-2904665-2026-05-02",
-      "headline": "Mandatory but delayed: Why third-party motor insurance claims take years to settleHandcrafted ByOur Editors In the fourth story in our series Motor Mess, which looks at issues in motor insurance, we spoke to industry experts to understand why claims take years to settle."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-producer-reacts-to-vijays-election-win-fans-demand-cm-title-card-2906666-2026-05-04",
+      "headline": "Jana Nayagan producer reacts to Vijay's election win; fans demand CM title card Jana Nayagan producer Venkat K Narayana congratulated Vijay after the latter's political party, Tamilaga Vettri Kazhagam surged past 100 seats in Tamil Nadu. Narayana shared a statement on Vijay's performance in the election."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/prakash-raj-on-vijays-election-victory-society-is-fan-dominated-not-political-2906648-2026-05-04",
@@ -191,28 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/masterchef-australia-kanika-gadyok-uttapam-tribute-2906267-2026-05-04",
       "headline": "Uttapam on MasterChef Australia: Contestant's tribute to home wins hearts Indian-origin contestant Kanika Gadyok served uttapam with chutneys and sambar on MasterChef Australia. Her quick batter innovation and tribute turned a simple dish into a standout moment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/babil-khan-returns-to-shoot-after-mental-health-break-shares-gratitude-note-2906285-2026-05-04",
-      "headline": "Babil Khan returns to shoot after mental health break, shares gratitude note Babil Khan has returned to film sets after taking a break to focus on his mental health and personal well-being. The actor resumed shooting for his upcoming project and also shared a heartfelt message expressing gratitude to his fans."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bhabanipur-election-result-suvendu-adhikari-defeated-mamata-banerjee-reason-explained-2906579-2026-05-04",
-      "headline": "Why Mamata lost her safe seat Bhabanipur to BJP's Suvendu AdhikariBJP leader Suvendu Adhikari defeated Mamata Banerjee in Bhabanipur, the safe seat that sent the Trinamool Congress chief to the Assembly as the chief minister. The loss adds insult to injury even as the BJP decimated the TMC in the West Bengal Assembly election. These are the factors behind Mamata's loss in Bhabanipur."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/tamil-nadu-assembly-election-results-2026-live-updates-vote-counting-2906038-2026-05-04",
-      "headline": "Live: MK Stain concedes defeat, says DMK will work as exemplary OppositionTamil Nadu Assembly Election Results 2026 Live Updates: In an evolving historic shift in Tamil Nadu's political landscape, actor-turned-politician Vijay's TVK has emerged as the single-largest party in the Assembly elections, just falling short of a simple majority of 118 seats. Meanwhile, party chief Vijay won both Perambur and Tiruchirapalli. In a setback for Chief Minister MK Stalin, the DMK president lost in Kolathur. However, Udayanidhi Stalin won in Chepauk. Meanwhile, Congress expressed willingness to lend support to the TVK, if needed. Stay tuned to indiatoday.in for the latest updates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bjp-west-bengal-election-result-amit-shah-2014-vow-tmc-defeat-poll-win-viral-challenge-2906625-2026-05-04",
-      "headline": "12 years ago, Amit Shah made a promise to MamataThe BJP has comprehensively defeated the Trinamool Congress in West Bengal, ending its 15-year rule. The result caps a years-long grassroots push, and has revived a statement that BJP leader Amit Shah made in 2014, vowing to uproot Mamata Banerjee's party from Bengal."
+      "url": "https://www.indiatoday.in/india/story/bjp-led-nda-21-states-assam-west-bengal-indira-gandhi-congress-peak-narendra-mod-nehruvian-2906563-2026-05-04",
+      "headline": "BJP matches Congress's peak under Indira. Saffron surge from Kutch to KibithuWith the victory in West Bengal and Assam, the BJP-led NDA is governing 21 states and Union Territories. The spread matches its short-lived 2018 peak and equals the peak Congress reached under Indira Gandhi in the 1970s. The BJP now governs 72% of India's population."
     },
     {
       "sentiment": "positive",
@@ -221,8 +211,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/bjp-west-bengal-election-result-amit-shah-2014-vow-tmc-defeat-poll-win-viral-challenge-2906625-2026-05-04",
+      "headline": "12 years ago, Amit Shah made a promise to MamataThe BJP has comprehensively defeated the Trinamool Congress in West Bengal, ending its 15-year rule. The result caps a years-long grassroots push, and has revived a statement that BJP leader Amit Shah made in 2014, vowing to uproot Mamata Banerjee's party from Bengal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/story/election-results-2026-bengal-tamil-nadu-assam-kerala-puducherry-2905064-2026-05-04",
+      "headline": "BJP takes Bengal, TVK surge in Tamil Nadu, UDF back in Kerala, NDA sweep in AssamThe BJP will form its first government in West Bengal and has secured a third consecutive term in Assam. In Tamil Nadu, Vijay's TVK has marked a striking electoral debut, while in Kerala, the UDF has staged a comeback after a decade out of power."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/vijay-tamil-nadu-election-results-government-formation-options-aiadmk-2906224-2026-05-04",
       "headline": "The many choices before Vijay in Tamil Nadu. Who will he pick?Actor-turned-politician Vijay made a thunderous debut in Tamil Nadu, a state that has a long history of electing film stars as leaders. Vijay had promised change amidst the Dravidian duopoly. However, if the TVK fails to reach the halfway mark, what options does it have?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-elections-modi-bjp-campaign-identity-welfare-outreach-2906699-2026-05-05",
+      "headline": "PM Modi's high-voltage Bengal push blends scale, symbolism, and strategyThe BJP has centred its West Bengal election campaign on Narendra Modi's wide-ranging outreach across the state. The effort has turned the contest into a larger battle over identity, welfare and competing political narratives."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/tamil-nadu-assembly-election-results-2026-live-updates-vote-counting-2906038-2026-05-04",
+      "headline": "Live: MK Stain concedes defeat, says DMK will work as exemplary OppositionTamil Nadu Assembly Election Results 2026 Live Updates: In an evolving historic shift in Tamil Nadu's political landscape, actor-turned-politician Vijay's TVK has emerged as the single-largest party in the Assembly elections, just falling short of a simple majority of 118 seats. Meanwhile, party chief Vijay won both Perambur and Tiruchirapalli. In a setback for Chief Minister MK Stalin, the DMK president lost in Kolathur. However, Udayanidhi Stalin won in Chepauk. Meanwhile, Congress expressed willingness to lend support to the TVK, if needed. Stay tuned to indiatoday.in for the latest updates."
     },
     {
       "sentiment": "positive",
@@ -231,23 +241,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-assembly-election-results-2026-live-updates-vote-counting-2906041-2026-05-04",
-      "headline": "Live: Suvendu Adhikari says Bhabanipur loss is Mamata's retirement from politicsBengal Assembly Election Results 2026 Live Updates: The BJP, which has long set its sights on Bengal, appears to be on track for a breakthrough in what could mark a major political shift in the eastern state. The party has crossed the halfway mark of 147 seats and is now leading in over 170, well ahead of the Mamata Banerjee-led Trinamool Congress, which is around the 100 mark in early trends. Most importantly, the TMC's hold over the Presidency region appears to be slipping. The last time such a shift occurred under an incumbent government in Bengal, it marked the end of the Left's over three-decade rule. If these leads hold, it would signal a historic win for the BJP and a significant setback for the TMC, which has been in power in Bengal for the past 15 years."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/bengal-election-results-bjp-chief-minister-frontrunners-2906501-2026-05-04",
-      "headline": "After Bengal sweep, who will BJP pick as Chief Minister?After the BJP's decisive Bengal win, focus has shifted to who will step into Mamata Banerjee's shoes as chief minister. The choice will show whether the BJP prioritises Bengali identity, a woman leader or a seasoned organisational face."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-assembly-elections-results-rg-kar-rape-murder-case-biggest-silent-factor-women-voters-tmc-bjp-2905068-2026-05-04",
       "headline": "Did Mamata lose Bengal election on August 9, 2024, itself?Women, the force behind Mamata Banerjee, seem to have deserted the Trinamool Congress for the BJP. The RG Kar rape and murder hit society's conscience and no amount of dole would repair the hurt. That's evident in the results of the West Bengal Assembly election on Monday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bjp-led-nda-21-states-assam-west-bengal-indira-gandhi-congress-peak-narendra-mod-nehruvian-2906563-2026-05-04",
-      "headline": "BJP matches Congress's peak under Indira. Saffron surge from Kutch to KibithuWith the victory in West Bengal and Assam, the BJP-led NDA is governing 21 states and Union Territories. The spread matches its short-lived 2018 peak and equals the peak Congress reached under Indira Gandhi in the 1970s. The BJP now governs 72% of India's population."
+      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-assembly-election-results-2026-live-updates-vote-counting-2906041-2026-05-04",
+      "headline": "Live: BJP wins 200+ seats as Bengal and Bhabanipur slips through Mamata's fingersBengal Assembly Election Results 2026 Live Updates: The BJP, which has long set its sights on Bengal, appears to be on track for a breakthrough in what could mark a major political shift in the eastern state. The party has crossed the halfway mark of 147 seats and is now leading in over 170, well ahead of the Mamata Banerjee-led Trinamool Congress, which is around the 100 mark in early trends. Most importantly, the TMC's hold over the Presidency region appears to be slipping. The last time such a shift occurred under an incumbent government in Bengal, it marked the end of the Left's over three-decade rule. If these leads hold, it would signal a historic win for the BJP and a significant setback for the TMC, which has been in power in Bengal for the past 15 years."
     },
     {
       "sentiment": "positive",
@@ -256,13 +256,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-election-results-tmc-workers-attacked-post-poll-violence-bengal-bjp-mp-arjun-singh-urges-calm-2906566-2026-05-04",
-      "headline": "Cooch Behar to Asansol, TMC workers chased and attacked; BJP urges restraintPost-poll violence was reported in several parts of West Bengal, with local Trinamool Congress leaders chased and attacked. This came as the BJP routed the Mamata Banerjee-led party in the Assembly election. BJP leader Arjun Singh urged party workers to maintain calm."
+      "url": "https://www.indiatoday.in/elections/assembly/story/bengal-election-results-bjp-chief-minister-frontrunners-2906501-2026-05-04",
+      "headline": "After Bengal sweep, who will BJP pick as Chief Minister?After the BJP's decisive Bengal win, focus has shifted to who will step into Mamata Banerjee's shoes as chief minister. The choice will show whether the BJP prioritises Bengali identity, a woman leader or a seasoned organisational face."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/vijay-filmography-political-journey-thuppakki-to-jana-nayagan-2906546-2026-05-04",
       "headline": "Manifesting a mandate: Filmography of actor Vijay as the biography of CM VijayVijay's political entry feels organic, shaped over years through films that reflected social concerns, leadership, and reform, gradually transforming his screen persona into a credible real-life political identity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/elections/assembly/story/west-bengal-election-results-tmc-workers-attacked-post-poll-violence-bengal-bjp-mp-arjun-singh-urges-calm-2906566-2026-05-04",
+      "headline": "Cooch Behar to Asansol, TMC workers chased and attacked; BJP urges restraintPost-poll violence was reported in several parts of West Bengal, with local Trinamool Congress leaders chased and attacked. This came as the BJP routed the Mamata Banerjee-led party in the Assembly election. BJP leader Arjun Singh urged party workers to maintain calm."
     },
     {
       "sentiment": "positive",
@@ -273,11 +278,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/story/lotus-blooms-from-gangotri-to-gangasagar-pm-after-bjps-double-century-in-bengal-2906572-2026-05-04",
       "headline": "Bengal today is free from fear, has seen poriborton, says PM ModiPM Modi, dressed in a traditional Bengali-style dhoti, called the BJP's 'double century' in Bengal historic while warning of the strictest action against infiltrators."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/story/election-results-2026-bengal-tamil-nadu-assam-kerala-puducherry-2905064-2026-05-04",
-      "headline": "BJP takes Bengal, TVK surge in Tamil Nadu, UDF back in Kerala, NDA sweep in AssamThe BJP is all set to form its first government in West Bengal and secure a third straight term in Assam. Vijay's TVK has made a stunning debut in Tamil Nadu, while the UDF is going to make a comeback in Kerala after a decade."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,11 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rohit-sharma-mumbai-indians-vs-lucknow-super-giants-match-report-2906672-2026-05-04",
+      "headline": "Rohit Sharma roars back to keep Mumbai Indians alive in playoffs race IPL 2026, MI vs LSG: Rohit Sharma scored 84 off 44 balls as Suryakumar Yadav's Mumbai Indians beat Rishabh Pant's Lucknow Super Giants by six wickets on Monday, keeping their playoff hopes alive."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-india-broadcast-rights-reliance-disney-bid-rejected-2906649-2026-05-04",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ramakrishna-ghosh-ruled-out-ipl-2026-foot-fracture-csk-mi-debut-2905974-2026-05-03",
       "headline": "Ramakrishna Ghosh ruled out of IPL 2026, sustains foot fracture after IPL debutIPL 2026: CSK's injury troubles worsened as Ramakrishna Ghosh was ruled out of IPL 2026 with a foot fracture, ending the uncapped all-rounder's campaign just after his debut"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-wedding-danny-morrison-ipl-gt-vs-pbks-2905973-2026-05-03",
-      "headline": "Shubman, getting married? Danny Morrison's question leaves GT captain irritatedIPL 2026: Shubman Gill was left visibly irritated after commentator Danny Morrison asked him a personal question at the toss ahead of Gujarat Titans' clash against Punjab Kings. Here's what happened at the toss in Ahmedabad."
     }
   ],
   "education": [
