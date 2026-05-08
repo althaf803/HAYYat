@@ -200,6 +200,11 @@
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/elections/story/ttv-dhinakaran-files-police-complaint-against-tvk-over-forged-support-letter-allegation-2909005-2026-05-09",
+      "headline": "Dhinakaran moves police against Vijay's TVK over 'forged' MLA support letterThe latest move followed TVK releasing a video of Kamaraj allegedly writing a support letter backing the Vijay-led party, directly countering AMMK chief TTV Dhinakaran's earlier claim that a forged letter had been circulated in TVK's favour."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/vijay-gets-governors-nod-to-form-government-oath-at-11-am-tomorrow-2908879-2026-05-08",
       "headline": "Confusion over Vijay's oath as TVK submits only 116 signatures to GovernorTamil Nadu's post-poll drama took another twist as TVK chief Vijay appeared set to be sworn in as Chief Minister on Saturday, but the ceremony was delayed after Governor Rajendra Arlekar awaited a formal support letter from DMK ally, VCK, leaving TVK two short of the majority mark with 116 MLAs."
@@ -207,12 +212,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/elections/assembly/story/tamil-nadu-govenrment-formation-live-updates-new-cm-vijay-tvk-dmk-aiadmk-congress-bjp-governor-2908441-2026-05-08",
-      "headline": "Live: VCK says it will decide on backing TVK todayTamil Nadu Government Formation News Live Updates: Tamil Nadu's volatile post-election political situation has eased after the CPI, CPM and the VCK announced its support for Vijay-led TVK. With the TVK achieving the magic figure of 118 MLAs, he is all set to take oath at 11 am on May 9. However, there was a lot of drama before the Tamil Nadu governor okayed his claim to form the government. Earlier, DMK spokesperson TKS Elangovan said the party had not discussed any alliance with the AIADMK and would wait until May 10, the deadline reportedly given by the Governor, to see whether TVK chief Vijay can secure majority support. He indicated the DMK would consult allies only if alternative political arrangements become necessary. But AIADMK dismissed reports of a DMK-AIADMK understanding as \"just rumours.\" Meanwhile, VCK leader Sinthanai Selvan criticised TVK's approach to alliance-building, accusing some party functionaries of political arrogance and warning that opposition unity was essential to prevent what he described as BJP-backed Governor's rule. Congress MP Manickam Tagore also attacked the BJP, alleging attempts to delay the formation of a government despite what he claimed was a clear public mandate in favour of TVK. Stay tuned to IndiaToday.in for the latest updates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/ttv-dhinakaran-of-ammk-meets-governor-seeks-invite-for-aiadmk-govt-2908951-2026-05-08",
-      "headline": "TTV Dhinakaran of AMMK meets Governor, seeks invite for AIADMK govtTTV Dhinakaran met the Governor backing AIADMK's claim, alleging his lone MLA is missing amid suspected horse-trading, adding fresh tension as rival bids intensify in Tamil Nadu's government formation race."
+      "headline": "Live: Dhinakaran files forgery complaint against TVK at Chennai's Guindy Police StationTamil Nadu Government Formation News Live Updates: Tamil Nadu's volatile post-election political situation has eased after the CPI, CPM and the VCK announced its support for Vijay-led TVK. With the TVK achieving the magic figure of 118 MLAs, he is all set to take oath at 11 am on May 9. However, there was a lot of drama before the Tamil Nadu governor okayed his claim to form the government. Earlier, DMK spokesperson TKS Elangovan said the party had not discussed any alliance with the AIADMK and would wait until May 10, the deadline reportedly given by the Governor, to see whether TVK chief Vijay can secure majority support. He indicated the DMK would consult allies only if alternative political arrangements become necessary. But AIADMK dismissed reports of a DMK-AIADMK understanding as \"just rumours.\" Meanwhile, VCK leader Sinthanai Selvan criticised TVK's approach to alliance-building, accusing some party functionaries of political arrogance and warning that opposition unity was essential to prevent what he described as BJP-backed Governor's rule. Congress MP Manickam Tagore also attacked the BJP, alleging attempts to delay the formation of a government despite what he claimed was a clear public mandate in favour of TVK. Stay tuned to IndiaToday.in for the latest updates."
     },
     {
       "sentiment": "positive",
@@ -333,6 +333,11 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/kkr-ipl-2026-playoff-chances-after-delhi-capitals-win-2908990-2026-05-09",
+      "headline": "How KKR can qualify for playoffs after incredible comeback: Qualification Scenario IPL 2026, DC vs KKR: Ajinkya Rahane's Kolkata Knight Riders have more than a realistic chance to qualify for the playoffs after they beat the Delhi Capitals by 8 wickets on Friday in New Delhi."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-vs-gt-jason-holder-all-rounder-for-middle-order-fix-parthiv-patel-2908853-2026-05-09",
       "headline": "The Jason Holder effect: Gujarat Titans enjoying all-rounder's IPL 2026 surge IPL 2026: Parthiv Patel said Jason Holder's inclusion has changed Gujarat Titans' balance ahead of the Rajasthan Royals match. His all-round returns have stabilised the middle order and strengthened the bowling options."
     },
@@ -384,7 +389,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/alex-jimenez-bournemouth-investigation-defender-dropped-alleged-chats-minor-2908906-2026-05-08",
-      "headline": "Bournemouth player dropped after club probes alleged chats with minor AFC Bournemouth have left Alex Jimenez out of their squad after online posts prompted an internal investigation. The development comes at a key stage in the club's push for European qualification."
+      "headline": "Bournemouth player dropped after club probes alleged chats with minorAFC Bournemouth have left Alex Jimenez out of their squad after online posts prompted an internal investigation. The development comes at a key stage in the club's push for European qualification."
     },
     {
       "sentiment": "positive",
@@ -475,11 +480,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/delhi-capitals-vs-kkr-prithvi-shaw-return-ipl-playoff-push-2908545-2026-05-08",
       "headline": "Should DC roll the dice on Prithvi Shaw in their last-gasp IPL playoff push?Delhi Capitals need a spark in their last-gasp playoff push. But should that spark come from a returning Prithvi Shaw? Here is why DC might just roll the dice."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/lsg-vs-rcb-rishabh-pant-final-over-decision-digvesh-rathi-shahbaz-ahmed-2908541-2026-05-08",
-      "headline": "Rishabh Pant's final over dilemma: Why Digvesh was picked over Shahbaz AhmedLSG vs RCB: With 20 runs to defend, Rishabh Pant faced a huge final-over call between Shahbaz Ahmed and Digvesh Rathi. He backed mystery over experience, and the gamble paid off for LSG."
     }
   ],
   "education": [
