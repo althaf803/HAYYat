@@ -200,6 +200,11 @@
   ],
   "general news": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/modi-union-council-of-ministers-meeting-may-21-cabinet-reshuffle-speculation-2912000-2026-05-15",
+      "headline": "PM Modi to chair May 21 ministers' meet amid Cabinet reshuffle buzzPrime Minister Narendra Modi is likely to chair a full Council of Ministers meeting on May 21. The review comes amid intensifying speculation over a Cabinet expansion and reshuffle ahead of the government's first anniversary."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/petrol-diesel-price-hike-panic-buying-long-queues-india-petrol-pump-2911808-2026-05-14",
       "headline": "Strong buzz at petrol stations; staff expect stiff Rs 15 hike in fuel pricesPanic buying and long queues were witnessed at petrol pumps across several Indian cities amid fears of a sharp fuel price hike triggered by rising crude oil prices and tensions in West Asia. An India Today ground report found consumers rushing for full-tank refills, while some pumps in states like Rajasthan and Gujarat even displayed \"No Fuel\" and \"No Stock\" boards."
@@ -211,13 +216,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-a-bcci-squad-announcement-tilak-varma-captain-sri-lanka-tri-series-2911674-2026-05-14",
-      "headline": "Vaibhav Sooryavanshi in India colours as BCCI names squad for tri-seriesThe Indian Cricket Board has named the India A squad for tri-series against Sri Lanka A and Afghanistan A. Tilak Varma has been named as the captain of the 15-member squad."
+      "url": "https://www.indiatoday.in/education-today/story/high-level-meet-at-education-minister-dharmendra-pradhans-home-to-review-neet-retest-plan-2911991-2026-05-15",
+      "headline": "NEET-UG row: Dharmendra Pradhan chairs key meeting on re-exam, paper leakUnion Education Minister Dharmendra Pradhan chaired a late-night review meeting on the NEET-UG 2026 paper leak as the CBI widened its probe into alleged insider links with the NTA. Officials discussed a possible retest timeline and measures to prevent future leaks."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/neet-paper-leak-2026-news-whistleblower-rajasthan-sikar-udyog-nagar-police-station-nta-cbi-inquiry-2911600-2026-05-14",
       "headline": "The NEET-UG whistleblower who reached Sikar police station in the dead of nightA whistleblower alerted the NTA about the question paper leak, which led to the cancellation of the NEET-UG 2026 exam. The exam for medical aspirants was held across India on May 3. At 1.30 am on May 4, the whistleblower went to a police station in Sikar with the guess papers as evidence, but left abruptly. This is what happened."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-a-bcci-squad-announcement-tilak-varma-captain-sri-lanka-tri-series-2911674-2026-05-14",
+      "headline": "Vaibhav Sooryavanshi in India colours as BCCI names squad for tri-seriesThe Indian Cricket Board has named the India A squad for tri-series against Sri Lanka A and Afghanistan A. Tilak Varma has been named as the captain of the 15-member squad."
     },
     {
       "sentiment": "positive",
@@ -231,13 +241,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-cannes-troll-reply-instagram-comeback-wins-fans-2911908-2026-05-14",
-      "headline": "Troll says nobody noticed Alia at Cannes, actor gives epic replyAlia Bhatt replied to an Instagram troll after a Cannes clip claimed she was ignored by international paparazzi. Her quip drew praise from fans and kept the spotlight on her festival appearances."
+      "url": "https://www.indiatoday.in/world/story/trump-china-visit-news-xi-jinping-us-president-soft-tone-praise-beijing-iran-war-trade-deal-2911831-2026-05-14",
+      "headline": "Why China brings out a toned down TrumpTrump's tone just changed in Beijing, where China projects itself as an equal power centre that can hit back. From trade and rare earths to Iran and global markets, Beijing today holds key leverage that even Trump cannot ignore."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-china-visit-news-xi-jinping-us-president-soft-tone-praise-beijing-iran-war-trade-deal-2911831-2026-05-14",
-      "headline": "Why China brings out a toned down TrumpTrump's tone just changed in Beijing, where China projects itself as an equal power centre that can hit back. From trade and rare earths to Iran and global markets, Beijing today holds key leverage that even Trump cannot ignore."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-cannes-troll-reply-instagram-comeback-wins-fans-2911908-2026-05-14",
+      "headline": "Troll says nobody noticed Alia at Cannes, actor gives epic replyAlia Bhatt replied to an Instagram troll after a Cannes clip claimed she was ignored by international paparazzi. Her quip drew praise from fans and kept the spotlight on her festival appearances."
     },
     {
       "sentiment": "positive",
@@ -251,11 +261,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/mumbai-family-celebrates-son-55-exam-results-with-marksheet-themed-cake-2911676-2026-05-14",
-      "headline": "Mumbai family celebrates son's 55% exam results with marksheet-themed cakeMohammed Zaid's family was elated after his school exam results came out. Though he scored 55 percent, the family celebrated the occasion with a custom cake designed like a marksheet."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/uttar-pradesh/video/video-bareilly-man-blown-away-in-air-along-with-tin-shed-during-strong-storm-2911649-2026-05-14",
       "headline": "Video: Bareilly man, sent flying during violent storm, lives to tell the taleA man was blown away in the air along with a tin shed in Bareilly as a strong storm hit several parts of Uttar Pradesh on Wednesday."
     },
@@ -265,9 +270,19 @@
       "headline": "No foreign trips for a year for Delhi ministers in step with PM's appealPM's forex-saving push: Amid a global oil supply crunch and rising fuel prices, Prime Minister Narendra Modi has urged citizens and government departments to cut unnecessary expenditure and focus on savings. Stressing the need for economic resilience during a period of energy uncertainty, the Prime Minister called for prudent fuel consumption and the efficient use of resources to reduce the impact of the ongoing oil crisis on households and the broader economy. Following this, state governments and multiple departments have begun chalking out directives in this direction."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/mumbai-family-celebrates-son-55-exam-results-with-marksheet-themed-cake-2911676-2026-05-14",
+      "headline": "Mumbai family celebrates son's 55% exam results with marksheet-themed cakeMohammed Zaid's family was elated after his school exam results came out. Though he scored 55 percent, the family celebrated the occasion with a custom cake designed like a marksheet."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/ed-arrests-kolkata-dcp-santanu-sinha-in-alleged-extortion-case-after-questioning-him-2911945-2026-05-14",
       "headline": "ED arrests Kolkata DCP Santanu Sinha in alleged extortion caseThe ED suspects that Kolkata Police Deputy Commissioner Santanu Sinha Biswas was allegedly involved in running an extortion syndicate with the help of \"Sona Pappu\" and Jay Kamdar, the managing director of Sun Enterprise."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/food/story/beauty-of-odia-food-harsh-goenka-dalma-pakhala-bhat-chena-poda-besara-2910402-2026-05-13",
+      "headline": "Vikas Khanna, Ranveer Brar and now Harsh Goenka wowed by Odia flavoursOdia cuisine is one of the most underrated, but with time, it is slowly getting its due. The most recent acknowledgement came from industrialist Harsh Goenka."
     },
     {
       "sentiment": "positive",
@@ -276,23 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/food/story/beauty-of-odia-food-harsh-goenka-dalma-pakhala-bhat-chena-poda-besara-2910402-2026-05-13",
-      "headline": "Vikas Khanna, Ranveer Brar and now Harsh Goenka wowed by Odia flavoursOdia cuisine is one of the most underrated, but with time, it is slowly getting its due. The most recent acknowledgement came from industrialist Harsh Goenka."
+      "url": "https://www.indiatoday.in/world/story/trump-xi-beijing-visit-us-china-reset-taiwan-trade-iran-talks-2911995-2026-05-15",
+      "headline": "The real spectacle in Trump-Xi meet was not the ceremony \u2014 it was the chemistryTrump and Xi used a highly choreographed Beijing summit to project warmth and reopen dialogue. The display masked unresolved disputes over Taiwan, the Iran war and trade issues."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/law-news/story/truth-triumphs-arvind-kejriwal-who-boycotted-justice-sharma-after-judge-steps-away-from-liquor-policy-case-2911925-2026-05-14",
-      "headline": "Truth has triumphed: Arvind Kejriwal after judge transfers case to another benchArvind Kejriwal on Thursday said \"truth has triumphed\" after Delhi High Court judge Justice Swarna Kanta Sharma transferred the excise policy case to another bench following contempt proceedings against him and other AAP leaders over remarks targeting the judge."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mouni-roy-confirms-separation-from-husband-suraj-nambiar-2911843-2026-05-14",
-      "headline": "Mouni Roy, Suraj Nambiar announce separation after 4 years of marriageActor Mouni Roy released a statement on Thursday confirming her separation from husband Suraj Nambiar. The two have appealed to all to respect their privacy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/haji-ali-cargo-ship-sinks-near-oman-suspected-drone-attack-sailors-rescued-ministry-external-affairs-2911609-2026-05-14",
-      "headline": "Indian cargo ship sinks after drone strike near Oman, Delhi calls attack deplorableCargo ship Haji Ali was passing near Limah, off Oman's northern coast, at around 3:30 am on Wednesday when it was struck by an unidentified explosive object, suspected to be a drone or missile."
+      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-trade-rumours-shardul-thakur-2911998-2026-05-15",
+      "headline": "Shardul Thakur addresses Hardik Pandya's prolonged absence amid trade rumoursIPL 2026: Mumbai Indians seamer Shardul Thakur has addressed captain Hardik Pandya's prolonged absence from the side. Shardul responded to the trade rumours that have caught fire on social media."
     },
     {
       "sentiment": "positive",
@@ -301,8 +306,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/india-weather-may-15-2026-friday-delhi-heatwave-imd-forecast-monsoon-2911836-2026-05-14",
-      "headline": "Heatwave to make a comeback, mercury to inch closer to 42\u00b0C on FridayIndia is staring down a punishing heatwave on Friday, with Delhi temperatures set to climb to 42 degrees Celsius and heatwave conditions expected from Saturday."
+      "url": "https://www.indiatoday.in/india/law-news/story/truth-triumphs-arvind-kejriwal-who-boycotted-justice-sharma-after-judge-steps-away-from-liquor-policy-case-2911925-2026-05-14",
+      "headline": "Truth has triumphed: Arvind Kejriwal after judge transfers case to another benchArvind Kejriwal on Thursday said \"truth has triumphed\" after Delhi High Court judge Justice Swarna Kanta Sharma transferred the excise policy case to another bench following contempt proceedings against him and other AAP leaders over remarks targeting the judge."
     },
     {
       "sentiment": "positive",
@@ -311,6 +316,11 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-trade-rumours-shardul-thakur-2911998-2026-05-15",
+      "headline": "Shardul Thakur addresses Hardik Pandya's prolonged absence amid trade rumours IPL 2026: Mumbai Indians seamer Shardul Thakur has addressed captain Hardik Pandya's prolonged absence from the side. Shardul responded to the trade rumours that have caught fire on social media."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mumbai-indians-beat-punjab-kings-tilak-varma-dharamsala-report-2911993-2026-05-15",
@@ -364,7 +374,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/the-premier-league-weekly-title-race-transfer-drama-arteta-chelsea-united-2911835-2026-05-14",
-      "headline": "The Premier League Weekly: Dreams, doubts and drama in the final stretch Arsenal's title hopes are alive again as Mikel Arteta's side regain momentum, but the Premier League drama stretches far beyond the summit. From Chelsea's managerial uncertainty to Manchester United's transfer dilemmas, the intrigue keeps building."
+      "headline": "The Premier League Weekly: Dreams, doubts and drama in the final stretchArsenal's title hopes are alive again as Mikel Arteta's side regain momentum, but the Premier League drama stretches far beyond the summit. From Chelsea's managerial uncertainty to Manchester United's transfer dilemmas, the intrigue keeps building."
     },
     {
       "sentiment": "positive",
@@ -460,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pbks-vs-mi-preview-pitch-report-predicted-xis-dharamsala-shreyas-iyer-suryakumar-yadav-2911460-2026-05-14",
       "headline": "PBKS vs MI: Punjab Kings can't stop the rumours. They seek to stop the rotPBKS vs MI, IPL 2026 preview: Punjab Kings have answered the noise on social media, backed their players and drawn a line. Now, at a rain-soaked Dharamsala, the only statement that actually matters is the one they make on the field against Mumbai Indians on Thursday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/manchester-city-vs-crystal-palace-premier-league-title-race-arsenal-pressure-2911408-2026-05-14",
-      "headline": "City smash Palace to keep pressure on Arsenal in Premier League title raceManchester City breezed past Crystal Palace at home to keep pressure on Arsenal in the Premier League title race on Wednesday, May 13. City cut the gap to Arsenal to two points."
     }
   ],
   "education": [
