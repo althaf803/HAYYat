@@ -1,6 +1,31 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-end-lower-as-rupee-hits-record-low-inflation-concerns-2912272-2026-05-15",
+      "headline": "Sensex, Nifty slip as rupee hits record lowThe benchmark BSE Sensex fell 160.73 points, or 0.21%, to close at 75,237.99, while the NSE Nifty50 slipped 46.10 points, or 0.19%, to settle at 23,643.50."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/companies/story/jiostar-sues-zee-over-alleged-unauthorised-bollywood-film-broadcasts-2912267-2026-05-15",
+      "headline": "Reliance-Disney's JioStar sues Zee over alleged unauthorised film broadcasts: ReportJioStar has moved against Zee over alleged unauthorised telecasts of 12 Bollywood films. The clash adds to a widening rights battle between two major media companies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/maharashtra-cuts-jet-fuel-vat-to-7-percent-amid-rising-aviation-costs-2912262-2026-05-15",
+      "headline": "Maharashtra cuts VAT on jet fuel from 18% to 7% amid rising aviation costsFuel is one of the biggest expenses for airlines and accounts for nearly 35-40% of an airline's operating costs. The tax reduction is expected to lower refuelling costs at Mumbai airport, which is India's second-busiest airport after Delhi and handles around 15% of the country's air traffic."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/petrol-diesel-prices-may-rise-next-3-4-months-amid-brent-crude-surge-2912253-2026-05-15",
+      "headline": "Petrol, diesel prices could rise over next 3-4 months amid crude oil crisisThe Rs 3-per-litre fuel price hike may not be the last, with analysts warning that persistently high crude oil prices could trigger more petrol and diesel price increases over coming three to four months."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/commodities/story/rupee-hits-all-time-low-breaches-96-for-1st-time-against-us-dollar-2912254-2026-05-15",
+      "headline": "Rupee hits all-time low, breaches 96 for 1st time against US dollarThe rupee weakened 0.3% to 96.05 against the dollar, crossing its previous all-time low of 95.9575 touched in the previous session."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/petrol-dealers-allege-pressure-premium-fuel-push-after-rs-3-price-hike-omc-crisis-2912164-2026-05-15",
       "headline": "HPCL dealers allege pressure to push 'Power Petrol' amid fuel price hikePetrol dealers have alleged that state-run oil firms are pressuring them to prioritise premium fuel orders amid a fresh Rs 3 per litre hike. The claim has added to concerns over consumer choice and retail fuel availability during the West Asia-linked energy crisis."
@@ -38,7 +63,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/petrol-diesel-prices-increased-by-rs-3-delhi-rates-near-rs-100-mark-news-agency-pti-2912008-2026-05-15",
-      "headline": "Petrol, diesel prices hiked by Rs 3 nationwide; CNG also up in Delhi by Rs 2 Live UpdatesIndia had so far avoided a major increase in retail fuel prices despite surging global crude oil prices as a result of the West Asian conflict. However, speculation over another round of hikes had been building for days as global crude continued to climb."
+      "headline": "Petrol, diesel prices hiked by Rs 3 nationwide; CNG also up in Delhi by Rs 2  Live UpdatesIndia had so far avoided a major increase in retail fuel prices despite surging global crude oil prices as a result of the West Asian conflict. However, speculation over another round of hikes had been building for days as global crude continued to climb."
     },
     {
       "sentiment": "positive",
@@ -74,38 +99,38 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/china-shows-interest-in-us-oil-after-trump-xi-talks-on-iran-and-strait-of-hormuz-2911692-2026-05-14",
       "headline": "China shows interest in US oil after Trump-Xi talks on Iran and Strait of HormuzAccording to a White House readout, Trump and Xi agreed that the Strait of Hormuz should be reopened to support global energy needs. The waterway has effectively remained closed since the start of the US and Israel conflict with Iran."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-closing-bell-sensex-ends-790-points-higher-nifty-above-23600-it-stocks-tumble-rupee-lower-2911640-2026-05-14",
-      "headline": "Sensex ends 790 points higher, Nifty above 23,600; IT stocks tumbleThe S&P BSE Sensex surged 789.74 points, or 1.06%, to close at 75,398.72, while the NSE Nifty50 gained 277 points, or 1.18%, to settle at 23,689.60."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-why-govt-employees-want-da-merged-into-basic-pay-2911633-2026-05-14",
-      "headline": "8th Pay Commission: Why government employees want DA merged into basic payEmployee unions have requested the 8th Pay Commission to absorb Dearness Allowance (DA) into basic pay. The move could alter salary calculations, allowances, pensions and retirement benefits for lakhs of employees."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/re-kyc-problem-india-bedridden-man-bank-account-access-issue-2911625-2026-05-14",
-      "headline": "Bedridden, but asked to visit bank for re-KYC? Why this keeps happening in IndiaMany customers complain that despite digital infrastructure existing on paper, some branches still insist on physical presence, hard-copy paperwork, or repeated document submissions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-update-employee-body-pushes-for-50-guaranteed-pension-and-more-2911592-2026-05-14",
-      "headline": "8th Pay Commission update: Employee body pushes for 50% guaranteed pension and moreAs discussions about the 8th Pay Commission continue, a key employee body has put forward a set of demands aimed at improving retirement security. At the centre of it is a proposal for an assured pension under the National Pension System (NPS)."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/india-seeks-us-waiver-extension-for-russian-crude-imports-2911578-2026-05-14",
-      "headline": "India seeks extension of US waiver on Russian oil amid Iran conflict: ReportThe waiver, initially approved by the US in March and later expanded through an authorisation valid until May 16, allowed Indian refiners to continue receiving already-loaded Russian cargoes."
     }
   ],
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/how-cannes-film-festival-became-india-favourite-fashion-runway-2911699-2026-05-15",
+      "headline": "Fashion first, cinema later: How Cannes became India's favourite runway From couture chaos to celebrity frenzy, Cannes 2026 has reignited an old debate in India. Is the world's most prestigious film festival still about cinema, or has the red carpet stolen the spotlight completely?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/jiostar-vs-zee-alleged-unauthorised-bollywood-film-broadcast-rights-dispute-2912278-2026-05-15",
+      "headline": "JioStar takes legal action against Zee over unauthorised telecast of Bollywood films In a 120-page plea, JioStar alleged that Zee Entertainment Enterprises broadcast 12 distinct films nearly 20 times, including several blockbusters starring Shah Rukh Khan and Aamir Khan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/zakir-khan-meets-openai-ceo-sam-altman-the-crossover-leaves-internet-amused-2912270-2026-05-15",
+      "headline": "Zakir Khan meets OpenAI CEO Sam Altman, calls it 'desi pull in Silicon Valley' Zakir Khan met OpenAI chief Sam Altman at his San Francisco home and shared photos from the visit. The unexpected crossover quickly drew online attention, even as Khan remains away from regular touring."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/karuppu-review-suriya-rj-balaji-nostalgic-amman-films-2912258-2026-05-15",
+      "headline": "Karuppu review: A nostalgic but uneven ride with Suriya at his bestRelease Date:Fri May 15, 2026 Karuppu movie review: Director RJ Balaji's Karuppu, starring Suriya, Trisha and himself, is a fantasy courtroom drama that exposes how corruption is deeply ingrained in the system. While the film taps into a familiar idea, it doesn't capitalise and use it to its full potential."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kamal-haasan-cheers-brother-suriya-after-karuppu-release-2912246-2026-05-15",
+      "headline": "Kamal Haasan cheers 'brother' Suriya after Karuppu release Kamal Haasan congratulated Suriya, RJ Balaji and the Karuppu team after the film finally reached theatres today. The film, which was scheduled to hit theatres on May 14, also stars Trisha Krishnan."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/dhurandhar-the-revenge-jiohotstar-premiere-june-4-30-minute-pre-show-2912249-2026-05-15",
-      "headline": "Dhurandhar 2 on OTT: Ranveer's film to premiere in June with a twist. Check date Ranveer Singh's Dhurandhar: The Revenge will premiere on JioHotstar on June 4 with a 30-minute pre-show from 7 pm. The platform says viewers will see the film in its original and unfiltered form before wider subscriber access begins on June 5."
+      "headline": "Dhurandhar 2 on OTT: Ranveer's film to premiere in June with a twist. Check date Ranveer Singh's Dhurandhar: The Revenge is set to premiere on JioHotstar on June 4 with a 30-minute pre-show from 7 pm. The platform says viewers will see the film in its original and unfiltered form before wider subscriber access begins on June 5."
     },
     {
       "sentiment": "positive",
@@ -171,58 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/elon-musk-slams-christopher-nolan-over-lupita-nyongo-helen-of-troy-casting-2912076-2026-05-15",
       "headline": "Elon Musk says Christopher Nolan cast Lupita Nyong'o as Helen of Troy for awards Elon Musk has criticised Christopher Nolan's casting of Lupita Nyong'o as Helen of Troy in The Odyssey. His posts on X have amplified an online argument over race, beauty and interpretation in the film."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/rasika-dugal-missing-mainstream-offers-happy-to-do-song-dance-number-2912064-2026-05-15",
-      "headline": "Rasika Dugal on missing mainstream offers: Happy to do song-and-dance number Actor Rasika Dugal said she never received real mainstream Hindi film offers, though she would have gladly done a song-and-dance film. She also expressed that women-led stories can draw audiences and that writing for female characters is improving."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/saif-ali-khan-shares-how-fatherhood-changed-his-view-of-long-work-shifts-2912046-2026-05-15",
-      "headline": "Saif Ali Khan shares how fatherhood changed his view of long work shifts Actor Saif Ali Khan said fatherhood has made him more conscious of giving time to his family while discussing Kartavya. He said the film explores a dark moral conflict between conscience, duty and family."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/too-long-too-complex-too-tiring-what-went-wrong-with-splitsvilla-x6-2911655-2026-05-15",
-      "headline": "Too long, too complex, too tiring: What went wrong with Splitsvilla X6? As MTV Splitsvilla X6 heads into its finale, the season's Pyaar Ya Paisa twist has drawn mixed fan reactions. Viewers say prolonged episodes and game-heavy turns diluted the romance that defines the show."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/karuppu-release-suriya-film-opens-after-one-day-delay-over-rs-50-crore-dues-2912034-2026-05-15",
-      "headline": "Suriya's Karuppu premieres with one-day delay, team apologises for release chaos Suriya's Karuppu released in theatres on May 15 after a one-day delay caused by financial issues. The postponement led to cancelled shows, apologies from the team and relief for waiting fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/james-bond-search-begins-amazon-mgm-007-movie-auditions-daniel-craig-exit-2912028-2026-05-15",
-      "headline": "Who could be the next James Bond? Makers share casting update The hunt for the next James Bond has entered an active casting phase, with auditions now underway. The move signals real momentum on the next 007 film after years of speculation following Daniel Craig's exit."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/law-news/story/big-ruling-on-bhojshala-dispute-case-mp-high-court-says-site-was-sanskrit-learning-centre-2912244-2026-05-15",
-      "headline": "MP High Court declares disputed Bhojshala site as temple of goddess SaraswatiThe high court observed that the religious character of the site is that of Bhojshala, identified as a temple of Goddess Vagdevi Saraswati."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/commodities/story/rupee-hits-all-time-low-breaches-96-for-1st-time-against-us-dollar-2912254-2026-05-15",
-      "headline": "Rupee hits all-time low, breaches 96 for 1st time against US dollarThe rupee weakened 0.3% to 96.05 against the dollar, crossing its previous all-time low of 95.9575 touched in the previous session."
+      "headline": "Disputed Bhojshala site is temple of Goddess Saraswati: Madhya Pradesh High CourtThe High Court ruled Bhojshala's religious character as a Saraswati temple, ended the shared worship arrangement, directed ASI to oversee preservation, and suggested separate land for a mosque."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/india-uae-agreements-modi-visit-defence-pact-energy-deals-usd-5-billion-investment-2912211-2026-05-15",
-      "headline": "Oil reserves to LPG supply: PM's short trip to UAE brings big returns for IndiaIndia and the UAE signed key defence, energy and maritime agreements and announced USD 5 billion in investments amid regional geopolitical uncertainty."
+      "headline": "Oil reserves to LPG supply: PM's 2.5-hour UAE trip brings big returns for IndiaIndia and the UAE signed key defence, energy and maritime agreements and announced USD 5 billion in investments amid regional geopolitical uncertainty."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/neet-ug-2025-paper-leak-sikar-suspects-linked-to-maharashtra-network-2912097-2026-05-15",
       "headline": "Rajasthan family at centre of NEET leak row had obtained 2025 paper as well: SourcesInvestigators found that all five children of the Biwal family allegedly received the NEET 2025 paper before the exam, while Vikas Biwal, son of alleged kingpin Mangilal, is accused of helping circulate the leaked paper after Rs 65 lakh was allegedly paid to procure it."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kartavya-review-saif-ali-khan-shines-in-netflix-thriller-that-needed-more-rage-2912148-2026-05-15",
-      "headline": "Kartavya review: Saif Ali Khan elevates a caste-crime thriller that plays too safeRelease Date:Fri May 15, 2026Actor Saif Ali Khan's Kartavya turns a small-town murder probe into a study of caste, crime and duty. The film's ideas land, but its soft-edged execution blunts the force of its anger."
     },
     {
       "sentiment": "positive",
@@ -232,42 +222,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/history-of-it/story/gold-news-price-today-rbi-1991-pledge-reserves-forex-india-sent-england-financial-default-2911999-2026-05-15",
-      "headline": "The 1991 RBI secret op that flew 47,000 kg of gold out of IndiaWhen India faced a balance-of-payments crisis in the late 1980s and early 1990s, the Reserve Bank of India (RBI) in 1991 airlifted nearly 47,000 kg of gold to England to raise a $405-million emergency loan and prevent a sovereign default. The shipment, carried out in secrecy and under tight security, was one of the defining moments that paved the way for India's economic reforms."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/iran-war-russia-india-mediator-role-pakistan-brics-summit-2912248-2026-05-15",
-      "headline": "Iran war: Russia backs India as mediator amid Pak credibility questionsRussia suggested India as a potential long-term mediator between Iran and the US. The pitch came as Pakistan's credibility in facilitating any peace talks faced questions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-china-visit-news-global-power-xi-jinping-us-iran-war-middle-east-geopolitics-2911924-2026-05-15",
-      "headline": "China says will work with US as equals. Is Beijing more equal than others?China's repeated emphasis on 'equality, respect, and mutual benefit' signals that Beijing no longer wants to be treated as a rival to be contained, but as an equal power centre shaping the global order. The lavish welcome for Trump, amid the Iran war and deep strategic tensions, reflected Beijing's confidence that the world is no longer unipolar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/neet-re-test-on-june-21-raises-big-questions-on-scale-security-and-readiness-2912234-2026-05-15",
-      "headline": "NEET re-exam in 37 days: Can govt pull off India's biggest test reset in time?The NEET UG 2026 re-exam has been scheduled for June 21, leaving just over a month to reset a nationwide exam for 22 lakh students. While the government has promised tighter security and smoother logistics, key questions remain around manpower, execution, and restoring trust after the paper leak controversy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/neet-ug-2026-paper-leak-re-exam-date-nta-sets-21-june-for-fresh-test-after-cancellation-key-details-schedule-all-you-need-to-know-2912082-2026-05-15",
-      "headline": "Live: Govt admits breach, June 21 re-exam set, AAP flags student panicNEET UG 2026 Re-Examination Live Updates: The May 3 NEET UG 2026 exam was cancelled to protect students' interests following paper leak allegations, Union Education Minister Dharmendra Pradhan said, adding that the government remains committed to fighting the \"exam mafia.\" He made the remarks during a national briefing on the controversy surrounding the exam. Meanwhile, the National Testing Agency (NTA) has announced a revised schedule, setting June 21 as the date for the re-examination. The decision comes after the earlier test was scrapped amid allegations of irregularities and an ongoing investigation. Over 22 lakh medical aspirants across the country will now have to appear for the fresh exam, which authorities have assured will be conducted under tighter security and improved transparency measures. Follow the latest updates on IndiaToday.in."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-news-live-updates-strait-of-hormuz-blockade-ceasefire-violation-middle-east-crisis-2911794-2026-05-14",
-      "headline": "Live: UAE ramps up pipeline plans to bypass Strait of HormuzUS-Israel-Iran War Updates: Amid boiling tensions over the Middle East conflict, Iranian Foreign Minister Abbas Araghchi criticised the US and Israel at the BRICS foreign ministers' meeting in New Delhi, accusing both countries of \"expansionism and warmongering\" and warning that instability in the Middle East would become a \"lose-lose proposition for all sides\". Araghchi also accused the UAE of direct involvement in attacks against Iran and urged Abu Dhabi to reconsider its \"alliance with Israel\". The comments came as tensions continued to rise across the region. A Hezbollah drone strike wounded several Israeli civilians near the Lebanon border, while Israeli air raids continued across southern Lebanon ahead of planned talks between Lebanese and Israeli officials in the US. Meanwhile, diplomatic efforts to end the conflict showed limited signs of movement. US Vice President JD Vance said progress was being made in negotiations with Iran as President Donald Trump met Chinese President Xi Jinping in Beijing. The White House later said both leaders agreed on the need to reopen the Strait of Hormuz to ensure the free flow of global energy supplies. Araghchi said the waterway remained open for commercial shipping, but only for vessels cooperating with Iranian authorities. Separately, the UK Maritime Trade Operations Centre reported that a commercial ship near Fujairah in the UAE had been seized and was heading towards Iranian waters. Stay with IndiaToday.in for the latest updates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/shobhaa-des-brutal-cannes-commentary-alia-bhatt-gets-critique-urvashi-rautela-gets-love-2912115-2026-05-15",
-      "headline": "Shobhaa De's brutal Cannes commentary: Alia gets critique, Urvashi gets loveShobhaa De ripped into Indian celebrities' Cannes appearances in a blunt video commentary. Her remarks sharpened the debate over whether the festival is becoming more brand-driven than cinema-led."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/there-was-a-breach-in-chain-of-command-government-takes-responsibility-education-minister-on-neet-paper-leak-2912127-2026-05-15",
-      "headline": "Breach in chain of command: Education Minister owns up to NEET paper leak lapseSpeaking at a press conference on May 15, the Education Minister acknowledged a \"breach in the chain of command\" and said the government was taking responsibility for the NEET paper leak controversy."
+      "headline": "Why India sent 47,000 kg of gold to UK in 1991When India faced a balance-of-payments crisis in the late 1980s and early 1990s, the Reserve Bank of India (RBI) in 1991 airlifted nearly 47,000 kg of gold to England to raise a $405-million emergency loan and prevent a sovereign default. The shipment, carried out in secrecy and under tight security, was one of the defining moments that paved the way for India's economic reforms."
     },
     {
       "sentiment": "positive",
@@ -276,18 +231,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bengal-finance-minister-economist-sanjeev-sanyal-nandigram-bypoll-2912144-2026-05-15",
-      "headline": "Advisor to PM in race for Bengal Finance Minister's post, via NandigramEconomist Sanjeev Sanyal has emerged as the leading contender for Bengal's finance portfolio. The buzz has grown amid speculation that the Suvendu Adhikari-led government lacks a strong finance hand to steer Bengal's economy."
+      "url": "https://www.indiatoday.in/education-today/story/there-was-a-breach-in-chain-of-command-government-takes-responsibility-education-minister-on-neet-paper-leak-2912127-2026-05-15",
+      "headline": "Breach in chain of command: Education Minister owns up to NEET paper leak lapseSpeaking at a press conference on May 15, the Education Minister acknowledged a \"breach in the chain of command\" and said the government was taking responsibility for the NEET paper leak controversy."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/neet-ug-paper-leak-iim-ahmedabad-2003-cat-mba-2004-retest-mastermind-lrdi-question-2910714-2026-05-15",
-      "headline": "When IIMs took to academic roasting with paper-leak questions after CAT cancellationMonths after the 2003 CAT question paper's leak forced the cancellation of the premier exam, the IIMs returned with a re-test featuring questions that mirrored the mechanics of the scandal itself. The now-legendary 'mastermind' CAT question is remembered by CAT aspirants as a rare moment which many call 'academic roasting'."
+      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-adopts-virtual-hearings-2-day-wfh-urges-judges-to-carpool-after-pms-save-fuel-push-2912323-2026-05-15",
+      "headline": "SC adopts virtual hearings, 2-day WFH, urges judges to carpool amid save fuel pushSupreme Court adopts virtual hearings, 2-day WFH, urges judges to carpool after PM's save fuel push"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/israel-news-dog-rape-palestinian-prisoners-in-idf-news-hamas-war-gaza-nicholas-kristof-nyt-opinion-2912177-2026-05-15",
+      "headline": "Can dogs penetrate humans? NYT op-ed on rape of Palestinians by IDF sparks outrageWhat began as a disturbing opinion piece by Nicholas Kristof in The New York Times has now spiralled into a global debate. In his piece in the NYT, Kristof alleges the use of dogs to rape Palestinian prisoners by Israeli forces. Amid the repulsion it has triggered, experts are debating if human penetration by dogs is biologically feasible."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/kolkata-rg-kar-rape-murder-case-suvendu-adhikari-suspends-three-ips-officers-2912280-2026-05-15",
+      "headline": "Bengal CM Suvendu Adhikari suspends ex-top Kolkata cop, 2 others over RG KarSuvendu Adhikari announced the suspension of three IPS officers over alleged lapses in the RG Kar case. The move follows continued questions over the investigation and the victim family's demand for accountability."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/southwest-monsoon-to-enter-india-early-likely-to-hit-kerala-on-may-27-2912235-2026-05-15",
-      "headline": "Rain coming: Southwest monsoon to enter India, hit Kerala on May 27The forecast carries a margin of error of plus or minus four days, meaning the monsoon could arrive anywhere between May 22 and May 30."
+      "url": "https://www.indiatoday.in/india/story/fuel-price-hike-iran-war-energy-crisis-india-coal-gasification-scheme-push-syngas-urea-lng-synthetic-gas-2912150-2026-05-15",
+      "headline": "To turn coal into much-needed gas and fertiliser, India promises Rs 37,500 croreAs global energy shocks have exposed India's import vulnerabilities, New Delhi is betting big on coal gasification to turn its vast domestic reserves into fuels, fertilisers and chemicals. India has coal reserves that can last 200 years. The Modi government this week approved a Rs 37,500-crore scheme to promote gasification projects."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/petrol-diesel-prices-may-rise-next-3-4-months-amid-brent-crude-surge-2912253-2026-05-15",
+      "headline": "Petrol, diesel prices could rise over next 3-4 months amid crude oil crisisThe Rs 3-per-litre fuel price hike may not be the last, with analysts warning that persistently high crude oil prices could trigger more petrol and diesel price increases over coming three to four months."
     },
     {
       "sentiment": "positive",
@@ -296,31 +266,91 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rs-3-fuel-price-hike-omc-recovery-more-rises-iocl-bpcl-hpcl-iran-war-hormuz-choked-energy-crisis-2912141-2026-05-15",
-      "headline": "Hiked only by Rs 3, by how much can petrol, diesel prices go up in coming weeks?The Rs 3 per litre increase in petrol and diesel prices in India is seen as a 'modest' hike by experts. They say more rounds of price increases could be on the way. By how much will petrol and diesel prices go up by? This is what experts predict."
+      "url": "https://www.indiatoday.in/science/story/southwest-monsoon-to-enter-india-early-likely-to-hit-kerala-on-may-27-2912235-2026-05-15",
+      "headline": "Rain coming: Southwest monsoon to enter India, hit Kerala on May 27The forecast carries a margin of error of plus or minus four days, meaning the monsoon could arrive anywhere between May 22 and May 30."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/mega-tsunami-six-times-the-size-of-qutub-minar-hit-alaska-nobody-knew-it-happened-2912145-2026-05-15",
-      "headline": "Mega tsunami taller than Qutub Minar hit Alaska. No one knew it happenedScientists reconstructed a 481-metre tsunami that struck Alaska's Tracy Arm Fjord after a huge landslide. The near-miss event highlights how glacier retreat can destabilise slopes and trigger extreme waves."
+      "url": "https://www.indiatoday.in/india/story/chabahar-port-india-iran-abbas-araghchi-us-war-sanctions-2912307-2026-05-15",
+      "headline": "Golden gate to Central Asia: Iran urges India not to abandon Chabahar PortIranian Foreign Minister Abbas Araghchi said Chabahar Port remains a key symbol of India-Iran cooperation and urged Delhi to continue investing in it despite US sanctions."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/ranveer-singh-dhurandhar-2-streams-uncut-on-netflix-us-here-is-what-is-different-2912095-2026-05-15",
-      "headline": "Ranveer Singh's Dhurandhar 2 streams uncut on Netflix US. Here's what is differentDhurandhar: The Revenge has begun streaming on Netflix internationally in a raw and uncut version with longer, more explicit scenes. The release has drawn attention online, with viewers comparing its restored violence and uncensored dialogue to the theatrical cut."
+      "url": "https://www.indiatoday.in/india/law-news/story/cji-surya-kant-supreme-court-remarks-activists-lawyers-unemployed-2912311-2026-05-15",
+      "headline": "Unemployed youths become parasites, cockroaches, attack system: CJI Surya KantDuring a Supreme Court hearing, Justice Surya Kant likened some unemployed activists to \"cockroaches\" while rebuking a lawyer seeking Senior Advocate designation. The bench questioned the lawyer's posts, warned it could cancel any designation, and raised doubts over lawyers' degrees."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-a-call-up-bcci-patience-over-hype-rr-ipl-2026-2912037-2026-05-15",
-      "headline": "Why has BCCI picked Vaibhav Sooryavanshi for India A and not India15-year-old Vaibhav Sooryavanshi has earned his maiden India A call-up for the tour of Sri Lanka in June following his sensational performances for Bihar, India U-19 and the Rajasthan Royals in the Indian Premier League."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mera-lyari-pakistans-reply-to-dhurandhar-pulled-from-theatre-after-poor-opening-2911878-2026-05-14",
+      "headline": "Pak's reply to Dhurandhar, Mera Lyari, sells just 22 tickets, pulled from hallsPakistan's much-hyped film Mera Lyari, sold only 22 tickets upon release and was reportedly pulled from many theatres on its first day. The film was touted as Pak's reply to India's Dhurandhar films."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/commodities/story/rupee-hits-all-time-low-breaches-96-for-1st-time-against-us-dollar-2912254-2026-05-15",
+      "headline": "Rupee hits all-time low, breaches 96 for 1st time against US dollarThe rupee weakened 0.3% to 96.05 against the dollar, crossing its previous all-time low of 95.9575 touched in the previous session."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/satya-nadella-reveals-microsofts-25b-plan-to-absorb-openai-team-after-sam-altman-firing-2911451-2026-05-14",
-      "headline": "Satya Nadella reveals Microsoft's $25 billion plan to absorb OpenAIMicrosoft CEO Satya Nadella revealed in court that Microsoft prepared a $25 billion backup plan to absorb Sam Altman, Greg Brockman, and OpenAI employees after Altman's sudden firing in November 2023."
+      "url": "https://www.indiatoday.in/india/story/bengal-finance-minister-economist-sanjeev-sanyal-nandigram-bypoll-2912144-2026-05-15",
+      "headline": "Advisor to PM in race for Bengal Finance Minister's post, via NandigramEconomist Sanjeev Sanyal has emerged as the leading contender for Bengal's finance portfolio. The buzz has grown amid speculation that the Suvendu Adhikari-led government lacks a strong finance hand to steer Bengal's economy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/fuel-petrol-diesel-price-rise-impact-on-daily-expenses-travel-food-goods-2912077-2026-05-15",
+      "headline": "Petrol, diesel prices hiked after years. Here's what else could get costlierRising petrol and diesel prices are starting to push up transport and household costs across India. Economists say the impact could spread to food, deliveries, air travel and inflation if crude stays high."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/karuppu-review-suriya-rj-balaji-nostalgic-amman-films-2912258-2026-05-15",
+      "headline": "Karuppu review: A nostalgic but uneven ride with Suriya at his bestRelease Date:Fri May 15, 2026Karuppu movie review: Director RJ Balaji's Karuppu, starring Suriya, Trisha and himself, is a fantasy courtroom drama that exposes how corruption is deeply ingrained in the system. While the film taps into a familiar idea, it doesn't capitalise and use it to its full potential."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-man-invites-wifes-suspected-lover-home-kills-him-after-drinks-2912052-2026-05-15",
+      "headline": "Man calls wife's lover home for drinks, then slits his throat in front of herAccording to officials, the incident took place on Wednesday when the accused, identified as Bhimraj Omprakash Sharma, invited Vikas Ashok Bhusare to his home. Sharma allegedly suspected Bhusare of having an affair with his wife."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-xi-jinping-us-decline-remark-biden-beijing-summit-2912019-2026-05-15",
+      "headline": "Xi says US is declining. Trump turns it into public post, redirects it to BidenTrump framed Xi's \"declining America\" remark as a criticism of the Biden era, while portraying his own presidency as a period of economic revival, military strength and renewed US global dominance during the ongoing Beijing summit."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/shobhaa-des-brutal-cannes-commentary-alia-bhatt-gets-critique-urvashi-rautela-gets-love-2912115-2026-05-15",
+      "headline": "Shobhaa De's brutal Cannes commentary: Alia gets critique, Urvashi gets loveShobhaa De ripped into Indian celebrities' Cannes appearances in a blunt video commentary. Her remarks sharpened the debate over whether the festival is becoming more brand-driven than cinema-led."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/india-2036-olympic-bid-discussed-commonwealth-games-preparations-review-2912314-2026-05-15",
+      "headline": "Eyes on 2036 Olympics: India looking at their pathways to secure hosting rights A Sports Ministry review of Commonwealth Games preparations also included a discussion on advancing India's 2036 Olympic bid. The conversation reflected planning around Ahmedabad's sporting roadmap even as the IOC process remains frozen."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rachin-ravindra-leaves-kkr-to-prepare-for-new-zealand-england-tests-2912302-2026-05-15",
+      "headline": "New Zealand's Rachin Ravindra leaves KKR camp to prepare for England Tests Rachin Ravindra has left the Kolkata Knight Riders camp to begin preparations for New Zealand's upcoming Test tour of England. His departure comes at a critical juncture of IPL 2026, with KKR facing a string of must-win matches to keep their playoff hopes alive in an increasingly tight race."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-china-secures-broadcasting-deal-will-india-follow-suit-2912299-2026-05-15",
+      "headline": "China secures broadcasting deal for FIFA World Cup 2026. Will India follow suit? China has secured a FIFA World Cup broadcast deal, but India is still without a rights holder. The delay has now reached the Delhi High Court as questions grow over public access before kickoff."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-prince-yadav-advice-rcb-podcast-ipl-2026-2912281-2026-05-15",
+      "headline": "Virat Kohli explains why helping IPL's new stars like Prince Yadav is worth it Virat Kohli said he is happy to advise young stars like Prince Yadav during the IPL, even if it comes at the cost of his own wicket during matches. Kohli revealed how he told Prince Yadav on how to dismiss him."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-icc-wtc-points-deduction-fine-dhaka-test-loss-bangladesh-2912266-2026-05-15",
+      "headline": "ICC penalises Pakistan with WTC point deduction and fine after Dhaka defeat The ICC fined Pakistan 40 percent of their match fees and docked eight World Test Championship points for a slow over-rate during the first Test against Bangladesh in Dhaka."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/arshdeep-singh-snapchat-rant-fan-backlash-punjab-kings-ipl-controversy-2912247-2026-05-15",
+      "headline": "What've you done for Punjab? Arshdeep lands in hot water again after Snapchat rant Punjab Kings pacer Arshdeep Singh came under fresh scrutiny after a Snapchat reply to a fan went viral amid an ongoing controversy surrounding his remarks in IPL-related videos."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kuldip-yadav-richard-gleeson-named-injury-replacements-khaleel-ahmed-nuwan-thushara-2912243-2026-05-15",
@@ -349,32 +379,32 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mumbai-indians-arshdeep-singh-tilak-varma-andhera-jibe-post-punjab-kings-pbks-vs-mi-2912191-2026-05-15",
-      "headline": "Did MI hit back at Arshdeep's 'andhera' jibe on Tilak? Latest post sparks buzz Mumbai Indians' celebratory post after Tilak Varma's match-winning knock has reignited scrutiny of Arshdeep Singh's 'andhera' remark. Arshdeep landed himself in hot water after his Snapchat video went viral for the wrong reasons."
+      "headline": "Did MI hit back at Arshdeep's 'andhera' jibe on Tilak? Latest post sparks buzzMumbai Indians' celebratory post after Tilak Varma's match-winning knock has reignited scrutiny of Arshdeep Singh's 'andhera' remark. Arshdeep landed himself in hot water after his Snapchat video went viral for the wrong reasons."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sanju-samson-india-t20i-captaincy-ravi-shastri-csk-ipl-2026-2912120-2026-05-15",
-      "headline": "Samson next India T20I captain? Shastri gives his seal of approval for CSK star Ravi Shastri has backed Sanju Samson as a serious candidate to lead India in T20Is. Shastri feels that Samson has answered his critics by showing consistency during the T20 World Cup and the ongoing IPL season."
+      "headline": "Samson next India T20I captain? Shastri gives his seal of approval for CSK starRavi Shastri has backed Sanju Samson as a serious candidate to lead India in T20Is. Shastri feels that Samson has answered his critics by showing consistency during the T20 World Cup and the ongoing IPL season."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/tilak-varma-rohit-sharma-tribute-after-mi-win-over-pbks-2912124-2026-05-15",
-      "headline": "I only listen to Rohit Sharma: Tilak Varma's heartfelt tribute after win vs PBKS Mumbai Indians star Tilak Varma paid an emotional on-field tribute to Rohit Sharma after defeating Punjab Kings. The youngster dedicated the win to the veteran opener, gesturing his jersey number 45 in Dharamsala."
+      "headline": "I only listen to Rohit Sharma: Tilak Varma's heartfelt tribute after win vs PBKSMumbai Indians star Tilak Varma paid an emotional on-field tribute to Rohit Sharma after defeating Punjab Kings. The youngster dedicated the win to the veteran opener, gesturing his jersey number 45 in Dharamsala."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kieron-pollard-fined-umpire-abuse-pbks-vs-mi-dharamsala-2912108-2026-05-15",
-      "headline": "MI batting coach Pollard cops hefty fine after outburst at umpire in PBKS clash PBKS vs MI: Mumbai Indians batting coach Kieron Pollard has been fined 15 per cent of his match fee for using abusive language towards the fourth umpire. The penalty came during a tense six-wicket victory over Punjab Kings in Dharamsala."
+      "headline": "MI batting coach Pollard cops hefty fine after outburst at umpire in PBKS clashPBKS vs MI: Mumbai Indians batting coach Kieron Pollard has been fined 15 per cent of his match fee for using abusive language towards the fourth umpire. The penalty came during a tense six-wicket victory over Punjab Kings in Dharamsala."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/thailand-open-live-score-satwik-chirag-pv-sindhu-lakshya-sen-bangkok-2912093-2026-05-15",
-      "headline": "Thailand Open 2026 live: Sindhu suffers quarters exit, Sat-Chi head to semis Thailand Open 2026 Badminton Live Updates: PV Sindhu kept the fight going but Akane Yamaguchi somehow has squeezed in to take the second and third games to win the quarterfinal clash."
+      "headline": "Thailand Open 2026 live: Sindhu suffers quarters exit, Sat-Chi head to semisThailand Open 2026 Badminton Live Updates: PV Sindhu kept the fight going but Akane Yamaguchi somehow has squeezed in to take the second and third games to win the quarterfinal clash."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-a-call-up-bcci-patience-over-hype-rr-ipl-2026-2912037-2026-05-15",
-      "headline": "Why has BCCI picked Vaibhav Sooryavanshi for India A and not India 15-year-old Vaibhav Sooryavanshi has earned his maiden India A call-up for the tour of Sri Lanka in June following his sensational performances for Bihar, India U-19 and the Rajasthan Royals in the Indian Premier League."
+      "headline": "Why has BCCI picked Vaibhav Sooryavanshi for India A and not India15-year-old Vaibhav Sooryavanshi has earned his maiden India A call-up for the tour of Sri Lanka in June following his sensational performances for Bihar, India U-19 and the Rajasthan Royals in the Indian Premier League."
     },
     {
       "sentiment": "positive",
@@ -445,36 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jasprit-bumrah-bowling-ipl-pbks-vs-mi-2911906-2026-05-14",
       "headline": "Did not expect Test captaincy before Mumbai Indians role: Jasprit BumrahIPL 2026: Mumbai Indians handed Jasprit Bumrah the captaincy of the team for the first time in the Indian Premier League. At the toss, Bumrah joked that he did not expect to become the India Test captain before leading MI."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/italian-open-jannik-sinner-breaks-novak-djokovic-masters-winning-streak-record-2911861-2026-05-14",
-      "headline": "Jannik Sinner unstoppable, eclipses Novak Djokovic to set Masters world recordItalian Open 2026: World No.1 Jannik Sinner broke Novak Djokovic's record for the most consecutive wins in Masters 1000 events after defeating Andrey Rublev in the quarter-finals at Rome"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/nikhat-zareen-asian-games-sakshi-chaudhary-defeat-patiala-trials-2911855-2026-05-14",
-      "headline": "Big blow for Nikhat Zareen: Boxing star set to miss out on Asian GamesNikhat Zareen lost 1-4 to Sakshi Chaudhary in the 51kg semi-finals at the Patiala trials on Thursday. The defeat rules the two-time world champion out of the Asian Games qualification."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-arshdeep-singh-snapchat-video-tilak-varma-racism-punjab-kings-vs-mi-2911849-2026-05-14",
-      "headline": "Banter or racism? Arshdeep calls Tilak Varma 'oye andhere', faces backlashPunjab Kings fast bowler Arshdeep Singh has landed in trouble over his social media videos once again. In a video posted on Snapchat, Arshdeep can be heard calling Tilak 'andhera', which loosely translates to dark."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/the-premier-league-weekly-title-race-transfer-drama-arteta-chelsea-united-2911835-2026-05-14",
-      "headline": "The Premier League Weekly: Dreams, doubts and drama in the final stretchArsenal's title hopes are alive again as Mikel Arteta's side regain momentum, but the Premier League drama stretches far beyond the summit. From Chelsea's managerial uncertainty to Manchester United's transfer dilemmas, the intrigue keeps building."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kagiso-rabada-suspension-comeback-wtc-title-ipl-spotlight-2911789-2026-05-14",
-      "headline": "Drug ban setback to IPL resurgence: Kagiso Rabada recounts emotional 12 monthsAfter going through the lows of a drugs ban and the highs of winning an ICC title with South Africa, Kagiso Rabada said the difficult year taught him not to care too much about criticism and outside opinions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pbks-vs-mi-live-score-ipl-2026-punjab-kings-mumbai-indians-match-2911790-2026-05-14",
-      "headline": "PBKS vs MI Highlights: Punjab Kings lose 5 in a row, Mumbai Indians win by 6 wicketsPBKS (Punjab) vs MI (Mumbai) Highlights, IPL 2026: Mumbai Indians beat the Punjab Kings by 6 wickets in Dharamsala after chasing 201 in 19.5 overs. Tilak Varma's unbeaten 75 took Mumbai past the finish line."
     }
   ],
   "education": [
