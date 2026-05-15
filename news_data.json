@@ -104,8 +104,18 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aalim-hakim-stop-working-with-actors-whose-teams-mistreat-creative-crew-2912461-2026-05-15",
+      "headline": "Celebrity hairstylist Aalim Hakim sets rule against stars with ill-mannered managers Celebrity hairstylist Aalim Hakim has announced a major professional decision involving actors and their teams. His statement has sparked fresh conversation about respect behind the scenes in the film industry."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/hokum-review-adam-scotts-film-is-creepy-clever-then-completely-lost-2912435-2026-05-15",
+      "headline": "Hokum review: Adam Scott's film is creepy, clever\u2026 then completely lostRelease Date:Fri May 15, 2026 Hokum review: Adam Scott plays a troubled horror writer who reaches a remote Irish hotel to scatter his parents' ashes, and becomes fixated on a locked honeymoon suite. Damian McCarthy's film sustains an eerie folklore mood and strong performances, but the narrative grows increasingly uneven."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/shehnaaz-gill-devdutt-padikkal-dating-rumours-rcb-match-appearances-2912421-2026-05-15",
-      "headline": "Shehnaaz Gill dating cricketer Devdutt Padikkal? IPL appearances spark buzz Shehnaaz Gill's repeated appearances at RCB matches and her remarks about favourite players have sparked dating rumours linking her to cricketer Devdutt Padikkal."
+      "headline": "Shehnaaz Gill dating cricketer Devdutt Padikkal? IPL appearances spark buzz Shehnaaz Gill's repeated appearances at IPL matches featuring Royal Challengers Bengaluru, and her remarks about favourite players, have sparked dating rumours linking her to cricketer Devdutt Padikkal."
     },
     {
       "sentiment": "positive",
@@ -181,33 +191,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/suriya-karuppu-first-day-first-show-trisha-rj-balaji-karthi-chennai-rohini-theatre-videos-2912138-2026-05-15",
       "headline": "Suriya's Karuppu show turns festive as Trisha, Karthi join fans at Chennai theatre Karuppu finally opened in Chennai on Friday. To mark the occasion, director RJ Balaji, Trisha Krishnan, Sai Abhyankkar and Karthi joined Suriya fans at Rohini Theatre."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/pati-patni-aur-woh-do-x-review-sara-ali-khan-rakul-preet-shine-in-mixed-verdict-2912142-2026-05-15",
-      "headline": "Pati Patni Aur Woh Do X review: Ayushmann's quirky comedy gets a mixed verdict Ayushmann Khurrana's Pati Patni Aur Woh Do was praised for its comic and quirky moments. Sara Ali Khan and Rakul Preet Singh received accolades amid mixed reviews from viewers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kartavya-review-saif-ali-khan-shines-in-netflix-thriller-that-needed-more-rage-2912148-2026-05-15",
-      "headline": "Kartavya review: Saif Ali Khan elevates a caste-crime thriller that plays too safeRelease Date:Fri May 15, 2026 Actor Saif Ali Khan's Kartavya turns a small-town murder probe into a study of caste, crime and duty. The film's ideas land, but its soft-edged execution blunts the force of its anger."
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/neet-ug-2026-paper-leak-case-cbi-arrests-chemistry-professor-pv-kulkarni-kingpin-2912434-2026-05-15",
-      "headline": "NEET case: CBI arrests Pune Chemistry lecturer, says paper leaked in tuition classThe accused, identified as PV Kulkarni, was associated with the examination process on behalf of the National Testing Agency (NTA) and, hence, had access to the question papers for the 2026 NEET-UG entrance examination conducted on May 3."
+      "headline": "NEET case: CBI arrests NTA-linked lecturer, says leaked paper in tuition classThe accused, identified as PV Kulkarni, was associated with the examination process on behalf of the NTA and, hence, had access to the question papers for the 2026 NEET-UG entrance examination conducted on May 3."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bhojshala-raja-bhoj-parmar-dynasty-kamal-maula-mosque-madhya-pradesh-hc-saraswati-temple-2912377-2026-05-15",
+      "headline": "Bhojshala is temple, not mosque: Undeniable Saraswati proof behind HC judgmentThe Madhya Pradesh High Court ruled that the disputed Bhojshala Complex originally functioned as a Saraswati temple established during the reign of Raja Bhoja. Here is the literary and archaeological evidence that the court relied on to give its landmark verdict."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/india-uae-agreements-modi-visit-defence-pact-energy-deals-usd-5-billion-investment-2912211-2026-05-15",
       "headline": "Oil reserves to LPG supply: PM's 2.5-hour UAE trip brings big returns for IndiaIndia and the UAE signed key defence, energy and maritime agreements and announced USD 5 billion in investments amid regional geopolitical uncertainty."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/neet-ug-2025-paper-leak-sikar-suspects-linked-to-maharashtra-network-2912097-2026-05-15",
-      "headline": "Rajasthan family at centre of NEET leak row had obtained 2025 paper as well: SourcesInvestigators found that all five children of the Biwal family allegedly received the NEET 2025 paper before the exam, while Vikas Biwal, son of alleged kingpin Mangilal, is accused of helping circulate the leaked paper after Rs 65 lakh was allegedly paid to procure it."
     },
     {
       "sentiment": "positive",
@@ -220,24 +220,9 @@
       "headline": "NEET and CLEAN: Paper leak is not a bug, it's the featurePaper leaks will keep happening in India. That's because parents are forced to pay the current market rate for a future their child deserves, and the system is incorrigible."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-uae-visit-aircraft-escort-f16-fighter-jets-video-2912192-2026-05-15",
-      "headline": "Why F-16 fighter jets escorted PM Modi's aircraft in UAEUAE F-16 fighter jets escorted Prime Minister Narendra Modi's Air India One as it entered the country's airspace on Friday. The gesture highlighted the close ties between Delhi and Abu Dhabi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/big-ruling-on-bhojshala-dispute-case-mp-high-court-says-site-was-sanskrit-learning-centre-2912244-2026-05-15",
-      "headline": "Disputed Bhojshala site is temple of Goddess Saraswati: Madhya Pradesh High CourtThe High Court ruled Bhojshala's religious character as a Saraswati temple, ended the shared worship arrangement, directed ASI to oversee preservation, and suggested separate land for a mosque."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/there-was-a-breach-in-chain-of-command-government-takes-responsibility-education-minister-on-neet-paper-leak-2912127-2026-05-15",
-      "headline": "Breach in chain of command: Education Minister owns up to NEET paper leak lapseSpeaking at a press conference on May 15, the Education Minister acknowledged a \"breach in the chain of command\" and said the government was taking responsibility for the NEET paper leak controversy."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/israel-news-dog-rape-palestinian-prisoners-in-idf-news-hamas-war-gaza-nicholas-kristof-nyt-opinion-2912177-2026-05-15",
-      "headline": "Can dogs penetrate humans? NYT op-ed on rape of Palestinians by IDF sparks outrageWhat began as a disturbing opinion piece by Nicholas Kristof in The New York Times has now spiralled into a global debate. In his piece in the NYT, Kristof alleges the use of dogs to rape Palestinian prisoners by Israeli forces. Amid the repulsion it has triggered, experts are debating if human penetration by dogs is biologically feasible."
+      "url": "https://www.indiatoday.in/india/story/neet-ug-2025-paper-leak-sikar-suspects-linked-to-maharashtra-network-2912097-2026-05-15",
+      "headline": "Rajasthan family at centre of NEET leak row had obtained 2025 paper as well: SourcesInvestigators found that all five children of the Biwal family allegedly received the NEET 2025 paper before the exam, while Vikas Biwal, son of alleged kingpin Mangilal, is accused of helping circulate the leaked paper after Rs 65 lakh was allegedly paid to procure it."
     },
     {
       "sentiment": "positive",
@@ -246,13 +231,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pm-modi-uae-visit-aircraft-escort-f16-fighter-jets-video-2912192-2026-05-15",
+      "headline": "Why F-16 fighter jets escorted PM Modi's aircraft in UAEUAE F-16 fighter jets escorted Prime Minister Narendra Modi's Air India One as it entered the country's airspace on Friday. The gesture highlighted the close ties between Delhi and Abu Dhabi."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/israel-news-dog-rape-palestinian-prisoners-in-idf-news-hamas-war-gaza-nicholas-kristof-nyt-opinion-2912177-2026-05-15",
+      "headline": "Can dogs penetrate humans? NYT op-ed on rape of Palestinians by IDF sparks outrageWhat began as a disturbing opinion piece by Nicholas Kristof in The New York Times has now spiralled into a global debate. In his piece in the NYT, Kristof alleges the use of dogs to rape Palestinian prisoners by Israeli forces. Amid the repulsion it has triggered, experts are debating if human penetration by dogs is biologically feasible."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/uk-news/story/uk-news-indian-imam-jailed-london-rape-assault-women-girls-bangladeshi-muslim-religious-leader-2912437-2026-05-15",
+      "headline": "Indian imam lures, rapes 7 girls, women in UK with djinn claims, gets life in jailAn Indian imam in the UK has been sentenced to life for raping multiple women, including children as young as 12. Abdul Halim Khan exploited his position as a religious leader to abuse seven women and girls of Bangladeshi origin over a period of nine years, claiming he was a djinn and had supernatural powers."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/law-news/story/cji-surya-kant-supreme-court-remarks-activists-lawyers-unemployed-2912311-2026-05-15",
       "headline": "Unemployed youth like cockroaches, parasites: CJI slams those who attack systemDuring a Supreme Court hearing, Chief Justice Surya Kant likened some unemployed activists to \"cockroaches\" while rebuking a lawyer seeking Senior Advocate designation. The bench questioned the lawyer's posts, warned it could cancel any designation, and raised doubts over lawyers' degrees."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-breaks-silence-2027-world-cup-chatter-india-odi-future-2912228-2026-05-15",
-      "headline": "If I have to prove my worth\u2026: Virat Kohli breaks silence on retirement talksFormer India captain Virat Kohli has addressed the growing chatter around his future and the 2027 ODI World Cup, saying he has no interest in being in an environment where he constantly has to prove his worth despite his commitment and preparation for the game."
+      "url": "https://www.indiatoday.in/india/story/neet-ug-paper-leak-parliament-panel-report-exam-reforms-2912354-2026-05-15",
+      "headline": "Hybrid model, geo-tagging of papers: What House panel said on NEET reformsThe alleged leak of the NEET-UG paper has revived a crucial question - why were earlier warnings and reform recommendations by a parliamentary standing committee in 2025 ignored?"
     },
     {
       "sentiment": "positive",
@@ -261,8 +261,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-breaks-silence-2027-world-cup-chatter-india-odi-future-2912228-2026-05-15",
+      "headline": "If I have to prove my worth\u2026: Virat Kohli breaks silence on retirement talksFormer India captain Virat Kohli has addressed the growing chatter around his future and the 2027 ODI World Cup, saying he has no interest in being in an environment where he constantly has to prove his worth despite his commitment and preparation for the game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/story/there-was-a-breach-in-chain-of-command-government-takes-responsibility-education-minister-on-neet-paper-leak-2912127-2026-05-15",
+      "headline": "Breach in chain of command: Education Minister owns up to NEET paper leak lapseSpeaking at a press conference on May 15, the Education Minister acknowledged a \"breach in the chain of command\" and said the government was taking responsibility for the NEET paper leak controversy."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/fuel-price-hike-iran-war-energy-crisis-india-coal-gasification-scheme-push-syngas-urea-lng-synthetic-gas-2912150-2026-05-15",
       "headline": "To turn coal into much-needed gas and fertiliser, India promises Rs 37,500 croreAs global energy shocks have exposed India's import vulnerabilities, New Delhi is betting big on coal gasification to turn its vast domestic reserves into fuels, fertilisers and chemicals. India has coal reserves that can last 200 years. The Modi government this week approved a Rs 37,500-crore scheme to promote gasification projects."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mera-lyari-pakistans-reply-to-dhurandhar-pulled-from-theatre-after-poor-opening-2911878-2026-05-14",
+      "headline": "Pak's reply to Dhurandhar, Mera Lyari, sells just 22 tickets, pulled from hallsPakistan's much-hyped film Mera Lyari, sold only 22 tickets upon release and was reportedly pulled from many theatres on its first day. The film was touted as Pak's reply to India's Dhurandhar films."
     },
     {
       "sentiment": "positive",
@@ -276,26 +291,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/mera-lyari-pakistans-reply-to-dhurandhar-pulled-from-theatre-after-poor-opening-2911878-2026-05-14",
-      "headline": "Pak's reply to Dhurandhar, Mera Lyari, sells just 22 tickets, pulled from hallsPakistan's much-hyped film Mera Lyari, sold only 22 tickets upon release and was reportedly pulled from many theatres on its first day. The film was touted as Pak's reply to India's Dhurandhar films."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-man-invites-wifes-suspected-lover-home-kills-him-after-drinks-2912052-2026-05-15",
-      "headline": "Man calls wife's lover home for drinks, then slits his throat in front of herAccording to officials, the incident took place on Wednesday when the accused, identified as Bhimraj Omprakash Sharma, invited Vikas Ashok Bhusare to his home. Sharma allegedly suspected Bhusare of having an affair with his wife."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kolkata-rg-kar-rape-murder-case-suvendu-adhikari-suspends-three-ips-officers-2912280-2026-05-15",
-      "headline": "Bengal CM Suvendu Adhikari suspends ex-top Kolkata cop, 2 others over RG KarSuvendu Adhikari announced the suspension of three IPS officers over alleged lapses in the RG Kar case. The move follows continued questions over the investigation and the victim family's demand for accountability."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/chabahar-port-india-iran-abbas-araghchi-us-war-sanctions-2912307-2026-05-15",
-      "headline": "Iran urges India not to abandon Chabahar Port, calls it golden gate to Central AsiaIranian Foreign Minister Abbas Araghchi said Chabahar Port remains a key symbol of India-Iran cooperation and urged Delhi to continue investing in it despite US sanctions."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/kerala/story/shashi-tharoor-skips-v-d-satheesan-swearing-in-for-tufts-university-events-congress-kerala-2912388-2026-05-15",
       "headline": "Why Shashi Tharoor is skipping Kerala oath eventSenior Congress leader Shashi Tharoor will skip Kerala CM-designate VD Satheesan's swearing-in ceremony, citing his visit to the US for events at his alma mater."
     },
@@ -306,8 +301,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-adopts-virtual-hearings-2-day-wfh-urges-judges-to-carpool-after-pms-save-fuel-push-2912323-2026-05-15",
-      "headline": "Virtual hearings, 2-day WFH, carpool for judges: SC joins PM's save fuel pushAfter PM Modi's appeal to conserve fuel amid the West Asia crisis, the Supreme Court introduced virtual hearings, work-from-home arrangements and car-pooling measures to improve fuel efficiency and optimise administrative functioning."
+      "url": "https://www.indiatoday.in/india/story/chabahar-port-india-iran-abbas-araghchi-us-war-sanctions-2912307-2026-05-15",
+      "headline": "Iran urges India not to abandon Chabahar Port, calls it golden gate to Central AsiaIranian Foreign Minister Abbas Araghchi said Chabahar Port remains a key symbol of India-Iran cooperation and urged Delhi to continue investing in it despite US sanctions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-xi-hacking-talks-us-spies-on-china-too-2912472-2026-05-15",
+      "headline": "We spy like hell too: Trump reveals blunt exchange with Xi on hackingDonald Trump said he confronted Xi Jinping over alleged Chinese cyberattacks and acknowledged US spying on China. The remarks exposed persistent mistrust in US-China ties despite a carefully managed summit in Beijing."
     },
     {
       "sentiment": "positive",
@@ -316,6 +316,26 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-cricket-crisis-head-resigns-2912488-2026-05-15",
+      "headline": "High level ICC team reaches Sri Lanka amid leadership crisis in SLC A high-level ICC delegation, including a senior BCCI official, has reached Sri Lanka following the government's appointment of an interim committee to run Sri Lanka Cricket. The visit comes at a sensitive time."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/michael-carrick-set-for-permanent-manchester-united-role-2912486-2026-05-15",
+      "headline": "Manchester United set to confirm Michael Carrick as permanent head coach Manchester United are close to appointing Michael Carrick as permanent head coach after talks over a two-year deal. The move follows a sharp upturn in results during his interim spell and growing backing from senior club executives."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/thailand-open-india-results-badminton-lakshya-sen-sat-chi-sindhu-2912487-2026-05-15",
+      "headline": "Thailand Open: Lakshya Sen crashes out after losing to unyielding Vitidsarn India's top men's singles player Lakshya Sen crashed out of the Thailand Open on Friday, May 15. Playing against Kunlavut Vitidsarn, Lakshya lost in straight games, marking the end of India's campaign in the singles division."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/spencer-johnson-csk-debut-lsg-vs-csk-ipl-2026-2912442-2026-05-15",
+      "headline": "Spencer Johnson replaces Jamie Overton for CSK; LSG make wholesale changes Spencer Johnson made his Chennai Super Kings debut as Ruturaj Gaikwad's side took on Lucknow Super Giants in a crucial IPL 2026 clash in Lucknow on Friday."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-jasprit-bumrah-mumbai-indians-captaincy-sanjay-manjrekar-hardik-pandya-2912411-2026-05-15",
@@ -349,22 +369,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/arshdeep-singh-snapchat-rant-fan-backlash-punjab-kings-ipl-controversy-2912247-2026-05-15",
-      "headline": "What've you done for Punjab? Arshdeep lands in hot water again after Snapchat rant Punjab Kings pacer Arshdeep Singh came under fresh scrutiny after a Snapchat reply to a fan went viral amid an ongoing controversy surrounding his remarks in IPL-related videos."
+      "headline": "What've you done for Punjab? Arshdeep lands in hot water again after Snapchat rantPunjab Kings pacer Arshdeep Singh came under fresh scrutiny after a Snapchat reply to a fan went viral amid an ongoing controversy surrounding his remarks in IPL-related videos."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kuldip-yadav-richard-gleeson-named-injury-replacements-khaleel-ahmed-nuwan-thushara-2912243-2026-05-15",
-      "headline": "CSK, RCB sign replacements for Khaleel Ahmed and Nuwan Thushara CSK signed domestic pacer Kuldip Yadav for Rs 30 lakh after Khaleel Ahmed suffered a quadriceps tear. Meanwhile, RCB signed Richard Gleeson for Rs 1.6 crore following Nuwan Thushara's withdrawal."
+      "headline": "CSK, RCB sign replacements for Khaleel Ahmed and Nuwan ThusharaCSK signed domestic pacer Kuldip Yadav for Rs 30 lakh after Khaleel Ahmed suffered a quadriceps tear. Meanwhile, RCB signed Richard Gleeson for Rs 1.6 crore following Nuwan Thushara's withdrawal."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-pbks-vs-mi-punjab-kings-controversy-brad-haddin-dharamsala-2912239-2026-05-15",
-      "headline": "Are PBKS being affected by the off-field drama? Haddin reacts after MI loss Brad Haddin has dismissed suggestions that the Punjab Kings are being rattled by off-field controversy after their defeat to Mumbai Indians. He said the real issue is Punjab's failure under pressure, with two must-win matches left in the playoff race."
+      "headline": "Are PBKS being affected by the off-field drama? Haddin reacts after MI lossBrad Haddin has dismissed suggestions that the Punjab Kings are being rattled by off-field controversy after their defeat to Mumbai Indians. He said the real issue is Punjab's failure under pressure, with two must-win matches left in the playoff race."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-breaks-silence-2027-world-cup-chatter-india-odi-future-2912228-2026-05-15",
-      "headline": "If I have to prove my worth\u2026: Virat Kohli breaks silence on retirement talks Former India captain Virat Kohli has addressed the growing chatter around his future and the 2027 ODI World Cup, saying he has no interest in being in an environment where he constantly has to prove his worth despite his commitment and preparation for the game."
+      "headline": "If I have to prove my worth\u2026: Virat Kohli breaks silence on retirement talksFormer India captain Virat Kohli has addressed the growing chatter around his future and the 2027 ODI World Cup, saying he has no interest in being in an environment where he constantly has to prove his worth despite his commitment and preparation for the game."
     },
     {
       "sentiment": "positive",
@@ -399,7 +419,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/thailand-open-live-score-satwik-chirag-pv-sindhu-lakshya-sen-bangkok-2912093-2026-05-15",
-      "headline": "Thailand Open 2026 live: Lakshya Sen goes down to Vitidsarn in straight gamesThailand Open 2026 Badminton Live Updates: Lakshya Sen goes down to Kunlavut Vitidsarn in straight games. Playing against the World No.2, Lakshya loses 19-21, 16-21 in 53 minutes."
+      "headline": "Thailand Open 2026 Highlights: Lakshya goes down to Vitidsarn in straight gamesThailand Open 2026 Badminton Highlights Updates: Lakshya Sen goes down to Kunlavut Vitidsarn in straight games. Playing against the World No.2, Lakshya loses 19-21, 16-21 in 53 minutes. Earlier in the day, Satwiksairaj Rankireddy and Chirag Shetty stormed into the semi-finals of the competition."
     },
     {
       "sentiment": "positive",
@@ -445,26 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-mumbai-indians-beat-punjab-kings-tilak-varma-dharamsala-report-2911993-2026-05-15",
       "headline": "Tilak Varma scales new heights as Punjab's freefall in the mountains continuesIPL 2026, PBKS vs MI: Tilak Varma's blazing 75 lit up Dharamsala. Jasprit Bumrah marshals his troops with quiet authority on captaincy debut, and Punjab Kings find the mountain air thinner and colder with every passing defeat."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/preity-zinta-ricky-ponting-punjab-kings-vs-mumbai-indians-ipl-2026-2911992-2026-05-15",
-      "headline": "Preity Zinta, Ricky Ponting in tense chat after Punjab Kings crash in DharamsalaPunjab Kings co-owner Preity Zinta had a concerned look after the side lost their 5th game in a row in IPL 2026. In a nail-bitter, Mumbai Indians beat Shreyas Iyer's side by 6 wickets in a final-over thriller in Dharamsala."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/punjab-kings-playoff-scenarios-after-mumbai-indians-loss-in-ipl-2026-2911990-2026-05-14",
-      "headline": "Shoddy PBKS lose 5 in a row. Can Shreyas Iyer's men qualify for playoffs?IPL 2026, PBKS vs MI: Punjab Kings have now lost five matches in a row and find themselves in a tricky position heading into their final two league games, with the race for the playoffs intensifying with every passing match."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/nikhat-zareen-boxing-selection-trials-bfi-sai-2911970-2026-05-14",
-      "headline": "Nikhat Zareen hits out at BFI-SAI tiff after crashing out of Asiad raceNikhat Zareen has hit out at the Boxing Federation of India and the Sports Authority of India after crashing out of the Asian Games and Commonwealth Games selection race. Nikhat said the last two weeks had been \"torturous\" for Indian boxers amid the ongoing tussle between the two bodies."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/pr-sreejesh-questions-hockey-india-after-junior-coach-exit-2911956-2026-05-14",
-      "headline": "PR Sreejesh raises tough questions for Hockey India after controversial coaching exitPR Sreejesh has questioned Hockey India's coaching structure and growing reliance on foreign staff after his controversial exit from the junior men's setup despite a successful 18-month tenure."
     }
   ],
   "education": [
