@@ -1,6 +1,16 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/unlimited-health-insurance-policies-explained-conditions-exclusions-and-hidden-limits-2912920-2026-05-17",
+      "headline": "The fine print behind unlimited health insurance policiesHandcrafted ByOur Editors In the first part of our series \"The Unlimited Illusion\", we explain how unlimited health insurance policies work, what insurers mean by \"unlimited\", and why the fine print matters."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/cng-prices-increased-in-delhi-ncr-by-re-1-second-hike-in-a-week-2912901-2026-05-17",
+      "headline": "CNG prices increased in Delhi-NCR by Re 1, second hike in 2 daysCNG will now cost Rs 80.09 per kg in Delhi, while consumers in Noida and Ghaziabad will pay Rs 88.70 per kg. The latest increase comes just two days after CNG prices were raised by Rs 2 per kg on Friday, resulting in an overall hike of Rs 3 per kg."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/delhi-atf-vat-cut-jet-fuel-tax-west-asia-conflict-prices-2912820-2026-05-16",
       "headline": "Delhi govt cuts VAT on jet fuel; move to benefit airlines, passengersDelhi has cut VAT on aviation turbine fuel from 25 per cent to 7 per cent after Maharashtra made a similar move. The step is aimed at easing pressure on airlines and passengers as global jet fuel prices climb."
@@ -89,19 +99,34 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/8th-pay-commission-ncjcm-meeting-unions-raise-pay-pension-staffing-issues-key-updates-2912041-2026-05-15",
       "headline": "8th Pay Commission: What happened at the Cabinet Secretary-led NCJCM meetingAt the NCJCM meeting on May 11, employee unions placed pay, pension, healthcare and staffing demands before senior government officials. The discussion gained added weight as it ran alongside 8th Pay Commission consultations and prompted directions on several pending issues."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-fuel-crisis-public-transport-evs-walking-infrastructure-2911996-2026-05-15",
-      "headline": "India's fuel crisis could push a long-overdue rethink of how cities movePM Modi's seven appeals are the right signal at the right time. But fuel security and clean air require infrastructure, not just intention, and that demands a place in every state and central budget."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/petrol-diesel-prices-increased-by-rs-3-delhi-rates-near-rs-100-mark-news-agency-pti-2912008-2026-05-15",
-      "headline": "Petrol, diesel prices hiked by Rs 3 nationwide; CNG also up in Delhi by Rs 2 Live UpdatesIndia had so far avoided a major increase in retail fuel prices despite surging global crude oil prices as a result of the West Asian conflict. However, speculation over another round of hikes had been building for days as global crude continued to climb."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/splitsvilla-x6-winners-gullu-kushal-anwar-kaira-anu-lift-trophy-win-rs-20-lakh-prize-2912925-2026-05-17",
+      "headline": "Splitsvilla X6 winners: Gullu, Kaira Anu lift trophy, win Rs 20 lakh prize Kushal Tanwar aka Gullu and Kaira Anu emerged as the winners of MTV Splitsvilla X6 after the grand finale aired on May 16. Hosted by Sunny Leone and Karan Kundrra, the couple took home the Rs 20 lakh cash prize."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/pati-patni-aur-woh-do-box-office-collection-day-2-ayushmann-khurranas-film-nears-rs-10-crore-in-india-2912910-2026-05-17",
+      "headline": "Pati Patni Aur Woh Do box office Day 2: Comedy-drama earns Rs 13.7 crore globally Pati Patni Aur Woh Do recorded a slight jump in collections on Saturday after opening to modest numbers at the box office. The Ayushmann Khurrana-starrer has earned Rs 13.70 crore worldwide and Rs 9.75 crore nett in India in two days."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aditi-rao-hydari-makes-bold-cannes-2026-appearance-in-neon-green-one-shoulder-gown-2912902-2026-05-17",
+      "headline": "Aditi Rao Hydari makes bold Cannes 2026 appearance in neon green one-shoulder gown Aditi Rao Hydari appeared at the Cannes Film Festival 2026 in a neon metallic green gown from Tony Ward Couture's SS25 collection. The actor later shared a video from the French Riviera on Instagram, where her red carpet look drew attention online."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/pati-patni-aur-woh-do-why-ayushmann-khurrana-chucks-comment-bets-on-all-out-fun-2912859-2026-05-17",
+      "headline": "Pati Patni Aur Woh Do: Why Ayushmann Khurrana chucks comment, bets on all-out fun Ayushmann Khurrana's Pati Patni Aur Woh Do is the actor's self-confessed move away from his strategy of social messaging in films. Understanding why he swapped comment for comedy this time."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/katrina-kaif-shares-birthday-note-for-vicky-kaushal-pics-feature-son-vihaan-2912891-2026-05-17",
+      "headline": "Katrina wishes 'pillar of strength' Vicky in birthday note, shares glimpse of son Katrina Kaif shared a personal birthday note for husband Vicky Kaushal as he turned 38 on May 16. The actor also posted family photos featuring the couple with their son, Vihaan."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/aditi-rao-hydari-cannes-2026-chaarbagh-inspired-champagne-silk-tissue-saree-2912867-2026-05-16",
@@ -171,38 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/ye-india-concert-cancelled-new-delhi-security-directives-2912509-2026-05-15",
       "headline": "Kanye West's India debut show cancelled for 2nd time after government directive Kanye West's India debut concert in New Delhi on May 23, 2026, has been cancelled after official security directives. Organisers have promised full refunds and are discussing a fresh date and venue with Kanye's team."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-on-shah-rukh-khan-conviction-kartavya-2912460-2026-05-15",
-      "headline": "Saif Ali Khan: If you look up Bollywood, you'll see Shah Rukh Khan Saif Ali Khan spoke about Shah Rukh Khan's drive, self-belief and behind-the-scenes rigour, adding that the qualities gave the superstar his enduring stature. Saif's new film, Kartavya, is produced by SRK's banner."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aalim-hakim-stop-working-with-actors-whose-teams-mistreat-creative-crew-2912461-2026-05-15",
-      "headline": "Celebrity hairstylist Aalim Hakim sets rule against stars with ill-mannered managers Celebrity hairstylist Aalim Hakim has announced a major professional decision involving actors and their teams. His statement has sparked fresh conversation about respect behind the scenes in the film industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/hokum-review-adam-scotts-film-is-creepy-clever-then-completely-lost-2912435-2026-05-15",
-      "headline": "Hokum review: Adam Scott's film is creepy, clever\u2026 then completely lostRelease Date:Fri May 15, 2026 Hokum review: Adam Scott plays a troubled horror writer who reaches a remote Irish hotel to scatter his parents' ashes, and becomes fixated on a locked honeymoon suite. Damian McCarthy's film sustains an eerie folklore mood and strong performances, but the narrative grows increasingly uneven."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shehnaaz-gill-devdutt-padikkal-dating-rumours-rcb-match-appearances-2912421-2026-05-15",
-      "headline": "Shehnaaz Gill dating cricketer Devdutt Padikkal? IPL appearances spark buzz Shehnaaz Gill's repeated appearances at IPL matches featuring Royal Challengers Bengaluru, and her remarks about favourite players, have sparked dating rumours linking her to cricketer Devdutt Padikkal."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/union-minister-bandi-sanjay-son-bhageerath-surrenders-before-police-in-pocso-case-after-look-out-circular-2912843-2026-05-16",
-      "headline": "Union Minister Bandi Sanjay hands over sexual assault-accused son to copsUnion Minister Bandi Sanjay Kumar's son Bandi Bhageerath surrendered before Cyberabad police in a POCSO case after a look-out circular was issued against him, while the Telangana High Court refused interim protection from arrest."
+      "url": "https://www.indiatoday.in/india/story/massive-fire-erupts-in-ac-coach-of-thiruvananthapuram-hazrat-nizamuddin-rajdhani-passengers-evacuated-2912892-2026-05-17",
+      "headline": "Massive fire breaks out in Rajdhani Express near Ratlam, passengers evacuatedThe guard of Thiruvananthapuram-Hazrat Nizamuddin Rajdhani Express first noticed flames emerging from the compartment and alerted the loco pilot, following which the train was stopped and passengers were evacuated."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-netherlands-elevate-ties-to-strategic-partnership-after-modi-jetten-talks-2912883-2026-05-17",
-      "headline": "Chips, defence, clean energy: India, Netherlands upgrade ties to strategic levelNarendra Modi and Rob Jetten agreed in The Hague to elevate India-Netherlands ties to a strategic partnership. The move was paired with a push for wider cooperation in semiconductors, green hydrogen, investment and defence."
+      "url": "https://www.indiatoday.in/india/story/rajinikanth-clarifies-mk-stalin-meeting-not-against-vijay-tamil-nadu-2912927-2026-05-17",
+      "headline": "Not jealous: Rajinikanth's clarification over meeting MK Stalin post CM Vijay's winRajinikanth's clarification comes after Vijay's Tamilaga Vettri Kazhagam emerged as the single-largest party and formed the government with the support of smaller allies, a development that could reshape Dravidian politics in Tamil Nadu in the years ahead."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/neet-ug-2026-paper-leak-cbi-probes-nta-official-re-exam-june-21-2912904-2026-05-17",
+      "headline": "NEET paper leak an inside job? NTA official now under CBI scannerNEET-UG 2026: The revelation comes following the arrests of Manisha Sanjay Waghmare and chemistry lecturer PV Kulkarni in connection with the paper leak, which led to the cancellation of the May 3 examination. Both the accused have been sent to 10-day CBI custody."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/lottery-king-santiago-martin-family-political-network-tamil-nadu-puducherry-2912806-2026-05-17",
+      "headline": "Tamil Nadu is in the family way again \u2014 the Santiago Martin family wayLottery King Santiago Martin has achieved what few business families can manage \u2014 becoming the quiet constant across India's political landscape. He worked it out pretty early that a family that whispers in every political ear \u2014 and lines all pockets \u2014 holds a leverage that no single dynasty can match."
     },
     {
       "sentiment": "negative",
@@ -216,8 +231,43 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lottery-king-santiago-martin-family-political-network-tamil-nadu-puducherry-2912806-2026-05-17",
-      "headline": "Tamil Nadu is in the family way again \u2014 the Santiago Martin family wayLottery King Santiago Martin has achieved what few business families can manage \u2014 becoming the quiet constant across India's political landscape. He worked it out pretty early that a family that whispers in every political ear \u2014 and lines all pockets \u2014 holds a leverage that no single dynasty can match."
+      "url": "https://www.indiatoday.in/india/story/tamil-nadu-is-different-pawan-kalyan-on-comparisons-with-vijays-political-rise-2912913-2026-05-17",
+      "headline": "Tamil Nadu is different: Pawan Kalyan on comparisons with Vijay's political risePawan Kalyan told Jana Sena workers that comparisons with Vijay's rise in Tamil Nadu were misplaced. He said the party's alliance with the TDP and BJP was shaped by Andhra Pradesh's political circumstances and the need for stability."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/indian-massage-therapist-australia-abused-61-women-nine-months-jailed-13-years-adelaide-court-voyeuristic-disorder-2912898-2026-05-17",
+      "headline": "Indian masseur in Australia abused 61 women in 9 months; jailed for 13 yearsAn Adelaide court sentenced Sumit Satish Rastogi for sexually abusing 61 women at a massage parlour. The case laid bare months of sexual abuse, lasting trauma for victims and the likelihood of his deportation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/story/nashik-jewellery-shop-robbery-armed-men-flee-after-owner-and-injured-woman-resist-2912887-2026-05-17",
+      "headline": "Caught on CCTV: Nashik jewellery store staff fight, chase off armed robbersThe woman sustained injuries and began bleeding as a result of the assault. Despite this, she and the shop owner continued to resist the robbers, forcing them to flee abruptly."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/cbse-classes-9-10-language-policy-two-indian-languages-compulsory-from-july-1-2912770-2026-05-16",
+      "headline": "CBSE makes 3 languages compulsory in Class 9 from July 1 for 2026-27 batchCBSE has made three languages compulsory for Class 9 students of the 2026-27 academic year from July 1, 2026, as per a latest notification. Students must study at least two Indian languages. Class 10 students will not need to appear for R3 in their board exams. The board has also introduced a transition plan, textbook support, and flexible teaching arrangements for schools implementing the change."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/unlimited-health-insurance-policies-explained-conditions-exclusions-and-hidden-limits-2912920-2026-05-17",
+      "headline": "The fine print behind unlimited health insurance policiesHandcrafted ByOur Editors In the first part of our series \"The Unlimited Illusion\", we explain how unlimited health insurance policies work, what insurers mean by \"unlimited\", and why the fine print matters."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-airport-bomb-threat-high-alert-amsterdam-flight-hoax-2912918-2026-05-17",
+      "headline": "Hyderabad-bound flight from Amsterdam gets bomb threat, airport on high alertThis is the third time in the last three days that the Rajiv Gandhi International Airport has received a bomb threat via email. Similar threats were received on Saturday and Friday, involving an AirAsia and a Lufthansa flight, respectively."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/a-rose-gajra-maang-tikka-for-pakistani-actress-sanam-saeeds-debut-cannes-look-2912924-2026-05-17",
+      "headline": "A rose gajra, maang tikka for Pakistani actress Sanam Saeed's debut Cannes lookSanam Saeed made her Cannes debut at the Sheep In The Box screening in a custom Hussain Rehar ensemble. Her look stood out for its detailed craft and traditional styling touches."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/thailand-open-2026-final-live-updates-satwik-chirag-score-bwf-marthin-carnando-bangkok-2912912-2026-05-17",
+      "headline": "Thailand Open Final Live: Sat-Chi face Marthin-Carnando with 3rd title in sightThailand Open final Live Updates: Satwiksairaj Rankireddy and Chirag Shetty have kept all the outside noise away and are gunning for their third Thailand Open title in Bangkok. Standing in their way is Indonesia's Leo Rolly Carnando and Daniel Marthin, who have been in fine form throughout the competition."
     },
     {
       "sentiment": "negative",
@@ -226,58 +276,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/chola-copper-plates-returned-to-india-by-netherlands-during-modi-visit-2912863-2026-05-16",
-      "headline": "Netherlands returns 1,000-year-old Chola dynasty copper plates to IndiaThe Netherlands handed the 11th-century Chola copper plates back to India during Prime Minister Narendra Modi's visit. The return closes a long-standing claim and reflects closer bilateral engagement."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/pregnant-woman-tortured-killed-in-chhattisgarhs-surguja-district-husband-on-the-run-2912881-2026-05-17",
-      "headline": "Pregnant woman dies after husband assaults her, inserts iron rod in private partsAfter the incident, the accused allegedly tied the woman's body to the back of a motorcycle and took her to the Medical College Hospital in Ambikapur, claiming she had died in an accident. Doctors declared her dead on arrival, after which the accused fled from the hospital premises."
+      "url": "https://www.indiatoday.in/science/story/india-monsoon-2026-early-onset-tropical-easterly-jet-kerala-southwest-2912932-2026-05-17",
+      "headline": "Rain building up: Monsoon winds reach southern India, showers nextIndia's southwest monsoon is showing early signs of advancement, with upper-level easterlies now covering Kerala, Karnataka, and the Andaman and Nicobar Islands as of May 17, 2026."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/punjab-kings-vs-rcb-press-conference-controversy-2912850-2026-05-16",
-      "headline": "Welcome to the IPL press conference: Must-win game, 12 journalists, and a physioPunjab Kings sent head physio Andrew Leipus to address the media before a must-win match against Royal Challengers Bengaluru in Dharamsala. The move intensified questions over accountability, access and how the franchise is handling scrutiny during a five-match losing streak."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/cbse-classes-9-10-language-policy-two-indian-languages-compulsory-from-july-1-2912770-2026-05-16",
-      "headline": "CBSE makes 3 languages compulsory in Class 9 from July 1 for 2026-27 batchCBSE has made three languages compulsory for Class 9 students of the 2026-27 academic year from July 1, 2026, as per a latest notification. Students must study at least two Indian languages. Class 10 students will not need to appear for R3 in their board exams. The board has also introduced a transition plan, textbook support, and flexible teaching arrangements for schools implementing the change."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/modena-car-attack-eight-injured-driver-arrested-after-knife-chase-2912885-2026-05-17",
-      "headline": "Video: Man ploughs car into crowd in Italy, chases people with knife; 8 woundedThe driver, a 30-year-old born in Bergamo and of North African origin, who had moved to the province that includes Modena, attempted to flee after the car crashed into a shop window."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-ulhasnagar-temple-entry-dispute-women-paraded-semi-naked-assaulted-slippers-2912785-2026-05-16",
-      "headline": "Woman paraded semi-nude, garlanded with slippers over temple entry disputeA woman in Maharashtra's Ulhasnagar was allegedly paraded semi-nude with a slipper garland after a dispute over temple entry, with videos of the assault going viral on social media."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/us-iran-war-tehran-music-school-destroyed-hamidreza-afarideh-plays-in-rubble-2912879-2026-05-17",
-      "headline": "Iran war turned his music school to rubble. He refused to let missiles have the last wordFrom Iran, Hamidreza Afarideh spoke to IndiaToday.in, and said how he had spent nearly 15 years building Honiak Music School with his wife, Sheida Ebadatdoust."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/cbse-class-12-result-2026-rechecking-answer-sheet-review-verification-dates-2912791-2026-05-16",
-      "headline": "CBSE admits 'possibility of errors', opens Class 12 re-checking window from May 19CBSE has opened the Class 12 re-evaluation and verification process for 2026, allowing students to access answer sheets, report errors, and apply for re-checking. CBSE Exam Controller Sanyam Bhardwaj said errors can occur but will be corrected after expert review, even if marks increase or decrease after evaluation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jihadi-drug-captagon-india-seizure-amit-shah-gulf-countries-2912780-2026-05-16",
-      "headline": "'Jihadi drug' meant for Gulf seized in India for 1st time. What is it?The NCB seized Captagon tablets worth Rs 182 crore from Gujarat and Delhi under Operation Ragepill. The first such bust in India has raised security concerns as Captagon, known as jihadi drug, has been traced to conflict and war zones in the Middle East."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kkr-vs-gt-dropped-catches-mohammed-siraj-shubman-gill-kolkata-2912884-2026-05-17",
-      "headline": "IPL Play of the Day: GT follows PBKS footsteps, forgets to catch them allIPL 2026, KKR vs GT: Gujarat Titans suffered a 30-run defeat to Kolkata Knight Riders after dropping four crucial catches that allowed KKR's batters to dominate at Eden Gardens. Despite a strong chase setup, GT's fielding lapses proved costly as their five-match winning streak came to an end and their playoff hopes went into a must-win situation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mouni-roy-follows-suraj-nambiar-on-instagram-after-divorce-announcement-2912832-2026-05-16",
-      "headline": "Mouni Roy, Suraj Nambiar reconnect on Instagram days after announcing separationActor Mouni Roy and Suraj Nambiar's Instagram activity sparked fresh discussion on Saturday after the estranged couple started following each other again following their recent separation announcement. Fans are now closely tracking their online activity."
+      "url": "https://www.indiatoday.in/lifestyle/society/story/india-upi-revolution-home-gap-mothers-late-to-join-2912877-2026-05-17",
+      "headline": "The UPI gap in Indian homes: Why moms are the last to get itHandcrafted ByOur Editors In many Indian homes, men and younger family members continue to control digital finances, often assuming older women will either not understand the technology or are more vulnerable to online scams. Yet hesitation around UPI is not always imposed; sometimes, it is internal too."
     },
     {
       "sentiment": "positive",
@@ -286,13 +291,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/andhra-pradesh/story/andhra-pradesh-cash-incentives-for-third-and-fourth-child-promises-cm-chandrababu-naidu-2912855-2026-05-16",
-      "headline": "Andhra CM offers Rs 30,000 for 3rd child, Rs 40,000 for 4th to boost birth rateChief Minister N Chandrababu Naidu pointed to the purported trend where rising incomes are leading some couples to opt for a single child. At the same time, according to him, other couples are only choosing to have a second child only if their firstborn is a girl."
+      "url": "https://www.indiatoday.in/business/story/cng-prices-increased-in-delhi-ncr-by-re-1-second-hike-in-a-week-2912901-2026-05-17",
+      "headline": "CNG prices increased in Delhi-NCR by Re 1, second hike in 2 daysCNG will now cost Rs 80.09 per kg in Delhi, while consumers in Noida and Ghaziabad will pay Rs 88.70 per kg. The latest increase comes just two days after CNG prices were raised by Rs 2 per kg on Friday, resulting in an overall hike of Rs 3 per kg."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/neet-ug-paper-leak-case-cbi-arrests-mastermind-pune-biology-teacher-2912744-2026-05-16",
-      "headline": "CBI arrests 'mastermind' Pune Botany teacher in NEET-UG paper leak caseThe arrest was made on the basis of questioning of alleged kingpin PV Kulkarni, a retired Chemistry professor, and other accused in the paper leak case, officials said."
+      "url": "https://www.indiatoday.in/india/story/jihadi-drug-captagon-india-seizure-amit-shah-gulf-countries-2912780-2026-05-16",
+      "headline": "'Jihadi drug' meant for Gulf seized in India for 1st time. What is it?The NCB seized Captagon tablets worth Rs 182 crore from Gujarat and Delhi under Operation Ragepill. The first such bust in India has raised security concerns as Captagon, known as jihadi drug, has been traced to conflict and war zones in the Middle East."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/us-iran-war-tehran-music-school-destroyed-hamidreza-afarideh-plays-in-rubble-2912879-2026-05-17",
+      "headline": "Iran war turned his music school to rubble. He refused to let missiles have the last wordFrom Iran, Hamidreza Afarideh spoke to IndiaToday.in, and said how he had spent nearly 15 years building Honiak Music School with his wife, Sheida Ebadatdoust."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/india-project-tiger-conservation-crisis-rising-deaths-canine-distemper-virus-shrinking-habitats-2912664-2026-05-17",
+      "headline": "Tiger zinda hai, but kab tak? India's big cat faces a deadly realityIndia's tiger recovery is colliding with shrinking habitats, blocked corridors and rising deaths. Experts say the next phase of conservation must move beyond headcounts to protect landscapes, connectivity and resilience."
     },
     {
       "sentiment": "positive",
@@ -301,21 +316,46 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/morbi-rent-abuse-case-husband-landlord-arrested-third-accused-sought-2912840-2026-05-16",
-      "headline": "Gujarat man lets landlord rape wife, daughter to settle Rs 2,000 rent debtThe investigation led to the immediate arrest of the labourer and the landlord. While the worker was sent to jail, the landlord has been remanded to one-day police custody."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/gir-asiatic-lion-big-cat-wild-cat-barda-wildlife-sanctuary-asiatic-lion-extinction-gir-forest-capacity-2912827-2026-05-16",
-      "headline": "Why India needs Barda to save Asiatic lions as Gir hits capacityIn 2018, a single virus killed 28 Asiatic lions in Gir in weeks, and every wild Asiatic lion on Earth still lives in that one forest. Here is why India is racing to turn Barda Wildlife Sanctuary into an extinction shield before it is too late."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/chhattisgarh-ambikapur-congress-office-theft-taps-stolen-rajiv-bhavan-note-found-2912864-2026-05-16",
-      "headline": "Taps stolen from Congress office in Chhattisgarh, thieves leave 'love you' noteA fresh theft at the Congress district office Rajiv Bhavan in Gandhi Chowk area of Chhattisgarh's Ambikapur raised serious questions by the party over law and order in the city."
+      "url": "https://www.indiatoday.in/india/story/maharashtra-ulhasnagar-temple-entry-dispute-women-paraded-semi-naked-assaulted-slippers-2912785-2026-05-16",
+      "headline": "Woman paraded semi-nude, garlanded with slippers over temple entry disputeA woman in Maharashtra's Ulhasnagar was allegedly paraded semi-nude with a slipper garland after a dispute over temple entry, with videos of the assault going viral on social media."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/kkr-vs-gt-finn-allen-ajinkya-rahane-captaincy-turnaround-ipl-playoffs-contenders-2912928-2026-05-17",
+      "headline": "Finn Allen credits Ajinkya Rahane for turnaround to push for IPL playoffs KKR vs GT: After a brutal start to IPL 2026, Finn Allen reveals how the KKR dressing room stayed unflappable under Ajinkya Rahane's heavily criticised leadership."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/indian-parents-dangal-open-water-swimming-palk-strait-records-2912911-2026-05-17",
+      "headline": "India's real-life Dangal at sea: The sacrifice behind Palk strait swimming records In a new-age version of Dangal, Indian middle-class parents are pushing their children beyond conventional sports and into the brutal world of open-water swimming, sacrificing their careers, savings, and normal family life in pursuit of greatness."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/thailand-open-2026-final-live-updates-satwik-chirag-score-bwf-marthin-carnando-bangkok-2912912-2026-05-17",
+      "headline": "Thailand Open Final Live: Sat-Chi face Marthin-Carnando with 3rd title in sight Thailand Open final Live Updates: Satwiksairaj Rankireddy and Chirag Shetty have kept all the outside noise away and are gunning for their third Thailand Open title in Bangkok. Standing in their way is Indonesia's Leo Rolly Carnando and Daniel Marthin, who have been in fine form throughout the competition."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-pbks-vs-rcb-dc-vs-rr-preview-predicted-xis-team-news-weather-report-2912908-2026-05-17",
+      "headline": "IPL Super Sunday: Playoffs race reaches boiling point in Dharamsala and Delhi IPL 2026: A Super Sunday with real consequence: Punjab Kings must beat table-toppers RCB to keep their playoff hopes alive in Dharamsala, while Rajasthan Royals look to rediscover form against a spirited Delhi Capitals side in the national capital."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/conor-mcgregor-vs-max-holloway-ufc-329-return-july-11-dana-white-2912903-2026-05-17",
+      "headline": "Conor McGregor to make UFC return after five years, to face Max Holloway in July Conor McGregor will return against Max Holloway at UFC 329 in Las Vegas on July 11 after nearly five years away. The bout revives an old rivalry and McGregor has already taken a jibe at his rival ahead of the clash."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-snubs-runners-up-medal-al-nassr-afc-champions-league-2-gamba-osaka-2912893-2026-05-17",
+      "headline": "Ronaldo snubs runners-up medal after AFC Champions League 2 final loss Cristiano Ronaldo walked straight down the tunnel after Al Nassr lost 1-0 to Gamba Osaka in the AFC Champions League 2 final. The Portuguese superstar didn't turn up to collect the runners-up medal during the presentation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kkr-vs-gt-shubman-gill-dropped-catches-mohammed-siraj-kolkata-2912889-2026-05-17",
+      "headline": "Best to drop catches now, than in playoffs: Shubman Gill after loss vs KKR Gujarat Titans captain Shubman Gill could only muster up a wry smile after the defeat against Kolkata Knight Riders on Saturday. Reacting to the four dropped catches that proved costly in the high-scoring clash, Gill said it was better for his side to have such an off day now rather than during the playoffs."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kkr-vs-gt-dropped-catches-mohammed-siraj-shubman-gill-kolkata-2912884-2026-05-17",
@@ -334,37 +374,37 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kkr-vs-gt-match-report-finn-allen-sunil-narine-shubman-gill-ipl-playoff-scenario-2912875-2026-05-17",
-      "headline": "Sunil Narine, Finn Allen complicate Gujarat Titans' playoff chances Gujarat Titans came to Kolkata hoping to make it to the playoffs against 8th placed KKR. Instead, they fumbled multiple catches and ended up losing the game by 30 runs."
+      "headline": "Sunil Narine, Finn Allen complicate Gujarat Titans' playoff chancesGujarat Titans came to Kolkata hoping to make it to the playoffs against 8th placed KKR. Instead, they fumbled multiple catches and ended up losing the game by 30 runs."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/manchester-city-vs-chelsea-fa-cup-premier-league-arsenal-2912862-2026-05-17",
-      "headline": "Manchester City beat Chelsea 1-0 to lift 8th FA Cup amid Premier League push Manchester City beat Chelsea 1-0 in the FA Cup final, with Antoine Semenyo scoring the decisive goal. The win secured a cup double and extended Chelsea's run of final defeats."
+      "headline": "Manchester City beat Chelsea 1-0 to lift 8th FA Cup amid Premier League pushManchester City beat Chelsea 1-0 in the FA Cup final, with Antoine Semenyo scoring the decisive goal. The win secured a cup double and extended Chelsea's run of final defeats."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kkr-vs-gt-matheesha-pathirana-kkr-debut-ends-in-injury-2912858-2026-05-16",
-      "headline": "13-match wait, Rs 18 crore Pathirana gets injured after bowling 8 balls IPL 2026: Matheesha Pathirana finally debuted for KKR against Gujarat Titans after a long wait. Returning after 13 games, Pathirana bowled a grand total of 8 balls."
+      "headline": "13-match wait, Rs 18 crore Pathirana gets injured after bowling 8 ballsIPL 2026: Matheesha Pathirana finally debuted for KKR against Gujarat Titans after a long wait. Returning after 13 games, Pathirana bowled a grand total of 8 balls."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/punjab-kings-vs-rcb-press-conference-controversy-2912850-2026-05-16",
-      "headline": "Welcome to the IPL press conference: Must-win game, 12 journalists, and a physio Punjab Kings sent head physio Andrew Leipus to address the media before a must-win match against Royal Challengers Bengaluru in Dharamsala. The move intensified questions over accountability, access and how the franchise is handling scrutiny during a six-match losing streak."
+      "headline": "Welcome to the IPL press conference: Must-win game, 12 journalists, and a physioPunjab Kings sent head physio Andrew Leipus to address the media before a must-win match against Royal Challengers Bengaluru in Dharamsala. The move intensified questions over accountability, access and how the franchise is handling scrutiny during a five-match losing streak."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/robert-leandowski-barcelona-goals-trophies-2912846-2026-05-16",
-      "headline": "Robert Lewandowski leaves Barcelona after instilling champion mentality Legendary Robert Lewandowski is set to leave FC Barcelona after completing a 4-year tenure. Lewandowski arrived at Barcelona when the club was enduring a difficult time and leaves after winning 7 titles."
+      "headline": "Robert Lewandowski leaves Barcelona after instilling champion mentalityLegendary Robert Lewandowski is set to leave FC Barcelona after completing a 4-year tenure. Lewandowski arrived at Barcelona when the club was enduring a difficult time and leaves after winning 7 titles."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/formula-one/story/montreal-strippers-strike-canadian-grand-prix-weekend-labour-rights-2912835-2026-05-16",
-      "headline": "Canada strippers, pole dancers set to boycott busy F1 weekend. Here's why? Montreal dancers are planning a strike on the eve of the Canadian Grand Prix weekend. The action is meant to hit club owners at their richest moment and sharpen pressure over labour rights."
+      "headline": "Canada strippers, pole dancers set to boycott busy F1 weekend. Here's why?Montreal dancers are planning a strike on the eve of the Canadian Grand Prix weekend. The action is meant to hit club owners at their richest moment and sharpen pressure over labour rights."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-virat-kohli-jemimah-smriti-mandhana-cricket-rcb-ipl-title-2912808-2026-05-16",
-      "headline": "Virat Kohli praises women's cricket growth, recalls emotional RCB title triumph IPL 2026: Virat Kohli used the RCB Podcast to reflect on women's cricket, T20 change and RCB's maiden IPL title. The discussion showed a player measuring his career increasingly by influence rather than numbers."
+      "headline": "Virat Kohli praises women's cricket growth, recalls emotional RCB title triumphIPL 2026: Virat Kohli used the RCB Podcast to reflect on women's cricket, T20 change and RCB's maiden IPL title. The discussion showed a player measuring his career increasingly by influence rather than numbers."
     },
     {
       "sentiment": "negative",
@@ -425,41 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/david-beckham-uk-first-billionaire-sportsman-inter-miami-lionel-messi-2912630-2026-05-16",
       "headline": "Brand Beckham soars: David Beckham becomes UK's first billionaire sportsmanDavid and Victoria Beckham have crossed \u00a31.185 billion on the latest Sunday Times Rich List. The milestone reflects Inter Miami's surge, Victoria's turnaround and Beckham's enduring commercial pull."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-netherlands-babette-de-leede-story-2912628-2026-05-16",
-      "headline": "They funded their own dreams. Now Netherlands women are ready to play a World CupThe Netherlands are all set to make their Women's T20 World Cup debut next month in England and Wales. In an exclusive conversation with IndiaToday.in, Dutch skipper Babette de Leede reflected on the team's remarkable journey, from once struggling for recognition and resources to now stepping onto cricket's biggest stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/fatima-sana-fastest-womens-t20i-fifty-breaks-richa-ghosh-record-vs-zimbabwe-2912618-2026-05-16",
-      "headline": "Pakistan's Fatima Sana scores fastest Women's T20I fifty, smashes Richa's recordFatima Sana smashed a 15-ball fifty as Pakistan piled up 223 for 4 against Zimbabwe in Karachi. The innings broke the Women's T20I record previously held by Richa Ghosh, Sophie Devine and Phoebe Litchfield."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-ms-dhoni-comeback-csk-vs-srh-r-ashwin-2912609-2026-05-16",
-      "headline": "MS Dhoni set for CSK return vs SunRisers in Chennai? Ex-teammate drops big hintIPL 2026: Ravichandran Ashwin has hinted that MS Dhoni could return for Chennai Super Kings against SunRisers Hyderabad in Chennai. The Super Kings need to win their last two games to retain their hopes of moving into the playoffs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/lsg-vs-csk-akash-singh-note-celebration-dale-steyn-ekana-stadium-lucknow-2912593-2026-05-16",
-      "headline": "Ain't trending no more: Akash's note celebration vs CSK leaves Steyn fed upAkash Singh flashed a handwritten note after striking against CSK in Lucknow. But Dale Steyn wasn't too pleased with the celebration, claiming that flashing the note was never a trend in the first place."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-ruturaj-gaikwad-playoffs-chances-bold-comment-lucknow-2912586-2026-05-16",
-      "headline": "Not Dhoni's pragmatism: Ruturaj stuns fans with bold take on CSK's playoff chancesIPL 2026, LSG vs CSK: As a crushing defeat to Lucknow left Chennai's playoff hopes on a knife-edge, captain Ruturaj Gaikwad's surprisingly relaxed assessment of a complex qualification path has left the franchise's faithful thoroughly bewildered."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/lsg-vs-csk-mitchell-marsh-nicholas-pooran-sixes-anshul-kamboj-lucknow-2912578-2026-05-16",
-      "headline": "8 sixes in 16 balls: Lack of clarity gets the better of CSK against LucknowChennai Super Kings have put themselves in a precarious position after losing to bottom-placed Lucknow Super Giants. What led to the loss, which now threatens to put them out of the playoffs race? We take a look at the IPL Play of the Day."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/csk-playoff-scenario-chennai-need-two-wins-after-lsg-loss-in-ipl-2026-2912566-2026-05-16",
-      "headline": "CSK qualification scenario: Can Chennai reach playoffs after loss vs LSG?CSK playoffs qualification scenario: Chennai Super Kings' loss to Lucknow Super Giants meant that the team took a huge blow to their playoffs chances. Here's how CSK can still qualify for the IPL 2026 playoffs."
     }
   ],
   "education": [
