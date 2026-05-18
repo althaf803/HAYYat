@@ -1,6 +1,16 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/how-did-this-young-bengaluru-engineer-build-rs-40-lakh-at-by-25-2913590-2026-05-18",
+      "headline": "Bengaluru engineer, 25, has net worth of Rs 40 lakh. Here's how he built itNo inheritance, no family wealth and no shortcuts, yet a young Bengaluru engineer says he managed to build Rs 40 lakh in net worth surprisingly early. His story, shared on Reddit, is now catching attention for its simple money lessons."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/be-remembered-for-good-seagrams-100-pipers-travel-gear-and-india-today-group-are-spotlighting-stories-that-matter-2913518-2026-05-18",
+      "headline": "Be remembered for Good: Seagram's 100 Pipers Travel Gear and India Today group are spotlighting stories that matterExploring the stories of individuals who are using their influence, work, and intent to create real-world impact."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/commodities/story/india-buying-russian-oil-despite-us-sanctions-waiver-crude-oil-prices-govt-official-sujata-sharma-2913453-2026-05-18",
       "headline": "India will keep buying Russian oil despite US waiver changes, says govt officialIndia said it will continue buying crude oil from Russia regardless of the US sanctions waiver position. The statement underlined New Delhi's focus on energy security and commercially viable supplies amid elevated oil prices."
@@ -89,19 +99,54 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/cng-prices-increased-in-delhi-ncr-by-re-1-second-hike-in-a-week-2912901-2026-05-17",
       "headline": "CNG prices increased in Delhi-NCR by Re 1, second hike in 2 daysCNG will now cost Rs 80.09 per kg in Delhi, while consumers in Noida and Ghaziabad will pay Rs 88.70 per kg. The latest increase comes just two days after CNG prices were raised by Rs 2 per kg on Friday, resulting in an overall hike of Rs 3 per kg."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/delhi-atf-vat-cut-jet-fuel-tax-west-asia-conflict-prices-2912820-2026-05-16",
-      "headline": "Delhi govt cuts VAT on jet fuel; move to benefit airlines, passengersDelhi has cut VAT on aviation turbine fuel from 25 per cent to 7 per cent after Maharashtra made a similar move. The step is aimed at easing pressure on airlines and passengers as global jet fuel prices climb."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/government-restricts-silver-bar-imports-amid-west-asia-conflict-999-purity-category-now-needs-permit-2912828-2026-05-16",
-      "headline": "Govt restricts silver bar imports, 99.9% purity category now needs permitThe Centre has restricted imports of certain silver bars, including 99.9% purity silver, with immediate effect amid the ongoing West Asia conflict."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/vir-das-responds-to-selective-criticism-charge-did-congress-jokes-for-7-years-2913601-2026-05-18",
+      "headline": "Vir Das responds to selective criticism charge: Did Congress jokes for 7 years Vir Das hit back after an X user accused him of targeting only the BJP-led Centre. The exchange renewed focus on his long-running political satire and the backlash it often draws."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/goat-director-venkat-prabhu-gifts-cm-vijay-tn07-cm-2026-number-plate-2913566-2026-05-18",
+      "headline": "GOAT maker Venkat Prabhu gifts CM Vijay 'TN07 CM 2026' number plate from film Director Venkat Prabhu presented Chief Minister Vijay with the 'TN07 CM 2026' number plate from GOAT film. The movie released months after Vijay launched Tamilaga Vetri Kazhagam (TVK) in February 2024."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/cannes-gets-marathi-touch-as-ashok-saraf-78-walks-red-carpet-with-wife-nivedita-2913544-2026-05-18",
+      "headline": "Cannes gets Marathi touch as Ashok Saraf, 78, walks red carpet with wife Nivedita Ashok Saraf, 78, attended the Cannes Film Festival with wife Nivedita as part of a Marathi delegation. The actor couple's appearance at the Indian Pavilion and on the red carpet put Marathi cinema and Maharashtrian culture in global view."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-trailer-x-reaction-netizens-divided-over-ram-charan-janhvi-kapoors-film-2913487-2026-05-18",
+      "headline": "Peddi trailer X reaction: Netizens divided over Ram Charan, Janhvi Kapoor's film The trailer of the upcoming movie Peddi, starring Ram Charan and Janhvi Kapoor, has drawn mixed reactions on X. It is slated to release in theatres on June 4."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/harsh-chhaya-shefali-shah-divorce-separation-not-taboo-dating-after-split-2913432-2026-05-18",
+      "headline": "Harsh Chhaya reveals he went on multiple dates after split with Shefali Shah Harsh Chhaya has spoken again about his divorce from Shefali Shah and how he coped after their separation. He said divorce should not be treated as a taboo and described it as a personal decision."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-trailer-ram-charan-plays-sports-hero-faces-bigger-fight-beyond-the-field-2913480-2026-05-18",
+      "headline": "Peddi trailer: Ram Charan plays sports hero, faces bigger fight beyond the field The trailer of Peddi introduces Ram Charan as a village sports hero who stands up for his people. Also starring Janhvi Kapoor and directed by Buchi Babu Sana, the sports action drama will hit theatres on June 4."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/bhumi-pednekar-dalai-lama-meeting-left-her-in-tears-2913478-2026-05-18",
+      "headline": "Bhumi Pednekar moved to tears after meeting Dalai Lama Actor Bhumi Pednekar shared an emotional note after meeting the Dalai Lama at a monastery. She said the encounter left her in tears and gave her a lasting sense of peace, grace and compassion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sara-ali-khan-ayushmann-khurrana-differ-over-once-a-cheater-always-a-cheater-pati-patni-aur-wo-do-2913447-2026-05-18",
+      "headline": "Once a cheater, always a cheater? Sara Ali Khan, Ayushmann Khurrana differ Actors Sara Ali Khan and Ayushmann Khurrana clashed over whether a cheater can change. The duo recently appeared in the film Pati, Patni Aur Wo Do, which was released in theatres on May 15."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/sivakarthikeyan-on-vijay-becoming-tamil-nadu-chief-minister-2913462-2026-05-18",
+      "headline": "Happy that Vijay sir won, he's still the same person: Actor Sivakarthikeyan Actor Sivakarthikeyan said he was happy to see Vijay become Tamil Nadu Chief Minister and recalled speaking to him after his victory. He said Vijay sounded calm and expressed confidence that he would handle the new role well."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-tamil-nadu-cm-shiva-rajkumar-wishes-good-governance-2913435-2026-05-18",
@@ -151,63 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/huma-qureshi-reflects-on-her-cannes-journey-i-used-to-watch-aishwarya-rai-2913317-2026-05-18",
       "headline": "Huma Qureshi says Aishwarya made Cannes important, recalls being inspired by her At the Cannes Film Festival 2026, actor Huma Qureshi expressed that Aishwarya Rai Bachchan's presence helped make global film festivals matter more to Indian actors and audiences. She said watching the Devdas actor on the red carpet made her want to do it too."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/why-didnt-suriya-mention-trisha-karuppu-gratitude-note-sparks-fan-debate-2913329-2026-05-18",
-      "headline": "Why didn't Suriya mention Trisha? Karuppu gratitude note sparks fan debate Suriya's thank-you note for Karuppu sparked questions after Trisha Krishnan was not mentioned. The omission set off a fan debate, while others said the post focussed on technicians."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ishaan-khatter-pippa-45-cavalry-honorary-membership-captain-balram-singh-mehta-2913266-2026-05-18",
-      "headline": "Truly mind boggling: Ishaan Khatter receives honour from Indian Army for Pippa Actor Ishaan Khatter was given honorary membership of 45 Cavalry for his portrayal of Captain Balram Singh Mehta in Pippa. The recognition, accompanied by a commemorative plaque, moved the actor, who called it the honour of a lifetime."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/suraj-nambiar-mouni-roy-separation-third-party-claims-reaction-2913324-2026-05-18",
-      "headline": "No alimony, no third party: Suraj Nambiar denies rumours after split with Mouni Roy Suraj Nambiar has reacted to claims linking a 'third party' to his separation from Mouni Roy. His response has brought fresh attention to speculation surrounding their split."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/raja-shivaji-box-office-day-17-collection-riteish-deshmukh-film-rs-100-crore-strong-to-topple-sairats-long-standing-marathi-record-2913288-2026-05-18",
-      "headline": "Raja Shivaji is Rs 100 crore strong, to topple Sairat's long-standing Marathi record Riteish Deshmukh's Raja Shivaji has crossed Rs 100 crore gross worldwide, becoming the second-highest grossing Marathi film ever after Sairat. The historical epic continues its strong theatrical run with steady collections in Maharashtra and the Hindi market."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/selena-gomez-to-star-in-the-brutalist-directors-x-rated-film-heres-what-we-know-2913284-2026-05-18",
-      "headline": "Selena Gomez to star in The Brutalist director's X-rated film: Here's what we know Actor Selena Gomez is reportedly set to feature in an X-rated film helmed by The Brutalist director Brady Corbet, alongside Cate Blanchett and Michael Fassbender. The untitled project is drawing attention for its X-rated category, 65mm format and scale."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/ankush-bahuguna-london-homophobia-video-kusha-kapila-kubbra-sait-support-2913280-2026-05-18",
-      "headline": "Kusha Kapila, Kubbra react as influencer Ankush Bahuguna faces homophobia in London Ankush Bahuguna shared a video showing homophobic remarks he faced on a London street while dressed in an all-pink outfit. The clip prompted strong support from actors and creators."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/anupam-kher-returns-to-stage-with-jaane-pehchaane-anjane-in-delhi-2913216-2026-05-18",
-      "headline": "Anupam Kher: I want to remain a newcomer always Anupam Kher spoke to India Today about returning to theatre with his new play, Jaane Pehchaane Anjane. The actor also reflected on storytelling, live performances, and what continues to draw him back to the stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/jacob-elordi-kendall-jenner-step-out-with-kylie-jenner-timothee-chalamet-after-hawaii-trip-2913255-2026-05-18",
-      "headline": "Jacob Elordi, Kendall Jenner step out with Kylie, Timothee after Hawaii trip. Pics Jacob Elordi and Kendall Jenner have once again sparked dating rumours after being seen on a late-night outing with Kylie Jenner and Timothee Chalamet in Los Angeles. The outing comes days after the pair were photographed vacationing together in Hawaii."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/aamir-khan-says-thugs-of-hindostan-was-basically-sholay-admits-he-made-an-error-2913230-2026-05-18",
-      "headline": "Aamir Khan says Thugs of Hindostan was 'basically Sholay', admits he made an error Aamir Khan said Thugs of Hindostan followed a Sholay-like format and changed heavily during casting. He said prioritising his character Firangi over the story was a mistake that hurt the film."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-suendu-adhikari-cabinet-women-annapurna-aid-free-bus-rides-religion-based-schemes-discontinued-2913389-2026-05-18",
-      "headline": "Suvendu Adhikari government ends Bengal's religion-based schemesThe West Bengal cabinet approved Rs 3,000 assistance for women, free bus travel, and changes to existing schemes. It said religion-based assistance programmes under two departments will continue this month before being phased out."
+      "url": "https://www.indiatoday.in/india/story/cctv-shows-twisha-sharma-heading-to-roof-husband-carrying-her-body-an-hour-later-2913600-2026-05-18",
+      "headline": "CCTV shows Twisha Sharma heading to roof, husband carrying her body an hour laterExclusive CCTV footage, claims of psychiatric treatment, allegations of dowry harassment and a missing husband have turned Twisha Sharma's death into one of Madhya Pradesh's most explosive and emotionally charged investigations in recent weeks."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/twisha-sharma-death-case-giribala-singh-mother-in-law-noida-woman-found-dead-bhopal-drug-addict-mood-swings-2913289-2026-05-18",
-      "headline": "She took drugs: Noida's Twisha Sharma's in-laws in Bhopal reject harassment chargeTwisha Sharma's mother-in-law, Giribala Singh, has moved court for bail and alleged that the 31-year-old consumed drugs and died by suicide. Twisha's family is pressing for a fresh post-mortem and a wider probe."
+      "url": "https://www.indiatoday.in/india/story/west-bengal-suendu-adhikari-cabinet-women-annapurna-aid-free-bus-rides-religion-based-schemes-discontinued-2913389-2026-05-18",
+      "headline": "Bengal ends allowances for imams, purohits, says govt's focus is on educationThe Bengal government's latest cabinet decisions have triggered sharp political debate, with religious stipends scrapped, women-focused welfare expanded and Suvendu Adhikari pushing a governance model centred on \"no appeasement\" and direct outreach."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/park-circus-protest-violence-kolkata-police-arrest-40-suvendu-adhikari-seeks-capf-stay-west-bengal-2913571-2026-05-18",
+      "headline": "Police crackdown on namaz protesters, Bengal CM sends big Park Circus messageProtesters clashed with police at Kolkata's Park Circus on Sunday, which left at least 10 cops injured. West Bengal CM Suvendu Adhikari reached Park Circus on Monday and warned people protesting over curbs on namaz on roads and anti-encroachment drives of strict action. Around 40 people have been arrested over the violence."
     },
     {
       "sentiment": "positive",
@@ -216,8 +221,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/pakistan-china-nuclear-submarines-gwadar-base-asim-munir-report-donald-trump-ties-washington-2913337-2026-05-18",
-      "headline": "Trump's favourite Field Marshal asked China for nuclear submarines: ReportPakistan sought China's support for developing a sea-based nuclear second-strike capability during talks in 2024, signalling that Islamabad continued strategic negotiations with Beijing even as ties with Washington strengthened."
+      "url": "https://www.indiatoday.in/india/story/railways-displays-first-look-of-indias-debut-bullet-train-between-mumbai-and-ahmedabad-2913488-2026-05-18",
+      "headline": "First look of India's debut bullet train between Mumbai, Ahmedabad unveiledA picture of the high-speed train has been installed at Gate Number 4 of the Ministry of Railways building. The display showcases the design of the train."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/twisha-sharma-death-mystery-mtp-pills-claim-mother-in-law-2913588-2026-05-18",
+      "headline": "Twisha took abortion pill: Mother-in-law's fresh claim as death mystery deepensRetired judge Giribala Singh said Twisha Sharma took a Medical Termination of Pregnancy pill and informed her husband by phone. The claim has added a new layer to the mystery surrounding the 33-year-old's death."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/kolkata-park-circus-clashes-suvendu-adhikari-zero-tolerance-stone-pelting-2913612-2026-05-18",
+      "headline": "Stone-pelting ended in Kashmir, will end in Bengal too: Suvendu AdhikariWest Bengal CM Suvendu Adhikari visited Park Circus after clashes injured police and central force personnel. He said Bengal would follow a zero tolerance approach to violence and stone-pelting."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/story/divya-mittal-iit-delhi-iim-bangalore-post-sparks-debate-on-education-gaps-2913367-2026-05-18",
+      "headline": "Indian schools don't teach how to be happy: IAS officer with IIT, IIM degrees shares postIAS officer Divya Mittal's post on X about what elite education did not teach her triggered a wide debate. The exchange widened into questions over emotional health, life skills, exam culture and opportunity."
     },
     {
       "sentiment": "positive",
@@ -225,19 +245,39 @@
       "headline": "Americans turn Aamericans: Alphonso, Kesar from India fly off US supermarket shelvesFrom Seattle supermarkets to luxury mango subscription boxes, Indian mangoes are becoming a major summer craze in the US. The growing demand for Alphonso and Kesar mangoes from India comes even as exports remain limited and expensive."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/twisha-sharma-death-case-bhopal-sit-probes-dowry-harassment-retired-judge-noida-woman-2913482-2026-05-18",
+      "headline": "Twisha Sharma's death mystery: Chilling chats, MIA husband, powerful in-lawsTwisha Sharma was found hanging at her matrimonial home in Bhopal, prompting a dowry death case against her husband and mother-in-law. Her family's allegations, chat records and the bail proceedings have made the investigation legally and politically sensitive."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/chennai/story/chennai-amma-canteens-renovation-vijay-orders-modernisation-after-food-quality-complaints-2913586-2026-05-18",
+      "headline": "Tamil Nadu CM Vijay orders Amma canteen revamp after food quality complaintsTamil Nadu CM Vijay has ordered the renovation and modernisation of Amma Unavagams across the state. The move follows reports about the quality and taste of food served at the subsidised canteens."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-deploys-8000-troops-jets-to-saudi-arabia-under-defence-pact-during-iran-war-news-agency-reuters-2913475-2026-05-18",
+      "headline": "Pak deploys 8,000 troops, jets to Saudi under defence pact amid Iran warThe deployment was confirmed by three security officials and two government sources, all of whom described it as a substantial, combat-capable force intended to support Saudi Arabia's military if the kingdom comes under further attack."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/up-teacher-recruitment-scam-candidates-protest-at-sandeep-singh-residence-before-supreme-court-hearing-2913598-2026-05-18",
+      "headline": "UP teachers recruitment scam: Protesters crawl to BJP minister's residenceThe core grievance is not just the alleged scam but also the government's handling of the legal battle. Candidates allege that the state government has failed to effectively pursue the case in the Supreme Court."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/cockroach-janta-party-40000-members-mahua-moitra-kirti-azad-gen-z-convention-2913347-2026-05-18",
       "headline": "Cockroach Janta Party debuts, admits two TMC MPs within daysThe latest political gimmick or party in India, whichever way you see it, is the Cockroach Janta Party (CJP). Coming right after Chief Justice of India (CJI) Surya Kant's cockroach remarks, the CJP is on a membership drive. Within two days, it has admitted two TMC MPs, Mahua Moitra and Kirti Azad."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/delhi-bakes-at-45degc-as-imd-warns-of-severe-heatwave-conditions-ahead-2913375-2026-05-18",
-      "headline": "Delhi bakes at 45\u00b0C: IMD warns of severe heatwave conditions aheadThe latest spell marks one of the most widespread and severe heat episodes of the season so far, with dry continental winds and intense solar heating combining to rapidly push temperatures high."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/13-killed-25-hurt-as-speeding-container-crashes-into-tempo-carrying-wedding-guests-in-palghar-2913621-2026-05-18",
+      "headline": "Maharashtra: 13 killed as speeding container crashes into tempo in Palghar13 killed, 25 hurt as speeding container crashes into tempo carrying wedding guests in Palghar"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/pakistani-terrorist-lashkar-e-taiba-let-operative-jammu-and-kashmir-india-mission-hair-transplant-srinagar-caught-nia-2913366-2026-05-18",
-      "headline": "Pak LeT terrorist with low self-esteem due to baldness arrested after hairline fixA balding Lashkar-e-Taiba terrorist from Pakistan abandoned his mission to spread terror in Jammu and Kashmir after discovering that life in the Valley was far more peaceful and normal than he had been taught in training camps. Struggling with severe hair loss and low self-esteem, he shifted focus from jihad to getting a hair transplant at a Srinagar clinic."
+      "url": "https://www.indiatoday.in/science/story/india-weather-may-19-heatwave-rain-monsoon-update-delhi-kerala-imd-forecast-2913505-2026-05-18",
+      "headline": "No relief from heat: Intense heatwave to dominate India on TuesdayWhile heat continues to sweep India, relief is in the fact that the monsoon season has arrived earlier than its typical schedule and will soon reach northern regions."
     },
     {
       "sentiment": "positive",
@@ -246,8 +286,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lottery-king-santiago-martin-family-political-network-tamil-nadu-puducherry-2912806-2026-05-17",
-      "headline": "Tamil Nadu is in the family way again \u2014 the Santiago Martin family wayLottery King Santiago Martin has achieved what few business families can manage \u2014 becoming the quiet constant across India's political landscape. He worked it out pretty early that a family that whispers in every political ear \u2014 and lines all pockets \u2014 holds a leverage that no single dynasty can match."
+      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/pakistani-terrorist-lashkar-e-taiba-let-operative-jammu-and-kashmir-india-mission-hair-transplant-srinagar-caught-nia-2913366-2026-05-18",
+      "headline": "Pak LeT terrorist with low self-esteem due to baldness arrested after hairline fixA balding Lashkar-e-Taiba terrorist from Pakistan abandoned his mission to spread terror in Jammu and Kashmir after discovering that life in the Valley was far more peaceful and normal than he had been taught in training camps. Struggling with severe hair loss and low self-esteem, he shifted focus from jihad to getting a hair transplant at a Srinagar clinic."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-rti-act-central-information-commission-ruling-2913384-2026-05-18",
+      "headline": "BCCI not a public authority under RTI Act: Central Information CommissionThe Central Information Commission (CIC) on Monday ruled that the BCCI is not a \"public authority\" under the RTI Act, saying the cricket board is neither owned, controlled nor substantially financed by the government."
     },
     {
       "sentiment": "positive",
@@ -256,53 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/twisha-sharma-death-case-family-protests-cm-house-seeks-aiims-delhi-post-mortem-2913153-2026-05-18",
-      "headline": "I'm trapped, can't talk: Noida woman, found dead in Bhopal, sent this last textTwisha Sharma's family has intensified its protest over her mysterious death in Bhopal, demanding a fresh AIIMS Delhi post-mortem and refusing last rites, while her final \"I am trapped\" message to a friend has added a new layer of intrigue to the case."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/air-india-crash-report-pilot-captain-sumeet-sabharwal-ahmedabad-morgue-scenes-bodies-2913164-2026-05-18",
-      "headline": "Pilot was clutching controls: Witness reveals morgue horror after Air India crashRomin Vohra, who lost three family members in the Air India crash last June, told the Daily Mail that he witnessed scenes inside the hospital morgue that he \"can never unsee\"."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/unlimited-health-insurance-policies-explained-conditions-exclusions-and-hidden-limits-2912920-2026-05-17",
-      "headline": "The fine print behind unlimited health insurance policiesHandcrafted ByOur Editors In the first part of \"The Unlimited Illusion\", we examine what \"unlimited\" health insurance really means, how these policies actually work, and why the fine print could matter more than the headline promise."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/twisha-sharma-pleaded-her-mother-take-me-home-alleging-harassment-marital-residence-chats-reveal-bhopal-2913362-2026-05-18",
-      "headline": "Take me home, I'm in hell: Noida woman's text to mother 5 days before deathWhatsApp messages sent by Twisha Sharma to her mother and friend before her death have surfaced in the Bhopal case. The chats have sharpened her family's demand for a fresh post-mortem and a wider probe."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/suvendu-adhikari-led-bengal-govt-sets-up-panel-to-probe-corruption-crimes-against-women-after-2021-2913437-2026-05-18",
-      "headline": "Bengal govt sets up panels to probe corruption, crimes against women after 2021The move effectively translates to legal scrutiny of the state of administration and law and order in West Bengal under the previous Mamata Banerjee-led Trinamool Congress (TMC) government."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/indian-startup-aaka-space-to-build-underwater-habitat-to-train-astronauts-simulate-zero-gravity-2913353-2026-05-18",
       "headline": "This Indian startup is building underwater habitat to train astronautsAaka Space plans to build India's first underwater habitat programme for astronaut training and spaceflight simulation."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/leaked-pakistani-cable-cyber-us-role-imran-khan-ouster-jail-all-will-be-forgiven-2913207-2026-05-18",
-      "headline": "All will be forgiven: US orchestrated Imran Khan's ouster, leaked cable revealsA leaked Pakistani diplomatic cable has reignited controversy over the ouster of former Prime Minister Imran Khan, with investigative outlet Drop Site publishing the original document at the centre of the cricketer-turned-politician's claims of US-backed regime change."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/indigo-flight-blackout-vadodara-delhi-no-ac-lights-gpu-failure-2913368-2026-05-18",
-      "headline": "Watch: Chaos inside IndiGo flight amid 25-minute blackout, no AC and lightsStranded in the sweltering heat, distressed passengers were seen desperately fanning themselves with whatever they could find, including files, newspapers, and sticks."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/neet-ug-2026-paper-leak-cbi-eight-hour-raid-nanded-home-maharashtra-man-bought-paper-daughter-rs-5-lakh-2913168-2026-05-18",
-      "headline": "8-hour CBI raid at house of man who bought leaked NEET paper for daughterDuring the raid at the accused's house in Maharashtra's Nanded, officials examined documents and questioned family members while tracing when the paper was obtained, who supplied it, and how the alleged Rs 5 lakh deal was arranged."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/noida/story/greater-noida-woman-jumps-to-death-from-building-family-alleges-dowry-harrasment-2913294-2026-05-18",
-      "headline": "Woman dies by suicide, family claims harassment, demands for SUV, Rs 51 lakhThe family members of the victim alleged that the woman was continuously subjected to physical assault and mental harassment by her husband and in-laws for additional dowry."
     },
     {
       "sentiment": "positive",
@@ -311,8 +311,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/umar-khalid-bail-case-supreme-court-serious-reservations-earlier-order-delhi-riot-2913303-2026-05-18",
-      "headline": "Umar Khalid case: Supreme Court says bail is rule even in UAPA, questions own orderThe Supreme Court noted on Monday that a binding precedent on bail under the UAPA, laid down in a 2021 ruling, was not properly applied while rejecting Umar Khalid's bail plea."
+      "url": "https://www.indiatoday.in/business/personal-finance/story/unlimited-health-insurance-policies-explained-conditions-exclusions-and-hidden-limits-2912920-2026-05-17",
+      "headline": "The fine print behind unlimited health insurance policiesHandcrafted ByOur Editors In the first part of \"The Unlimited Illusion\", we examine what \"unlimited\" health insurance really means, how these policies actually work, and why the fine print could matter more than the headline promise."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,41 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-srh-ms-dhoni-urvil-patel-hits-helicopter-shot-cummins-chepauk-2913610-2026-05-18",
+      "headline": "Urvil Patel pays tribute to MS Dhoni at Chepauk, helicopters Cummins out of ground IPL 2026: Urvil Patel uncorked a Dhoni-style helicopter shot off Pat Cummins in CSK's last home game of the season. MS Dhoni was again deemed unfit for the game against Sunrisers Hyderabad on Monday, May 17."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-bangladesh-sylhet-test-umar-gul-pakistan-chase-437-2913599-2026-05-18",
+      "headline": "After Mirpur brainfade, Pakistan double down, confident of chasing 437 in Sylhet BAN vs PAK, 2nd Test: Pakistan are confident of chasing 437 in the Sylhet Test, with bowling coach Umar Gul insisting the batting unit has the firepower and conditions are favourable on the second and third days."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-srh-ms-dhoni-injury-update-misses-final-home-game-2913584-2026-05-18",
+      "headline": "MS Dhoni misses CSK's last home game, but retirement rumours dashed again IPL 2026: MS Dhoni travelled with Chennai Super Kings but stayed unavailable for the must-win home game against Sunrisers Hyderabad. His fitness issues have kept Chepauk waiting again and left only a faint chance of a return later."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/manolo-marquez-indian-football-crisis-fc-goa-india-future-isl-uncertainty-2913567-2026-05-18",
+      "headline": "Complete disaster: Ex-India head coach's slams Indian football administration Manolo Marquez has again criticised the way Indian football is being run as FC Goa prepare to face Kerala Blasters. With the ISL calendar unresolved and contracts nearing expiry, he says he cannot see a clear future for himself in India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-vs-pakistan-sylhet-test-mushfiqur-rahim-pakistan-2nd-test-2913504-2026-05-18",
+      "headline": "Mushfiqur Rahim century leaves Pakistan with a mountain to climb in Sylhet Test BAN vs PAK, 2nd Test Day 3: Bangladesh dominated Day 3 of the Sylhet Test, setting Pakistan a massive target of 437 runs after Mushfiqur Rahim's brilliant 137 and Litton Das's fluent 69 in the second innings."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-arshdeep-singh-fitness-update-punjab-kings-playoff-push-2913471-2026-05-18",
+      "headline": "Arshdeep is fully fit: Punjab Kings contradict themselves on pacer's fitness IPL 2026: Punjab Kings have found themselves under scrutiny once again after claiming that Arshdeep Singh is fully fit, contrary to media 'reports'. This comes just 48 hours after their own physio said the fast bowler had been playing with a niggle midway through the season."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-squad-afghanistan-series-bumrah-workload-rohit-fitness-2913444-2026-05-18",
+      "headline": "India squad for Afghanistan series: Bumrah's workload, Rohit's fitness in focus India's squad selection for next month's one-off Test and ODI series against Afghanistan is set to revolve around the fitness of Rohit Sharma and the workload management of Jasprit Bumrah, with selectors also expected to discuss fresh faces like Prince Yadav and Aquib Nabi ahead of a crucial home season."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-dc-vs-rr-vaibhav-sooryavanshi-fielding-mohammad-kaif-concern-2913433-2026-05-18",
@@ -339,42 +374,42 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-csk-ravichandran-ashwin-cryptic-post-return-fears-srh-clash-2913349-2026-05-18",
-      "headline": "Dhoni's return not on for IPL 2026? Ashwin's post sends CSK fans in panic mode Ravichandran Ashwin's cryptic post has cast fresh doubt over MS Dhoni's return for Chennai Super Kings' home game against Sunrisers Hyderabad. The message has stirred anxiety among fans as Chennai juggle fitness concerns, team balance and playoff pressure."
+      "headline": "Dhoni's return not on for IPL 2026? Ashwin's post sends CSK fans in panic modeRavichandran Ashwin's cryptic post has cast fresh doubt over MS Dhoni's return for Chennai Super Kings' home game against Sunrisers Hyderabad. The message has stirred anxiety among fans as Chennai juggle fitness concerns, team balance and playoff pressure."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-comeback-sunil-gavaskar-csk-vs-srh-ipl-2026-2913351-2026-05-18",
-      "headline": "MS Dhoni comeback talk dismissed by Gavaskar before must-win SRH game Former India captain Sunil Gavaskar said MS Dhoni is unlikely to return for Chennai Super Kings against Sunrisers Hyderabad, insisting that CSK's playoff push and Dhoni's incomplete recovery must take priority over sentiment."
+      "headline": "MS Dhoni comeback talk dismissed by Gavaskar before must-win SRH gameFormer India captain Sunil Gavaskar said MS Dhoni is unlikely to return for Chennai Super Kings against Sunrisers Hyderabad, insisting that CSK's playoff push and Dhoni's incomplete recovery must take priority over sentiment."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/neymar-slams-nonsense-criticism-worked-hard-brazil-fifa-world-cup-2913327-2026-05-18",
-      "headline": "Neymar slams 'nonsense' criticism: I have worked hard for FIFA World Cup Brazil's record scorer Neymar said he had to endure \"nonsense\" criticism as he worked his way back from serious injuries and is satisfied he has done all he can to prove he is fully fit and deserves a place in Carlo Ancelotti's World Cup squad."
+      "headline": "Neymar slams 'nonsense' criticism: I have worked hard for FIFA World CupBrazil's record scorer Neymar said he had to endure \"nonsense\" criticism as he worked his way back from serious injuries and is satisfied he has done all he can to prove he is fully fit and deserves a place in Carlo Ancelotti's World Cup squad."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/wpl-expansion-punjab-kings-mohit-burman-open-to-owning-womens-ipl-franchise-2913297-2026-05-18",
-      "headline": "Punjab Kings co-owner, Mohit Burman open to owning a WPL franchise Punjab Kings co-owner Mohit Burman says the franchise would love to own a WPL team in future, backing the rapid rise of women's cricket despite the BCCI ruling out immediate expansion."
+      "headline": "Punjab Kings co-owner, Mohit Burman open to owning a WPL franchisePunjab Kings co-owner Mohit Burman says the franchise would love to own a WPL team in future, backing the rapid rise of women's cricket despite the BCCI ruling out immediate expansion."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/michael-vaughan-jofra-archer-ecb-criticised-ipl-stay-new-zealand-test-2913272-2026-05-18",
-      "headline": "Vaughan hits out at ECB over Archer's extended IPL stay before Lord's Test Former England captain Michael Vaughan has questioned the ECB's handling of Jofra Archer's availability ahead of England's first Test against New Zealand, saying central contracts must take precedence over IPL commitments."
+      "headline": "Vaughan hits out at ECB over Archer's extended IPL stay before Lord's TestFormer England captain Michael Vaughan has questioned the ECB's handling of Jofra Archer's availability ahead of England's first Test against New Zealand, saying central contracts must take precedence over IPL commitments."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-kkr-support-litton-das-bangladesh-bold-claim-2913271-2026-05-18",
-      "headline": "KKR did not support me: Bangladesh's Litton Das makes bold claim on IPL stint Bangladesh star Litton Das has criticised Kolkata Knight Riders over a lack of communication and support during his brief IPL stint, saying he was informed of his debut only hours before the match."
+      "headline": "KKR did not support me: Bangladesh's Litton Das makes bold claim on IPL stintBangladesh star Litton Das has criticised Kolkata Knight Riders over a lack of communication and support during his brief IPL stint, saying he was informed of his debut only hours before the match."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/dc-vs-rr-mitchell-starc-turning-point-vikram-rathour-reaction-2913241-2026-05-18",
-      "headline": "RR fell 20 runs short after Starc's game-changing over, admits Rathour Rajasthan Royals assistant coach Vikram Rathour admitted that Mitchell Starc's decisive 15th over turned the match in Delhi Capitals' favour, conceding that RR fell at least 20 runs short and paid for poor batting decisions in their five-wicket defeat."
+      "headline": "RR fell 20 runs short after Starc's game-changing over, admits RathourRajasthan Royals assistant coach Vikram Rathour admitted that Mitchell Starc's decisive 15th over turned the match in Delhi Capitals' favour, conceding that RR fell at least 20 runs short and paid for poor batting decisions in their five-wicket defeat."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/preity-zinta-shreyas-iyer-viral-chat-pbks-vs-rcb-ipl-2026-playoffs-2913232-2026-05-18",
-      "headline": "Preity Zinta's intense chat with Shreyas Iyer goes viral as PBKS lose six in a row Preity Zinta spoke at length with Shreyas Iyer after Punjab Kings lost to Royal Challengers Bengaluru in Dharamsala. The exchange drew attention as Punjab slumped to a sixth straight defeat and RCB sealed a playoff place."
+      "headline": "Preity Zinta's intense chat with Shreyas Iyer goes viral as PBKS lose six in a rowPreity Zinta spoke at length with Shreyas Iyer after Punjab Kings lost to Royal Challengers Bengaluru in Dharamsala. The exchange drew attention as Punjab slumped to a sixth straight defeat and RCB sealed a playoff place."
     },
     {
       "sentiment": "positive",
@@ -430,46 +465,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/other-sports/story/motogp-spain-catalunya-bike-crash-alex-marquez-2913126-2026-05-17",
       "headline": "MotoGP: Horrible crash in Spain sends Alex Marquez into the wallA horrifying high-speed crash involving Alex Marquez brought the Catalunya Grand Prix to a halt on Sunday after the Spanish rider slammed into Pedro Acosta and crashed violently into the barriers. Marquez suffered multiple injuries, while his motorcycle was left completely destroyed in the incident."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-italian-open-2026-rome-title-career-golden-masters-2913123-2026-05-17",
-      "headline": "Jannik Sinner clinches Italian Open title, becomes youngest to Career Golden MastersJannik Sinner defeated Casper Ruud 6-4, 6-4 to win the 2026 Italian Open, becoming the youngest player to complete the Career Golden Masters by winning all nine ATP Masters titles. The victory also saw him make history as the first man to win the first five Masters events in a single season."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-ipl-captaincy-test-team-lsg-2913120-2026-05-17",
-      "headline": "Rishabh Pant likely to lose leadership role in Test team amid IPL failuresTwo terrible seasons with Lucknow Super Giants has put questions on Rishabh Pant's leadership credentials. Rumours suggest that BCCI top brass are considering removing him from the vice-captain's position in Test cricket."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-play-offs-reschedule-west-asia-modi-concerns-arun-dhumal-2913117-2026-05-17",
-      "headline": "Could IPL playoffs be played behind closed doors amid PM Modi's appeal?IPL 2026: Concerns have emerged over the scheduling and logistics of a major sporting event in India amid ongoing geopolitical tensions and calls for austerity measures. Organisers said they will follow any directives issued by the Government of India regarding potential changes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-csk-ipl-2026-chepauk-farewell-comeback-against-srh-2913118-2026-05-17",
-      "headline": "Farewell on IPL return? MS Dhoni trains before CSK vs SRH, sparks buzzIPL 2026: MS Dhoni is set to be at the centre of massive anticipation as CSK prepare for their final home game of IPL 2026 against SRH at Chepauk, with speculation growing over a possible appearance after a calf injury ruled him out of all matches so far."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/premier-league-bruno-fernandes-assist-record-man-united-nottingham-var-2913107-2026-05-17",
-      "headline": "Bruno Fernandes equals Premier League record as Man Utd win VAR-marred clashBruno Fernandes matched the Premier League assist record as Manchester United beat Nottingham Forest 3-2 at Old Trafford. The win kept United third, but a prolonged VAR handball call dominated the fallout."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/punjab-kings-loss-vs-rcb-ipl-2026-press-conference-controversy-2913103-2026-05-17",
-      "headline": "Punjab's IPL season did not derail due to off-field controversies: Bowling coachPunjab Kings are on the brink of being eliminated from the IPL 2026 playoffs race. Punjab have endured a difficult time on and off the field, resulting in a horror performance in the second half this season."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-dc-vs-rr-vaibhav-suryavanshi-record-most-sixes-by-an-indian-in-a-season-2913101-2026-05-17",
-      "headline": "Vaibhav Sooryavanshi rewrites IPL record books with six-hitting featIPL 2026: Vaibhav Sooryavanshi hit his 43rd six of the season during Rajasthan Royals' match against Delhi Capitals. At 15, he has reset the Indian benchmark and moved within sight of Chris Gayle's overall IPL record."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pbks-vs-rcb-punjab-kings-playoff-hopes-hit-scenario-ipl-2026-2913100-2026-05-17",
-      "headline": "Punjab Kings in freefall after 6 defeats in a row. Can they still reach playoffs?IPL 2026, PBKS vs RCB: Shreyas Iyer's Punjab Kings lost to Royal Challengers Bengaluru on Sunday, May 17 at the HPCA Stadium in Dharamsala and are now in serious trouble as far as qualifying for the playoffs is concerned."
     }
   ],
   "education": [
