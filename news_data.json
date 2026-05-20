@@ -1,6 +1,31 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/rupee-hits-fresh-record-low-nears-97-as-crude-oil-and-treasury-yields-climb-2914295-2026-05-20",
+      "headline": "Rupee hits record low, inches closer to 97 against US dollarThe rupee fell to a record 96.88 against the US dollar as higher Treasury yields, firm crude and a stronger dollar hit sentiment. The move sharpened concerns around imported inflation, market volatility and pressure on India's import bill."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/why-stock-market-falling-today-reasons-sensex-nifty-live-rupee-record-low-crude-oil-high-us-threat-iran-2914299-2026-05-20",
+      "headline": "Sensex, Nifty down: Why is stock market falling today?The BSE Sensex fell 389.19 points, or 0.52%, to 74,811.66 in early trade, while the NSE Nifty50 dropped 107.90 points, or 0.46%, to 23,510.10 as of 9:39 am."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-opens-600-points-lower-nifty-below-23500-tata-steel-falls-rupee-record-low-2914282-2026-05-20",
+      "headline": "Sensex opens 600 points lower, Nifty below 23,500; Tata Steel falls 2%Sensex opens 600 points lower, Nifty below 23,500; Tata Steel falls 2%"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-opening-will-stock-market-rise-fall-today-amid-iran-war-us-exit-crude-oil-trade-setup-2914272-2026-05-20",
+      "headline": "Sensex, Nifty opening: Will stock market rise or fall today?Stock markets are set for a weaker open as rising crude, higher US yields and Iran tensions weigh on sentiment. Persistent foreign selling, elevated volatility and key technical levels are keeping traders cautious."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/wait-5-years-for-gratuity-or-take-the-pay-hike-heres-what-indian-workers-said-2914122-2026-05-20",
+      "headline": "Wait 5 years for gratuity or take the pay hike? Here's what Indian workers saidYou are just months away from gratuity when a recruiter calls with a tempting pay hike. Do you wait for guaranteed money, or take the career leap? To understand what people really choose, I spoke to Indian professionals across sectors, and the answers were surprisingly divided."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/icici-bank-hikes-debit-card-dcc-fee-from-1-to-35-what-it-means-2914097-2026-05-19",
       "headline": "ICICI Bank hikes debit card DCC fee from 1% to 3.5%: What it meansDynamic Currency Conversion, commonly called DCC, allows customers to pay in their home currency instead of the local currency while making international transactions."
@@ -74,34 +99,54 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-opening-today-markets-rise-fall-petrol-diesel-price-hike-trade-setup-nse-bse-2913767-2026-05-19",
       "headline": "Sensex, Nifty opening: Stock market to crash after 2nd hike in fuel prices?Markets are set for a mildly positive open even after a second fuel price hike in a week. Hopes of easing tensions around Iran are offering support, but high crude prices and volatility are keeping traders cautious."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/standard-chartered-job-cuts-layoffs-bank-to-remove-7000-roles-target-high-returns-by-2030-busc-2913758-2026-05-19",
-      "headline": "Standard Chartered plans 7,000 job cuts amid AI push and higher profit targetsStandard Chartered said it will cut more than 7,000 roles by 2030 as it leans on automation and artificial intelligence. The bank is tying the move to higher return targets and a bigger push in wealth management."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-salary-revision-3490-calorie-food-cost-formula-hike-income-pension-cost-of-living-2913746-2026-05-19",
-      "headline": "8th Pay Commission: The food-cost formula behind salary revision demandsEmployee unions have asked the 8th Pay Commission to recalculate minimum pay using updated food-cost and nutrition standards. The push shows how salary revision talks are increasingly centred on inflation, household budgets and daily living costs."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/petrol-diesel-prices-increased-by-90-paise-second-hike-in-5-days-2913713-2026-05-19",
-      "headline": "Petrol, diesel prices increased by 90 paise, second hike in 5 daysThe latest revision of prices follows a Rs 3-per-litre hike announced just days earlier, adding to the burden on consumers already facing high transport and household costs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/us-drops-criminal-fraud-charges-against-gautam-adani-amid-proposed-10-billion-investment-plan-2913676-2026-05-18",
-      "headline": "US drops fraud charges against Adani amid proposed $10 billion investment planThe move is being seen as the latest example of the Trump administration stepping away from high-profile prosecutions initiated during former President Joe Biden's administration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/video/india-needs-to-triple-its-strategic-petroleum-reserves-energy-expert-anas-alhajji-2913644-2026-05-18",
-      "headline": "India needs to triple its strategic petroleum reserves: Energy expert Anas AlhajjiIn an exclusive interview with India Today, energy expert Anas Alhajji spoke on the global oil crisis caused by the blockade of the Strait of Hormuz due to the West Asia war and its impact on the economy and more"
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/kylie-minogue-second-cancer-diagnosis-2021-netflix-documentary-2914307-2026-05-20",
+      "headline": "Kylie Minogue shares second cancer battle in new Netflix documentary Kylie Minogue has revealed in her new Netflix documentary that she was diagnosed with cancer again in early 2021. She said she chose to share it now to mark that period and remind people about the value of check-ups."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/can-cm-vijays-rajmohan-fix-a-bleeding-kollywood-tamil-industry-stands-divided-2914280-2026-05-20",
+      "headline": "Can CM Vijay's Rajmohan fix a 'bleeding' Kollywood? Tamil industry stands divided Tamil Nadu Chief Minister Vijay's decision to give the Film Technology portfolio to Egmore MLA Rajmohan has split Kollywood, with Vishal criticising the move and Raghava Lawrence backing it. The row reflects wider anxiety over Tamil cinema's financial strain and the demand for quick reform."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/pati-patni-aur-woh-do-box-office-day-5-rises-worldwide-gross-hits-rs-33-58-crore-2914288-2026-05-20",
+      "headline": "Pati Patni Aur Woh Do box office Day 5: Film stays steady but trails predecessor Pati Patni Aur Woh Do earned Rs 3.50 crore on Day 5, taking its India nett to Rs 24.25 crore. The film has held steady despite mixed responses, but it remains behind the 2019 predecessor Pati Patni Aur Woh."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dragon-teaser-x-reviews-fans-call-jr-ntr-prashanth-neel-combo-insane-2914270-2026-05-20",
+      "headline": "Dragon teaser X reviews: Fans call Jr NTR-Prashanth Neel combo 'insane' The teaser of Dragon starring Jr NTR has sparked massive reactions online after its release on the actor's birthday. Fans especially praised the Jr NTR-Prashanth Neel collaboration, with many calling the combo \"insane.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aditi-rao-hydari-cannes-2026-cream-club-l-london-midi-dress-2914257-2026-05-20",
+      "headline": "Aditi Rao Hydari serves quiet luxury in cream look at Cannes 2026 Aditi Rao Hydari arrived at Cannes Film Festival 2026 in a cream Club L London midi dress styled by Sanam Ratansi. The actor shared several pictures and videos of the talked-about look on social media."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/havent-forgotten-how-to-fight-salman-khan-shreds-pap-conduct-after-hospital-chaos-2914230-2026-05-20",
+      "headline": "Salman Khan shares fiery posts after hospital paparazzi row: Enjoying my pain? Salman Khan shared fiery posts after a viral paparazzi incident outside Mumbai's Hinduja Hospital. The actor questioned photographers' behaviour and asked if they were \"enjoying my pain.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/drishyam-3-box-office-mohanlal-malayalam-cinema-2026-analysis-film-matters-2914051-2026-05-20",
+      "headline": "Why Mohanlal's Drishyam 3 is Malayalam cinema's biggest box office test in 2026 Drishyam 3 is more than a sequel for Malayalam cinema. Here are five reasons why Mohanlal's biggest release in years could shape the industry's box office ambitions in 2026."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/greys-anatomy-gets-a-new-spinoff-series-set-to-explore-rural-healthcare-2914226-2026-05-20",
+      "headline": "Grey's Anatomy gets a new spinoff series, set to explore rural healthcare Grey's Anatomy is expanding its universe with a brand-new spinoff set in rural Texas. The upcoming drama, created by Shonda Rhimes and Meg Marinis, will focus on a medical team serving remote communities in West Texas."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rhea-chakraborty-announces-social-media-break-says-online-noise-felt-heavy-2914222-2026-05-20",
+      "headline": "Rhea Chakraborty announces social media break, says online noise felt heavy Rhea Chakraborty announced a temporary break from social media, saying the constant noise and pressure online started feeling overwhelming. The actor shared that she now wants to focus on reconnecting with herself and choosing \"lived moments over posted ones.\""
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/ntrneel-is-dragon-jr-ntr-unleashes-fury-in-gritty-first-look-unveiled-on-birthday-2914157-2026-05-20",
@@ -151,58 +196,53 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-main-vaapas-aaunga-skipping-trailer-launch-video-message-2914065-2026-05-19",
       "headline": "Diljit Dosanjh says 'main bhi vaapas aaunga' after skipping trailer launch. Video Diljit Dosanjh missed the trailer launch of Main Vaapas Aaunga in Mumbai and addressed the audience through a video message. The upcoming film also stars Sharvari and Vedang Raina."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-post-married-women-twisha-sharma-death-deepika-nagar-case-2913991-2026-05-19",
-      "headline": "No one is coming to save you: Kangana to married women after Noida, Bhopal deaths Kangana Ranaut shared a note on the struggles faced by married women amid the Noida and Bhopal cases. She urged young women to prioritise financial independence before marriage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kamal-haasan-skips-luxury-travel-takes-economy-flight-to-save-costs-for-kalki-2-2913968-2026-05-19",
-      "headline": "Kamal Haasan skips luxury travel, takes economy flight to save costs for Kalki 2 Kamal Haasan has resumed shooting for the sequel to Kalki 2898 AD and travelled economy class to reach the set. The move was praised by Vyjayanthi Movies as it aligns with his recent call to cut avoidable production costs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/raghava-lawrence-backs-vijay-rajmohan-film-portfolio-pick-after-vishal-criticism-2913951-2026-05-19",
-      "headline": "Actor Lawrence backs CM Vijay's decision to give film portfolio to MLA Rajmohan Actor-director Raghava Lawrence has defended Chief Minister Vijay's decision to give Egmore MLA Rajmohan the film technology and cinematograph portfolio. His remarks call for patience as Rajmohan takes charge amid rising concerns within the Tamil film industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-why-he-shut-illuminati-films-after-successful-run-2913928-2026-05-19",
-      "headline": "Saif Ali Khan reveals why he shut down his successful production banner Actor Saif Ali Khan explained why he shut his production house, Illuminati Films. He said producing was creatively satisfying but often a thankless and demanding job."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/sairaab-show-ai-generated-promo-saiyaara-film-ahaan-panday-aneet-padda-star-plus-2913961-2026-05-19",
-      "headline": "New TV show Sairaab releases promo, internet screams 'Saiyaara vibes!' The upcoming show Sairaab has sparked comparisons with Saiyaara after its AI-generated promo went viral online. Viewers pointed to the similar visuals, while some also said the male lead resembled actor Ahaan Panday's character Krish Kapoor from the film."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-rajkumar-hirani-changed-pk-second-half-before-release-2913934-2026-05-19",
-      "headline": "Why Aamir Khan, Rajkumar Hirani changed PK's second half before release Actor Aamir Khan revealed that the second half of PK was rewritten before release. The actor said he and director Rajkumar Hirani were not fully satisfied with the final version. The film later became a major commercial success."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/kamal-haasan-shruti-haasan-hollywood-film-rumours-after-dmk-campaign-2913897-2026-05-19",
-      "headline": "Shruti Haasan to turn writer for father Kamal Haasan's Hollywood film? Unconfirmed reports say Kamal Haasan may headline a Hollywood film scripted by Shruti Haasan. The buzz has intensified as he returns from politics to a crowded film slate and recent US visits."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/main-vaapas-aunga-trailer-diljit-dosanjh-imtiaz-ali-partition-love-story-2913906-2026-05-19",
-      "headline": "Main Vaapas Aaunga trailer: Diljit Dosanjh brings a love torn apart by Partition The trailer of Main Vaapas Aaunga is out. The film, set in the Partition-era, is about a tale of love, memory and an enduring sense of home."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/daisy-shah-recalls-encounters-with-drunk-fans-at-events-they-are-reeking-of-alcohol-2913887-2026-05-19",
-      "headline": "Daisy Shah recalls encounters with drunk fans at events: They're reeking of alcohol Daisy Shah recalled uncomfortable fan encounters at public events, including situations where people under the influence of alcohol made her uneasy."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bengal-falta-election-tmc-jahangir-khan-withdraws-abhishek-banerjee-2914089-2026-05-19",
-      "headline": "Why TMC's 'Pushpa' Jahangir Khan bowed out of Falta repoll raceJahangir Khan withdrew from the Falta repoll days before voting. His exit has intensified focus on the TMC's silence and the politics around Abhishek Banerjee's turf."
+      "url": "https://www.indiatoday.in/india/story/modi-trump-g7-summit-france-meeting-india-us-trade-deal-2914298-2026-05-20",
+      "headline": "The big Modi-Trump meeting may happen as early as next monthPrime Minister Narendra Modi and Donald Trump may come face-to-face at the G7 Summit in France next month. Any pull-aside meeting could be watched closely amid India-US trade tensions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/narendra-modi-cartoon-controversy-norwegian-newspaper-aftenposten-racism-row-prime-minister-journalist-press-meet-2914225-2026-05-20",
+      "headline": "Norwegian daily under fire for racist cartoon of PM Modi as snake charmerA Norwegian newspaper sparked outrage after publishing a cartoon depicting Prime Minister Narendra Modi as a snake charmer amid a row over a journalist trying to question him at a press briefing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/imran-khan-asim-munir-pakistan-cipher-case-report-claims-shehbaz-sharif-donald-trump-2914148-2026-05-20",
+      "headline": "US set up a chessboard with Munir as a pawn years ago. It's playing out nowA chessboard had been laid much earlier. A game had begun even before former Pakistan PM Imran Khan realised it, and Asim Munir took over as the army chief. The US moved the pieces for a regime change in Pakistan. It now has a strategically placed player as the Middle East burns."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delhi-to-hit-46degc-today-amid-severe-heatwave-no-relief-for-next-3-days-2914306-2026-05-20",
+      "headline": "Delhi to hit 46\u00b0C today amid severe heatwave, no relief for next 3 daysWith an orange alert in place and temperatures closing in on 46\u00b0C, Delhi-NCR is having its most brutal stretch of summer in years."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/narendra-modi-italy-visit-giorgia-meloni-sergio-mattarella-imec-talks-2914237-2026-05-20",
+      "headline": "Car ride, dinner, selfie at the Colosseum: A Melodi evening in RomePrime Minister Narendra Modi arrived in Rome on the final leg of his five-nation tour and received a warm welcome from Italian Prime Minister Giorgia Meloni."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/story/meta-layoffs-begin-employees-wake-up-to-4-am-email-8000-jobs-on-the-line-tchc-2914245-2026-05-20",
+      "headline": "Meta layoffs begin, employees wake up to 4 am email, 8,000 jobs on the lineMeta has reportedly begun laying off workers globally, with around 8,000 employees expected to be impacted. As per reports, the company sent emails to affected employees in its Singapore hub at 4 am on Wednesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/vijay-video-controversy-secretariat-meeting-reel-recorded-by-social-worker-not-official-2914139-2026-05-19",
+      "headline": "Video from Tamil Nadu CM Vijay's meeting questions 'reel culture' in governanceA video from Vijay's meeting with disability rights representatives triggered allegations that a government official had filmed and shared it as a reel. Clarifications later said the footage was recorded by social worker Dr P Simmachandran with Vijay's permission."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/drishyam-3-box-office-mohanlal-malayalam-cinema-2026-analysis-film-matters-2914051-2026-05-20",
+      "headline": "Why Mohanlal's Drishyam 3 is Malayalam cinema's biggest box office test in 2026Drishyam 3 is more than a sequel for Malayalam cinema. Here are five reasons why Mohanlal's biggest release in years could shape the industry's box office ambitions in 2026."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/i-wont-work-for-them-the-dangerous-normalisation-of-communal-politics-2914191-2026-05-20",
+      "headline": "I won't work for them: The dangerous normalisation of communal politicsStatements that would once have ended political careers are now shrugged off as routine election rhetoric. Open religious mobilisation is no longer whispered from the shadows. It is increasingly performed in broad daylight."
     },
     {
       "sentiment": "positive",
@@ -211,38 +251,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/58-million-bounty-on-trump-netanyah-iran-parliament-to-vote-on-assassination-bill-2914204-2026-05-20",
-      "headline": "$58 million bounty on Trump, Netanyahu? Iran to vote on assassination billIranian lawmakers are preparing to vote on legislation that would award $58 million to anyone responsible for killing the US President, the Israeli Prime Minister or senior American military commander, Admiral Brad Cooper."
+      "url": "https://www.indiatoday.in/world/story/xi-jinping-vladimir-putin-meet-china-trump-iran-war-middle-east-tensions-law-of-jungle-2914300-2026-05-20",
+      "headline": "World in danger of reversing to law of jungle: Xi to Putin on Middle East warXi made the remarks after formally welcoming Putin to Beijing on Wednesday, as the two leaders met against the backdrop of the ongoing US-Israeli war against Iran and the broader regional crisis."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/cbi-arrests-army-colonel-in-alleged-rs-50-lakh-bribery-case-2914207-2026-05-20",
-      "headline": "CBI arrests Army colonel in Rs 50 lakh military tender bribery caseAccording to the FIR registered by CBI, directors of a Kanpur-based company allegedly paid bribes to secure Army tenders. The central agency claims that a major tender was awarded to the firm earlier this year in return for bribes."
+      "url": "https://www.indiatoday.in/world/story/donald-trump-says-us-could-strike-iran-again-within-days-as-tehran-warns-of-new-fronts-2914224-2026-05-20",
+      "headline": "Trump says US could strike Iran again within days as Tehran warns of 'new fronts'Donald Trump said the US could strike Iran within days if talks fail, after pausing action to allow diplomacy. Iran warned it would open new fronts in response, as the US and Israel prepared for possible renewed operations."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/india-press-freedom-row-helle-lyng-norway-question-pm-narendra-modi-media-briefing-2914104-2026-05-19",
-      "headline": "Hai Nahin Ye Achchhi, Norwegian LadkiA joint media briefing by two heads of state is not a press conference for adversarial journalism. Norwegian Ladki Helle Lyng shouted a question at Prime Minister Modi, who is famous for not taking any. Helle has broken loose since."
+      "url": "https://www.indiatoday.in/sports/cricket/story/harsh-dubey-india-call-up-jadeja-successor-afghanistan-series-2914294-2026-05-20",
+      "headline": "Ravindra Jadeja 2.0? Harsh Dubey could be India's next all-format weaponIndia have called up Vidarbha all-rounder Harsh Dubey for the one-off Test and ODI series against Afghanistan. The move puts the record-breaking domestic performer in the frame as a long-term successor to Ravindra Jadeja."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/twisha-sharma-death-case-cctv-footage-of-last-60-minutes-under-scrutiny-2914216-2026-05-20",
-      "headline": "Twisha Sharma death: CCTV footage of final 60 minutes raises fresh questionsInvestigators are examining CCTV footage from the building where Twisha Sharma was found unconscious after going to the terrace. The visuals and her final call have sharpened questions over the unexplained hour before she was brought downstairs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/twisha-sharmas-psychiatrist-confirms-clinic-visit-declines-further-details-2914203-2026-05-20",
-      "headline": "Twisha Sharma's psychiatrist admits she visited clinic but shares no further detailsHe said that patients often approach his clinic with complaints of stress related to marriage or pregnancy, and noted that stress and mood swings have become increasingly common in today's lifestyle, without commenting specifically on Twisha's case."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/pharmacies-open-may-20-despite-aiocd-strike-call-over-e-pharmacies-2914185-2026-05-19",
-      "headline": "Hospitals, Jan Aushadhi outlets to function despite chemists' protest todayMajor pharmacy chains and state chemist bodies are set to remain open on May 20 despite the AIOCD's shutdown call. The decision is aimed at preventing disruption to medicine access and healthcare supply chains."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/tcs-salary-hike-appraisal-employees-pay-cut-by-rs-3000-after-5-percent-raise-announcement-2914124-2026-05-19",
-      "headline": "TCS employees say salary reduced after appraisal despite 5 percent hikeEmployees at TCS have raised concerns after some claimed their salaries had been reduced despite the company announcing average hikes of 5 per cent. Workers have blamed changes in CTC structure, lower variable pay, and revised appraisal calculations for the confusion."
+      "url": "https://www.indiatoday.in/india/story/india-navy-project-76-project-77-submarine-programme-maritime-power-2914064-2026-05-20",
+      "headline": "India's twin submarine dilemmaTwo crucial pieces of the puzzle \u2014 a nuclear-powered attack submarine and an indigenously designed and built conventional submarine \u2014 have been missing from the Indian Navy's force structure."
     },
     {
       "sentiment": "negative",
@@ -251,33 +276,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/maharashtra/story/bandra-demolition-drive-garib-nagar-rail-expansion-bkc-bullet-train-access-munbai-transport-hub-2913946-2026-05-19",
-      "headline": "Garib Nagar torn down as Mumbai rebuilds around BKC bullet train hubWestern Railway has launched one of Mumbai's biggest eviction drives at Bandra East's Garib Nagar to clear space for the Santacruz-Mumbai Central rail corridor expansion. The project aims to ease overcrowded local trains. It will also improve access to the upcoming Mumbai-Ahmedabad Bullet Train's Bandra-Kurla Complex (BKC) station."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/chicken-neck-corridor-siliguri-land-transfer-west-bengal-centre-border-roads-2914177-2026-05-19",
-      "headline": "Suvendu Adhikari clears key highway transfer in Chicken Neck Corridor. Here's whyThe handover ends nearly a year-long delay that had stalled development projects across the region. The highway stretches, previously under the state Public Works Department, will now be managed by the National Highways Authority of India (NHAI) and the National Highways & Infrastructure Development Corporation Limited (NHIDCL)."
+      "url": "https://www.indiatoday.in/world/story/middle-east-war-us-israel-objective-strikes-iran-install-mahmoud-ahmadinejad-iran-president-new-york-times-report-2914248-2026-05-20",
+      "headline": "US, Israel eyed Ahmadinejad to lead Iran after war. Here's why the plot failedDays after strikes killed Ali Khamenei, Donald Trump said Iran should be led by someone from within. Washington and Israel had Mahmoud Ahmadinejad in mind, sharpening questions over Iran's succession and the widening war."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/us-pilot-who-delayed-flight-over-safety-concerns-earns-internets-respect-2913756-2026-05-19",
-      "headline": "130 passengers applaud US pilot after he truthfully explains why flight was delayedA US pilot used the gate microphone to explain why an Atlanta-bound flight was being delayed. His frank safety warning and defence of gate staff drew applause from passengers and praise online."
+      "url": "https://www.indiatoday.in/education-today/news/story/re-neet-2026-kota-sikar-coaching-centres-cash-in-as-students-spend-rs-35000-to-revise-2913909-2026-05-19",
+      "headline": "Everyone likes a NEET paper leak: Students spend Rs 35,000 as coaching hubs cash inWho is paying the price for the NEET paper leak? Certainly not the system that failed. Instead, millions of exhausted students and financially stretched families are once again being pushed into India's coaching machine, where fear, uncertainty and desperation are rapidly turning into fresh business opportunities. For these 37 days, students are paying up Rs 35,000 on average for crash courses, special re-NEET classes, and hostels."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/gulf-states-had-no-idea-trump-was-planning-fresh-attack-on-iran-amid-middle-east-crisis-2914158-2026-05-19",
-      "headline": "Gulf states say they had no idea Trump was planning fresh attack on IranDonald Trump said Gulf leaders asked him to hold off a planned military attack on Iran. Officials from some of those countries later said they knew nothing about the operation."
+      "url": "https://www.indiatoday.in/education-today/news/story/tamil-nadu-sslc-result-2026-direct-link-to-check-tn-10th-result-at-tnresultsnicin-pass-percentage-2914105-2026-05-20",
+      "headline": "Tamil Nadu SSLC result 2026 declared. Direct link to check Class 10 marksThe Tamil Nadu Directorate of Government Examinations has declared the Tamil Nadu SSLC Result 2026 for Class 10 students. Along with the TN SSLC result 2026, the board has also announced pass percentage, district-wise performance and other important result statistics."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/who-is-helle-lyng-norwegian-journalist-pm-modi-press-conference-2913920-2026-05-19",
-      "headline": "'Not a spy': Who is the Norwegian journalist whose question to PM went viral?Norwegian journalist Helle Lyng tried to question Prime Minister Narendra Modi after a joint media briefing in Norway. The exchange and a later tense briefing by the MEA has turned attention to the little-known journalist and her social media activity."
+      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-afghanistan-odis-omission-india-white-ball-future-2914254-2026-05-20",
+      "headline": "India's squad vs Afghanistan: Decoding big snubs, what it means for the futureThe squad announcement for the Afghanistan series marks the official blueprint for India's future. While senior pillars remain, the selectors have actively initiated a transition phase, blooding a younger core ahead of the 2027 World Cup cycle."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/ireland-news-deportation-flight-dublin-islamabad-pakistani-men-served-full-irish-breakfast-pork-sausages-2914106-2026-05-19",
-      "headline": "Pakistanis served pork sausages on deportation flight from IrelandOn a deportation flight from Dublin to Islamabad carrying 24 Pakistani men accused of illegally immigrating to Ireland, passengers were served a full Irish breakfast featuring pork sausages. The meal was later flagged by Irish police as \"inappropriate\", prompting changes to catering arrangements for future deportation flights."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/62-magnitude-earthquake-hits-japans-kagoshima-no-tsunami-warning-for-now-2914249-2026-05-20",
+      "headline": "5.9-magnitude earthquake hits Japan's Kagoshima, no tsunami warning for nowA 5.9-magnitude earthquake struck Japan's Kagoshima region on Wednesday, though no immediate reports of casualties or major damage emerged."
     },
     {
       "sentiment": "positive",
@@ -286,41 +306,41 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-news-live-updates-ceasefire-strait-of-hormuz-blockade-crude-oil-trump-middle-east-conflict-lebanon-2914117-2026-05-19",
-      "headline": "Live: Iran says Trump understands language of power more than diplomacyUS-Israel-Iran War Live Updates: Tensions in the Middle East remain high despite fresh diplomatic efforts between Iran and the United States. Iran's Deputy Foreign Minister Kazem Gharibabadi briefed parliament on the latest talks with Washington and reiterated Tehran's right to continue uranium enrichment for peaceful purposes, according to state media. Iran's latest proposal calls for an end to conflicts across the region, including Lebanon, the lifting of US sanctions and naval restrictions, the release of frozen Iranian assets, compensation for war damage and the withdrawal of US forces from areas near Iran. Qatar meanwhile said negotiations need \"more time\", with Doha praising Pakistan's mediation efforts and confirming contacts with both Tehran and Washington. The remarks came after US President Donald Trump said he had paused a planned strike on Iran following requests from the leaders of Qatar, Saudi Arabia and the UAE. On the ground, Israel warned residents of 12 towns in southern Lebanon to evacuate ahead of expected attacks on Hezbollah targets. Israeli forces also continued seizing Gaza-bound aid ships in international waters. Separately, Prime Minister Benjamin Netanyahu appeared in a Tel Aviv court in his ongoing corruption trial, marking his 88th appearance in the case. Follow IndiaToday.in for the latest updates."
+      "url": "https://www.indiatoday.in/india/story/bengal-falta-election-tmc-jahangir-khan-withdraws-abhishek-banerjee-2914089-2026-05-19",
+      "headline": "Why TMC's 'Pushpa' Jahangir Khan bowed out of Falta repoll raceJahangir Khan withdrew from the Falta repoll days before voting. His exit has intensified focus on the TMC's silence and the politics around Abhishek Banerjee's turf."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/woman-walks-into-karnataka-temple-with-shoes-on-tourist-lashes-out-at-her-2914066-2026-05-19",
-      "headline": "Woman walks into Karnataka temple with shoes on, tourist lashes out at herA now-viral video from a historic Badami temple showed a tourist confronting a woman allegedly wearing footwear inside. The episode has sparked debate over religious decorum, public conduct and online reactions."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/havent-forgotten-how-to-fight-salman-khan-shreds-pap-conduct-after-hospital-chaos-2914230-2026-05-20",
+      "headline": "Salman Khan shares fiery posts after hospital paparazzi row: Enjoying my pain?Salman Khan shared fiery posts after a viral paparazzi incident outside Mumbai's Hinduja Hospital. The actor questioned photographers' behaviour and asked if they were \"enjoying my pain.\""
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/how-to-spot-ai-writing-you-cannot-not-with-ai-checkers-and-not-with-your-eyes-2914072-2026-05-19",
-      "headline": "How to spot AI writing? You cannot, not with AI checkers and not with your eyesWhat is common between a story in Granta, a viral blog piece on friendship, and a book published by Penguin? If you have spent some time on social media in the last few days, you will realise that all three have been deemed work of AI. Also, probably erroneously."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/over-8-lakh-women-received-delhis-pink-saheli-smart-cards-for-free-bus-travel-cm-rekha-gupta-2914217-2026-05-20",
-      "headline": "Over 8 lakh women get Pink Saheli Smart Cards for free bus travel: CM Rekha GuptaDelhi has issued more than 8.4 lakh Pink Saheli Smart Cards to women commuters. The rollout signals a shift towards fully digital free travel on DTC buses and wider access through city camps."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-maharashtra-files-trailer-marathi-political-thriller-land-acquisition-corruption-2913837-2026-05-19",
-      "headline": "After The Kashmir Files and The Bengal Files, now comes The Maharashtra FilesThe Maharashtra Files trailer sets up a tense battle between farmers and the powerful people. The Marathi political thriller releases in theatres on May 29, 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-sizzles-as-temperature-hits-451degc-ridge-area-records-465degc-2914103-2026-05-19",
-      "headline": "Delhi registers hottest May day in 2 years as temperature hits 45.1\u00b0CAmong several stations, Ridge recorded the maximum temperature at 46.5\u00b0C, making it the hottest location in Delhi during the day. Safdarjung and Palam registered 45.1\u00b0C, while Lodhi Road recorded 45.2\u00b0C and Ayanagar touched 45.5\u00b0C."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/san-diego-mosque-shooting-amin-abdullah-saved-140-children-security-guard-2914218-2026-05-20",
-      "headline": "Guard hailed hero after saving 140 children in San Diego mosque attackAmin Abdullah, the security guard, confronted two teenage gunmen during the attack at the Islamic Center of San Diego. Police said his actions helped lock down the complex and kept about 140 children out of danger."
+      "url": "https://www.indiatoday.in/india/story/twisha-sharma-death-case-cctv-footage-of-last-60-minutes-under-scrutiny-2914216-2026-05-20",
+      "headline": "Twisha Sharma death: CCTV footage of final 60 minutes raises fresh questionsInvestigators are examining CCTV footage from the building where Twisha Sharma was found unconscious after going to the terrace. The visuals and her final call have sharpened questions over the unexplained hour before she was brought downstairs."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/harsh-dubey-india-call-up-jadeja-successor-afghanistan-series-2914294-2026-05-20",
+      "headline": "Ravindra Jadeja 2.0? Harsh Dubey could be India's next all-format weapon India have called up Vidarbha all-rounder Harsh Dubey for the one-off Test and ODI series against Afghanistan. The move puts the record-breaking domestic performer in the frame as a long-term successor to Ravindra Jadeja."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-afghanistan-odis-omission-india-white-ball-future-2914254-2026-05-20",
+      "headline": "India's squad vs Afghanistan: Decoding big snubs, what it means for the future The squad announcement for the Afghanistan series marks the official blueprint for India's future. While senior pillars remain, the selectors have actively initiated a transition phase, blooding a younger core ahead of the 2027 World Cup cycle."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/arsenal-crowned-premier-league-winners-as-man-city-lose-at-bournemouth-2914242-2026-05-20",
+      "headline": "Arsenal crowned Premier League champions: The 22-year wait is finally over Arsenal are Premier League champions, ending a 22-year drought. Mikel Arteta's side clinched the title after Manchester City's 1-1 draw at Bournemouth, sparking wild celebrations ahead of Sunday's coronation clash at Crystal Palace."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-93-off-38-rr-vs-lsg-rajasthan-beat-lucknow-by-7-wickets-2914228-2026-05-20",
+      "headline": "Play of the Day: Vaibhav Sooryavanshi 2.0 stuns LSG with controlled aggression IPL 2026, RR vs LSG: Vaibhav Sooryavanshi scored 93 runs off 38 balls against the Lucknow Super Giants on Tuesday in Jaipur, but during his innings, he also displayed maturity and patience, revealing another side to his game."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rishabh-pant-f-bomb-live-tv-lsg-loss-rajasthan-royals-2914210-2026-05-20",
@@ -354,27 +374,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-vs-pakistan-mohammad-rizwan-sylhet-test-2914161-2026-05-19",
-      "headline": "Mohammad Rizwan Pakistan's last hope as Bangladesh near Test series sweep BAN vs PAK, 2nd Test: Mohammad Rizwan remained unbeaten on 75 as Pakistan are looking to chase 437 in the Sylhet Test, still needing 121 runs for victory, with Bangladesh firmly in control and strong favourites to win the match."
+      "headline": "Mohammad Rizwan Pakistan's last hope as Bangladesh near Test series sweepBAN vs PAK, 2nd Test: Mohammad Rizwan remained unbeaten on 75 as Pakistan are looking to chase 437 in the Sylhet Test, still needing 121 runs for victory, with Bangladesh firmly in control and strong favourites to win the match."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/carlos-alcaraz-pulls-out-wimbledon-wrist-injury-2914155-2026-05-19",
-      "headline": "Struggling Carlos Alcaraz pulls out of Wimbledon after missing French Open World No. 2 Carlos Alcaraz confirmed that he will miss the upcoming Wimbledon Championships, scheduled to begin in June, as he continues his recovery from a wrist injury. The Spaniard announced his withdrawal from this year's tournament due to the lingering issue."
+      "headline": "Struggling Carlos Alcaraz pulls out of Wimbledon after missing French OpenWorld No. 2 Carlos Alcaraz confirmed that he will miss the upcoming Wimbledon Championships, scheduled to begin in June, as he continues his recovery from a wrist injury. The Spaniard announced his withdrawal from this year's tournament due to the lingering issue."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-advice-young-players-long-careers-ipl-fame-money-2914151-2026-05-19",
-      "headline": "Virat Kohli urges next generation to chase greatness beyond instant IPL fame Star Indian batter Virat Kohli urged young cricketers not to get carried away by the instant fame and financial rewards of the IPL, saying the real challenge lies in staying committed to the sport for a long period and earning respect across the cricketing world."
+      "headline": "Virat Kohli urges next generation to chase greatness beyond instant IPL fameStar Indian batter Virat Kohli urged young cricketers not to get carried away by the instant fame and financial rewards of the IPL, saying the real challenge lies in staying committed to the sport for a long period and earning respect across the cricketing world."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-varun-chakravarthy-injury-bcci-cannot-interfere-devajit-saikia-2914147-2026-05-19",
-      "headline": "Are IPL teams forcing injured stars to play? BCCI secretary breaks silence IPL 2026: BCCI secretary Devajit Saikia said franchises make the final call on injured players during the IPL. His remarks followed scrutiny over KKR playing Varun Chakravarthy despite a hairline fracture."
+      "headline": "Are IPL teams forcing injured stars to play? BCCI secretary breaks silenceIPL 2026: BCCI secretary Devajit Saikia said franchises make the final call on injured players during the IPL. His remarks followed scrutiny over KKR playing Varun Chakravarthy despite a hairline fracture."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/t20-world-cup-nat-sciver-brunt-injury-england-women-new-zealand-india-series-2914127-2026-05-19",
-      "headline": "England Women's T20 World Cup scare: Sciver-Brunt ruled out of warm-up series Nat Sciver-Brunt will miss England's T20 series against New Zealand and India after a calf tear. The injury disrupts a crucial World Cup build-up and forces further changes to England's squad."
+      "headline": "England Women's T20 World Cup scare: Sciver-Brunt ruled out of warm-up seriesNat Sciver-Brunt will miss England's T20 series against New Zealand and India after a calf tear. The injury disrupts a crucial World Cup build-up and forces further changes to England's squad."
     },
     {
       "sentiment": "positive",
@@ -450,31 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mumbai-indians-de-kock-raj-angad-bawa-ruled-out-ipl-2026-2913944-2026-05-19",
       "headline": "MI hit with double blow as star batter, all-rounder ruled out of IPL 2026Mumbai Indians have ruled out Quinton de Kock and Raj Angad Bawa for the rest of IPL 2026 due to injury setbacks. Already out of playoff contention, MI will finish their campaign with matches against Kolkata Knight Riders and Rajasthan Royals."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-csk-vs-srh-ishan-kishan-celebration-r-ashwin-fans-2913927-2026-05-19",
-      "headline": "Ashwin to angry CSK fans: Enjoy Ishan Kishan celebration, why bring ego into it?IPL 2026: Ravichandran Ashwin asked CSK fans not to take Ishan Kishan's Chepauk celebration personally after SRH's win. He said sport needs emotion and drama, though such exchanges should stay respectful."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-women-t20-world-cup-smriti-mandhana-preparations-2913911-2026-05-19",
-      "headline": "India squad in good shape for Women's T20 World Cup: Smriti MandhanaVice-captain Smriti Mandhana on Tuesday avoided revealing too much about the Indian women's team's preparations for next month's T20 World Cup, but said the squad is in good condition ahead of the 12-team event."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/stephen-fleming-backs-ruturaj-gaikwad-captaincy-csk-transition-2913889-2026-05-19",
-      "headline": "Ruturaj will be a fine captain: Fleming backs CSK skipper amid transition periodChennai Super Kings head coach Stephen Fleming admitted Ruturaj Gaikwad is still learning as a captain after the team's IPL playoff hopes took a major hit with the defeat to Sunrisers Hyderabad."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/puja-tomar-ufc-india-mma-olympics-academy-exclusive-2913840-2026-05-19",
-      "headline": "Harbouring Olympic dreams, Puja Tomar eyes impact beyond UFC octagon for IndiaIndia's UFC trailblazer Puja Tomar opens up on her growth as a fighter, India's untapped MMA potential, her dream of launching an academy, and why representing the country at the Olympics would be the ultimate honour."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rr-vs-lsg-preview-predicted-xi-pitch-report-jaipur-2913824-2026-05-19",
-      "headline": "RR vs LSG: Can rattled Royals settle down and push for playoffs?RR vs LSG Preview: Rajasthan Royals head back home in Jaipur to play their penultimate league game of the season. Can they keep their heads and make a final push for the playoffs this season?"
     }
   ],
   "education": [
