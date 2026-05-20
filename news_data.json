@@ -235,9 +235,9 @@
       "headline": "Twisha Sharma's psychiatrist admits she visited clinic but shares no further detailsHe said that patients often approach his clinic with complaints of stress related to marriage or pregnancy, and noted that stress and mood swings have become increasingly common in today's lifestyle, without commenting specifically on Twisha's case."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/maharashtra/story/bandra-demolition-drive-garib-nagar-rail-expansion-bkc-bullet-train-access-munbai-transport-hub-2913946-2026-05-19",
-      "headline": "Garib Nagar torn down as Mumbai rebuilds around BKC bullet train hubWestern Railway has launched one of Mumbai's biggest eviction drives at Bandra East's Garib Nagar to clear space for the Santacruz-Mumbai Central rail corridor expansion. The project aims to ease overcrowded local trains. It will also improve access to the upcoming Mumbai-Ahmedabad Bullet Train's Bandra-Kurla Complex (BKC) station."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/pharmacies-open-may-20-despite-aiocd-strike-call-over-e-pharmacies-2914185-2026-05-19",
+      "headline": "Hospitals, Jan Aushadhi outlets to function despite chemists' protest todayMajor pharmacy chains and state chemist bodies are set to remain open on May 20 despite the AIOCD's shutdown call. The decision is aimed at preventing disruption to medicine access and healthcare supply chains."
     },
     {
       "sentiment": "positive",
@@ -246,8 +246,23 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/helle-lyng-instagram-facebook-suspended-narendra-modi-norway-briefing-row-norwegian-journalist-2914221-2026-05-20",
+      "headline": "Small price to pay: Norwegian journalist says Insta, FB accounts suspendedNorwegian journalist Helle Lyng said her Instagram and Facebook accounts were suspended. She called it a \"small price to pay for press freedom\"."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/maharashtra/story/bandra-demolition-drive-garib-nagar-rail-expansion-bkc-bullet-train-access-munbai-transport-hub-2913946-2026-05-19",
+      "headline": "Garib Nagar torn down as Mumbai rebuilds around BKC bullet train hubWestern Railway has launched one of Mumbai's biggest eviction drives at Bandra East's Garib Nagar to clear space for the Santacruz-Mumbai Central rail corridor expansion. The project aims to ease overcrowded local trains. It will also improve access to the upcoming Mumbai-Ahmedabad Bullet Train's Bandra-Kurla Complex (BKC) station."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/chicken-neck-corridor-siliguri-land-transfer-west-bengal-centre-border-roads-2914177-2026-05-19",
       "headline": "Suvendu Adhikari clears key highway transfer in Chicken Neck Corridor. Here's whyThe handover ends nearly a year-long delay that had stalled development projects across the region. The highway stretches, previously under the state Public Works Department, will now be managed by the National Highways Authority of India (NHAI) and the National Highways & Infrastructure Development Corporation Limited (NHIDCL)."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/us-pilot-who-delayed-flight-over-safety-concerns-earns-internets-respect-2913756-2026-05-19",
+      "headline": "130 passengers applaud US pilot after he truthfully explains why flight was delayedA US pilot used the gate microphone to explain why an Atlanta-bound flight was being delayed. His frank safety warning and defence of gate staff drew applause from passengers and praise online."
     },
     {
       "sentiment": "positive",
@@ -260,14 +275,29 @@
       "headline": "'Not a spy': Who is the Norwegian journalist whose question to PM went viral?Norwegian journalist Helle Lyng tried to question Prime Minister Narendra Modi after a joint media briefing in Norway. The exchange and a later tense briefing by the MEA has turned attention to the little-known journalist and her social media activity."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/us-pilot-who-delayed-flight-over-safety-concerns-earns-internets-respect-2913756-2026-05-19",
-      "headline": "130 passengers applaud US pilot after he truthfully explains why flight was delayedA US pilot used the gate microphone to explain why an Atlanta-bound flight was being delayed. His frank safety warning and defence of gate staff drew applause from passengers and praise online."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/ireland-news-deportation-flight-dublin-islamabad-pakistani-men-served-full-irish-breakfast-pork-sausages-2914106-2026-05-19",
+      "headline": "Pakistanis served pork sausages on deportation flight from IrelandOn a deportation flight from Dublin to Islamabad carrying 24 Pakistani men accused of illegally immigrating to Ireland, passengers were served a full Irish breakfast featuring pork sausages. The meal was later flagged by Irish police as \"inappropriate\", prompting changes to catering arrangements for future deportation flights."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/san-diego-mosque-shooting-amin-abdullah-saved-140-children-security-guard-2914218-2026-05-20",
-      "headline": "Guard hailed hero after saving 140 children in San Diego mosque attackAmin Abdullah, the security guard, confronted two teenage gunmen during the attack at the Islamic Center of San Diego. Police said his actions helped lock down the complex and kept about 140 children out of danger."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/norwegian-journalist-helle-lyng-pm-modi-shout-not-a-question-2913982-2026-05-19",
+      "headline": "The journalist is not the story! A shout is not a question!Norwegian journalist Helle Lyng openly admitted on social media that she never expected PM Modi to answer her shouted query. She knew the protocol. The narrative ceased to be about India's press freedom landscape. It became entirely about her."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-news-live-updates-ceasefire-strait-of-hormuz-blockade-crude-oil-trump-middle-east-conflict-lebanon-2914117-2026-05-19",
+      "headline": "Live: Iran says Trump understands language of power more than diplomacyUS-Israel-Iran War Live Updates: Tensions in the Middle East remain high despite fresh diplomatic efforts between Iran and the United States. Iran's Deputy Foreign Minister Kazem Gharibabadi briefed parliament on the latest talks with Washington and reiterated Tehran's right to continue uranium enrichment for peaceful purposes, according to state media. Iran's latest proposal calls for an end to conflicts across the region, including Lebanon, the lifting of US sanctions and naval restrictions, the release of frozen Iranian assets, compensation for war damage and the withdrawal of US forces from areas near Iran. Qatar meanwhile said negotiations need \"more time\", with Doha praising Pakistan's mediation efforts and confirming contacts with both Tehran and Washington. The remarks came after US President Donald Trump said he had paused a planned strike on Iran following requests from the leaders of Qatar, Saudi Arabia and the UAE. On the ground, Israel warned residents of 12 towns in southern Lebanon to evacuate ahead of expected attacks on Hezbollah targets. Israeli forces also continued seizing Gaza-bound aid ships in international waters. Separately, Prime Minister Benjamin Netanyahu appeared in a Tel Aviv court in his ongoing corruption trial, marking his 88th appearance in the case. Follow IndiaToday.in for the latest updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/woman-walks-into-karnataka-temple-with-shoes-on-tourist-lashes-out-at-her-2914066-2026-05-19",
+      "headline": "Woman walks into Karnataka temple with shoes on, tourist lashes out at herA now-viral video from a historic Badami temple showed a tourist confronting a woman allegedly wearing footwear inside. The episode has sparked debate over religious decorum, public conduct and online reactions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/features/story/how-to-spot-ai-writing-you-cannot-not-with-ai-checkers-and-not-with-your-eyes-2914072-2026-05-19",
+      "headline": "How to spot AI writing? You cannot, not with AI checkers and not with your eyesWhat is common between a story in Granta, a viral blog piece on friendship, and a book published by Penguin? If you have spent some time on social media in the last few days, you will realise that all three have been deemed work of AI. Also, probably erroneously."
     },
     {
       "sentiment": "positive",
@@ -276,48 +306,18 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/papa-save-me-gwalior-woman-dies-20-minutes-after-distress-call-to-father-family-alleges-dowry-murder-2913898-2026-05-19",
-      "headline": "Papa, save me: Gwalior woman dies 20 minutes after call, family alleges dowry deathPalak Rajak died at her matrimonial home in Gwalior shortly after a distress call to her father. Her family alleged dowry harassment and murder, while police said forensic and postmortem findings would guide action."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/norwegian-journalist-helle-lyng-pm-modi-shout-not-a-question-2913982-2026-05-19",
-      "headline": "The journalist is not the story! A shout is not a question!Norwegian journalist Helle Lyng openly admitted on social media that she never expected PM Modi to answer her shouted query. She knew the protocol. The narrative ceased to be about India's press freedom landscape. It became entirely about her."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/ireland-news-deportation-flight-dublin-islamabad-pakistani-men-served-full-irish-breakfast-pork-sausages-2914106-2026-05-19",
-      "headline": "Pakistanis served pork sausages on deportation flight from IrelandOn a deportation flight from Dublin to Islamabad carrying 24 Pakistani men accused of illegally immigrating to Ireland, passengers were served a full Irish breakfast featuring pork sausages. The meal was later flagged by Irish police as \"inappropriate\", prompting changes to catering arrangements for future deportation flights."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/marco-rubio-india-visit-us-secretary-to-join-quad-meeting-hold-trade-and-defence-talks-2914214-2026-05-20",
-      "headline": "Marco Rubio to visit India from May 23 for Quad talks and trade pushUS Secretary of State Marco Rubio will visit India from May 23 to 26 for talks with senior Indian officials and the Quad foreign ministers' meeting. The visit puts trade, defence, energy and wider regional challenges, including the West Asia fallout, on the agenda."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/how-to-spot-ai-writing-you-cannot-not-with-ai-checkers-and-not-with-your-eyes-2914072-2026-05-19",
-      "headline": "How to spot AI writing? You cannot, not with AI checkers and not with your eyesWhat is common between a story in Granta, a viral blog piece on friendship, and a book published by Penguin? If you have spent some time on social media in the last few days, you will realise that all three have been deemed work of AI. Also, probably erroneously."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/9-people-trapped-in-lift-stuck-at-karnataka-mall-hour-long-rescue-follows-2914111-2026-05-19",
-      "headline": "Video: 9 people trapped in lift at Karnataka mall, hour-long rescue operation followsNine people were rescued after a lift malfunctioned at a mall in Karnataka on Sunday night. The hour-long operation has renewed focus on lift maintenance and emergency readiness in crowded commercial spaces."
-    },
-    {
-      "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-maharashtra-files-trailer-marathi-political-thriller-land-acquisition-corruption-2913837-2026-05-19",
       "headline": "After The Kashmir Files and The Bengal Files, now comes The Maharashtra FilesThe Maharashtra Files trailer sets up a tense battle between farmers and the powerful people. The Marathi political thriller releases in theatres on May 29, 2026."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/indian-officer-found-dead-chattogram-mission-bangladesh-police-probe-2914156-2026-05-19",
-      "headline": "Indian protocol officer found dead in room at High Commission in BangladeshPanic gripped the Indian mission in Bangladesh after a young protocol officer was found dead inside his room, prompting police intervention, an autopsy order and the launch of an unnatural death investigation."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-sizzles-as-temperature-hits-451degc-ridge-area-records-465degc-2914103-2026-05-19",
+      "headline": "Delhi registers hottest May day in 2 years as temperature hits 45.1\u00b0CAmong several stations, Ridge recorded the maximum temperature at 46.5\u00b0C, making it the hottest location in Delhi during the day. Safdarjung and Palam registered 45.1\u00b0C, while Lodhi Road recorded 45.2\u00b0C and Ayanagar touched 45.5\u00b0C."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/pharmacies-open-may-20-despite-aiocd-strike-call-over-e-pharmacies-2914185-2026-05-19",
-      "headline": "Hospitals, Jan Aushadhi outlets to function despite chemists' protest todayMajor pharmacy chains and state chemist bodies are set to remain open on May 20 despite the AIOCD's shutdown call. The decision is aimed at preventing disruption to medicine access and healthcare supply chains."
+      "url": "https://www.indiatoday.in/world/story/san-diego-mosque-shooting-amin-abdullah-saved-140-children-security-guard-2914218-2026-05-20",
+      "headline": "Guard hailed hero after saving 140 children in San Diego mosque attackAmin Abdullah, the security guard, confronted two teenage gunmen during the attack at the Islamic Center of San Diego. Police said his actions helped lock down the complex and kept about 140 children out of danger."
     }
   ],
   "sports": [
