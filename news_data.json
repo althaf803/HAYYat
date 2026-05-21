@@ -1,6 +1,36 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/samsung-chip-workers-could-get-bonuses-worth-nearly-400000-amid-ai-boom-report-2914984-2026-05-21",
+      "headline": "Samsung chip workers could get bonuses worth nearly $400,000 amid AI boom: ReportUnder the proposed plan, bonuses will be closely linked to how well each business unit performs. Since Samsung's memory-chip business is currently benefiting from booming demand for AI memory products, employees in that segment stand to gain the most."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-closing-bell-sensex-nifty-close-lower-after-erasing-early-gains-rbi-rate-hike-fears-2914988-2026-05-21",
+      "headline": "Sensex, Nifty erase early gains as RBI rate hike fears weigh on marketsThe BSE Sensex closed 135.03 points lower at 75,183.36, while the NSE Nifty50 slipped 4.30 points to end at 23,789.00."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/why-rupee-fall-could-make-home-loans-and-owning-homes-costlier-rbi-repo-rate-hike-2914976-2026-05-21",
+      "headline": "Why the rupee's fall could make owning a home more expensive for youThe rupee's sharp slide is raising concerns that the RBI may need to raise rates. That could lift home loan EMIs and make buying a house harder for borrowers."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/commodities/story/rupee-vs-asian-currencies-indian-rupee-falling-faster-against-usd-asian-peers-2914959-2026-05-21",
+      "headline": "Rupee's fall sparks concern. But is the whole of Asia under pressure too?The rupee has extended its losing streak as a stronger dollar, costly crude and foreign outflows weigh on it. The sharper slide against several Asian peers has turned the move into a wider inflation and trade concern."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/diesel-price-hike-impact-grocery-prices-logistics-costs-india-truckers-fuel-surcharge-aiwta-2914879-2026-05-21",
+      "headline": "Goods transport costs rise from today, daily essentials may soon get costlierTransporters have introduced a fuel-linked surcharge as diesel prices climb. The move could push up logistics costs for groceries, medicines and online deliveries."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/rbi-announces-5-billion-swap-auction-amid-rupee-weakness-2914925-2026-05-21",
+      "headline": "RBI announces $5 billion swap auction amid rupee weaknessIn a circular, the RBI said it had decided to conduct a USD 5 billion USD/INR buy-sell swap auction after reviewing current and changing liquidity conditions."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/commodities/story/silver-slips-by-more-than-rs-4000-3-key-reasons-behind-the-sharp-fall-2914885-2026-05-21",
       "headline": "Silver slips by more than Rs 4,000: 3 key reasons behind the sharp fallIf you have been tracking silver prices, Thursday may have come as a surprise. Silver dropped by over Rs 4,000 on the MCX, even as global uncertainty remained high. Here are the three key factors behind the sharp fall."
@@ -69,39 +99,39 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-close-higher-rupee-record-low-reliance-crude-oil-iran-war-2914525-2026-05-20",
       "headline": "Sensex, Nifty close higher despite rupee hitting fresh record lowThe BSE Sensex rose 117.54 points, or 0.16%, to close at 75,318.39, while the NSE Nifty50 gained 41 points, or 0.17%, to settle at 23,659."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/gold-loans-surge-50-in-fy26-why-more-indians-are-borrowing-against-gold-2914428-2026-05-20",
-      "headline": "Gold loans surge 50% in FY26: Why more Indians are borrowing against goldNeed money urgently but do not want the hassle of lengthy paperwork? Many Indians are increasingly turning to gold loans as a quick and easier way to raise funds, especially at a time when gold prices remain strong."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/parle-industries-shares-rise-pm-modi-gifts-melody-to-italy-pm-giorgia-meloni-stock-up-2914410-2026-05-20",
-      "headline": "Parle Industries jumps 5% after Modi-Meloni Melody buzz, but there's a catchSocial media buzz around PM Modi gifting Melody to Italy PM Giorgia Meloni appears to have sparked confusion among retail investors, sending Parle Industries shares sharply higher despite no business connection to the toffee brand. Parle Products is the firm producing the Melody toffee."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/banks-may-soon-have-to-share-more-details-on-risks-and-financial-health-says-rbi-2914395-2026-05-20",
-      "headline": "Banks may soon have to share more details on risks and financial health, says RBIOn Tuesday, the RBI released a draft circular, wherein banks will be required to publish more detailed information on important financial measures such as capital adequacy, leverage, liquidity and risks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/need-pf-money-fast-epfo-may-soon-let-you-withdraw-funds-through-upi-2914369-2026-05-20",
-      "headline": "Need PF money fast? EPFO may soon let you withdraw funds through UPILabour Minister Mansukh Mandaviya said on Tuesday that the Employees' Provident Fund Organisation (EPFO) has completed testing for a facility that would allow members to withdraw their Employees' Provident Fund (EPF) using the UPI payment gateway."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rupee-falls-record-low-rbi-no-intervention-oil-shock-investment-stress-analysis-economist-2914160-2026-05-20",
-      "headline": "A falling rupee is revealing a bigger crisis of fleeing moneyHandcrafted ByOur Editors The falling rupee needs no support at the moment, and foreign exchange reserves shouldn't be burnt. However, the falling rupee might be pointing to a deeper investment problem. Everything explained here in layman's terms."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/rupee-hits-fresh-record-low-nears-97-as-crude-oil-and-treasury-yields-climb-2914295-2026-05-20",
-      "headline": "Rupee hits record low, inches closer to 97 against US dollarThe rupee fell to a record 96.88 against the US dollar as higher Treasury yields, firm crude and a stronger dollar hit sentiment. The move sharpened concerns around imported inflation, market volatility and pressure on India's import bill."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dragon-beyond-jr-ntr-meet-the-other-monsters-from-prashanth-neels-world-2914825-2026-05-21",
+      "headline": "Dragon beyond Jr NTR: Meet the other monsters from Prashanth Neel's world Jr NTR may lead Dragon as the ruthless Luger, but the film's explosive supporting cast could steal the spotlight just as easily. Here's why Prashanth Neel's dark opium-war world looks stacked with scene-stealers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/prime-video-sony-liv-zee5-this-week-system-satrangi-badle-ka-khel-and-more-2914943-2026-05-21",
+      "headline": "Prime Video, Sony LIV, ZEE5 this week: System, Satrangi Badle Ka Khel and more New OTT releases on May 22 bring a mix of courtroom drama, romance, revenge, and mystery across Prime Video, Sony LIV, and ZEE5. Titles like System, Madhuvidhu, Satrangi, and Memu Copulam headline the week's fresh streaming lineup."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/drishyam-3-review-mohanlal-jeethu-josephs-sequel-is-less-clever-more-dramatic-2914929-2026-05-21",
+      "headline": "Drishyam 3 review: Mohanlal-Jeethu Joseph's sequel is less clever, more dramaticRelease Date:Thu May 21, 2026 Drishyam 3 movie review: Director Jeethu Joseph's Drishyam 3, starring Mohanlal, Meena and Siddique, is a sequel that prioritises drama over intelligence. While the film has some meaty ideas that could make for a brilliant thriller, it settles for less because of its writing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/netflix-this-week-dhurandhar-raw-and-undekha-ladies-first-and-more-2914928-2026-05-21",
+      "headline": "Netflix this week: Dhurandhar Raw and Undekha, Ladies First and more Netflix is set to release a diverse slate of titles this week, including the uncut version of Dhurandhar, the sci-fi drama The Boroughs, the satirical film Ladies First and Bad Thoughts Season 2."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/sourav-ganguly-biopic-mumbai-shoot-saswata-chatterjee-chandi-ganguly-2914882-2026-05-21",
+      "headline": "Saswata Chatterjee to play Sourav Ganguly's father Chandi Ganguly in biopic Saswata Chatterjee has begun filming in Mumbai as Sourav Ganguly's father in the cricketer's biopic. The shoot has now moved into production with key family roles cast and the Kolkata schedule due this month."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/anurag-kashyap-dia-mirza-join-viral-cockroach-janta-party-on-instagram-2914869-2026-05-21",
+      "headline": "Anurag Kashyap, Dia Mirza follow viral Cockroach Janta Party on Instagram From Anurag Kashyap to Dia Mirza, several celebrities have joined the online buzz around the viral Cockroach Janta Party. Here's why the satirical movement is taking over social media."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/adnan-sami-reacts-to-trolls-after-sharing-pics-with-mohan-bhagwat-i-am-a-free-soul-2914900-2026-05-21",
@@ -166,43 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/desi-bling-review-netflixs-show-is-rage-bait-for-bank-balances-therapy-for-soul-2914741-2026-05-21",
       "headline": "Desi Bling review: Rage bait for bank balance, comfort food for soulRelease Date:Wed May 20, 2026 Desi Bling review: Netflix's Desi Bling follows Dubai's wealthy Indian social circle through opulence, gossip and on-camera confrontations. Beneath the designer spectacle, the series reveals lonely relationships, regressive attitudes and carefully staged emotion."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/suriyas-karuppu-whistle-podu-hit-kollywood-needed-amid-vijays-jana-nayagan-wait-2914471-2026-05-21",
-      "headline": "Suriya's Karuppu: Whistle Podu hit for Tamil cinema amid Vijay's Jana Nayagan wait Suriya's Karuppu grossed Rs 161 crore globally in five days. The film's run gives Kollywood the boost Vijay's Jana Nayagan was expected to, had it not been delayed."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-accepts-apology-from-paps-after-hospital-row-watch-2914725-2026-05-21",
-      "headline": "Salman forgives paps after hospital row but makes them say sorry 'zor se' Salman Khan forgave paparazzi after the recent hospital visit controversy but playfully made them apologise \"zor se\" at the Raja Shivaji success party. The actor joked with photographers while posing with Riteish Deshmukh, turning the tense situation into a light-hearted moment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/why-suriyas-karuppu-success-feels-personal-after-years-of-heartbreaks-near-misses-2914115-2026-05-21",
-      "headline": "Why Suriya's Karuppu success feels personal after years of heartbreaks, near-misses Karuppu has drawn celebratory crowds even as many viewers acknowledge its flaws. The reaction reflects the depth of affection for Suriya after years of near-misses and delays."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/pritam-and-pedro-teaser-arshad-warsi-vir-hiranis-crime-comedy-promises-chaos-2914714-2026-05-21",
-      "headline": "Pritam and Pedro teaser: Arshad Warsi, Vir Hirani's crime-comedy promises chaos The makers of Pritam and Pedro have released a teaser offering a fun glimpse into a chaotic world where cybercrime, confusion and comedy collide in Goa. Starring Arshad Warsi and Vir Hirani, the series marks Rajkumar Hirani's streaming debut and will premiere on July 3."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/zaheer-iqbal-melody-joke-with-sonakshi-sinha-wins-the-internet-2914698-2026-05-21",
-      "headline": "Zaheer Iqbal's 'Melody' joke with Sonakshi Sinha wins the internet Sonakshi Sinha and Zaheer Iqbal recreated the viral Melody meme in a playful Instagram video. The post added to the online frenzy around the toffee trend, courtesy PM Narendra Modi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/karan-kundrra-tejasswi-prakash-proposal-desi-bling-anusha-dandekar-post-2914690-2026-05-20",
-      "headline": "Did Karan Kundrra's ex Anusha Dandekar react to his proposal? Internet thinks so Reddit users were convinced that Anusha Dandekar reacted to ex-boyfriend Karan Kundrra's proposal to Tejasswi Prakash. Soon after the proposal aired, she shared a cryptic Instagram post about \"thanking god\"."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bhabanipur-results-suvendu-adhikari-defeats-mamata-banerjee-in-kalighat-ward-2914834-2026-05-21",
-      "headline": "Mamata lost even in her own ward as Suvendu made good on Amit Shah's promiseFresh Election Commission data shows Suvendu Adhikari fulfilled Amit Shah's \"ghar mein harana\" call by crushing Mamata Banerjee in her own ward, home to her Kalighat residence, securing 63 per cent votes to her 30 per cent, while she failed to cross even 50 votes in several booths across the constituency."
+      "url": "https://www.indiatoday.in/world/story/hamza-burhan-one-of-pulwama-terror-attack-masterminds-killed-by-unknown-men-in-pok-2914958-2026-05-21",
+      "headline": "Pulwama attack mastermind, Hamza Burhan, killed by unknown men in POKHamza Burhan, known as 'Doctor', sustained multiple bullet injuries after he was attacked in Muzaffarabad. Burhan, a J&K native, was one of the masterminds of the 2019 Pulwama attack, which left 40 CRPF personnel dead."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/air-india-flight-from-delhi-suffers-tail-strike-during-landing-at-bengaluru-airport-2914995-2026-05-21",
+      "headline": "Air India flight from Delhi suffers tail strike during landing at Bengaluru airportAn Air India Airbus A321 operating flight AI2651 from Delhi to Bengaluru suffered a tail-strike incident during landing at Bengaluru airport on Wednesday, though the aircraft landed safely and all passengers disembarked normally."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/abhijeet-dipke-x-handle-cockroach-janata-party-blocked-more-instagram-followers-than-bjp-2914908-2026-05-21",
+      "headline": "Cockroach Party creates fresh X account hours after block; taunts critics in postThe Cockroach Janta Party made a comeback on X with a new account just hours after its original handle was withheld in India, amid its rapidly growing social media popularity. The satirical outfit has recently surpassed the BJP's Instagram follower count, emerging as a major youth-driven political satire movement online."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/drishyam-3-review-mohanlal-jeethu-josephs-sequel-is-less-clever-more-dramatic-2914929-2026-05-21",
+      "headline": "Drishyam 3 review: Mohanlal-Jeethu Joseph's sequel is less clever, more dramaticDrishyam 3 movie review: Director Jeethu Joseph's Drishyam 3, starring Mohanlal, Meena and Siddique, is a sequel that prioritises drama over intelligence. While the film has some meaty ideas that could make for a brilliant thriller, it settles for less because of its writing."
     },
     {
       "sentiment": "positive",
@@ -211,58 +226,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/twisha-death-case-calls-from-mother-in-law-giribala-singh-phone-under-scrutiny-dowry-case-cbi-probe-2914764-2026-05-21",
-      "headline": "Twisha Sharma's mother-in-law called people in judiciary after death: FamilyTwisha Sharma's family alleged that her retired judge mother-in-law made calls to people linked to the judiciary and CCTV installers after the 33-year-old's death."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bengal-what-is-bhaipo-tax-abhishek-banerjee-bjp-crackdown-2914830-2026-05-21",
-      "headline": "What is 'Bhaipo tax', which the Bengal govt has cracked down on?The Suvendu Adhikari-led BJP government has ordered action against illegal highway collection points, branded the 'Bhaipo tax' in Bengal. The move follows Amit Shah's campaign promise in the run-up to the polls."
+      "url": "https://www.indiatoday.in/india/story/vijay-tamil-nadu-cm-rollbacks-tank-tender-astrologer-first-week-2914922-2026-05-21",
+      "headline": "Chief Minister Vijay's week of rollbacksVijay's opening week as Tamil Nadu Chief Minister has been marked by controversies and quick rollbacks of government orders. It remains to be seen whether these are merely first-week jitters or signs of a newbie TVK government struggling to balance optics, governance and coalition pangs."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-news-chongqing-east-railway-station-built-in-record-time-elon-musk-robot-revolution-2914432-2026-05-21",
-      "headline": "How China built world's largest Chongqing rail station in 38 months with robotsIn just 38 months, China built the world's largest railway station in Chongqing, a sprawling megacity strategically developed under Mao Zedong's Third Front campaign. Beijing could make the unthinkable possible due to a robot revolution."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-council-of-ministers-meeting-amid-cabinet-reshuffle-buzz-and-west-asia-crisis-review-all-ministers-asked-to-stay-in-delhi-2914665-2026-05-20",
-      "headline": "PM calls crucial council meeting today, all ministers asked to stay in DelhiAll Union ministers have been asked to remain in Delhi ahead of a crucial meeting chaired by PM Modi, where governance, the West Asia crisis and possible political changes are expected to dominate discussions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/parle-industries-share-price-upper-circuit-modi-meloni-melody-buzz-2914799-2026-05-21",
-      "headline": "'Melody' buzz keeps fuelling the wrong Parle on D-Street as stock jumps 5% againParle Industries shares hit an upper circuit again after videos showed Prime Minister Narendra Modi gifting Melody toffees to Italian Prime Minister Giorgia Meloni. The move drew attention because the stock has no link to Parle Products, pointing to mistaken-identity buying."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-tender-row-tvk-cancels-kancheepuram-water-tank-bid-after-dmk-allegations-2914526-2026-05-20",
-      "headline": "Vijay government scraps tender within hours as DMK flags 6-hour bidding windowA government tender with a six-hour window for a water tank project in Tamil Nadu has snowballed into a political flashpoint, with the opposition alleging favouritism, rushed approvals and possible violations of tender transparency rules."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/drishyam-3-x-reviews-fans-declare-mohanlals-film-a-blockbuster-already-2914798-2026-05-21",
-      "headline": "Drishyam 3 X reviews: Fans declare Mohanlal's film a blockbuster alreadyDrishyam 3 has opened to enthusiastic reactions on X, with fans already calling Mohanlal's latest thriller a \"blockbuster\" after its first-day screenings. Viewers particularly praised the film's gripping interval block, emotional moments and Mohanlal's powerful return as Georgekutty."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rupee-rs-150-against-us-dollar-tail-risk-explained-2914818-2026-05-21",
-      "headline": "Could the rupee ever hit 150 against the US dollar?Most economists will still rule out the viral prediction about the rupee hitting 150 against the US dollar. But in a world shaped by wars, oil shocks and volatile capital flows, is the debate really that absurd anymore?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/kolkata/story/debalina-biswas-resignation-kmc-borough-tmc-pressure-abhishek-banerjee-notices-2914652-2026-05-20",
-      "headline": "TMC councillor quits chairperson post day after notice to Abhishek BanerjeeTrinamool Congress councillor Debalina Biswas resigned as chairperson of KMC's Borough 9, citing pressure from the party leadership after civic notices were issued to properties linked to Abhishek Banerjee."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/supreme-court-plea-seeks-cbi-probe-into-tvk-trust-vote-win-presidents-rule-in-tamil-nadu-2914706-2026-05-21",
-      "headline": "Plea in Supreme Court seeks CBI probe, President's rule over TVK trust vote winA PIL in the Supreme Court has sought President's Rule in Tamil Nadu over alleged horse-trading during the May 13 trust vote. The plea also seeks a court-monitored CBI investigation, saying the floor test was vitiated by corruption."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/a-manipuri-silk-stole-and-more-inside-pm-modis-gifts-to-italys-meloni-2914844-2026-05-21",
-      "headline": "A Manipuri silk stole and more: Inside PM Modi's gifts to Italy's MeloniAt diplomatic meetings in Italy, Prime Minister Narendra Modi presented gifts rooted in India's regional crafts and traditions. The selection highlighted India's cultural diversity and soft power through textiles, music, craftsmanship and food."
+      "url": "https://www.indiatoday.in/india/story/cockroach-janta-party-x-account-withheld-in-india-after-crossing-bjp-on-instagram-2914957-2026-05-21",
+      "headline": "Own goal: Cockroach Janta Party founder's cryptic post before relaunch on XThe Cockroach Janta Party's rapid social media rise drew attention after its X account was withheld in India following a surge past the BJP on Instagram. Founder Abhijeet Dipke reacted with cryptic posts, while a new account signalled continuity, intensifying the online buzz around the meme-led movement."
     },
     {
       "sentiment": "positive",
@@ -271,13 +241,43 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/abhijeet-dipke-cockroach-janata-party-how-cji-remark-sparked-a-gen-z-movement-indias-newest-political-party-launched-2914516-2026-05-20",
-      "headline": "Meet the Cockroach who's launched India's newest political partyAbhijeet Dipke said the Cockroach Janta Party emerged after the Chief Justice's remarks angered young Indians online. He said the response reflected wider frustration among Gen Z over representation, jobs and political discourse."
+      "url": "https://www.indiatoday.in/sports/cricket/story/kirti-azad-shuts-fake-1983-world-cup-party-bill-kapil-dev-signature-2914897-2026-05-21",
+      "headline": "Beer, champagne and cigarettes? 1983 World Cup winner debunks viral party billFormer India cricketer Kirti Azad dismissed the viral restaurant bill linked to India's 1983 World Cup celebrations as fake, asserting that the team never visited the hotel mentioned in the receipt and that Kapil Dev's signature on the document had been forged."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/bengal-what-is-bhaipo-tax-abhishek-banerjee-bjp-crackdown-2914830-2026-05-21",
+      "headline": "What is Abhishek Banerjee-linked 'Bhaipo tax' Bengal is cracking down on?The Suvendu Adhikari-led BJP government has ordered action against illegal highway collection points, branded the 'Bhaipo tax' in Bengal. The move follows Amit Shah's campaign promise in the run-up to the polls."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/maharashtra/story/mumbai-drain-cleanup-finds-furniture-autorickshaw-nullahs-mithi-river-monsoon-2026-2914942-2026-05-21",
+      "headline": "Mumbai drain ready to move in? Items for a fully furnished house, an auto foundMumbai's pre-monsoon drain cleaning has pulled out household furniture, an autorickshaw and even a police barricade from eastern suburban nullahs this year. The recoveries show how Mumbaikars have turned the drains into landfills."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/melody-toffee-modi-meloni-melodi-meme-india-italy-diplomacy-2914467-2026-05-20",
-      "headline": "Melody to Melodi: How a 1983 Indian candy turned into a diplomatic symbolLaunched in 1983 as an affordable caramel-chocolate toffee, Parle's Melody has survived changing snack trends for decades. Now, after PM Narendra Modi gifted it to Italy PM Giorgia Meloni in Rome, the Re 1 candy has transformed into a viral diplomatic symbol tied to the internet-famous \"Melodi\" meme."
+      "url": "https://www.indiatoday.in/india/story/india-africa-forum-summit-postponed-ebola-new-dates-later-2914975-2026-05-21",
+      "headline": "India postpones Africa summit over Ebola scareIndia and the African Union have postponed the Fourth India\u2013Africa Forum Summit, scheduled in New Delhi from May 28 to 31, due to the evolving Ebola-linked public health situation in parts of Africa."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/china-news-chongqing-east-railway-station-built-in-record-time-elon-musk-robot-revolution-2914432-2026-05-21",
+      "headline": "How China built world's largest Chongqing rail station in 38 months with robotsIn just 38 months, China built the world's largest railway station in Chongqing, a sprawling megacity strategically developed under Mao Zedong's Third Front campaign. Beijing could make the unthinkable possible due to a robot revolution."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/meta-layoffs-h1b-visa-employees-60-day-deadline-indians-ai-restructuring-2914909-2026-05-21",
+      "headline": "Mark Zuckerberg sends note to laid-off H-1B employees: We know this is difficultMeta has laid off nearly 8,000 employees as part of its AI-focused restructuring, leaving many H-1B employees worried about their future in the US. In the layoff memo, CEO Mark Zuckerberg acknowledged the struggles of visa-sponsored employees, saying, \"We know this is especially difficult.\""
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/calcutta-high-court-abhishek-banerjee-amit-shah-remarks-case-protection-2914918-2026-05-21",
+      "headline": "Abhishek Banerjee gets court protection in case over remarks on Amit ShahAn FIR was registered against Abhishek Banerjee at Bidhannagar Cyber Crime Police Station over alleged provocative speeches during the 2026 West Bengal election campaign. The complaint, also naming Union Home Minister Amit Shah, alleges inflammatory remarks, threats and attempts to disturb public tranquillity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/rajiv-gandhi-death-anniversary-rahul-gandhi-photo-sonia-kharge-pay-tribute-congress-2914896-2026-05-21",
+      "headline": "Papa, I'll fulfil your dream: Rahul Gandhi's tribute to Rajiv Gandhi with rare picCongress leaders paid tribute to Rajiv Gandhi at Veer Bhumi on his 35th death anniversary and recalled his role in shaping modern India through reforms in governance, technology and social policy."
     },
     {
       "sentiment": "positive",
@@ -290,41 +290,66 @@
       "headline": "Suriya's Karuppu: Whistle Podu hit for Tamil cinema amid Vijay's Jana Nayagan waitSuriya's Karuppu grossed Rs 161 crore globally in five days. The film's run gives Kollywood the boost Vijay's Jana Nayagan was expected to, had it not been delayed."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/cockroach-janta-party-eci-rules-cockroach-poll-symbol-india-instagram-followers-2914899-2026-05-21",
+      "headline": "Can the Cockroach Janta Party get a cockroach poll symbol?The Cockroach Janta Party (CJP) wants a mobile phone as its election symbol, but that's not on the Election Commission's free symbols list. Can the CJP use cockroach as its poll symbol? Here's a look at ECI's poll-symbols list and the rules."
+    },
+    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-india-broadcast-rights-prasar-bharati-delhi-high-court-2914655-2026-05-20",
-      "headline": "No FIFA World Cup 2026 for Indian fans? Doordarshan says no to broadcast battlePrasar Bharati told the Delhi High Court it is not responsible for acquiring FIFA World Cup rights in India. The stand has deepened uncertainty over how Indian fans will watch the tournament before the June 12 start."
+      "url": "https://www.indiatoday.in/india/story/pm-modi-council-of-ministers-meeting-amid-cabinet-reshuffle-buzz-and-west-asia-crisis-review-all-ministers-asked-to-stay-in-delhi-2914665-2026-05-20",
+      "headline": "PM calls crucial council meeting today, all ministers asked to stay in DelhiAll Union ministers have been asked to remain in Delhi ahead of a crucial meeting chaired by PM Modi, where governance, the West Asia crisis and possible political changes are expected to dominate discussions."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/c-creator-says-ai-writes-rubbish-code-senior-coders-preferring-retirement-instead-of-dealing-with-it-2914417-2026-05-20",
-      "headline": "C++ creator says AI writes rubbish code, coders retiring to avoid dealing with itAI coding tools like Claude Code and Codex have changed the way coders work, with many companies pushing for more AI written code. However, according to the creator of C++, Bjarne Stroustrup, the AI written code is so bad that senior developers are retiring instead of dealing with it."
+      "url": "https://www.indiatoday.in/science/story/will-it-rain-satellite-images-show-strong-western-disturbance-approaching-india-2914912-2026-05-21",
+      "headline": "Rain coming? Satellite shows new western disturbance approaching IndiaFresh IMD satellite images show a strong western disturbance moving towards north India amid a severe heatwave."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-accepts-apology-from-paps-after-hospital-row-watch-2914725-2026-05-21",
-      "headline": "Salman forgives paps after hospital row but makes them say sorry 'zor se'Salman Khan forgave paparazzi after the recent hospital visit controversy but playfully made them apologise \"zor se\" at the Raja Shivaji success party. The actor joked with photographers while posing with Riteish Deshmukh, turning the tense situation into a light-hearted moment."
+      "url": "https://www.indiatoday.in/india/story/supreme-court-plea-seeks-cbi-probe-into-tvk-trust-vote-win-presidents-rule-in-tamil-nadu-2914706-2026-05-21",
+      "headline": "Plea in Supreme Court seeks CBI probe, President's rule over TVK trust vote winA PIL in the Supreme Court has sought President's Rule in Tamil Nadu over alleged horse-trading during the May 13 trust vote. The plea also seeks a court-monitored CBI investigation, saying the floor test was vitiated by corruption."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/twisha-sharma-case-bhopal-court-seeks-report-on-minus-80c-body-preservation-facilities-2914659-2026-05-20",
-      "headline": "Twisha's body kept in -4\u00b0C storage for 7 days. The ideal temperature is way lowerEight days after her death, Twisha Sharma's body remains at the AIIMS Bhopal mortuary under less-than-ideal preservation conditions as no ultra-low temperature facility was available in the city. Bhopal court has directed police to identify and submit a report on such facilities in the state without delay."
+      "url": "https://www.indiatoday.in/business/story/diesel-price-hike-impact-grocery-prices-logistics-costs-india-truckers-fuel-surcharge-aiwta-2914879-2026-05-21",
+      "headline": "Goods transport costs rise from today, daily essentials may soon get costlierTransporters have introduced a fuel-linked surcharge as diesel prices climb. The move could push up logistics costs for groceries, medicines and online deliveries."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/im-a-gynaecologist-will-changing-pcos-to-pmos-actually-make-a-difference-2914489-2026-05-21",
-      "headline": "I'm a gynaecologist \u2014 will changing PCOS to PMOS actually make a difference?For years, many women believed PCOS was only linked to irregular periods, weight gain, or ovarian cysts. But doctors say the condition is far more complex, and the proposed shift from PCOS to PMOS could help women take it more seriously."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/drishyam-3-movie-review-and-release-live-updates-mohanlal-jeethu-joseph-film-2914712-2026-05-21",
-      "headline": "Drishyam 3 Review and Release Live: Mohanlal cuts birthday cake after theatre visitDrishyam 3 Movie Review and Release Live Updates: Mohanlal returns as Georgekutty in Drishyam 3, the third instalment of the blockbuster thriller franchise, releasing in theatres today on the superstar's birthday. The film has already created huge buzz among fans, with audiences eager to see how Georgekutty's story finally ends."
+      "url": "https://www.indiatoday.in/india/story/bhabanipur-results-suvendu-adhikari-defeats-mamata-banerjee-in-kalighat-ward-2914834-2026-05-21",
+      "headline": "Mamata Banerjee lost even in her own ward, not just across BhabanipurFresh Election Commission data shows Suvendu Adhikari fulfilled Amit Shah's \"ghar mein harana\" call by crushing Mamata Banerjee in her own ward, home to her Kalighat residence, securing 63 per cent votes to her 30 per cent, while she failed to cross even 50 votes in several booths across the constituency."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/anukul-roy-india-a-squad-sri-lanka-tri-series-harsh-dubey-replacement-kkr-ipl-2026-2914969-2026-05-21",
+      "headline": "KKR star added to India A squad for Sri Lanka tri-series, replaces Harsh Dubey KKR star Anukul Roy has been drafted into the India A squad for the Sri Lanka tri-series in place of Harsh Dubey. The move rewards his strong KKR season as Anukul has been starter for Kolkata this season."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/auqib-nabi-india-test-squad-afghanistan-ipl-gurnoor-brar-2914923-2026-05-21",
+      "headline": "Nabi vs Brar: Why was one of India's best pacers not given Test debut? Jammu and Kashmir pacer Auqib Nabi guided his team to a historic Ranji Trophy victory this season. The incredible red-ball performance got him a white-ball IPL contract, but was not deemed good enough for the Indian Test team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovic-viktor-troicki-new-coach-french-open-2914906-2026-05-21",
+      "headline": "Novak Djokovic announces new head coach ahead of French Open: Who is Viktor Troicki? Novak Djokovic has appointed Viktor Troicki as his new head coach before the French Open. The move reunites two long-time Serbian allies as he chases a record 25th Grand Slam title."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mumbai-indians-hardik-pandya-fined-demerit-point-kkr-clash-2914904-2026-05-21",
+      "headline": "Hardik Pandya sanctioned for misconduct during Mumbai Indians' loss to KKR Hardik Pandya was fined 10 per cent of his match fee and received one demerit point after the Mumbai Indians captain forcefully dislodged the bails during the IPL 2026 match against Kolkata Knight Riders at the Eden Gardens on Wednesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-varun-chakravarthy-injury-foot-fracture-kkr-playoffs-2914901-2026-05-21",
+      "headline": "Playing through pain: Varun refuses to take the easy option, says Shane Watson KKR spinner Varun Chakravarthy should ideally be resting but simply refuses to give up on the team's campaign, said assistant coach Shane Watson. KKR have made an incredible comeback in the second half of the season after remaining winless for the first 6 games this season."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kirti-azad-shuts-fake-1983-world-cup-party-bill-kapil-dev-signature-2914897-2026-05-21",
-      "headline": "Fake: Kirti Azad shuts down viral post on Kapil Dev's 1983 World Cup party bill Former India cricketer Kirti Azad dismissed the viral restaurant bill linked to India's 1983 World Cup celebrations as fake, asserting that the team never visited the hotel mentioned in the receipt and that Kapil Dev's signature on the document had been forged."
+      "headline": "Beer, champagne and cigarettes? 1983 World Cup winner debunks viral party bill Former India cricketer Kirti Azad dismissed the viral restaurant bill linked to India's 1983 World Cup celebrations as fake, asserting that the team never visited the hotel mentioned in the receipt and that Kapil Dev's signature on the document had been forged."
     },
     {
       "sentiment": "positive",
@@ -354,27 +379,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-injury-ranchi-csk-gujarat-titans-ipl-2026-2914769-2026-05-21",
-      "headline": "No trip to Ahmedabad? MS Dhoni heads to Ranchi on CSK's final matchday IPL 2026: MS Dhoni left for Ranchi on CSK's final league matchday after suffering a thumb injury. Chennai Super Kings will take on Gujarat Titans in their final league game with the play-offs hopes hanging by a thread."
+      "headline": "No trip to Ahmedabad? MS Dhoni heads to Ranchi on CSK's final matchdayIPL 2026: MS Dhoni left for Ranchi on CSK's final league matchday after suffering a thumb injury. Chennai Super Kings will take on Gujarat Titans in their final league game with the play-offs hopes hanging by a thread."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/manish-pandey-kkr-vs-mumbai-indians-ipl-2026-eden-gardens-45-runs-2914744-2026-05-21",
-      "headline": "The forgotten IPL OG: How cricket repaid Manish Pandey in Kolkata IPL 2026: He has played all 19 IPL seasons, batted just 28 times in six years, and never stopped showing up. On a tricky Eden Gardens pitch, with KKR's playoff dream on the line, Manish Pandey finally got his night."
+      "headline": "The forgotten IPL OG: How cricket repaid Manish Pandey in KolkataIPL 2026: He has played all 19 IPL seasons, batted just 28 times in six years, and never stopped showing up. On a tricky Eden Gardens pitch, with KKR's playoff dream on the line, Manish Pandey finally got his night."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-kkr-vs-mi-play-of-the-day-sunil-narine-kolkata-2914729-2026-05-21",
-      "headline": "IPL Play of the Day: Sunil Narine weaves his magic again to keep Kolkata afloat IPL 2026, KKR vs MI: Sunil Narine produced another outstanding performance for Kolkata Knight Riders on Wednesday as the three-time champions kept their playoff hopes alive with a four-wicket victory over Mumbai Indians at the Eden Gardens."
+      "headline": "IPL Play of the Day: Sunil Narine weaves his magic again to keep Kolkata afloatIPL 2026, KKR vs MI: Sunil Narine produced another outstanding performance for Kolkata Knight Riders on Wednesday as the three-time champions kept their playoff hopes alive with a four-wicket victory over Mumbai Indians at the Eden Gardens."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-hardik-pandya-mumbai-indians-fielding-collapse-mi-vs-kkr-2914703-2026-05-21",
-      "headline": "Hardik Pandya rues fielding collapse behind MI's disastrous IPL 2026 season IPL 2026: Hardik Pandya admitted Mumbai Indians' poor fielding standards became one of the biggest reasons behind their disastrous IPL 2026 campaign. After another sloppy performance against KKR, MI's season now heads towards an underwhelming finish with serious questions looming over the franchise."
+      "headline": "Hardik Pandya rues fielding collapse behind MI's disastrous IPL 2026 seasonIPL 2026: Hardik Pandya admitted Mumbai Indians' poor fielding standards became one of the biggest reasons behind their disastrous IPL 2026 campaign. After another sloppy performance against KKR, MI's season now heads towards an underwhelming finish with serious questions looming over the franchise."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-manish-pandey-kkr-vs-mumbai-indians-ipl-2026-playoff-race-2914702-2026-05-21",
-      "headline": "Manish Pandey repays KKR faith with match-winning MI knock: That's why I'm here IPL 2026: Manish Pandey finally got his first real batting opportunity of IPL 2026 and instantly turned back the clock for KKR. On a tense Eden Gardens night, the veteran repaid Kolkata's faith with a vintage chase-masterclass that kept their playoff hopes alive."
+      "headline": "Manish Pandey repays KKR faith with match-winning MI knock: That's why I'm hereIPL 2026: Manish Pandey finally got his first real batting opportunity of IPL 2026 and instantly turned back the clock for KKR. On a tense Eden Gardens night, the veteran repaid Kolkata's faith with a vintage chase-masterclass that kept their playoff hopes alive."
     },
     {
       "sentiment": "positive",
@@ -450,26 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-shami-snub-india-vs-afghanistan-jasprit-bumrah-ajit-agarkar-2914610-2026-05-20",
       "headline": "Would you treat Bumrah the same way as Shami? Ex-India batter slams Ajit AgarkarWasim Jaffer has criticised Ajit Agarkar and the BCCI after Mohammed Shami was left out again for the upcoming series against Afghanistan. He called the explanation disrespectful and questioned whether Jasprit Bumrah would be treated the same way."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/bianca-andreescu-consoles-daphnee-mpetshi-perricard-french-open-qualifiers-2914599-2026-05-20",
-      "headline": "Ex-US Open champion wins hearts with touching gesture for heartbroken rivalFormer US Open champion Bianca Andreescu earned widespread praise after consoling tearful French teenager Daphnee Mpetshi Perricard following their French Open qualifying clash in Paris."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-shami-acquitted-cheque-bounce-case-hasin-jahan-2914588-2026-05-20",
-      "headline": "Mohammed Shami acquitted in cheque bounce case filed by wife Hasin JahanAn Alipore court acquitted Mohammed Shami in the Rs 1 lakh cheque bounce case filed by wife Hasin Jahan. The ruling brings legal relief, even as their maintenance and alimony dispute continues in higher courts."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ban-vs-pak-wtc-standings-bangladesh-pakistan-india-2914581-2026-05-20",
-      "headline": "India slip further in WTC after Bangladesh's historic Test series win vs PakistanBAN vs PAK, 2nd Test: Bangladesh's historic 2-0 Test series sweep over Pakistan has shaken up the World Test Championship standings, with India slipping to sixth place amid an inconsistent campaign."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shan-masood-captaincy-question-pakistan-bangladesh-test-series-loss-2914549-2026-05-20",
-      "headline": "Your last Test as captain? Shan Masood irked by reporter's question in BangladeshBangladesh vs Pakistan, 2nd Test: Asked if this was his last Test as captain, Shan Masood stayed measured after Pakistan's humbling loss to Bangladesh in Sylhet on Wednesday. He urged focus on improving Test cricket, stressing the need not to enforce wholesale changes."
     }
   ],
   "education": [
