@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/matthew-perrys-personal-assistant-kenneth-iwamasa-sentenced-to-41-months-for-role-in-the-actors-death-2918252-2026-05-28",
+      "headline": "Matthew Perry's assistant gets 41 months in prison for role in actor's death Kenneth Iwamasa had pleaded guilty to one count of conspiracy to distribute ketamine resulting in death. As part of a plea agreement, he admitted to repeatedly injecting Perry with ketamine without medical training, including the lethal dose."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/anik-dutta-death-suvendu-adhikari-rudranil-ghosh-final-respects-sskm-hospital-2918219-2026-05-27",
       "headline": "West Bengal CM Suvendu Adhikari pays final respects to filmmaker Anik Dutta West Bengal CM Suvendu Adhikari and members of the Bengali film industry gathered at SSKM Hospital to pay their respects filmmaker Anik Dutta's death, drawing attention across Kolkata."
@@ -191,18 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singh-don-3-row-cintaa-says-it-was-not-consulted-2917844-2026-05-27",
       "headline": "Actors body chief Poonam Dhillon says Ranveer 'could have come to us' amid Don 3 row Poonam Dhillon expressed disappointment that Cine and TV Artistes' Association (CINTAA) was not approached in the Ranveer Singh-Don 3 dispute. The association says it cannot take a stand until it knows the full facts."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/maa-hai-na-trailer-shilpa-shetty-reality-show-gullu-manisha-rani-bhagyashree-urvashi-dholakia-tanya-mittal-2917880-2026-05-27",
-      "headline": "Maa Hai Na trailer: Shilpa Shetty's show promises kitchen chaos and laughter The trailer of Maa Hai Na introduces popular television personalities cooking with their mothers. The upcoming ZEE5 series, hosted by Shilpa Shetty Kundra, turns kitchen challenges into a test of family bonds."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-says-iran-will-not-get-sanctions-relief-for-handing-over-enriched-uranium-to-us-2918171-2026-05-27",
-      "headline": "Not at all: Trump rules out sanctions relief for Iran uranium handoverUS President Donald Trump ruled out the possibility that the current framework under discussion could involve sanctions relief in exchange for Iran's highly enriched uranium."
+      "url": "https://www.indiatoday.in/world/story/donald-trump-hinges-iran-deal-on-gulf-states-muslim-nations-joining-abraham-accords-amid-middle-east-conlfict-2918255-2026-05-28",
+      "headline": "They owe it to us: Trump hinges Iran deal on Gulf states joining Abraham AccordsDonald Trump ties future Iran negotiations to the expansion of the Abraham Accords. He wants Saudi Arabia, Qatar, Pakistan and Turkey to join the Israel normalisation framework."
     },
     {
       "sentiment": "positive",
@@ -226,6 +226,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-says-iran-will-not-get-sanctions-relief-for-handing-over-enriched-uranium-to-us-2918171-2026-05-27",
+      "headline": "Not at all: Trump rules out sanctions relief for Iran uranium handoverUS President Donald Trump ruled out the possibility that the current framework under discussion could involve sanctions relief in exchange for Iran's highly enriched uranium."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/london-school-of-economics-mukulika-banerjee-gst-poor-pay-more-tax-rich-lse-podcast-fact-check-gst-2-india-2918133-2026-05-27",
       "headline": "Poor in India paying more tax due to GST, says LSE expert, faces flackAn anthropologist at the London School of Economics, Mukulika Banerjee, argued that poorer Indians pay a larger share of their income in GST than the rich. Experts, however, countered that most daily-use essentials consumed by poorer households are either GST-free or taxed at just 5%."
     },
@@ -236,13 +241,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rajasthan-royals-thrash-srh-eliminator-vaibhav-set-up-qualifier-2-vs-gujarat-titans-2918233-2026-05-27",
-      "headline": "Sooryavanshi 97 sends SunRisers home, Rajasthan closer to finalVaibhav Sooryavanshi's breathtaking 97 off 29 balls, laced with 12 sixes, set up Rajasthan Royals' 47-run win over SunRisers Hyderabad in the Eliminator in Mullanpur on Wednesday. RR will face Gujarat Titans on Friday in Qualifier 2."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/india-hidden-urbanisation-eac-pm-paper-census-2027-63-percent-urban-rural-categorisation-shamika-ravi-2917434-2026-05-27",
       "headline": "India has more cities than it knows of. Why are they hiding in plain sight?India might have far more cities and towns than the government's numbers acknowledge. An EAC-PM paper argues that millions live in human settlements that function like towns and cities but officially remain classified as rural. This adversely impacts the lives of millions of residents."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/matthew-perrys-personal-assistant-kenneth-iwamasa-sentenced-to-41-months-for-role-in-the-actors-death-2918252-2026-05-28",
+      "headline": "Matthew Perry's assistant gets 41 months in prison for role in actor's deathKenneth Iwamasa had pleaded guilty to one count of conspiracy to distribute ketamine resulting in death. As part of a plea agreement, he admitted to repeatedly injecting Perry with ketamine without medical training, including the lethal dose."
     },
     {
       "sentiment": "positive",
@@ -256,18 +261,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-army-may-pull-back-from-region-no-hormuz-blockade-iranian-media-hints-at-new-draft-deal-2918080-2026-05-27",
-      "headline": "White House rejects Iranian media report on draft deal as 'complete fabrication'Iranian media revealed fresh details of a proposed US-Iran peace framework that could reopen commercial shipping through the Strait of Hormuz and reduce the American military presence near the Gulf region."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-leadership-change-dk-shivakumar-outplays-siddaramaiah-congress-high-command-2917890-2026-05-27",
       "headline": "How DK Shivakumar outplayed SiddaramaiahSiddaramaiah believed numbers and a strong support base would shield him from any leadership challenge. But DK Shivakumar hit the reset button in Karnataka with the blessings of those who really call the shots -- the Congress high command."
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-army-may-pull-back-from-region-no-hormuz-blockade-iranian-media-hints-at-new-draft-deal-2918080-2026-05-27",
+      "headline": "White House rejects Iranian media report on draft deal as 'complete fabrication'Iranian media revealed fresh details of a proposed US-Iran peace framework that could reopen commercial shipping through the Strait of Hormuz and reduce the American military presence near the Gulf region."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/tamil-nadu-cm-vijay-holds-25-minute-meeting-with-pm-modi-at-seva-teerth-in-delhi-2917976-2026-05-27",
       "headline": "Tamil Nadu CM Vijay meets PM Modi, raises Vande Mataram row during talksTamil Nadu Chief Minister Vijay's first Delhi visit after taking office turned politically significant as he met PM Modi after 12 years, triggering fresh speculation over equations, alliances and the fast-changing power dynamics in the state."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/albino-buffalo-trump-bangladesh-spared-eid-sacrifice-sent-dhaka-zoo-2918239-2026-05-28",
+      "headline": "Fame saves 'Trump' buffalo from Eid sacrifice, sent to Bangladesh zooA rare albino buffalo in Bangladesh became an internet sensation because of its blond \"Trump-like\" hair. His viral fame may have saved its life. Hours before Eid sacrifice, the government stepped in and moved the animal to Dhaka zoo."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/honey-singh-bipolar-disorder-singer-says-asking-god-for-death-gave-him-purpose-to-live-2917934-2026-05-27",
+      "headline": "I asked God for death: Honey Singh opens up on bipolar disorder struggleRapper-singer Honey Singh recalled asking God for death in 2019 during his battle with bipolar disorder. He said that night, along with treatment and reflection, changed his life and gave him a reason to live."
     },
     {
       "sentiment": "positive",
@@ -281,21 +296,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/honey-singh-bipolar-disorder-singer-says-asking-god-for-death-gave-him-purpose-to-live-2917934-2026-05-27",
-      "headline": "I asked God for death: Honey Singh opens up on bipolar disorder struggleRapper-singer Honey Singh recalled asking God for death in 2019 during his battle with bipolar disorder. He said that night, along with treatment and reflection, changed his life and gave him a reason to live."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/pune-porsche-crash-accused-family-party-video-surfaces-victim-kin-call-it-travesty-2917923-2026-05-27",
-      "headline": "Family of Pune Porsche crash accused reacts to viral party video amid outrageIn a statement issued by the family, Vishal Agarwal claimed that the viral party video was recorded during his 25th wedding anniversary celebrations in Goa on September 2, 2023, months before the fatal Pune Porsche crash on May 19, 2024 and the registration of an FIR."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/marathi-actor-mahesh-pawar-dies-after-suv-falls-into-raigad-gorge-2918170-2026-05-27",
-      "headline": "Marathi actor Mahesh Pawar dies after SUV falls into Raigad gorgeMarathi actor Mahesh Pawar died after an SUV plunged into a deep gorge in Maharashtra's Raigad district, leaving seven others dead in the tragic accident."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/french-open-2026-day-4-live-updates-novak-djokovic-nishesh-basavareddy-2917849-2026-05-27",
       "headline": "French Open, Day 4 LIVE: Djokovic advances to third round as Rybakina crashes outFrench Open 2026, Day 4 Live updates: Novak Djokovic sealed his spot in the third round of the French Open with 6-3, 6-2, 6-7, 6-3 win over Valentin Royer. Iga Swiatek cruised past Sara Bejlek 6-2, 6-3 to continue her title charge, while reigning Australian Open champion Elena Rybakina suffered a shock second-round exit after losing to Yuliia Starodubtseva."
     },
@@ -306,21 +306,51 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/arun-kumar-tiwaru-family-decides-to-leave-his-body-on-mount-everest-after-the-indian-mountaineer-dies-there-2917947-2026-05-27",
-      "headline": "Belonged to mountains: Hyderabad climber's family decides to leave body on EverestArun Kumar Tiwari, who was a senior IT professional, had reached the peak of Mt Everest on May 21. The 53-year-old later died near the Hillary Step, just below the mountain top, during his descent."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/bhu-hostel-mess-dead-lizard-chicken-curry-student-protest-varanasi-2918224-2026-05-27",
-      "headline": "Lizard found in chicken curry at BHU hostel mess in Varanasi sparks protestChaos erupted inside a BHU hostel after students allegedly found a dead lizard in chicken curry served at the mess, triggering protests, health concerns and fresh complaints over hostel facilities and food quality."
+      "url": "https://www.indiatoday.in/trending-news/story/us-man-tells-indian-couple-to-go-back-to-india-in-racist-attack-video-goes-viral-2918088-2026-05-27",
+      "headline": "Get the f*** out of US: Indian couple face racist abuse, incident caught on cameraA video showing an American man telling an Indian couple to \"go back to India\" during a racist confrontation has received widespread criticism online, with many calling the remarks discriminatory and unprovoked."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/after-25-lakh-people-lost-their-jobs-sam-altman-and-others-now-stop-hyping-ai-2917961-2026-05-27",
-      "headline": "After 2.5 lakh people lost their jobs, Sam Altman and others now stop hyping AISam Altman and Dario Amodei have begun retreating from their earlier warnings that AI would wipe out white-collar jobs. The shift comes after more than 2.5 lakh tech layoffs and amid signs that AI is costlier to deploy than expected."
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-talks-live-updates-trump-ceasefire-strait-of-hormuz-middle-east-crisis-crude-oil-price-hike-idf-lebanon-conflict-2918008-2026-05-27",
+      "headline": "Live: Trump says US can make good deal with Iran after claiming regime changeUS-Israel-Iran Talks Live Updates: US President Donald Trump is set to convene a Cabinet meeting as pressure grows to secure a breakthrough in the Iran conflict, though diplomats familiar with the talks say there is still no clarity on when or where a proposed memorandum of understanding between Washington and Tehran could be signed. The fragile ceasefire came under strain after Iran warned of retaliation following US \"self-defense\" strikes earlier this week. Inside Iran, authorities imposed fresh restrictions on messaging platforms and app stores after partially easing a nearly 90-day internet blackout, with many Iranians reacting with skepticism to the limited restoration of access. Meanwhile, tensions continued to rise in Lebanon as Israel issued new evacuation warnings for residents in southern Lebanon and intensified attacks on what it called Hezbollah infrastructure linked to Iran. Lebanese media reported multiple Israeli air raids across the Bekaa Valley near Baalbek and in several southern towns, including areas near Sidon and Jezzine. At least 31 people were killed in Israeli strikes on Tuesday, marking one of the deadliest days since the ceasefire took effect in April. Iran's Intelligence Ministry claimed its enemies had been defeated and were now relying on economic pressure, cyberattacks, assassinations and media campaigns to target the country. Follow IndiaToday.in for live updates."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/pune-porsche-crash-accused-family-party-video-surfaces-victim-kin-call-it-travesty-2917923-2026-05-27",
+      "headline": "Family of Pune Porsche crash accused reacts to viral party video amid outrageIn a statement issued by the family, Vishal Agarwal claimed that the viral party video was recorded during his 25th wedding anniversary celebrations in Goa on September 2, 2023, months before the fatal Pune Porsche crash on May 19, 2024 and the registration of an FIR."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/chris-gayle-crowns-vaibhav-sooryavanshi-new-six-machine-all-time-ipl-record-2918254-2026-05-28",
+      "headline": "Chris Gayle crowns Vaibhav 'new six machine' after breaking iconic IPL record Universe Boss Chris Gayle crowned Vaibhav Sooryavanshi cricket's \"new six machine\" after the Rajasthan Royals teenager shattered his iconic IPL record for most sixes in a single season with a breathtaking display against Sunrisers Hyderabad in the Eliminator."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/tennis/story/french-open-alejandro-davidovich-fokina-mariano-puerta-quit-by-text-miami-2918251-2026-05-28",
+      "headline": "Coach quits via text message, leaves Spanish tennis star stunned at French Open Spain's Alejandro Davidovich Fokina was left stunned at the French Open after coach Mariano Puerta suddenly quit through a text message and flew to Miami without informing anyone on the team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/hailey-baptiste-french-open-knee-injury-wheeled-off-paris-roland-garros-2918250-2026-05-28",
+      "headline": "Baptiste suffers horrific knee injury at French Open, forced off on wheelchair Hailey Baptiste retired from her French Open second-round match after collapsing and injuring her left knee against Wang Xinyu. The distressing exit halted the best run of her career and raised fears of a long lay-off."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-fastest-ipl-hundred-miss-rajasthan-royals-ipl-title-focus-2918249-2026-05-28",
+      "headline": "Fastest hundred missed, Vaibhav Sooryavanshi manifests IPL glory for RR Vaibhav Sooryavanshi missed out on the fastest hundred in IPL history by the narrowest of margins, but the Rajasthan Royals teenager made it clear that personal milestones are secondary as he remains focused on helping the franchise win its second IPL title."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rr-vs-srh-jofra-archer-punjab-kings-dig-rajasthan-royals-qualifier-2-vaibhav-sooryavanshi-2918248-2026-05-28",
+      "headline": "Archer takes dig at PBKS after RR reach Qualifier 2: Don't want Punjab's fate Jofra Archer took a dig at Punjab Kings, saying that Rajasthan Royals don't want to get ahead of themselves and suffer the same fate as Shreyas Iyer and Co. PBKS crashed out of the play-offs race after a poor run of form in the second half of the campaign."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-srh-vs-rr-kavya-maran-reaction-2918235-2026-05-27",
+      "headline": "Kavya Maran in tears as SRH crash in IPL Eliminator vs Rajasthan Royals SunRisers Hyderabad owner Kavya Maran was nearly reduced to tears as her side crashed in the Eliminator of the Indian Premier League 2026."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rajasthan-royals-thrash-srh-eliminator-vaibhav-set-up-qualifier-2-vs-gujarat-titans-2918233-2026-05-27",
@@ -349,32 +379,32 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-touches-feet-jatin-sapru-gavaskar-sachin-tendulkar-srh-vs-rr-2918183-2026-05-27",
-      "headline": "Not just batting, Sooryavanshi's sanskar stands out in IPL Eliminator vs SRH SRH vs RR, IPL 2026: Vaibhav Sooryavanshi's incredible batting was not the only thing that caught the eye on Wednesday. Ahead of the match vs SRH, Vaibhav sparked some hilarious reactions as he went to touch the feet of Sunil Gavaskar."
+      "headline": "Not just batting, Sooryavanshi's sanskar stands out in IPL Eliminator vs SRHSRH vs RR, IPL 2026: Vaibhav Sooryavanshi's incredible batting was not the only thing that caught the eye on Wednesday. Ahead of the match vs SRH, Vaibhav sparked some hilarious reactions as he went to touch the feet of Sunil Gavaskar."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-ipl-2026-batting-srh-vs-rajasthan-royals-2918137-2026-05-27",
-      "headline": "Vaibhav Sooryavanshi foils SRH's Plan A, B, and C in IPL Eliminator 15-year-old Vaibhav Sooryavanshi got off to a flyer against SunRisers Hyderabad in the IPL Eliminator on Wednesday. Vaibhav reached his fifty in just 16 balls, foiling all plans set by SRH in today's game."
+      "headline": "Vaibhav Sooryavanshi foils SRH's Plan A, B, and C in IPL Eliminator15-year-old Vaibhav Sooryavanshi got off to a flyer against SunRisers Hyderabad in the IPL Eliminator on Wednesday. Vaibhav reached his fifty in just 16 balls, foiling all plans set by SRH in today's game."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-misses-ipl-record-hundred-97-vs-srh-eliminator-2918132-2026-05-27",
-      "headline": "Vaibhav Sooryavanshi stands frozen on pitch after missing fastest IPL century IPL 2026 Eliminator, SRH vs RR: Vaibhav Sooryavanshi missed the record for the fastest century in the tournament when he was dismissed for 97 off 29 balls. The 15-year-old stood frozen in the middle, unable to believe his luck after he threw it away in the eighth over of the match in Mullanpur on Wednesday."
+      "headline": "Vaibhav Sooryavanshi stands frozen on pitch after missing fastest IPL centuryIPL 2026 Eliminator, SRH vs RR: Vaibhav Sooryavanshi missed the record for the fastest century in the tournament when he was dismissed for 97 off 29 balls. The 15-year-old stood frozen in the middle, unable to believe his luck after he threw it away in the eighth over of the match in Mullanpur on Wednesday."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-breaks-chris-gayle-record-most-sixes-ipl-season-2918120-2026-05-27",
-      "headline": "Vaibhav eclipses Chris Gayle, sets new IPL record for most sixes in a season Vaibhav Sooryavanshi rewrote the IPL record books on Wednesday after breaking Chris Gayle's record for the most sixes in a single season during Rajasthan Royals' Eliminator clash against Sunrisers Hyderabad."
+      "headline": "Vaibhav eclipses Chris Gayle, sets new IPL record for most sixes in a seasonVaibhav Sooryavanshi rewrote the IPL record books on Wednesday after breaking Chris Gayle's record for the most sixes in a single season during Rajasthan Royals' Eliminator clash against Sunrisers Hyderabad."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/story/french-open-iga-swiatek-vs-sara-bejlek-second-round-2918108-2026-05-27",
-      "headline": "I had control over the game: Iga Swiatek cruises into French Open third round Iga Swiatek beat Sara Bejlek 6-2, 6-3 to reach the Roland-Garros third round. The score was tidy, but 38 unforced errors and a shaky serve showed there is still work to do in Paris."
+      "headline": "I had control over the game: Iga Swiatek cruises into French Open third roundIga Swiatek beat Sara Bejlek 6-2, 6-3 to reach the Roland-Garros third round. The score was tidy, but 38 unforced errors and a shaky serve showed there is still work to do in Paris."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/story/randhir-singh-death-five-time-olympian-india-global-trap-shooting-map-abhinav-bindra-gagan-narang-2918061-2026-05-27",
-      "headline": "The shooter who put India on the global trap map, inspired Olympians like Narang, Bindra Long before India became a shooting powerhouse, Randhir Singh helped put the sport on the national map. He inspired generations of Olympians and transformed a little-known discipline into one of India's strongest Olympic pursuits."
+      "headline": "The shooter who put India on the global trap map, inspired Olympians like Narang, BindraLong before India became a shooting powerhouse, Randhir Singh helped put the sport on the national map. He inspired generations of Olympians and transformed a little-known discipline into one of India's strongest Olympic pursuits."
     },
     {
       "sentiment": "positive",
@@ -409,7 +439,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ipl-live-score-srh-vs-rr-eliminator-vaibhav-sooryavanshi-pat-cummins-mullanpur-2917935-2026-05-27",
-      "headline": "SRH vs RR Live: Rajasthan thrash Hyderabad to reach Qualifier 2Hyderabad (SRH) vs Rajasthan (RR) Live Score, IPL 2026 Eliminator: Rajasthan make it to Qualifier 2 as they thrash Hyderabad by 47 runs. The win was set up by Sooryavanshi's 97 and then Jofra Archer's three wicket burst in the powerplay."
+      "headline": "SRH vs RR Highlights: Rajasthan thrash Hyderabad to reach Qualifier 2Hyderabad (SRH) vs Rajasthan (RR) Highlights, IPL 2026 Eliminator: Rajasthan make it to Qualifier 2 as they thrash Hyderabad by 47 runs. The win was set up by Sooryavanshi's 97 and then Jofra Archer's three-wicket burst in the powerplay."
     },
     {
       "sentiment": "positive",
@@ -445,36 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rcb-vs-gt-qualifier-rcb-vs-gt-royal-challengers-bengaluru-superstars-vijay-mallya-virat-kohli-2917781-2026-05-27",
       "headline": "RCB used to rely on individual superstars, now they win as a unitIPL Qualifier 1, RCB vs GT: Royal Challengers Bengaluru's shift from a superstar-led model to a balanced team has come into focus through recent assessments by Ambati Rayudu and Tom Moody. The change reflects a wider structural overhaul in management and philosophy, with shared roles now driving results."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-srh-vs-rajasthan-royals-eliminator-mullanpur-predicted-xi-pitch-report-vaibhav-sooryavanshi-2917777-2026-05-27",
-      "headline": "IPL 2026 Eliminator: Sooryavanshi's playoffs pressure test meets familiar SRHIPL 2026 Eliminator, SRH vs RR: Rajasthan Royals and Sunrisers Hyderabad meet in the IPL Eliminator with Vaibhav Sooryavanshi under the spotlight. The contest pits RR's teenage surge against SRH's winning record, batting depth and familiarity with knockout routes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2026-rcb-vs-gt-rajat-patidar-qualifier-1-aryaman-birla-ex-mp-teammate-2917731-2026-05-27",
-      "headline": "Aryaman Birla salutes Rajat Patidar's Qualifier 1 blitzIPL 2026: Now RCB chairman, Aryaman Birla hailed former Madhya Pradesh teammate Rajat Patidar after his explosive Qualifier 1 innings against GT. Patidar's unbeaten 93 off just 33 balls powered RCB into a second straight IPL final"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/qualifier-1-bhuvneshwar-kumar-ipl-2026-purple-cap-reinvention-rcb-vs-gt-2917674-2026-05-27",
-      "headline": "Bhuvneshwar Kumar reinvents himself, hurls RCB into IPL 2026 finalRCB vs GT, IPL 2026 Final: Bhuvneshwar Kumar's spell in Qualifier 1 helped Royal Challengers Bengaluru reached the IPL 2026 final. His shift from knuckle balls to scrambled seam underlined the experience behind his Purple Cap surge."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/french-open-2026-day-4-order-of-play-djokovic-basavareddy-swiatek-zverev-2917726-2026-05-27",
-      "headline": "French Open 2026 Day 4 order of play: Djokovic, Basavareddy headline a big listNovak Djokovic meets Valentin Royer and Nishesh Basavareddy faces Alex Michelsen as Day 4 opens at Roland Garros. The schedule places a title chase and a breakthrough run side by side in Paris."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-england-t20-womens-world-cup-focus-nandni-radha-pace-bowling-2917391-2026-05-27",
-      "headline": "India Women's pre-T20 World Cup checklist: Key areas to fix in England seriesWomen's T20 World Cup 2026: Harmanpreet Kaur's India have plenty to focus on in the series against England as they build towards their quest for a maiden world T20 title."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rajat-patidar-warning-ipl-2026-rcb-vs-gt-consecutive-final-dharamshala-2917673-2026-05-27",
-      "headline": "We are coming for you: Patidar sounds warning after RCB storm into IPL finalRCB vs GT, IPL 2026 Qualifier 1: Rajat Patidar played a sensational innings to take RCB into the final of IPL 2026. After hammering Gujarat Titans, Patidar sounded a warning to the bowlers \u2013 we are coming for you."
     }
   ],
   "education": [
