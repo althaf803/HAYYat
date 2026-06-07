@@ -104,8 +104,18 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/aamir-khan-to-celebrate-lagaans-silver-jubilee-with-grand-reunion-report-2923280-2026-06-07",
+      "headline": "Aamir Khan to celebrate Lagaan's silver jubilee with grand reunion: Report Aamir Khan is reportedly hosting a grand reunion for the cast and crew of Lagaan as the Oscar-nominated film completes 25 years."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/peddi-controversy-nithya-menen-backs-janhvi-kapoor-opposes-objectification-2923274-2026-06-07",
+      "headline": "Janhvi Kapoor's Peddi row: Nithya Menen urges actors to set boundaries on screen Actor Nithya Menen joined the Peddi debate, backing Janhvi Kapoor amid criticism over the film's portrayal of women."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/steven-spielberg-cheers-obsession-backrooms-for-low-budget-wins-2923264-2026-06-07",
-      "headline": "Steven Spielberg cheers Obsession, Backrooms for low-budget wins Steven Spielberg has praised the box-office success of indie horror films Obsession and Backrooms, applauding their young filmmakers for achieving impressive results."
+      "headline": "Steven Spielberg cheers Obsession, Backrooms for low-budget wins Steven Spielberg has praised the box-office success of indie horror films Obsession and Backrooms. He gave a shout-out to the young filmmakers for achieving impressive results."
     },
     {
       "sentiment": "positive",
@@ -186,33 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/why-ram-charans-peddi-is-radical-for-telugu-cinema-and-where-it-falls-short-2923007-2026-06-07",
       "headline": "Why Ram Charan's Peddi is radical for Telugu cinema and where it falls short Ram Charan's Peddi is the kind of ambitious, larger-than-life film Telugu cinema rarely entrusts to a star at the peak of his popularity. While the actor delivers a committed performance, the film's writing fails to do justice to the risk he took."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/peddi-row-ratna-pathak-take-on-privileged-women-and-objectification-goes-viral-2923037-2026-06-06",
-      "headline": "Peddi row: Ratna Pathak's take on privileged women and objectification goes viral Amid the ongoing Peddi controversy over the portrayal of Janhvi Kapoor's character, an old video of Ratna Pathak discussing objectification in cinema has resurfaced and gone viral."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-akshaye-khannas-taal-dance-clip-goes-viral-after-25-years-watch-2923003-2026-06-06",
-      "headline": "Aishwarya Rai, Akshaye Khanna's Taal dance clip goes viral after 25 years. Watch A 1999 video of Aishwarya Rai and Akshaye Khanna performing to Taal Se Taal Mila in Miami has resurfaced online and gone viral."
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/du-professor-murder-case-couple-arrested-from-west-bengal-for-killing-devosmita-paul-2923150-2026-06-07",
-      "headline": "DU professor refused to sell Bengal house, tenant couple killed her; arrestedPolice have arrested a couple and their minor son for murdering Delhi University professor Debosmita Paul after she refused to sell them her property in Bengal's Bardhaman where they lived as tenants."
+      "url": "https://www.indiatoday.in/india/telangana/story/kiren-rijiju-revanth-reddy-north-south-india-telangana-divide-hydraa-hitler-2923248-2026-06-07",
+      "headline": "Rijiju cites President, PM's home states to rebut Telangana CM's North-South remarkKiren Rijiju was responding to a viral video in which Telangana CM Revanth Reddy claimed that people in South India do not want to live as \"second-class citizens\" despite their taxes allegedly being used to fund the development of northern states."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/french-open-mens-singles-final-updates-alexander-zverev-vs-flavio-cobolli-2923244-2026-06-07",
-      "headline": "Final Live Updates: Alexander Zverev breaks Flavio Cobolli early in 1st setFrench Open Men's Singles Final Live Updates: Alexander Zverev is locking horns with Flavio Cobolli in the men's singles final. Zverev has lost three Grand Slam finals in his career, but now has a chance to make amends with Cobolli looking to spoil the party."
+      "headline": "Final Live Updates: Flavio Cobolli bounces back, wins 2nd set vs Alexander ZverevFrench Open Men's Singles Final Live Updates: Flavio Cobolli has bounced back to win the second set 6-4 against Alexander Zverev in the men's singles final. Zverev has lost three Grand Slam finals in his career, but now has a chance to make amends with Cobolli looking to spoil the party."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/telangana/story/kiren-rijiju-revanth-reddy-north-south-india-telangana-divide-hydraa-hitler-2923248-2026-06-07",
-      "headline": "Rijiju cites President, PM's home states to rebut Telangana CM's North-South remarkKiren Rijiju was responding to a viral video in which Telangana CM Revanth Reddy claimed that people in South India do not want to live as \"second-class citizens\" despite their taxes allegedly being used to fund the development of northern states."
+      "url": "https://www.indiatoday.in/india/story/du-professor-murder-case-couple-arrested-from-west-bengal-for-killing-devosmita-paul-2923150-2026-06-07",
+      "headline": "DU professor refused to sell Bengal house, tenant couple killed her; arrestedPolice have arrested a couple and their minor son for murdering Delhi University professor Debosmita Paul after she refused to sell them her property in Bengal's Bardhaman where they lived as tenants."
     },
     {
       "sentiment": "positive",
@@ -221,13 +221,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/how-bengals-bapuji-cake-is-still-popular-with-genz-and-millennials-alike-2921145-2026-06-07",
-      "headline": "How Bengal's Bapuji cake is still popular with GenZ and millennials alikeTrends may come and go, but Bapuji Cake's foundation remains unchanged. As the bakery's owner Amitava Jana said during an exclusive conversation, the beloved brand continues to be guided by three enduring values \u2014 humanity, loyalty and ethics."
+      "url": "https://www.indiatoday.in/science/story/solar-storm-monday-june-8-2026-aurora-nasa-alert-geomagnetic-storm-earth-coronal-mass-ejection-sun-aurora-borealis-2923269-2026-06-07",
+      "headline": "Massive Sun explosion to hit Earth on Monday, auroras expected in IndiaA massive solar eruption has launched a fast coronal mass ejection towards Earth, arriving Monday, June 8, 2026. Nasa has issued a G3 geomagnetic storm watch, with auroras possible across northern India, Europe, and Australia."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-india-t20-captain-will-not-change-personality-first-reaction-2923237-2026-06-07",
       "headline": "Shreyas Iyer's bold first words as India captain: Won't be under anyone's shadowShreyas Iyer has embraced the challenge of becoming India's new T20I captain, but insists the leadership role will not change who he is. The Mumbai batter says he intends to stay true to his personality and lead on his own terms."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-says-iranian-assets-to-be-unfrozen-only-after-deal-lebanon-not-part-of-pact-2923268-2026-06-07",
+      "headline": "Trump says Iranian assets to be unfrozen only after deal, Lebanon not part of pactDonald Trump says the US will not lift sanctions on Iran or release frozen assets until a formal agreement is reached. He offered detailed remarks about the status of ongoing negotiations with Tehran."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/how-bengals-bapuji-cake-is-still-popular-with-genz-and-millennials-alike-2921145-2026-06-07",
+      "headline": "How Bengal's Bapuji cake is still popular with GenZ and millennials alikeTrends may come and go, but Bapuji Cake's foundation remains unchanged. As the bakery's owner Amitava Jana said during an exclusive conversation, the beloved brand continues to be guided by three enduring values \u2014 humanity, loyalty and ethics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoors-make-up-artist-weighs-in-on-peddi-row-2923183-2026-06-07",
+      "headline": "Easy to blame the actress: Janhvi Kapoor's make-up artist weighs in on Peddi rowThe debate around Janhvi Kapoor's role in Peddi has intensified after a member of her team shared claims about what happened behind the scenes. Here's what sparked the latest discussion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-test-day-2-report-highlights-manav-suthar-2923246-2026-06-07",
+      "headline": "India firm grip on one-off Test in Mullanpur despite spirited Afghan fightbackIndia tightened their grip on the one-off Test against Afghanistan after posting 564/8 declared and reducing the visitors to a precarious position by stumps on Day 2. Debutant spinner Manav Suthar starred with the ball and picked up three wickets on Day 2."
     },
     {
       "sentiment": "positive",
@@ -241,13 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoors-make-up-artist-weighs-in-on-peddi-row-2923183-2026-06-07",
-      "headline": "Easy to blame the actress: Janhvi Kapoor's make-up artist weighs in on Peddi rowThe debate around Janhvi Kapoor's role in Peddi has intensified after a member of her team shared claims about what happened behind the scenes. Here's what sparked the latest discussion."
+      "url": "https://www.indiatoday.in/jobs/story/bihar-content-creators-are-turning-social-media-into-full-time-careers-educ-2922798-2026-06-07",
+      "headline": "Bihar's new dream job isn't UPSC. It's content creationThe traditional Bihar dream was familiar: crack a government exam, secure a job, and build a stable future. But today, another ambition is quietly gaining ground. Across the state, young people are turning content creation into a source of income, influence and, increasingly, a career."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-test-day-2-report-highlights-manav-suthar-2923246-2026-06-07",
-      "headline": "India firm grip on one-off Test in Mullanpur despite spirited Afghan fightbackIndia tightened their grip on the one-off Test against Afghanistan after posting 564/8 declared and reducing the visitors to a precarious position by stumps on Day 2. Debutant spinner Manav Suthar starred with the ball and picked up three wickets on Day 2."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/noida/story/greater-noida-extortion-delivery-executive-arrested-yuvraj-mehta-rescue-bid-2923267-2026-06-07",
+      "headline": "Delivery man who jumped into pit to save Noida techie arrested in extortion caseMoninder had earlier drawn public attention after the death of software engineer Mehta, whose car plunged into a 30-foot water-filled drain near Sector-150 on January 18. Following the incident, Moninder had claimed that Mehta received no immediate assistance and that he himself entered the water in an attempt to rescue him."
     },
     {
       "sentiment": "negative",
@@ -266,6 +286,11 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-609-05-06-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/bihar-shahi-litchi-crisis-climate-change-stink-bug-infestation-harvest-loss-explained-2923253-2026-06-07",
       "headline": "How Bihar's Shahi litchi is under siege due to climate change and stink bugsBihar's legendary Shahi litchi faces a severe crisis as climate shifts and a massive stink bug infestation threaten the harvest. Experts and farmers are now racing to save the crop."
     },
@@ -276,18 +301,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/telangana/story/telangana-cm-revanth-reddy-hitler-remark-on-hydraa-triggers-bjp-criticism-2923113-2026-06-07",
-      "headline": "HYDRAA inspired by Hitler: Revanth Reddy's remark on encroachment drive triggers rowSpeaking on Saturday at a conclave in Bengaluru, Reddy asserted that the Hyderabad Disaster Response and Asset Protection Agency (HYDRAA) drew its name and concept from the German dictator's alleged fondness for the word 'Hydra.'"
-    },
-    {
-      "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/celebrities/story/imtiaz-ali-recalls-being-abducted-from-delhi-college-hostel-over-political-dispute-2923250-2026-06-07",
       "headline": "Imtiaz Ali recalls being abducted from Delhi college hostel over political disputeImtiaz Ali recalled a shocking incident from his college days when he was abducted from his Delhi hostel after a dispute over a political poster."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-609-05-06-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -301,26 +316,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/bihar-content-creators-are-turning-social-media-into-full-time-careers-educ-2922798-2026-06-07",
-      "headline": "Bihar's new dream job isn't UPSC. It's content creationThe traditional Bihar dream was familiar: crack a government exam, secure a job, and build a stable future. But today, another ambition is quietly gaining ground. Across the state, young people are turning content creation into a source of income, influence and, increasingly, a career."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/lifestyle/travel/story/hidden-gems-offbeat-travel-anti-tourist-summer-gen-z-millennials-2922676-2026-06-07",
       "headline": "'Anti-tourist' summer and the quest for hidden gemsHandcrafted ByOur Editors Indian travellers are increasingly chasing offbeat escapes and \"best-kept secrets\" instead of overcrowded tourist hotspots. But in a world where every hidden gem is seemingly one viral post away from losing its charm, how are people still finding places that feel undiscovered?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/el-nino-2026-cities-rainfall-change-india-monsoon-below-normal-forecast-2923200-2026-06-07",
-      "headline": "El Nino effect: These cities will see dramatic changes in rain patternsA strong El Nino is building in the Pacific for June to August 2026, and the WMO expects it to reshape rainfall across the world's cities. From Delhi and Sydney to Johannesburg and the Ecuador coast, here is who faces drought and who faces downpours."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/real-estate/story/delayed-flat-possession-home-loan-emi-rera-rights-compensation-refund-options-2923139-2026-06-07",
-      "headline": "Your flat is delayed. Your EMI isn't. What now?You're paying the EMI. The builder missed the deadline. With over 5 lakh homes stuck across India, delayed possession has become a financial nightmare for thousands of buyers. Here's what experts say you can do when your dream home doesn't arrive on time."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/manav-suthar-encouraging-test-debut-serious-contender-sunil-gavaskar-2923293-2026-06-07",
+      "headline": "Manav Suthar's debut showed he can be a serious Test contender: Sunil Gavaskar Manav Suthar's impressive and accurate bowling on Test debut showed he has the potential to become a strong contender for a regular place in India's Test side, according to Sunil Gavaskar."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/manav-suthar-father-reaction-test-debut-india-vs-afghanistan-2923272-2026-06-07",
+      "headline": "Manav Suthar's Test debut leaves father emotional: We were too nervous to watch Manav Suthar's dream Test debut was a moment of immense pride for his family, but nerves and a touch of superstition meant they were not in the stands to witness the left-arm spinner's bowling heroics against Afghanistan in Mullanpur on Sunday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-afg-manav-suthar-washington-sundar-india-big-test-future-press-conference-2923270-2026-06-07",
+      "headline": "Washington Sundar sees bright Test future for Manav Suthar Washington Sundar praised debutant Manav Suthar after the left-arm spinner took three wickets against Afghanistan on day two in Mullanpur. Sundar said Suthar's skill, effort and attitude mark him out as a strong Test prospect for India."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/animesh-kujur-seals-cwg-2026-qualification-with-200m-silver-2923266-2026-06-07",
@@ -349,7 +364,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/french-open-mens-singles-final-updates-alexander-zverev-vs-flavio-cobolli-2923244-2026-06-07",
-      "headline": "Final Live Updates: Alexander Zverev breaks Flavio Cobolli early in 1st set French Open Men's Singles Final Live Updates: Alexander Zverev is locking horns with Flavio Cobolli in the men's singles final. Zverev has lost three Grand Slam finals in his career, but now has a chance to make amends with Cobolli looking to spoil the party."
+      "headline": "Final Live Updates: Flavio Cobolli bounces back, wins 2nd set vs Alexander Zverev French Open Men's Singles Final Live Updates: Flavio Cobolli has bounced back to win the second set 6-4 against Alexander Zverev in the men's singles final. Zverev has lost three Grand Slam finals in his career, but now has a chance to make amends with Cobolli looking to spoil the party."
     },
     {
       "sentiment": "positive",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-2026-group-a-india-australia-south-africa-preview-2923020-2026-06-07",
-      "headline": "Group A preview: India face tricky test in three-way battle Women's T20 World Cup 2026: Group A features a high-stakes battle among six-time champions Australia, India and South Africa, alongside Pakistan, Bangladesh and debutants Netherlands."
+      "headline": "Group A preview: India face tricky test in three-way battleWomen's T20 World Cup 2026: Group A features a high-stakes battle among six-time champions Australia, India and South Africa, alongside Pakistan, Bangladesh and debutants Netherlands."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-manav-suthar-test-debut-2923212-2026-06-07",
-      "headline": "Spinner Manav Suthar strikes in first over on Test debut India debutant Manav Suthar enjoyed a dream start to his Test career, claiming his maiden wicket in his very first over against Afghanistan. The left-arm spinner was India's standout bowler on Day 2 of the one-off Test in Mullanpur."
+      "headline": "Spinner Manav Suthar strikes in first over on Test debutIndia debutant Manav Suthar enjoyed a dream start to his Test career, claiming his maiden wicket in his very first over against Afghanistan. The left-arm spinner was India's standout bowler on Day 2 of the one-off Test in Mullanpur."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-mbappe-haaland-senegal-france-norway-group-i-preview-2923170-2026-06-07",
-      "headline": "FIFA World Cup Group I Preview: Will Africa's elite outshine Mbappe vs Haaland Group I preview: World Cup heavyweights France and a historic Senegal side collision in a fascinating section, while an explosive Norway team and stubborn Iraq look to cause ultimate chaos."
+      "headline": "FIFA World Cup Group I Preview: Will Africa's elite outshine Mbappe vs HaalandGroup I preview: World Cup heavyweights France and a historic Senegal side collision in a fascinating section, while an explosive Norway team and stubborn Iraq look to cause ultimate chaos."
     },
     {
       "sentiment": "positive",
@@ -460,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-t20i-captaincy-suryakumar-yadav-shreyas-iyer-replacement-rohit-sharma-reaction-mumbai-2923027-2026-06-06",
       "headline": "Nothing's come easy for Suryakumar Yadav: Rohit Sharma reacts after captaincy sackRohit Sharma backed Suryakumar Yadav after his T20I axing, praising his resilience and journey to the top, while also endorsing Shreyas Iyer as India's new T20 captain."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-afg-day-1-test-richard-pybus-backs-spinners-after-tough-day-2923015-2026-06-06",
-      "headline": "Afghanistan spinners struggled, but head coach sees valuable lessonsRichard Pybus said Afghanistan's inexperienced spinners will learn from a bruising day against India in Mullanpur. He pointed to Kharote's character, Malik's no-balls and Rahul's reprieve as key themes of the day."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/mirra-andreeva-french-open-win-trophy-funny-mix-up-video-2923008-2026-06-06",
-      "headline": "Mirra Andreeva lifts French Open trophy twice in funny goof-up: WatchFrench Open 2026: Fresh from winning her maiden Roland Garros title, Mirra Andreeva amused fans with a post-match trophy-lifting mix-up. On Saturday, the 19-year-old beat Maja Chwalinska to claim her maiden Grand Slam title."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-childhood-coach-bcci-found-poster-boy-india-call-up-2923002-2026-06-06",
-      "headline": "Sooryavanshi's childhood coach on India call-up: BCCI have found their poster boyVaibhav Sooryavanshi's childhood coach, Manish Ojha, hailed the 15-year-old's maiden India call-up, saying the BCCI may have found its next poster boy. Congratulating the youngster on his historic selection, Ojha expressed hope that Sooryavanshi would become one of the faces of Indian cricket in the years to come."
     }
   ],
   "education": [
