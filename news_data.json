@@ -1,6 +1,46 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-us-could-finalise-trade-deal-by-july-says-commerce-minister-piyush-goyal-2923502-2026-06-08",
+      "headline": "India, US could finalise trade deal by July, says Commerce Minister Piyush GoyalIndia, US could finalise trade deal by July, says Commerce Minister Piyush Goyal"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/taiwan-south-korea-ai-stocks-fall-after-chip-rally-pushed-them-past-india-2923472-2026-06-08",
+      "headline": "AI stock sell-off hits Taiwan, South Korea after rally past IndiaAsian markets sank as investors dumped AI-linked chip stocks in Taiwan, South Korea and Japan. The sell-off has raised fresh questions over whether AI rally expectations had run ahead of earnings reality."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/cibil-score-under-730-getting-a-home-or-car-loan-could-become-tougher-from-2027-2923461-2026-06-08",
+      "headline": "CIBIL score under 730? Getting a home or car loan could become tougher from 2027For many Indians, a home loan or car loan is often the biggest financial commitment they make. But from 2027, getting such loans could become more difficult if your CIBIL score is below 730, as banks prepare to follow stricter RBI guidelines on lending risk."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/adani-ports-bags-10-year-marine-services-deal-for-argentinas-first-lng-exports-2923447-2026-06-08",
+      "headline": "Adani Ports bags 10-year marine services deal for Argentina's first LNG exportsThe contract was awarded to Adani Harbour International FZCO, a step-down subsidiary of APSEZ, through a consortium formed with Argentina-based Meridian Group. The consortium won the contract after a global competitive bidding process conducted by Southern Energy S.A. (SESA)."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-price-today-silver-rate-fall-reason-mcx-fall-as-us-jobs-data-fuels-fed-hike-fears-2923435-2026-06-08",
+      "headline": "Gold falls by Rs 1,800, silver crashes Rs 6,400: Why are precious metals falling?Gold and silver extended losses on Monday as stronger US jobs data altered rate expectations. The slide deepened as higher Treasury yields, Middle East tensions and inflation worries weighed on bullion."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-falls-nifty-down-crash-why-stock-market-is-falling-today-iran-israel-missile-launch-crude-oil-prices-rise-2923394-2026-06-08",
+      "headline": "Sensex falls 600 points: 3 reasons why stock market is falling todayMarkets opened sharply lower on Monday as rising Middle East tensions, higher crude prices and global weakness hit sentiment. The slide sharpened concerns over inflation, foreign outflows and pressure on technology stocks."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-opening-crash-sensex-tanks-800-points-nifty-falls-to-23100-indigo-down-2-crude-oil-price-jump-2923389-2026-06-08",
+      "headline": "Stock market falls amid fresh Iran-Israel flare up, crude oil climbs above $96The selloff was broad-based, with almost all major stocks trading in the red. Investors turned cautious after fresh conflict in the Middle East pushed oil prices higher and raised concerns about inflation and global economic growth."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/indian-stock-market-today-nifty-may-open-lower-on-oil-surge-middle-east-tensions-fed-fears-2923385-2026-06-08",
+      "headline": "Stock markets likely to fall today: 3 reasons whyGIFT Nifty futures were trading at 23,138 at 8:06 am IST, indicating that the Nifty 50 could open about 1% lower than its previous close of 23,366.70."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/commodities/story/oil-prices-rise-after-israel-strikes-lebanon-stoking-strait-of-hormuz-concerns-2923381-2026-06-08",
       "headline": "Crude oil rises over 3%. Is $100 a barrel back in sight?Brent crude rose 3.45% to $96.30 per barrel, while US benchmark WTI crude climbed 3.41% to $93.63 per barrel during trading as of 8:10 am. The sharp rebound erased most of Friday's losses, when oil prices had fallen on hopes that diplomatic efforts could ease tensions in the region."
@@ -59,49 +99,94 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/rbi-mpc-meeting-7-key-takeaways-on-repo-rate-inflation-growth-and-more-2922313-2026-06-05",
       "headline": "RBI MPC meeting: 7 key takeaways on repo rate, inflation, growth and moreThe Reserve Bank of India (RBI) has announced its latest monetary policy decisions, keeping the repo rate unchanged at 5.25% and maintaining a neutral stance. Here are seven key takeaways from the RBI's June MPC meeting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/rajesh-exports-shares-hit-second-straight-5-percent-lower-circuit-after-sebi-order-2922277-2026-06-05",
-      "headline": "Rajesh Exports shares hit 5% lower circuit for 2nd straight day after Sebi orderRajesh Exports shares hit the 5% lower circuit for a second straight session after Sebi's interim order. The sell-off reflects investor caution as the regulator examines alleged revenue inflation and orders a fresh forensic audit."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-keeps-repo-rate-unchanged-at-525-what-it-means-for-your-home-loan-and-emi-2922245-2026-06-05",
-      "headline": "RBI keeps repo rate unchanged at 5.25%: What it means for your home loan and EMIFor millions of home loan borrowers, the RBI's repo rate decision is closely watched because it can influence borrowing costs. With the central bank keeping the repo rate steady at 5.25%, should you expect any change in your monthly EMI?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-measures-to-boost-dollar-inflows-as-rupee-faces-pressure-2922261-2026-06-05",
-      "headline": "RBI rolls out multiple measures to attract more dollars amid rupee weaknessThe RBI has unveiled a package of bond, swap and deposit measures to draw more dollars into India while keeping the repo rate unchanged. The steps are aimed at easing foreign currency liquidity strains as oil prices rise and investor outflows weigh on the rupee."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/rbi-mpc-decision-west-asia-conflict-crude-oil-inflation-growth-forecast-projection-2922249-2026-06-05",
-      "headline": "Higher crude prices forcing a rethink on inflation and growth outlook, says RBIThe RBI kept the repo rate unchanged as Sanjay Malhotra warned that the West Asia conflict is lifting oil prices and disrupting supplies. The central bank has cut its growth forecast and raised its inflation outlook as cost pressures begin to build."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/government-issues-notification-granting-tax-relief-to-foreign-investors-on-bonds-2922247-2026-06-05",
-      "headline": "Centre exempts foreign investors from capital gains tax on govt bondsThe tax break is aimed at boosting foreign investment in government bonds, improving post-tax returns for overseas investors and helping attract more stable capital flows into India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-keeps-repo-rate-steady-at-525-for-4th-consecutive-time-2922232-2026-06-05",
-      "headline": "RBI keeps repo rate steady at 5.25%, reduces GDP growth projection for FY27All six members of the MPC voted unanimously to maintain the policy repo rate at 5.25%. The central bank also retained its \"neutral\" policy stance, signalling that future decisions will depend on incoming economic data and evolving global developments."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indusind-bank-pwc-report-rs-2200-crore-receivable-pool-profit-overstatement-2922217-2026-06-05",
-      "headline": "PwC review flags accounting irregularities in IndusInd Bank treasury operationsA confidential PwC review reportedly found that manual treasury entries at IndusInd Bank offset trading losses and created a Rs 2,201.76 crore receivable pool. The findings have raised fresh questions over hedging links, accounting treatment and controls around manual adjustments."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-200-points-higher-nifty-above-23400-investors-await-rbi-mpc-decision-2922214-2026-06-05",
-      "headline": "Markets open higher as investors await RBI rate decision; IT stocks lead gainsThe S&P BSE Sensex rose 191.96 points, or 0.26%, to 74,551.97 in early trade, while the NSE Nifty50 gained 39 points, or 0.17%, to 23,455.55."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/karuppu-on-ott-when-and-where-to-watch-suriya-and-trisha-krishnan-box-office-hit-2923498-2026-06-08",
+      "headline": "Karuppu on OTT: When and where to watch Suriya and Trisha's blockbuster film After breaking multiple box office records, Suriya and RJ Balaji's Karuppu is all set for its OTT debut. Following a successful theatrical run, the film is set to premiere on Prime Video in June."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/darpok-madrasi-man-r-madhavan-on-staying-loyal-to-wife-in-27-years-of-marriage-2923499-2026-06-08",
+      "headline": "'Darpok Madrasi man' R Madhavan on staying loyal to wife in 27 years of marriage R Madhavan has spoken about loyalty and trust in his marriage to Sarita. He said family values, openness and avoiding needless tests have shaped their relationship."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/bmc-mahesh-patil-suspended-in-habiba-jaffrey-rs-16-crore-bandra-fraud-case-2923479-2026-06-08",
+      "headline": "Javed Jaffrey's wife allegedly duped of Rs 16.24 crore, BMC official suspended The Assistant Municipal Commissioner of BMC, Mahesh Patil, has been suspended after Jaaved Jaaferi's wife Habiba Jaffrey accused him and others of cheating them in a Bandra redevelopment project."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swifts-courtside-chair-from-nba-playoff-game-hits-auction-block-2923482-2026-06-08",
+      "headline": "Taylor Swift's courtside chair from NBA playoff game hits auction block A courtside seat linked to Taylor Swift's appearance at the Eastern Conference Finals is now up for auction. The unusual piece of memorabilia is already drawing attention from fans and collectors alike."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-bts-clip-shows-the-scale-and-pressure-behind-geetu-mohandas-ambitious-film-2923444-2026-06-08",
+      "headline": "Toxic BTS clip shows the scale and pressure behind Geetu Mohandas' ambitious film A newly released behind-the-scenes video offers a rare look at Geetu Mohandas directing the ambitious film Toxic, revealing the scale, precision and intensity behind its large-scale action production."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/why-esha-deols-bed-is-covered-in-teddy-bears-after-dharmendras-death-2923466-2026-06-08",
+      "headline": "Why Esha Deol's bed is covered in teddy bears after Dharmendra's death Esha Deol shared why her bed is filled with teddy bears after the death of her father Dharmendra, saying they help her feel closer to him."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/jaya-bachchan-reacts-to-objectification-of-women-in-films-amid-janhvi-kapoor-peddi-row-2923458-2026-06-08",
+      "headline": "Jaya Bachchan reacts to objectification of women in films amid Janhvi's Peddi row Jaya Bachchan has spoken out against the objectification of women in films amid the Peddi controversy. Her remarks come as criticism mounts over Janhvi Kapoor's portrayal in the Ram Charan-starrer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ram-charan-buchi-babu-watch-peddi-amid-janhvi-row-internet-seeks-accountability-2923450-2026-06-08",
+      "headline": "Ram Charan, Buchi Babu watch Peddi amid Janhvi row, internet seeks accountability Ram Charan joined director Buchi Babu Sana for a surprise Peddi screening in Hyderabad. The visit has renewed scrutiny of the film as criticism over its portrayal of women continues."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/krrish-4-budget-rumours-rakesh-roshan-denies-rs-500-crore-demand-and-aditya-chopra-rift-2923452-2026-06-08",
+      "headline": "Rakesh Roshan shuts down reports of Hrithik's Rs 500 crore demand for Krrish 4 Rakesh Roshan has rejected reports that Hrithik Roshan sought a Rs 500 crore budget for Krrish 4 and denied any disagreement with Aditya Chopra."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/toy-story-5-trailer-woody-and-buzz-take-backseat-jessie-leads-a-new-adventure-2923436-2026-06-08",
+      "headline": "Toy Story 5 trailer: Woody and Buzz take backseat, Jessie leads a new adventure Toy Story 5 puts Jessie at the heart of a new adventure as the beloved cowgirl takes the lead. The film, releasing in India on June 19, 2026, explores playtime in an increasingly digital world."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sanjay-gupta-on-janhvi-kapoor-trolling-says-social-media-is-destroying-young-actors-2923415-2026-06-08",
+      "headline": "Amid Peddi row, Sanjay Gupta says social media is destroying young actors' careers Sanjay Gupta reacted indirectly to the trolling over controversial scenes in Ram Charan's Peddi. He said social media is becoming a ruthless force for actors whose careers have only just begun."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/belmont-cameli-steals-a-slice-of-the-kid-larois-spotlight-in-viral-concert-moment-2923413-2026-06-08",
+      "headline": "Actor Belmont Cameli brings Garrett Graham moves to Kid LAROI concert, fans lose it Belmont Cameli surprised fans at The Kid LAROI's Los Angeles concert by breaking out some familiar moves. The viral moment has Off Campus fans revisiting one scene in particular."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/hai-jawani-toh-ishq-hona-hai-box-office-opening-weekend-rs-24-crore-india-rs-37-30-crore-worldwide-2923402-2026-06-08",
+      "headline": "Hai Jawani Toh... box office: Weekend boost takes Varun's film to Rs 23 crore Varun Dhawan and David Dhawan's Hai Jawani Toh Ishq Hona Hai has held steady through its opening weekend. The film stayed ahead despite multiple releases, taking its worldwide gross to Rs 37.30 crore."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/bandar-box-office-collection-day-3-bobby-deol-film-earns-rs-1-crore-india-nett-rs-2-45-crore-2923393-2026-06-08",
+      "headline": "Bandar box office Day 3: Bobby Deol's film misses opening weekend rush Bobby Deol's Bandar posed a steady Sunday and took its India nett to Rs 2.45 crore. The film has drawn praise for its storytelling and Deol's performance despite a modest theatrical run."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-gauri-spratt-wedding-rakhee-gulzar-backs-marriage-at-60-2923390-2026-06-08",
+      "headline": "What's wrong with Aamir marrying at 60? Rakhee Gulzar questions ageist scrutiny Rakhee Gulzar has welcomed Aamir Khan's decision to marry Gauri Spratt on July 5, 2026. She said love should not be defined by age."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/jennifer-winget-gears-up-for-wedding-with-businessman-william-ishmael-report-2923388-2026-06-08",
+      "headline": "All about Jennifer Winget's wedding with Singapore businessman Ishmael Wedding bells may be on the horizon for actor Jennifer Winget. Fresh details about her relationship with businessman William Ishmael and their reported plans have emerged, giving fans plenty to talk about."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/tony-awards-2025-26-winners-ragtime-death-of-a-salesman-schmigadoon-shine-2923384-2026-06-08",
+      "headline": "Tony Awards 2025 winners: Ragtime, Death of a Salesman and Schmigadoon dominate The 79th Tony Awards honoured Broadway's top productions and performances at Radio City Music Hall. Ragtime, Arthur Miller's Death of a Salesman, Schmigadoon emerged top victors across several categories."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-box-office-day-4-ram-charan-film-wraps-up-opening-weekend-with-winning-ru-2923365-2026-06-08",
@@ -111,98 +196,53 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/spider-noir-nicolas-cage-spider-man-tom-holland-2922572-2026-06-08",
       "headline": "Explained: Why Nicolas Cage's Spider-Noir is distinct from Tom Holland's Spider-Man Moody noir and superhero thrills have made Spider-Noir a global rage. In India, many fans of Tom Holland's Spider-Man era are yet to notice the phenomenal show."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/lewis-hamilton-monaco-kiss-for-kim-kardashian-steals-the-spotlight-2923356-2026-06-08",
-      "headline": "Lewis Hamilton's Monaco kiss for Kim Kardashian steals the spotlight Lewis Hamilton and Kim Kardashian turned heads at the Monaco Grand Prix after a public display of affection sparked fresh buzz. The Ferrari star later had plenty to say about her support."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/screams-tears-hugs-taylor-lautner-baby-reveal-moment-pure-joy-watch-2923353-2026-06-08",
-      "headline": "Screams, tears and hugs: Taylor Lautner's baby reveal moment is pure joy. Watch Taylor Lautner's reaction to learning the gender of his baby is stealing the spotlight. The actor and wife Tay Lautner shared their emotional gender reveal, but it was one heartfelt confession afterwards that had fans talking."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/actor-salim-kumars-son-chandu-asks-paparazzi-to-back-off-at-fathers-funeral-2923336-2026-06-07",
-      "headline": "Actor Salim Kumar's son Chandu asks paparazzi to back off at father's funeral Malayalam actor Salim Kumar was cremated with State honours at his residence in Ernakulam on Sunday. During the funeral, his son Chandu asked paparazzi to back off as the family performed the last rites."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/ar-rahman-honours-bsf-personnel-with-special-performance-at-attari-border-watch-2923318-2026-06-07",
-      "headline": "AR Rahman honours BSF personnel with special performance at Attari Border. Watch AR Rahman performed at the Attari Border on June 7 during Jai Ho \u2013 A Tribute to the Bravehearts, a special event honouring BSF personnel. Organised by the team of Main Vaapas Aaunga, the programme also featured songs from the upcoming Imtiaz Ali film."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-calls-nurses-the-most-sexualised-says-they-deserve-respect-2923295-2026-06-07",
-      "headline": "Kangana Ranaut highlights sexualisation of nurses, calls for greater respect Kangana Ranaut said nurses are \"the most sexualised\" and deserve more respect for their contribution to healthcare. The actor also highlighted the challenges faced by the profession, including long hours, low pay and a lack of recognition."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/aamir-khan-to-celebrate-lagaans-silver-jubilee-with-grand-reunion-report-2923280-2026-06-07",
-      "headline": "Aamir Khan to celebrate Lagaan's silver jubilee with grand reunion: Report Aamir Khan is reportedly hosting a grand reunion for the cast and crew of Lagaan as the Oscar-nominated film completes 25 years."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/peddi-controversy-nithya-menen-backs-janhvi-kapoor-opposes-objectification-2923274-2026-06-07",
-      "headline": "Janhvi Kapoor's Peddi row: Nithya Menen urges actors to set boundaries on screen Actor Nithya Menen joined the Peddi debate, backing Janhvi Kapoor amid criticism over the film's portrayal of women."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/steven-spielberg-cheers-obsession-backrooms-for-low-budget-wins-2923264-2026-06-07",
-      "headline": "Steven Spielberg cheers Obsession, Backrooms for low-budget wins Steven Spielberg has praised the box-office success of indie horror films Obsession and Backrooms. He gave a shout-out to the young filmmakers for achieving impressive results."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/varun-dhawan-on-salman-khan-late-night-posts-authentic-self-2923261-2026-06-07",
-      "headline": "Varun Dhawan on Salman Khan's late-night unfiltered posts: He's in another zone Varun Dhawan said Salman Khan's late-night social media posts reflect his authentic personality. He said fame can be lonely for actors and stressed staying true to oneself."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/imtiaz-ali-recalls-being-abducted-from-delhi-college-hostel-over-political-dispute-2923250-2026-06-07",
-      "headline": "Imtiaz Ali recalls being abducted from Delhi college hostel over political dispute Imtiaz Ali recalled a shocking incident from his college days when he was abducted from his Delhi hostel after a dispute over a political poster."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/obsession-ram-gopal-varma-praise-horror-film-big-budget-theatre-myth-2923229-2026-06-07",
-      "headline": "RGV reviews Obsession: The Rs 7 crore film that rewrote rules of theatrical success Ram Gopal Varma has praised the Hollywood film Obsession, saying its Rs 7 crore budget proves that theatrical success does not depend on big stars or lavish productions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/teach-you-a-lesson-review-a-flawed-but-fascinating-case-for-intervention-2923235-2026-06-07",
-      "headline": "Teach You a Lesson review: A flawed but fascinating case for interventionRelease Date:Fri Jun 05, 2026 Teach You a Lesson uses a provocative premise to explore bullying, institutional failure and accountability in schools, delivering a gripping drama that asks difficult questions about modern education."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/nag-ashwin-confirms-kalki-2-shoot-to-resume-in-july-director-promises-rapid-pace-2923231-2026-06-07",
-      "headline": "Director Nag Ashwin shares new update on Kalki 2 shoot, promises rapid pace Filmmaker Nag Ashwin has shared a major update on the Kalki 2898 AD sequel. With filming set to resume soon, new details have emerged about the cast, story and production plans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shaktiman-casting-row-actor-lalit-parimoo-reacts-to-mukesh-khanna-rejecting-ranveer-singh-2923216-2026-06-07",
-      "headline": "Shaktimaan casting row: Actor Lalit Parimoo reacts to Mukesh Khanna rejecting Ranveer Lalit Parimoo has reacted to Mukesh Khanna's continued opposition to Ranveer Singh playing Shaktimaan. He said that publicity-driven narratives are common in the entertainment industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoors-make-up-artist-weighs-in-on-peddi-row-2923183-2026-06-07",
-      "headline": "Easy to blame the actress: Janhvi Kapoor's make-up artist weighs in on Peddi row The debate around Janhvi Kapoor's role in Peddi has intensified after a member of her team shared claims about what happened behind the scenes. Here's what sparked the latest discussion."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jr-ntr-bakes-cookies-for-young-fans-ahead-of-dragon-release-2923184-2026-06-07",
-      "headline": "Jr NTR's first baking attempt for two little fans wins hearts online Jr NTR won hearts after sharing a video of himself baking cookies for two young fans and personally having them delivered to them. The thoughtful gesture quickly went viral, with fans praising the actor's kindness."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranveer-singhs-father-thanked-poonam-dhillon-for-backing-him-amid-don-3-row-2923148-2026-06-07",
-      "headline": "Ranveer Singh's father thanked Poonam Dhillon for backing him amid Don 3 row A conversation between Ranveer Singh's father and Poonam Dhillon has shed new light on the Don 3 controversy. Here's what was said after the FWICE directive was withdrawn."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/israel-iran-conflict-tehran-blasts-israeli-strikes-military-targets-2923368-2026-06-08",
-      "headline": "Israeli missiles hit Iran in retaliatory strike, 1st such attacks since April truce Live updatesIsrael said it had struck military targets in Iran after loud explosions were heard across Tehran and several other cities. The attacks came as Tehran and Tel Aviv traded threats, and despite US President Donald Trump urging Israeli Prime Minister Benjamin Netanyahu not to retaliate against Iranian strikes, insisting that he \"calls the shots.\""
+      "url": "https://www.indiatoday.in/india/story/tmcs-sukhendu-sekhar-ray-quits-party-resigns-as-rajya-sabha-mp-2923451-2026-06-08",
+      "headline": "Sukhendu Ray quits Trinamool; 14 party MPs meet Suvendu in new trouble for MamataAs Mamata Banerjee seeks to retain her bargaining power at the INDIA bloc meeting today, her leverage appears to be rapidly diminishing following the resignation of the party's Rajya Sabha chief whip, Sukhendu Sekhar Roy, and his subsequent meeting with several TMC MPs."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-us-could-finalise-trade-deal-by-july-says-commerce-minister-piyush-goyal-2923502-2026-06-08",
+      "headline": "India, US could finalise trade deal by July, says Commerce Minister Piyush GoyalIndia, US could finalise trade deal by July, says Commerce Minister Piyush Goyal"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/northern-lights-india-tonight-aurora-visible-cities-solar-storm-cme-ladakh-hanle-2923417-2026-06-08",
+      "headline": "These Indian cities could see auroras as solar storm hits Earth tonightThe sky over India is about to do something extraordinary. A massive solar storm is hitting Earth tonight, and auroras, popularly known as northern lights, are closer to home than you ever imagined. Here is everything you need to know before midnight."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-bloc-meeting-delhi-live-updates-rahul-gandhi-mamata-banerjee-akhilesh-yadav-tmc-dmk-aap-2923430-2026-06-08",
+      "headline": "Live: Mallikarjun Kharge slams government over SIR, economy at INDIA bloc meetingINDIA Bloc Meet Live Updates: The opposition INDIA bloc is holding a key strategy meeting in New Delhi on Monday, bringing together leaders from 23 parties amid questions over alliance unity following recent electoral setbacks and tensions among some partners. Congress president Mallikarjun Kharge, Rahul Gandhi, Sonia Gandhi, Mamata Banerjee, Abhishek Banerjee, Akhilesh Yadav, Tejashwi Yadav, Supriya Sule, Omar Abdullah, Mehbooba Mufti, Vaiko, John Brittas and several other opposition leaders are attending the meeting at the Constitution Club, while Shiv Sena (UBT) chief Uddhav Thackeray is expected to join virtually. The DMK has stayed away from the conclave despite outreach by Trinamool Congress and the Samajwadi Party, while the AAP has distanced itself from the alliance. Sources said the opposition is expected to discuss issues including the Special Intensive Revision (SIR) of electoral rolls, paper leaks, alleged crony capitalism, attacks on non-NDA state governments, atrocities against marginalised communities and the Centre's foreign policy. The INDIA bloc is scheduled to address a joint press conference at 2.30 pm. Stay tuned to indiatoday.in for the latest updates."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/babur-invasion-india-rich-mughal-timurid-rule-economic-impact-gdp-debate-babur-wealth-extraction-essay-2923432-2026-06-08",
+      "headline": "Babur's sultanate: Parasite on a prosperous civilisation?India was already one of the world's richest civilisations when Babur arrived in 1526. Five hundred years later, the question isn't about imperial splendour during the Timurid rule of Hindustan, but whether they extracted more wealth than they created."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/tmc-leader-and-abhishek-banerjee-aide-jahangir-pushpa-khan-arrested-near-nepal-border-after-weeks-in-hiding-2923429-2026-06-08",
+      "headline": "TMC's Jahangir 'Pushpa' Khan arrested near Nepal border after weeks in hidingJahangir Khan, accused in multiple cases including alleged EVM tampering during the Bengal Assembly elections, was arrested after weeks on the run while trying to flee India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/information/story/indian-railways-upgraded-reservation-system-rollout-from-august-2923424-2026-06-08",
+      "headline": "Indian Railways to roll out upgraded reservation system from AugustIndian Railways will begin shifting trains to its upgraded Passenger Reservation System from August. The new platform brings better booking capacity, AI-powered waitlist predictions and a smoother ticket booking experience for passengers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/sonam-wangchuk-kargil-war-hero-ladakh-scouts-climate-activist-delhi-protest-jantar-mantar-operation-vijay-2922611-2026-06-08",
+      "headline": "Sonam Wangchuk from Ladakh. The lion, not the cockroachMany know Sonam Wangchuk, the climate activist and educationist, who backed the Cockroach Janta Party protest at Jantar Mantar. But not many know the other Sonam Wangchuk, who's also from Ladakh. Colonel Sonam Wangchuk, the 'Lion of Ladakh', fought in the icy heights during the 1999 Kargil War."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/philippines-earthquake-videos-mindanao-damage-tsunami-alert-2923446-2026-06-08",
+      "headline": "Watch: Buildings collapse, streets shake as powerful quake strikes PhilippinesViral videos showed the southern Philippines earthquake shaking cities, collapsing buildings and driving seawater inland. The footage underscored the scale of damage, panic and tsunami fears as authorities issued alerts."
     },
     {
       "sentiment": "negative",
@@ -211,13 +251,43 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-bloc-meeting-delhi-opposition-allies-strategy-unity-tensions-2923347-2026-06-08",
-      "headline": "DMK no longer an ally, TMC out of office: INDIA bloc faces toughest test todayLeaders of 23 opposition parties are set to meet in New Delhi today to review strategy, project unity and address differences. The gathering will test the INDIA bloc's cohesion as it plans for state contests and the 2029 Lok Sabha polls."
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-strait-of-hormuz-middle-east-conlfict-khamenei-trump-ceasefire-lebanon-hezbollah-tensions-2923350-2026-06-08",
+      "headline": "Live: Iran says US responsible for ceasefire breaches, cites Israeli attacksIsrael-Iran War Live Updates: The Israel-Iran conflict has entered a dangerous new phase, with both sides exchanging attacks across multiple fronts. Israel says it carried out fresh strikes on military targets in western and central Iran, while explosions were reported in Tehran, Tabriz and Isfahan. Iran has reportedly fired missiles at Israel for the first time since the April cease-fire, signalling a sharp escalation in hostilities. The tensions have also spilled beyond the two countries, with reports of Israeli strikes in southern Lebanon and Iranian military action in northern Iraq, raising fears of a wider regional conflict. Stay with IndiaToday.in for latest and live updates-"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-t20-selection-ipl-2026-2923126-2026-06-08",
-      "headline": "Vaibhav Sooryavanshi and the summer of suspended disbeliefHandcrafted ByOur Editors In the summer of 2026, a boy from Bihar walked to the crease and gave Indian cricket back something it had quietly lost: the pure, uncomplicated joy of watching without needing to explain why."
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-ug-re-exam-question-paper-setters-to-remain-in-lockdown-until-june-21-2923383-2026-06-08",
+      "headline": "NEET retest paper setters under lockdown until June 21Ahead of the NEET-UG 2026 re-examination, paper setters, moderators and translators have been moved to a secure undisclosed facility under lockdown. The extraordinary step reflects efforts to prevent another leak scare and rebuild trust after the cancelled May exam."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/up-son-in-law-marries-mother-in-law-video-of-kanpur-court-ceremony-goes-viral-2923459-2026-06-08",
+      "headline": "UP man marries mother-in-law, video of court ceremony goes viralA man and his mother-in-law allegedly got married in a court ceremony in Uttar Pradesh's Kanpur."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-test-debutant-manav-suthar-claims-6-33-enforces-follow-on-2923449-2026-06-08",
+      "headline": "Manav Suthar becomes 2nd Indian this century to pick 5 wickets on Test debutIndia's debutant left-arm spinner ripped through Afghanistan with 6/33 and helped enforce the follow-on. The spell, backed by a handy 28, put him among India's best Test debutants."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-price-today-silver-rate-fall-reason-mcx-fall-as-us-jobs-data-fuels-fed-hike-fears-2923435-2026-06-08",
+      "headline": "Gold falls by Rs 1,800, silver crashes Rs 6,400: Why are precious metals falling?Gold and silver extended losses on Monday as stronger US jobs data altered rate expectations. The slide deepened as higher Treasury yields, Middle East tensions and inflation worries weighed on bullion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/praggnanandhaa-norway-chess-winner-cm-vijay-rs-50-lakh-chennai-2923465-2026-06-08",
+      "headline": "CM Vijay plays chess with Praggnanandhaa, impresses Norway Chess championTamil Nadu Chief Minister C Joseph Vijay felicitated R Praggnanandhaa in Chennai, awarded him Rs 50 lakh and played an impromptu game of chess. The meeting followed the grandmaster's historic Norway Chess title win, with Praggnanandhaa saying he was surprised by the Chief Minister's skill."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/jaya-bachchan-reacts-to-objectification-of-women-in-films-amid-janhvi-kapoor-peddi-row-2923458-2026-06-08",
+      "headline": "Jaya Bachchan reacts to objectification of women in films amid Janhvi's Peddi rowJaya Bachchan has spoken out against the objectification of women in films amid the Peddi controversy. Her remarks come as criticism mounts over Janhvi Kapoor's portrayal in the Ram Charan-starrer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/no-invite-yet-for-tvk-to-india-bloc-meet-congress-says-participation-only-for-parties-with-mps-2923395-2026-06-08",
+      "headline": "Vijay's TVK not invited to today's INDIA bloc meet, Congress explains whyAccording to sources, there is still no clarity on whether TVK will attend the meeting at Delhi's Constitution Club, and a decision on inviting actor-turned-politician Vijay's party is likely to be taken later today. However, the Congress, TVK's ally in Tamil Nadu, said that parties without MPs are not invited to attend the meeting."
     },
     {
       "sentiment": "positive",
@@ -226,83 +296,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-live-updates-strait-of-hormuz-middle-east-conlfict-khamenei-trump-ceasefire-lebanon-hezbollah-tensions-2923350-2026-06-08",
-      "headline": "Live: Israel preparing for fresh Iranian missile attack, report saysIsrael-Iran War Live Updates: The Israel-Iran conflict has entered a dangerous new phase, with both sides exchanging attacks across multiple fronts. Israel says it carried out fresh strikes on military targets in western and central Iran, while explosions were reported in Tehran, Tabriz and Isfahan. Iran has reportedly fired missiles at Israel for the first time since the April cease-fire, signalling a sharp escalation in hostilities. The tensions have also spilled beyond the two countries, with reports of Israeli strikes in southern Lebanon and Iranian military action in northern Iraq, raising fears of a wider regional conflict. Stay with IndiaToday.in for latest and live updates-"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/french-open-2026-alexander-zverev-first-title-roland-garros-redemption-2923359-2026-06-08",
-      "headline": "Alexander Zverev leaves painful past behind, makes French Open his happy placeFrench Open 2026: Alexander Zverev has endured a difficult history at Roland Garros, including a serious injury in 2022 and a defeat in the 2024 final. But on Sunday, the German finally turned the page in Paris, capturing his first Grand Slam title and ending a long wait."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/dominican-republic-private-jet-crash-la-romana-emergency-landing-two-crew-killed-2923377-2026-06-08",
-      "headline": "Video: Private jet crashes, bursts into flames during emergency landing; 2 deadA routine emergency landing attempt ended in tragedy when a private jet crashed near an international airport in the Dominican Republic. The pilot and co-pilot did not survive, raising questions about what went wrong."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/trending-news/story/at-26-man-turned-his-iit-setback-into-a-seven-figure-salary-and-a-bmw-for-dad-2923382-2026-06-08",
       "headline": "At 26, man turned his IIT setback into a seven-figure salary and a BMW for dadAnkur Warikoo has recounted how Shaurya Shikhar went from having an IIT-JEE setback to buying his father a Rs 55 lakh BMW."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-iran-nuclear-deal-netanyahu-must-accept-pact-despite-israel-iran-escalation-2923352-2026-06-08",
-      "headline": "I call the shots: Trump says Netanyahu must accept Iran dealUS President Donald Trump said Benjamin Netanyahu would have \"no choice\" but to accept a US-Iran nuclear deal, insisting that he \"calls the shots\" amid rising tensions after Iran launched ballistic missiles at Israel following Israeli strikes on Beirut."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/christian-eriksen-denmark-collapses-pre-world-cup-friendly-abandoned-2923346-2026-06-07",
-      "headline": "Christian Eriksen collapses on pitch again, five years after cardiac arrestChristian Eriksen sparked fresh concern on Sunday after the Denmark midfielder collapsed on the pitch during an international friendly against Ukraine, forcing the match to be abandoned."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-box-office-day-4-ram-charan-film-wraps-up-opening-weekend-with-winning-ru-2923365-2026-06-08",
-      "headline": "Peddi box office day 4: Ram Charan film wraps up opening weekend with winning runActors Ram Charan and Janhvi Kapoor's Peddi continues its strong box office run with a Day 4 boost. The film has crossed a major global milestone."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/lewis-hamilton-monaco-kiss-for-kim-kardashian-steals-the-spotlight-2923356-2026-06-08",
-      "headline": "Lewis Hamilton's Monaco kiss for Kim Kardashian steals the spotlightLewis Hamilton and Kim Kardashian turned heads at the Monaco Grand Prix after a public display of affection sparked fresh buzz. The Ferrari star later had plenty to say about her support."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/el-nino-2026-cities-rainfall-change-india-monsoon-below-normal-forecast-2923200-2026-06-07",
-      "headline": "El Nino effect: These cities will see dramatic changes in rain patternsA strong El Nino is building in the Pacific for June to August 2026, and the WMO expects it to reshape rainfall across the world's cities. From Delhi and Sydney to Johannesburg and the Ecuador coast, here is who faces drought and who faces downpours."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-deportation-4800-illegal-immigrants-sent-bangladesh-836-awaiting-repatriation-cm-suvendu-adhikari-2923372-2026-06-08",
-      "headline": "4,800 illegal immigrants sent to Bangladesh, 836 await deportation: Bengal CMThe chief minister further alleged that demographic changes in the state had become a major political issue and said infiltration from Bangladesh was a key plank of the BJP's successful campaign in the recent Assembly elections."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/up-anti-conversion-case-chandni-qureshi-father-arrested-shamli-2923281-2026-06-07",
-      "headline": "UP woman befriends trader's son, shows Pak cleric's videos, converts himUP Police have arrested a physiotherapist and her father in connection with allegations that a Shamli businessman's son was coerced into changing his religion and identity as part of an alleged conspiracy to take control over the family's property."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cjp-cockroach-janta-party-protest-jantar-mantar-sonam-wangchuk-abhijeet-dipke-dharmendra-pradhan-2923061-2026-06-07",
-      "headline": "We went to cockroach party's Jantar Mantar protest. This is what we sawHundreds of \"cockroaches\" packed Jantar Mantar to demand Education minister Dharmendra Pradhan's resignation. Cockroach Janta Party founder, Abhijeet Dipke, got them to Jantar Mantar. But it was educator-activist Sonam Wangchuk who turned a scattered gathering into an attentive audience."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-techie-drives-rapido-on-weekends-despite-earning-a-six-figure-salary-2923196-2026-06-07",
-      "headline": "Bengaluru techie drives Rapido on weekends despite earning a six-figure salaryA Rapido ride in Bengaluru led to a conversation between a passenger and a software engineer who drives on weekends despite earning a decent salary."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/earthquake-of-82-magnitude-hit-mindanao-in-the-philippines-tsunami-warning-issued-2923355-2026-06-08",
-      "headline": "Powerful 7.8-magnitude earthquake strikes Philippines, tsunami warning issuedA powerful earthquake off Mindanao sent residents rushing to safety, knocked out power and communications, and triggered tsunami alerts across parts of Asia. Authorities fear aftershocks and damage assessments are still underway."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/air-india-planes-damaged-delhi-airport-strong-winds-ground-equipment-2923345-2026-06-07",
-      "headline": "Three Air India aircraft damaged as storm sweeps Delhi airportThree Air India aircraft parked at Delhi Airport's Terminal 2 were damaged on Sunday after strong winds and rain caused ground support equipment to collide with them."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/solar-storm-monday-june-8-2026-aurora-nasa-alert-geomagnetic-storm-earth-coronal-mass-ejection-sun-aurora-borealis-2923269-2026-06-07",
-      "headline": "Massive Sun explosion to hit Earth today, auroras expected in IndiaA massive solar eruption has launched a fast coronal mass ejection towards Earth. It is arriving today. Nasa has issued a G3 geomagnetic storm watch, with auroras possible across northern India, Europe, and Australia."
+      "url": "https://www.indiatoday.in/trending-news/story/boy-waves-at-rahul-gandhi-during-birthday-lunch-gets-a-surprise-in-return-from-congress-leader-2923442-2026-06-08",
+      "headline": "Boy waves at Rahul Gandhi during birthday lunch, gets a surprise in returnIn a post on X that has now gone viral, Dr SJT Kazmi shared a photograph of his son posing with Rahul Gandhi at a restaurant."
     },
     {
       "sentiment": "positive",
@@ -310,21 +310,56 @@
       "headline": "How Bengal's Bapuji cake is still popular with GenZ and millennials alikeTrends may come and go, but Bapuji Cake's foundation remains unchanged. As the bakery's owner Amitava Jana said during an exclusive conversation, the beloved brand continues to be guided by three enduring values \u2014 humanity, loyalty and ethics."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/gujarat/story/vadodara-fake-call-centre-bust-web-series-inspired-scam-targeted-us-citizens-2923362-2026-06-08",
-      "headline": "Dark web contacts, fluent English: How a gang of four duped US citizensPolice in Vadodara have busted an alleged fake call centre that targeted US citizens with bogus loan approvals. Investigators say the accused copied methods shown in web series and are tracing the scale of the fraud."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/cbse-re-evaluation-over-16-lakh-students-seek-verification-re-evaluation-for-38-lakh-answer-sheets-2923460-2026-06-08",
+      "headline": "CBSE rejects portal glitch claims, says over 3.8 lakh answer sheet requests filedCBSE has rejected claims of glitches in its post-result services portal, saying the system functioned smoothly throughout the verification and re-evaluation process. The board added that more than 1.6 lakh students submitted requests for over 3.8 lakh answer sheets."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ritabrata-banerjee-tmc-split-standing-ovation-abhishek-banerjee-allegation-2923299-2026-06-07",
-      "headline": "Asked to give standing ovation to Abhishek Banerjee: TMC rebel airs dirty laundryRebel TMC MLA Ritabrata Banerjee claimed that at a post-poll meeting following the party's recent electoral setback, a resolution was passed directing legislators to give a standing ovation to Abhishek Banerjee."
+      "url": "https://www.indiatoday.in/science/story/el-nino-2026-cities-rainfall-change-india-monsoon-below-normal-forecast-2923200-2026-06-07",
+      "headline": "El Nino effect: These cities will see dramatic changes in rain patternsA strong El Nino is building in the Pacific for June to August 2026, and the WMO expects it to reshape rainfall across the world's cities. From Delhi and Sydney to Johannesburg and the Ecuador coast, here is who faces drought and who faces downpours."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-harmanpreet-kaur-retirement-question-india-captain-2923475-2026-06-08",
+      "headline": "India captain snaps back at reporter over retirement question at Women's T20 WC Harmanpreet Kaur brushed aside retirement talk with a joke at a pre-tournament captains' media session. The exchange kept the focus on India's T20 World Cup build-up and the wider lift success has given women's cricket at home."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/praggnanandhaa-norway-chess-winner-cm-vijay-rs-50-lakh-chennai-2923465-2026-06-08",
+      "headline": "CM Vijay plays chess with Praggnanandhaa, impresses Norway Chess champion Tamil Nadu Chief Minister C Joseph Vijay felicitated R Praggnanandhaa in Chennai, awarded him Rs 50 lakh and played an impromptu game of chess. The meeting followed the grandmaster's historic Norway Chess title win, with Praggnanandhaa saying he was surprised by the Chief Minister's skill."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-test-debutant-manav-suthar-claims-6-33-enforces-follow-on-2923449-2026-06-08",
+      "headline": "Manav Suthar becomes 2nd Indian this century to pick 5 wickets on Test debut India's debutant left-arm spinner ripped through Afghanistan with 6/33 and helped enforce the follow-on. The spell, backed by a handy 28, put him among India's best Test debutants."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-sourav-ganguly-kabuni-event-2923453-2026-06-08",
+      "headline": "Let Sooryavanshi be, don't expect the world of him: Sourav Ganguly Former India captain Sourav Ganguly has asked the world to temper his expectations ahead of Vaibhav Sooryavanshi potential India debut. Ganguly has said that playing for India will be different from playing in the IPL."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/french-open-2026-final-flavio-cobolli-thanks-himself-after-loss-to-alexander-zverev-2923400-2026-06-08",
+      "headline": "Flavio Cobolli follows Andreeva's example, thanks himself after French Open final French Open 2026: Flavio Cobolli thanked himself and praised Alexander Zverev after a five-set French Open final defeat. The loss ended his title bid but confirmed a breakthrough fortnight that changed his standing in the game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/alexander-zverev-first-grand-slam-roland-garros-final-2923397-2026-06-08",
+      "headline": "In Roland Garros, Zverev finds freedom in maiden Grand Slam win Germany's Alexander Zverev finally won his maiden Grand Slam. Playing against Italy's Flavio Cobolli, Zverev finally found the freedom that he had been looking for."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/norway-chess-2026-praggnanandhaa-title-mothers-advice-carlsen-twice-2923366-2026-06-08",
+      "headline": "Why Praggnanandhaa's win in Norway Chess 2026 brings back belief of good times in Indian Chess? Norway Chess 2026: Praggnanandhaa created history when he won the Norway Chess 2026 event in grand style. Not only did he become the first Indian to win the prestigious tournament, he also defeated Magnus Carlsen in his sentinel twice and that deserves a special mention in the annals of chess."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-only-test-match-live-score-ind-vs-afg-day-3-2923363-2026-06-08",
-      "headline": "Only Test, Day 3 Live: Manav Suthar eyes five as Afghanistan in trouble India (IND) vs Afghanistan (AFG) Only Test Live Score and Updates, Day 3: AFG (113/5 in 39.5 ovs) trailing by 451 runs. Manav Suthar impressed in his first outing with the ball, taking three wickets to give India the early breakthroughs to keep them well ahead at the end of the second day's play."
+      "headline": "Only Test, Day 3 Live: Kuldeep and Washington strike to jolt Afghanistan India (IND) vs Afghanistan (AFG) Only Test Live Score and Updates, Day 3: AFG (152, 87/3) trail India by 324 runs. After Manav Suthar's exceptional performance helped India enforce follow-on, on Afghanistan. India have started to chip away wickets closing on a massive win."
     },
     {
       "sentiment": "positive",
@@ -344,37 +379,37 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-neymar-brazil-final-shot-ancelotti-selection-debate-2923128-2026-06-08",
-      "headline": "Neymar's last dance: Final shot at redemption or a farewell to Joga Bonito? FIFA World Cup 2026: With injuries recurring, Brazil's decision to bank on Neymar for what could be his final World Cup has reopened the old argument about promise, decline and necessity. Can Carlo Ancelotti's call turn a fading icon into the centre of Brazil's latest reckoning with hope and history?"
+      "headline": "Neymar's last dance: Final shot at redemption or a farewell to Joga Bonito?FIFA World Cup 2026: With injuries recurring, Brazil's decision to bank on Neymar for what could be his final World Cup has reopened the old argument about promise, decline and necessity. Can Carlo Ancelotti's call turn a fading icon into the centre of Brazil's latest reckoning with hope and history?"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/christian-eriksen-denmark-collapses-pre-world-cup-friendly-abandoned-2923346-2026-06-07",
-      "headline": "Christian Eriksen collapses on pitch again, five years after cardiac arrest Christian Eriksen sparked fresh concern on Sunday after the Denmark midfielder collapsed on the pitch during an international friendly against Ukraine, forcing the match to be abandoned."
+      "headline": "Christian Eriksen collapses on pitch again, five years after cardiac arrestChristian Eriksen sparked fresh concern on Sunday after the Denmark midfielder collapsed on the pitch during an international friendly against Ukraine, forcing the match to be abandoned."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/alexander-zverev-breaks-down-in-tears-after-maiden-grand-slam-win-french-open-2923343-2026-06-07",
-      "headline": "Watch: Zverev breaks down in tears after winning maiden Grand Slam at French Open Years of near-misses, injury setbacks and Grand Slam heartbreak finally gave way to tears of joy as Alexander Zverev defeated Flavio Cobolli on Sunday to win the French Open and claim the first Major title of his career."
+      "headline": "Watch: Zverev breaks down in tears after winning maiden Grand Slam at French OpenYears of near-misses, injury setbacks and Grand Slam heartbreak finally gave way to tears of joy as Alexander Zverev defeated Flavio Cobolli on Sunday to win the French Open and claim the first Major title of his career."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/french-open-2026-final-alexander-zverev-beats-flavio-cobolli-wins-title-2923265-2026-06-07",
-      "headline": "Fourth time lucky: Alexander Zverev breaks Grand Slam curse with French Open title French Open 2026: Alexander Zverev had lost three Grand Slam finals earlier, but on Sunday, the German ended the streak with the first major of his career. On Sunday, the World No.3 took over four hours to beat Italy's Flavio Cobolli in a thrilling five-setter on Centre Court."
+      "headline": "Fourth time lucky: Alexander Zverev breaks Grand Slam curse with French Open titleFrench Open 2026: Alexander Zverev had lost three Grand Slam finals earlier, but on Sunday, the German ended the streak with the first major of his career. On Sunday, the World No.3 took over four hours to beat Italy's Flavio Cobolli in a thrilling five-setter on Centre Court."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/mondo-duplantis-first-defeat-35-months-stockholm-diamond-league-2923330-2026-06-07",
-      "headline": "Pole vault king Mondo Duplantis suffers his first loss in nearly three years Olympic champion Armand 'Mondo' Duplantis suffered his first defeat in 35 months after Australia's Kurtis Marschall stunned the home crowd to win the pole vault competition at the Stockholm Diamond League."
+      "headline": "Pole vault king Mondo Duplantis suffers his first loss in nearly three yearsOlympic champion Armand 'Mondo' Duplantis suffered his first defeat in 35 months after Australia's Kurtis Marschall stunned the home crowd to win the pole vault competition at the Stockholm Diamond League."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/manchester-united-linked-ederson-brazil-world-cup-call-up-wesley-injury-2923327-2026-06-07",
-      "headline": "Brazil call up Manchester United-linked Ederson after Wesley injury Brazil have called up Atalanta midfielder Ederson to replace injured defender Wesley in their World Cup squad, with the late change offering Carlo Ancelotti an additional midfield option ahead of the tournament."
+      "headline": "Brazil call up Manchester United-linked Ederson after Wesley injuryBrazil have called up Atalanta midfielder Ederson to replace injured defender Wesley in their World Cup squad, with the late change offering Carlo Ancelotti an additional midfield option ahead of the tournament."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/formula-one/story/kimi-antonelli-monaco-grand-prix-youngest-winner-five-consecutive-wins-2923314-2026-06-07",
-      "headline": "Kimi Antonelli makes it five wins in a row, becomes youngest to win Monaco GP Kimi Antonelli became the youngest Monaco Grand Prix winner after overcoming a late red-flag restart to secure his fifth consecutive Formula One victory and extend his championship lead."
+      "headline": "Kimi Antonelli makes it five wins in a row, becomes youngest to win Monaco GPKimi Antonelli became the youngest Monaco Grand Prix winner after overcoming a late red-flag restart to secure his fifth consecutive Formula One victory and extend his championship lead."
     },
     {
       "sentiment": "positive",
@@ -440,41 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-test-day-2-report-highlights-manav-suthar-2923246-2026-06-07",
       "headline": "India firm grip on one-off Test in Mullanpur despite spirited Afghan fightbackIndia tightened their grip on the one-off Test against Afghanistan after posting 564/8 declared and reducing the visitors to a precarious position by stumps on Day 2. Debutant spinner Manav Suthar starred with the ball and picked up three wickets on Day 2."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-india-t20-captain-will-not-change-personality-first-reaction-2923237-2026-06-07",
-      "headline": "Shreyas Iyer's bold first words as India captain: Won't be under anyone's shadowShreyas Iyer has embraced the challenge of becoming India's new T20I captain, but insists the leadership role will not change who he is. The Mumbai batter says he intends to stay true to his personality and lead on his own terms."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-2026-group-a-india-australia-south-africa-preview-2923020-2026-06-07",
-      "headline": "Group A preview: India face tricky test in three-way battleWomen's T20 World Cup 2026: Group A features a high-stakes battle among six-time champions Australia, India and South Africa, alongside Pakistan, Bangladesh and debutants Netherlands."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-manav-suthar-test-debut-2923212-2026-06-07",
-      "headline": "Spinner Manav Suthar strikes in first over on Test debutIndia debutant Manav Suthar enjoyed a dream start to his Test career, claiming his maiden wicket in his very first over against Afghanistan. The left-arm spinner was India's standout bowler on Day 2 of the one-off Test in Mullanpur."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-mbappe-haaland-senegal-france-norway-group-i-preview-2923170-2026-06-07",
-      "headline": "FIFA World Cup Group I Preview: Will Africa's elite outshine Mbappe vs HaalandGroup I preview: World Cup heavyweights France and a historic Senegal side collision in a fascinating section, while an explosive Norway team and stubborn Iraq look to cause ultimate chaos."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-test-cricket-red-ball-india-call-up-ready-approach-2923178-2026-06-07",
-      "headline": "Sooryavanshi ready for Test cricket: People know my T20 side, not red-ballVaibhav Sooryavanshi has moved quickly to dismiss suggestions that he is only built for T20 cricket. The teenage batting sensation says Test cricket remains a major ambition and insists he has the game, temperament and experience to succeed across all three formats."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/praggnanandhaa-norway-chess-magnus-carlsen-comparison-2923179-2026-06-07",
-      "headline": "Praggnanandhaa is more dangerous than Magnus Carlsen: GM ThipsayRameshbabu Praggnanandhaa is currently a more dangerous player than World No. 1 Magnus Carlsen, according to veteran Grandmaster Pravin Thipsay. Pragg recently beat Carlsen twice en route to win Norway Chess tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/prime-minister-narendra-modi-phone-call-gurindervir-singh-2923175-2026-06-07",
-      "headline": "PM Modi called, aim is now to go sub-10 seconds: Gurindervir SinghSprinter Gurindervir Singh has revealed that he was left pleasantly surprised when Prime Minister Narendra Modi gave him a phone call after the former broke the 100m national record. Gurindervir became the fastest man in India after beating Animesh Kujur in the final of Federation Cup."
     }
   ],
   "education": [
