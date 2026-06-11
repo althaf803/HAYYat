@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/why-alcohol-sales-are-set-to-slow-globally-over-next-10-years-but-grow-in-india-2925230-2026-06-11",
+      "headline": "Why alcohol sales are set to slow globally over next 10 years but grow in IndiaAs global alcohol consumption enters a phase of slowdown, India appears to be charting a very different growth path. What lies behind this contrasting trend?"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/elon-musk-spacex-ipo-could-create-4400-employee-millionaires-heres-how-2925154-2026-06-11",
       "headline": "SpaceX IPO could create 4,400 employee millionaires. Here's howSpaceX's planned IPO at $135 a share could make more than 4,400 current and former employees millionaires. The public listing could also widen retail participation and trigger fresh spending by long-time equity holders."
     },
@@ -94,14 +99,49 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/8th-pay-commission-delay-da-hike-inflation-data-labour-department-central-government-employees-penioners-2924567-2026-06-10",
       "headline": "No 8th Pay Commission yet, but a DA hike could be around the cornerFresh inflation data has raised the possibility of a Dearness Allowance (DA) increase from July 2026 for central government employees and pensioners. The likely move could offer interim relief while the 8th Pay Commission continues to examine wider salary and pension demands."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/do-you-own-too-many-mutual-funds-how-overdiversification-can-hurt-returns-2924521-2026-06-10",
-      "headline": "Do you own too many mutual funds? How overdiversification can hurt returnsAdding a new mutual fund every year feels like a smart move. But at what point does diversification turn into overdiversification and start hurting returns? Let's find out."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/geeta-kapur-on-what-reel-culture-gets-right-and-wrong-about-bollywood-dance-2925333-2026-06-11",
+      "headline": "Geeta Kapur on what reel culture gets right and wrong about Bollywood dance Geeta Kapur shared her thoughts on the rise of reel culture, saying social media has amplified dance trends but cannot replace the lasting impact of Bollywood's iconic hook steps."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/steven-spielberg-says-disclosure-day-explores-misinformation-the-search-for-truth-2925318-2026-06-11",
+      "headline": "Steven Spielberg says Disclosure Day explores misinformation, the search for truth Steven Spielberg said that Disclosure Day was not just an alien-contact film but also a reflection on misinformation, truth and humanity's response to world-changing discoveries."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shabana-azmi-to-play-antagonist-in-emraan-hashmi-disha-patanis-awarapan-2-2925272-2026-06-11",
+      "headline": "Shabana Azmi to play antagonist in Emraan Hashmi-Disha Patani's Awarapan 2 Shabana Azmi has joined Emraan Hashmi-Disha Patani's Awarapan 2 as Nafisa, a negative character in the upcoming film."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/ncw-summons-pranit-more-himanshu-jangra-over-rs-370-biryani-controversy-2925305-2026-06-11",
+      "headline": "Women's panel summons Pranit More, Himanshu Jangra over Rs 370 biryani row The National Commission for Women has summoned comedian Pranit More and Himanshu Jangra over remarks made during a Gurugram stand-up show that allegedly glorified sexual coercion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/4-new-movies-and-shows-releasing-this-week-on-prime-video-zee5-2925240-2026-06-11",
+      "headline": "4 new movies and shows releasing this week on Prime Video, ZEE5 From Suriya's blockbuster action drama Karuppu to the suspense-filled crime thriller Raakh, this week's OTT slate offers something for every viewer. Reality show Maa Hai Na and Bengali mystery drama Taarkata round out the list of fresh releases arriving on Prime Video and ZEE5."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-clarifies-very-british-nurse-uniform-remark-reforms-were-made-2925270-2026-06-11",
+      "headline": "Kangana Ranaut clarifies 'very British' nurse uniform remark: Reforms were made Kangana Ranaut clarified that her comments on nurses' uniforms reflected a personal view and acknowledged that reforms had already been implemented years ago. The actor spoke about the issue while promoting Bharat Bhhagya Viddhaata, in which she plays a nurse."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/spider-man-brand-new-day-gets-early-release-in-india-2925254-2026-06-11",
+      "headline": "Spider-Man: Brand New Day gets early release in India Peter Parker's next big-screen outing is inching closer, and Indian fans are getting a small head start. Sony Pictures has rolled out a fresh update for Spider-Man: Brand New Day as anticipation around the film continues to mount."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/maa-behen-priyanka-chopra-praises-madhuri-dixit-triptii-dimri-suresh-triveni-2925241-2026-06-11",
+      "headline": "My queen Madhuri Dixit is a scene-stealer: Priyanka Chopra reviews Maa Behen Priyanka Chopra Jonas praised Suresh Triveni's Maa Behen for its clever storytelling and powerful performances, especially highlighting Madhuri Dixit's captivating presence."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/5-new-movies-and-shows-releasing-this-week-on-netflix-jiohotstar-2925216-2026-06-11",
@@ -156,78 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/bharathiraja-death-pm-modi-tribute-tamil-cinema-icon-85-2925055-2026-06-11",
       "headline": "PM Modi mourns Bharathiraja, calls him towering figure of Tamil cinema in tribute Prime Minister Narendra Modi paid tribute to iconic Tamil filmmaker Bharathiraja a day after the veteran filmmaker died at 84. His message highlighted the director's lasting impact on Tamil cinema and his acclaimed portrayal of rural life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/welcome-to-the-jungle-trailer-akshay-kumar-return-june-2026-release-2924963-2026-06-11",
-      "headline": "Welcome to The Jungle trailer: Akshay in 'fake' jungle madness and wildest cast ever The trailer for Welcome to the Jungle is out. Here's everything you need to know about Akshay Kumar's comedy adventure, including its cast, story hints, and what the trailer reveals."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/7-savage-jokes-pranit-more-could-have-cracked-instead-of-rewarding-rs-370-biryani-guy-2924962-2026-06-11",
-      "headline": "7 savage jokes Pranit More could've cracked instead of rewarding Rs 370 biryani guy Pranit More rewarded the viral Gurugram man who said he expected sex after buying a woman Rs 370 worth of biryani. The exchange drew backlash, largely because many felt the comedian could have read the room better and turned the joke on the man himself."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mango-pachcha-sanchith-sanjeev-debut-kannada-cinema-ott-woes-directing-kichcha-sudeep-2924646-2026-06-11",
-      "headline": "Netflix not looking at Kannada cinema now: Kannada actor Sanchith Sanjeev Kannada actor Sanchith Sanjeev, nephew of Kichcha Sudeep, spoke to India Today about his debut film Mango Pachcha, challenges in Kannada cinema, nepotism and filmmaking dreams. He also made some explosive claims about the OTT space in Kannada cinema."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/amid-peddi-row-madhoo-recalls-when-eve-teasing-passed-for-romance-in-films-2925025-2026-06-11",
-      "headline": "Amid Peddi row, Madhoo recalls when eve-teasing passed for romance in films Amid the ongoing Peddi controversy over Janhvi Kapoor's portrayal, actor Madhoo reflects on how Phool Aur Kaante glorified eve-teasing and why such depictions would be criticised today."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/dancing-together-priyanka-chopra-dedicates-unseen-pics-to-late-father-ashok-chopra-2924985-2026-06-11",
-      "headline": "Dancing together: Priyanka Chopra dedicates unseen pics to late father Ashok Chopra Priyanka Chopra remembered her father Ashok Chopra on his death anniversary with unseen throwback pictures. She reflected on their timeless bond in a heartfelt message."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pawan-kalyan-says-chiranjeevi-stopped-him-from-joining-naxalites-2924996-2026-06-11",
-      "headline": "At 17, Pawan Kalyan almost joined Naxalites. Chiranjeevi's questions stopped him Pawan Kalyan said he had once considered joining the Naxalites before Chiranjeevi intervened. He said his brother's questions about family responsibility made him stop and rethink his decision."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/actor-isha-rikhi-confirms-marriage-to-badshah-teases-him-over-fan-queries-2924994-2026-06-11",
-      "headline": "Actor Isha Rikhi confirms marriage to Badshah, teases him over fan queries Isha Rikhi confirmed on Instagram that she is married to rapper Badshah. Her replies also addressed fan questions about their silence, missing posts and social media disconnect."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/backrooms-review-kane-parsons-film-visuals-story-release-india-june-12-2924971-2026-06-11",
-      "headline": "Backrooms review: Kane Parsons builds a fascinating maze not everyone will navigateRelease Date:Fri Jun 12, 2026 Backrooms movie review: Kane Parsons' feature adaptation follows a troubled shop owner into the eerie Backrooms. The film impresses with its atmosphere and visuals, while its ambiguity may divide viewers."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-says-us-will-hit-iran-very-hard-tonight-will-take-kharg-island-in-future-2925236-2026-06-11",
-      "headline": "Trump says US will hit Iran very hard tonight, will take Kharg Island in futureIn a post on Truth Social, Trump claims that Iran's military capabilities have already been severely weakened and says a major US military strike is imminent."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-strait-of-hormuz-american-forces-hellfire-missiles-mt-jalveer-indian-crew-impartial-blockade-2925263-2026-06-11",
+      "headline": "Blockade impartial: US rains Hellfire missiles on Jalveer, 20 Indians rescuedAmerican forces on Thursday hit oil tanker M/T Jalveer, which was being crewed by 20 Indian sailors, with two Hellfire missiles. All 20 have been rescued. This was the third attack in four days on a ship being crewed by Indians in the Gulf of Oman. The US said it was enforcing the blockade on Iran impartially."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-trinamool-congress-shatrughan-sinha-mamata-banerjee-tmc-crisis-mp-rejects-rebel-buzz-2925229-2026-06-11",
-      "headline": "No intention of changing sides, stand firmly with Mamata ji: Shatrughan SinhaShatrughan Sinha dismissed speculation of joining the TMC rebel camp, declaring his unwavering support for Mamata Banerjee and saying he would stand by her during the party's crisis just as she had supported him during difficult phases."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/baseless-rumours-congress-rejects-tmc-merger-buzz-says-only-national-issues-were-discussed-at-meet-2925130-2026-06-11",
-      "headline": "Baseless rumours: Congress rejects TMC merger buzz amid crisis in West BengalThe speculation comes amid a split within the TMC's legislative and parliamentary wings, barely a month after the party was voted out of power in West Bengal, securing only 80 seats in the 294-member Assembly."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/attacks-must-cease-india-condemns-strike-on-vessel-near-oman-calls-for-dialogue-after-3rd-incident-reported-2925121-2026-06-11",
-      "headline": "Attacks must end: India condemns US strike on vessel near Oman that killed 3 IndiansIndia strongly condemned the attack on a vessel off Oman that killed three Indians and called for an immediate end to attacks and a return to dialogue amid rising Middle East tensions. The development came after another tanker incident was reported off the Omani coast earlier in the day."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/main-vaapas-aaunga-review-the-weakest-imtiaz-ali-film-with-diljit-dosanjh-sharvari-vedang-raina-2925141-2026-06-11",
-      "headline": "Main Vaapas Aaunga review: Diljit Dosanjh leads Imtiaz Ali's weakest filmRelease Date:Thu Jun 11, 2026Main Vaapas Aaunga movie review: Imtiaz Ali's Main Vaapas Aaunga follows a grandson decoding his dying grandfather's Partition memories. The film reaches for grief and belonging, but its pacing and politics blunt the impact."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-afghanistan-a-live-score-tri-series-2026-ind-a-vs-afg-a-match-vaibhav-2924927-2026-06-11",
-      "headline": "IND A vs AFG A Live: Rain, Afghanistan ruin India's party in DambullaIndia A (IND) vs Afghanistan A (AFG) Live Score, Tri-Series 2026: Afghanistan A (177/2 in 25.5 overs), chasing 294 in 38 overs. And that's it from Dambulla. India A have lost by 4 runs via DLS method. Captain Imran Mir and senior batter Bahir Shah added 108 runs in just 99 balls. They put India under immense pressure."
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-says-us-will-hit-iran-very-hard-tonight-will-take-kharg-island-in-future-2925236-2026-06-11",
+      "headline": "Trump warns of Iran strikes tonight, Venezuela-like takeover of its oil in futureIn a post on Truth Social, Trump claims that Iran's military capabilities have already been severely weakened and says a major US military strike is imminent."
     },
     {
       "sentiment": "negative",
@@ -236,38 +216,13 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-opening-ceremony-live-updates-mexico-vs-south-africa-south-korea-vs-czechia-matches-2925362-2026-06-11",
+      "headline": "Opening Ceremony Live: Shakira set to light up Azteca ahead of openerFIFA World Cup Opening Ceremony Live Updates: It's time for the greatest spectacle in sporting history to begin once again as the FIFA World Cup 2026 is all set to begin in Azteca, Mexico City with a sensational opening ceremony. Shakira will headline the event with her song 'Dai Dai' set to be performed live in front of a buoyant crowd. This will be followed by Mexico vs South Africa and then Czechia taking on South Korea later on in the day."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/pakistan-launched-6-satellites-to-watch-india-as-isros-navic-struggles-with-failures-2925032-2026-06-11",
       "headline": "Pakistan launches 6 satellites to watch India, Isro's NavIC still in crisisPakistan has launched six Chinese-backed Earth-observation satellites as India struggles to restore NavIC. The contrast has sharpened concern over surveillance capability and the reliability of India's sovereign navigation network."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/anvay-dravid-india-u19-squad-sri-lanka-odi-series-rahul-dravid-son-2925126-2026-06-11",
-      "headline": "Another Dravid in India colours: BCCI picks Rahul's son Anvay in U19 squadRahul Dravid's younger son, Anvay, has been named in India's Under-19 one-day squad for Sri Lanka. The call-up rewards his domestic form and begins his pathway in the next World Cup cycle."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bengal-tmc-split-crisis-live-updates-trinamool-congress-party-mamata-banerjee-abhishek-banerjee-2924943-2026-06-11",
-      "headline": "Live: Shatrughan Sinha denies joining rebel camp, reaffirms loyalty to TMCTMC Crisis Live Updates: As the political turmoil within the Trinamool Congress deepened, senior MP Shatrughan Sinha rejected reports linking his name to an alleged list of rebel MPs, asserting that he remains firmly loyal to party chief Mamata Banerjee. The Congress, meanwhile, rejected reports of a merger with TMC, saying they were baseless. Mamata Banerjee returned to West Bengal after concluding her three-day visit to Delhi, during which she met INDIA bloc leaders, including senior Congress leader Sonia Gandhi. Abhishek Banerjee remains in Delhi, with no clarity yet on when he will return to Kolkata, even as the West Bengal CID has summoned him in connection with the forged-signatures row. Stay tuned to India Today for the latest updates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/why-india-monsoon-has-slowed-after-rapid-start-skymet-explained-2924967-2026-06-11",
-      "headline": "Monsoon has stalled: What's blocking its vigorous march across India?After racing across large parts of southern and northeastern India, the southwest monsoon has entered a slower phase, raising questions about what comes next."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/haryana-hansi-gym-operator-shot-dead-bikers-fire-ten-rounds-2924931-2026-06-11",
-      "headline": "10 rounds in 5 seconds: Bishnoi gang shoots gym owner dead, warns of more attacksA gym operator was shot dead by motorcycle-borne attackers near Fawwara Chowk in Hansi during an early morning exercise session. A young woman was injured by bullet fragments as police and forensic teams began an investigation after CCTV footage surfaced."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/great-millennial-career-crisis-why-millennials-feel-stuck-stressed-and-insecure-at-work-educ-2924988-2026-06-11",
-      "headline": "The Great Millennial Career Crisis: I did everything right, but still felt stuckMillennials were told that education, hard work, and career loyalty would lead to success and stability. Yet many now face burnout, financial stress, career stagnation, and fears about AI. Through personal experiences and broader workplace trends, let's see why the traditional formula for success no longer feels certain for many."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bahraich-rape-case-up-woman-alleges-father-in-law-rape-husband-triple-talaq-phone-2925224-2026-06-11",
-      "headline": "UP woman raped by father-in-law at gunpoint, husband gives triple talaq over phoneA woman in UP's Bahraich has accused her father-in-law of repeatedly raping her at gunpoint and alleged her husband later pronounced triple talaq over the phone. Police have filed a case against five members of the woman's in-laws and made no arrests so far."
     },
     {
       "sentiment": "positive",
@@ -276,8 +231,53 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/cars/story/priced-at-rs-799-lakh-hyundai-venue-crossed-5-lakh-sales-milestone-2924527-2026-06-10",
-      "headline": "Priced at Rs 7.99 lakh, this 5-star SUV crossed 5 lakh sales milestonePriced from Rs 7.99 lakh (ex-showroom), the Hyundai Venue has crossed the 8 lakh domestic sales milestone in India, becoming one of the country's most successful compact SUVs since its 2019 debut."
+      "url": "https://www.indiatoday.in/india/story/niti-aayog-meeting-all-28-chief-ministers-attend-governing-council-session-pm-modi-speech-2925312-2026-06-11",
+      "headline": "Rare full house at NITI Aayog as all 28 CMs join PM Modi-led meetingAll 28 chief ministers attended the 11th NITI Aayog Governing Council meeting chaired by Prime Minister Narendra Modi, marking a sharp departure from the boycotts and absences that had characterised previous editions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/attacks-must-cease-india-condemns-strike-on-vessel-near-oman-calls-for-dialogue-after-3rd-incident-reported-2925121-2026-06-11",
+      "headline": "Attacks must end: India condemns US strike on vessel near Oman that killed 3 IndiansThe government said it had summoned the US Charg\u00e9 d'affaires on Wednesday to formally protest a strike on a ship off the coast of Oman that killed 3 Indian nationals. Three ships carrying Indian crew members have been hit by the US Navy in the last four days, with one struck by US Hellfire missiles on Thursday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/haryana-hansi-gym-operator-shot-dead-bikers-fire-ten-rounds-2924931-2026-06-11",
+      "headline": "10 rounds in 5 seconds: Bishnoi gang shoots gym owner dead, warns of more attacksA gym operator was shot dead by motorcycle-borne attackers near Fawwara Chowk in Hansi during an early morning exercise session. A young woman was injured by bullet fragments as police and forensic teams began an investigation after CCTV footage surfaced."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/thunderstorms-hailstorms-and-heavy-rain-across-large-parts-of-india-on-friday-2925259-2026-06-11",
+      "headline": "Thunderstorms, hailstorms and heavy rain across large parts of India on FridayThe IMD has issued widespread weather warnings for Friday as the monsoon advances and multiple systems intensify conditions. The alerts signal severe rain, thunderstorms, hail and parallel heatwave conditions across several regions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/afghanistan-airstrikes-11-children-among-13-killed-un-avoids-naming-pakistan-2925246-2026-06-11",
+      "headline": "11 kids among 13 killed in airstrike in Afghanistan. UN doesn't name culprit PakPakistani airstrikes in eastern Afghanistan killed 13 civilians, including 11 children, said the Taliban. The UN, which said it documented the casualties, faced criticism after its statement as it did not name the country behind the strikes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/cyber-cell-registers-case-against-pranit-more-himanshu-jangra-in-rs-370-biryani-row-2925313-2026-06-11",
+      "headline": "Cyber cell registers case against Pranit More, Himanshu Jangra in Rs 370 biryani rowThe controversy began after Himanshu Jangra recounted, during the show, a date when he spent Rs 370 on a plate of chicken biryani. When the woman asked him to drop her home, Jangra said he sought sexual favours for the money he spent on the biryani."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/maa-behen-sleeveless-blouse-suresh-triveni-says-it-symbolises-choice-not-patriarchy-2925099-2026-06-11",
+      "headline": "Was Madhuri Dixit's blouse a fight against patriarchy? Maa Behen director answersSuresh Triveni addressed the debate over the sleeveless blouse worn by Madhuri Dixit's character in Maa Behen. He said the garment reflects personal choice within the story, even as viewers read it as a symbol of patriarchy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/why-india-monsoon-has-slowed-after-rapid-start-skymet-explained-2924967-2026-06-11",
+      "headline": "Monsoon has stalled: What's blocking its vigorous march across India?After racing across large parts of southern and northeastern India, the southwest monsoon has entered a slower phase, raising questions about what comes next."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/aditya-sharma-oman-tanker-us-naval-strike-family-seeks-repatriation-india-protests-2925219-2026-06-11",
+      "headline": "Want to know what exactly happened: Family of Indian sailor killed in US strikeA pall of gloom descended on Hareta village in Himachal Pradesh's Hamirpur district after relatives were informed of Aditya Sharma's death on Wednesday. Villagers gathered at the family's residence to offer condolences and support."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/apple-security-update-stolen-iphones-harder-to-reactivate-london-police-2925306-2026-06-11",
+      "headline": "Apple is making it almost impossible for thieves to resell your stolen iPhoneApple's latest security upgrades are making stolen iPhones much harder to reset and resell, with police claiming the move is already reducing criminals' ability to profit from phone theft. The company has also started sharing data with law enforcement to better track what happens to stolen devices."
     },
     {
       "sentiment": "positive",
@@ -285,34 +285,34 @@
       "headline": "Godzilla El Nino to eat up Gujarat, Goa's monsoon rain, worsen water crisisClimate projections are drawing attention to potential shifts in India's rainy season, with implications that could extend far beyond weather forecasts."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/choose-us-or-abhishek-banerjee-tmc-loyalist-kalyan-banerjees-ultimatum-to-mamata-banerjee-2925046-2026-06-11",
-      "headline": "Choose us or Abhishek: TMC loyalist Kalyan Banerjee's ultimatum to MamataTrinamool veteran Kalyan Banerjee issued an ultimatum to party supremo Mamata Banerjee to choose between her nephew Abhishek Banerjee and veterans like him, accusing the party national general secretary of \"arrogance\"."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pok-protests-rawalakot-firing-pakistan-army-kills-16-over-37-injured-2925322-2026-06-11",
+      "headline": "Pak Army guns down 16 protesters in POK's Rawalakot as demonstrations intensifyAt least 16 protesters were shot dead by Pakistani security forces after they opened fire on demonstrators in Rawalakot in Pakistan-Occupied Kashmir (POK) amid widening protests across the region."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/meenakshi-natarajan-rajya-sabha-nomination-row-bjp-claims-telangana-document-link-inside-story-political-battle-2924901-2026-06-11",
-      "headline": "How BJP got documents used to challenge Meenakshi Natarajan's nominationThe BJP said the documents used to challenge Meenakshi Natarajan's Rajya Sabha nomination were sourced from Telangana. Congress rejected the claim and said the BJP was trying to shift focus from its role in the election."
+      "url": "https://www.indiatoday.in/world/us-news/story/pentagon-evacuated-as-us-officials-probe-possible-hazardous-exposure-multiple-floors-under-lockdown-2925346-2026-06-11",
+      "headline": "Pentagon evacuated, multiple floors locked down over possible hazardous exposurePentagon spokesman Sean Parnell said monitoring systems inside the building detected an issue that required immediate precautionary action."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/tmcs-prakash-chik-baraik-resigns-as-rajya-sabha-mp-third-such-exit-within-a-week-2924966-2026-06-11",
-      "headline": "Third TMC Rajya Sabha exit this week; Mamata Banerjee stares at party splitWith Prakash Chik Baraik's resignation, the party's strength in the Rajya Sabha is set to fall to 10 MPs. Sources further indicated that as many as three more TMC Rajya Sabha MPs could resign within the next week, potentially deepening the crisis for the Mamata Banerjee-led party."
+      "url": "https://www.indiatoday.in/world/story/us-news-indian-origin-american-unicorn-companies-lead-new-nfpa-report-findings-2924476-2026-06-11",
+      "headline": "Indian-origin entrepreneurs create unicorn record in US amid immigration backlashWhile Indian immigrants find themselves at the centre of the US's anti-immigrant push, a new report shows that India-born entrepreneurs founded or co-founded more US unicorns than immigrants from any other country. Indians topped the list with 96 unicorns, ahead of founders from Israel, the UK, China, Canada and Russia."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/7-savage-jokes-pranit-more-could-have-cracked-instead-of-rewarding-rs-370-biryani-guy-2924962-2026-06-11",
-      "headline": "7 savage jokes Pranit More could've cracked instead of rewarding Rs 370 biryani guyPranit More rewarded the viral Gurugram man who said he expected sex after buying a woman Rs 370 worth of biryani. The exchange drew backlash, largely because many felt the comedian could have read the room better and turned the joke on the man himself."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/lagaan-25-years-aamir-khan-plans-re-release-and-mumbai-reunion-for-cast-and-crew-2925041-2026-06-11",
+      "headline": "Lagaan cast then and now: Where are they 25 years later?As Lagaan turns 25, the film is set for a theatrical re-release and a reunion of the people who made it unforgettable. On that note, here's a look at what the villagers of Champaner are doing in 2026."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/supreme-court-homemakers-ruling-women-running-households-are-nation-builders-2924991-2026-06-11",
-      "headline": "Homemaker too small a word: SC says women running households are nation buildersThe Supreme Court said homemakers' domestic work and caregiving must be recognised in accident compensation cases. It said unpaid labour sustains families, shapes future generations and cannot be erased by marriage."
+      "url": "https://www.indiatoday.in/science/story/rajasthan-excess-rainfall-why-too-much-rain-is-bad-climate-change-explained-2925168-2026-06-11",
+      "headline": "Rajasthan tops India in June rainfall, but that's not good newsRajasthan has recorded 187% excess rainfall this June, but intense downpours can bring more bad than good. Here's how."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-occupied-kashmir-pok-protests-why-it-has-prime-minister-president-flag-constitution-explained-2924549-2026-06-11",
-      "headline": "Why does POK have a separate president, PM and flag? It's a Pak conspiracyIf Pakistan-occupied Kashmir (POK) is controlled by Pakistan, why does it have a separate president, PM and flag? This is Pakistan's clever tactic, to fake autonomy while it keeps oppressing and killing Kashmiris in POK. Explained in details here."
+      "url": "https://www.indiatoday.in/jobs/story/great-millennial-career-crisis-why-millennials-feel-stuck-stressed-and-insecure-at-work-educ-2924988-2026-06-11",
+      "headline": "The Great Millennial Career Crisis: I did everything right, but still felt stuckMillennials were told that education, hard work, and career loyalty would lead to success and stability. Yet many now face burnout, financial stress, career stagnation, and fears about AI. Through personal experiences and broader workplace trends, let's see why the traditional formula for success no longer feels certain for many."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,46 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-opening-ceremony-live-updates-mexico-vs-south-africa-south-korea-vs-czechia-matches-2925362-2026-06-11",
+      "headline": "Opening Ceremony Live: Shakira set to light up Azteca ahead of opener FIFA World Cup Opening Ceremony Live Updates: It's time for the greatest spectacle in sporting history to begin once again as the FIFA World Cup 2026 is all set to begin in Azteca, Mexico City with a sensational opening ceremony. Shakira will headline the event with her song 'Dai Dai' set to be performed live in front of a buoyant crowd. This will be followed by Mexico vs South Africa and then Czechia taking on South Korea later on in the day."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/germany-players-fund-600-fans-travel-fifa-world-cup-usa-transport-price-hike-2925339-2026-06-11",
+      "headline": "Germany's class act: Players fund 600 fans' trip amid transport price hike Germany's players will cover the costs for 600 supporters to travel to their group match against Ecuador in New Jersey. The gesture was done after the travel costs in the US were spiked for the FIFA World Cup."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/omar-artan-uefa-super-cup-referee-after-world-cup-us-entry-denial-2925298-2026-06-11",
+      "headline": "Barred from World Cup, Somalian referee to officiate major European fixture Omar Abdulkadir Artan has been appointed to referee the UEFA Super Cup in Salzburg on August 12. The call comes weeks after the Somalian official missed the World Cup despite holding a valid US visa."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/asian-games-2026-india-shooting-squad-manu-bhaker-esha-singh-in-team-2925299-2026-06-11",
+      "headline": "Manu Bhaker to spearhead India's shooting challenge at Asian Games The National Rifle Association of India announced a 30-member shooting contingent for the 2026 Asian Games in Aichi-Nagoya. The squad consists of as many as four double starters, including Manu Bhaker, who will compete in multiple events."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-captaincy-england-alcohol-ban-london-nightclub-row-ecb-2925294-2026-06-11",
+      "headline": "No rush on Stokes' future as England consider alcohol ban after nightclub row Rob Key is considering tougher restrictions, including a possible alcohol ban, after Ben Stokes and Gus Atkinson were dropped following a London nightclub incident. Key offered no guarantees when it comes to Ben Stokes continuing as Test captain as the investigation continues."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/afghanistan-a-vs-india-a-imran-mir-seals-dls-win-in-talent-tri-series-at-dambulla-2925289-2026-06-11",
+      "headline": "After lucky escape vs Sri Lanka, India A lose to Afghanistan in Dambulla tri-series Talent tri-series, IND A vs AFG A: Afghanistan A mounted a fearless chase after rain revised India A's 349 into a 38-over target in Dambulla. Imran Mir and Bahir Shah stayed ahead of the DLS par before another downpour sealed the result on Thursday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mens-odi-world-cup-2027-dates-revealed-south-africa-namibia-zimbabwe-2925253-2026-06-11",
+      "headline": "Men's ODI World Cup 2027 set to run from October 4 to November 21 The ICC has broadly approved an October 4 to November 21 window for the 2027 Men's ODI World Cup across South Africa, Zimbabwe and Namibia. The event restores a 14-team format, returns the men's World Cup to Africa, and sits alongside wider decisions on the next FTP and WTC structure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-prize-money-2026-rs-821-crore-purse-rs-46-crore-champions-2925231-2026-06-11",
+      "headline": "Grand Slam pay war: Champions to earn Rs 46 crore as Wimbledon unveils record purse Wimbledon has raised its 2026 prize purse to a record \u00a364.2 million, with singles champions set to earn \u00a33.6 million each. The increase follows player protests over Grand Slam revenue sharing and lifts payouts across the draw."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-afghanistan-vaibhav-sooryavanshi-batting-maturity-restraint-in-44-run-cameo-2925131-2026-06-11",
@@ -339,37 +379,37 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-retain-top-spot-in-icc-mens-odi-team-rankings-annual-update-2925051-2026-06-11",
-      "headline": "ICC annual rankings update: India remain the world's top ODI side India retained the No. 1 spot in the latest ICC men's ODI team rankings following the annual update, although their advantage at the top was reduced. India now lead second-placed New Zealand by five rating points, while Australia remain third."
+      "headline": "ICC annual rankings update: India remain the world's top ODI sideIndia retained the No. 1 spot in the latest ICC men's ODI team rankings following the annual update, although their advantage at the top was reduced. India now lead second-placed New Zealand by five rating points, while Australia remain third."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/formula-one/story/kimi-antonelli-kim-kardashian-monaco-gp-towel-clip-viral-2925040-2026-06-11",
-      "headline": "Have you seen it? Kimi Antonelli trolls Kim Kardashian over his stolen towel Formula One: Kimi Antonelli's Monaco Grand Prix win shared the spotlight with a viral clip of Kim Kardashian using a towel laid out for him. The moment drew led to banter with the Mercedes driver joining in."
+      "headline": "Have you seen it? Kimi Antonelli trolls Kim Kardashian over his stolen towelFormula One: Kimi Antonelli's Monaco Grand Prix win shared the spotlight with a viral clip of Kim Kardashian using a towel laid out for him. The moment drew led to banter with the Mercedes driver joining in."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-group-k-preview-portugal-colombia-congo-uzbekistan-analysis-2925001-2026-06-11",
-      "headline": "FIFA World Cup 2026, Group K preview: Cristiano Ronaldo's Portugal in a pickle Group K offers a fascinating mix of established contenders and ambitious challengers. While Portugal and Colombia are expected to battle for top spot, DR Congo's resilience and Uzbekistan's defensive organisation could ensure every match carries significant weight in the race for qualification."
+      "headline": "FIFA World Cup 2026, Group K preview: Cristiano Ronaldo's Portugal in a pickleGroup K offers a fascinating mix of established contenders and ambitious challengers. While Portugal and Colombia are expected to battle for top spot, DR Congo's resilience and Uzbekistan's defensive organisation could ensure every match carries significant weight in the race for qualification."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/badminton/story/pv-sindhu-husband-datta-sai-coaching-debut-australian-open-quarter-finals-2925004-2026-06-11",
-      "headline": "PV Sindhu's husband becomes an accidental coach. She has plenty to Sai about it Feeling slightly off, PV Sindhu asked husband Venkata Datta Sai to sit in her corner during her second-round match against Isharani Baruah in Sydney. She then beat her compatriot to reach the Australian Open quarter-finals on Thursday."
+      "headline": "PV Sindhu's husband becomes an accidental coach. She has plenty to Sai about itFeeling slightly off, PV Sindhu asked husband Venkata Datta Sai to sit in her corner during her second-round match against Isharani Baruah in Sydney. She then beat her compatriot to reach the Australian Open quarter-finals on Thursday."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/nikhil-chaudhary-could-be-first-indian-born-australia-cricketer-since-1964-2924986-2026-06-11",
-      "headline": "Australia add India-born Nikhil Chaudhary to T20Is squad for Bangladesh series Delhi-born all-rounder Nikhil Chaudhary could become the first Indian-born man to represent Australia in international cricket in more than 60 years after earning a call-up to the country's T20I squad for the upcoming series against Bangladesh."
+      "headline": "Australia add India-born Nikhil Chaudhary to T20Is squad for Bangladesh seriesDelhi-born all-rounder Nikhil Chaudhary could become the first Indian-born man to represent Australia in international cricket in more than 60 years after earning a call-up to the country's T20I squad for the upcoming series against Bangladesh."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-afghanistan-a-live-score-tri-series-2026-ind-a-vs-afg-a-match-vaibhav-2924927-2026-06-11",
-      "headline": "IND A vs AFG A Live: Rain, Afghanistan ruin India's party in Dambulla India A (IND) vs Afghanistan A (AFG) Live Score, Tri-Series 2026: Afghanistan A (177/2 in 25.5 overs), chasing 294 in 38 overs. Captain Imran Mir and senior batter Bahir Shah have added 108 runs in just 99 balls. They have put India under immense pressure. And rain has arrived now. Guess what? Afghanistan are 3 runs ahead of the DLS par score. If there is no further play, Afghanistan A will be declared winners."
+      "headline": "IND A vs AFG A Highlights: Rain, Afghanistan ruin India's party in DambullaIndia A (IND) vs Afghanistan A (AFG) Highlights, Tri-Series 2026: Afghanistan A (177/2 in 25.5 overs), chasing 294 in 38 overs. And that's it from Dambulla. India A have lost by 4 runs via DLS method. Captain Imran Mir and senior batter Bahir Shah added 108 runs in just 99 balls. They put India under immense pressure."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-womens-t20-world-cup-harmanpreet-promises-fearless-cricket-2924919-2026-06-11",
-      "headline": "Harmanpreet Kaur vows fearless cricket as India prepare for Pakistan clash India captain Harmanpreet Kaur has vowed to play fearless cricket as her side gears up for a blockbuster start to its ICC Women's T20 World Cup 2026 campaign against arch-rivals Pakistan at Edgbaston in Birmingham on Sunday."
+      "headline": "Harmanpreet Kaur vows fearless cricket as India prepare for Pakistan clashIndia captain Harmanpreet Kaur has vowed to play fearless cricket as her side gears up for a blockbuster start to its ICC Women's T20 World Cup 2026 campaign against arch-rivals Pakistan at Edgbaston in Birmingham on Sunday."
     },
     {
       "sentiment": "positive",
@@ -430,46 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-kerala-fever-flags-flexes-fan-rivalries-state-2924764-2026-06-10",
       "headline": "FIFA World Cup fever grips Kerala as God's own country prepares for tournamentWorld Cup fever has engulfed Kerala, with flags, cutouts and flex battles stretching across the state. Beneath the carnival sits a familiar truth: deep football culture, thin grassroots support and one more emotional wait for Messi, Ronaldo and Neymar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-new-zealand-2nd-test-ben-stokes-dropped-nightclub-brawl-2924766-2026-06-10",
-      "headline": "Ben Stokes, Gus Atkinson dropped from England Test squad after nightclub incidentEngland captain Ben Stokes and Gus Atkinson have been dropped for the second Test against New Zealand after breaching a midnight curfew at a London nightclub. Stokes is reportedly considering his future as the Test captain of England."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-argentina-squad-passport-details-leaked-fifa-world-cup-2026-2924736-2026-06-10",
-      "headline": "Security breach sees Messi, Argentina's World Cup squad's passport details leakedAn official team sheet at Alabama's Jordan-Hare Stadium reportedly exposed the passport details of Lionel Messi and Argentina's entire squad before the Iceland friendly. The leak raised fresh concerns over player privacy and data security days before Argentina begin their World Cup defence."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/roy-keane-bruno-fernandes-premier-league-assist-comments-row-ends-2924624-2026-06-10",
-      "headline": "Manchester United captain Fernandes, Keane bury hatchet after candid chatRoy Keane said he has spoken to Bruno Fernandes after a row over comments about the Premier League assist record between the duo. The exchange closed a misunderstanding that Fernandes said had distorted his original remarks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-haiti-jersey-poland-flag-2924654-2026-06-10",
-      "headline": "Haiti will wear Poland's flag on their FIFA World Cup 2026 jersey. Here's whyHaiti are set to make their second appearance at the FIFA World Cup this year, but there seems to be a small tribute on the kit to Poland with the presence of their flag."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-group-j-preview-argentina-lionel-messi-squad-2924611-2026-06-10",
-      "headline": "World Cup, Group J preview: Defenders Argentina prepare for Messi's farewellFIFA World Cup 2026: Lionel Messi's Argentina prepare for one last dance for the legendary footballer. Argentina have been drawn against Algeria, Austria and Jordan in the Group stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/pv-sindhu-tanvi-sharma-results-australian-badminton-open-2924633-2026-06-10",
-      "headline": "Australian Badminton: Sindhu storms into 2nd round, Tanvi upsets 5th seedIndia's PV Sindhu and emerging star Tanvi Sharma marched into the second round of the Australian Badminton Open. Sindhu, having returned to Top 10 in singles rankings hammered Peru's Ines Castillo in straight games."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/story/sportsversity-priyank-panchal-india-athlete-first-sports-education-platform-launch-2924632-2026-06-10",
-      "headline": "Priyank Panchal launches India's first athlete-led sports education hubSportsversity has launched an athlete-first sports education platform with Priyank Panchal as strategic adviser. The venture aims to open structured pathways into non-playing careers across India's expanding sports industry."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/icc-rankings-test-shubman-gill-best-batter-jasprit-bumrah-2924605-2026-06-10",
-      "headline": "Shubman Gill becomes top-ranked Indian Test batter, Jasprit Bumrah retains top spotIndia captain Shubman Gill is now the country's top Test batter in the latest ICC rankings, while Jasprit Bumrah remains the No.1 Test bowler. Harry Brook climbs to the global summit."
     }
   ],
   "education": [
