@@ -1,6 +1,26 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/us-fda-import-alert-dabur-india-drugs-dadra-plant-inspection-import-alert-2925395-2026-06-11",
+      "headline": "US drug agency puts Dabur products on import alert after inspection flags lapsesThe US FDA has placed drugs manufactured at Dabur India's Dadra and Nagar Haveli factory under an import alert after an inspection found data integrity and maintenance lapses."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/video/steady-adjustment-of-rupee-is-okay-a-free-fall-is-not-raghuram-rajan-2925360-2026-06-11",
+      "headline": "Steady adjustment of rupee is okay, a free fall is not: Raghuram RajanIn an exclusive interview with India Today TV, former Reserve Bank of India Governor Raghuram Rajan shares his thoughts on how to deal with the ongoing conflict in West Asia's impact on the global and Indian economies and more."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/raghuram-rajan-questions-india-gdp-growth-weak-investment-fdi-oil-prices-2925377-2026-06-11",
+      "headline": "Something is off: Raghuram Rajan questions India's growth narrative\"Something is off\" with India's economy, former RBI Governor Raghuram Rajan said, questioning whether official GDP figures showing growth of more than 7 per cent accurately reflect conditions on the ground."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-growth-forecast-world-bank-sees-6-6-expansion-in-fy27-rebound-in-fy28-2925367-2026-06-11",
+      "headline": "India to stay world's fastest-growing major economy, growth at 6.6%: World BankIndia will remain the world's fastest-growing major economy, with growth expected to slow from 7.7% in FY2025-26 to 6.6% in FY2026-27 before recovering to 7.2% the following year."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/why-alcohol-sales-are-set-to-slow-globally-over-next-10-years-but-grow-in-india-2925230-2026-06-11",
       "headline": "Why alcohol sales are set to slow globally over next 10 years but grow in IndiaAs global alcohol consumption enters a phase of slowdown, India appears to be charting a very different growth path. What lies behind this contrasting trend?"
@@ -79,29 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/sebi-proposes-new-salary-disclosure-rules-for-asset-managers-2924596-2026-06-10",
       "headline": "Sebi proposes new salary disclosure rules for asset managersIn a consultation paper released on Wednesday, Sebi suggested that AMCs should be allowed to disclose the combined remuneration paid to executive-level employees along with the total number of such employees."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-ends-higher-as-fmcg-and-banking-stocks-cushion-broader-market-selloff-2924602-2026-06-10",
-      "headline": "Markets end marginally higher as FMCG, banks gains cushion profit bookingThe BSE Sensex rose 64.42 points, or 0.09%, to close at 73,983.18. However, the NSE Nifty50 slipped 27.15 points, or 0.12%, to settle at 23,214.95."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/eu-russia-sanctions-package-india-based-firms-third-country-networks-2924592-2026-06-10",
-      "headline": "EU widens Russia sanctions net, India-based entities among 50 firms targetedThe European Commission has proposed a new Russia sanctions package that could restrict India-based companies. The move widens scrutiny of third-country trade networks, but it still needs unanimous EU approval."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/ipo/story/zepto-moves-closer-to-ipo-launch-what-investors-should-watch-2924586-2026-06-10",
-      "headline": "Zepto moves closer to IPO launch: What investors should watchAccording to the updated filing, Zepto's IPO will consist of a fresh issue of shares worth Rs 8,010 crore and an offer-for-sale (OFS) of 113 million shares by existing investors."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-delay-da-hike-inflation-data-labour-department-central-government-employees-penioners-2924567-2026-06-10",
-      "headline": "No 8th Pay Commission yet, but a DA hike could be around the cornerFresh inflation data has raised the possibility of a Dearness Allowance (DA) increase from July 2026 for central government employees and pensioners. The likely move could offer interim relief while the 8th Pay Commission continues to examine wider salary and pension demands."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/who-plays-ranga-and-billa-in-raakh-meet-the-faces-behind-the-horror-2925387-2026-06-11",
+      "headline": "Who plays Ranga and Billa in Raakh? Meet the faces behind the horror Raakh revisits one of India's most chilling criminal cases, with two actors stepping into roles inspired by the men who shocked the nation in 1978. Here's everything you need to know about the faces behind the series' most disturbing characters."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/geeta-kapur-on-what-reel-culture-gets-right-and-wrong-about-bollywood-dance-2925333-2026-06-11",
@@ -191,14 +196,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/june-12-releases-nine-films-test-hindi-cinema-box-office-2925062-2026-06-11",
       "headline": "Main Vaapas Aaunga, Governor, Backrooms: The story of great summer box office clash Indian cinemas are set for a crowded June 12 with nine releases across genres and languages. The line-up is being watched as a key box office test for the summer theatrical business."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/bharathiraja-death-pm-modi-tribute-tamil-cinema-icon-85-2925055-2026-06-11",
-      "headline": "PM Modi mourns Bharathiraja, calls him towering figure of Tamil cinema in tribute Prime Minister Narendra Modi paid tribute to iconic Tamil filmmaker Bharathiraja a day after the veteran filmmaker died at 84. His message highlighted the director's lasting impact on Tamil cinema and his acclaimed portrayal of rural life."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-says-talks-reached-irans-highest-leadership-level-calls-off-strikes-and-bombings-planned-for-tonight-2925390-2026-06-11",
+      "headline": "Trump cancels planned attack on Iran, claims US-Iran deal approved by alliesDonald Trump said that he had called off the planned attacks because negotiations had moved forward rapidly and received approval from senior Iranian leaders."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-opening-ceremony-live-updates-mexico-vs-south-africa-south-korea-vs-czechia-matches-2925362-2026-06-11",
+      "headline": "Mexico vs South Africa Live: 1-0, Quinones gives Mexico early lead in AztecaMexico vs South Africa Live Updates: Mexico 1-0 South Africa, Julian Quinones is the hero for Mexico at the moment as he scores inside 10 minutes to give the co-hosts the lead in Mexico City stadium."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/us-israel-iran-war-strait-of-hormuz-american-forces-hellfire-missiles-mt-jalveer-indian-crew-impartial-blockade-2925263-2026-06-11",
@@ -206,18 +216,8 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-says-us-will-hit-iran-very-hard-tonight-will-take-kharg-island-in-future-2925236-2026-06-11",
-      "headline": "Trump warns of Iran strikes tonight, Venezuela-like takeover of its oil in futureIn a post on Truth Social, Trump claims that Iran's military capabilities have already been severely weakened and says a major US military strike is imminent."
-    },
-    {
-      "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/bangladesh-jamaat-ncp-border-protests-india-push-in-claims-bsf-firing-allegations-2925071-2026-06-11",
       "headline": "Form human shield: Islamist Jamaat to march to India border over 'push-ins'Bangladesh Jamaat-e-Islami and allied Islamist parties have announced that they would march to various border points with India on Friday protesting against the alleged Indian push-ins and killings near the frontier. The anti-Hasina student's NCP has called for Bangladeshis to form a human shield along the border even as high-level talks between India and Bangladesh are being held in New Delhi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-opening-ceremony-live-updates-mexico-vs-south-africa-south-korea-vs-czechia-matches-2925362-2026-06-11",
-      "headline": "Opening Ceremony Live: Shakira set to light up Azteca ahead of openerFIFA World Cup Opening Ceremony Live Updates: It's time for the greatest spectacle in sporting history to begin once again as the FIFA World Cup 2026 is all set to begin in Azteca, Mexico City with a sensational opening ceremony. Shakira will headline the event with her song 'Dai Dai' set to be performed live in front of a buoyant crowd. This will be followed by Mexico vs South Africa and then Czechia taking on South Korea later on in the day."
     },
     {
       "sentiment": "positive",
@@ -231,18 +231,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/raghuram-rajan-questions-india-gdp-growth-weak-investment-fdi-oil-prices-2925377-2026-06-11",
+      "headline": "Something is off: Raghuram Rajan questions India's growth narrative\"Something is off\" with India's economy, former RBI Governor Raghuram Rajan said, questioning whether official GDP figures showing growth of more than 7 per cent accurately reflect conditions on the ground."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/niti-aayog-meeting-all-28-chief-ministers-attend-governing-council-session-pm-modi-speech-2925312-2026-06-11",
       "headline": "Rare full house at NITI Aayog as all 28 CMs join PM Modi-led meetingAll 28 chief ministers attended the 11th NITI Aayog Governing Council meeting chaired by Prime Minister Narendra Modi, marking a sharp departure from the boycotts and absences that had characterised previous editions."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/attacks-must-cease-india-condemns-strike-on-vessel-near-oman-calls-for-dialogue-after-3rd-incident-reported-2925121-2026-06-11",
-      "headline": "Attacks must end: India condemns US strike on vessel near Oman that killed 3 IndiansThe government said it had summoned the US Charg\u00e9 d'affaires on Wednesday to formally protest a strike on a ship off the coast of Oman that killed 3 Indian nationals. Three ships carrying Indian crew members have been hit by the US Navy in the last four days, with one struck by US Hellfire missiles on Thursday."
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-opening-ceremony-shakira-burna-boy-dai-dai-mexico-city-2925397-2026-06-11",
+      "headline": "Shakira, Burna Boy get World Cup 2026 underway the Dai Dai wayShakira and Burna Boy opened the 2026 Men's FIFA World Cup with a live performance of \"Dai Dai\" at Estadio Azteca in Mexico City. The ceremony blended a tribute to Mexico's roots, a packed musical line-up and the stadium's historic third World Cup hosting role."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/haryana-hansi-gym-operator-shot-dead-bikers-fire-ten-rounds-2924931-2026-06-11",
-      "headline": "10 rounds in 5 seconds: Bishnoi gang shoots gym owner dead, warns of more attacksA gym operator was shot dead by motorcycle-borne attackers near Fawwara Chowk in Hansi during an early morning exercise session. A young woman was injured by bullet fragments as police and forensic teams began an investigation after CCTV footage surfaced."
+      "url": "https://www.indiatoday.in/india/story/rain-thunderstorms-cool-delhi-ncr-imd-forecasts-more-showers-2925406-2026-06-12",
+      "headline": "Delhi-NCR rain, thunderstorms bring relief from heat, more wet weather aheadHeavy rain, thunderstorms and gusty winds swept across Delhi-NCR on Thursday evening after days of intense heat. The IMD has warned of more rain and severe weather across North India on Friday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/cyber-cell-registers-case-against-pranit-more-himanshu-jangra-in-rs-370-biryani-row-2925313-2026-06-11",
+      "headline": "Cyber cell registers case against Pranit More, Himanshu Jangra in Rs 370 biryani rowThe controversy began after Himanshu Jangra recounted, during the show, a date when he spent Rs 370 on a plate of chicken biryani. When the woman asked him to drop her home, Jangra said he sought sexual favours for the money he spent on the biryani."
     },
     {
       "sentiment": "negative",
@@ -251,13 +261,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/afghanistan-airstrikes-11-children-among-13-killed-un-avoids-naming-pakistan-2925246-2026-06-11",
-      "headline": "11 kids among 13 killed in airstrike in Afghanistan. UN doesn't name culprit PakPakistani airstrikes in eastern Afghanistan killed 13 civilians, including 11 children, said the Taliban. The UN, which said it documented the casualties, faced criticism after its statement as it did not name the country behind the strikes."
+      "url": "https://www.indiatoday.in/india/story/haryana-hansi-gym-operator-shot-dead-bikers-fire-ten-rounds-2924931-2026-06-11",
+      "headline": "10 rounds in 5 seconds: Bishnoi gang shoots gym owner dead, warns of more attacksA gym operator was shot dead by motorcycle-borne attackers near Fawwara Chowk in Hansi during an early morning exercise session. A young woman was injured by bullet fragments as police and forensic teams began an investigation after CCTV footage surfaced."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-police-constable-ronit-yadav-arrested-for-ex-girlfriend-assault-in-gurugram-2925364-2026-06-11",
+      "headline": "Grabbed my hair, slapped me: Cop arrested for assaulting ex-girlfriend, familyA Delhi Police constable has been arrested after his former girlfriend accused him of assaulting her, threatening her family, and attempting to force his way into her Gurugram residence. The complaint also alleges a previous assault and blackmail through threats to leak a private video, while CCTV footage of the latest incident has surfaced online."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cyber-cell-registers-case-against-pranit-more-himanshu-jangra-in-rs-370-biryani-row-2925313-2026-06-11",
-      "headline": "Cyber cell registers case against Pranit More, Himanshu Jangra in Rs 370 biryani rowThe controversy began after Himanshu Jangra recounted, during the show, a date when he spent Rs 370 on a plate of chicken biryani. When the woman asked him to drop her home, Jangra said he sought sexual favours for the money he spent on the biryani."
+      "url": "https://www.indiatoday.in/world/story/afghanistan-airstrikes-11-children-among-13-killed-un-avoids-naming-pakistan-2925246-2026-06-11",
+      "headline": "11 kids among 13 killed in airstrike in Afghanistan. UN doesn't name culprit PakPakistani airstrikes in eastern Afghanistan killed 13 civilians, including 11 children, said the Taliban. The UN, which said it documented the casualties, faced criticism after its statement as it did not name the country behind the strikes."
     },
     {
       "sentiment": "positive",
@@ -266,13 +281,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/why-india-monsoon-has-slowed-after-rapid-start-skymet-explained-2924967-2026-06-11",
-      "headline": "Monsoon has stalled: What's blocking its vigorous march across India?After racing across large parts of southern and northeastern India, the southwest monsoon has entered a slower phase, raising questions about what comes next."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/aditya-sharma-oman-tanker-us-naval-strike-family-seeks-repatriation-india-protests-2925219-2026-06-11",
-      "headline": "Want to know what exactly happened: Family of Indian sailor killed in US strikeA pall of gloom descended on Hareta village in Himachal Pradesh's Hamirpur district after relatives were informed of Aditya Sharma's death on Wednesday. Villagers gathered at the family's residence to offer condolences and support."
+      "url": "https://www.indiatoday.in/india/story/attacks-must-cease-india-condemns-strike-on-vessel-near-oman-calls-for-dialogue-after-3rd-incident-reported-2925121-2026-06-11",
+      "headline": "Attacks must end: India condemns US strike on vessel near Oman that killed 3 IndiansThe government said it had summoned the US Charg\u00e9 d'affaires on Wednesday to formally protest a strike on a ship off the coast of Oman that killed 3 Indian nationals. Three ships carrying Indian crew members have been hit by the US Navy in the last four days, with one struck by US Hellfire missiles on Thursday."
     },
     {
       "sentiment": "positive",
@@ -281,23 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/india-monsoon-forecast-below-normal-rainfall-el-nino-copernicus-2925107-2026-06-11",
-      "headline": "Godzilla El Nino to eat up Gujarat, Goa's monsoon rain, worsen water crisisClimate projections are drawing attention to potential shifts in India's rainy season, with implications that could extend far beyond weather forecasts."
+      "url": "https://www.indiatoday.in/india/story/gori-dham-drowning-chittorgarh-man-dies-during-pre-wedding-photoshoot-rajsamand-2925350-2026-06-11",
+      "headline": "Rajasthan man slips into lake, drowns during pre-wedding shootPolice and local authorities launched a search operation immediately after the incident, but were unable to locate Arjun Damami on Tuesday due to poor visibility and the depth of the pool. His body was recovered on Wednesday after a joint rescue operation by the SDRF and the Rajsamand Civil Defence team."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pok-protests-rawalakot-firing-pakistan-army-kills-16-over-37-injured-2925322-2026-06-11",
-      "headline": "Pak Army guns down 16 protesters in POK's Rawalakot as demonstrations intensifyAt least 16 protesters were shot dead by Pakistani security forces after they opened fire on demonstrators in Rawalakot in Pakistan-Occupied Kashmir (POK) amid widening protests across the region."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/pentagon-evacuated-as-us-officials-probe-possible-hazardous-exposure-multiple-floors-under-lockdown-2925346-2026-06-11",
-      "headline": "Pentagon evacuated, multiple floors locked down over possible hazardous exposurePentagon spokesman Sean Parnell said monitoring systems inside the building detected an issue that required immediate precautionary action."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-news-indian-origin-american-unicorn-companies-lead-new-nfpa-report-findings-2924476-2026-06-11",
-      "headline": "Indian-origin entrepreneurs create unicorn record in US amid immigration backlashWhile Indian immigrants find themselves at the centre of the US's anti-immigrant push, a new report shows that India-born entrepreneurs founded or co-founded more US unicorns than immigrants from any other country. Indians topped the list with 96 unicorns, ahead of founders from Israel, the UK, China, Canada and Russia."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/aditya-sharma-oman-tanker-us-naval-strike-family-seeks-repatriation-india-protests-2925219-2026-06-11",
+      "headline": "Want to know what exactly happened: Family of Indian sailor killed in US strikeA pall of gloom descended on Hareta village in Himachal Pradesh's Hamirpur district after relatives were informed of Aditya Sharma's death on Wednesday. Villagers gathered at the family's residence to offer condolences and support."
     },
     {
       "sentiment": "positive",
@@ -306,25 +306,40 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/rajasthan-excess-rainfall-why-too-much-rain-is-bad-climate-change-explained-2925168-2026-06-11",
-      "headline": "Rajasthan tops India in June rainfall, but that's not good newsRajasthan has recorded 187% excess rainfall this June, but intense downpours can bring more bad than good. Here's how."
+      "url": "https://www.indiatoday.in/world/story/pok-protests-rawalakot-firing-pakistan-army-kills-16-over-37-injured-2925322-2026-06-11",
+      "headline": "Pak Army guns down 16 protesters in POK's Rawalakot as demonstrations intensifyAt least 16 protesters were shot dead by Pakistani security forces after they opened fire on demonstrators in Rawalakot in Pakistan-Occupied Kashmir (POK) amid widening protests across the region."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-drug-raid-south-african-woman-dies-meth-lab-suspected-swaroop-nagar-2925380-2026-06-11",
+      "headline": "South African woman jumps to her death during anit-narcotics raid in DelhiOfficials said the operation was part of an ongoing investigation linked to a drug case busted in Burari, where an accused, identified as Frank Dashmond, had earlier been arrested. His arrest eventually led an ANS team to raid a residential building in Swaroop Nagar and apprehend Romeo alias Sky."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/great-millennial-career-crisis-why-millennials-feel-stuck-stressed-and-insecure-at-work-educ-2924988-2026-06-11",
-      "headline": "The Great Millennial Career Crisis: I did everything right, but still felt stuckMillennials were told that education, hard work, and career loyalty would lead to success and stability. Yet many now face burnout, financial stress, career stagnation, and fears about AI. Through personal experiences and broader workplace trends, let's see why the traditional formula for success no longer feels certain for many."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-india-dd-sports-free-matches-zee5-streaming-2924863-2026-06-11",
-      "headline": "No subscription needed: Here's how you can watch World Cup for free in IndiaThe FIFA World Cup 2026 is all set to begin, with the fans in India eagerly waiting to watch each game. Here's how you can watch the matches for free in India."
+      "url": "https://www.indiatoday.in/india/story/air-india-ai171-crash-ahmedabad-officials-recall-relief-dna-identification-2925265-2026-06-11",
+      "headline": "Bodies were unrecognisable: Two officials recall horror of AI171 Ahmedabad crashThe investigation into the crash\u2014one of India's worst aviation disasters\u2014remains ongoing. A year later, two key officials involved in the response, Dr Rakesh Joshi and then Ahmedabad Police Commissioner GS Malik (now Gujarat DGP), have reflected on the coordinated multi-agency effort during the large-scale relief and recovery operations."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/jose-mourinho-real-madrid-return-new-manager-three-year-deal-announcement-2925405-2026-06-12",
+      "headline": "Real Madrid announce Jose Mourinho as new manager to headline comeback era Real Madrid have turned to a familiar face in their search for a revival, bringing Jose Mourinho back to the Santiago Bernabeu on a three-year deal. More than a decade after his first spell, \"The Special One\" is now tasked with leading another rebuild."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-vs-australia-maiden-odi-series-win-dhaka-mustafizur-rahman-2925351-2026-06-11",
+      "headline": "Mustafizur, Taskin star as Bangladesh secure maiden ODI series win vs Australia Bangladesh beat Australia by five wickets in Dhaka to seal their first ODI series win over them. The result was sealed by a sensational early burst from Mustafizur Rahman and Taskin Ahmed with the new ball that wrecked the Aussie top order."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-opening-ceremony-shakira-burna-boy-dai-dai-mexico-city-2925397-2026-06-11",
+      "headline": "Shakira, Burna Boy get World Cup 2026 underway the Dai Dai way Shakira and Burna Boy opened the 2026 Men's FIFA World Cup with a live performance of \"Dai Dai\" at Estadio Azteca in Mexico City. The ceremony blended a tribute to Mexico's roots, a packed musical line-up and the stadium's historic third World Cup hosting role."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-opening-ceremony-live-updates-mexico-vs-south-africa-south-korea-vs-czechia-matches-2925362-2026-06-11",
-      "headline": "Opening Ceremony Live: Shakira set to light up Azteca ahead of opener FIFA World Cup Opening Ceremony Live Updates: It's time for the greatest spectacle in sporting history to begin once again as the FIFA World Cup 2026 is all set to begin in Azteca, Mexico City with a sensational opening ceremony. Shakira will headline the event with her song 'Dai Dai' set to be performed live in front of a buoyant crowd. This will be followed by Mexico vs South Africa and then Czechia taking on South Korea later on in the day."
+      "headline": "Mexico vs South Africa Live: 1-0, Quinones gives Mexico early lead in Azteca Mexico vs South Africa Live Updates: Mexico 1-0 South Africa, Julian Quinones is the hero for Mexico at the moment as he scores inside 10 minutes to give the co-hosts the lead in Mexico City stadium."
     },
     {
       "sentiment": "positive",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-afghanistan-vaibhav-sooryavanshi-batting-maturity-restraint-in-44-run-cameo-2925131-2026-06-11",
-      "headline": "Sooryavanshi trades aggression for restraint in 44-run cameo vs Afghanistan A Vaibhav Sooryavanshi showcased a different facet of his batting during India A's clash against Afghanistan A, scoring a brisk 44 off 22 balls while relying more on timing and placement than outright power. The 15-year-old struck nine boundaries and gave India A a flying start."
+      "headline": "Sooryavanshi trades aggression for restraint in 44-run cameo vs Afghanistan AVaibhav Sooryavanshi showcased a different facet of his batting during India A's clash against Afghanistan A, scoring a brisk 44 off 22 balls while relying more on timing and placement than outright power. The 15-year-old struck nine boundaries and gave India A a flying start."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/anvay-dravid-india-u19-squad-sri-lanka-odi-series-rahul-dravid-son-2925126-2026-06-11",
-      "headline": "Another Dravid in India colours: BCCI picks Rahul's son Anvay in U19 squad Rahul Dravid's younger son, Anvay, has been named in India's Under-19 one-day squad for Sri Lanka. The call-up rewards his domestic form and begins his pathway in the next World Cup cycle."
+      "headline": "Another Dravid in India colours: BCCI picks Rahul's son Anvay in U19 squadRahul Dravid's younger son, Anvay, has been named in India's Under-19 one-day squad for Sri Lanka. The call-up rewards his domestic form and begins his pathway in the next World Cup cycle."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-opening-ceremony-live-streaming-when-and-where-to-watch-in-india-2925088-2026-06-11",
-      "headline": "All you need to know about FIFA World Cup opening ceremony The FIFA World Cup opens with three ceremonies across Mexico City, Toronto and Los Angeles over two days. Shakira will headline the first opening ceremony in Mexico on Thursday, performing her official tournament single \"Dai Dai\" live for the first time."
+      "headline": "All you need to know about FIFA World Cup opening ceremonyThe FIFA World Cup opens with three ceremonies across Mexico City, Toronto and Los Angeles over two days. Shakira will headline the first opening ceremony in Mexico on Thursday, performing her official tournament single \"Dai Dai\" live for the first time."
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/richa-ghosh-india-vs-england-68-in-vain-in-womens-t20-world-cup-warm-up-2924804-2026-06-10",
       "headline": "Explosive Richa Ghosh finds form, but India lose final T20 World Cup warm-upWomen's T20 World Cup 2026: Richa Ghosh hit 68 off 36, but India lost to England in Cardiff in their final warm-up match. Her counterattack eased concerns before Sunday's World Cup opener, though India's top order still remains under scrutiny."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-india-igor-stimac-gurpreet-commentary-2924787-2026-06-10",
-      "headline": "FIFA World Cup coverage in India headlined by Igor Stimac, Gurpreet SandhuWith the FIFA World Cup 2026 just days away, ZEE5 has assembled a star-studded multilingual commentary team featuring Bhaichung Bhutia, Gurpreet Singh Sandhu, Igor Stimac and I.M. Vijayan to bring the tournament closer to football fans across India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-promotes-inaugural-jharkhand-t20-league-after-missing-ipl-2026-2924777-2026-06-10",
-      "headline": "After missing IPL, MS Dhoni promotes inaugural edition of Jharkhand T20 leagueMS Dhoni attended the opening ceremony of the inaugural Jharkhand T20 League in Ranchi on Wednesday. His presence gave the new tournament a high-profile start."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-kerala-fever-flags-flexes-fan-rivalries-state-2924764-2026-06-10",
-      "headline": "FIFA World Cup fever grips Kerala as God's own country prepares for tournamentWorld Cup fever has engulfed Kerala, with flags, cutouts and flex battles stretching across the state. Beneath the carnival sits a familiar truth: deep football culture, thin grassroots support and one more emotional wait for Messi, Ronaldo and Neymar."
     }
   ],
   "education": [
