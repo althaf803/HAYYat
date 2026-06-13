@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-diljit-dosanjh-feud-farmers-protest-weve-never-met-bharat-bhhagya-viddhaata-main-vaapas-aaunga-clash-2926227-2026-06-13",
+      "headline": "Kangana Ranaut says she has nothing against Diljit Dosanjh: We've never met Actor-politician Kangana Ranaut said her clash with actor-singer Diljit Dosanjh was only over differing views and not personal. Her remarks revisit their 2020 farmers' protests row as their respective new films open on the same day."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/story/himanshu-jangra-regrets-attending-pranit-more-show-rs-370-biryani-remark-wasnt-totally-true-2926203-2026-06-13",
       "headline": "Himanshu Jangra apologises again, says viral biryani story wasn't totally true Himanshu Jangra has opened up about the fallout from the controversy linked to Pranit More's show. In a conversation with his former boss, he spoke about the trolling, his firing, his family's reaction and why he now regrets attending the event."
     },
@@ -191,21 +196,16 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/bharat-bhhagya-viddhaata-box-office-collection-day-1-kangana-ranaut-film-opens-on-slow-note-2925921-2026-06-12",
       "headline": "Bharat Bhhagya Viddhaata box office Day 1: Kangana Ranaut film opens on slow note Actor Kangana Ranaut's Bharat Bhhagya Viddhaata opened with modest collections on a crowded Friday at the box office. Its weekend run will now hinge on word-of-mouth in a nine-film clash."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/haunted-3d-echoes-of-the-past-review-vikram-bhatt-ghost-drama-works-better-than-expected-2925909-2026-06-12",
-      "headline": "Haunted 3D review: Familiar ghost story that works better than expectedRelease Date:Sun Jul 12, 2026 Vikram Bhatt's Haunted 3D: Echoes of the Past follows a betrayed director into a cursed palace and a ghostly romance. The film's mystery holds attention, but weak VFX and minimal scares limit its impact."
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-modi-us-president-donald-trump-to-meet-in-france-confirms-white-house-2926215-2026-06-13",
-      "headline": "PM Modi, US President Donald Trump to meet in France, confirms White HousePM Modi, US President Donald Trump to meet in France, confirms White House"
+      "headline": "PM Modi, Trump to meet on sidelines of G7 Summit in France on June 17The meeting will mark the first face-to-face interaction between the two leaders since February 2025, when Prime Minister Modi visited President Trump following his victory in the November 2024 US presidential election."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/us-blockade-violation-wont-be-tolerated-rubio-to-jaishankar-after-india-protests-attack-on-ships-2926204-2026-06-13",
       "headline": "Blockade violation won't be tolerated: Rubio to Jaishankar as India protests attacksThe conversation between Marco Rubio and S Jaishankar occurred days after a US attack killed three Indian seafarers off the Oman Coast. Jaishankar reiterated India's strong protest over the attack during the conversation with Marco Rubio."
     },
@@ -217,12 +217,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-live-score-1st-odi-afghanistan-tour-of-india-2026-ind-vs-afg-dharamshala-2926035-2026-06-13",
-      "headline": "Live, 1st ODI: Rohit, Gill get 195 chase underwayIndia (IND) vs Afghanistan (AFG) 1st ODI Live Score: Gurnoor Brar was the star of the show with the ball as India restrict Afghanistan to 194 despite Rahmanullah Gurbaz' sensational 102. Brar and Dubey picked up three wickets each and Nitish Kumar Reddy got two as the visitors fell apart in the second half of the innings."
+      "headline": "Live, 1st ODI: Onus on Gill as India lose ShreyasIndia (IND) vs Afghanistan (AFG) 1st ODI Live Score: The onus is on Shubman Gill to get India home as the hosts lose Shreyas Iyer. Afghanistan will retain some hope as they have applied the squeeze on India in the chase."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/chandigarh/story/chandigarh-sector-11-shooting-jaanki-dass-killed-at-kumar-medicos-2926155-2026-06-13",
-      "headline": "Cashier shot dead by masked gunmen at Chandigarh shop, police suspect old rivalryGunmen opened fire on cashier Jaanki Dass inside a medical store in Chandigarh's Sector 11 on Saturday afternoon. Police have imposed nakabandi, checked CCTV footage and are probing whether old threats or another motive led to the attack."
+      "url": "https://www.indiatoday.in/sports/football/story/sarpreet-tahsin-samuel-nishan-4-indian-origin-players-fifa-world-cup-2026-2926072-2026-06-13",
+      "headline": "No India at the FIFA World Cup, but 4 Indian-origin stars are ready to shineAlthough India will not be at the 2026 FIFA World Cup, four players with Indian roots will be part of the tournament. New Zealand's Sarpreet Singh, Qatar's Tahsin Mohammed Jamshid, DR Congo's Samuel Moutoussamy and Australia's Nishan Velupillay will all represent their respective countries."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/iran-booby-traps-uranium-site-tunnels-mines-us-deal-talks-near-2926229-2026-06-13",
+      "headline": "Iran booby-traps uranium sites with mines as deal with US takes shape: ReportIran has fortified tunnels holding highly enriched uranium as it moves closer to a possible deal with the US. The move could complicate verification, recovery and removal of the stockpile even if an agreement is sealed."
     },
     {
       "sentiment": "positive",
@@ -236,13 +241,33 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/chandigarh/story/chandigarh-sector-11-shooting-jaanki-dass-killed-at-kumar-medicos-2926155-2026-06-13",
+      "headline": "Cashier shot dead by masked gunmen at Chandigarh shop, police suspect old rivalryGunmen opened fire on cashier Jaanki Dass inside a medical store in Chandigarh's Sector 11 on Saturday afternoon. Police have imposed nakabandi, checked CCTV footage and are probing whether old threats or another motive led to the attack."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/technology/features/story/explained-why-us-govt-banned-indians-all-foreigners-from-using-anthropic-claude-fable-5-mythos-2926023-2026-06-13",
       "headline": "Why US govt banned all foreigners from using Anthropic Claude Fable 5 & MythosThe US has forced Anthropic to block access to its most advanced AI models for all foreign nationals, including Indians. But why is Washington getting possessive about cutting-edge AI, and what does it mean for countries like India that still rely heavily on foreign technology? Lets take a closer look."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/sarpreet-tahsin-samuel-nishan-4-indian-origin-players-fifa-world-cup-2026-2926072-2026-06-13",
-      "headline": "No India at the FIFA World Cup, but 4 Indian-origin stars are ready to shineAlthough India will not be at the 2026 FIFA World Cup, four players with Indian roots will be part of the tournament. New Zealand's Sarpreet Singh, Qatar's Tahsin Mohammed Jamshid, DR Congo's Samuel Moutoussamy and Australia's Nishan Velupillay will all represent their respective countries."
+      "url": "https://www.indiatoday.in/science/story/monsoon-western-disturbance-heat-wave-india-weather-june-14-2926206-2026-06-13",
+      "headline": "One country, two extremes: Why India will be both soaked and scorching SundayOn Sunday, June 14, India faces three weather systems at once: a western disturbance soaking the northwest, the southwest monsoon climbing up from the south, and a heat wave gripping central India. Here is what the IMD forecast means and the simple science behind it."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-odi-rahmanullah-gurbaz-gautam-gambhir-2926221-2026-06-13",
+      "headline": "How Gautam Gambhir became the architect of 2nd fastest ODI hundred vs IndiaRahmanullah Gurbaz's 48-ball hundred lit up the Dharamsala skies on Saturday. Playing the opening ODI of the 3-match series, Gurbaz entertained the crowd with one of the most destructive ODI knocks played against India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/institutions-of-eminence-have-indias-world-class-institutes-delivered-on-promises-2926168-2026-06-13",
+      "headline": "9 years, elite status, big funding: Did India's 'world-class' institutes plan work?India plans to add four more private universities to its Institutions of Eminence programme. But nearly a decade after the scheme began, India still lacks a \"world-class\" university in the QS top 100. So does it justify the attention, autonomy and funding? Here's a look at rankings, funding, Jio Institute and whether the world-class university experiment is delivering."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/shahjahanpur-arrest-21-year-old-held-for-posing-as-senior-indian-army-officer-2926059-2026-06-13",
+      "headline": "Bouncers, car, air pistol: 21-year-old 'Brigadier' arrested in UP after Army sets trapA 21-year-old man posing as an Army Brigadier was arrested in Uttar Pradesh's Shahjahanpur. During questioning, the accused said he failed NEET but lied to his heart patient mother that he had become an armed forces doctor. He allegedly procured military uniforms and insignia to maintain the deception."
     },
     {
       "sentiment": "negative",
@@ -250,19 +275,34 @@
       "headline": "Maharashtra coach rapes teen trainee for 3 years, films abuse to blackmail herAbhijit Mandal is also accused of recording videos and photographs of the assaults and later using them to threaten the victim when she began to distance herself from him."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/society/story/can-rs-30000-measure-a-homemakers-labour-women-weigh-in-on-the-supreme-court-ruling-2926071-2026-06-13",
-      "headline": "Can Rs 30,000 measure a homemaker's labour? Women weigh in on the Supreme Court rulingThe Supreme Court has set a minimum Rs 30,000 monthly value for homemakers' domestic care services in accident compensation cases. Homemakers say the amount may be inadequate, but the legal recognition of unpaid work is significant."
-    },
-    {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-australia-vs-south-africa-updates-manchester-2926183-2026-06-13",
-      "headline": "AUS vs SA LIVE: Ellyse Perry departs as Australia eye brisk finishWomens T20 World Cup, AUS vs SA: Ayobonga Khaka has taken the big wicket of Phoebe Litchfield, who was looking good after scoring a 23-ball fifty. Thereafter, Nonkululeko Mlaba took the wicket of Ash Gardner."
+      "headline": "AUS vs SA LIVE: Laura Wolvaardt key as Nadine de Klerk departs in 173 chaseWomens T20 World Cup, AUS vs SA: Georgia Wareham has taken the crucial wicket of Nadine de Klerk. Laura Wolvaardt remains the key as the Proteas look to chase down 173 in Manchester."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/institutions-of-eminence-have-indias-world-class-institutes-delivered-on-promises-2926168-2026-06-13",
-      "headline": "9 years, elite status, big funding: Did India's 'world-class' institutes plan work?India plans to add four more private universities to its Institutions of Eminence programme. But nearly a decade after the scheme began, India still lacks a \"world-class\" university in the QS top 100. So does it justify the attention, autonomy and funding? Here's a look at rankings, funding, Jio Institute and whether the world-class university experiment is delivering."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/anurag-kashyap-bandar-main-vaapas-aaunga-obsession-flags-fewer-shows-in-theatres-prioritise-our-films-2926134-2026-06-13",
+      "headline": "Prioritise our films: Anurag Kashyap on Bandar's struggle against ObsessionFilmmaker Anurag Kashyap criticised theatres for giving limited shows to Indian films like Bandar while the Hollywood film Obsession continued to dominate screens. He questioned how local cinema could grow without better screen allocation and visibility."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-611-12-06-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/himanshu-jangra-regrets-attending-pranit-more-show-rs-370-biryani-remark-wasnt-totally-true-2926203-2026-06-13",
+      "headline": "Himanshu Jangra apologises again, says viral biryani story wasn't totally trueHimanshu Jangra has opened up about the fallout from the controversy linked to Pranit More's show. In a conversation with his former boss, he spoke about the trolling, his firing, his family's reaction and why he now regrets attending the event."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-paper-leak-kota-parents-stay-with-aspirants-amid-re-neet-stress-2924347-2026-06-13",
+      "headline": "Anxiety, uncertainty, and sleepless nights: What Kota told usHandcrafted ByOur Editors India Today travelled to Kota to listen, not just to toppers and teachers, but to the anxieties, hopes and unanswered questions that now define India's coaching capital."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/25-years-later-i-watched-aamir-khan-lagaan-for-the-first-time-it-still-hits-for-six-2925631-2026-06-13",
+      "headline": "25 years later, I watched Lagaan for the first time. It still hits for sixTwenty-five years later, I watched Lagaan and it still feels astonishingly alive. What could have easily become a relic of another era remains a deeply moving story about hope, community, nation-building and standing up against impossible odds."
     },
     {
       "sentiment": "positive",
@@ -276,51 +316,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/story/himanshu-jangra-regrets-attending-pranit-more-show-rs-370-biryani-remark-wasnt-totally-true-2926203-2026-06-13",
-      "headline": "Himanshu Jangra apologises again, says viral biryani story wasn't totally trueHimanshu Jangra has opened up about the fallout from the controversy linked to Pranit More's show. In a conversation with his former boss, he spoke about the trolling, his firing, his family's reaction and why he now regrets attending the event."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/s-jaishankar-finland-quip-elina-valtonen-viral-russian-oil-price-cap-2926046-2026-06-13",
-      "headline": "Not supposed to say that: Jaishankar's quip draws hilarious reaction from Finnish FMA routine media interaction in Finland turned into a viral moment after a quick exchange between S Jaishankar and his Finnish counterpart. What followed drew laughter in the room and plenty of attention online."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-611-12-06-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/pak-pm-signals-end-to-us-iran-conflict-says-peace-deal-expected-in-24-hours-2926162-2026-06-13",
       "headline": "Pak PM says US-Iran deal signing likely within 24 hours, Tehran rejects claim Live UpdatesTalking about the expected peace deal on X, Sharif expressed his gratitude to both the United States and Iran for their efforts to secure the truce pact that aims to end the over-three-month-long conflict."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/neet-paper-leak-kota-parents-stay-with-aspirants-amid-re-neet-stress-2924347-2026-06-13",
-      "headline": "Anxiety, uncertainty, and sleepless nights: What Kota told usHandcrafted ByOur Editors India Today travelled to Kota to listen, not just to toppers and teachers, but to the anxieties, hopes and unanswered questions that now define India's coaching capital."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/25-years-later-i-watched-aamir-khan-lagaan-for-the-first-time-it-still-hits-for-six-2925631-2026-06-13",
-      "headline": "25 years later, I watched Lagaan for the first time. It still hits for sixTwenty-five years later, I watched Lagaan and it still feels astonishingly alive. What could have easily become a relic of another era remains a deeply moving story about hope, community, nation-building and standing up against impossible odds."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/shahjahanpur-arrest-21-year-old-held-for-posing-as-senior-indian-army-officer-2926059-2026-06-13",
-      "headline": "Bouncers, car, air pistol: 21-year-old 'Brigadier' arrested in UP after Army sets trapA 21-year-old man posing as an Army Brigadier was arrested in Uttar Pradesh's Shahjahanpur. During questioning, the accused said he failed NEET but lied to his heart patient mother that he had become an armed forces doctor. He allegedly procured military uniforms and insignia to maintain the deception."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sejal-pawar-kem-hospital-mumbai-male-cadaver-joke-pranit-more-rs-370-biryani-row-2926099-2026-06-13",
-      "headline": "Sejal Pawar sent on 15-day leave over male cadavers' joke at Pranit More's showKEM Hospital has sent MBBS student Sejal Pawar on 15-day leave over remarks made during Pranit More's show. The institute has launched a probe as the controversy widened to police action and public backlash."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/madhur-virli-rape-joke-clip-backlash-rs-370-biryani-row-pranit-more-2926065-2026-06-13",
-      "headline": "Madhur Virli's 'cuddle after rape' joke clip goes viral, adds to Rs 370 biryani rowAs the fallout from the viral 'Rs 370 Biryani' controversy continues, another comedian has landed in the spotlight. An old stand-up clip has resurfaced online, sparking anger and reigniting a debate over comedy's limits."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-odi-rahmanullah-gurbaz-gautam-gambhir-2926221-2026-06-13",
+      "headline": "How Gautam Gambhir became the architect of 2nd fastest ODI hundred vs India Rahmanullah Gurbaz's 48-ball hundred lit up the Dharamsala skies on Saturday. Playing the opening ODI of the 3-match series, Gurbaz entertained the crowd with one of the most destructive ODI knocks played against India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-afg-shubman-gill-stunning-slip-catch-first-odi-dharamsala-2926220-2026-06-13",
+      "headline": "Shubman Gill stuns Dharamsala with flying slip catch against Afghanistan IND vs AFG, 1st ODI: Shubman Gill produced a stunning one-handed catch in the slips to dismiss Afghanistan's Allah Ghazanfar during the first ODI in Dharamsala, leaving fans in awe."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/fatima-sana-injury-update-pakistan-captain-womens-t20-world-cup-match-vs-india-2926211-2026-06-13",
@@ -332,9 +342,9 @@
       "headline": "Gurbaz lights up Dharamsala with fastest ODI hundred by Afghanistan batter India vs Afghanistan: Rahmanullah Gurbaz lit up the skies of Dharamsala with a lightning-quick hundred. The batter registered the fastest ODI hundred by an Afghan batter in the rain-affected ODI of the 3-match series."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-australia-vs-south-africa-updates-manchester-2926183-2026-06-13",
-      "headline": "AUS vs SA LIVE: Ellyse Perry departs as Australia eye brisk finish Womens T20 World Cup, AUS vs SA: Ayobonga Khaka has taken the big wicket of Phoebe Litchfield, who was looking good after scoring a 23-ball fifty. Thereafter, Nonkululeko Mlaba took the wicket of Ash Gardner."
+      "headline": "AUS vs SA LIVE: Laura Wolvaardt key as Nadine de Klerk departs in 173 chase Womens T20 World Cup, AUS vs SA: Georgia Wareham has taken the crucial wicket of Nadine de Klerk. Laura Wolvaardt remains the key as the Proteas look to chase down 173 in Manchester."
     },
     {
       "sentiment": "positive",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bcci-bilateral-cricket-ipl-dates-march-2926118-2026-06-13",
-      "headline": "BCCI evaluating feasibility of bilaterals, IPL likely from early March The Indian Cricket Board is assessing the feasibility of bilateral cricket while considering a larger window for the Indian Premier League. A BCCI source suggested that work is already underway as the tournament looks to expand to a 94-game format."
+      "headline": "BCCI evaluating feasibility of bilaterals, IPL likely from early MarchThe Indian Cricket Board is assessing the feasibility of bilateral cricket while considering a larger window for the Indian Premier League. A BCCI source suggested that work is already underway as the tournament looks to expand to a 94-game format."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jess-kerr-health-challenges-bells-palsy-diabetes-new-zealand-womens-t20-world-cup-2926104-2026-06-13",
-      "headline": "New Zealand's Jess Kerr refuses to let facial paralysis, diabetes crush her dreams Women's T20 World Cup: Despite battling Bell's Palsy, Type 1 diabetes and career-ending running injuries, Jess Kerr refused to let adversity define her, forging a successful international cricket career with New Zealand."
+      "headline": "New Zealand's Jess Kerr refuses to let facial paralysis, diabetes crush her dreamsWomen's T20 World Cup: Despite battling Bell's Palsy, Type 1 diabetes and career-ending running injuries, Jess Kerr refused to let adversity define her, forging a successful international cricket career with New Zealand."
     },
     {
       "sentiment": "positive",
@@ -399,7 +409,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-live-score-1st-odi-afghanistan-tour-of-india-2026-ind-vs-afg-dharamshala-2926035-2026-06-13",
-      "headline": "Live, 1st ODI: Gurnoor stars as India restrict Afghanistan to 194India (IND) vs Afghanistan (AFG) 1st ODI Live Score: Gurnoor Brar was the star of the show with the ball as India restrict Afghanistan to 194 despite Rahmanullah Gurbaz' sensational 102. Brar and Dubey picked up three wickets each and Nitish Kumar Reddy got two as the visitors fell apart in the second half of the innings."
+      "headline": "Live, 1st ODI: Gill leading hosts to 195 targetIndia (IND) vs Afghanistan (AFG) 1st ODI Live Score: Shubman Gill remains strong in the run chase despite losing Ishan Kishan, who played an entertaining cameo of 34. Gill and Shreyas Iyer will be aiming to get the job done while Afghanistan will hope to cut the game open with one more strike."
     },
     {
       "sentiment": "positive",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-kylian-mbappe-criticism-ousmane-dembele-france-vs-senegal-2925954-2026-06-13",
       "headline": "Dembele shuts Mbappe critics down ahead of France's World Cup openerFIFA World Cup 2026: Ousmane Dembele has thrown his support behind France captain Kylian Mbappe ahead of the World Cup , calling the criticism aimed at the Real Madrid star \"very unfair.\" The Ballon d'Or winner insisted people often forget that Mbappe is \"still a human being\" despite the constant scrutiny surrounding him."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/eng-vs-sl-womens-t20-world-cup-dani-wyatt-hodge-century-england-win-edgbaston-report-2925952-2026-06-13",
-      "headline": "Dani Wyatt-Hodge, Freya Kemp fuel England's rout in Women's T20 World Cup openerDanni Wyatt-Hodge's unbeaten century powered England to a record 219/1 before Freya Kemp's four-wicket haul sealed an 87-run victory over Sri Lanka in the Women's T20 World Cup opener."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-canada-vs-bosnia-cyle-larin-draw-in-match-report-2925949-2026-06-13",
-      "headline": "Cyle Larin rescues Canada in 1-1 draw with Bosnia at home World Cup openerFIFA World Cup 2026: Super-sub Cyle Larin scored in the 78th minute as Canada salvaged a 1-1 draw against Bosnia and Herzegovina in Toronto. The point kept the co-hosts steady in their Group B opener after they dominated large stretches without injured captain Alphonso Davies."
     }
   ],
   "education": [
