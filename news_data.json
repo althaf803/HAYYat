@@ -1,6 +1,26 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/elon-musk-quadrillionaire-claim-moon-mars-factories-dollar-future-2927525-2026-06-16",
+      "headline": "World's 1st trillionaire says a quadrillion-dollar fortune 'not impossible'Elon Musk said becoming the world's first quadrillionaire is \"not impossible\" and linked it to factories on the Moon and Mars. He also said dollars may no longer matter in a future shaped by AI, robots and interplanetary industry."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/bank-of-japan-interest-rates-raised-to-1-percent-as-oil-shock-fuels-inflation-fears-2927466-2026-06-16",
+      "headline": "Japan raises interest rates to 31-year high as West Asia war fuels inflation fearsThe Bank of Japan raised its policy rate to 1% from 0.75%, the highest level since 1995, citing faster pass-through from crude oil prices. The move signalled concern that oil-led cost pressures could push inflation above target while keeping focus on gradual further hikes."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-200-points-higher-nifty-above-23900-hcltech-up-2-2927429-2026-06-16",
+      "headline": "Dalal Street extends gains as Iran-US peace deal eases inflation concernsThe S&P BSE Sensex gained 306.22 points, or 0.40%, to 76,570.55 in early trade, while the NSE Nifty50 rose 72.95 points, or 0.31%, to 23,926.85 as of 9:36 am."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-bank-mis-selling-insurance-ulip-rules-forced-bundling-dark-patterns-banned-january-2027-2927427-2026-06-16",
+      "headline": "RBI curb on mis-selling: Banks can't sell financial products you don't needThe RBI has issued binding directions banning forced bundling, mis-selling and manipulative digital sales tactics by commercial banks. The rules introduce refunds, tighter consent norms and direct accountability for agents from January 1, 2027."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/government-hikes-windfall-tax-on-diesel-atf-exports-petrol-duty-unchanged-2927334-2026-06-15",
       "headline": "Govt hikes special duty on diesel, aviation fuel exports amid West Asia crisisThe Centre has increased the windfall profit tax on diesel exports to Rs 14 per litre and on ATF exports to Rs 12.5 per litre from June 16, while retaining the petrol export duty at Rs 1.5 per litre."
@@ -79,29 +99,94 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/groceries-fuel-school-fees-is-your-monthly-budget-about-to-get-tighter-2925739-2026-06-12",
       "headline": "Groceries, fuel, school fees: Is your monthly budget about to get tighter?School fees, petrol, vegetables, utility bills\u2014the list of monthly expenses never seems to end. As inflation rises, many families are asking the same question: is their budget about to get even tighter?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/retail-inflation-rises-to-393-in-may-against-348-in-april-stays-below-rbi-target-2925695-2026-06-12",
-      "headline": "Inflation rises to 3.93% for May as West Asia conflict pushes up fuel and food pricesFood inflation continued to move higher in May. It stood at 4.78%, up from 4.20% in April, showing that prices of food items are rising faster than they were a month earlier."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-closing-sensex-advances-over-1600-points-nifty-above-23600-titan-up-crude-oil-falls-2925660-2026-06-12",
-      "headline": "Markets rally on easing West Asia tensions, oil falling below $88The S&P BSE Sensex surged 1,695.40 points, or 2.30%, to close at 75,527.95, while the NSE Nifty50 jumped 461.30 points, or 1.99%, to settle at 23,622.90."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/salary-mismatch-to-missed-interest-income-7-itr-mistakes-that-can-trigger-tax-notices-2925636-2026-06-12",
-      "headline": "Salary mismatch to missed interest: 7 ITR mistakes that can trigger tax noticesFiling your ITR may seem straightforward, but even a minor reporting error can attract the attention of the tax department. Here are seven mistakes you should watch out for."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/spacex-ipo-overvalue-starts-trading-today-risks-investors-should-know-elon-musk-trillionaire-2925624-2026-06-12",
-      "headline": "The world's biggest IPO starts trading today. Is Elon Musk's SpaceX overvalued?SpaceX begins trading on Nasdaq after a record $75 billion IPO and a $1.75 trillion valuation. The debut has sharpened questions over valuation, Musk's control, xAI losses and broader market liquidity."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vishal-funds-education-of-3-girls-after-cm-vijay-declines-bouquet-and-shawl-2927535-2026-06-16",
+      "headline": "CM Vijay declines bouquet and shawl, actor Vishal uses the money to educate 3 girls Actor Vishal said Tamil Nadu Chief Minister Vijay declined the customary bouquet and shawl during a meeting. He said he used that money instead to support the education of three underprivileged girls in the Chief Minister's name."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/leaked-avengers-doomsday-clip-hints-at-mcus-biggest-crossover-battle-yet-2927549-2026-06-16",
+      "headline": "Leaked Avengers: Doomsday clip hints at MCU's biggest crossover battle yet A newly surfaced Avengers: Doomsday leak has sparked fresh speculation about the MCU's biggest crossover. The footage appears to reveal a major conflict that Marvel had kept hidden until now."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/akshay-kumar-tees-maar-khan-shoot-farah-khan-recalls-daily-helicopter-commute-2927508-2026-06-16",
+      "headline": "Main paise kha gaya? Akshay reacts as Farah Khan says he used helicopter like taxi Farah Khan recalled that Akshay Kumar flew by helicopter to the Tees Maar Khan set every day. The anecdote sparked a playful exchange and renewed attention on the film's making years later."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-20-santy-sharma-rapper-cockroach-janata-party-critic-rumoured-to-join-salman-khan-reality-show-show-2927544-2026-06-16",
+      "headline": "Bigg Boss 20: Who is Santy Sharma, rapper and CJP critic rumoured to join show? Rapper Santy Sharma has emerged as a rumoured contestant for Bigg Boss 20. Here's everything to know about the Ratlam-based singer, his career and his remarks on the Cockroach Janata Party."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-lyricist-anantha-sriram-says-we-are-items-for-disliking-item-songs-wait-till-you-hear-the-lyrics-2927368-2026-06-16",
+      "headline": "Peddi lyricist says we're items for disliking item songs. Wait till you hear lyrics Anantha Sriram's response to criticism of Peddi's Hellallallo lyrics has reignited debate over item songs. The row has widened into a larger argument over audience criticism, accountability and creative freedom. Also, have you heard the entire song?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/haunted-3d-echoes-of-the-past-shows-why-vikram-bhatt-is-bollywoods-horror-king-2927127-2026-06-16",
+      "headline": "'Haunted 3D: Echoes Of The Past' shows why Vikram Bhatt is Bollywood's horror king Low budget, simplified stories, music, melodrama, good old jump-scares: With Haunted 3D: Echoes Of The Past, Vikram Bhatt shows again why no one does Bollywood horror as well as him."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/lagaan-actor-paul-blackthorne-didnt-know-cricket-suffered-heat-stroke-while-filming-2927457-2026-06-16",
+      "headline": "Lagaan actor Paul Blackthorne didn't know cricket, suffered heat stroke while filming Paul Blackthorne revisited his Lagaan experience and admitted he was terrible at cricket despite playing Captain Andrew Russell. He also recalled suffering heat stroke on set, underscoring the demanding conditions behind the film."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/television/story/tv-news-sanchita-ugale-suicide-friend-alleges-harassment-by-saajan-ghar-co-star-ujjwal-sharma-2927456-2026-06-16",
+      "headline": "Actor Sanchita Ugale suicide: Friend alleges Saajan Ghar co-star harassed her After Sanchita Ugale's death, her friend Indraxi Kanjilal accused co-star Ujjwal Sharma of harassment. She also rejected his remarks about the actor's past relationship and said complaints had gone nowhere."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/off-campus-season-2-starts-filming-first-glimpse-of-allie-and-dean-go-viral-2927432-2026-06-16",
+      "headline": "Off Campus season 2 starts filming, first glimpse of Allie and Dean go viral Off Campus season two has officially entered production, and a new update reveals which fan-favourite characters are returning, who is missing, and what changes viewers can expect."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/television/story/tv-news-sanchita-ugale-suicide-cousin-alleges-mental-harassment-casting-pressure-probe-2927437-2026-06-16",
+      "headline": "TV actor Sanchita Ugale's brother claims casting agents harassed her, seeks probe Sanchita Ugale's brother Akash Satish Ugale has alleged that she faced mental harassment from people linked to the casting circuit before her death. The actor was found dead at her residence on June 14."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/main-vaapas-aaunga-box-office-day-4-imtiaz-ali-film-sees-sharp-dip-on-first-monday-2927428-2026-06-16",
+      "headline": "Main Vaapas Aaunga box office Day 4: Imtiaz Ali film sees sharp dip on first Monday Imtiaz Ali's Main Vaapas Aaunga earned Rs 1.25 crore on its first Monday, taking its total India nett collection to Rs 6.75 crore. Despite positive reviews and strong word-of-mouth, the film continues to face tough competition at the box office."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/simran-silambarasan-meet-tamil-nadu-cm-vijay-at-tvk-headquarters-chennai-2927417-2026-06-16",
+      "headline": "Pics: Actors Simran, Simbu's warm reunion with CM Vijay at his party headquarters Actor Simran met Chief Minister Vijay at the TVK headquarters in Chennai with her family, while actor Silambarasan also called on him. Their posts added to the stream of congratulatory visits after his swearing-in."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/brooklyn-beckham-doordash-video-beckham-family-feud-2927413-2026-06-16",
+      "headline": "It's complicated: Brooklyn Beckham shades parents Victoria-David in new ad amid rift Amid the ongoing rift with his family, Brooklyn Beckham took a subtle dig at parents Victoria and David Beckham in a new ad. His post on social media has once again brought the rift in the limelight."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/joe-alwyn-found-love-again-actors-kiss-with-sarah-pidgeon-sparks-rumours-2927406-2026-06-16",
+      "headline": "Has Joe Alwyn found love again? Actor's kiss with Sarah Pidgeon sparks rumours Fresh romance rumours surround Joe Alwyn after the actor was seen sharing a kiss with rising star Sarah Pidgeon in New York City. Multiple sightings have left fans wondering about the nature of their relationship."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sonam-kapoor-gets-a-sweet-shoutout-from-husband-anand-ahuja-most-inspiring-partner-2927410-2026-06-16",
+      "headline": "Sonam Kapoor gets a sweet shoutout from husband Anand Ahuja: Most inspiring partner Anand Ahuja shared a heartfelt appreciation post for wife Sonam Kapoor, calling her his most inspiring and loving partner. He also shared that the tribute came after a busy few months filled with family milestones, including the birth of their second son."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/haunted-3d-obsession-backrooms-drive-horror-box-office-surge-in-india-2927297-2026-06-16",
+      "headline": "India's box-office horror boom: Haunted 3D, Obsession, Backrooms success decoded Haunted 3D, Backrooms and Obsession are powering a strong run at the Indian box office. Their collections and strong box-office performance show a pattern of audiences turning towards immersive fear-led stories across markets."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/i-was-asked-to-speak-against-salman-khan-sikandar-actor-on-quitting-kala-hiran-2927389-2026-06-16",
+      "headline": "I was asked to speak against Salman Khan: Sikandar actor on quitting Kala Hiran Actor Sonu Mmishra has made fresh claims about his exit from the controversial film Kala Hiran. The Sikandar actor says a clause in the project left him unwilling to continue."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/she-had-no-godfather-sanchita-ugale-grandfather-recalls-her-rise-to-fame-2927386-2026-06-16",
@@ -111,173 +196,103 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/doctor-on-the-edge-review-lee-jae-wook-shin-ye-eun-make-familiar-formula-work-2927340-2026-06-16",
       "headline": "Doctor on the Edge review: Lee Jae-wook, Shin Ye-eun make familiar formula workRelease Date:Mon Jun 01, 2026 Doctor on the Edge follows plastic surgeon Do Ji-ui as he lands on a remote island and clashes with nurse Yook Ha-ri. The series uses medical emergencies and small-town life to explore loneliness, burnout and trust."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/zendaya-tom-holland-madrid-promotion-spider-man-brand-new-day-breaks-the-internet-2927291-2026-06-15",
-      "headline": "Zendaya-Tom's rare outing for Spider-Man: Brand New Day event breaks the internet Zendaya and Tom Holland stepped out together in Madrid to launch Spider-Man: Brand New Day. The appearance renewed attention on both the film and ongoing marriage speculation around the couple."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/kala-hiran-legal-notice-govind-namdev-amit-jani-rs-50-lakh-apology-2927253-2026-06-15",
-      "headline": "Kala Hiran producer sends legal notice to actor Govind Namdev, demands apology Producer Amit Jani has sent a legal notice to actor Govind Namdev over his remarks on Kala Hiran. The dispute has widened the controversy around the film as Salman Khan also seeks a stay in court."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/sanchita-ugale-death-roadies-8-winner-aanchal-alleges-exploitation-industry-pressure-2927146-2026-06-15",
-      "headline": "Sanchita Ugale death: Roadies 8 winner Aanchal alleges exploitation, industry pressure Roadies 8 winner and actor Aanchal Khurana reacted to TV actor Sanchita Ugale's death and spoke about the pressure actors face. Her remarks pointed to alleged exploitation, rejection and the mental strain she says the industry often ignores."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/sing-geetham-trailer-jr-ntr-praises-singeetham-srinivasa-rao-nag-ashwin-film-2927055-2026-06-15",
-      "headline": "Only he can: Jr NTR praises 94-year-old Singeetham Srinivasa Rao's new film attempt Actor Jr NTR praised the recent film Sing Geetham, calling the filmmaker Singeetham Srinivasa Rao's creativity and wisdom at 94 deeply inspiring. The veteran director made his directorial comeback with the latest movie."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/munawar-faruqui-pranit-more-stop-trolling-stand-up-comedy-show-himanshu-jangra-sejal-pawar-there-has-to-be-a-limit-2927086-2026-06-15",
-      "headline": "Munawar Faruqui says stop trolling Pranit More: There has to be a limit Actor-comedian Munawar Faruqui urged people to stop trolling Pranit More and others over their controversial remarks during a comedy show. He said they have already faced serious consequences and asked people to let the legal process take its course."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rashmika-signs-off-as-mandanna-deverakonda-under-vijays-post-fans-react-2927063-2026-06-15",
-      "headline": "Rashmika signs off as 'Mandanna Deverakonda' under Vijay's post, fans react Rashmika Mandanna referred to herself as Rashmika Mandanna Deverakonda at a Telangana scholarship event and in an X reply to Vijay Deverakonda. The exchange drew attention alongside The Deverakonda Foundation's initiative for 180 government school students."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/allu-arjun-happy-4k-rerelease-kerala-anaswara-rajan-screening-2927001-2026-06-15",
-      "headline": "Actor Anaswara Rajan joins fans at Allu Arjun's Happy re-release, dances to songs Actor Anaswara Rajan joined her sister and friends for a screening of Allu Arjun's Happy in Kerala. The 4K re-release has triggered nostalgic celebrations as fans sing and dance to its songs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-extended-version-janhvi-kapoor-scenes-added-after-achiyyamma-backlash-2926969-2026-06-15",
-      "headline": "Peddi extended version includes Janhvi scenes from June 17, not controversial bits The makers of Peddi have announced an extended cut from June 17, adding back three deleted scenes, including two featuring Janhvi Kapoor's Achiyyamma, after backlash over her portrayal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sunny-deol-25-years-of-gadar-thanks-fans-for-keeping-tara-singh-alive-2927012-2026-06-15",
-      "headline": "25 years of Gadar: Sunny Deol thanks fans for keeping Tara Singh alive Actor Sunny Deol celebrated 25 years of Gadar: Ek Prem Katha with a heartfelt note. He thanked fans for keeping Tara Singh and the film alive in their hearts."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/isakhapatnam-trailer-samuthirakani-aishwarya-rajesh-clash-for-power-in-crime-saga-2926916-2026-06-15",
-      "headline": "Isakhapatnam trailer: Samuthirakani, Aishwarya Rajesh clash for power in crime saga Prime Video has unveiled the trailer for its Telugu Original series Isakapatnam ahead of its July 2 release. The seven-episode crime thriller centres on power, revenge and rivalries in a fictional port town."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/standpoint/story/pranit-more-madhur-virli-women-jokes-rape-culture-thinking-i-am-a-man-and-i-am-disgusted-by-it-2925625-2026-06-15",
-      "headline": "I am a man, and I am disgusted by Pranit More-Madhur Virli's 'jokes' As a man, I find Pranit More and Madhur Virli's jokes deeply humiliating. They offend me, yes, but they normalise the violation of women and make every decent man carry the burden of rebuilding trust."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-hellello-controversy-anantha-sriram-defends-song-faces-backlash-2926888-2026-06-15",
-      "headline": "Don't like item songs? Peddi lyricist says you are the 'item' As the debate over Peddi's dance number, Hellello, continues to grow online, lyricist Anantha Sriram has now responded to the criticism. Speaking at the film's success event, he defended the song and the makers' creative choices."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/gadar-hand-pump-scene-anil-sharma-sunny-deol-iconic-moment-25-years-2926907-2026-06-15",
-      "headline": "25 years on, Gadar director says Sunny's iconic hand-pump scene was called illogical At the film's 25-year milestone, director Anil Sharma said Gadar's hand-pump scene almost stalled because many in the team found it illogical. He said Sunny Deol backed the idea, and the moment went on to become a cultural landmark."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/dishani-chakraborty-engagement-myles-mantzaris-mithun-chakraborty-adopted-daughter-hollywood-2926908-2026-06-15",
-      "headline": "Who is Dishani Chakraborty? Mithun's adopted daughter engaged to Myles Mantzaris Dishani Chakraborty announced her engagement to Myles Mantzaris with intimate proposal pictures. The post has renewed curiosity about Mithun Chakraborty's adopted daughter and her Hollywood career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mithun-chakrabortys-daughter-dishani-engaged-to-colorist-myles-mantzaris-2926890-2026-06-15",
-      "headline": "Mithun Chakraborty's daughter Dishani engaged to colourist Myles Mantzaris Dishani Chakraborty, daughter of Mithun Chakraborty and Yogeeta Bali, is engaged to longtime partner Myles Mantzaris. The couple shared glimpses of their seaside proposal on Instagram and revealed that they will get married on December 6, 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/top-imdb-rated-movies-and-shows-recently-added-to-ott-platforms-2926883-2026-06-15",
-      "headline": "Top IMDb-rated movies and shows recently added to OTT platforms From Dhurandhar: The Revenge and Made in India: A Titan Story to Sapne vs Everyone and The Boys, several top IMDb-rated movies and shows have recently arrived on OTT platforms. Here's a look at the highest-rated titles worth streaming this week."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/super-subbu-netflix-first-telugu-original-series-release-date-2-july-2926831-2026-06-15",
-      "headline": "Super Subbu: Sundeep Kishan turns sex ed teacher in Netflix's July release Netflix has announced Super Subbu, its first Telugu original series starring Sundeep Kishan, Mithila Palkar and Murali Sharma. The comedy-drama will premiere in July."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-says-iran-agrees-to-forgo-nuclear-arms-rejects-usd-300-million-us-payment-claim-2927394-2026-06-16",
-      "headline": "Trump says Iran agrees to never have nukes, rejects $300 million payment claimDonald Trump said Iran had agreed never to develop a nuclear weapon and denied reports of a US payment to Tehran. The claim came as Washington and Tehran acknowledged a preliminary ceasefire memorandum while saying a final deal is still pending."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/v-anantha-nageswaran-degrees-employability-trade-skills-health-2927080-2026-06-15",
-      "headline": "MBA era is over in India: What Chief Economic Adviser says about education's futureChief Economic Adviser V Anantha Nageswaran urged India's youth to move beyond academic degrees, focus on practical and automation-resistant skills, and strengthen employability through vocational expertise and human judgement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-300-billion-peace-deal-mou-us-tehran-seeks-sanctions-relief-reconstruction-aid-trump-2927037-2026-06-15",
-      "headline": "The $300-billion weak link in US-Iran peace deal that could restart the warAmid the US-Iran peace deal, here is a look at how Iran has seemingly turned postwar negotiations into economic leverage. There is perhaps a reason why President Trump is eager to project the deal as a victory, and how the proposed $300-billion reconstruction package might leave the peace agreement in tatters."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-trinamool-tmc-mp-split-ritabrata-banerjee-says-rebel-mlas-have-no-plan-to-join-ncpi-2927161-2026-06-15",
-      "headline": "Rebel TMC MLAs won't merge with Nationalist Citizens Party: Ritabrata BanerjeeRebel TMC leader Ritabharata Banerjee said his group of MLAs will not join the rebel MPs in merging with the NCPI and clarified they have no intention of taking a similar step."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-heated-moment-india-a-vs-sri-lanka-a-super-over-2927067-2026-06-15",
-      "headline": "Sooryavanshi pushes Sri Lanka A player, exchanges words after India A lossVaibhav Sooryavanshi was involved in a heated argument with a Sri Lanka A fielder and pushed him after India A's super over loss in Dambulla on Monday, June 15."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-live-score-spain-belgium-saudi-arabia-iran-group-stage-matches-2927177-2026-06-15",
-      "headline": "FIFA WC Live: (IRN 1-1 NZL), Rezaeian strikes as Iran level against New ZealandIran vs New Zealand Live Score, FIFA World Cup 2026: Iran have fought back to make it 1-1 against New Zealand in their Group G clash at the 2026 FIFA World Cup. New Zealand took the lead in the seventh minute through Elijah Just, who finished off a move sparked by excellent hold-up play from captain Chris Wood. However, Iran responded in the 33rd minute when Ramin Rezaeian found the net to bring his side level in an entertaining contest."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/sarvam-ai-funding-hcltech-round-1-5-billion-valuation-india-unicorn-2927387-2026-06-16",
-      "headline": "AI startup Sarvam hits unicorn status after $234 million roundSarvam has entered India's AI unicorn club after raising $234 million in a funding round led by HCLTech, valuing the Bengaluru-based startup at $1.5 billion. The company plans to use the fresh capital to develop advanced AI models and expand its infrastructure footprint."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/firhad-hakim-suvendu-adhikari-kmc-event-tmc-switch-speculation-2927061-2026-06-15",
-      "headline": "Mamata aide Firhad Hakim joins Suvendu Adhikari at Kolkata civic body eventRebel TMC MP Mala Roy, who earlier held the post of KMC Chairperson, was also seen sitting on the stage. Roy is presently the councillor of Ward No. 88 in Kolkata."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/education-today/story/government-bans-telegram-messaging-app-until-neet-re-test-over-use-of-platform-by-cheating-rackets-2927490-2026-06-16",
+      "headline": "Government bans Telegram until June 22 to curb cheating ahead of NEET re-testThe Telegram messaging app has been temporarily blocked in India by the government ahead of the NEET UG 2026 re-test, citing its alleged use by organised cheating rackets. NTA says fraudsters sold fake papers, spread misinformation and exploited Telegram's editing feature to create fabricated \"evidence\" of paper leaks after examinations."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/why-the-brazil-rope-jump-is-a-death-trap-even-with-a-rope-attached-2926827-2026-06-15",
-      "headline": "Why the Brazil rope jump is a death trap, even with a rope attachedNot attaching the rope was not the only issue at the popular rope-jumping spot in Brazil where a 21-year-old woman lost her life."
+      "url": "https://www.indiatoday.in/india/story/nagpur-viral-video-iaf-officers-wife-alleges-rape-blackmail-and-conversion-bid-2927399-2026-06-16",
+      "headline": "Leave me: Video shows IAF officer's wife pleading in alleged conversion, rape caseAccording to the complaint, the woman's former classmate lured her to a hotel on the pretext of a property deal, drugged and raped her, recorded obscene videos, and later used them to blackmail and sexually exploit her. She also alleged being extorted of Rs 3.09 lakh and pressured to convert to Islam."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/world-cup-iran-ordered-to-leave-us-immediately-after-new-zealand-draw-2927539-2026-06-16",
+      "headline": "Iran says team asked to leave US immediately after drawing 2-2 with New ZealandIran coach Amir Ghalenoei criticised FIFA's treatment of his team, calling them the tournament's \"most oppressed\" side after they were instructed by US authorities to leave the United States and return to their base in Tijuana immediately following the draw with New Zealand."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/us-air-force-b-52-stratofortress-crashed-shortly-after-takeoff-from-edwards-air-force-base-in-california-2927367-2026-06-16",
-      "headline": "8 dead as US Air Force B-52 bomber crashes after take-off in CaliforniaA US Air Force B-52 Stratofortress bomber crashed shortly after takeoff from Edwards Air Force Base in California. The airfield was closed, inbound flights diverted, and visitor access suspended. Eight crew members reportedly died in the accident."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/dmk-congress-india-bloc-row-murasoli-attacks-rahul-gandhi-over-ally-betrayal-2927460-2026-06-16",
+      "headline": "Backstabber, immature, weakening INDIA bloc: DMK's all-out attack on Rahul GandhiThe DMK accused the Congress of undermining INDIA bloc allies in state elections while later seeking their support in Lok Sabha polls. It also alleged that the party, with Rahul Gandhi's backing, \"backstabbed\" the DMK in the Tamil Nadu Assembly elections, ending their decades-old alliance."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-iran-virtually-sign-mou-ahead-of-peace-deal-signing-details-of-agreement-to-be-out-in-2-days-2927210-2026-06-15",
-      "headline": "Trump, Vance, Iran Speaker sign MoU to end 4-month war, formal ceremony on FridayThe memorandum lays the foundation for a peace agreement between Washington and Tehran, although officials indicated that several key issues still require further negotiations."
+      "url": "https://www.indiatoday.in/opinion/story/ncert-dancing-girl-image-row-original-debate-mohenjo-daro-figurine-class-9-textbook-2927531-2026-06-16",
+      "headline": "The naked Dancing Girl will stay ignored. Sorry, NCERT, we've failed youFor generations, Indian schoolchildren have turned not to an erotic but a blind eye to the 4,500-year-old Dancing Girl. By masking the Mohenjo-daro brass figurine's bare torso, the NCERT was trying to cultivate inquisitiveness in adolescents, who would have dug deeper. But we have failed the NCERT."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/west-bengal/story/abhishek-banerjee-ed-questioning-11-hours-bengal-primary-school-recruitment-scam-2927379-2026-06-16",
-      "headline": "ED questions Abhishek Banerjee for 11 hours in teacher recruitment scamThe Enforcement Directorate questioned Abhishek Banerjee for more than 11 hours in the West Bengal primary school recruitment scam case. After the session, the TMC leader said he had cooperated fully and alleged pressure on the opposition."
+      "url": "https://www.indiatoday.in/world/us-news/story/h1-visa-us-news-why-cant-an-american-do-the-job-visa-interview-question-foreign-workers-applicants-2927081-2026-06-16",
+      "headline": "Interview question stumping all H-1B applicants: Why can't an American do this job?As US visa scrutiny intensifies, H-1B applicants are increasingly being asked to justify why an American worker cannot do their job. Immigration lawyers say the question reflects a renewed Trump-era focus on protecting US workers and is catching many skilled professionals off guard."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/family-with-infant-misses-train-despite-ac-2-tier-tickets-in-bihar-patliputra-junction-railways-reacts-2926614-2026-06-15",
-      "headline": "Family with toddler misses train despite AC 2 tier tickets in Bihar. Railways reactsAn X post detailed how a family with confirmed AC tickets could not board the Seemanchal Express at Bihar's Patliputra Junction because of a packed crowd and closed coach access."
+      "url": "https://www.indiatoday.in/education-today/news/story/upsc-prelims-2026-nsui-flags-paper-leak-concerns-seeks-probe-into-82-matching-questions-2927422-2026-06-16",
+      "headline": "UPSC prelims: NSUI alleges paper leak, says 82 questions matched coaching notesNSUI has sought a clarification from the UPSC, alleging that 82 questions in the Civil Services Preliminary Examination 2026 matched Anantam IAS study material. The organisation has demanded a transparent probe into the matter."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-iran-deal-live-updates-donald-trump-mojtaba-ceasefire-israel-tehran-strait-of-hormuz-lebanon-2927341-2026-06-15",
-      "headline": "US-Iran Deal Live: Netanyahu says Iran will never get nuclear weapons, deal or no dealUS-Israel-Iran Live Updates: The United States and Iran took a major step towards ending their months-long conflict. US President Donald Trump announced that a memorandum of understanding between the two countries had already been signed ahead of a formal ceremony in Geneva on Friday. The framework agreement is expected to reopen the Strait of Hormuz, and begin a 60-day negotiation process aimed at resolving outstanding disputes, including Iran's nuclear programme. Trump said shipping traffic had already started returning to the strait, helping ease concerns in global energy markets. However, the full text of the agreement remains unpublished, with further details expected in the coming days. Despite the diplomatic breakthrough, tensions persist across the region. Lebanon has emerged as a key point of contention, with Iran insisting the agreement requires an end to hostilities there, while Israel says it will continue acting against Hezbollah if necessary. Fresh Israeli strikes in southern Lebanon shortly after the deal was announced. In his first comments since the agreement became public, Israeli Prime Minister Benjamin Netanyahu reaffirmed that Israel would prevent Iran from obtaining nuclear weapons regardless of any deal and said the country's security campaign was far from over. He also vowed that Israeli forces would remain in security zones where they see ongoing threats. To catch all the live updates, follow our live blog on indiatoday.in."
+      "url": "https://www.indiatoday.in/science/story/mumbai-rain-monsoon-delay-city-faces-driest-june-in-20-years-amid-64-percent-deficit-2927546-2026-06-16",
+      "headline": "Mumbai rain: Monsoon arrival delayed by a week, driest June in two decadesIndia's southwest monsoon has stalled after an early start, delaying its arrival in Mumbai by more than a week. The slowdown has widened rainfall deficits, reduced reservoir storage and increased concern over El Nino."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-g7-summit-trump-says-he-can-help-end-russia-ukraine-conflict-after-iran-breakthrough-2927359-2026-06-16",
-      "headline": "After Iran breakthrough, Trump says he can help end Russia-Ukraine conflictWith the Iran agreement now moving towards formal implementation, Trump indicated that ending the war in Ukraine would be his next major objective."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/peddi-lyricist-anantha-sriram-says-we-are-items-for-disliking-item-songs-wait-till-you-hear-the-lyrics-2927368-2026-06-16",
+      "headline": "Peddi lyricist says we're items for disliking item songs. Wait till you hear lyricsAnantha Sriram's response to criticism of Peddi's Hellallallo lyrics has reignited debate over item songs. The row has widened into a larger argument over audience criticism, accountability and creative freedom. Also, have you heard the entire song?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/standpoint/story/pranit-more-madhur-virli-women-jokes-rape-culture-thinking-i-am-a-man-and-i-am-disgusted-by-it-2925625-2026-06-15",
-      "headline": "I am a man, and I am disgusted by Pranit More-Madhur Virli's 'jokes'As a man, I find Pranit More and Madhur Virli's jokes deeply humiliating. They offend me, yes, but they normalise the violation of women and make every decent man carry the burden of rebuilding trust."
+      "url": "https://www.indiatoday.in/india/uttarakhand/story/uttarakhand-homestay-death-software-engineer-found-dead-in-room-bliss-in-uttarakhand-mussoorie-2927557-2026-06-16",
+      "headline": "On vacation with husband, Delhi techie found dead; blood seen on her bodyA 27-year-old software engineer from Gurugram was found dead in a Uttarakhand homestay room during a holiday with her husband. Police are questioning the husband and staff as forensic and post-mortem reports are awaited."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/pakistan-launches-6-india-watching-satellites-isro-has-a-navic-recovery-plan-2927561-2026-06-16",
+      "headline": "Pakistan launches 6 India-watching satellites: Isro has a NavIC recovery planPakistan has expanded its Earth-observation network with six satellites in 16 months as Isro advances a plan to restore NavIC. The parallel moves highlight a sharper regional focus on surveillance, navigation and strategic space capability."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/rbi-bank-mis-selling-insurance-ulip-rules-forced-bundling-dark-patterns-banned-january-2027-2927427-2026-06-16",
+      "headline": "RBI curb on mis-selling: Banks can't sell financial products you don't needThe RBI has issued binding directions banning forced bundling, mis-selling and manipulative digital sales tactics by commercial banks. The rules introduce refunds, tighter consent norms and direct accountability for agents from January 1, 2027."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/secret-marriage-poison-pact-murder-bengaluru-woman-dead-lover-arrested-after-surviving-police-instagram-post-2927423-2026-06-16",
+      "headline": "Secret marriage, poison pact, murder? Bengaluru woman found dead, lover arrestedA 22-year-old woman was found dead in a Bengaluru rented house, and her alleged lover was arrested after surviving suspected poisoning. Investigators are examining whether it was a failed suicide pact or a murder staged as suicide."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-sri-lanka-a-vaibhav-sooryavanshi-fight-virat-kohli-advice-2927420-2026-06-16",
+      "headline": "Vaibhav Sooryavanshi ignored Virat's advice. Virat spent years ignoring it tooTwo weeks ago, Virat Kohli told Vaibhav Sooryavanshi to block out the noise. On Monday, Vaibhav couldn't. Neither could Kohli, once."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/television/story/tv-news-sanchita-ugale-suicide-cousin-alleges-mental-harassment-casting-pressure-probe-2927437-2026-06-16",
+      "headline": "TV actor Sanchita Ugale's brother claims casting agents harassed her, seeks probeSanchita Ugale's brother Akash Satish Ugale has alleged that she faced mental harassment from people linked to the casting circuit before her death. The actor was found dead at her residence on June 14."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/doctors-prescription-must-for-all-syrups-government-cracks-down-on-over-the-counter-cough-syrup-sales-2927485-2026-06-16",
+      "headline": "Doctor's prescription now mandatory for cough syrups as Centre amends rulesDoctor's prescription must for all syrups: Government cracks down on over-the-counter cough syrup sales"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/food/story/this-japanese-chef-takamasa-osawa-biriyani-osawa-tokyo-knows-more-about-indian-biryani-than-most-of-us-2925490-2026-06-16",
+      "headline": "This Japanese chef knows more about biryani than most of usAs more Indians fall in love with Japan's food, culture and travel experiences, one Japanese chef has spent years chasing the perfect biryani."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/uddhav-thackeray-breaks-silence-sena-ubt-mps-free-to-leave-defection-rumours-prataprao-jadhav-sanjay-raut-react-2927503-2026-06-16",
+      "headline": "If they want to go, let them go: Uddhav Thackeray on Sena (UBT) MPs' defection buzzThackeray's remarks came amid speculation about a possible attempt to poach Sena (UBT) MPs after only four of the party's nine Lok Sabha members attended Sunday's Mumbai meeting in person."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/no-iphone-18-this-year-as-apple-plans-new-launch-strategy-supplier-hints-2927455-2026-06-16",
+      "headline": "No iPhone 18 this year as Apple plans new launch strategy, supplier hintsApple may be preparing a major change to its iPhone release strategy, with reports suggesting the standard iPhone 18 could arrive in early 2027 instead of launching alongside the Pro models. Fresh comments from a key supplier have added weight to the speculation."
     },
     {
       "sentiment": "positive",
@@ -285,96 +300,141 @@
       "headline": "Cadaver code: The dead is the teacher here. A nation needs to take lessonsGiving our body for medical studies, knowing it will be dissected multiple times, is the highest form of donation. This is how cadavers are received, preserved, used with respect and disposed of. But India needs to urgently improve the process of final send-off for cadavers, which might help end their scarcity too."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/madhya-pradesh/story/stray-dog-attack-ujjain-3-year-old-plastic-surgery-2927378-2026-06-16",
-      "headline": "Three-year-old girl receives 50 stitches after stray dog attack in MPA three-year-old girl from Ujjain district suffered severe facial injuries in a stray dog attack and was shifted to Indore for specialised treatment. The case has renewed concern over recurring stray dog attacks in Madhya Pradesh amid court-backed control measures."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/haunted-3d-echoes-of-the-past-shows-why-vikram-bhatt-is-bollywoods-horror-king-2927127-2026-06-16",
+      "headline": "'Haunted 3D: Echoes Of The Past' shows why Vikram Bhatt is Bollywood's horror kingLow budget, simplified stories, music, melodrama, good old jump-scares: With Haunted 3D: Echoes Of The Past, Vikram Bhatt shows again why no one does Bollywood horror as well as him."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/telangana/story/telangana-software-employee-death-hyderabad-techie-found-dead-at-farmhouse-2927283-2026-06-15",
-      "headline": "27-year-old Telangana techie found dead in farmhouse pool, police suspect foul playA Hyderabad software employee was found dead in a farmhouse pool in Yadadri Bhuvanagiri after a company get-together. Police are probing injuries on his body as they examine accidental drowning and foul play."
+      "url": "https://www.indiatoday.in/world/story/brazil-bungee-jump-death-nurse-says-student-was-alive-after-130-foot-fall-2927392-2026-06-16",
+      "headline": "I talked to her: Nurse says Brazilian student was alive after 130-foot bungee fallA Brazilian student died after reportedly being pushed off a 130-foot bridge without a safety cord during an unlicensed bungee jump near Sao Paulo. An off-duty nurse who rushed to the scene said the 21-year-old was still alive after the fall and briefly spoke with her before she died."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/monsoon-slow-el-nino-fast-pacific-ocean-breaks-temperature-record-india-on-alert-2927527-2026-06-16",
+      "headline": "Monsoon slow, El Nino fast: Rain disappears from India as Pacific Ocean burnsIndia's southwest monsoon has slowed as El Nino intensifies in the Pacific and Nino 3.4 temperatures set repeated records. The contrast is raising concern over rainfall deficits during July and August, especially in rain-fed farm regions."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/technology/news/story/sundar-pichai-stanford-graduation-speech-students-walkout-2926617-2026-06-15",
       "headline": "Stanford students walk out during Sundar Pichai's graduation speechStanford University's graduation ceremony saw a group of students walk out during Google CEO Sundar Pichai's keynote address, protesting over the company's reported contracts with government and defence-linked agencies. The event also saw Pichai keep his speech focused on general advice for graduates, avoiding deeper discussion on technology topics."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/noida-international-airport-first-flight-farmers-jewar-land-indigo-pilot-annoucement-lucknow-2927289-2026-06-15",
-      "headline": "Video: IndiGo pilot's tribute to farmers who boarded Noida airport's first flightNearly 170 villagers from the Jewar region, whose land was acquired for the development of Noida International Airport, boarded the first passenger flights from the newly operational airport on Monday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-narendra-modi-slovakia-top-civilian-award-bratislava-visit-2927337-2026-06-15",
-      "headline": "PM gets Slovakia's highest honour, his 33rd international awardPrime Minister Narendra Modi received Slovakia's highest civilian award during his visit to Bratislava. The trip also marked the first visit by an Indian Prime Minister to Slovakia since its independence and saw both sides deepen cooperation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/tarique-rahman-adviser-zahed-ur-rahman-delhi-igi-airport-detention-bangladesh-pm-returns-dhaka-2926721-2026-06-15",
-      "headline": "Dhaka, Delhi in diplomatic row after Bangladesh PM's aide stopped at IGI AirportBangladesh Prime Minister Tarique Rahman's adviser, Zahed Ur Rahman, was stopped at New Delhi's IGI Airport for over two hours before being cleared to enter India. However, the BNP leader's aide chose to return to Dhaka. Bangladesh has now summoned the top Indian diplomat to convey its 'deep disappointment' over the incident."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/netanyahu-says-war-with-iran-saved-israel-from-nuclear-annihilation-fight-not-over-2927363-2026-06-16",
-      "headline": "Netanyahu says war on Iran saved Israel from nuclear annihilationBenjamin Netanyahu said Israel's campaign with the US against Iran had removed a major threat. He also warned that action against Tehran and its regional allies would continue despite the emerging US-Iran agreement."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-time-100-most-influential-people-in-sports-2026-2927577-2026-06-16",
+      "headline": "Smriti Mandhana only Indian in Time's list of Most Influential Sportspersons India vice-captain Smriti Mandhana has been named in TIME magazine's list of the 100 Most Influential People in Sports for 2026. She is the only Indian in the list led by LeBron James."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/world-cup-iran-ordered-to-leave-us-immediately-after-new-zealand-draw-2927539-2026-06-16",
+      "headline": "Iran says team asked to leave US immediately after drawing 2-2 with New Zealand Iran coach Amir Ghalenoei criticised FIFA's treatment of his team, calling them the tournament's \"most oppressed\" side after they were instructed by US authorities to leave the United States and return to their base in Tijuana immediately following the draw with New Zealand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/iran-flag-lion-and-sun-fifa-world-cup-2927538-2026-06-16",
+      "headline": "Iran supporters turn up in numbers with banned 'Lion and Sun' flag Iran's World Cup opener against New Zealand in Los Angeles unfolded before a crowd filled with Lion and Sun flags. The scenes underscored how identity and dissent shaped the night as much as the 2-2 draw."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/world-cup-tunisia-sack-sabri-lamouchi-appoint-herve-renard-after-loss-to-sweden-report-2927521-2026-06-16",
+      "headline": "Tunisia appoint Herve Renard as new manager after sacking Sabri Lamouchi Tunisia have sacked coach Sabri Lamouchi following a woeful start to their World Cup campaign and have reached an agreement to replace him with fellow Frenchman Herve Renard, Tunis Afrique Presse reported on Tuesday. Tunisia became the first team to change coaches at the tournament after suffering a heavy opening defeat."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/asian-senior-fencing-championships-india-new-delhi-2927514-2026-06-16",
+      "headline": "India to host Asia Cup of fencing between June 19 and 24 in New Delhi India will host the Asian Senior Fencing Championships for the first time in New Delhi from June 19 to 24. The selection of the Asian Games squad will be based on this tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-var-official-shaun-evans-hate-symbol-2927484-2026-06-16",
+      "headline": "VAR official clarifies viral white supremacist gesture, says it was a twitch FIFA World Cup: VAR referee Shaun Evans was called out on the internet for making a white supremacist gesture on live broadcast. Evans has issued an official clarification after the social media outrage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/india-beat-japan-2-1-reach-fih-womens-nations-cup-semis-2927477-2026-06-16",
+      "headline": "India women's hockey team beat Japan 2-1 to secure semifinal berth India's 2-1 victory over Japan in Auckland was a significant result in the 2025-26 FIH Women's Nations Cup. The win gave India six points from two matches, ensured a semi-final berth, and kept them at the top of Pool A."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/merlin-mexico-city-duck-world-cup-unofficial-mascot-2927454-2026-06-16",
+      "headline": "Meet Merlin, the Mexico City duck that became the World Cup's viral mascot Merlin, a two-year-old duck from Mexico City, has become one of the most unexpected stars of the FIFA World Cup after videos of him celebrating Mexico's opening win over South Africa went viral online."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-sri-lanka-a-vaibhav-sooryavanshi-fight-virat-kohli-advice-2927420-2026-06-16",
+      "headline": "Vaibhav Sooryavanshi ignored Virat's advice. Virat spent years ignoring it too Two weeks ago, Virat Kohli told Vaibhav Sooryavanshi to block out the noise. On Monday, Vaibhav couldn't. Neither could Kohli, once."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-iran-vs-new-zealand-2-2-group-g-match-report-2927415-2026-06-16",
+      "headline": "Iran draw 2-2 with New Zealand in politically charged World Cup clash in LA Iran fought back twice to earn a 2-2 draw with New Zealand in their opening FIFA World Cup 2026 match on Monday, with goals from Ramin Rezaeian and Mohammad Mohebbi cancelling out Elijah Just's brace in an entertaining Group G encounter."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-dropped-england-test-squad-brendon-mccullum-concerned-2927400-2026-06-16",
+      "headline": "McCullum concerned for Stokes after England captain dropped from Test squad England head coach Brendon McCullum has voiced concern for Ben Stokes' wellbeing after the England captain was omitted from the squad for the second Test against New Zealand following a breach of team discipline."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-india-vs-pakistan-spin-pace-fielding-concerns-2927331-2026-06-16",
+      "headline": "India Women crush Pakistan, but cracks remain ahead of tougher testsWomen's T20 World Cup 2026: Harmanpreet Kaur's India got off to a splendid start against Pakistan with a 64-run win on Sunday, but they need to iron out some major issues before they face heavyweights like Australia and South Africa."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/ksa-vs-uru-match-report-owaisi-uruguay-relentless-attack-marcelo-bielsa-2927385-2026-06-16",
-      "headline": "Saudi Arabia stave off Uruguay's relentless assault to take 1-1 draw in Miami FIFA World Cup 2026: Saudi Arabia weathered relentless Uruguay pressure to secure a hard-fought 1-1 draw in Group H, with Mohammed Al Owais producing a string of vital saves as the Green Falcons earned a precious point."
+      "headline": "Saudi Arabia stave off Uruguay's relentless assault to take 1-1 draw in MiamiFIFA World Cup 2026: Saudi Arabia weathered relentless Uruguay pressure to secure a hard-fought 1-1 draw in Group H, with Mohammed Al Owais producing a string of vital saves as the Green Falcons earned a precious point."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/belgium-vs-egypt-lukaku-rescues-draw-egypt-impress-group-g-opener-world-cup-2927372-2026-06-16",
-      "headline": "Romelu Lukaku changes the game for Belgium but Egypt refuse to crack in 1-1 draw FIFA World Cup, BEL vs EGY: Romelu Lukaku's instant impact off the bench rescued Belgium from defeat as Egypt produced a disciplined display and came within touching distance of a famous World Cup victory in Seattle."
+      "headline": "Romelu Lukaku changes the game for Belgium but Egypt refuse to crack in 1-1 drawFIFA World Cup, BEL vs EGY: Romelu Lukaku's instant impact off the bench rescued Belgium from defeat as Egypt produced a disciplined display and came within touching distance of a famous World Cup victory in Seattle."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/vozinha-us-visa-issues-cape-verde-mother-fifa-world-cup-esp-vs-cpv-2927366-2026-06-16",
-      "headline": "Cape Verde's Vozinha says visa problems kept his mother from witnessing history FIFA World Cup 2026: Cape Verde goalkeeper Vozinha said US visa problems stopped his mother and grandparents from attending his World Cup debut. His account has added a personal note to wider concerns over entry barriers around the tournament."
+      "headline": "Cape Verde's Vozinha says visa problems kept his mother from witnessing historyFIFA World Cup 2026: Cape Verde goalkeeper Vozinha said US visa problems stopped his mother and grandparents from attending his World Cup debut. His account has added a personal note to wider concerns over entry barriers around the tournament."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/roberto-lopes-linkedin-message-cape-verde-world-cup-hero-2927357-2026-06-16",
-      "headline": "How a LinkedIn message made Roberto Lopes one of Cape Verde's World Cup heroes Roberto Lopes anchored Cape Verde's defence in a goalless World Cup draw against Spain. However, this moment almost didn't happen for the 33-year-old as he almost ignored a LinkedIn message from Cape Verde FA to play for the team."
+      "headline": "How a LinkedIn message made Roberto Lopes one of Cape Verde's World Cup heroesRoberto Lopes anchored Cape Verde's defence in a goalless World Cup draw against Spain. However, this moment almost didn't happen for the 33-year-old as he almost ignored a LinkedIn message from Cape Verde FA to play for the team."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/vozinha-cape-verde-goalkeeper-draw-spain-fifa-world-cup-debut-2927343-2026-06-16",
-      "headline": "Who is Vozinha? Cape Verde's ageless hero who kept Spain at bay for a famous point FIFA World Cup 2026: Cape Verde goalkeeper Vozinha waited until age 40 for his World Cup debut and seized the moment, producing seven saves against Spain to earn a famous point and create history."
+      "headline": "Who is Vozinha? Cape Verde's hero gains 3 million followers after draw vs SpainFIFA World Cup 2026: Cape Verde goalkeeper Vozinha became one of FIFA World Cup 2026's breakout stars after his heroic display against Spain sent his Instagram following soaring from around 50,000 to more than 3 million."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-cape-verde-draw-spain-lamine-yamal-vozinha-atlanta-2927329-2026-06-15",
-      "headline": "Heroic Cape Verde mark World Cup debut by stealing point off lacklustre Spain Cape Verde held Spain to a draw on their World Cup debut as Vozinha resisted a late surge. The result exposed Spain's lack of firepower in attack without the presence of Lamine Yamal, who failed to get the win for his side."
+      "headline": "Heroic Cape Verde mark World Cup debut by stealing point off lacklustre SpainCape Verde held Spain to a draw on their World Cup debut as Vozinha resisted a late surge. The result exposed Spain's lack of firepower in attack without the presence of Lamine Yamal, who failed to get the win for his side."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-shreyanka-patil-injury-comeback-depression-india-2927276-2026-06-15",
-      "headline": "Shreyanka Patil recalls dark injury phase: Was depressed, wanted to quit cricket Women's T20 World Cup: Shreyanka Patil said she was depressed and wanted to quit cricket during the phase, where she suffered a finger injury followed by Grade 3 shin splints in both legs."
+      "headline": "Shreyanka Patil recalls dark injury phase: Was depressed, wanted to quit cricketWomen's T20 World Cup: Shreyanka Patil said she was depressed and wanted to quit cricket during the phase, where she suffered a finger injury followed by Grade 3 shin splints in both legs."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/sourav-ganguly-fake-ed-raid-claim-police-complaint-2927234-2026-06-15",
-      "headline": "Sourav Ganguly lodges police complaint over Facebook page damaging his reputation Former India captain Sourav Ganguly has filed a police complaint against a Facebook page and media platform over a fake post falsely claiming an ED raid at his residence, alleging it was defamatory and damaging to his reputation."
+      "headline": "Sourav Ganguly lodges police complaint over Facebook page damaging his reputationFormer India captain Sourav Ganguly has filed a police complaint against a Facebook page and media platform over a fake post falsely claiming an ED raid at his residence, alleging it was defamatory and damaging to his reputation."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-live-score-spain-belgium-saudi-arabia-iran-group-stage-matches-2927177-2026-06-15",
-      "headline": "FIFA WC Live: (IRN 0-1 NZL), Iran pegged back as Elijah Just finds opening goal Iran vs New Zealand Live Score, FIFA World Cup 2026: Captain Mehdi Taremi leads the line as Iran begin their World Cup campaign against New Zealand, with Chris Wood spearheading the Kiwis in a potentially pivotal Group G clash amid heightened attention off the pitch."
+      "headline": "FIFA WC Highlights: Iran deny New Zealand victory in thrilling 2-2 World Cup drawIran vs New Zealand Highlights, FIFA World Cup 2026: Iran fought back twice to secure a thrilling 2-2 draw with New Zealand in Group G, with goals from Ramin Rezaeian and Mohammad Mohebi cancelling out Elijah Just's brace for the Kiwis."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/tunisia-sabri-lamouchi-sacked-world-cup-sweden-defeat-2927134-2026-06-15",
-      "headline": "Tunisian turmoil: Hours after Sweden thrashing, African team sack coach Tunisia reportedly sacked head coach Sabri Lamouchi after a 5-1 World Cup opening defeat to Sweden. Lamouchi took charge of the team in January this year."
+      "headline": "Tunisian turmoil: Hours after Sweden thrashing, African team sack coachTunisia reportedly sacked head coach Sabri Lamouchi after a 5-1 World Cup opening defeat to Sweden. Lamouchi took charge of the team in January this year."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-sri-lanka-a-super-over-defeat-vaibhav-sooryavanshi-clash-dambulla-2927135-2026-06-15",
-      "headline": "Lost the game, and grace: Tilak and Sooryavanshi lead ugly Super Over meltdown Talent Tri-Series: A chaotic tie in Dambulla ended in an ugly Super Over defeat to Sri Lanka A on Monday. Shocking tactical blunders by India A were made worse by Tilak Varma and Vaibhav Sooryavanshi losing temper."
+      "headline": "Lost the game, and grace: Tilak and Sooryavanshi lead ugly Super Over meltdownTalent Tri-Series: A chaotic tie in Dambulla ended in an ugly Super Over defeat to Sri Lanka A on Monday. Shocking tactical blunders by India A were made worse by Tilak Varma and Vaibhav Sooryavanshi losing temper."
     },
     {
       "sentiment": "positive",
@@ -415,66 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/alex-pereira-vs-cyril-gane-result-ufc-250-white-house-2926734-2026-06-15",
       "headline": "Cyril Gane halts Alex Pereira's bid at history in White House specialUFC: Alex Pereira historic bid for three UFC titles in three separate divisions was halted by Frenchman Ciryl Gane, who knocked out his opponent in the second round of the showpiece fight of the night."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-var-official-under-scrutiny-over-alleged-white-power-gesture-2926748-2026-06-15",
-      "headline": "VAR official's 'OK hand' gesture during FIFA World Cup broadcast sparks outrageFIFA World Cup 2026: Australian VAR official Shaun Evans was accused online of flashing a reverse OK sign before Germany vs Curacao. The image now tests FIFA's anti-discrimination message as campaigners demand his removal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vipraj-nigam-protected-area-penalty-india-a-docked-10-runs-vs-sri-lanka-a-2926730-2026-06-15",
-      "headline": "Brainfade? Vipraj Nigam penalised twice for running on pitch, India A docked 10 runsVipraj Nigam was penalised twice for running on the protected area during India A's innings against Sri Lanka A in Dambulla. The repeated breach, after an earlier warning to Anukul Roy, cost India A 10 runs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-sweden-vs-tunisia-cricket-snicko-technology-used-2926671-2026-06-15",
-      "headline": "FIFA using cricket's tech in World Cup: Snicko saves the day in Sweden vs TunisiaFIFA World Cup 2026: A cricket-style \"Snicko\" system was used in VAR review to determine whether Alexander Isak had made a faint touch in the build-up to Sweden's fourth goal against Tunisia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/who-is-yashbardhan-singh-chauhan-india-u19-player-profile-2926667-2026-06-15",
-      "headline": "From Chambal to India U19 captain: Yashbardhan Singh Chauhan's journey in blueA 17-year-old from Gwalior has been named India's U-19 captain for the Sri Lanka tour. Behind the appointment lies a father's dream, a mother's prayers, and a principal who saw a leader long before the selectors did."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-sweden-puts-five-past-tunisia-yasin-ayari-brace-group-f-2926633-2026-06-15",
-      "headline": "Goal fest in Monterrey as Sweden put five past TunisiaYasin Ayari scored twice as Sweden beat Tunisia 5-1 in Monterrey, opening with a stunning early strike he chose not to celebrate. Sweden's control was reinforced by Tunisia's errors and a technology-backed review that allowed Svanberg's record-fast substitute goal to stand."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-sri-lanka-a-live-score-tri-series-2026-ind-a-vs-sl-a-match-vaibhav-2926616-2026-06-15",
-      "headline": "IND A vs SL A Highlights: Sooryavanshi in big fight with Sri Lanka after India lose Super OverIndia A (IND) vs Sri Lanka A (SL) Highlights, Tri-Series 2026: Sri Lanka have beaten India in the Super Over in Dambulla. Vaibhav Sooryavanshi came out to bat in the Super Over, but it wasn't enough for India to win."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-sweden-vs-tunisia-yasin-ayari-wonder-goal-muted-celebration-2926611-2026-06-15",
-      "headline": "Why didn't Sweden's Yasin Ayari celebrate after scoring against Tunisia?FIFA World Cup 2026: Yasin Ayari fired Sweden ahead against Tunisia with a magnificent early strike and chose not to celebrate. His restraint, shaped by family ties, gave a sharp human edge to a frantic Group F first half."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/somali-referee-omar-artan-full-payment-fifa-world-cup-2926610-2026-06-15",
-      "headline": "Somali referee Omar Artan, denied entry to USA, set to be paid in full by FIFAFIFA is set to pay Omar Artan in full despite him not officiating in the FIFA World Cup 2026. The Somalian referee was denied entry to the USA and was sent back from the airport."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/amad-diallo-ivory-coast-vs-ecuador-late-goal-seals-1-0-fifa-world-cup-2026-win-2926591-2026-06-15",
-      "headline": "Amad Diallo late dagger helps Ivory Coast to 1-0 win over EcuadorFIFA World Cup 2026: Philadelphia was painted in Ecuador's colours and La Tri created enough chances to win. But a late moment of brilliance from Amad Diallo handed Ivory Coast a dramatic 1-0 victory and an early advantage in Group E."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-japan-fans-clean-dallas-stadium-netherlands-draw-2926586-2026-06-15",
-      "headline": "Japan fans win hearts again by cleaning Dallas stadium after Dutch thrillerFIFA World Cup 2026: Japan supporters cleaned the Dallas Stadium stands after their 2-2 World Cup draw with the Netherlands. The gesture went viral again and highlighted a long-running culture of the Blue Samurai fans."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-lamine-yamal-spain-vs-cape-verde-injury-update-start-bench-2926585-2026-06-15",
-      "headline": "Lamine Yamal likely off bench for Spain's World Cup opener against Cape VerdeFIFA World Cup 2026: Spain have received a fitness boost ahead of their World Cup opener, but fans may have to wait a little longer to see Lamine Yamal from the start. Luis de la Fuente confirmed the teenager is fit but not ready for a full match."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/iran-fifa-world-cup-2026-usa-arrival-peace-deal-new-zealand-opener-2926584-2026-06-15",
-      "headline": "Iran land in US for FIFA World Cup opener after landmark peace dealIran's World Cup campaign has unfolded amid extraordinary political circumstances. Team Melli arrived in Los Angeles ahead of their opener against New Zealand just hours before a US-Iran peace deal was announced."
     }
   ],
   "education": [
