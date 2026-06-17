@@ -104,6 +104,26 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/grammys-best-asian-pop-category-debate-recognition-belonging-2928700-2026-06-18",
+      "headline": "The Grammys' Asian pop category and the politics of belonging The Recording Academy has announced a new Best Asian Pop Music Performance category at the Grammys. The move has revived questions about whether recognition also reinforces separation for Asian artists."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/spider-man-brand-new-day-advance-bookings-begin-in-india-but-no-imax-screens-2928555-2026-06-17",
+      "headline": "Spider-Man: Brand New Day advance bookings begin in India, but there's a catch Sony Pictures India has opened advance bookings for Spider-Man: Brand New Day. The India rollout adds multiple premium formats, with the movie releasing on July 30."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/durex-pakistan-obsession-ad-backlash-consent-instagram-2928656-2026-06-17",
+      "headline": "Internet 'disgusted' by Durex Pakistan's Obsession-inspired ad over consent concerns Durex Pakistan has drawn online criticism for an Instagram post themed around the horror film Obsession. Users said the ad ignored the film's disturbing consent context and made light of non-consensual sex."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-ssunita-ahuja-marriage-rumours-disturb-daughter-tina-ahuja-since-childhood-2928632-2026-06-17",
+      "headline": "Every decade, a new story: Tina Ahuja on parents Govinda-Ssunita's divorce rumours Tina Ahuja has said repeated rumours about parents Govinda and Ssunita Ahuja's marriage disturb her. Her remarks underline how years of public speculation have affected the family beyond the couple."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/orry-makes-rs-76-lakh-from-one-insta-reel-breakdown-of-his-fame-income-story-2928313-2026-06-17",
       "headline": "Orry makes Rs 76 lakh from one Insta Reel. Breakdown of his fame, income, story Orhan Awatramani aka Orry has explained how he earns through reels, brand deals and paid appearances. His remarks on charging up to Rs 25 lakh for private events and making Rs 76 lakh from one reel drew attention to the business of online fame."
     },
@@ -176,34 +196,9 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/why-main-vaapas-aaunga-earned-more-on-tuesday-than-friday-at-box-office-2928335-2026-06-17",
       "headline": "Why Main Vaapas Aaunga earned more on Tuesday than Friday at box office Main Vaapas Aaunga recorded a weekday box office jump, collecting Rs 1.90 crore on Tuesday. The rise has been linked to word of mouth, social media chatter and Imtiaz Ali's loyal audience."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/5-indian-ott-series-inspired-by-real-crime-cases-that-shocked-the-nation-2928359-2026-06-17",
-      "headline": "5 Indian OTT series inspired by real crime cases that shocked the nation India's OTT boom has reignited interest in true-crime storytelling. Discover five acclaimed Indian web series inspired by real criminal investigations and shocking cases that stunned the nation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/alpha-trailer-did-you-spot-hrithik-roshans-agent-kabir-cameo-2928360-2026-06-17",
-      "headline": "Did you spot Hrithik in Alpha trailer? Alia's Sita gets Kabir's support in war The Alpha trailer hints at a brief appearance by Hrithik Roshan as Major Kabir Dhaliwal. The tease has sharpened interest in the Alia Bhatt and Sharvari spy thriller ahead of its release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/nazriya-nazim-instagram-story-cryptic-quote-fan-speculation-2928340-2026-06-17",
-      "headline": "Actor Nazriya Nazim's Insta story on chasing red flags has fans worried Actor Nazriya Nazim's Instagram Story about red flags has sparked widespread speculation online. With no explanation from the actor, fans are linking it to her personal and professional life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/alpha-trailer-alia-bhatt-ready-for-agnipariksha-as-modern-day-sita-sharvari-bobby-deol-hrithik-roshan-join-2928356-2026-06-17",
-      "headline": "Alpha trailer: Alia ready for agnipariksha as modern-day Sita, Hrithik joins YRF has unveiled the trailer of Alpha, starring Alia Bhatt, Bobby Deol, Anil Kapoor and Sharvari. The footage also reveals Hrithik Roshan's special appearance, tying the film to the wider spy universe."
     }
   ],
   "general news": [
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/if-modi-is-the-leader-and-india-is-attacked-we-will-be-there-to-help-them-trump-2928591-2026-06-17",
-      "headline": "If PM Modi is leader and India is attacked, we'll help: Trump's big promiseSpeaking to reporters on the sidelines of the G7 Summit in France after his meeting with PM Narendra Modi, US President Donald Trump described their conversation as \"very good\". This was their first one-on-one meeting since Operation Sindoor in May 2025."
-    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/indian-seafarers-safety-pm-modi-raises-welfare-concerns-with-donald-trump-2928588-2026-06-17",
@@ -211,13 +206,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/hes-as-tough-as-they-come-but-he-looks-so-good-trump-calls-pm-modi-an-angel-2928586-2026-06-17",
-      "headline": "He gets you by surprise: Trump reveals what makes PM Modi 'tough'Donald Trump praised Narendra Modi as a 'tough trader' and a 'killer' as they held their first bilateral meeting in over a year on the sidelines of the G7 Summit in France."
+      "url": "https://www.indiatoday.in/world/story/iranian-foreign-ministry-suggests-deal-with-us-may-be-signed-by-presidents-trump-and-pezeshkian-2928682-2026-06-17",
+      "headline": "Trump and Pezeshkian to sign historic peace deal? Tehran drops biggest hintForeign Ministry spokesperson Esmail Baghaei said Iranian President Masoud Pezeshkian and his US counterpart could sign the agreement, raising the possibility of the two leaders personally endorsing the deal."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/aman-with-indian-roots-asif-from-pakistan-to-get-27-billion-each-after-musk-buys-cursor-for-60-billion-2928428-2026-06-17",
-      "headline": "Aman and Asif to get $2.7 billion each after Elon Musk buys Cursor for $60 billionAman Sanger, a techie with Indian roots, and Pakistan-born Sualeh Asif, just became billionaires. The two are reportedly set to earn as much as $2.7 billion each after Elon Musk's SpaceX acquired Cursor for $60 billion."
+      "url": "https://www.indiatoday.in/sports/football/story/portugal-vs-dr-congo-live-score-fifa-world-cup-2026-cristiano-ronaldo-bruno-fernandes-houston-2928628-2026-06-17",
+      "headline": "World Cup Live: Ronaldo disappoints as Congo take a point in 1-1 drawPortugal (POR) vs DR Congo (COD) Live score, FIFA World Cup 2026: (POR 1-1 COD). DR Congo have taken a point of the mighty Portugal here in Houston. Cristiano Ronaldo had a poor outing having been less involved in the game as it went deeper."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/if-modi-is-the-leader-and-india-is-attacked-we-will-be-there-to-help-them-trump-2928591-2026-06-17",
+      "headline": "If PM Modi is leader and India is attacked, we'll help: Trump's big promiseSpeaking to reporters on the sidelines of the G7 Summit in France after his meeting with PM Narendra Modi, US President Donald Trump described their conversation as \"very good\". This was their first one-on-one meeting since Operation Sindoor in May 2025."
     },
     {
       "sentiment": "positive",
@@ -226,13 +226,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/portugal-vs-dr-congo-live-score-fifa-world-cup-2026-cristiano-ronaldo-bruno-fernandes-houston-2928628-2026-06-17",
-      "headline": "POR vs COD Live, FIFA World Cup 2026: Ronaldo starts, can he one-up Messi?Portugal (POR) vs DR Congo (COD) Live score, FIFA World Cup 2026: Cristiano Ronaldo has been named in the starting XI for Portugal in their World Cup opener. With a stacked squad, can the Portuguese start their campaign with a convincing win?"
+      "url": "https://www.indiatoday.in/world/story/hes-as-tough-as-they-come-but-he-looks-so-good-trump-calls-pm-modi-an-angel-2928586-2026-06-17",
+      "headline": "He gets you by surprise: Trump reveals what makes PM Modi 'tough'Donald Trump praised Narendra Modi as a 'tough trader' and a 'killer' as they held their first bilateral meeting in over a year on the sidelines of the G7 Summit in France."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-pacific-command-rename-why-trump-dropping-indo-matters-india-uspacom-south-china-sea-2928377-2026-06-17",
       "headline": "US drops 'Indo' from US military command name. What it means for IndiaThe Trump administration has restored the US Pacific Command name, reversing the 2018 move to call it US Indo-Pacific Command. Does the renaming reveal a change in strategy for the US in the Indian Ocean Region (IOR)? Is the US giving up its IOR plans after ditching its allies in the Middle East?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/iran-girls-school-strike-trump-says-attack-was-not-deliberate-us-probe-under-way-2928701-2026-06-18",
+      "headline": "Trump says no one deliberately targeted Iran girls' school, probe continuesTrump said the February strike on a girls' school in Minab was not intentional and remains under investigation. The remarks came as Reuters reported US forces were likely responsible and officials examined outdated intelligence."
     },
     {
       "sentiment": "positive",
@@ -246,18 +251,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/sanjay-raut-abuses-rebel-uddhav-sena-ubt-mps-on-camera-says-do-not-beep-it-out-2928298-2026-06-17",
-      "headline": "Sanjay Raut abuses rebel Sena UBT MPs on camera, says do not beep it out Live UpdatesOut of 9 Lok Sabha MPs, only Arvind Sawant, Anil Desai and Rajabhau Waje attended Sanjay Raut's press conference in Delhi. He claimed that an \"important person\" had informed him that attempts were being made to bribe MPs, alleging Rs 50 crore deals with Rs 15 crore as advance, and that some MPs refused to travel without payment."
-    },
-    {
-      "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/us-news/story/us-news-anti-india-congresswoman-ilhan-omar-somalia-democrat-eighth-stage-of-genocide-minorities-in-india-2928380-2026-06-17",
       "headline": "In 8th stage of genocide: Anti-India Ilhan Omar spews venom at Muslim-American eventUS Congresswoman and Democratic Party member Ilhan Omar, known for her anti-India stance, has accused the country of being in the eighth stage of genocide at an event organised by the Indian American Muslim Council. Her allegations stand in stark contrast to India's track record and the growth of minorities in the country."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cape-verde-goalkeeper-name-vozinha-instagram-2928580-2026-06-17",
-      "headline": "Vozinha now has Instagram followers 22 times his country's populationThe FIFA World Cup has the ability to change the life of any footballer in the world. Cape Verde goalkeeper Vozinha got to know that first hand after his Instagram following became 22 times of his country's population."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-afg-shubman-gill-154-vs-odi-series-lucknow-weather-cramps-2928683-2026-06-17",
+      "headline": "How Shubman Gill battled cramps, Lucknow heat for heroic Afghanistan centuryIND vs AFG, 2nd ODI: Shubman Gill overcame cramps and the intense Lucknow heat to smash a brilliant 154 off 110 balls, leading India to a 170-run win over Afghanistan and an unassailable 2-0 series lead."
     },
     {
       "sentiment": "positive",
@@ -266,43 +266,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-praises-pm-modi-calm-cool-killer-g7-summit-france-meeting-2928566-2026-06-17",
-      "headline": "He is a killer, I am not: Trump marvels at Modi's 'cool' and 'calm' personaDonald Trump praised Narendra Modi moments before their first bilateral meeting in over a year. The remarks set a warm tone as the two leaders prepare to iron out trade issues and reset India-US ties."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-shreyanka-patil-ankle-injury-india-stretchered-off-india-vs-netherlands-2928634-2026-06-17",
-      "headline": "Shreyanka Patil suffers freak foot injury, stretchered off from park against NetherlandsIndia suffered a major injury scare during their Women's T20 World Cup clash against the Netherlands after Shreyanka Patil twisted her right ankle while fielding and had to be stretchered off the ground at Headingley."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/neet-re-exam-kota-ground-report-telegram-ban-paper-leak-claims-anxiety-2927884-2026-06-17",
-      "headline": "The reality of NEET re-exam leak claims: what we found in Kota is revealingHandcrafted ByOur Editors Students in Kota preparing for the June 21 NEET reexamination say they continue to encounter claims of paper leaks through Telegram, WhatsApp and phone calls. While the government has moved to restrict Telegram ahead of the exam, conversations on the ground suggest many students and teachers view the platform as only one part of a much larger ecosystem fuelled by rumours, anxiety and misinformation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-meets-cm-vijay-says-he-was-meant-for-something-bigger-in-a-glowing-note-2928565-2026-06-17",
-      "headline": "Samantha meets CM Vijay, says he was meant for something bigger in a glowing noteSamantha met Tamil Nadu Chief Minister Vijay in Chennai and congratulated him on his election victory. In an Instagram note, she praised his move into public life and said his journey could inspire young people."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/when-india-removed-barricades-from-the-us-embassy-and-why-that-moment-haunts-new-delhi-in-2026-2927604-2026-06-16",
-      "headline": "When India removed barricades from US Embassy and why the 2013 memory is back in 2026In 2013, the arrest and strip-search of an Indian diplomat in New York prompted a fierce and coordinated diplomatic retaliation from New Delhi. More than a decade later, three Indian sailors are dead, killed by the US Navy, and India's response has been markedly more restrained."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pm-modi-trump-g7-summit-seat-summit-session-world-leaders-laugh-evian-2928584-2026-06-17",
-      "headline": "I'm the boss: Trump jokes as he takes his seat at G7; world leaders laughUS President Donald Trump drew laughter from fellow leaders at the G7 Summit after joking, \"I'm the boss,\" as he took his seat, in a light-hearted moment that underscored his outsized presence at the gathering in France."
-    },
-    {
-      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/rahul-gandhi-kota-neet-ug-paper-leak-cbse-concerns-exam-irregularities-2928627-2026-06-17",
-      "headline": "Students being butchered, suppressed: Rahul Gandhi's criticism of education systemRahul Gandhi used a student rally in Kota to attack the government over paper leaks and exam irregularities. He said the education system places damaging pressure on students and needs correction."
+      "headline": "Students being butchered, suppressed: Rahul Gandhi's criticism of education systemAccording to the Congress, the 'Chhatron Ki Goonj' initiative aims to highlight challenges faced by students due to alleged paper leaks, rising examination costs, and what the party describes as the government's failure to ensure a fair and transparent education and recruitment system."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/study-abroad/story/mumbai-student-shares-how-studying-in-ireland-transformed-her-career-and-life-2928547-2026-06-17",
-      "headline": "I never planned to study abroad. Then a Mumbai career fair took me to IrelandA Mumbai student never imagined studying abroad until a chance career fair introduced her to Ireland. Now pursuing veterinary science-related studies at TUS, she reflects on adapting to a new country, overcoming homesickness, taking on leadership roles, and discovering confidence, independence and opportunities beyond the classroom."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-netherlands-womens-t20-world-cup-smriti-mandhana-shafali-verma-shreyanka-patil-2928664-2026-06-17",
+      "headline": "India Women hammer Netherlands, leapfrog Australia to go top of tableWomen's T20 World Cup, IND vs NED: India hammered the Netherlands by 95 runs in Leeds on Wednesday to climb to the top of Group A, overtaking Australia on net run rate."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/full-text-of-14-point-draft-agreement-between-us-and-iran-2928553-2026-06-17",
+      "headline": "Full text of 14-point draft agreement between US and IranA draft US-Iran memorandum sets out a ceasefire, Strait of Hormuz reopening and limited relief for Tehran. If approved, it would launch 60 days of negotiations towards a binding deal while uncertainty remains over the final text."
     },
     {
       "sentiment": "positive",
@@ -311,16 +286,51 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/samajwadi-party-split-claim-om-prakash-rajbhar-akhilesh-yadav-bjp-up-rejects-2928523-2026-06-17",
-      "headline": "Samajwadi to split? Akhilesh Yadav says party is united, slams UP minister's chargeUP Minister OP Rajbhar claimed the Samajwadi Party was headed for a major split and said some leaders were ready to join the BJP. SP chief Akhilesh Yadav hit back, accusing the BJP of poaching Opposition leaders, and said his party was united."
+      "url": "https://www.indiatoday.in/world/story/when-india-removed-barricades-from-the-us-embassy-and-why-that-moment-haunts-new-delhi-in-2026-2927604-2026-06-16",
+      "headline": "When India removed barricades from US Embassy and why the 2013 memory is back in 2026In 2013, the arrest and strip-search of an Indian diplomat in New York prompted a fierce and coordinated diplomatic retaliation from New Delhi. More than a decade later, three Indian sailors are dead, killed by the US Navy, and India's response has been markedly more restrained."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/nagpur-viral-video-iaf-officers-wife-alleges-rape-blackmail-and-conversion-bid-2927399-2026-06-16",
-      "headline": "Leave me: Video shows IAF personnel's wife pleading in alleged conversion, rape caseAccording to the complaint, the woman's former classmate lured her to a hotel on the pretext of a property deal, drugged and raped her, recorded obscene videos, and later used them to blackmail and sexually exploit her. She also alleged being extorted of Rs 3.09 lakh and pressured to convert to Islam."
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-shreyanka-patil-ankle-injury-india-stretchered-off-india-vs-netherlands-2928634-2026-06-17",
+      "headline": "Shreyanka Patil suffers freak foot injury, stretchered off from park against NetherlandsIndia suffered a major injury scare during their Women's T20 World Cup clash against the Netherlands after Shreyanka Patil twisted her right ankle while fielding and had to be stretchered off the ground at Headingley."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/study-abroad/story/mumbai-student-shares-how-studying-in-ireland-transformed-her-career-and-life-2928547-2026-06-17",
+      "headline": "I never planned to study abroad. Then a Mumbai career fair took me to IrelandA Mumbai student never imagined studying abroad until a chance career fair introduced her to Ireland. Now pursuing veterinary science-related studies at TUS, she reflects on adapting to a new country, overcoming homesickness, taking on leadership roles, and discovering confidence, independence and opportunities beyond the classroom."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-re-exam-kota-ground-report-telegram-ban-paper-leak-claims-anxiety-2927884-2026-06-17",
+      "headline": "The reality of NEET re-exam leak claims: What we found in Kota is revealingHandcrafted ByOur Editors Students in Kota preparing for the June 21 NEET reexamination say they continue to encounter claims of paper leaks through Telegram, WhatsApp and phone calls. While the government has moved to restrict Telegram ahead of the exam, conversations on the ground suggest many students and teachers view the platform as only one part of a much larger ecosystem fuelled by rumours, anxiety and misinformation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/monsoon-to-keep-mumbai-waiting-as-arrival-date-shifts-heres-when-rain-will-hit-2928141-2026-06-17",
+      "headline": "Monsoon to keep Mumbai waiting as arrival date shifts. Here's the new dateForecasters have pushed back Mumbai's monsoon onset to around June 25. The delay has kept the city warm and humid, though seasonal rainfall may still recover."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/panchana-dam-water-dispute-74-rajasthan-villages-standoff-over-release-2928684-2026-06-17",
+      "headline": "74 villages locked in standoff as Panchana Dam dispute escalates in RajasthanThe Panchana Dam water dispute is increasingly being viewed as more than a fight over irrigation. Many observers see it as reflecting broader social and political tensions, particularly between sections of the Gujjar and Meena communities."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/durex-pakistan-obsession-ad-backlash-consent-instagram-2928656-2026-06-17",
+      "headline": "Internet 'disgusted' by Durex Pakistan's Obsession-inspired ad over consent concernsDurex Pakistan has drawn online criticism for an Instagram post themed around the horror film Obsession. Users said the ad ignored the film's disturbing consent context and made light of non-consensual sex."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-afg-shubman-gill-154-vs-odi-series-lucknow-weather-cramps-2928683-2026-06-17",
+      "headline": "How Shubman Gill battled cramps, Lucknow heat for heroic Afghanistan century IND vs AFG, 2nd ODI: Shubman Gill overcame cramps and the intense Lucknow heat to smash a brilliant 154 off 110 balls, leading India to a 170-run win over Afghanistan and an unassailable 2-0 series lead."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-netherlands-womens-t20-world-cup-smriti-mandhana-shafali-verma-shreyanka-patil-2928664-2026-06-17",
+      "headline": "India Women hammer Netherlands, leapfrog Australia to go top of table Women's T20 World Cup, IND vs NED: India hammered the Netherlands by 95 runs in Leeds on Wednesday to climb to the top of Group A, overtaking Australia on net run rate."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-shubman-gill-series-win-ishan-kishan-2928635-2026-06-17",
@@ -334,7 +344,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/portugal-vs-dr-congo-live-score-fifa-world-cup-2026-cristiano-ronaldo-bruno-fernandes-houston-2928628-2026-06-17",
-      "headline": "POR vs COD Live, FIFA World Cup 2026: Ronaldo starts in tournament opener Portugal (POR) vs DR Congo (COD) Live score, FIFA World Cup 2026: After Messi bagged a brilliant hat-trick yesterday, the pressure is firmly on Cristiano Ronaldo. Can CR7 match his rival's flying start as Portugal open their campaign against DR Congo?"
+      "headline": "World Cup Live: Ronaldo disappoints as Congo take a point in 1-1 draw Portugal (POR) vs DR Congo (COD) Live score, FIFA World Cup 2026: (POR 1-1 COD). DR Congo have taken a point of the mighty Portugal here in Houston. Cristiano Ronaldo had a poor outing having been less involved in the game as it went deeper."
     },
     {
       "sentiment": "positive",
@@ -359,17 +369,17 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-sanjay-manjrekar-india-a-opener-makes-38-after-drop-call-2928472-2026-06-17",
-      "headline": "After calls to drop him for discipline, Vaibhav Sooryavanshi's bat fails to talk Talent tri-series: Sanjay Manjrekar said Vaibhav Sooryavanshi should have been dropped after the Sri Lanka A altercation. Retained against Afghanistan A, the teenager made 38 but again failed to convert his start on June 17 in Dambulla."
+      "headline": "After calls to drop him for discipline, Vaibhav Sooryavanshi's bat fails to talkTalent tri-series: Sanjay Manjrekar said Vaibhav Sooryavanshi should have been dropped after the Sri Lanka A altercation. Retained against Afghanistan A, the teenager made 38 but again failed to convert his start on June 17 in Dambulla."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/serena-williams-wimbledon-2026-comeback-olympia-inspires-doubles-return-with-venus-2928463-2026-06-17",
-      "headline": "Serena Williams reveals daughter Olympia's role in Wimbledon comeback Serena Williams revealed that daughter Olympia inspired her Wimbledon 2026 comeback, prompting a reunion with sister Venus Williams in the women's doubles event after receiving a wildcard entry."
+      "headline": "Serena Williams reveals daughter Olympia's role in Wimbledon comebackSerena Williams revealed that daughter Olympia inspired her Wimbledon 2026 comeback, prompting a reunion with sister Venus Williams in the women's doubles event after receiving a wildcard entry."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ishan-kishan-shubman-gill-centuries-india-320-for-3-against-afghanistan-2928451-2026-06-17",
-      "headline": "Twin tons: Ishan Kishan races into 2027 World Cup picture, Gill imperious as ever Shubman Gill and Ishan Kishan struck rapid hundreds as India tore into Afghanistan in Lucknow. Kishan's surge sharpened his World Cup case, while Gill underlined his command of the format."
+      "headline": "Twin tons: Ishan Kishan races into 2027 World Cup picture, Gill imperious as everShubman Gill and Ishan Kishan struck rapid hundreds as India tore into Afghanistan in Lucknow. Kishan's surge sharpened his World Cup case, while Gill underlined his command of the format."
     },
     {
       "sentiment": "positive",
@@ -440,21 +450,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/ac-milan-appoint-ruben-amorim-after-allegri-exit-and-champions-league-miss-2928152-2026-06-17",
       "headline": "Months after Manchester United sack, Ruben Amorim lands AC Milan jobAC Milan have appointed Ruben Amorim as head coach after dismissing Massimiliano Allegri. Amorim takes up a managerial role for the first time since being sacked by Manchester United."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-world-cup-india-vs-netherlands-shafali-verma-renuka-singh-2928140-2026-06-17",
-      "headline": "Shafali Verma in focus as India Women look for more fine-tuning vs NetherlandsWomen's T20 World Cup, IND vs NED: Harmanpreet Kaur's India have a few areas to address ahead of their clash against the Netherlands, before tougher challenges against South Africa and Australia later in the tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-norway-vs-iraq-erling-haaland-brace-boston-2928156-2026-06-17",
-      "headline": "Erling Haaland announces World Cup arrival with brace as Norway beat Iraq 4-1Erling Haaland struck twice as Norway opened their World Cup return with a 4-1 win over Iraq. The scoreline put Norway top of Group I, despite not having the perfect game in Boston."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/argentina-vs-algeria-live-score-fifa-world-cup-2026-lionel-messi-austria-vs-jordan-2928154-2026-06-17",
-      "headline": "ARG vs ALG, AUS vs JOR Highlights: Messi's magic in Kansas and Austria staves off JordanArgentina vs Algeria, Austria vs Jordan Highlights: After Lionel Messi scored his first World Cup hat-trick to light up Group J, Austria made their first World Cup appearance since 1998 count with a 3-1 victory over Jordan."
     }
   ],
   "education": [
