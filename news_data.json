@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/why-many-indians-earning-rs-1-lakh-still-struggle-to-save-2932626-2026-06-23",
+      "headline": "Why many Indians earning Rs 1 lakh still struggle to saveFor many Indians, earning Rs 1 lakh a month once symbolised financial success. Yet, despite reaching this milestone, many professionals find themselves living pay cheque to pay cheque, with little left for savings. So where does all the money go?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/sebi-looks-to-widen-direct-trading-access-retail-investors-could-benefit-2932692-2026-06-23",
+      "headline": "Sebi looks to widen direct trading access; retail investors could benefitSebi has proposed allowing all categories of investors, including retail participants, to use Direct Market Access (DMA), a facility that enables orders to be placed directly into a stock exchange's trading system through a broker's infrastructure."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/sensex-ends-893-points-lower-nifty-below-24000-infosys-it-stocks-fall-3-2932501-2026-06-23",
       "headline": "Sensex ends 893 points lower, Nifty below 24,000; Infosys falls 3%The S&P BSE Sensex dropped 893.39 points, or 1.16%, to close at 76,200.68, while the NSE Nifty50 fell 278.80 points, or 1.16%, to settle at 23,824.10."
     },
@@ -89,19 +99,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-impact-on-pensioners-family-pension-beneficiaries-explained-fitment-factor-lucknow-meetings-2931658-2026-06-22",
       "headline": "8th Pay Commission: What pensioners and family pension beneficiaries can expectThe 8th Pay Commission has begun consultations in Lucknow with unions, associations and department representatives. Its recommendations could shape pensions, family pensions and retirement security for millions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/can-calcutta-stock-exchange-make-a-comeback-bengal-govt-proposes-revival-plan-2931612-2026-06-22",
-      "headline": "Can Calcutta Stock Exchange make a comeback? Bengal govt proposes revival planAfter years of uncertainty and legal hurdles, the Calcutta Stock Exchange has received a fresh lifeline from the Bengal government. Can the revival proposal help bring trading back to the exchange?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-lower-tariffs-first-phase-july-24-2931599-2026-06-22",
-      "headline": "India wants lower tariffs in US trade deal; hopes to sign 1st phase before July 24India is pressing the United States for lower tariffs and better market access in the proposed trade pact. The talks also carry wider significance as both sides weigh sensitive sectors and broader strategic cooperation."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/alka-yagnik-padma-bhushan-rashtrapati-bhavan-hearing-loss-fans-reaction-2932762-2026-06-23",
+      "headline": "Alka Yagnik gets love from fans as Padma Bhushan appearance sparks health concerns Alka Yagnik received the Padma Bhushan from President Droupadi Murmu at Rashtrapati Bhavan on June 23. The ceremony video prompted fans to send wishes as concern grew over her frail appearance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/trisha-krishnan-birthday-post-tamil-nadu-cm-vijay-2932755-2026-06-23",
+      "headline": "Vijay makes 'it all worth it': Trisha's love-filled birthday post for CM After leaving fans wondering with her silence on June 22, actor Trisha Krishnan has finally posted a birthday note for Vijay. Sharing a heartfelt picture from the Tamil Nadu Chief Minister's late-night birthday celebrations, the actor's post comes amid rumours that the two had parted ways."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/meet-sukrut-deo-the-breakout-star-of-latent-2-praised-by-alia-bhatt-samay-raina-2932633-2026-06-23",
+      "headline": "Meet Sukrut Deo: The breakout star of Latent 2 praised by Alia Bhatt, Samay Raina Comedian Sukrut Deo turned heads on India's Got Latent Season 2 with a viral act that earned praise from actor Alia Bhatt and show creator Samay Raina. His performance and emotional on-stage moments also resulted in a surge in his social media followers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/eetha-teaser-shraddha-kapoor-vithabai-tamasha-biopic-2932630-2026-06-23",
+      "headline": "Eetha teaser X reactions: Fans crown Shraddha the face of women-led cinema The teaser of Eetha offers a first look at Shraddha Kapoor as Vithabai Bhau Mang Narayangaonkar. Fans reacted to the teaser and praised the film's rooted portrayal of Maharashtra's folk arts."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/shruti-haasan-no-salon-visits-five-years-piercing-kamal-haasan-2932644-2026-06-23",
+      "headline": "Appa was very angry: Shruti Haasan on her teenage act that angered Kamal Haasan Shruti Haasan revealed she has not visited a hair salon in five years and recalled how Kamal Haasan was \"very, very angry\" when she got a belly button piercing at 19."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/story/padma-awards-2026-president-murmu-honours-mammootty-alka-yagnik-madhavan-2932677-2026-06-23",
+      "headline": "Padma Awards 2026: Mammootty, Alka Yagnik to Madhavan, complete list of winners President Droupadi Murmu conferred actors Mammootty, R Madhavan and singer Alka Yagnik at the Padma Awards 2026 on Tuesday. The ceremony was held at the second Civil Investiture Ceremony in New Delhi."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ram-charan-review-dhurandhar-before-watching-it-fans-are-confused-2932435-2026-06-23",
+      "headline": "Did Ram Charan review Dhurandhar before watching it? Here's why fans are confused Ram Charan recently revealed that he watched Dhurandhar on OTT last week and called it a terrific film. However, the actor had already shared a detailed review praising Dhurandhar: The Revenge during its theatrical release in March."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/main-vaapas-aaunga-actor-anjana-sukhani-calls-naseeruddin-shah-a-live-masterclass-2932576-2026-06-23",
@@ -115,7 +150,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/powerpuff-girls-set-for-big-screen-comeback-with-new-animated-film-2932561-2026-06-23",
-      "headline": "Powerpuff Girls set for big-screen comeback with new animated film Warner Bros Pictures Animation has put a new Powerpuff Girls film into development. The move marks another effort to bring the long-running franchise back to cinemas."
+      "headline": "Blossom, Bubbles and Buttercup return in new Powerpuff Girls film Warner Bros Pictures Animation has put a new Powerpuff Girls film into development. The move marks another effort to bring the long-running franchise back to cinemas."
     },
     {
       "sentiment": "positive",
@@ -161,58 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-ruth-prabhu-relevance-raj-nidimoru-maa-inti-bangaaram-2932383-2026-06-23",
       "headline": "Filmmaker Raj Nidimoru on how Samantha stayed relevant for years: She's self-made Raj Nidimoru said Samantha Ruth Prabhu has stayed relevant by constantly evolving her craft. His remarks, as Maa Inti Bangaaram opened strongly, spotlight longevity in an industry often unkind to women."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/prakash-raj-non-bailable-warrant-bengaluru-court-multiple-voter-id-case-2932421-2026-06-23",
-      "headline": "Prakash Raj faces non-bailable warrant over alleged multiple voter IDs A Bengaluru court has issued a non-bailable warrant against actor Prakash Raj. The order follows allegations that he holds voter identity cards in more than one state and raises the possibility of his arrest."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/alliance-trailer-kunal-kemmu-hosts-a-high-stakes-survival-game-of-trust-2932384-2026-06-23",
-      "headline": "Alliance trailer: Kunal Kemmu hosts a high-stakes survival game of trust The trailer and contestant pairs for Kunal Kemmu-hosted upcoming reality show Alliance has been unveiled ahead of its June 26 premiere. The series turns real-life allies into rivals in a daily game driven by trust, strategy and survival."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/emraan-hashmi-returns-to-horror-with-musical-film-rooh-set-for-2027-release-2932344-2026-06-23",
-      "headline": "Emraan Hashmi returns to horror with musical film Rooh, set for 2027 release Emraan Hashmi will headline Rooh, a musical-horror film directed by Mayank Sharma for a 2027 release. He is currently gearing up for the release of Awarapan 2."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/riteish-deshmukh-viral-reaction-to-question-on-salman-khan-sanjay-dutt-lock-up-time-2932330-2026-06-23",
-      "headline": "Riteish's viral reaction to question on Salman Khan, Sanjay Dutt's 'lock-up' time Riteish Deshmukh shut down a reporter's question about inviting Salman Khan and Sanjay Dutt to Lock Upp: Sach Ya Sazaa, calling it unworthy of a response. The actor clarified that his role is limited to hosting the reality show and not selecting its contestants."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ameesha-patel-remembers-amrish-puri-doll-to-work-with-on-gadar-sets-2932276-2026-06-23",
-      "headline": "Ameesha Patel says Amrish Puri was a doll to work with on Gadar Ameesha Patel recalled working with Amrish Puri on Gadar: Ek Prem Katha and described him as a warm, witty co-star. She said his kindness and humour eased her nerves and left her with lasting memories from the set."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/indias-got-latent-chai-ki-tapri-song-ballu-harami-viral-samay-raina-alia-bhatt-sharvari-2932295-2026-06-23",
-      "headline": "Heard Chai Ki Tapri yet? Latent 2's desi anthem is the most viral thing on internet A song popularly called the Chai Ki Tapri track from India's Got Latent Season 2 has gone viral online. Celebrity posts, judge reactions and fan-made reels have turned it into the show's breakout moment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/when-salman-khan-told-19-year-old-dia-mirza-shed-play-his-mother-someday-2932306-2026-06-23",
-      "headline": "When Salman Khan told 19-year-old Dia Mirza she'd play his mother someday During Farah Khan's vlog, Dia Mirza recalled Salman Khan telling her she would one day play his mother on screen. The chat also revisited chaotic Tumko Na Bhool Paayenge shoots and the home Dia bought with her earnings from the film."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/air-force-iaf-document-36-rafales-pakistan-operation-sindoor-loss-claims-2932499-2026-06-23",
-      "headline": "Pak's Rafale loss claims busted again, Air Force document shows all 36 in serviceAn Indian Air Force tender seeking bridge support for all 36 Rafale fighter jets contradicts Pakistan's repeated claims that India lost multiple Rafales during Operation Sindoor."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/pune/story/lohagad-fort-death-case-ketan-agarwal-murder-alleged-pune-woman-lover-tried-to-push-fiance-off-fort-5-days-before-killing-him-2932573-2026-06-23",
-      "headline": "Pune woman had tried pushing fiancee off fort 5 days earlier as wellPolice allege Ketan Agarwal was pushed to his death at Lohagad Fort by his fianc\u00e9e and her alleged lover. The case, first treated as an accidental fall, has jolted a family that was preparing for his wedding."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/will-allow-hormuz-to-remain-open-with-no-blockade-keep-all-ships-in-place-to-impose-blockade-if-needed-trump-2932606-2026-06-23",
-      "headline": "Will keep Hormuz open, keep all ships ready for blockade if needed: TrumpTrump said talks with Iran were progressing positively and that the likelihood of the United States reimposing a blockade on the Strait of Hormuz was 'highly unlikely' at this stage."
+      "url": "https://www.indiatoday.in/cities/pune/story/pune-fort-murder-full-story-siya-goyal-chetan-chaudhary-ketan-agarwal-lohagad-explained-details-2932737-2026-06-23",
+      "headline": "Pune murder: 2 failed attempts, a birthday picnic ruse, and a mournful Insta postA cancelled Bali trip, two alleged failed murder attempts, a birthday picnic at a historic fort and a grieving Instagram post. Investigators say each piece formed part of a chilling plot that ended in death."
     },
     {
       "sentiment": "positive",
@@ -221,18 +211,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/in-depth/story/e85-vs-e20-suzuki-gixxer-sf-flex-fuel-test-shows-a-massive-43-per-cent-mileage-drop-2932084-2026-06-23",
-      "headline": "We conducted a fuel efficiency test of E85. Here's what we foundWith E85 fuel priced nearly Rs 20 lower per litre than E20, it appears to be a bargain. However, ethanol's lower energy density also means higher fuel consumption. So, does the lower pump price actually translate into lower running costs? We put the Suzuki Gixxer SF flex fuel through a mileage test to find out."
+      "url": "https://www.indiatoday.in/india/story/air-force-iaf-document-36-rafales-pakistan-operation-sindoor-loss-claims-2932499-2026-06-23",
+      "headline": "Pak's Rafale loss claims busted again, Air Force document shows all 36 in serviceAn Indian Air Force tender seeking bridge support for all 36 Rafale fighter jets contradicts Pakistan's repeated claims that India lost multiple Rafales during Operation Sindoor."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/pune/story/lohagad-fort-death-case-ketan-agarwal-murder-alleged-pune-woman-lover-tried-to-push-fiance-off-fort-5-days-before-killing-him-2932573-2026-06-23",
+      "headline": "Pune woman who pushed fianc\u00e9 off fort had made similar attempt 4 days earlierPolice are now examining allegations that Ketan Agarwal survived a first attempt on his life at Lohagad Fort on June 14 before returning to the same spot on June 18, where investigators allege he was pushed to his death."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/padma-awards-2026-live-updates-president-droupadi-murmu-rashtrapati-bhavan-second-civil-investiture-ceremony-mammootty-madhavan-2932542-2026-06-23",
-      "headline": "Padma Awards 2026 Live: Mammootty, R Madhavan to be honoured by PresidentPadma Awards 2026 Live Updates: President of India Droupadi Murmu is set to felicitate several distinguished achievers, including Malayalam superstar Mammootty, singer Alka Yagnik and actor R Madhavan, alongside recipients from several other fields. at the second investiture ceremony held at Rashtrapati Bhavan today."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/trisha-krishnan-birthday-post-tamil-nadu-cm-vijay-2932755-2026-06-23",
+      "headline": "Vijay makes 'it all worth it': Trisha's love-filled birthday post for CMAfter leaving fans wondering with her silence on June 22, actor Trisha Krishnan has finally posted a birthday note for Vijay. Sharing a heartfelt picture from the Tamil Nadu Chief Minister's late-night birthday celebrations, the actor's post comes amid rumours that the two had parted ways."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/neet-may-go-fully-online-next-year-in-cbt-mode-dharmendra-pradhan-exclusive-2932448-2026-06-23",
-      "headline": "Rahul is fear-mongering, 'tukde tukde' forces at Jantar Mantar: Pradhan on NEETUnion Education Minister Dharmendra Pradhan said NEET is likely to become a computer-based test from next year as the government works to prevent paper leaks and strengthen exam security. He also said efforts are underway to dismantle the paper mafia and ensure students face fewer disruptions during examinations."
+      "url": "https://www.indiatoday.in/sports/hockey/story/india-vs-pakistan-hockey-live-score-fih-pro-league-london-2932716-2026-06-23",
+      "headline": "India vs Pakistan hockey live score: IND 2-1 PAK. Abhishek and Nilakanta scoreIndia (IND) vs Pakistan (PAK) hockey live score, FIH Pro League: India have made it 2-1. After Avbhishek found the equaliser, Nilakanta has scored to make it 2-1. Pressure on Pakistan in London now."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/uk-news-winston-churchill-1943-bengal-famine-video-artwork-persistence-removed-london-national-portrait-gallery-2932578-2026-06-23",
+      "headline": "Churchill starved millions of Indians to death. Artwork on it riles Britishers nowAn installation at a London gallery which described former British PM Winston Churchill as responsible for the \"wilful starvation\" of millions of Indians during the 1943 Bengal Famine, has been removed from the public display. The artist was forced to take the installation off after at least 50 members of the House of Lords, including Chirchill's grandson, protested and demanded its removal."
     },
     {
       "sentiment": "positive",
@@ -241,68 +241,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/what-is-micro-retirement-career-break-what-i-learned-educ-2932252-2026-06-23",
-      "headline": "I tried a micro-retirement, and it changed how I think about workAfter six years of continuous work, I took a one-year micro-retirement to recharge and reassess my priorities. The break taught me the importance of work-life balance, lifelong learning, good health, and valuing time. More than a career pause, it changed how I approach work, relationships, and life."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education-today/news/story/neet-re-test-nta-got-second-chance-students-late-by-2-minutes-got-none-2931676-2026-06-22",
-      "headline": "Students waited a month for NEET re-test. Couldn't they be spared 2 minutes, parents askThe NEET re-test gave the examination system a second chance after the paper leak controversy. But for some students, reaching minutes late because of rain, traffic, accidents or document confusion meant there was no second chance at all."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/kunal-shah-is-new-whatsapp-ceo-people-cant-stop-talking-about-his-college-degree-2932404-2026-06-23",
-      "headline": "Kunal Shah is new WhatsApp CEO, people can't stop talking about his college degreeMeta has named CRED founder Kunal Shah to lead WhatsApp globally. The move has also revived discussion about his Philosophy degree and unfinished MBA."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/pune/story/pune-lohagad-fort-death-ketan-agarwal-fall-probed-as-suspected-murder-2932351-2026-06-23",
-      "headline": "Pune man, who died while taking pic on fort, pushed by fiancee: CopsKetan Vishal Agarwal's death at Pune's Lohagad Fort, initially believed to be an accidental fall, is now being investigated as a suspected murder. Police suspect his fiancee and another man may have conspired to push him into the valley."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-pakistan-basmati-1211-rice-hormuz-reopening-gulf-markets-uae-saudi-arabia-iran-war-2931213-2026-06-23",
-      "headline": "Once Hormuz reopens, can Pakistan hit India's Basmati feast in the Middle East?The reopening of the Strait of Hormuz might give Pakistani Basmati exporters an opportunity to grab some market share from India in the Middle East. Pakistani Basmati exporters now have a subsidy-led price advantage. Can it dent India's Basmati sales in the Middle East in the long-term?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/idli-origin-debate-kannada-texts-challenge-indonesia-theory-2928822-2026-06-23",
-      "headline": "Idli, Indonesia and India: The 1000-year mystery behind a breakfast favouriteSomewhere in a news article, you may have read about the origin of the idli and its long association not with India, but with Indonesia. The moment such a claim is mentioned, it often raises eyebrows. So, what is the story of Idli? Let's explore it with this article."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/seouls-kospi-crashes-10-japans-nikkei-falls-4-why-are-asian-markets-down-2932350-2026-06-23",
-      "headline": "Seoul's Kospi crashes 10%, Japan's Nikkei falls 4%. Why are Asian markets down?Asian markets tumbled as investors sold tech and AI stocks, with South Korea's Kospi plunging 10% and Japan's Nikkei falling 3.6%."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/indus-waters-treaty-pakistan-indus-valley-civilisation-harappan-india-dispute-heritage-2932004-2026-06-23",
       "headline": "Is Pakistan using Indus Valley to trick world on Indus treaty shelved by India?Pakistan is embracing the Indus Valley Civilisation as part of its national identity in a big way. It's a notable shift for a country that held the Sindh conquest of Muhammad bin Qasim in 712 CE as its foundational moment. So, why is Pakistan suddenly in love with Harappa and Mohenjo-daro? Does it have to do with the Indus Waters Treaty, which India has kept in abeyance?"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-fifa-world-cup-fan-experience-record-argentina-vs-austria-agless-2932172-2026-06-23",
-      "headline": "FIFA World Cup: Messi breaks records. The spell remains unbrokenFIFA World Cup 2026: Lionel Messi's latest World Cup record is another milestone in a career overflowing with them. Yet the enduring story is not the number itself, but the feeling of watching a footballing genius still at work."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agarwal-murder-siya-goyal-instagram-story-pune-businessman-death-case-2932726-2026-06-23",
+      "headline": "You left me on my birthday, come back: What Pune woman posted after killing fianc\u00e9Businessman Ketan Agarwal's death was initially believed to be an accident. However, his fianc\u00e9e's statements aroused suspicion and prompted the police to dig deeper into the matter."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/cbse-class-12-re-evaluation-adds-24-marks-taking-ranchis-avni-kejriwal-to-a-perfect-100-2932215-2026-06-23",
-      "headline": "From 95% to perfect 100% in CBSE: Ranchi girl gets 24 extra marks after re-evaluationA 24-mark boost after CBSE re-evaluation transformed Ranchi student Avni Kejriwal's Class 12 result from 95.2% to a perfect 100%. The dramatic revision highlights the importance of the board's answer-sheet review mechanism for students seeking score corrections."
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-frisking-controversy-students-allege-invasive-checks-at-exam-centres-2932544-2026-06-23",
+      "headline": "Sanitary pad checks, bra inspections: NEET students share shocking frisking storiesAfter a Re-NEET candidate alleged she was asked to lower her pants to prove she was wearing a sanitary pad, dozens of students flooded social media comments with similar accounts. Their stories raise troubling questions about exam security, personal dignity, and the mental health impact of invasive frisking practices."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/cuet-ug-2026-results-cbse-re-evaluation-delay-20000-class-12-marks-pending-2932529-2026-06-23",
-      "headline": "CUET UG 2026 out, 20 000 CBSE students await re-evaluation resultsCUET UG 2026 results have been declared while more than 20,000 CBSE Class 12 students still await revised marksheets. The delay has spilled into the admission season, leaving students without clarity on eligibility and timelines."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-trade-delhi-lsg-rishabh-pant-delhi-capitals-kuldeep-yadav-2932417-2026-06-23",
-      "headline": "Rishabh Pant takes huge pay cut for Delhi Capitals return, Kuldeep joins LSGIPL 2027: Lucknow Super Giants have mutually parted ways with Rishabh Pant after a disastrous Indian Premier League season. Pant is set to return to his former franchise Delhi Capitals, having taken a huge pay cut."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/prime-video-series-gram-chikitsalay-season-2-review-tvf-most-underrated-gem-just-got-better-amol-parashar-2932143-2026-06-23",
-      "headline": "Gram Chikitsalay Season 2 review: TVF's most underrated gem just got betterRelease Date:Tue Jun 23, 2026Gram Chikitsalay Season 2 review: Dr Prabhat Sinha returns to Bhatkandi as his underused health centre battles the local quack's popularity. Season 2 uses humour and chaos to explore rural healthcare, superstition and small-town dignity."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/pune-fiancee-siya-goyal-lover-sent-to-7-day-police-custody-after-killing-fiance-on-june-18-2932766-2026-06-23",
+      "headline": "Pune woman, lover sent to 7-day police custody over fianc\u00e9's murder at fortPolice allege Ketan Agarwal was pushed to his death at Lohagad Fort after his fianc\u00e9e initially claimed he had slipped. The two accused have confessed to the crime and remain in police custody."
     },
     {
       "sentiment": "positive",
@@ -310,17 +265,77 @@
       "headline": "3 CBSE toppers from Jharkhand; Class 12 re-evaluation result rewrites merit listCBSE's Class 12 re-evaluation results pushed Jharkhand students to the top of Commerce, Science and Arts. The revised scores gave the state a first across all three streams and included Avani Kejriwal's perfect 500."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/auto/in-depth/story/e85-vs-e20-suzuki-gixxer-sf-flex-fuel-test-shows-a-massive-43-per-cent-mileage-drop-2932084-2026-06-23",
+      "headline": "We conducted a fuel efficiency test of E85. Here's what we foundWith E85 fuel priced nearly Rs 20 lower per litre than E20, it appears to be a bargain. However, ethanol's lower energy density also means higher fuel consumption. So, does the lower pump price actually translate into lower running costs? We put the Suzuki Gixxer SF flex fuel through a mileage test to find out."
+    },
+    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/smart-locks-in-fires-how-electronic-exits-can-trap-residents-in-emergencies-delhi-lucknow-indore-fire-2932377-2026-06-23",
-      "headline": "Lucknow fire revives debate on smart locks turning buildings into trapsRecent fires in Lucknow, Delhi and Indore have raised questions about whether smart locks and sealed exits trapped residents inside. The cases have sharpened concern that security systems without fail-safe evacuation measures can become hazards in emergencies."
+      "url": "https://www.indiatoday.in/movies/story/padma-awards-2026-president-murmu-honours-mammootty-alka-yagnik-madhavan-2932677-2026-06-23",
+      "headline": "Padma Awards 2026: Mammootty, Alka Yagnik to Madhavan, complete list of winnersPresident Droupadi Murmu conferred actors Mammootty, R Madhavan and singer Alka Yagnik at the Padma Awards 2026 on Tuesday. The ceremony was held at the second Civil Investiture Ceremony in New Delhi."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/uk-news/story/uk-news-kier-starmer-resignation-10-downing-street-london-larry-the-cat-andy-burnham-2931951-2026-06-23",
-      "headline": "Seven PMs in UK in 10 years. Why British PM's fail to keep their jobSince 2016, the UK will be seeing a seventh prime minister check into 10, Downing Street. As Keir Starmer leaves in less than 2 years, here's why recent British PMs fail to remain in office."
+      "url": "https://www.indiatoday.in/world/us-news/story/us-student-visa-changes-news-f1-j1-expiry-date-duration-of-stay-white-house-approval-indian-students-impact-2932312-2026-06-23",
+      "headline": "US student visas to come with expiry date soon. A worry for Indians?A proposed overhaul of the US student visa system could replace the decades-old Duration of Status framework with fixed periods of stay, forcing international students to seek government approval to continue their studies and stay. With Indians now the largest foreign student group in the US, the changes could have far-reaching consequences."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/food/story/instant-noodles-guilty-pleasure-millennials-and-gen-z-refuse-to-give-up-maggi-korean-noodles-2932552-2026-06-23",
+      "headline": "Instant noodles are a guilty pleasure Millennials and Gen Z refuse to give upHealth-conscious Millennials and Gen Z in India continue to buy instant noodles despite knowing their nutritional drawbacks. The reason? Let's find out."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/pune/story/pune-lohagad-fort-death-ketan-agarwal-fall-probed-as-suspected-murder-2932351-2026-06-23",
+      "headline": "Pune man, who died while taking pic on fort, pushed by fianc\u00e9e: CopsKetan Vishal Agarwal's death at Pune's Lohagad Fort, initially believed to be an accidental fall, is now being investigated as a suspected murder. Police suspect his fiancee and another man may have conspired to push him into the valley."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/imd-weather-forecast-june-24-heavy-rainfall-west-coast-northeast-heatwave-update-2932556-2026-06-23",
+      "headline": "Fresh spell of monsoon rain across west coast and northeast on WednesdayThe IMD has forecast an active monsoon and rains across several regions, while some parts will continue to battle rising temperatures as monsoon remains on the way on June 24."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/why-many-indians-earning-rs-1-lakh-still-struggle-to-save-2932626-2026-06-23",
+      "headline": "Why many Indians earning Rs 1 lakh still struggle to saveFor many Indians, earning Rs 1 lakh a month once symbolised financial success. Yet, despite reaching this milestone, many professionals find themselves living pay cheque to pay cheque, with little left for savings. So where does all the money go?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-lionel-messi-argentina-ronaldo-portugal-problem-2932423-2026-06-23",
+      "headline": "Argentina make life easier for Messi. Portugal make it harder for RonaldoArgentina have built a World Cup-winning ecosystem around Lionel Messi, allowing him to thrive at 39. Portugal, despite possessing immense talent, are still searching for the right formula to maximise Cristiano Ronaldo as another crucial test awaits against Uzbekistan."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-re-test-nta-got-second-chance-students-late-by-2-minutes-got-none-2931676-2026-06-22",
+      "headline": "Students waited a month for NEET re-test. Couldn't they be spared 2 minutes, parents askThe NEET re-test gave the examination system a second chance after the paper leak controversy. But for some students, reaching minutes late because of rain, traffic, accidents or document confusion meant there was no second chance at all."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/prakash-raj-non-bailable-warrant-bengaluru-court-multiple-voter-id-case-2932421-2026-06-23",
+      "headline": "Prakash Raj faces non-bailable warrant over alleged multiple voter IDsA Bengaluru court has issued a non-bailable warrant against actor Prakash Raj. The order follows allegations that he holds voter identity cards in more than one state and raises the possibility of his arrest."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/idli-origin-debate-kannada-texts-challenge-indonesia-theory-2928822-2026-06-23",
+      "headline": "Idli, Indonesia and India: The 1000-year mystery behind a breakfast favouriteSomewhere in a news article, you may have read about the origin of the idli and its long association not with India, but with Indonesia. The moment such a claim is mentioned, it often raises eyebrows. So, what is the story of Idli? Let's explore it with this article."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-ipl-trade-kkr-rajasthan-royals-open-talks-with-mumbai-indians-2932648-2026-06-23",
+      "headline": "IPL trade buzz: KKR, Rajasthan open talks with MI over potential Hardik Pandya move Kolkata Knight Riders and Rajasthan Royals have approached Mumbai Indians over a potential Hardik Pandya trade. Rajasthan are eyeing a swap deal involving opening batter Yashasvi Jaiswal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/india-vs-pakistan-hockey-live-score-fih-pro-league-london-2932716-2026-06-23",
+      "headline": "India vs Pakistan hockey live score: IND 2-1 PAK. Abhishek and Nilakanta score India (IND) vs Pakistan (PAK) hockey live score, FIH Pro League: India have made it 2-1. After Avbhishek found the equaliser, Nilakanta has scored to make it 2-1. Pressure on Pakistan in London now."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-padma-shri-president-murmu-rashtrapathi-bhavan-2932652-2026-06-23",
+      "headline": "Rohit Sharma receives Padma Shri from President Murmu, wife Ritika beams with pride Indian cricketer Rohit Sharma, hockey star Savita Punia and tennis great Vijay Amritraj were among the sports stars who received their Padma Awards from President Droupadi Murmu on Tuesday in New Delhi."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-algeria-vs-jordan-match-report-2932479-2026-06-23",
@@ -359,17 +374,17 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-ireland-nitish-reddy-injury-hardik-pandya-2932288-2026-06-23",
-      "headline": "After Hardik Pandya, all-rounder Nitish Reddy ruled out of UK tour India have been dealt a big blow ahead of their tour of the United Kingdom. All-rounder Nitish Reddy has been ruled out of the Ireland and England series due to a quadriceps injury."
+      "headline": "After Hardik Pandya, all-rounder Nitish Reddy ruled out of UK tourIndia have been dealt a big blow ahead of their tour of the United Kingdom. All-rounder Nitish Reddy has been ruled out of the Ireland and England series due to a quadriceps injury."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-birth-certificate-15-big-match-record-special-pressure-2932251-2026-06-23",
-      "headline": "Birth certificate says 15, big-match record says Sooryavanshi loves pressure Teenage prodigies arrive regularly in cricket. What sets Vaibhav Sooryavanshi apart, at least for now, is not just his talent but his growing habit of producing defining performances when the pressure peaks."
+      "headline": "Birth certificate says 15, big-match record says Sooryavanshi loves pressureTeenage prodigies arrive regularly in cricket. What sets Vaibhav Sooryavanshi apart, at least for now, is not just his talent but his growing habit of producing defining performances when the pressure peaks."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-reaction-name-on-india-jersey-t20-call-up-2932242-2026-06-23",
-      "headline": "Dream fulfilled: Sooryavanshi speechless after seeing his name on India jersey India's teenage batting star Vaibhav Sooryavanshi said he was left overwhelmed after seeing his name on an India jersey for the first time, calling it the fulfilment of a dream he had cherished since he first picked up a cricket bat."
+      "headline": "Dream fulfilled: Sooryavanshi speechless after seeing his name on India jerseyIndia's teenage batting star Vaibhav Sooryavanshi said he was left overwhelmed after seeing his name on an India jersey for the first time, calling it the fulfilment of a dream he had cherished since he first picked up a cricket bat."
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/nico-schlotterbeck-injury-germany-defender-ruled-out-of-world-cup-2026-2931957-2026-06-22",
       "headline": "Germany dealt major setback as Schlotterbeck ruled out for rest of FIFA World CupGermany's FIFA World Cup campaign has suffered a major blow with defender Nico Schlotterbeck ruled out for the rest of the tournament and several months after sustaining a left ankle ligament injury during the 2-1 win over Ivory Coast."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-roger-federer-virat-kohli-carlos-alcaraz-sanju-samson-before-wimbledon-2026-2931927-2026-06-22",
-      "headline": "MS Dhoni is Roger Federer of cricket, Virat Kohli mirrors Carlos Alcaraz: Sanju SamsonSanju Samson compared MS Dhoni to Roger Federer for his calm, tactical brilliance and Virat Kohli to Carlos Alcaraz for his explosive, high-intensity style. Alcaraz, a two-time Wimbledon champion, is set to miss the 2026 edition due to fitness concerns."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/gurpreet-singh-sandhu-india-football-asian-cup-fifa-world-cup-hopes-2931863-2026-06-22",
-      "headline": "Gurpreet Sandhu on India missing FIFA World Cup: Why didn't we reach Asian Cup?Gurpreet Singh Sandhu sparked debate by saying India's World Cup absence reflects a deeper issue, failure to consistently qualify for and progress in the AFC Asian Cup, the key stepping stone in Asian football."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-michael-owen-defence-portugal-star-backed-for-uzbekistan-after-dr-congo-draw-2931781-2026-06-22",
-      "headline": "Ronaldo hat-trick against Uzbekistan? Michael Owen slams critics of Portugal starFIFA World Cup 2026: Michael Owen defended Cristiano Ronaldo after Portugal's draw with DR Congo and backed him to answer critics against Uzbekistan. His remarks come amid scrutiny over Ronaldo's form, Portugal's balance and Roberto Mart\u00ednez's authority."
     }
   ],
   "education": [
