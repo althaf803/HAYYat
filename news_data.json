@@ -2,6 +2,36 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/amazon-to-invest-48-billion-in-india-by-2030-ceo-andy-jassy-meets-pm-modi-2933869-2026-06-25",
+      "headline": "Amazon to invest $48 billion in India by 2030, CEO Andy Jassy meets PM ModiAccording to Jassy, the company aims to support 3.8 million jobs in India by 2030 and help generate $80 billion in cumulative e-commerce exports."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-jumps-600-points-nifty-nears-24200-why-crude-oil-prices-fall-asia-markets-rise-2933836-2026-06-25",
+      "headline": "Sensex jumps over 600 points: Why are stock markets rallying today?Benchmark indices extended their recovery on Thursday as softer crude, firm Asian cues and gains in banks and autos lifted sentiment. The move has eased near-term macro concerns, though investors remain watchful of the monsoon and global central bank signals."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-portal-shutdown-from-june-26-28-how-it-will-affect-your-epf-claims-2933800-2026-06-25",
+      "headline": "EPFO portal shutdown from June 26-28: How it will affect your EPF claimsPlanning to withdraw money from your EPF account or submit a claim this week? You may have to postpone it. EPFO has announced a three-day shutdown of key portal services as it upgrades its claims processing system."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/gta-6-pre-orders-open-today-gta-5-usd-10-billion-revenue-how-much-latest-version-make-2933780-2026-06-25",
+      "headline": "GTA 5 made $10 billion. Here's what GTA 6 could earn if it repeats historyGrand Theft Auto V is the second best-selling video game ever made. As pre-orders open for its successor, here is what the numbers say about how big GTA 6 could really be."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/7-reasons-why-you-must-file-itr-even-if-your-income-falls-below-exemption-limit-2933772-2026-06-25",
+      "headline": "7 reasons why you must file ITR even if your income falls below exemption limitThink your income is too low to require an ITR? Not necessarily. Certain financial transactions can make return filing mandatory even if your income is below the exemption limit."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/shankar-sharma-calls-stock-market-poison-market-why-he-wants-share-market-shut-2933746-2026-06-25",
+      "headline": "Explained: Why this investor calls India's stock market a poison marketAfter years of making money in the stock market, ace investor Shankar Sharma has delivered one of his strongest warnings yet. Here's why he believes Dalal Street is becoming a poison market."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-300-points-higher-nifty-above-24100-indigo-it-stocks-up-2933699-2026-06-25",
       "headline": "Oil at pre-Iran war lows lifts Dalal Street; Sensex and Nifty jumpThe S&P BSE Sensex climbed 447.36 points, or 0.58%, to 77,438.58, while the NSE Nifty50 advanced 136.90 points, or 0.57%, to 24,158.55 as of 9:28 am."
     },
@@ -69,39 +99,79 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/india-ai-semiconductors-rd-compliance-reforms-innovation-race-2933034-2026-06-24",
       "headline": "Did India's compliance push cost it the next investment boom?India has improved ease of doing business over the past decade, but is that enough in a world increasingly shaped by AI, semiconductors and deep technology?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-not-preparing-for-interest-rate-hikes-yet-governor-malhotra-clarifies-2933059-2026-06-24",
-      "headline": "RBI not preparing for interest rate hikes yet, Governor Malhotra clarifiesMalhotra said the RBI is keeping an eye on whether higher oil prices start affecting the prices of other goods and services across the economy. According to him, such broader inflationary pressure has not appeared so far."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-rise-600-points-today-reason-bank-stocks-it-stocks-lift-nifty-lower-crude-fall-rbi-cues-2933053-2026-06-24",
-      "headline": "Sensex jumps nearly 800 points: Why is stock market rising today?Stock markets rebounded sharply on Wednesday as banking and IT shares led gains after the previous session's sell-off. Lower crude prices and supportive RBI signals lifted sentiment, even as monsoon and US rate risks remained."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/gautam-adani-agm-indias-future-cannot-wait-rights-issue-credibility-roadmap-2933031-2026-06-24",
-      "headline": "Adani AGM: India's future cannot wait, says Gautam Adani on growth roadmapSpeaking at the Adani AGM, Chairman Gautam Adani said the group remained focused on nation-building despite facing challenges over the past year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/irfc-share-price-falls-5-after-government-announces-ofs-stake-sale-2933010-2026-06-24",
-      "headline": "IRFC shares fall 5% today. Here's why the railway PSU stock is under pressureIRFC share price: The stock was trading at Rs 93.46 around 9:49 am, down over 5% for the day. The decline adds to the pressure on the PSU stock, which has fallen nearly 7% over the past month, 23% in six months and more than 32% over the past year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-open-flat-as-crude-oil-falls-and-it-stocks-rebound-despite-fed-worries-2933000-2026-06-24",
-      "headline": "Markets open flat as crude slump offsets hawkish Fed concernsBenchmark indices opened cautiously on Wednesday, with lower crude prices and a rebound in IT stocks aiding stability after the previous session's sell-off. Investors remained watchful of the monsoon, foreign flows and the US Federal Reserve as mixed cues kept sentiment restrained."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/old-pension-scheme-8th-pay-commission-compassionate-appointment-relief-pension-salary-hike-news-2932987-2026-06-24",
-      "headline": "8th Pay Commission: OPS demand pending, but govt gives relief to these employeesThe government has said compassionate appointment cases filed by December 31, 2003, can be considered under the old pension rules even if the appointment came later. The clarification offers relief to affected employees while the wider OPS debate continues before the 8th Pay Commission."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/suriya-jyotika-review-malayalam-masterpiece-balan-the-boy-call-it-a-gem-2933849-2026-06-25",
+      "headline": "Suriya, Jyotika review Malayalam 'masterpiece' Balan: The Boy, call it a gem Actors Jyotika and Suriya praised Chidambaram's Balan: The Boy after meeting the film's team. While reviewing the film, Suriya called it a \"gem of Malayalam film industry.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/gram-chikitsalay-vs-panchayat-why-tvf-shows-feel-same-same-but-different-2933736-2026-06-25",
+      "headline": "Gram Chikitsalay vs Panchayat: Why they feel same same, but different Viewers quickly compared Gram Chikitsalay with Panchayat as another outsider-in-a-village story. The similarities end there, with one show centred on governance and the other on rural healthcare."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/6-must-watch-ott-releases-this-week-on-netflix-2932432-2026-06-25",
+      "headline": "6 must-watch OTT releases this week on Netflix From the historical epic Raja Shivaji and the return of Lock Upp to Korean psychological drama Notes from the Last Row, Netflix has a packed slate of releases this week. The lineup spans action, reality TV, comedy and fantasy, offering something for every kind of viewer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/maa-inti-bangaaram-review-samantha-film-celebrates-swarna-kiranmayi-friendship-2933187-2026-06-25",
+      "headline": "Forget the action, Samantha's Maa Inti Bangaaram also champions female friendship In Maa Inti Bangaaram, Samantha's Swarna turns to Manjusha's Kiranmayi when her life spirals into chaos. Their bond drives a story about acceptance, loyalty and women choosing each other."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/alka-yagnik-net-worth-padma-bhushan-mumbai-apartment-cars-hearing-disorder-2933826-2026-06-25",
+      "headline": "Inside Alka Yagnik's wealth: How she built her fortune over four decades in music Alka Yagnik received the Padma Bhushan from President Droupadi Murmu in Delhi. The honour has renewed focus on her long music career, health struggle and high-value assets."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ss-rajamouli-varanasi-prithviraj-says-one-mahesh-babu-shot-took-over-90-takes-2933842-2026-06-25",
+      "headline": "90 takes, 20-min breaks: Prithviraj describes a day on Rajamouli's Varanasi set Prithviraj Sukumaran recalled a Varanasi scene with Mahesh Babu that ran through more than 90 takes under SS Rajamouli. He said the filmmaker's exacting routine, from 20-minute lunch breaks to early arrivals, reflected relentless commitment on set."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/millie-bobby-brown-says-stranger-things-ending-left-her-slightly-depressed-2933821-2026-06-25",
+      "headline": "Millie Bobby Brown says she cried and battled depression after Stranger Things Actor Millie Bobby Brown opened up about the emotional toll of saying goodbye to Stranger Things after a decade. The actor revealed how the end of the hit series affected her in unexpected ways."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ram-charan-inaugurates-aca-international-cricket-stadium-amid-peddi-chants-in-mangalagiri-2933799-2026-06-25",
+      "headline": "Ram Charan inaugurates cricket stadium amid fans' deafening Peddi chants. Watch Ram Charan inaugurated the ACA International Cricket Stadium at Andhra Pradesh's Mangalagiri as fans chanted Peddi across the venue. The launch came during the Andhra Premier League's decisive stage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mirzapur-the-movie-teaser-out-pankaj-tripathi-ali-fazal-return-to-pack-pure-bhaukaal-2933794-2026-06-25",
+      "headline": "Mirzapur The Movie teaser: Pankaj Tripathi, Ali Fazal return to pack pure bhaukaal The makers of Mirzapur: The Movie released the film's first teaser on Thursday. The preview introduces new cast members and brings back iconic characters with power-packed nostalgia."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ajay-devgn-veeru-devgn-birth-anniversary-tribute-unseen-archival-video-2933775-2026-06-25",
+      "headline": "Ajay Devgn shares rare footage of father Veeru Devgn reflecting on his future Actor Ajay Devgn marked father Veeru Devgn's birth anniversary with a rare unseen video that reveals a deeply personal side of their relationship and the dream that shaped his film career."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/did-charmme-kaur-call-vijay-trisha-a-gold-couple-viral-post-sparks-buzz-2933767-2026-06-25",
+      "headline": "Did Charmme Kaur call Vijay-Trisha a 'gold couple'? Viral post sparks buzz Trisha's birthday post for Vijay, coupled with an alleged comment by Charmme Kaur, has sparked fresh chatter on social media. The unverified screenshot has added fuel to the long-running speculation surrounding Vijay and Trisha's equation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-cannes-lions-producer-new-talent-english-career-2933759-2026-06-25",
+      "headline": "Priyanka Chopra highlights Obsession as proof that ideas are the new currency At the Cannes Lions, Priyanka Chopra Jonas said producing helps her support new filmmakers and open doors for strong ideas. She said streaming, global viewing habits and her changing personal priorities are shaping the work she wants to do next."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/cocktail-2-box-office-collection-day-6-film-crosses-rs-100-crore-worldwide-2933750-2026-06-25",
+      "headline": "Cocktail 2 box office day 6: Shahid, Kriti's film wraps up stellar first week Cocktail 2 continues its impressive theatrical run as Shahid Kapoor, Rashmika Mandanna and Kriti Sanon's film reaches a key milestone. Here's how it performed on Day 6."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-viral-dance-videos-chand-taare-om-shanti-om-badshah-o-badshah-mumbai-event-clicks-selfies-2933725-2026-06-25",
+      "headline": "Shah Rukh Khan brings on Badshah energy, dances on hit songs, poses for selfies Actor Shah Rukh Khan recently danced to some of his biggest hits, interacted with guests and posed for selfies at an event in Mumbai. Videos of the actor's energetic performance and backstage moments have now gone viral on social media."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/akshay-kumar-welcome-to-the-jungle-song-ghis-ghis-ghis-shot-with-104-fever-akshara-singh-2933700-2026-06-25",
@@ -126,98 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/vishal-bhardwaj-eka-lakhani-among-indians-invited-to-join-academy-as-oscar-voters-2933666-2026-06-25",
       "headline": "Vishal Bhardwaj, costume designer Eka Lakhani among Indians invited by The Academy Filmmaker Vishal Bhardwaj and costume designer Eka Lakhani are among the Indian film professionals invited to join the Academy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/explained-tom-cruise-3-minute-digger-trailer-41-second-footage-2933427-2026-06-25",
-      "headline": "Explained: Why Tom Cruise's 3-minute Digger trailer only has 41-second film footage Tom Cruise's first trailer for Digger is intriguing. It hides the actor's face. Interestingly, the over-3-minute clip has 41-second footage from the film. What's the trailer trying to say?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/exclusive-panchayat-binod-ashok-pathak-shares-inside-story-of-meeting-pm-narendra-modi-and-his-viral-post-2933331-2026-06-25",
-      "headline": "Exclusive: Panchayat's Binod shares inside story of PM Modi meet and his viral post Panchayat actor Ashok Pathak recently met Prime Minister Narendra Modi at an event in New Delhi, where the PM greeted him with a playful reference to his popular character, Binod. In an exclusive conversation, the actor recalled their interaction and revealed what Modi said to him."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/taylor-swift-sings-love-story-travis-kelce-lainey-wilson-flaunts-engagement-ring-2933641-2026-06-25",
-      "headline": "Taylor Swift's Love Story performance comes with perfect ring moment. Watch Pop star Taylor Swift surprised fans by performing one of her iconic songs, Love Story, at her fiance and NFL player Travis Kelce's Tight End University in Nashville. She also flashed her engagement ring while singing the song's iconic proposal lyric."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/gigi-bella-hadid-mother-yolanda-hadid-engaged-randy-kendrick-proposal-details-2933635-2026-06-25",
-      "headline": "Gigi and Bella Hadid's mother Yolanda gets engaged. Here's what we know Former model and television personality Yolanda Hadid is reportedly engaged to real estate developer Randy Kendrick after a largely private relationship. The development comes more than a year after her split from construction executive Joseph Jingoli."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/javed-akhtar-questions-ministry-of-external-affairs-claim-passport-is-not-proof-of-citizenship-calls-it-absurd-2933630-2026-06-25",
-      "headline": "Passport not proof of citizenship? Javed Akhtar questions ministry's 'absurd' move Writer-lyricist Javed Akhtar on Wednesday criticised the Ministry of External Affairs' statement that a passport is not proof of citizenship. The remark sparked a wider debate on what counts as conclusive citizenship evidence."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/arvind-vekaria-death-gujarati-actor-tanmay-vekaria-father-dies-cintaa-pays-tribute-2933596-2026-06-25",
-      "headline": "Gujarati stalwart Arvind Vekaria, father of Taarak Mehta actor Tanmay, dies Veteran Gujarati actor and director Arvind Vekaria, father of Tarak Mehta Ka Ooltah Chashmah Tanmay Vekaria, died on Wednesday. CINTAA confirmed the news and paid tribute to the stalwart on social media."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ranbir-kapoor-yash-amp-up-ramayana-buzz-at-fan-meet-kunal-kapoor-lord-indra-look-unveiled-2933582-2026-06-24",
-      "headline": "Ranbir, Yash amp up Ramayana buzz at fan meet; Kunal Kapoor's Indra Look unveiled Ranbir Kapoor and Yash attended a Ramayana event for more than 150 content creators. Exclusive BTS footage and attendee posts have deepened curiosity around the film's scale and vision."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-confirms-pregnancy-at-maa-inti-bangaaram-event-to-go-on-maternity-leave-2933516-2026-06-24",
-      "headline": "Samantha confirms pregnancy at Maa Inti Bangaaram event, to go on maternity leave Actor Samantha confirmed that she and husband Raj Nidimoru are expecting their first child. The actor announced the news at Maa Inti Bangaaram success meet in Hyderabad."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-says-household-chores-are-basic-adulting-not-womens-work-2933455-2026-06-24",
-      "headline": "Priyanka Chopra says household chores are basic adulting, not women's work Actor Priyanka Chopra challenged the idea that cooking and cleaning are women's work. Her remarks framed household chores as basic life skills rather than gendered responsibilities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/main-vaapas-aaunga-tax-free-status-punjab-imtiaz-ali-box-office-2933463-2026-06-24",
-      "headline": "Imtiaz Ali reacts to calls for Main Vaapas Aaunga to be tax-free in Punjab Calls to make Main Vaapas Aaunga tax-free in Punjab have found support from director Imtiaz Ali. The filmmaker said the demand is worth considering and that the team would be looking into the possibility."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/actor-mammootty-breaks-silence-on-film-body-crisis-shwetha-menon-resignation-calls-it-a-small-matter-2933408-2026-06-24",
-      "headline": "Mammootty breaks silence on film body crisis after Shwetha Menon's resignation Days after AMMA's executive committee resigned, actor Mammootty has finally addressed the controversy. The actor described the ongoing crisis as a 'small matter' and said all issues would eventually be resolved."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/raakh-babu-akash-makhija-says-fans-said-his-eyes-reminded-them-of-irrfan-2933442-2026-06-24",
-      "headline": "Raakh's 'Babu' Akash Makhija says fans said his eyes reminded them of Irrfan Akash Makhija has spoken about the response to his performance as Babu in Raakh. He said the role ended years of waiting while also bringing intense reactions and fresh hope for work."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/bobby-deol-is-clueless-about-latent-2-dodges-question-on-samay-rainas-show-2933342-2026-06-24",
-      "headline": "Bobby Deol is clueless about Latent 2, dodges question on Samay Raina's show A viral clip shows actor Bobby Deol responding to a question about India's Got Latent Season 2 during Alpha promotions. He reacted to actors Alia Bhatt and Sharvari's appearance on the show."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/alka-yagnik-health-update-wheelchair-video-padma-bhushan-2933419-2026-06-24",
-      "headline": "Alka Yagnik seen in wheelchair after Padma honour, video sparks concern A video of Alka Yagnik being assisted in a wheelchair surfaced online after her Padma Bhushan appearance. The clip drew concern from fans as the singer spoke about her health struggles and gradual return."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/venezuela-earthquakes-twin-quakes-hit-caracas-la-guaira-airport-closed-2933661-2026-06-25",
-      "headline": "Twin Venezuela quakes leave cities in ruins, high casualties feared Live UpdatesSurvivors described scenes \"like a horror movie\" after twin earthquakes -- the most powerful to strike Venezuela in over a century -- devastated parts of the Latin American country. Buildings collapsed, families searched through rubble for loved ones, and rescuers worked through the night amid fears of high casualties."
+      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agarwal-murder-case-pune-coffee-shop-plot-lohagad-fort-killing-2933785-2026-06-25",
+      "headline": "How Siya Goyal, boyfriend plotted Ketan's fatal fall at Pune cafePolice claim digital evidence and witness accounts helped uncover the conspiracy behind Ketan Agarwal's death. Investigators say a prior visit to Lohagad Fort, online research and meetings between Siya Goyal and Chetan Chaudhary formed key elements of the plan that culminated in the killing."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agrawal-murder-case-siya-goyal-wedding-pressure-lohagad-fort-2933565-2026-06-24",
-      "headline": "Not mentally prepared for marriage: Siya's new motive emerges in Pune murder caseThe initial police probe found that Ketan Agarwal's fiancee, Siya Goyal, was allegedly not mentally prepared for marriage and was under family pressure to go ahead with the wedding. Investigators allege she later conspired with her alleged lover to kill Ketan and pass off his death as an accident."
+      "url": "https://www.indiatoday.in/india/story/indian-passport-not-citizenship-proof-government-documents-aadhaar-voter-id-2933815-2026-06-25",
+      "headline": "Passport not proof of citizenship, says govt. Why it shouldn't come as surpriseThe Centre has reiterated that an Indian passport is not conclusive proof of citizenship. It should not come as a surprise. The legal position has been settled for decades. It has revived questions on which documents can legally establish citizenship."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pok-news-pakistan-blockade-occupied-kashmir-protest-food-fuel-medicine-shortage-jaac-protests-2933438-2026-06-25",
-      "headline": "Pak imposes blockade on POK, tries to starve it of food, medicine to quell protestsAs food, fuel and medicine shortages worsen across POK, residents and opposition parties are accusing Islamabad of restricting the flow of essential goods into the region. Pakistani officials have denied the allegations, but reports suggest authorities have disrupted supplies to quell the growing protest movement in the illegally-occupied territory."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-expresses-regret-seeks-relief-defamation-case-shivraj-singh-chouhan-son-kartikeya-singh-mp-high-court-2933727-2026-06-25",
+      "headline": "Rahul Gandhi seeks relief in defamation case involving Shivraj Singh Chouhan's sonRahul Gandhi has moved the Madhya Pradesh High Court in a defamation case over his 2018 remarks against Shivraj Singh Chouhan's son. The petition expresses regret and says the statement was not about Kartikeya Singh ahead of Thursday's hearing."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/indian-passport-not-citizenship-proof-mea-government-2933372-2026-06-24",
-      "headline": "Passport is a travel document, not document of citizenship: GovtThe Ministry of External Affairs said a passport is not a document that establishes citizenship, even though it is issued only to Indian citizens. The clarification, made on Passport Seva Divas, has renewed debate over what counts as conclusive proof of citizenship."
+      "url": "https://www.indiatoday.in/world/story/venezuela-earthquakes-videos-apocalyptic-scenes-caracas-twin-quakes-airport-sways-buildings-collapse-caught-on-camera-2933777-2026-06-25",
+      "headline": "Videos show apocalyptic scenes across Venezuela after shattering earthquakesVenezuela Earthquake Videos: Social media platforms were flooded with videos from across Venezuela, showing panicked residents fleeing into streets as buildings shook violently. One widely circulated clip from an airport showed the entire terminal swaying, with passengers and staff running for cover as the tremors intensified."
     },
     {
       "sentiment": "positive",
@@ -226,48 +226,68 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pok-news-pakistan-blockade-occupied-kashmir-protest-food-fuel-medicine-shortage-jaac-protests-2933438-2026-06-25",
+      "headline": "POK cries for food, medicine as Pak imposes blockade to punish it for protestsAs food, fuel and medicine shortages worsen across POK, residents and opposition parties are accusing Islamabad of restricting the flow of essential goods into the region. Pakistani officials have denied the allegations, but reports suggest authorities have disrupted supplies to quell the growing protest movement in the illegally-occupied territory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/amazon-to-invest-48-billion-in-india-by-2030-ceo-andy-jassy-meets-pm-modi-2933869-2026-06-25",
+      "headline": "Amazon to invest $48 billion in India by 2030, CEO Andy Jassy meets PM ModiAccording to Jassy, the company aims to support 3.8 million jobs in India by 2030 and help generate $80 billion in cumulative e-commerce exports."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/auto/in-depth/story/at-what-price-does-e85-start-making-sense-the-economics-behind-ethanol-fuel-2933805-2026-06-25",
+      "headline": "At what price does E85 start making sense? The economics behind ethanol fuelE85 fuel is cheaper at the pump, but its lower energy density increases consumption. So, at what price does it actually become cheaper to run than E20? We crunch the numbers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/indian-citizenship-proof-why-passport-aadhaar-voter-id-not-enough-sir-citizen-india-2919168-2026-05-30",
+      "headline": "Citizenship of India: How you have it, how you don'tCitizenship of India is a nice thought, a happy notion and a grand legal nuance. You think you have it, but do you, really?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/mk-stalin-return-tamil-nadu-assembly-dmk-by-poll-comeback-vijay-jibe-2933820-2026-06-25",
+      "headline": "I'm in people's hearts: Stalin hits back at Vijay's 'Where is your father?' jibeResponding to Chief Minister Vijay's taunt, MK Stalin said he remained present in the hearts of the people despite not being in the legislature. \"I am in the people's hearts. I may not be in the Assembly, but I am there wherever people look for me,\" he said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/venezuela-earthquakes-twin-quakes-hit-caracas-la-guaira-airport-closed-2933661-2026-06-25",
+      "headline": "Monster Venezuela earthquakes leave 32 dead, 700 injured; cities reduced to ruins Live UpdatesSurvivors described scenes \"like a horror movie\" after twin earthquakes -- the most powerful to strike Venezuela in over a century -- devastated parts of the Latin American country. Buildings collapsed, families searched through rubble for loved ones, and rescuers worked through the night amid fears of high casualties."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/india-women-beat-china-in-china-to-win-4x100m-relay-gold-at-asian-relay-championships-2933758-2026-06-25",
+      "headline": "Watch: India 4x100 women beat China in China for gold in Asian relay meetIndia's women's 4x100m relay team delivered a tactical masterclass to stun hosts China and clinch Gold at the Asian Relay Championships. It was a big boost to the quartet of SS Sneha, Sudeshna Shivankar, Tamanna, and veteran anchor Srabani Nanda ahead of a busy season."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/japan-earthquake-iwate-magnitude-tsunami-subduction-pacific-plate-science-2933757-2026-06-25",
+      "headline": "Powerful earthquake shook Japan minutes after Venezuela: What happened?Two powerful earthquakes struck Venezuela on June 24, and minutes later, a magnitude 6.9 quake hit northern Japan. Here is what happened in each country, and why scientists say the two were not connected."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/usha-vance-old-navy-maternity-dress-on-discount-nyt-fashion-analysis-sparks-viral-response-second-lady-x-post-2933678-2026-06-25",
       "headline": "NYT analysed Usha Vance's $8.75 maternity dress. This is her responseUsha Vance mocked a New York Times reading of her discounted maternity dress as political messaging. Her post and Old Navy receipt then fuelled a wider online debate over fashion, class and everyday shopping."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/neymar-brazil-comeback-fifa-world-cup-scotland-2933654-2026-06-25",
-      "headline": "981 days in injury exile, Neymar brought to tears on Brazil returnBrazil samba-ed their way into the knockouts of the FIFA World Cup with a statement 3-0 win against Scotland. Neymar Jr. walked into the pitch for the national team after an injury-exile of 981 days."
+      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agrawal-death-case-lohagad-fort-murder-siya-goyel-chetan-choudhary-pune-police-2933729-2026-06-25",
+      "headline": "48-min CCTV trail, Siya's changing versions: How Ketan's fall became murder probePolice are re-examining Ketan Agarwal's death at Lohagad Fort after CCTV footage and digital records raised doubts over the accidental fall account. The probe has widened around alleged inconsistencies, possible coordination and an unclear timeline at the scene."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/google-sent-venezuela-quake-alerts-seconds-before-it-struck-how-did-google-know-2933719-2026-06-25",
+      "headline": "Google sent quake alerts across Venezuela seconds before it struck. Here's howVenezuela was struck by two of the most powerful earthquakes the country has faced in a century. But some users found that Google alerted them about the earthquakes before they happened. Here is how Google knew that an earthquake was coming."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mirzapur-the-movie-teaser-out-pankaj-tripathi-ali-fazal-return-to-pack-pure-bhaukaal-2933794-2026-06-25",
+      "headline": "Mirzapur The Movie teaser: Pankaj Tripathi, Ali Fazal return to pack pure bhaukaalThe makers of Mirzapur: The Movie released the film's first teaser on Thursday. The preview introduces new cast members and brings back iconic characters with power-packed nostalgia."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/asim-munir-assassination-israel-mossad-plot-paksiatan-us-iran-war-peace-talks-pepe-escobar-mario-nawfal-2933333-2026-06-24",
-      "headline": "Pak threatened to wipe out Israel over Mossad plot to kill Munir: Brazilian journoBrazilian journalist and geopolitical expert Pepe Escobar alleged that Israeli intelligence agency Mossad plotted to eliminate Pakistani military chief Asim Munir and the country's delegation in Geneva during Iran talks. He said Pakistan, after getting to know of the plot, threatened to \"wipe Israel off the map\". Escobar's claims were rejected by Pakistani journalists."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/bichu-devi-accidental-goalkeeper-india-la28-olympics-dream-2933640-2026-06-25",
-      "headline": "From accidental goalkeeper to India's best: Bichu Devi dreams of LA28 gloryFrom taking up hockey and goalkeeping via accident, Bichu Devi Kharibam established herself as India's best shotstopper in hockey at the moment. With LA Olympics dream in mind, the 25-year-old aims to continue growing under the tutelage of Savita Punia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/venezuela-earthquake-live-updates-caracas-emergency-damage-death-toll-videos-world-news-united-states-2933677-2026-06-25",
-      "headline": "Live: 32 killed, over 700 injured says Venezuela's Decly Rodriguez after twin quakesVenezuela Earthquake News: Two strong earthquakes struck Venezuela within less than a minute early on Thursday, causing extensive damage and prompting evacuations in Caracas. The first quake, measured at magnitude 7.1 by the US Geological Survey, originated near the coastal town of Moron, about 168 kilometres west of the capital, at a shallow depth of 13 kilometres. Around 40 seconds later, a stronger 7.5-magnitude tremor hit the same area at a depth of 10 kilometres, worsening the destruction. Buildings suffered structural damage, walls collapsed, and clouds of dust spread across affected neighbourhoods as emergency teams began rescue and assessment operations. Authorities warned that injuries were likely and cautioned residents about possible aftershocks. Officials described the event as the strongest seismic activity to affect the country in roughly a century. Tsunami alerts issued for Puerto Rico and the Virgin Islands were later withdrawn. Follow IndiaToday.in for the latest updates."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/indian-citizenship-proof-why-passport-aadhaar-voter-id-not-enough-sir-citizen-india-2919168-2026-05-30",
-      "headline": "Can you prove your Indian citizenship? I'm not sure I canCitizenship of India is a nice thought, a happy notion and a grand legal nuance. You think you have it, but do you, really?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/technology/news/story/rbi-wants-to-mandate-ai-kill-switch-for-all-banks-human-oversight-for-all-decisions-2933696-2026-06-25",
-      "headline": "RBI wants to mandate AI kill switch for all banks, human oversight for all decisionsThe Reserve Bank of India is planning to bring new rules for banks and financial institutions that use AI. As per the latest draft guidelines, the RBI wants to mandate a kill-switch that would override or stop any AI model being used within a bank's systems."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/venezuela-earthquake-doublet-explained-twin-quakes-tsunami-warning-2933662-2026-06-25",
-      "headline": "Venezuela's once-in-a-century quake: Why two earthquakes hit togetherVenezuela witnessed a massive disaster, but there's more to it. Here's what an earthquake doublet is, why Venezuela is vulnerable to major quakes, and what could happen next."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/usha-vance-on-conversion-why-us-vice-president-jd-vance-wife-never-embraced-catholicism-2933433-2026-06-24",
-      "headline": "Grew up in a stable Hindu home: Usha Vance on why she didn't convert like JD VanceMonths after JD Vance reflected on finding stability through faith, Usha Vance reveals why she never felt the need to convert to Christianity and how their interfaith marriage works."
+      "url": "https://www.indiatoday.in/india/story/taratala-kolkata-warehouse-collapse-firhad-hakim-asgar-hossain-photos-police-2933796-2026-06-25",
+      "headline": "Contractor who died in Kolkata warehouse collapse had links with TrinamoolPhotographs show contractor Asgar Hossain with Firhad Hakim at several events before the Taratala collapse. The images surfaced as investigators examined construction approvals, supervision and possible compliance lapses."
     },
     {
       "sentiment": "positive",
@@ -276,51 +296,61 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-local-train-murder-mayank-lohar-sister-seeks-death-penalty-for-accused-2933482-2026-06-24",
-      "headline": "We want death penalty: Mumbai local murder victim's family seeks justiceMayank Lohar, a 22-year-old Mumbai man, was fatally stabbed on local train by a 30-year-old accused during a dispute over keeping the train doors open in heavy rain."
+      "url": "https://www.indiatoday.in/technology/news/story/rbi-wants-to-mandate-ai-kill-switch-for-all-banks-human-oversight-for-all-decisions-2933696-2026-06-25",
+      "headline": "RBI wants to mandate AI kill switch for all banks, human oversight for all decisionsThe Reserve Bank of India is planning to bring new rules for banks and financial institutions that use AI. As per the latest draft guidelines, the RBI wants to mandate a kill-switch that would override or stop any AI model being used within a bank's systems."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/explained-tom-cruise-3-minute-digger-trailer-41-second-footage-2933427-2026-06-25",
-      "headline": "Explained: Why Tom Cruise's 3-minute Digger trailer only has 41-second film footageTom Cruise's first trailer for Digger is intriguing. It hides the actor's face. Interestingly, the over-3-minute clip has 41-second footage from the film. What's the trailer trying to say?"
+      "url": "https://www.indiatoday.in/lifestyle/food/story/indian-favourite-kulfi-made-it-to-the-worlds-best-frozen-desserts-list-2933364-2026-06-25",
+      "headline": "This Indian summer favourite made it to the world's best frozen desserts listAn Indian summer staple has been featured on TasteAtlas' latest list of the world's best frozen desserts."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/cauvery-river-drowning-karnataka-muthathi-five-dead-four-same-family-2933646-2026-06-25",
-      "headline": "Five people drown in Cauvery river in Karnataka, four victims from same familyThe tragedy occurred when one of the victims slipped into the deeper section of the water. In an attempt to save her, several members of her family entered the water and drowned."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/europe-heatwave-temperatures-surge-past-44c-death-toll-rises-cities-shut-down-2933508-2026-06-24",
-      "headline": "Europe bakes under deadly 44\u00b0C heat dome; death toll mounts, schools shutA rare heat dome has pushed temperatures across Europe to dangerous highs, disrupting travel, schools and tourism. The extreme spell has turned deadly and is straining farms, power supplies and public health systems."
+      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agrawal-murder-case-siya-goyal-wedding-pressure-lohagad-fort-2933565-2026-06-24",
+      "headline": "Not mentally prepared for marriage: Siya's new motive emerges in Pune murder caseThe initial police probe found that Ketan Agarwal's fiancee, Siya Goyal, was allegedly not mentally prepared for marriage and was under family pressure to go ahead with the wedding. Investigators allege she later conspired with her alleged lover to kill Ketan and pass off his death as an accident."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/story/taratala-warehouse-collapse-engineer-supervisor-arrested-owner-among-four-detained-sit-takes-over-probe-2933655-2026-06-25",
-      "headline": "Kolkata warehouse collapse death toll rises to 8, five arrested so farThe death toll in the Kolkata warehouse collapse rose to eight on Thursday, as police arrested five people, including the project's supervisor, iron structure fabricator and land lessee, in a widening probe into alleged construction and approval-related lapses."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/madhavan-titan-watch-price-padma-shri-hawa-mahal-2933435-2026-06-24",
-      "headline": "R Madhavan wore a Titan watch to the Padma Shri ceremony. You can't guess it's priceR Madhavan received the Padma Shri at Rashtrapati Bhavan wearing Titan's rare Jalsa watch, and it was more than just a timepiece. The story hit home too."
+      "url": "https://www.indiatoday.in/world/story/venezuela-earthquake-live-updates-caracas-emergency-damage-death-toll-videos-world-news-united-states-2933677-2026-06-25",
+      "headline": "Live: Venezuela Interim president Rodriguez thanks PM Modi for solidarity, supportVenezuela Earthquake News: Two strong earthquakes struck Venezuela within less than a minute early on Thursday, causing extensive damage and prompting evacuations in Caracas. The first quake, measured at magnitude 7.1 by the US Geological Survey, originated near the coastal town of Moron, about 168 kilometres west of the capital, at a shallow depth of 13 kilometres. Around 40 seconds later, a stronger 7.5-magnitude tremor hit the same area at a depth of 10 kilometres, worsening the destruction. Buildings suffered structural damage, walls collapsed, and clouds of dust spread across affected neighbourhoods as emergency teams began rescue and assessment operations. Authorities warned that injuries were likely and cautioned residents about possible aftershocks. Officials described the event as the strongest seismic activity to affect the country in roughly a century. Tsunami alerts issued for Puerto Rico and the Virgin Islands were later withdrawn. Follow IndiaToday.in for the latest updates."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/trending-news/story/anand-mahindra-moved-by-80-year-old-violinist-playing-on-kolkata-streets-offers-help-2933246-2026-06-24",
       "headline": "Anand Mahindra moved by 80-year-old violinist playing on Kolkata streets, offers helpFor years, Bhagwan Mallick has played the violin on the streets of Kolkata to earn a living. Now, the 80-year-old musician's story has caught the attention of industrialist Anand Mahindra, who has offered to help."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-digital-online-fraud-refund-rules-five-day-reporting-compensation-banks-cybersecurity-2933664-2026-06-25",
-      "headline": "Lost money to online fraud? RBI's new rule might just save youThe RBI has set new rules on who bears losses from fraudulent electronic banking transactions. Customers who report quickly can get full reversals or capped compensation under a time-bound process."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/i-am-a-doctor-and-i-tell-patients-not-to-celebrate-when-dengue-fever-drops-2933198-2026-06-25",
-      "headline": "I am a doctor, and I tell patients not to celebrate when dengue fever dropsMost people think dengue is only about fever and low platelets, but the biggest danger often begins when the fever starts coming down. As an internal medicine specialist, I want everyone to know what truly matters during dengue treatment."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/manika-batra-vs-table-tennis-federation-asian-games-2933851-2026-06-25",
+      "headline": "Manika Batra's Asian Games doors remain shut: Table tennis federation source The Table Tennis Federation of India have shut the doors on Manika Batra's selection to the main squad for the Asian Games. TTFI sources claim that due process was followed during the selection process."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-south-korea-media-food-poisoning-coach-press-conference-2933774-2026-06-25",
+      "headline": "Food poisoning or what? Korean media tear into coach after shock World Cup loss South Korea manager Hong Myung-bo came under heavy criticism from the country's media after his side's lifeless 0-1 defeat to South Africa. The loss left them staring at an early FIFA World Cup exit."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/neymar-son-mistaken-for-pitch-invader-as-brazil-beat-scotland-3-0-2933765-2026-06-25",
+      "headline": "Neymar's son mistaken for pitch invader, Brazil star steps in to clear confusion FIFA World Cup 2026: Before sharing a heartwarming hug with his father, Neymar's son, Davi Lucca, was stopped from entering the field after Brazil's 3-0 win over Scotland in Miami. Stewards mistook him for a pitch invader, but the Brazil star quickly stepped in to clear up the confusion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/india-women-beat-china-in-china-to-win-4x100m-relay-gold-at-asian-relay-championships-2933758-2026-06-25",
+      "headline": "Watch: India 4x100 women beat China in China for gold in Asian relay meet India's women's 4x100m relay team delivered a tactical masterclass to stun hosts China and clinch Gold at the Asian Relay Championships. It was a big boost to the quartet of SS Sneha, Sudeshna Shivankar, Tamanna, and veteran anchor Srabani Nanda ahead of a busy season."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-guillermo-ochoa-retires-mexico-vs-czechia-2933745-2026-06-25",
+      "headline": "World Cup legend Guillermo Ochoa gets storybook ending, retires at the Azteca Guillermo Ochoa got the farewell he had dreamed of at the Azteca Stadium as Mexico completed a perfect FIFA World Cup group-stage campaign with a 3-0 win over Czechia. Making what is expected to be his final World Cup appearance, the cult hero soaked in the applause of more than 80,000 fans who stood to celebrate one of the tournament's most recognisable figures."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/asian-relays-indian-womens-4x100m-relay-team-wins-gold-season-best-2933708-2026-06-25",
+      "headline": "Meet Srabani Nanda: The 35-year-old sprinter who refuses to slow down At 35, veteran Odisha sprinter Srabani Nanda is redefining longevity in Indian athletics, anchoring the national relay team to fresh continental success in China while championing a fierce, lifelong commitment to clean sport."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/bichu-devi-accidental-goalkeeper-india-la28-olympics-dream-2933640-2026-06-25",
@@ -349,32 +379,32 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/morocco-vs-haiti-fifa-world-cup-2026-achraf-hakimi-ismael-saibari-atlanta-2933637-2026-06-25",
-      "headline": "Morocco overcomes Haiti scare to enter WC 2026 knockouts as Group C runners-up Morocco beat Haiti 4-2 in an instant World Cup classic to finish second in Group C. In a match that saw four goals in the first half, the Atlas Lions were able to battle on score two in the final 45 minutes to get the victory."
+      "headline": "Morocco overcomes Haiti scare to enter WC 2026 knockouts as Group C runners-upMorocco beat Haiti 4-2 in an instant World Cup classic to finish second in Group C. In a match that saw four goals in the first half, the Atlas Lions were able to battle on score two in the final 45 minutes to get the victory."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/neymar-jr-vinicius-jr-brazil-vs-scotland-fifa-world-cup-knockouts-miami-match-report-2933634-2026-06-25",
-      "headline": "Neymar's return, Vini Jr's night: Brazil head to knockouts with 3-0 win vs Scotland SCO vs BRA, FIFA World Cup 2026: Vinicius Jr scored twice as Brazil beat Scotland 3-0 to top Group C, while Neymar made his long-awaited return from injury in front of a packed Miami Stadium to cap a memorable night."
+      "headline": "Neymar's return, Vini Jr's night: Brazil head to knockouts with 3-0 win vs ScotlandSCO vs BRA, FIFA World Cup 2026: Vinicius Jr scored twice as Brazil beat Scotland 3-0 to top Group C, while Neymar made his long-awaited return from injury in front of a packed Miami Stadium to cap a memorable night."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/mexico-vs-czechia-fifa-world-cup-2026-live-score-updates-south-korea-vs-south-africa-2933633-2026-06-25",
-      "headline": "KOR 0-1 RSA Highlights: South Africa achieve history, qualify for knockouts South Korea vs South Africa, FIFA World Cup 2026 Highlights: South Africa have achieved a historic qualification to the knockout round, courtesy of Maseko's second half goal against South Korea. Meanwhile, Mexico stay perfect in the group stage and hammer Czechia 3-0 in their final group stage game."
+      "headline": "KOR 0-1 RSA Highlights: South Africa achieve history, qualify for knockoutsSouth Korea vs South Africa, FIFA World Cup 2026 Highlights: South Africa have achieved a historic qualification to the knockout round, courtesy of Maseko's second half goal against South Korea. Meanwhile, Mexico stay perfect in the group stage and hammer Czechia 3-0 in their final group stage game."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-canada-historic-first-knockouts-secured-switzerland-vancouver-defeat-report-2933623-2026-06-25",
-      "headline": "Switzerland deny Canada top spot, but hosts seal historic World Cup knockout berth SUI vs CAN, FIFA World Cup 2026: Canada's World Cup dream rolls on despite a 2-1 defeat to Switzerland, with the co-hosts reaching the knockout stage for the first time in history as the Swiss clinched top spot in Group B."
+      "headline": "Switzerland deny Canada top spot, but hosts seal historic World Cup knockout berthSUI vs CAN, FIFA World Cup 2026: Canada's World Cup dream rolls on despite a 2-1 defeat to Switzerland, with the co-hosts reaching the knockout stage for the first time in history as the Swiss clinched top spot in Group B."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/bosnia-beat-qatar-fifa-world-cup-2026-third-place-2933621-2026-06-25",
-      "headline": "Bosnia knock Qatar out of World Cup with 3-1 win to keep knockout hopes alive Bosnia and Herzegovina beat Qatar 3-1 in Seattle to keep their World Cup campaign alive. The result knocked Qatar out and left Bosnia relying on other groups to reach the Round of 32 for the first time in their history."
+      "headline": "Bosnia knock Qatar out of World Cup with 3-1 win to keep knockout hopes aliveBosnia and Herzegovina beat Qatar 3-1 in Seattle to keep their World Cup campaign alive. The result knocked Qatar out and left Bosnia relying on other groups to reach the Round of 32 for the first time in their history."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-canada-historic-first-knockouts-secured-switzerland-vancouver-defeat-report-2933622-2026-06-25",
-      "headline": "Switzerland deny Canada top spot, but hosts seal historic World Cup knockout berth SUI vs CAN, FIFA World Cup 2026: Canada's World Cup dream rolls on despite a 2-1 defeat to Switzerland, with the co-hosts reaching the knockout stage for the first time in history as the Swiss clinched top spot in Group B."
+      "headline": "Switzerland deny Canada top spot, but hosts seal historic World Cup knockout berthSUI vs CAN, FIFA World Cup 2026: Canada's World Cup dream rolls on despite a 2-1 defeat to Switzerland, with the co-hosts reaching the knockout stage for the first time in history as the Swiss clinched top spot in Group B."
     },
     {
       "sentiment": "positive",
@@ -439,37 +469,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/book-review-chasing-like-dhoni-penguin-ayush-purthan-2933263-2026-06-24",
-      "headline": "Chasing like Dhoni Book Review: Story of the other IndiaAyush Purthan and Samod's Chasing Like Dhoni examines India's grassroots cricket world through the shift triggered by MS Dhoni's rise. The book shows how that dream widened beyond big cities while exposing its emotional, financial and structural costs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/icc-rankings-shubman-gill-odi-rankings-test-cricket-joe-root-2933211-2026-06-24",
-      "headline": "Shubman Gill surpasses Kohli in ODI rankings, Root reigns supreme in TestsIndia ODI captain Shubman Gill has climbed to the second spot in the ODI batting rankings. Meanwhile, Joe Root, who became only the 2nd batter to reach 14,000 Test runs, has regained his place as the No.1 Test batter in the world."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-cristiano-ronaldo-lionel-messi-records-collide-again-2026-2933124-2026-06-24",
-      "headline": "Divided by fans, united by stats: Two GOATS, uncanny similaritiesFIFA World Cup 2026: Ronaldo silenced retirement calls with a record-setting brace as Portugal beat Uzbekistan 5-0. His reply dragged Messi back into frame, with both greats now sharing an identical 20-year, 11-day World Cup scoring span."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kapil-dev-compares-vaibhav-sooryavanshi-sachin-tendulkar-indian-cricket-2933133-2026-06-24",
-      "headline": "Vaibhav Sooryavanshi reminds Kapil Dev of 16-year-old Sachin TendulkarIndia's first World Cup-winning captain, Kapil Dev has compared Vaibhav Sooryavanshi to a young Sachin Tendulkar, but said it is far too early to judge the teenager's career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/manika-batra-table-tennis-association-controversy-asian-games-2933106-2026-06-24",
-      "headline": "Axed from Asian Games, Manika Batra threatens to sue table tennis associationOne of India's top table tennis players, Manika Batra, has threatened legal action against the Table Tennis Federation of India (TTFI). Batra, who was left out of India's Asian Games squad, has demanded transparency from the federation over the selection process."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-good-friend-brendon-mccullum-dismisses-rift-rumours-2933081-2026-06-24",
-      "headline": "Stokes is a good friend: McCullum dismisses talk of fallout with England captainEngland coach Brendon McCullum dismissed speculation of a fallout with captain Ben Stokes, insisting the pair remain \"good friends\" and have \"no idea\" where the rumours originated."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/ghana-witch-doctor-curse-harry-kane-miss-england-vs-ghana-world-cup-2933055-2026-06-24",
-      "headline": "Ghana witch doctor strikes? Harry Kane fails to score in England's World Cup drawGhanaian fans have been celebrating the role of self-styled witch doctor Nana Kwaku Bonsam after Harry Kane endured a frustrating evening in England's goalless draw against Ghana at the FIFA World Cup 2026."
+      "headline": "Chasing like Dhoni Book Review: Story of the other IndiaAyush Puthran and Samod's Chasing Like Dhoni examines India's grassroots cricket world through the shift triggered by MS Dhoni's rise. The book shows how that dream widened beyond big cities while exposing its emotional, financial and structural costs."
     }
   ],
   "education": [
