@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/ppf-nsc-scss-interest-rates-for-july-september-2026-declared-has-anything-changed-2938417-2026-07-01",
+      "headline": "PPF, NSC, SCSS interest rates for July-September 2026 declared: Has anything changed?The Senior Citizen Savings Scheme (SCSS) and Sukanya Samriddhi Yojana (SSY) will continue to offer 8.2%, the highest among the major small savings schemes."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/indian-women-are-taking-charge-of-their-money-heres-how-they-are-investing-2938166-2026-07-01",
       "headline": "Indian women are taking charge of their money. Here's how they are investingThe image of women as only careful savers is fast changing. Today, more Indian women are investing, exploring digital platforms and taking control of their financial future."
@@ -94,14 +99,74 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/kotak-mahindra-to-buy-deutsche-banks-retail-business-in-india-for-30-million-2937658-2026-06-30",
       "headline": "Kotak Mahindra to buy Deutsche Bank's retail business in India for $30 millionThe acquisition will help Kotak expand its presence among retail and affluent customers, while Deutsche Bank will focus on its core business areas."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/uk-may-intervene-in-110-billion-paramount-warner-bros-discovery-deal-over-concerns-of-maintaining-plurality-2937647-2026-06-30",
-      "headline": "UK says it's minded to intervene in $110-billion Paramount-Warner Bros mergerUK Culture Secretary Lisa Nandy said the proposed merger could have implications for Britain's media landscape and that she was considering intervention on public interest grounds."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-plea-kala-hiran-case-adjourned-july-6-delhi-high-court-2938505-2026-07-01",
+      "headline": "Kala Hiran producer vows 8,000-screen release amid Salman Khan case Kala Hiran producer Amit Jani spoke about how they are planning to release the film amid the court case. The film has not yet been submitted to the Central Board of Film Certification (CBFC) for certification."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/the-odyssey-final-trailer-matt-damon-leads-epic-trojan-horse-battle-2938498-2026-07-01",
+      "headline": "The Odyssey final trailer: Matt Damon leads epic Trojan Horse battle Christopher Nolan's The Odyssey released its final trailer on 1 July 2026. The footage underlines the scale of the IMAX retelling ahead of the film's 17 July release."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/ram-kapoor-slammed-for-kissing-co-contestant-varun-laila-yadav-in-lock-upp-2-2938431-2026-07-01",
+      "headline": "Ram Kapoor slammed for kissing co-contestant Varun 'Laila' Yadav in Lock Upp 2 A Lock Upp 2 episode showed actor Ram Kapoor grabbing Varun 'Laila' Yadav's face and kissing him during a conversation in the garden area. The moment drew sharp criticism online, with viewers raising questions of consent and conduct."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/prime-video-raakh-actor-ramandeep-yadav-i-wanted-rajjo-eyes-to-make-people-uncomfortable-2938464-2026-07-01",
+      "headline": "Raakh actor Ramandeep Yadav: I wanted Rajjo's eyes to make people uncomfortable Actor Ramandeep Yadav opened up about his year-long preparation for Raakh, studying criminal psychology, avoiding stereotypes, and overcoming typecasting."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/tragedy-of-hera-pheri-3-priyadarshan-just-confirmed-what-the-fans-feared-most-2937377-2026-07-01",
+      "headline": "Tragedy of Hera Pheri 3: Priyadarshan just confirmed what the fans feared most Director Priyadarshan has confirmed he is no longer associated with Hera Pheri 3 amid legal issues and personal conflicts. His exit has deepened fears that the long-delayed film may never reach screens, leaving a cherished franchise in limbo."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/gautami-kapoor-reacts-after-ram-kapoors-lock-upp-infidelity-comment-goes-viral-2938403-2026-07-01",
+      "headline": "Gautami Kapoor reacts after Ram Kapoor's Lock Upp infidelity comment goes viral Actor Gautami Kapoor has reacted after her husband Ram Kapoor's controversial Lock Upp comments on infidelity and marriage went viral. Her latest Instagram posts have left fans talking."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/are-taylor-swift-and-travis-kelce-getting-married-on-july-3-or-july-4-2937872-2026-07-01",
+      "headline": "Are Taylor Swift and Travis Kelce getting married on July 3 or July 4? Taylor Swift and Travis Kelce's rumoured July wedding has sent the internet into meltdown. Here's everything we know so far about the July 3 and July 4 speculation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/exclusive-ali-fazal-on-how-mirzapur-the-movie-is-different-from-mirzapur-series-2938249-2026-07-01",
+      "headline": "Exclusive: Ali Fazal on how Mirzapur The Movie is different from Mirzapur series In an exclusive interview, actor Ali Fazal said Mirzapur: The Movie is a completely fresh big-screen story. He rejected claims that the film is a spin-off of the series."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/fans-dub-alia-bhatt-alpha-mama-after-she-shares-intense-workout-video-watch-2938324-2026-07-01",
+      "headline": "Fans dub Alia Bhatt 'Alpha mama' after she shares intense workout video. Watch Actor Alia Bhatt shared a high-intensity workout video as advance bookings for Alpha opened. The film also features actors Sharvari, Bobby Deol and Anil Kapoor in key roles."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/2026-box-office-surprises-karuppu-obsession-michael-underdog-hits-2938366-2026-07-01",
+      "headline": "Biggest box-office surprises of 2026 so far: Obsession, Karuppu to Haunted 3D A clutch of low-hype films from Hollywood, Hindi cinema and Tamil cinema has emerged as 2026's surprise box-office winners. Their runs showed that word of mouth, nostalgia and emotional pull could outpace star power and opening-day noise."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ladies-ladies-yash-the-toxic-objectification-of-women-and-myth-of-female-gaze-2938159-2026-07-01",
+      "headline": "Ladies & Ladies: Yash, the toxic objectification of women and myth of female gaze Three years after promising a female gaze, Toxic's 'Ladies & Ladies' teaser introduces women only through Yash's desire - mistaking objectification for empowerment."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/7-best-stand-up-comedy-specials-to-watch-on-netflix-prime-video-2938368-2026-07-01",
+      "headline": "7 best stand-up comedy specials to watch on Netflix, Prime Video From Samay Raina and Vir Das to Trevor Noah and Taylor Tomlinson, these stand-up comedy specials promise plenty of laughs. Here's a list of seven shows across Netflix and Prime Video that are worth adding to your OTT watchlist."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/choreographer-bosco-martis-visits-church-after-hospital-discharge-shares-health-update-2938341-2026-07-01",
+      "headline": "Choreographer Bosco visits church after hospital discharge, shares health update Choreographer Bosco Martis has shared his first health update after being discharged from hospital following a week-long stay. His heartfelt message and visit to Mount Mary Basilica have drawn warm reactions from celebrities and fans."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/standpoint/story/ram-kapoor-and-dangerous-normalisation-of-cheating-in-film-industry-lock-upp-karan-johar-twinkle-khanna-2938076-2026-07-01",
@@ -131,83 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-recalls-performing-at-weddings-for-rs-5000-before-stardom-2938206-2026-07-01",
       "headline": "Diljit Dosanjh recalls performing at weddings for Rs 5,000 before stardom Actor-singer Diljit Dosanjh has reflected on his financial struggles before fame, revealing he accepted wedding and birthday party gigs for as little as Rs 5,000. The singer-actor also recalled growing up in poverty, saying his family often couldn't afford medical treatment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/tanya-mittal-responds-shalini-passi-comparison-sasti-copy-remark-2938163-2026-07-01",
-      "headline": "Bigg Boss 19's Tanya Mittal hits back after being called Shalini Passi's 'sasti copy' Tanya Mittal hit back after a journalist called her a 'sasti copy' of Shalini Passi. She said her decade-long journey was built through struggle and asked the media to report facts, not insults."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-promo-x-review-internet-slams-yashs-objectification-of-ladies-ladies-2938158-2026-07-01",
-      "headline": "Toxic promo X review: Internet slams Yash's objectification of 'Ladies & Ladies' The new Toxic: A Fairytale for Grown-Ups promo, Ladies & Ladies, has sparked reactions on X, with several users criticising its portrayal of women. Many also questioned why the film's female stars had only brief appearances despite the promo's title."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/angelina-jolie-not-dated-since-brad-pitt-divorce-couture-interview-2938143-2026-07-01",
-      "headline": "Want to be free again: Angelina Jolie hasn't dated since divorce from Brad Pitt Actor Angelina Jolie said she has not dated since her divorce from Brad Pitt in 2016. While promoting her upcoming film Coutoure, she expressed her feelings about finding love."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/forget-tiger-pathaan-and-kabir-alia-bhatt-alpha-could-rewire-yrf-spy-universe-2937887-2026-07-01",
-      "headline": "Forget Tiger, Pathaan and Kabir. Alia Bhatt's Alpha could rewire YRF Spy Universe Alpha isn't just another addition to the YRF Spy Universe. Here's how Alia Bhatt's Sita transforms the franchise from patriotic spy-thriller into a darker, psychological story about an assassin, survival, trauma and identity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/how-did-anushka-sharma-blue-dress-get-longer-in-sophie-dhawan-pic-internet-puzzled-virat-kohli-lords-2938146-2026-07-01",
-      "headline": "How did Anushka's blue dress get longer in Sophie Dhawan's pic? Internet puzzled Anushka Sharma and Virat Kohli were clicked at Lord's watching India play Australia. A new photo from the stands drew attention to the actor's dress and prompted comparisons online."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/akshay-kumar-thanks-farida-jalal-kiran-kumar-welcome-to-the-jungle-box-office-success-2938138-2026-07-01",
-      "headline": "Akshay bows to Farida Jalal, Kiran Kumar in heartfelt Welcome To The Jungle note Akshay Kumar shared a gratitude note with a set photo featuring Farida Jalal and Kiran Kumar. The post came as Welcome To The Jungle crossed the original Welcome's lifetime worldwide gross in five days."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/inside-taylor-swift-and-travis-kelces-rumoured-thursday-rehearsal-dinner-2938115-2026-07-01",
-      "headline": "Inside Taylor Swift and Travis Kelce's rumoured Thursday rehearsal dinner Taylor Swift and Travis Kelce could hold a rehearsal dinner on Thursday and marry on Friday at Madison Square Garden. The claimed plans, permits and security preparations have intensified fan speculation as the couple remain silent."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-ladies-and-ladies-video-yash-nayanthara-kiara-advani-geetu-mohandas-2938120-2026-07-01",
-      "headline": "Ladies & Ladies: Yash's Toxic puts its women front and centre in new promo The makers of Toxic: A Fairytale for Grown-Ups have unveiled the new teaser Ladies & Ladies, shifting the focus to the film's women. Besides Yash, it stars Nayanthara, Tara Sutaria, Rukmini Vasanth, Kiara Advani and Huma Qureshi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/emraan-hashmi-overwhelmed-by-fans-love-for-awarapan-2-19-years-of-carrying-shivam-2938107-2026-07-01",
-      "headline": "Emraan Hashmi overwhelmed by fans' love for Awarapan 2: 19 years of carrying Shivam Actor Emraan Hashmi thanked fans for the overwhelming response to the Awarapan 2 teaser. He said he has carried Shivam Pandit with him for the past 19 years. The sequel to the 2007 cult classic is scheduled to release on August 14, 2026."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/musafir-cafe-netflix-release-date-vikrant-massey-romance-july-monsoon-vedika-pinto-mahima-makwana-2938095-2026-07-01",
-      "headline": "This monsoon, Vikrant Massey finds love at Musafir Cafe; Netflix show to stream soon Netflix will stream Musafir Cafe from July 24, following three strangers whose lives intersect in Bhopal and Mussoorie. The romantic drama explores how chance encounters, love and loss reshape their journeys."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/ssunita-ahuja-on-govindas-extra-marital-affairs-hero-hai-kya-bol-sakte-hain-2938061-2026-07-01",
-      "headline": "Hero hai, you can't say anything: Ssunita Ahuja on Govinda's extra-marital affairs On Lock Upp 2, Ssunita Ahuja spoke to Shreya Kalra about Govinda's alleged extra-marital affairs and said she chooses not to dwell on them. Her remarks add to her earlier public comments on their marriage, while Govinda has denied the allegations as a conspiracy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/gaurav-khanna-akanksha-chamola-separation-anuj-says-lock-upp-2-reveal-surprised-him-2938043-2026-07-01",
-      "headline": "Gaurav Khanna was unaware of Akanksha's Lock Upp split reveal: Actor Anuj Sachdeva Anuj Sachdeva said Gaurav Khanna did not know Akanksha Chamola would speak about their marriage on Lock Upp. He also defended Gaurav's silence and questioned why the disclosure was made publicly now."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/lock-upp-former-host-kangana-ranaut-set-to-return-to-season-2-as-janta-ki-awaaz-2938053-2026-07-01",
-      "headline": "Lock Upp former host Kangana Ranaut set to return to Season 2 as 'Janta Ki Awaaz' Actor-politician Kangana Ranaut is set to return to Lock Upp: Sach Ya Sazaa this weekend as the special guest. Her appearance comes days after the reality show's revamped second season premiered with Farah Khan and Riteish Deshmukh as hosts."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/story/government-to-examine-whatsapps-new-username-feature-over-online-fraud-concerns-sources-2938282-2026-07-01",
-      "headline": "Govt to examine WhatsApp username feature over online fraud concerns: SourcesThe Indian government is set to examine WhatsApp's upcoming username feature over concerns that it could be misused for online fraud, sources told India Today. Officials will review its privacy and security implications, and Meta could face a notice if any irregularities are found."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/technology/story/govt-directs-meta-to-explain-whatsapp-usernames-feature-in-3-days-pauses-future-rollout-sources-2938541-2026-07-01",
+      "headline": "Govt tells Meta to hold WhatsApp username feature rollout, seeks reply in 3 daysGovt directs Meta to explain WhatsApp usernames feature in 3 days, pauses future rollout: Sources"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/strait-of-hormuz-disruption-how-india-avoided-energy-crisis-and-held-fuel-prices-2936822-2026-06-29",
-      "headline": "How India averted energy crisis during Strait of Hormuz disruptionIndia successfully avoided a major energy crisis during the Hormuz disruption through supply diversification, infrastructure investments and policy support. Now, falling crude oil prices, lower LPG costs and fuel price cuts are offering early signs of relief."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-horse-trading-allegations-vijay-government-dmk-three-arrested-tvk-nirmal-kumar-vijay-senthil-balaji-2938404-2026-07-01",
+      "headline": "Vijay's TVK alleges bid to poach MLAs with Rs 35-crore offer, threats; 3 arrestedThe arrest of three people for 'horse-trading' bid targeting TVK MLAs triggered a political storm in Tamil Nadu, with TVK accusing the DMK of trying to topple the Vijay government."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/assam-news-man-declared-foreigner-gauhati-high-court-foreigners-tribunal-indian-citizenship-nrc-1951-voters-list-2938444-2026-07-01",
+      "headline": "Assam man provides 15 documents, but fails to prove he's an Indian. Here's whyA man in Assam submitted 15 documents, including 1951 NRC records containing his family's names, but was declared a foreigner. The Gauhati High Court has now upheld the decision by a Foreigners' Tribunal. This is why the man failed to prove his Indian citizenship."
     },
     {
       "sentiment": "positive",
@@ -216,23 +221,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/annamalai-stands-by-dmk-files-allegations-tr-baalu-withdraws-rs-100-crore-defamation-case-thanks-bjp-x-post-2937961-2026-07-01",
-      "headline": "Annamalai doubles down on 'DMK Files' charges despite suit withdrawalK Annamalai said DMK MP TR Baalu has withdrawn the Rs 100 crore defamation case linked to his DMK Files allegations. He said he stands by every claim and noted the development comes as his 'We the Leaders' movement moves towards becoming a political party."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-cm-vijay-governance-style-right-messaging-dmk-aiadmk-criticism-2937290-2026-07-01",
       "headline": "10 to 6 in office, AC bus and Hindu funds: How CM Vijay silenced his criticsFrom the day he entered politics, C Joseph Vijay was dismissed by his critics as inexperienced and unfit to govern. Yet, Tamil Nadu voted him to power. Just as his films opened to blockbuster success, his first moves as the chief minister have won him praise and silenced his critics."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/mahua-moitra-attack-eggs-brinjals-trinamool-office-facebook-live-2938307-2026-07-01",
-      "headline": "Now, Mahua Moitra targeted with eggs, brinjals. MP shares Facebook LiveMahua Moitra alleged that BJP goons threw eggs and brinjals at her Krishnanagar office. The incident added to familiar post-poll scenes of eggs being pelted at Trinamool leaders amid chants of 'chor, chor'."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/russia-taps-india-for-gasoline-to-ease-fuel-shortages-after-ukrainian-drones-attack-oil-refineries-2938511-2026-07-01",
+      "headline": "Russia taps India for gasoline to ease fuel shortages after Ukraine's drone strikesRussia has started importing gasoline from India as fuel shortages spread across its 11 time zones, with rationing, long queues at filling stations and record gasoline price increases reported in several regions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-made-white-house-comeback-with-2-billion-dollar-jackpot-crypto-golf-clubs-global-deals-2938447-2026-07-01",
+      "headline": "Crypto, global deals: Trump made White House comeback with a $2.2 billion jackpotDonald Trump's business earnings soared after he returned to office. His enterprises generated at least $2.2 billion in revenue in 2025, up from a minimum of $622 million in 2024, according to The New York Times."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/pune/story/sia-goyal-father-praveen-goyal-pune-murder-ketan-agarwal-relationship-with-chetan-2938258-2026-07-01",
       "headline": "Had I known about Siya's relation, I would have reconsidered marriage: FatherSia Goyal's father said her horoscope matched with Ketan Agarwal's before the engagement, with 27\u201328 gunas found to be compatible."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/bat-bms-app-battery-3-wheelers-how-prank-switches-off-vehicles-2938433-2026-07-01",
+      "headline": "BAT-BMS app hits battery 3-wheelers with prank, but how does it switch off vehiclesA smartphone app meant for monitoring lithium batteries has gone viral after prank videos showed e-rickshaws being switched off mid-ride. Here is how BAT-BMS works, why only some vehicles are affected, and why the incident has raised fresh EV security concerns."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-2026-live-score-novak-djokovic-aryna-sabalenka-jannik-sinner-naomi-osaka-2938412-2026-07-01",
+      "headline": "Day 3 Live: Sabalenka into Round 3, Sinner wins 2nd set against BorgesWimbledon 2026 live score and updates Day 3: Aryna Sabalenka is in action in Court 1 in her second-round match. Naomi Osaka has sailed into the third round, dazzling with her performances and outfits. Meanwhile, Novak Djokovic faces a stiff test against Stefanos Tsitsipas later in the day."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/mahua-moitra-attack-eggs-brinjals-trinamool-office-facebook-live-2938307-2026-07-01",
+      "headline": "Mahua Moitra livestreams egg-and-brinjal attack targeting her at eateryMahua Moitra alleged that BJP goons threw eggs and brinjals at her Krishnanagar office. The incident added to familiar post-poll scenes of eggs being pelted at Trinamool leaders amid chants of 'chor, chor'."
     },
     {
       "sentiment": "negative",
@@ -241,8 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/kylian-mbappe-didier-deschamps-hug-france-vs-sweden-fifa-2938230-2026-07-01",
-      "headline": "The Kylian Mbappe magic that made France's bereaved coach Deschamps smileKylian Mbappe's first instinct after scoring for France was not to celebrate with the crowd, but to run to Didier Deschamps. The emotional moment came just four days after the France coach returned to the World Cup camp following his mother's funeral."
+      "url": "https://www.indiatoday.in/movies/standpoint/story/ram-kapoor-and-dangerous-normalisation-of-cheating-in-film-industry-lock-upp-karan-johar-twinkle-khanna-2938076-2026-07-01",
+      "headline": "Cheating got a makeover, ft. Ram Kapoor and othersOn Lock Upp, Ram Kapoor said cheating in a marriage is not a dealbreaker. Fine. Whatever works for him and others. But what is it with celebrities trying to normalise infidelity in these shows?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/story/government-to-examine-whatsapps-new-username-feature-over-online-fraud-concerns-sources-2938282-2026-07-01",
+      "headline": "Govt to examine WhatsApp username feature over online fraud concerns: SourcesThe government is set to examine WhatsApp's upcoming username feature over concerns that it could be misused for online fraud, sources told India Today. Officials will review its privacy and security implications, and Meta could face a notice if any irregularities are found."
     },
     {
       "sentiment": "negative",
@@ -251,8 +276,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/indus-waters-treaty-dispute-bilawal-invokes-pakistan-nuclear-doctrine-against-india-2938101-2026-07-01",
-      "headline": "Bilawal Bhutto cites nuclear armageddon as Pak escalates Indus waters rowBilawal Bhutto-Zardari said any move to restrict Pakistan's Indus waters must be treated as a national security threat. He linked the treaty dispute to Pakistan's survival and warned that Islamabad would defend its water rights."
+      "url": "https://www.indiatoday.in/india/story/mumbai-rain-waterlogging-reservoirs-below-7-percent-why-lakes-are-not-full-2938221-2026-07-01",
+      "headline": "Why Mumbai's roads are full of water, but taps at homes are dryOne of the season's first intense spells of monsoon rain has inundated Mumbai's roads and subways. But, the reservoirs and lakes supplying drinking water to Mumbai are at seven percent of their capacity. We explain what's behind this paradox."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delhi-government-ev-policy-electric-two-wheeler-bikes-rekha-gupta-bjp-hybrid-rules-reason-explained-2937581-2026-07-01",
+      "headline": "Why Delhi's new EV policy targets bikes first, not carsThe Delhi government has announced its electric vehicle (EV) policy that will stop registration of petrol two-wheelers from April 1, 2028. Why is the policy focusing on two-wheelers and three-wheelers first? Here's all you need to know."
     },
     {
       "sentiment": "negative",
@@ -261,43 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/iit-vs-industry-mentorship-why-gen-z-is-choosing-a-new-path-2938190-2026-07-01",
-      "headline": "Gen Z quits IIT for Microsoft: Is mentorship the new degree?The race to crack IIT is no longer the only path to a dream career. In the age of AI, startups and open-source innovation, Gen Z is increasingly betting that what you build, and who you learn from, can matter as much as where you study."
+      "url": "https://www.indiatoday.in/world/story/indus-waters-treaty-dispute-bilawal-invokes-pakistan-nuclear-doctrine-against-india-2938101-2026-07-01",
+      "headline": "Bilawal Bhutto cites nuclear armageddon as Pak escalates Indus waters rowBilawal Bhutto-Zardari said any move to restrict Pakistan's Indus waters must be treated as a national security threat. He linked the treaty dispute to Pakistan's survival and warned that Islamabad would defend its water rights."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/india-visa-centres-bangladesh-dhaka-rush-tourist-visas-2938116-2026-07-01",
-      "headline": "Why thousands of Bangladeshis are rushing to Indian visa centresIndia's resumption of tourist visas triggered long queues and over 1.4 lakh applications across Bangladesh. The rush underlines how geography, healthcare access and family ties continue to outweigh geopolitical strain."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/pune/story/pune-murder-case-ketan-agarwal-raised-concerns-about-siya-goyal-before-lohagad-fort-death-2938079-2026-07-01",
-      "headline": "Siya told family she had ended friendship with Chetan after engagement: CopsPolice said Ketan Agarwal had raised concerns about his fiancee Siya Goyal before he was allegedly pushed off Lohagad Fort. The probe is now focused on deleted chats, reconstructed movements and whether others were involved in the alleged conspiracy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/ayodhya-ram-temple-donation-theft-accused-reveals-cctv-gaps-key-access-money-trail-2937973-2026-07-01",
-      "headline": "Hid money in washrooms: What Ram Mandir donation theft accused told copsAfter receiving court permission, police interrogated Avinash Shukla for nearly two hours on Tuesday, during which he admitted to stealing crores of rupees and described the alleged sequence of events."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delhi-government-ev-policy-electric-two-wheeler-bikes-rekha-gupta-bjp-hybrid-rules-reason-explained-2937581-2026-07-01",
-      "headline": "Why is Delhi targeting bikes first in its EV drive?The Delhi government has announced its electric vehicle (EV) policy that will stop registration of petrol two-wheelers from April 1, 2028. Why is the policy focusing on two-wheelers and three-wheelers first? Here's all you need to know."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-republican-steve-daines-india-us-ties-phone-china-visits-trust-2938178-2026-07-01",
-      "headline": "Take my phone to Delhi, never to Beijing: US Senator's vote of trust in IndiaUS Senator Steve Daines said he leaves his phone behind when visiting China but carries it to India, using the contrast to highlight trust between the two democracies. He urged Washington to deepen ties with New Delhi to counter China's growing influence and innovation ecosystem."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/sspx-consecrates-four-bishops-in-switzerland-without-pope-leo-consent-ptag-2938235-2026-07-01",
-      "headline": "Catholic group defies Pope Leo's warning, consecrates 4 bishops in SwitzerlandDefying Pope Leo XIV's warning, the traditionalist breakaway Catholic group SSPX consecrated four bishops in Switzerland without papal approval."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/society/story/can-india-guarantee-the-right-to-walk-without-taking-away-someones-right-to-earn-2938129-2026-07-01",
-      "headline": "Can India guarantee the right to walk without taking away someone's right to earn?The Supreme Court's footpath ruling has revived a conflict between pedestrians seeking safe pavements and vendors dependent on them for work."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/annamalai-stands-by-dmk-files-allegations-tr-baalu-withdraws-rs-100-crore-defamation-case-thanks-bjp-x-post-2937961-2026-07-01",
+      "headline": "Annamalai doubles down on 'DMK Files' charges despite suit withdrawalK Annamalai said DMK MP TR Baalu has withdrawn the Rs 100 crore defamation case linked to his DMK Files allegations. He said he stands by every claim and noted the development comes as his 'We the Leaders' movement moves towards becoming a political party."
     },
     {
       "sentiment": "positive",
@@ -306,13 +306,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/indian-man-mocked-over-his-thick-accent-rises-from-janitor-to-us-company-ceo-2938273-2026-07-01",
-      "headline": "Indian man mocked over his 'thick accent' rises from janitor to US company CEOAn Indian man shared how he was told as a janitor in the US that his \"thick accent\" would not take him too far. He is now the CEO of a US company. His post sparked debate on persistence, self-improvement and whether accent matters more than skills."
+      "url": "https://www.indiatoday.in/world/story/us-military-hit-iran-very-hard-last-week-but-talks-getting-along-well-trump-after-qatar-meeting-2938463-2026-07-01",
+      "headline": "US hit Iran hard last week, but talks getting along well: Trump after Qatar meetDays after US strikes targeted Iran, President Donald Trump said talks in Qatar had gone well and claimed Washington was \"getting along very well\" with Tehran."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/society/story/iitian-behind-meowmbai-sudarshan-birla-mapping-mumbais-street-cats-educ-2937704-2026-07-01",
-      "headline": "Meet the IITian behind Meowmbai: How a 25-year-old built Mumbai's viral cat mapAt 25, IIT Guwahati graduate Sudarshan Sudarshan built Meowmbai, a website mapping Mumbai's street cats. In this interview, he shares how curiosity, AI and product thinking transformed a personal passion project into a growing community platform with plans to support animal rescue, adoptions and, perhaps one day, lost pets."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/iran-invites-congress-leaders-supreme-leader-ayatollah-khamenei-funeral-2938424-2026-07-01",
+      "headline": "Two senior Congress leaders get invite for Ayatollah Khamenei's funeral in IranIran has invited Congress leaders Mallikarjun Kharge and Salman Khurshid to Ayatollah Ali Khamenei's state funeral next week. The Iranian President had earlier invited PM Modi as well, but he is likely to skip the ceremony."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,16 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/serena-williams-wimbledon-injury-knee-scare-venus-doubles-return-doubt-2938454-2026-07-01",
+      "headline": "Injury blow for Serena Williams, doubles with sister Venus in doubt Wimbledon 2026: Serena Williams suffered a knee injury scare after her first-round loss to Maya Joint in singles. The setback has cast doubt over her scheduled doubles return with Venus Williams later this week."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-2026-live-score-novak-djokovic-aryna-sabalenka-jannik-sinner-naomi-osaka-2938412-2026-07-01",
+      "headline": "Day 3 Live: Sabalenka into Round 3, Sinner wins 2nd set against Borges Wimbledon 2026 live score and updates Day 3: Aryna Sabalenka is in action in Court 1 in her second-round match. Naomi Osaka has sailed into the third round, dazzling with her performances and outfits. Meanwhile, Novak Djokovic faces a stiff test against Stefanos Tsitsipas later in the day."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/marcelo-bielsa-uruguay-press-conference-2938352-2026-07-01",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/mexico-first-world-cup-knockout-win-40-years-ecuador-reach-last-16-2938018-2026-07-01",
-      "headline": "Mexico secure first knockout win in 40 years, oust Ecuador to reach last 16 Azteca was rocking long before kick-off and the celebrations continued well after the final whistle as Mexico beat Ecuador 2-0 to register their first FIFA World Cup knockout victory in 40 years and book a place in the last 16."
+      "headline": "Mexico secure first knockout win in 40 years, oust Ecuador to reach last 16Azteca was rocking long before kick-off and the celebrations continued well after the final whistle as Mexico beat Ecuador 2-0 to register their first FIFA World Cup knockout victory in 40 years and book a place in the last 16."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-india-1st-t20i-prediction-team-news-chester-le-street-weather-sooryavanshi-2938014-2026-07-01",
-      "headline": "Another T20I. Same question. Will India hand Vaibhav Sooryavanshi his debut? England vs India, 1st T20I preview: As Shreyas Iyer's wounded India look to bounce back from a shock series defeat in Ireland, a powerhouse England side awaits in Durham with the clamour growing to hand 15-year-old prodigy Vaibhav Sooryavanshi his debut."
+      "headline": "Another T20I. Same question. Will India hand Vaibhav Sooryavanshi his debut?England vs India, 1st T20I preview: As Shreyas Iyer's wounded India look to bounce back from a shock series defeat in Ireland, a powerhouse England side awaits in Durham with the clamour growing to hand 15-year-old prodigy Vaibhav Sooryavanshi his debut."
     },
     {
       "sentiment": "positive",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-day-2-live-score-serena-williams-iga-swiatek-alexander-zverev-2937572-2026-06-30",
       "headline": "Day 2 Highlights: Serena Williams goes down fighting in comeback gameWimbledon 2026 Day 2 Highlights: Maya Joint spoilt Serena Williams' long-awaited return to professional tennis at Wimbledon, defeating the 23-time Grand Slam champion 6-3, 6-7(6-8), 6-3 in a gripping three-set contest. After Williams battled back to force a decider, the 20-year-old Australian kept her composure in the final set to complete one of the biggest wins of her career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-bengaluru-move-bcci-centre-of-excellence-permanent-training-base-2937428-2026-06-30",
-      "headline": "Hardik Pandya shifts to Bengaluru, makes BCCI facility permanent training baseHardik Pandya has relocated to Bengaluru to train regularly at the BCCI's Centre of Excellence. The move marks an unusual long-term shift as he continues rehabilitation from injury and plans his white-ball future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-retirement-brendon-mccullum-told-minutes-before-england-squad-2937403-2026-06-30",
-      "headline": "Ben Stokes didn't inform Brendon McCullum of retirement until last minuteBen Stokes reportedly told Brendon McCullum about his retirement only on Sunday morning, moments before the England squad was informed. The all-rounder announced his retirement midway through a Test match against England, which ended on Monday. India T"
     }
   ],
   "education": [
