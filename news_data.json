@@ -2,13 +2,33 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/ai-stocks-selloff-asian-markets-down-korea-kospi-taiwan-chipmakers-fall-indian-it-stocks-rally-tcs-infosys-2938963-2026-07-02",
+      "headline": "AI rally cracks: Why Asian markets are crashing while Indian IT stocks rallyAsian chip stocks slumped after reports stoked fears of excess AI computing capacity. Indian IT shares, more tied to software spending, rose as investors weighed a different AI demand story."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/want-to-save-more-tax-under-the-new-regime-ask-your-employer-about-this-nps-benefit-2938960-2026-07-02",
+      "headline": "Want to save more tax under new regime? Ask your employer about this NPS benefitWith ITR filing in full swing, our 'KNOW YOUR TAX' series helps you understand the tax benefits that still matter. This edition explains how an employer's NPS contribution can help salaried employees save tax while building a retirement corpus."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/mehli-mistry-steps-down-from-ratan-tatas-family-office-rnt-associates-2938893-2026-07-02",
+      "headline": "Mehli Mistry steps down from Ratan Tata's family officeMistry's resignation from RNT Associates comes months after he was removed from Tata Trusts in November 2025."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/new-epf-scheme-2026-mandatory-pf-contribution-capped-at-rs-1800-heres-whats-new-2938866-2026-07-02",
+      "headline": "EPFO new rule: PF contribution above Rs 1,800 now voluntary; what it means for youThe updated rules are expected to make the EPF system simpler, more digital and easier to use for nearly 8 crore active EPFO subscribers. The new scheme came into effect on June 29 after it was published in the Gazette, replacing the long-standing EPF Scheme, 1952."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/why-it-stocks-are-rising-today-nifty-it-infosys-tcs-hcltech-fed-rates-ai-selloff-explained-2938831-2026-07-02",
       "headline": "Why are IT stocks rising today? Infosys, HCLTech, TCS jump up to 5%Infosys, HCLTech, TCS rise: IT stocks rebounded sharply on Thursday, led by Infosys and other large-cap names. The recovery reflected a shift from overheated AI chip plays to software firms seen as steadier AI beneficiaries."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/maruti-suzuki-kharkhoda-plant-narendra-modi-japan-pm-takaichi-launch-rs-35000-crore-haryana-facility-2938802-2026-07-02",
-      "headline": "Japan PM's visit brings big investment push with Maruti's 4th car plant in HaryanaThe Kharkhoda plant is Maruti Suzuki's fourth manufacturing facility in India and is expected to significantly boost the country's passenger vehicle production capacity."
+      "headline": "Rs 35,000-crore investment push linked to Maruti plant during Japan PM's visitThe Kharkhoda plant is Maruti Suzuki's fourth manufacturing facility in India and is expected to significantly boost the country's passenger vehicle production capacity."
     },
     {
       "sentiment": "positive",
@@ -79,29 +99,74 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/commodities/story/petrol-diesel-lpg-prices-fall-nayara-cuts-rates-and-crude-oil-eases-is-crisis-over-iran-us-hormuz-open-2938035-2026-07-01",
       "headline": "Why India's energy scare may be ending sooner than expectedFuel prices have started easing in India as crude oil retreats, Nayara cuts pump rates and commercial LPG gets cheaper. The shift points to improving supplies after the West Asia conflict, though volatility remains."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-opening-bell-sensex-nifty-open-higher-auto-stocks-monsoon-worries-2938019-2026-07-01",
-      "headline": "Market open higher as auto stocks lead; monsoon worries keep gains in checkIndian benchmark indices opened higher as auto stocks led a recovery from Tuesday's losses. Gains stayed limited as monsoon concerns and stalled US-Iran talks kept investors cautious."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/commodities/story/gold-prices-fall-india-demand-drops-70-percent-households-sell-old-jewellery-2937994-2026-07-01",
-      "headline": "Gold prices fall, but buyers disappear as demand drops 70%Gold demand in India has fallen by over 70%, as higher import duty, subdued buying sentiment and a sharp correction in prices keep consumers away. With MCX gold down over Rs 50,000 from its record high, here's why demand has slumped and what experts expect next."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/nayara-energy-cuts-petrol-price-by-rs-5-per-litre-diesel-by-rs-3-as-global-oil-rates-cool-2937989-2026-07-01",
-      "headline": "Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3 as global oil rates coolNayara Energy has cut petrol prices by Rs 5 per litre and diesel by Rs 3 per litre across its nationwide retail network, becoming the first fuel retailer to reduce prices in over two years. The move follows a decline in global crude oil prices after easing tensions in West Asia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/irdai-insurance-policy-seller-tagging-proposal-aims-to-curb-mis-selling-2937980-2026-07-01",
-      "headline": "Insurance mis-selling: IRDAI wants every policy linked to person who sold itIRDAI has proposed tagging every insurance policy to the individual who sold it instead of only the bank or intermediary. The move aims to improve accountability in insurance mis-selling cases and strengthen consumer protection."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/stebin-ben-weighs-in-on-kriti-sanon-wedding-speculation-and-kabir-bahia-rumours-2938984-2026-07-02",
+      "headline": "Stebin Ben weighs in on Kriti Sanon's wedding speculation and Kabir Bahia rumours Stebin Ben has addressed the ongoing speculation around Kriti Sanon's marriage amid dating rumours with Kabir Bahia. His comments offer a fresh perspective on the actor's personal life and why there should be no rush."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-priety-and-abhirami-new-faces-of-female-action-in-south-cinema-maa-inti-bangaaram-blast-2938365-2026-07-02",
+      "headline": "The new face of female action in South cinema: Samantha, Priety and Abhirami What makes Maa Inti Bangaaram and Blast stand out isn't that women are performing the action, but that they do so without sacrificing character, emotion or believability."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/project-hail-mary-ott-release-when-and-where-to-watch-ryan-gosling-sci-fi-film-india-release-2938944-2026-07-02",
+      "headline": "Project Hail Mary OTT release: When and where to watch Ryan Gosling's sci-fi film Amazon MGM Studios has announced that Project Hail Mary will premiere on Prime Video on 3 July and released a new clip. The Ryan Gosling-led adaptation follows Ryland Grace as he tries to solve the mystery behind the dying sun, with an unexpected friendship reshaping the mission."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-leak-1-2-crore-watched-vijay-film-before-cbfc-certification-2938937-2026-07-02",
+      "headline": "Jana Nayagan leak case: 1.2 crore watched Vijay film illegally, police tells court Chennai police told the Madras High Court that a leaked copy of Vijay's Jana Nayagan was watched by 1.2 crore people before certification and release. The submission came as the court rejected bail for two accused in the Jana Nayagan leak case."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/director-abhinay-deo-on-his-films-called-ahead-of-time-never-understood-the-label-2938931-2026-07-02",
+      "headline": "Director Abhinay Deo on his films called ahead of time: Never understood the label Director Abhinay Deo said he never understood why some of his films are labelled \"ahead of their time.\" In an exclusive chat with India Today, he also recalled convincing Karisma Kapoor to star in Brown and shared an update on a possible 24 revival."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/actor-jean-paul-lal-on-balan-success-its-fantastic-especially-as-a-nepo-kid-2938930-2026-07-02",
+      "headline": "Actor Jean Paul Lal on Balan success: It's fantastic, especially as a nepo kid Actor Jean Paul Lal has spoken about the success of Balan The Boy and his father Lal's emotional response to the film. He said the appreciation feels amazing, especially as a nepo kid."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/netflix-enola-holmes-3-review-millie-bobby-brown-sequel-dazzles-in-malta-stumbles-on-story-2938263-2026-07-02",
+      "headline": "Enola Holmes 3 review: A sunlit mystery that forgets its own sparkRelease Date:Wed Jul 01, 2026 Enola Holmes 3 review: Millie Bobby Brown returns as the young detective in Netflix's latest mystery adventure alongside Henry Cavill and Louis Partridge. Does the third film live up to the franchise's charm? Read our spoiler-free review to know more."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/heart-beat-season-3-july-30-release-date-jiohotstar-deepa-balu-return-2938915-2026-07-02",
+      "headline": "Heart Beat season 3 release date out: All we know about the show JioHotstar has announced that Heart Beat season 3 will premiere later this month. The update also clears speculation over the show's lead character Reena's return."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/what-to-watch-on-ott-this-week-obsession-isakapatnam-and-more-across-platforms-2938903-2026-07-02",
+      "headline": "What to watch on OTT this week? Obsession, Isakapatnam and more across platforms Streaming platforms are rolling out a varied slate of films and series this week, led by Rajkumar Hirani's OTT debut and Malayalam cinema's first musical horror comedy. The line-up spans supernatural, crime, comedy and folk horror, giving viewers a broad mix of new choices."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-travis-kelce-here-how-much-the-new-york-wedding-may-cost-2938885-2026-07-02",
+      "headline": "Taylor Swift-Travis Kelce: Here's how much the New York wedding may cost Taylor Swift and Travis Kelce's reported Madison Square Garden wedding is making headlines for its staggering estimated cost. Here's what experts say about the multi-million-dollar celebration."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-ruth-prabhu-pregnancy-maa-inti-bangaaram-nandini-reddy-2938849-2026-07-02",
+      "headline": "Pregnant Samantha shot Maa Inti Bangaaram car chase, director calls her superstar Director Nandini Reddy said Samantha Ruth Prabhu filmed the Thassadiya song and a car chase sequence for Maa Inti Bangaaram during her pregnancy. She called her a superstar as the film is heading towards Rs 100-crore mark globally."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-jantar-mantar-protest-artiste-not-politician-2938856-2026-07-02",
+      "headline": "I'm an artiste, not politician: Diljit Dosanjh reacts to fan query on CJP protest During a recent Instagram Live session, singer-actor Diljit Dosanjh was asked about the ongoing Cockroach Janta Party (CJP) protest at Delhi's Jantar Mantar."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/uorfi-javed-visits-kamakhya-temple-days-after-saying-she-atheist-2938868-2026-07-02",
+      "headline": "Uorfi Javed visits Kamakhya temple days after saying she's atheist Uorfi Javed's latest visit to the Kamakhya Devi temple has reignited online conversations after she recently addressed viral conversion rumours. Here's what happened."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/whats-new-on-netflix-this-week-top-films-and-shows-to-watch-2938853-2026-07-02",
@@ -130,94 +195,39 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/obsession-pvod-release-where-to-rent-curry-barker-horror-film-2938796-2026-07-02",
-      "headline": "Missed Obsession in theatres? Here's how you can watch it now Obsession has made its digital debut on premium video-on-demand platforms following its successful theatrical run. While viewers can currently rent or purchase the film, its release on a subscription-based streaming platform is still awaited."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-teaser-vfx-row-creator-claims-makers-released-a-nerfed-lord-rama-glimpse-2938792-2026-07-02",
-      "headline": "Ramayana teaser VFX row: Content creator claims makers released poor cut for buzz A content creator who visited the Ramayana sets claimed the makers released an inferior Lord Rama teaser on purpose. The remark, later deleted and recirculated through screenshots, has revived debate over the film's VFX."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ai-or-real-viral-ranbir-kapoor-ramayana-video-triggers-vfx-authenticity-debate-2938793-2026-07-02",
-      "headline": "AI or real? Viral Ranbir Kapoor Ramayana video triggers VFX, authenticity debate Actor Ranbir Kapoor's Ramayana is back in the spotlight after a viral video claiming to show a scene from the film surfaced online. The clip has sparked discussions around its VFX quality and whether the footage is real or AI-generated."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-release-date-vijay-farewell-film-july-16-cbfc-delay-2938780-2026-07-02",
-      "headline": "Vijay's Jana Nayagan eyes July release as censor clearance buzz intensifies Unconfirmed reports say Vijay's Jana Nayagan could reach theatres in July after a long delay. The expected clearance from the censor board this week may help the makers lock the release plan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-and-travis-kelce-wedding-at-madison-square-garden-prompts-nypd-security-plan-zohran-mamdani-jokes-2938779-2026-07-02",
-      "headline": "Taylor-Travis wedding buzz: Police confirm security, Mamdani jokes 'stay inside' New York officials are preparing security cover around Madison Square Garden amid reports of Taylor Swift and Travis Kelce's wedding celebrations. Amid the speculation, Mayor Zohran Mamdani's joking remark has left everyone curious."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/welcome-to-the-jungle-box-office-day-6-akshay-kumar-film-crosses-rs-125-crore-worldwide-2938772-2026-07-02",
-      "headline": "Welcome To The Jungle box office Day 6: Akshay's film crosses Rs 125 crore worldwide Welcome To The Jungle crossed the Rs 125 crore mark at the worldwide box office on Day 6 despite witnessing a slight dip in its India collections. Akshay Kumar's comedy has now earned Rs 129.20 crore globally and Rs 87.50 crore nett in India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/supergirl-in-super-mess-superman-legacy-led-to-milly-alcocks-100-million-crash-2938529-2026-07-02",
-      "headline": "Supergirl in super mess: Superman legacy led to Milly Alcock's $100-million crash? Milly Alcock's Supergirl is likely to incur at least $100-million loss. The threat of ending up DC's biggest box office disaster ever also looms large. What went wrong with Supergirl?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/minions-monsters-review-a-delightful-ode-to-hollywood-friendship-big-dreams-2938771-2026-07-02",
-      "headline": "Minions & Monsters review: A delightful ode to Hollywood, friendship, big dreamsRelease Date:Thu Jul 02, 2026 Minions & Monsters movie review: The new instalment follows James, Henry and Ed as chaos turns them into Hollywood stars. The film uses that rise and fall to tell a warm story about dreams, friendship and loyalty."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/randeep-hooda-skips-mumbai-traffic-takes-metro-after-shoot-video-goes-viral-2938756-2026-07-02",
-      "headline": "Randeep Hooda ditches car for metro ride after shoot; video goes viral Actor Randeep Hooda was seen travelling on the Mumbai Metro after wrapping up his shoot, opting to avoid Mumbai's rain-hit traffic. A video of his commute has since gone viral on social media."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kangana-ranaut-calls-out-ram-kapoors-attitude-in-lock-upp-2-dont-defend-yourself-2938753-2026-07-02",
-      "headline": "Kangana Ranaut shreds Ram Kapoor for his attitude in Lock Upp: Don't defend Actor-politician Kangana Ranaut slammed Ram Kapoor in the Lock Upp 2 promo, questioning his attitude and why he joined the reality show. The heated exchange will air in the upcoming Judgement Day episode on July 4."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-travis-kelces-wedding-venue-staff-to-follow-strict-no-phone-policy-2938751-2026-07-02",
-      "headline": "Taylor Swift, Travis Kelce's wedding: Venue staff to follow strict no-phone policy Fresh reports claim strict security measures are in place for singer Taylor Swift and NFL star Travis Kelce's rumoured wedding, with venue staff allegedly barred from carrying phones during work. Employees are also said to face additional security checks as speculation around the high-profile celebration continues."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/farah-khan-thrilled-and-proud-after-academy-invites-her-to-oscar-voting-panel-2938694-2026-07-01",
-      "headline": "Farah Khan 'thrilled and proud' after Academy invites her to Oscar voting panel Farah Khan has shared a major career update after receiving an invitation from the Academy. The latest announcement also features several prominent Indian film personalities. Here's who made the list and why it matters."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/ram-kapoor-says-gautami-told-him-to-make-me-proud-before-sakshi-tanwar-kiss-2938644-2026-07-01",
-      "headline": "Ram Kapoor flaunts being 1st TV actor to perform lip kiss, says wife was proud Ram Kapoor has revealed how wife Gautami Kapoor reacted before his much-talked-about on-screen kiss with Sakshi Tanwar. His latest comments come amid the ongoing debate over his views on marriage and relationships."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-plea-kala-hiran-case-adjourned-july-6-delhi-high-court-2938505-2026-07-01",
-      "headline": "Kala Hiran producer vows 8,000-screen release amid Salman Khan case Kala Hiran producer Amit Jani spoke about how they are planning to release the film amid the court case. The film has not yet been submitted to the Central Board of Film Certification (CBFC) for certification."
+      "headline": "Obsession on OTT: Release date, deleted footage and how fans can watch in India Obsession has made its digital debut on premium video-on-demand platforms following its successful theatrical run. While viewers can currently rent or purchase the film, its release on a subscription-based streaming platform is still awaited."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/no-conclusive-evidence-on-who-pushed-ketan-agarwal-cops-tell-pune-court-ask-for-lie-detector-test-on-siya-2938835-2026-07-02",
-      "headline": "No evidence on who pushed Ketan, cops ask court for lie-detector test on SiyaPune Police has approached a court seeking permission to conduct a polygraph test on Siya Goyal, the prime accused in the murder of her fianc\u00e9 Ketan Agarwal, saying that there is no conclusive evidence to establish who pushed Ketan into the gorge and the examination is necessary to further the investigation."
+      "url": "https://www.indiatoday.in/india/story/india-japan-ai-defence-energy-economic-security-pacts-annual-summit-2938955-2026-07-02",
+      "headline": "AI, defence, energy: PM Modi, Takaichi widen India-Japan partnershipAI, semiconductors, defence and energy dominated the agenda, signalling that India and Japan are looking well beyond traditional cooperation and preparing for a future shaped by technology and economic security."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-ai-hallucinations-nclt-nclat-orders-quashed-essel-insolvency-case-2938905-2026-07-02",
+      "headline": "Supreme Court junks tribunal order for using citations hallucinated by AIThe Supreme Court has directed the Bar Council of India to form an expert committee to examine artificial intelligence in adjudication after finding tribunals had relied on fabricated AI-generated judicial precedents."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/saharanpur-locked-room-deaths-kerala-hospital-worker-local-woman-love-angle-ptag-2938788-2026-07-02",
+      "headline": "Kerala man, UP woman found dead in rented room under suspicious circumstancesA Kerala hospital employee and a local woman were found dead under suspicious circumstances in a locked rented room in Uttar Pradesh's Saharanpur, with police suspecting the deaths may be linked to a relationship."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-cm-vijay-tvk-saving-big-state-finance-public-works-contractors-thank-greater-chennai-corporation-gcc-2938192-2026-07-02",
-      "headline": "How Vijay govt is saving big for Tamil Nadu, and contractors are thanking himTamil Nadu Chief Minister C Joseph Vijay-led government's decision to open even the smallest public works projects for civic tender has resulted in contractors quoting sharply lower rates, resulting in big gains for the state's exchequer."
+      "url": "https://www.indiatoday.in/india/story/rajkot-murder-piyush-kumar-kharwar-arrested-for-killing-live-in-partner-2938698-2026-07-01",
+      "headline": "Live-in, woman who turned to be a man, stalking: Story of a Rajkot murderA 20-year-old man has been arrested for allegedly murdering his live-in partner in Gujarat's Rajkot after discovering that the \"woman\" he had met on social media was in fact a man looking for a same-sex relationship."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/dehradun-delhi-expressway-potholes-viral-video-congress-corruption-2938891-2026-07-02",
+      "headline": "New pit stop on Delhi-Dehradun expressway: Two massive potholesA video has gone viral showing two large potholes on the Delhi-Dehradun Expressway, which was inaugurated around three months ago by PM Modi. The viral video has put the Rs 1,200 crore highway under scrutiny."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/maruti-suzuki-kharkhoda-plant-narendra-modi-japan-pm-takaichi-launch-rs-35000-crore-haryana-facility-2938802-2026-07-02",
-      "headline": "Japan PM's visit brings big investment push with Maruti's 4th car plant in HaryanaThe Kharkhoda plant is Maruti Suzuki's fourth manufacturing facility in India and is expected to significantly boost the country's passenger vehicle production capacity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-myanmar-bangladesh-corridor-proposed-after-cpec-indias-east-pakistan-bri-indian-ocean-2938497-2026-07-02",
-      "headline": "A Chinese corridor to India's east? China plans Bangladesh route after Pak CPECAfter pouring billions of dollars into the CPEC in Pakistan, Beijing is now planning a corridor on India's eastern flank through Bangladesh and Myanmar. During Bangladeshi PM Tarique Rahman's China visit, Beijing proposed the construction of a multi-modal trade route to Bangladesh. What does it mean for India?"
+      "url": "https://www.indiatoday.in/auto/in-depth/story/beyond-mileage-e20-is-accelerating-wear-and-tear-in-older-non-e20-petrol-cars-says-survey-2938987-2026-07-02",
+      "headline": "Beyond mileage, E20 is accelerating wear and tear in older petrol carsMileage was the first warning sign. Now, a fresh survey suggests prolonged use of E20 petrol could also be accelerating wear and tear in older, non-E20-compatible petrol vehicles."
     },
     {
       "sentiment": "positive",
@@ -226,18 +236,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/japan-pm-sanae-takaichi-india-visit-live-updates-annual-summit-talk-narendra-modi-2938770-2026-07-02",
-      "headline": "Live: Japan PM at Hyderabad House for bilateral with PM Modi, MoU signing nextJapan PM India Visit Live Updates: In her first ever trip to India, Japanese Prime Minister Sanae Takaichi arrived in New Delhi for a three-day official visit. Accompanied by PM Narendra Modi, Taikaichi recieved a ceremonial welcome at the Rashtrapati Bhavan with a Guard of Honour. She then proceeded to the Hyderabad House, where a bilateral meeting with PM Modi is currently underway. The bilateral talks will be followed by the exchange of MoUs and press statements. Takaichi will the address the 13th annual India-Japan Business Forum at Hotel Taj Palace at 3 pm. The Japanese leader is scheduled to depart for Tokyo on Friday morning. Follow IndiaToday.in for the latest updates."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/capgemini-bengaluru-daycare-abuse-videos-police-investigation-2938823-2026-07-02",
-      "headline": "Capgemini Bengaluru shuts daycare after video shows attendant torturing childrenDisturbing footage from the daycare centre showed toddlers being forced to sit inside the drum of a front-loading washing machine, having water sprayed into their mouths with a jet spray, and being locked inside bathrooms as punishment."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-cm-vijay-tvk-saving-big-state-finance-public-works-contractors-thank-greater-chennai-corporation-gcc-2938192-2026-07-02",
+      "headline": "How Vijay govt is saving big for Tamil Nadu, and contractors are thanking himTamil Nadu Chief Minister C Joseph Vijay-led government's decision to open even the smallest public works projects for civic tender has resulted in contractors quoting sharply lower rates, resulting in big gains for the state's exchequer."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-visa-website-critique-the-economist-ashoka-column-debate-government-digital-services-upi-aadhaar-2938245-2026-07-02",
-      "headline": "Why can't India build a decent visa website, asks The Economist. Indians respondThe Economist's criticism of India's visa and other government websites has sparked strong reactions on social media. While some slammed the London-based magazine for its alleged biased views, others agreed with its opinion, and said the user experience needed to be improved."
+      "url": "https://www.indiatoday.in/jobs/story/iitian-chooses-peace-over-pay-rejects-rs-32-lpa-gurgaon-job-to-stay-in-bengaluru-educ-2938851-2026-07-02",
+      "headline": "IITian chooses peace over pay, rejects Rs 32 LPA Gurgaon job to stay in BengaluruAn IIT Roorkee graduate and data scientist has gone viral after rejecting a Rs 32 LPA job offer in Gurgaon to stay in Bengaluru. Citing safety, peace of mind and quality of life, her decision has sparked a wider debate on what truly defines a successful career."
     },
     {
       "sentiment": "positive",
@@ -246,63 +251,58 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/sspx-rebel-catholic-group-expelled-vatican-church-pope-leo-2938980-2026-07-02",
+      "headline": "What is SSPX, the secretive rebel Catholic group expelled by the PopeThe SSPX, a group of ultra-conservative Catholics, consecrated four bishops and livestreamed the ceremony in defiance of Pope Leo. The Vatican was quick to expel the members. The incident has revived scrutiny of the traditionalist group's long conflict with the Church."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/china-myanmar-bangladesh-corridor-proposed-after-cpec-indias-east-pakistan-bri-indian-ocean-2938497-2026-07-02",
+      "headline": "A Chinese corridor to India's east? China plans Bangladesh route after Pak CPECAfter pouring billions of dollars into the CPEC in Pakistan, Beijing is now planning a corridor on India's eastern flank through Bangladesh and Myanmar. During Bangladeshi PM Tarique Rahman's China visit, Beijing proposed the construction of a multi-modal trade route to Bangladesh. What does it mean for India?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-benched-india-hierarchy-over-merit-england-t20i-2938859-2026-07-02",
+      "headline": "15-year-old made to wait: What exactly is India's plan for Vaibhav Sooryavanshi?India tour of England: Fast-tracked into the senior squad following a historic IPL campaign, the decision to leave 15-year-old prodigy Vaibhav Sooryavanshi on the bench invites a compelling question over India's delicate balance between hierarchy and current merit."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/trimbakeshwar-amrit-kund-shivalinga-found-asi-nashik-temple-2938954-2026-07-02",
+      "headline": "At least 240-year-old Shivalinga discovered buried beneath Trimbakeshwar's Amrit KundASI has found a stone Shivalinga at the bottom of Trimbakeshwar Temple's 65-foot deep Amrit Kund while desilting the historic tank. Its exact age is unconfirmed, but it is at least 240 years old, and possibly much older."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tvk-mla-horse-trading-claim-rs-30-35-crore-offer-10-mlas-and-minister-dmk-aiadmk-2938726-2026-07-02",
+      "headline": "Was offered Rs 30 crore and told 10 MLAs ready to switch to DMK: TVK legislatorThe fresh claim comes hours after Tamil Nadu Police arrested Thirunavukkarasu, Naresh and Thiyagarajan in connection with the alleged bid to induce TVK legislators."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/former-pepsico-ceo-indra-nooyi-says-indias-beauty-lies-in-chaos-sparks-debate-2938873-2026-07-02",
+      "headline": "Former PepsiCo CEO Indra Nooyi says India's beauty lies in chaos, sparks debateDuring an interview, former PepsiCo CEO Indra Nooyi described India as a \"chaotic country\" while comparing it with China. Her remarks triggered a debate on social media."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-priety-and-abhirami-new-faces-of-female-action-in-south-cinema-maa-inti-bangaaram-blast-2938365-2026-07-02",
+      "headline": "The new face of female action in South cinema: Samantha, Priety and AbhiramiWhat makes Maa Inti Bangaaram and Blast stand out isn't that women are performing the action, but that they do so without sacrificing character, emotion or believability."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/pune/story/siya-goyal-video-ketan-agarwal-murder-case-old-pub-clip-pune-probe-2938764-2026-07-02",
       "headline": "First he cheats, then calls: Old video shows Siya abusing on phone while partyingAn old video has surfaced showing Siya Goyal drinking at a pub and using abusive language during a heated phone call, in which she is heard saying, \"First he cheats on me, then he calls me.\""
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tvk-mla-horse-trading-claim-rs-30-35-crore-offer-10-mlas-and-minister-dmk-aiadmk-2938726-2026-07-02",
-      "headline": "TVK MLA Elaiyaraja says accused claimed 10 MLAs, one minister ready to switch to DMKThe fresh claim comes hours after Tamil Nadu Police arrested Thirunavukkarasu, Naresh and Thiyagarajan in connection with the alleged bid to induce TVK legislators."
+      "url": "https://www.indiatoday.in/india/story/manish-tewari-punjab-congress-rejig-cryptic-post-exclusion-rahul-gandhi-kharge-2938974-2026-07-02",
+      "headline": "Que sera, sera: Manish Tewari's cryptic post after Congress snub in PunjabManish Tewari posted a cryptic message after the Congress named its new Punjab organisational team. His remarks drew attention because he was missing from the line-up despite the party consulting several other senior leaders."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/imd-announces-monsoon-onset-in-delhi-after-early-morning-showers-in-capital-adjoining-regions-2938821-2026-07-02",
-      "headline": "Monsoon declared in Delhi: Morning showers lash capital, more rain comingThe IMD has forecast generally cloudy skies with light to moderate rainfall at many places across Delhi through the rest of Thursday."
+      "url": "https://www.indiatoday.in/business/personal-finance/story/new-epf-scheme-2026-mandatory-pf-contribution-capped-at-rs-1800-heres-whats-new-2938866-2026-07-02",
+      "headline": "EPFO new rule: PF contribution above Rs 1,800 now voluntary; what it means for youThe updated rules are expected to make the EPF system simpler, more digital and easier to use for nearly 8 crore active EPFO subscribers. The new scheme came into effect on June 29 after it was published in the Gazette, replacing the long-standing EPF Scheme, 1952."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mumbai-rain-waterlogging-reservoirs-below-7-percent-why-lakes-are-not-full-2938221-2026-07-01",
-      "headline": "Why Mumbai's roads are full of water, but taps at homes are dryOne of the season's first intense spells of monsoon rain has inundated Mumbai's roads and subways. But, the reservoirs and lakes supplying drinking water to Mumbai are at seven percent of their capacity. We explain what's behind this paradox."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/kangana-ranaut-calls-out-ram-kapoors-attitude-in-lock-upp-2-dont-defend-yourself-2938753-2026-07-02",
-      "headline": "Kangana Ranaut shreds Ram Kapoor for his attitude in Lock Upp: Don't defendActor-politician Kangana Ranaut slammed Ram Kapoor in the Lock Upp 2 promo, questioning his attitude and why he joined the reality show. The heated exchange will air in the upcoming Judgement Day episode on July 4."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/opinion/story/dharmendra-pradhan-neet-leak-mohan-yadav-corruption-democracy-journalism-accountability-debate-2938633-2026-07-01",
-      "headline": "Democracy fails when accountability arrives at convenience, if it arrives at allJournalism loses its purpose when it fails to create accountability and democracy is weakened when public anger is ignored, as seen in the absence of meaningful consequences for Dharmendra Pradhan and Mohan Yadav."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/wellness/story/beyond-150-injections-anushka-ranjans-ivf-story-reveals-its-deeper-emotional-toll-2938322-2026-07-02",
-      "headline": "Beyond 150 injections: Anushka Ranjan's IVF story reveals its deeper emotional tollAnushka Ranjan's account of taking nearly 150 injections during IVF has renewed attention on the journey of every women and their partners who go through it."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nyc-empire-state-building-climbers-propose-after-scaling-restricted-transmission-tower-2938689-2026-07-01",
-      "headline": "Watch: Russian couple climbs to top of NYC Empire State Building, then get engagedDressed in sleeveless black outfits and wearing face coverings, Angela Nikolau and Vanya Beerkus climbed to the top of the 1,454-foot skyscraper and stood on the narrow antenna while documenting the feat on social media."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/whatsapp-is-bringing-usernames-what-does-it-mean-for-privacy-and-cybersecurity-2938767-2026-07-02",
-      "headline": "WhatsApp is bringing usernames, what does it mean for privacy and cybersecurity?WhatsApp has announced that it is bringing usernames to the app. But this has sparked debate over how useful and secure usernames could be compared to phone numbers. And will usernames actually be used by people in India?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/harry-kane-fifa-world-cup-goals-pele-record-england-vs-dr-congo-2938742-2026-07-02",
-      "headline": "Harry Kane's rocket sinks DR Congo, breaks Pele's World Cup record in styleHarry Kane scored twice as England came from behind to beat DR Congo 2-1 and reach the Round of 16. His late winner took him past Pele's World Cup tally as DR Congo coach Sebastien Desabre hailed him as the world's best striker."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/pet-dog-left-helpless-in-rain-outside-chandigarh-house-rescued-after-viral-post-2938808-2026-07-02",
-      "headline": "Pet dog left helpless in rain outside Chandigarh house rescued after viral postA viral video from Chandigarh showed a pet dog chained outside in heavy rain before rescuers stepped in. The case drew urgent calls for official intervention and ended with the dog being rescued."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ai-or-real-viral-ranbir-kapoor-ramayana-video-triggers-vfx-authenticity-debate-2938793-2026-07-02",
-      "headline": "AI or real? Viral Ranbir Kapoor Ramayana video triggers VFX, authenticity debateActor Ranbir Kapoor's Ramayana is back in the spotlight after a viral video claiming to show a scene from the film surfaced online. The clip has sparked discussions around its VFX quality and whether the footage is real or AI-generated."
+      "url": "https://www.indiatoday.in/science/story/china-heatwave-rooftop-water-mist-cooling-system-explained-2938921-2026-07-02",
+      "headline": "In China, rain falls from buildings to defeat rising heat. How does it work?China's rooftop misting system is going viral for cooling buildings during heatwaves. Here's how evaporative cooling helps lower temperatures by up to 8\u00b0C."
     },
     {
       "sentiment": "negative",
@@ -310,17 +310,32 @@
       "headline": "Toddlers put in washing machine, abused with jet spray in Bengaluru daycare horrorDisturbing visuals from a daycare operating inside Bengaluru's Capgemini campus have sparked widespread outrage, prompting police to register an FIR against five women caregivers and launch an investigation into the alleged abuse of children."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-minimum-basic-pay-rs-18000-to-rs-69000-debate-explained-salary-pension-hike-news-2937302-2026-07-01",
-      "headline": "8th Pay Commission: From Rs 18,000 to Rs 69,000? Minimum pay debate explainedEmployee organisations believe the current minimum basic pay of Rs 18,000, introduced nearly a decade ago under the 7th Pay Commission, no longer reflects the cost of living. Depending on the method used, unions have proposed increasing it to anywhere between Rs 55,000 and nearly Rs 69,000."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/capgemini-bengaluru-daycare-abuse-videos-police-investigation-2938823-2026-07-02",
+      "headline": "Capgemini Bengaluru shuts daycare amid outrage over video of abuse of childrenDisturbing footage from the daycare centre showed toddlers being forced to sit inside the drum of a front-loading washing machine, having water sprayed into their mouths with a jet spray, and being locked inside bathrooms as punishment."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mohan-bhagwat-partition-survivors-warriors-not-refugees-ptag-2938776-2026-07-02",
-      "headline": "Those displaced by Partition are warriors of struggle, not refugees: Mohan BhagwatRSS chief Mohan Bhagwat described post-Partition migrants as \"warriors of struggle\", saying they consciously chose Bharat and their faith despite losing their homes during Partition."
+      "url": "https://www.indiatoday.in/education-today/news/story/ugc-net-sociology-exam-paper-faces-scrutiny-over-typographical-errors-nta-begins-review-2938959-2026-07-02",
+      "headline": "Typo errors not unusual: NTA on UGC-NET Sociology paper mistakesThe UGC-NET Sociology paper conducted on June 30 has come under scrutiny after candidates flagged multiple errors in questions and translations. The National Testing Agency (NTA) has said it is examining the issue after reports surfaced on social media."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shah-rukh-khan-los-angeles-cricket-stadium-unveiled-jay-shah-thanked-2938933-2026-07-02",
+      "headline": "Shah Rukh Khan unveils new Los Angeles cricket stadium, thanks Jay Shah for support Shah Rukh Khan unveiled the Knight Riders Cricket Ground in Los Angeles, thanking Jay Shah and the ICC for support. The venue strengthens Major League Cricket in Southern California before cricket's LA28 Olympic return."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-vs-ireland-t20-ravi-shastri-blunt-remark-2938910-2026-07-02",
+      "headline": "Sooryavanshi would have taken their pants off: Shastri's blunt verdict goes viral Ravi Shastri has slammed India's decision to leave Vaibhav Sooryavanshi on the bench, insisting the 15-year-old should have debuted against Ireland and claiming he \"would have taken their pants off\" on a slow, small ground."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-benched-india-hierarchy-over-merit-england-t20i-2938859-2026-07-02",
+      "headline": "15-year-old made to wait: What exactly is India's plan for Vaibhav Sooryavanshi? India tour of England: Fast-tracked into the senior squad following a historic IPL campaign, the decision to leave 15-year-old prodigy Vaibhav Sooryavanshi on the bench invites a compelling question over India's delicate balance between hierarchy and current merit."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/folarin-balogun-red-card-mauricio-pochettino-question-usa-bosnia-world-cup-2938824-2026-07-02",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/belgium-vs-senegal-fifa-world-cup-2026-var-controversy-extra-time-penalty-tielemans-lukaku-2938748-2026-07-02",
-      "headline": "Senegal's night of promise ends in heartbreak as Belgium pull off the great escape Belgium completed a stunning comeback from 2-0 down to beat Senegal 3-2 after extra time, with Youri Tielemans converting a controversial late VAR-awarded penalty. The Lions of Teranga were left heartbroken after seeing a famous World Cup upset slip away."
+      "headline": "Senegal's night of promise ends in heartbreak as Belgium pull off the great escapeBelgium completed a stunning comeback from 2-0 down to beat Senegal 3-2 after extra time, with Youri Tielemans converting a controversial late VAR-awarded penalty. The Lions of Teranga were left heartbroken after seeing a famous World Cup upset slip away."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-harry-kane-anthony-gordon-england-comeback-messi-comparison-2938744-2026-07-02",
-      "headline": "Harry Kane on Lionel Messi's level? Gordon makes big GOAT comparison after England win FIFA World Cup 2026: Anthony Gordon hailed Harry Kane after the England captain's brace turned a fraught tie against DR Congo. The comeback win sent England into the last 16 against co-hosts Mexico and underlined Kane's authority."
+      "headline": "Harry Kane on Lionel Messi's level? Gordon makes big GOAT comparison after England winFIFA World Cup 2026: Anthony Gordon hailed Harry Kane after the England captain's brace turned a fraught tie against DR Congo. The comeback win sent England into the last 16 against co-hosts Mexico and underlined Kane's authority."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovic-wimbledon-2026-ball-girl-prank-stefanos-tsitsipas-win-2938743-2026-07-02",
-      "headline": "Novak Djokovic pranks ball girl, then outclasses Stefanos Tsitsipas to reach Round 3 Novak Djokovic entertained Centre Court with a playful prank on a ball girl before cruising past Stefanos Tsitsipas 6-3, 6-4, 6-2 to reach the third round of Wimbledon 2026 on Wednesday."
+      "headline": "Novak Djokovic pranks ball girl, then outclasses Stefanos Tsitsipas to reach Round 3Novak Djokovic entertained Centre Court with a playful prank on a ball girl before cruising past Stefanos Tsitsipas 6-3, 6-4, 6-2 to reach the third round of Wimbledon 2026 on Wednesday."
     },
     {
       "sentiment": "positive",
@@ -455,21 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-2026-live-score-novak-djokovic-aryna-sabalenka-jannik-sinner-naomi-osaka-2938412-2026-07-01",
       "headline": "Day 3 Highlights: Novak Djokovic hammers Stefanos Tsitsipas, Mirra Andreeva knocked outWimbledon 2026 Highlights Day 3: French Open champion Mirra Andreeva has been knocked out after losing to Barbora Krejcikova in the second round. Novak Djokovic is in action against Stefanos Tsitsipas."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/marcelo-bielsa-uruguay-press-conference-2938352-2026-07-01",
-      "headline": "Uruguay did not want to learn: Bielsa bids goodbye with 100-min press conferenceMarcelo Bielsa signed off as Uruguay head coach with a brutally honest assessment of his tenure, saying his ideas never resonated with the squad as he reflected on the team's group-stage exit from the FIFA World Cup."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shreyas-iyer-india-t20i-captaincy-no-surprise-england-series-2938232-2026-07-01",
-      "headline": "T20I captaincy was no surprise, it is not outlandish: Shreyas IyerSpeaking to the BCCI on the eve of India's T20I series in England, Shreyas Iyer said he was not surprised when the job came to him. Iyer replaced T20 World Cup-winning captain Suryakumar Yadav."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/kylian-mbappe-didier-deschamps-hug-france-vs-sweden-fifa-2938230-2026-07-01",
-      "headline": "The Kylian Mbappe magic that made France's bereaved coach Deschamps smileKylian Mbappe's first instinct after scoring for France was not to celebrate with the crowd, but to run to Didier Deschamps. The emotional moment came just four days after the France coach returned to the World Cup camp following his mother's funeral."
     }
   ],
   "education": [
