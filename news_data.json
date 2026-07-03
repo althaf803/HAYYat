@@ -2,6 +2,31 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/hcltech-shares-rise-ai-fortune-50-company-deal-after-1-14-billion-lifts-indian-it-stocks-2939621-2026-07-03",
+      "headline": "AI mega deal: Why HCLTech shares jump nearly 6% today?At around 11 am, HCLTech was trading nearly 6% higher. The rally also helped lift the broader Nifty IT index for the second straight session, even as AI-heavy markets in South Korea and Taiwan witnessed a sharp selloff."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/air-india-cuts-fuel-surcharge-on-north-america-europe-uk-flights-as-oil-prices-ease-2939573-2026-07-03",
+      "headline": "Air India cuts fuel surcharge on North America, Europe flights as oil easesAir India has reduced temporary fuel surcharges on select long-haul routes from July 1. The move follows easing oil prices after the West Asia conflict had pushed up operating costs."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-400-points-higher-nifty-above-24300-hcltech-up-it-stocks-gain-2939561-2026-07-03",
+      "headline": "Sensex opens 400 points higher, Nifty above 24,300; HCLTech up 4%The BSE Sensex rose 507 points to 78,009.37, while the NSE Nifty50 gained nearly 170 points to trade at 24,346.25 in early trading."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-portal-down-reopen-july-3-pf-claims-passbook-services-restored-2939554-2026-07-03",
+      "headline": "Is the EPFO portal working today? Here's what PF subscribers should knowEPFO has said member and employer services are expected to resume from July 3 after another maintenance extension. The prolonged upgrade has delayed PF claims, passbook access and compliance tasks for nearly a week."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/form-16-zero-tax-itr-filing-incometax-return-section-87a-high-value-transactions-2939540-2026-07-03",
+      "headline": "Zero tax in Form 16? You may still have to file an ITR. Here's whyEven if your employer has deducted no income tax because you qualify for the rebate under Section 87A, you may still be legally required to file an ITR in several situations."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/epf-scheme-2026-what-employees-and-employers-need-to-know-2939256-2026-07-02",
       "headline": "EPF Scheme 2026: What employees and employers need to knowWith around eight crore active EPFO subscribers, the government hopes the updated scheme will make provident fund management simpler, more efficient and better suited to a digital-first workplace."
     },
@@ -38,7 +63,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/new-epf-scheme-2026-mandatory-pf-contribution-capped-at-rs-1800-heres-whats-new-2938866-2026-07-02",
-      "headline": "EPFO new rule: PF contribution above Rs 1,800 now voluntary; what it means for youThe updated rules are expected to make the EPF system simpler, more digital and easier to use for nearly 8 crore active EPFO subscribers. The new scheme came into effect on June 29 after it was published in the Gazette, replacing the long-standing EPF Scheme, 1952."
+      "headline": "EPFO new rule: PF contribution above Rs 1,800 now voluntary; what it meansThe updated rules are expected to make the EPF system simpler, more digital and easier to use for nearly 8 crore active EPFO subscribers. The new scheme came into effect on June 29 after it was published in the Gazette, replacing the long-standing EPF Scheme, 1952."
     },
     {
       "sentiment": "positive",
@@ -74,34 +99,54 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/personal-finance/story/ppf-nsc-scss-interest-rates-for-july-september-2026-declared-has-anything-changed-2938417-2026-07-01",
       "headline": "PPF, NSC, SCSS interest rates for July-September 2026 declared: Has anything changed?The Senior Citizen Savings Scheme (SCSS) and Sukanya Samriddhi Yojana (SSY) will continue to offer 8.2%, the highest among the major small savings schemes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/indian-women-are-taking-charge-of-their-money-heres-how-they-are-investing-2938166-2026-07-01",
-      "headline": "Indian women are taking charge of their money. Here's how they are investingThe image of women as only careful savers is fast changing. Today, more Indian women are investing, exploring digital platforms and taking control of their financial future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-extends-online-service-outage-till-july-2-what-does-it-mean-for-members-2938248-2026-07-01",
-      "headline": "EPFO extends online service outage till July 2: What does it mean for members?EPAs part of the upgrade, members will not be able to submit fresh claims through the EPFO portal during the maintenance period. The organisation has also temporarily stopped the processing of claims while the migration work is underway."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-444-points-higher-nifty-tops-24000-eternal-up-fmcg-gain-it-loss-2938246-2026-07-01",
-      "headline": "Sensex rises over 440 points, Nifty closes above 24,000; IT stocks cap gainsFinancial, auto and FMCG stocks powered the rally, while weakness in IT shares and concerns over a weak monsoon kept investors cautious."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/ai-risk-cyber-threats-rbi-banks-ransomware-financial-stability-report-mythos-2938195-2026-07-01",
-      "headline": "RBI's latest worry isn't inflation. It's artificial intelligenceArtificial intelligence is no longer just transforming banking\u2014it is emerging as one of the biggest threats to the financial system. In its latest Financial Stability Report, the RBI has warned that AI-powered cyberattacks, dependence on common AI platforms and growing technology risks could pose fresh challenges for banks and financial institutions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indigo-launches-budget-friendly-lite-fare-for-passengers-travelling-light-travel-starts-july-15-2938123-2026-07-01",
-      "headline": "IndiGo's new budget-friendly 'Lite' fare for cabin baggage flyers takes off July 15According to the airline, the fare is designed for passengers travelling with only cabin baggage. By paying only for the services they use, customers can have greater control over their travel costs."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/pritam-and-pedro-review-arshad-warsi-vir-hirani-cyber-crime-rajkumar-hirani-jiohotstar-debut-2939587-2026-07-03",
+      "headline": "Pritam and Pedro review: A refreshing break from dark, high-stakes thrillersRelease Date:Fri Jul 03, 2026 Pritam and Pedro series review: The series, featuring Arshad Warsi and Vir Hirani, pairs a cyber-savvy young man with an old-school officer on a kidnapping case. The JioHotstar series is a light-hearted buddy-cop drama set in Goa, blending simple cyber crime with humour and heartfelt moments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/alpha-x-review-alia-bhatt-and-sharvari-impress-but-the-story-divides-audiences-2939611-2026-07-03",
+      "headline": "Alpha X review: Alia Bhatt and Sharvari impress, but the story divides audiences Alpha X review: The first audience verdict on Alia Bhatt and Sharvari's spy thriller is out. See why the film is generating buzz across social media."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-travis-kelce-invite-harry-styles-to-wedding-but-he-wont-attend-2939580-2026-07-03",
+      "headline": "Did Taylor Swift invite ex-boyfriend Harry Styles to her wedding? What we know Taylor Swift and Travis Kelce reportedly invited Swift's ex-boyfriend, Harry Styles, to their New York wedding celebrations. The duo dated between 2012 and early 2013."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/can-alia-bhatt-sharvaris-alpha-reset-the-blueprint-for-the-spy-universe-2939161-2026-07-03",
+      "headline": "Alpha vs Dhurandhar: The battle for India's new spy benchmark Ranveer Singh's Dhurandhar redefined Indian spy cinema with gritty realism. Can Alia Bhatt and Sharvari's Alpha evolve the YRF Spy Universe beyond spectacle?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/hrithik-roshan-sussanne-khan-divorce-farah-khan-ali-denies-rs-400-crore-alimony-claim-2939558-2026-07-03",
+      "headline": "Did Hrithik Roshan pay Rs 400 crore in alimony to Sussanne? Her sister breaks silence Jewellery designer Farah Khan Ali has addressed reports that her sister, Sussanne Khan, sought or received Rs 400 crore in alimony from Hrithik Roshan. She said the divorce was amicable and that the former couple continue to share a warm bond with both families."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-travis-kelce-donate-26-million-to-charities-ahead-of-msg-wedding-2939533-2026-07-03",
+      "headline": "Secret wedding wasn't all, Taylor Swift-Travis Kelce donate $26 million to charity Taylor Swift and Travis Kelce have donated $26 million to 20 charities ahead of their grand wedding celebrations at New York's Madison Square Garden on Friday. However, reports also claim that the couple have married in a private ceremony in Nashville, Swift's hometown."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/anmol-bishnoi-seeks-surrender-in-salman-khan-firing-case-mumbai-mcoca-court-2939534-2026-07-03",
+      "headline": "Jailed Anmol Bishnoi seeks to surrender before court in Salman Khan firing case Anmol Bishnoi, the brother of jailed gangster Lawrence Bishnoi, has moved a special MCOCA court in Mumbai seeking permission to surrender in the Salman Khan house firing case, saying he wishes to voluntarily join the judicial proceedings \"in the interest of a fair trial and justice.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/baby-do-die-do-review-huma-qureshi-old-school-revenge-thriller-2939518-2026-07-03",
+      "headline": "Baby Do Die Do review: Huma Qureshi powers this pulpy revenge thriller with styleRelease Date:Fri Jul 03, 2026 Baby Do Die Do review: Baby Karmarkar, a deaf and mute contract killer, hunts her sister's murderers in a pulpy revenge saga. Huma Qureshi anchors the film as it blends old-school Bollywood excess with confident storytelling."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-seeks-blessings-ahead-of-july-5-wedding-with-gauri-spratt-2939519-2026-07-03",
+      "headline": "Aamir Khan seeks blessings ahead of July 5 wedding with Gauri Spratt Addressing the media ahead of his wedding, Aamir Khan confirmed that he will marry Gauri Spratt on July 5 in an intimate ceremony at his Mumbai home. The actor said only close family and friends will attend the celebration ."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/jasmin-bhasin-terminal-ileitis-update-back-home-after-dubai-hospital-stay-2939509-2026-07-03",
@@ -110,7 +155,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-travis-kelce-have-married-in-intimate-ceremony-new-york-post-page-six-reports-2939491-2026-07-03",
-      "headline": "Taylor Swift, Travis Kelce already married, report says The pair exchanged vows in front of a 'tiny group of loved ones,' the New York Post's Page Six reported. The outlet did not say when or where the nuptials took place, though it noted Swift's private jet recently spent time in Nashville."
+      "headline": "Are Taylor Swift and Travis Kelce already married? Report says they are The pair exchanged vows in front of a 'tiny group of loved ones,' the New York Post's Page Six reported. The outlet did not say when or where the nuptials took place, though it noted Swift's private jet recently spent time in Nashville."
     },
     {
       "sentiment": "positive",
@@ -151,73 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/siya-goyal-case-sanjay-gupta-backlash-rhea-chakraborty-comparison-2939172-2026-07-02",
       "headline": "Sanjay Gupta compares Siya Goyal to Rhea Chakraborty, and internet is not having it Filmmaker Sanjay Gupta urged people not to put Siya Goyal through a media trial before the evidence is tested. His comparison with Rhea Chakraborty's experience drew a sharp online backlash as police investigated Ketan Agarwal's death as alleged murder."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/lock-upp-harshad-chopda-recalls-running-away-from-gay-man-as-sufi-motiwala-discusses-sexuality-2939011-2026-07-02",
-      "headline": "Harshad Chopda recalls running away from gay man as Sufi discusses sexuality A discussion on sexuality and identity in Lock Upp episode five prompted candid accounts from Sufi Motiwala, Dheeraj Dhoopar and Harshad Chopda. The exchange highlighted fear, family rejection and the stereotypes queer people continue to face."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/alpha-advance-booking-alia-bhatt-yrf-spy-universe-opening-box-office-2939001-2026-07-02",
-      "headline": "Alpha box office Day 1 prediction: Alia Bhatt's film set for Rs 7-8 crore opening Actor Alia Bhatt and Sharvari's Alpha is set for a theatrical release on July 3. The female-led spy thriller is set for a Rs 7-8 crore opening, according to the early advance booking trends."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/isakapatnam-review-aishwarya-rajesh-samuthirakani-crime-drama-is-familiar-flawed-but-engaging-2938961-2026-07-02",
-      "headline": "Isakapatnam review: Aishwarya Rajesh's crime drama is familiar, flawed but engagingRelease Date:Thu Jul 02, 2026 Isakapatnam review: Set against the backdrop of a coastal town, Isakapatnam is a grounded crime drama that thrives on power struggles, shifting loyalties and strong performances. It may not reinvent the genre, but it tells a familiar story with enough conviction to keep you hooked till the end."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/richa-chadha-defends-dia-mirza-after-avyaan-coconut-vendor-controversy-podcast-clip-trolling-2939036-2026-07-02",
-      "headline": "Richa Chadha tears into Dia Mirza trolls, says critics can 'bully a 5-year-old' Richa Chadha defended Dia Mirza after a podcast clip about her son Avyaan triggered online trolling. Her response shifted attention to the backlash, the criticism of a five-year-old, and Dia's environmental advocacy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-travis-kelce-new-york-wedding-america-royal-moment-2938612-2026-07-02",
-      "headline": "Why Taylor Swift-Travis Kelce's New York wedding is America's royal moment Taylor Swift and Travis Kelce's reported New York wedding is shaping up to be America's biggest celebrity event. From the rumoured Madison Square Garden venue to the star-studded guest list, here's everything we know."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/stebin-ben-weighs-in-on-kriti-sanon-wedding-speculation-and-kabir-bahia-rumours-2938984-2026-07-02",
-      "headline": "Stebin Ben weighs in on Kriti Sanon's wedding speculation and Kabir Bahia rumours Stebin Ben has addressed the ongoing speculation around Kriti Sanon's marriage amid dating rumours with Kabir Bahia. His comments offer a fresh perspective on the actor's personal life and why there should be no rush."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-priety-and-abhirami-new-faces-of-female-action-in-south-cinema-maa-inti-bangaaram-blast-2938365-2026-07-02",
-      "headline": "The new face of female action in South cinema: Samantha, Priety and Abhirami What makes Maa Inti Bangaaram and Blast stand out isn't that women are performing the action, but that they do so without sacrificing character, emotion or believability."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/project-hail-mary-ott-release-when-and-where-to-watch-ryan-gosling-sci-fi-film-india-release-2938944-2026-07-02",
-      "headline": "Project Hail Mary OTT release: When and where to watch Ryan Gosling's sci-fi film Amazon MGM Studios has announced that Project Hail Mary will premiere on Prime Video on 3 July and released a new clip. The Ryan Gosling-led adaptation follows Ryland Grace as he tries to solve the mystery behind the dying sun, with an unexpected friendship reshaping the mission."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-leak-1-2-crore-watched-vijay-film-before-cbfc-certification-2938937-2026-07-02",
-      "headline": "Jana Nayagan leak case: 1.2 crore watched Vijay film illegally, police tells court Chennai police told the Madras High Court that a leaked copy of Vijay's Jana Nayagan was watched by 1.2 crore people before certification and release. The submission came as the court rejected bail for two accused in the Jana Nayagan leak case."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/meghalaya-honeymoon-murder-accused-sonam-raghuvanshi-to-remain-out-on-bail-as-supreme-court-issues-notice-2939638-2026-07-03",
+      "headline": "SC says Meghalaya honeymoon murder accused will remain on bail as she's already outSupreme Court said the allegations against Sonam Raghuvanshi were \"quite serious\" and agreed to examine the Meghalaya Police's challenge to the bail order in detail on Thursday. However, after being informed that Sonam had already been released, the bench said it did not wish to interfere at this stage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-internal-crisis-military-india-border-former-singapore-envoy-2939606-2026-07-03",
+      "headline": "Ex-Singapore envoy's reality check to Pak: Diplomacy won't feed your peopleIn an unsparing assessment of Pakistan, former Singapore envoy Bilahari Kausikan said the diplomatic gains by Pakistan will do little to address the country's economic crisis. He also said Pakistan's problem is not India, but its politicians and the military."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-croatia-vs-portugal-gvardiol-var-goal-disallowed-explained-2939547-2026-07-03",
+      "headline": "Were Croatia robbed? Why VAR disallowed dramatic equaliser vs PortugalFIFA World Cup: Croatia's campaign ended in agony after a dramatic stoppage-time equaliser against Portugal was ruled out following a VAR review in their Round of 32 clash on Thursday."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-warned-middle-east-iran-alleged-israeli-assassination-plot-2939511-2026-07-03",
-      "headline": "US warned Iran of alleged Israeli plot to kill top ceasefire negotiatorsThe US reportedly asked Middle Eastern countries to warn Iran about possible Israeli assassination attempts targeting senior officials, fearing such a move could derail the ceasefire talks that got underway in early April."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-portugal-vs-croatia-goancalo-ramos-winner-match-report-2939510-2026-07-03",
-      "headline": "Cristiano Ronaldo's World Cup dream lives on after Portugal survive CroatiaFIFA World Cup 2026: Portugal came from behind to beat Croatia 2-1 in Toronto, with Cristiano Ronaldo scoring from the spot and Goncalo Ramos heading a stoppage-time winner. The result sends Portugal into a Round of 16 clash with Spain and leaves Roberto Martinez weighing a major selection call."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/mojtaba-khamenei-wont-attend-fathers-funeral-due-to-security-risks-iran-supreme-leaders-representative-2939230-2026-07-02",
-      "headline": "Mojtaba Khamenei won't attend father's funeral: Iran Supreme Leader's aideIn an exclusive interview with India Today, Ayatollah Hakim Elahi said the decision was driven by security concerns as tensions with Israel remain high ahead of the state funeral."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/tamil-nadu-vijay-tvk-dmk-poaching-topple-government-attempt-2939373-2026-07-03",
-      "headline": "Vijay's TVK formed govt through defections. It now cries foul over poaching bidAfter forming its government with the support of defectors and former DMK allies, Vijay's party has stirred the political circles in Tamil Nadu by claiming a bid to topple its barely two-month-old government. The developments show the fragility of the political arithmetic in Tamil Nadu."
+      "headline": "US warned Iran of possible Israeli plot to kill top ceasefire negotiatorsThe US reportedly asked Middle Eastern countries to warn Iran about possible Israeli assassination attempts targeting senior officials, fearing such a move could derail ceasefire talks that got underway in early April."
     },
     {
       "sentiment": "positive",
@@ -225,89 +225,74 @@
       "headline": "Akbar or Maharana Pratap, who really won Haldighati? A relook amid Iran-US warIt is commonly accepted that Akbar won the Battle of Haldighati. But did Maharana Pratap win the war? A fresh reading of the 450-year-old battle amid US President Donald Trump's repeated claims that the US won the war against Iran."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/us-iran-peace-talks-trump-says-tehran-has-agreed-to-just-about-everything-we-need-2939500-2026-07-03",
-      "headline": "Iran has agreed to just about everything we need in talks, claims TrumpThe remarks came roughly a day after the US and Iran concluded a round of indirect talks in the Qatari capital of Doha with no sign they had made headway toward a lasting peace, focusing instead on issues that they said had been resolved when an interim agreement was announced two weeks ago."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/technology/story/after-whatsapp-govt-sends-notice-to-telegram-signal-over-username-features-amid-fraud-concerns-2939376-2026-07-02",
-      "headline": "After WhatsApp, govt sends notice to Telegram, Signal over username featuresThe government has sought explanations from Telegram and Signal on how they are addressing risks related to fraud, impersonation and other forms of online abuse associated with usernames."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/uk-news-british-woman-2007-india-trip-neurocysticercosis-38-parasites-brain-pork-tapeworm-infection-2938966-2026-07-02",
-      "headline": "Got 38 parasites in brain after India visit, says UK woman. 3 facts and a questionA British woman claims that a 2007 trip to India left her with 38 parasites in her brain after she contracted neurocysticercosis, a rare disease caused by the pork tapeworm. Here are three key facts about how the infection spreads, and whether her India visit can really be identified as the source."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-tears-diogo-jota-tribute-portugal-vs-croatia-world-cup-2939508-2026-07-03",
-      "headline": "Ronaldo in tears wearing No. 21 as Portugal honour Jota with epic win vs CroatiaCristiano Ronaldo wore Diogo Jota's No. 21 shirt and left the pitch in tears after Portugal's dramatic 2-1 win over Croatia on Thursday, as the national team paid an emotional tribute to their late teammate on the first anniversary of his death."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/alpha-movie-release-and-review-live-can-alia-bhatt-sharvari-redefine-the-spy-universe-2939502-2026-07-03",
-      "headline": "Alpha Movie Release and Review Live: Can Alia, Sharvari crack the mission?Alpha Movie Release and Review Live: Countdown over, mission on Alpha, starring Alia Bhatt and Sharvari, is finally in theatres, and the internet is ready with its verdict. Will this be the next big win for YRF Spy Universe?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/champat-rai-indicates-exit-as-sit-questions-trust-officials-opposition-hits-out-2939483-2026-07-03",
-      "headline": "Champat Rai hints at stepping aside as SIT probe, opposition heat growThe SIT again questioned Champat Rai, Anil Mishra and Gopal Rao as the Ram Temple donation probe widened in Ayodhya. The scrutiny has intensified ahead of the July 6 trust meeting amid fresh allegations and opposition demands for accountability."
+      "headline": "Live: Fans go wild over Hrithik Roshan's cameoAlpha Movie Release and Review Live: The film starring Alia Bhatt, Sharvari, Bobby Deol and Anil Kapoor, has hit theatres, and fans are already flooding social media with their first reactions. While Alia and Sharvari's action-packed performances are winning praise, Bobby Deol's intense act is also earning applause."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/iitian-chooses-peace-over-pay-rejects-rs-32-lpa-gurgaon-job-to-stay-in-bengaluru-educ-2938851-2026-07-02",
-      "headline": "IITian chooses peace over pay, rejects Rs 32 LPA Gurgaon job to stay in BengaluruA data scientist, who graduated from IIT Roorkee, has gone viral after rejecting Rs 32 lakh per annum job offer in Gurugram so that she could remain in Bengaluru. She cited safety, peace of mind and quality of life behind her decision, which has sparked a wider debate on what truly defines a successful career."
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-police-makes-first-arrest-in-capgemini-daycare-toddler-abuse-case-2939588-2026-07-03",
+      "headline": "Bengaluru Police makes first arrest in Capgemini daycare toddler abuse caseViral videos showed toddlers being forced into a washing machine drum, sprayed with water, and locked in bathrooms at Capgemini's on-campus daycare centre in Bengaluru, triggering massive outrage and police action."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-travis-kelce-have-married-in-intimate-ceremony-new-york-post-page-six-reports-2939491-2026-07-03",
-      "headline": "Taylor Swift, Travis Kelce already married, report saysThe pair exchanged vows in front of a 'tiny group of loved ones,' the New York Post's Page Six reported. The outlet did not say when or where the nuptials took place, though it noted Swift's private jet recently spent time in Nashville."
+      "url": "https://www.indiatoday.in/science/story/mumbai-in-rain-crosshairs-satellite-captures-humongous-clouds-shrouding-maharashtra-2939604-2026-07-03",
+      "headline": "Mumbai rain: Satellite captures humongous cloud build-up over MaharashtraSatellite images showed a massive rain-bearing cloud mass advancing from the Arabian Sea towards Maharashtra on Friday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/monsoon-has-almost-covered-india-then-why-does-the-rain-deficit-remain-high-2939138-2026-07-03",
-      "headline": "Monsoon has almost covered India: Why is the rain deficit still high?The southwest monsoon has reached almost all of India, but rainfall remains sharply below normal. The gap has raised concern over kharif sowing and the wider impact on reservoirs and power generation."
+      "url": "https://www.indiatoday.in/india/story/kaushambi-lpg-tanker-fire-cctv-shows-crash-near-sihori-toll-plaza-four-dead-2939605-2026-07-03",
+      "headline": "Video: LPG tanker erupts into fireball after crash at UP toll plaza; 4 deadAn LPG tanker travelling from Kanpur to Varanasi crashed into a divider and caught fire at a toll plaza in Uttar Pradesh's Kaushambi district. CCTV footage of the incident surfaced as the death toll rose to four while two toll workers remain hospitalised."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-spain-vs-austria-oyarzabal-porro-goal-last-16-2939488-2026-07-03",
-      "headline": "Spain too good for Austria, advance to last 16 with easeFIFA World Cup 2026: Spain cruised into the Round of 16 with a dominant 3-0 victory over Austria, as Mikel Oyarzabal scored twice and Pedro Porro added his first international goal. Luis de la Fuente's side controlled the contest from start to finish and will now face either Portugal or Croatia in the next round."
+      "url": "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-hotel-death-renuka-farooq-police-probe-suicide-murder-2939563-2026-07-03",
+      "headline": "Woman, 26, checks into Hyderabad hotel with man, found dead next morningA 26-year-old woman was found dead in a Hyderabad hotel room after checking in with a man. Her family has alleged murder, while police are examining all angles."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/venezuela-earthquakes-security-guard-rescued-alive-after-eight-days-la-guaira-2939569-2026-07-03",
+      "headline": "Venezuela quake miracle: Man buried for 8 days rescued after 100-hour missionAfter being trapped beneath a collapsed shopping centre for eight days, security guard Hernan Alberto Gil Flores was pulled out alive by rescuers, offering a rare glimmer of hope amid Venezuela's earthquake devastation and growing criticism of the government's response."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/bombay-high-court-says-citizen-cannot-be-externed-for-protesting-against-govt-2939493-2026-07-03",
+      "headline": "Can't exile citizens for anti-govt protest: High Court junks Mumbai Police orderThe Bombay High Court scrapped a Mumbai Police order that barred a political activist from entering the city. The court held that the activist's protests against the government could not justify such a restriction."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/baby-do-die-do-review-huma-qureshi-old-school-revenge-thriller-2939518-2026-07-03",
+      "headline": "Baby Do Die Do review: Huma Qureshi powers this pulpy revenge thriller with styleRelease Date:Fri Jul 03, 2026Baby Do Die Do review: Baby Karmarkar, a deaf and mute contract killer, hunts her sister's murderers in a pulpy revenge saga. Huma Qureshi anchors the film as it blends old-school Bollywood excess with confident storytelling."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/e-rickshaw-hack-ujjain-suspect-detained-duping-drivers-mobile-app-madhya-pradesh-2939444-2026-07-03",
-      "headline": "Men hack e-rickshaws with Bluetooth-based app, then charge drivers to fix themPolice in Ujjain have detained an 18-year-old suspect in a case involving e-rickshaws allegedly disrupted through a mobile app. The probe now centres on technical evidence, CCTV footage and warnings to drivers against paying unknown helpers."
+      "headline": "Ujjain: Men hack e-rickshaws with Bluetooth app, then charge drivers to fix themPolice in Ujjain have detained an 18-year-old suspect in a case involving e-rickshaws allegedly disrupted through a mobile app. The probe now centres on technical evidence, CCTV footage and warnings to drivers against paying unknown helpers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/video/watch-japanese-pm-sanae-takaichi-plays-santoor-at-delhi-cultural-event-2939345-2026-07-02",
-      "headline": "Watch: At PM Modi's request, Japanese PM plays santoor at Delhi cultural eventJapanese Prime Minister Sanae Takaichi embraced India's rich cultural heritage by trying her hand at the santoor during a cultural luncheon hosted by Prime Minister Narendra Modi in New Delhi."
+      "url": "https://www.indiatoday.in/sports/badminton/story/badminton-new-scoring-system-india-2939562-2026-07-03",
+      "headline": "Goodbye 21 points: India racing ahead with badminton's new scoring systemThe Badminton Association of India has proactively fast-tracked the BWF's revolutionary 3x15 scoring system into its domestic circuit from July 2026, ensuring Indian shuttlers master the high-intensity format well before its 2027 global rollout."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-news-historic-125-year-old-gurdwara-demolished-pakistan-punjab-lahore-mea-reaction-2939213-2026-07-02",
-      "headline": "125-year-old gurdwara demolished in Pakistan; distressing, says IndiaIndia has condemned the demolition of a historic Sikh shrine in Pakistan as a deeply distressing act of vandalism. Sikh organisations and political leaders have demanded accountability and restoration of the gurdwara, and stronger protection for religious minorities."
+      "url": "https://www.indiatoday.in/opinion/story/mumbai-monsoon-news-bmc-infrastructure-flooding-chaos-why-mumbaikar-death-accident-2938973-2026-07-03",
+      "headline": "As a Mumbaikar, I am glad I am away from Bambai ki baarish this yearThe romance of Bambai ki baarish fades quickly when every spell of rain brings deaths, flooded roads, and misery in forms Mumbaikars have accepted to live with. A Mumbaikar explains why he's relieved to be away from Mumbai this monsoon."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-shares-ai-video-of-him-as-doctor-diagnosing-trump-derangement-syndrome-mocks-celebrity-critics-2939474-2026-07-03",
-      "headline": "Trump posts AI video of him as doctor treating critics' 'derangement syndrome'Donald Trump has shared an AI-generated video showing himself as 'Dr. Trump' treating celebrity critics for what he calls 'Trump derangement syndrome'. The clip extends his recent use of AI imagery and reprises a phrase long used by him and his supporters against critics."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pojk-protests-jaac-leader-sardar-aman-khan-claims-pakistan-army-armed-kashmiris-2939347-2026-07-02",
-      "headline": "Pak Army gave guns to Kashmiris, call us terrorists: POK leader as protests spiralPOK protest leader Sardar Aman Khan accused Islamabad of hypocrisy for labelling activists as terrorists, as anti-government protests rage in the region."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/can-alia-bhatt-sharvaris-alpha-reset-the-blueprint-for-the-spy-universe-2939161-2026-07-03",
+      "headline": "Alpha vs Dhurandhar: The battle for India's new spy benchmarkRanveer Singh's Dhurandhar redefined Indian spy cinema with gritty realism. Can Alia Bhatt and Sharvari's Alpha evolve the YRF Spy Universe beyond spectacle?"
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/goa-congress-split-rebels-propose-goa-congress-party-after-girish-chodankar-appointment-2939514-2026-07-03",
-      "headline": "Split in Goa Congress? New state chief calls it BJP's game plan to divide votesA public notice to register the Goa Congress Party has sharpened dissent within the Goa Congress after Girish Chodankar's appointment. The Congress said that the move is a BJP-backed attempt to split secular votes, even as Chodankar denies any split."
+      "url": "https://www.indiatoday.in/india/story/tamil-nadu-vijay-tvk-dmk-poaching-topple-government-attempt-2939373-2026-07-03",
+      "headline": "Vijay formed govt through defections. Now TVK accuses rivals of poaching MLAsAfter forming its government with the support of defectors, Vijay's party has stirred political circles in Tamil Nadu by claiming a bid to topple its barely two-month-old government. The developments show the fragility of the political arithmetic in Tamil Nadu."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/ahmedabad-rape-case-vatva-man-held-for-allegedly-assaulting-13-year-old-neighbour-2939513-2026-07-03",
-      "headline": "Gujarat man asks 13-year-old to prepare tea for him at his house, rapes herImtiyaz Sheikh, who resided nearby, reportedly requested the girl's mother that she send her daughter to prepare tea for him, prompting the unsuspecting mother to allow the minor to go to the neighbour's house."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/mojtaba-khamenei-wont-attend-fathers-funeral-due-to-security-risks-iran-supreme-leaders-representative-2939230-2026-07-02",
+      "headline": "Mojtaba Khamenei won't attend father's funeral: Iran Supreme Leader's aideIn an exclusive interview with India Today, Ayatollah Hakim Elahi said the decision was driven by security concerns as tensions with Israel remain high ahead of the state funeral."
     },
     {
       "sentiment": "positive",
@@ -316,15 +301,55 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/polish-woman-questions-why-europe-heatwave-gets-compassion-but-india-does-not-2938133-2026-07-01",
-      "headline": "Polish woman questions why Europe heatwave gets compassion but India does notAgnieszka Hada\u0142a, a Polish woman based in India, has questioned global media's contrasting treatment of heatwave crises in Europe and India."
+      "url": "https://www.indiatoday.in/india/video/watch-japanese-pm-sanae-takaichi-plays-santoor-at-delhi-cultural-event-2939345-2026-07-02",
+      "headline": "Watch: At PM Modi's request, Japanese PM plays santoor at Delhi cultural eventJapanese Prime Minister Sanae Takaichi embraced India's rich cultural heritage by trying her hand at the santoor during a cultural luncheon hosted by Prime Minister Narendra Modi in New Delhi."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/story/iitian-chooses-peace-over-pay-rejects-rs-32-lpa-gurgaon-job-to-stay-in-bengaluru-educ-2938851-2026-07-02",
+      "headline": "IITian chooses peace over pay, rejects Rs 32 LPA Gurgaon job to stay in BengaluruA data scientist, who graduated from IIT Roorkee, has gone viral after rejecting Rs 32 lakh per annum job offer in Gurugram so that she could remain in Bengaluru. She cited safety, peace of mind and quality of life behind her decision, which has sparked a wider debate on what truly defines a successful career."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/uk-news-british-woman-2007-india-trip-neurocysticercosis-38-parasites-brain-pork-tapeworm-infection-2938966-2026-07-02",
+      "headline": "Got 38 parasites in brain after India visit, says UK woman. 3 facts and a questionA British woman claims that a 2007 trip to India left her with 38 parasites in her brain after she contracted neurocysticercosis, a rare disease caused by the pork tapeworm. Here are three key facts about how the infection spreads, and whether her India visit can really be identified as the source."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/air-india-cuts-fuel-surcharge-on-north-america-europe-uk-flights-as-oil-prices-ease-2939573-2026-07-03",
+      "headline": "Air India cuts fuel surcharge on North America, Europe flights as oil easesAir India has reduced temporary fuel surcharges on select long-haul routes from July 1. The move follows easing oil prices after the West Asia conflict had pushed up operating costs."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/julian-nagelsmann-resigns-germany-coach-klopp-favourite-2939636-2026-07-03",
+      "headline": "Nagelsmann quits Germany job after World Cup debacle, Klopp favourite to take over Julian Nagelsmann has stepped down as Germany's head coach after the four-time world champions crashed out of the FIFA World Cup 2026 in the Round of 32, ending his nearly three-year tenure in charge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/badminton-new-scoring-system-india-2939562-2026-07-03",
+      "headline": "Goodbye 21 points: India racing ahead with badminton's new scoring system The Badminton Association of India has proactively fast-tracked the BWF's revolutionary 3x15 scoring system into its domestic circuit from July 2026, ensuring Indian shuttlers master the high-intensity format well before its 2027 global rollout."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-day-5-schedule-order-of-play-djokovic-sinner-osaka-2939590-2026-07-03",
+      "headline": "Wimbledon Day 5 order of play: Djokovic, Osaka headline third-round action The third round of Wimbledon begins on Friday, July 3, with Novak Djokovic, Naomi Osaka and Aryna Sabalenka leading the day's action, while defending champion Jannik Sinner is set for a surprise switch from Centre Court to No. 1 Court for his third-round clash."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-croatia-vs-portugal-gvardiol-var-goal-disallowed-explained-2939547-2026-07-03",
+      "headline": "Were Croatia robbed? Why VAR disallowed dramatic equaliser vs Portugal FIFA World Cup: Croatia's campaign ended in agony after a dramatic stoppage-time equaliser against Portugal was ruled out following a VAR review in their Round of 32 clash on Thursday."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/portugal-vs-croatia-ronaldo-consoles-modric-late-var-drama-world-cup-2939523-2026-07-03",
+      "headline": "Ronaldo consoles Modric as Portugal knock Croatia out in late VAR drama FIFA World Cup: Cristiano Ronaldo consoled a tearful Luka Modric after Portugal edged Croatia 2-1 in a dramatic Round of 32 clash on Thursday, ending the Croatian captain's campaign in heartbreaking fashion."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/switzerland-vs-algeria-live-fifa-world-cup-score-round-of-32-updates-2939517-2026-07-03",
-      "headline": "Switzerland vs Algeria Live: Mahrez leads Algeria's charge vs Swiss Switzerland (SUI) vs Algeria (ALG) Live, FIFA World Cup 2026: Switzerland will come up against a familiar face in the FIFA World Cup Round of 32 on Thursday, as former coach Vladimir Petkovic takes charge of Algeria. Petkovic, who enjoyed a successful spell with Switzerland, will now look to knock out the team he once led in an emotional reunion."
+      "headline": "SUI 2-0 ALG at Full Time: Embolo, Ndoye score as the Swiss reach R16 Switzerland (SUI) vs Algeria (ALG) Highlights, FIFA World Cup 2026: A clinical Switzerland team go through to the Round of 16 with a 2-0 win over Algeria. Embolo and Ndoye score in either half as the Swiss march on to the next knockout round of the World Cup."
     },
     {
       "sentiment": "positive",
@@ -354,27 +379,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-women-vs-south-africa-t20-world-cup-semi-final-sciver-brunt-2939489-2026-07-03",
-      "headline": "England Women bury South Africa ghosts, set up blockbuster final vs Australia Women's T20 World Cup, ENGW vs SAW: England beat South Africa by 40 runs and set up a final with Australia on Sunday at the iconic Lord's Cricket Ground in London."
+      "headline": "England Women bury South Africa ghosts, set up blockbuster final vs AustraliaWomen's T20 World Cup, ENGW vs SAW: England beat South Africa by 40 runs and set up a final with Australia on Sunday at the iconic Lord's Cricket Ground in London."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/elena-rybakina-wimbledon-2026-world-number-1-race-caty-mcnally-2939484-2026-07-03",
-      "headline": "Elena Rybakina sends World No.1 warning, but refuses to get carried away Elena Rybakina played down the World No. 1 race, saying her focus is solely on improving and winning matches at Wimbledon. The Australian Open champion could overtake Aryna Sabalenka with a deep run at the All England Club."
+      "headline": "Elena Rybakina sends World No.1 warning, but refuses to get carried awayElena Rybakina played down the World No. 1 race, saying her focus is solely on improving and winning matches at Wimbledon. The Australian Open champion could overtake Aryna Sabalenka with a deep run at the All England Club."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-2026-alexander-zverev-elena-rybakina-reach-third-round-dominant-wins-2939478-2026-07-03",
-      "headline": "Alexander Zverev, Elena Rybakina ease into Round 3 with clinical displays French Open champion Alexander Zverev and former Wimbledon winner Elena Rybakina sent out strong title statements with dominant second-round wins. Both stars advanced in straight sets, showcasing the form that makes them leading contenders at the All England Club."
+      "headline": "Alexander Zverev, Elena Rybakina ease into Round 3 with clinical displaysFrench Open champion Alexander Zverev and former Wimbledon winner Elena Rybakina sent out strong title statements with dominant second-round wins. Both stars advanced in straight sets, showcasing the form that makes them leading contenders at the All England Club."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/iga-swiatek-vs-alexandra-eala-wimbledon-third-round-grass-challenge-2939427-2026-07-02",
-      "headline": "Iga Swiatek braces for tricky grass test against high-flying Alexandra Eala Defending champion Iga Swiatek is expecting a stern third-round test against Alexandra Eala at Wimbledon, with their head-to-head locked at 1-1 and the Pole describing the Filipina's grass-court game as tricky."
+      "headline": "Iga Swiatek braces for tricky grass test against high-flying Alexandra EalaDefending champion Iga Swiatek is expecting a stern third-round test against Alexandra Eala at Wimbledon, with their head-to-head locked at 1-1 and the Pole describing the Filipina's grass-court game as tricky."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/spain-vs-austria-live-score-fifa-world-cup-2026-updates-round-of-32-knockout-2939421-2026-07-02",
-      "headline": "ESP 3\u20130 AUT Highlights: Spain too hot to handle for Austria Spain (ESP) vs Austria (AUT) Highlights, FIFA World Cup: (ESP 3\u20130 AUT) Spain underlined their title credentials with a dominant 3-0 win over Austria, powered by Mikel Oyarzabal's brace and Pedro Porro's maiden international goal. Luis de la Fuente's side barely looked troubled as they booked their place in the World Cup Round of 16 in emphatic fashion."
+      "headline": "ESP 3\u20130 AUT Highlights: Spain too hot to handle for AustriaSpain (ESP) vs Austria (AUT) Highlights, FIFA World Cup: (ESP 3\u20130 AUT) Spain underlined their title credentials with a dominant 3-0 win over Austria, powered by Mikel Oyarzabal's brace and Pedro Porro's maiden international goal. Luis de la Fuente's side barely looked troubled as they booked their place in the World Cup Round of 16 in emphatic fashion."
     },
     {
       "sentiment": "positive",
@@ -450,31 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/novak-djokovic-defends-serena-williams-wimbledon-return-2938789-2026-07-02",
       "headline": "Djokovic defends Serena Williams's Wimbledon return: Just enjoy her greatnessNovak Djokovic has urged fans to celebrate Serena Williams's return to Wimbledon rather than rush to criticise her after the 44-year-old's comeback ended in a first-round defeat."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-south-africa-womens-t20-world-cup-semi-final-nat-sciver-brunt-fit-oval-clash-2938561-2026-07-02",
-      "headline": "England out to break South Africa curse with Nat Sciver-Brunt boost for semisWomen's T20 World Cup, ENG vs SA: England have lost their last two knockout matches against South Africa and will be eager to snap that streak when the two sides meet in the second semi-final at The Kennington Oval in London on Thursday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-debut-wait-pressure-sunil-gavaskar-2938773-2026-07-02",
-      "headline": "Sooryavanshi's wait for India debut will put him under more pressure: GavaskarBatting great Sunil Gavaskar believes delaying Vaibhav Sooryavanshi's senior India debut will only increase the pressure on the teenage opener, who was once again left out of the playing XI for the opening T20I against England on Wednesday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/usa-keep-world-cup-dream-alive-beat-bosnia-herzegovina-reach-last-16-2938768-2026-07-02",
-      "headline": "10-man USA keep dream alive, reach last 16 with win over Bosnia & HerzegovinaMalik Tillman spared the United States an anxious finish with a sublime late free-kick as the co-hosts defeated Bosnia and Herzegovina 2-0 on Wednesday to reach the World Cup Round of 16, despite playing the final stages with 10 men after Folarin Balogun's dismissal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/dr-congo-coach-sebastien-desabre-father-death-press-conference-england-loss-world-cup-2938759-2026-07-02",
-      "headline": "Heartbreaking moment as DR Congo coach learns of father's death after World Cup exitMoments after DR Congo's 1-2 defeat to England ended their historic World Cup run, coach Sebastien Desabre was informed of his father's death during the post-match press conference."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/thomas-tuchel-parents-children-england-vs-mexico-world-cup-2938755-2026-07-02",
-      "headline": "Thomas Tuchel urges parents to let children stay up for England's clash with MexicoEngland manager Thomas Tuchel may have slept through Mexico's victory over Ecuador, but after his side's dramatic 2-1 comeback win over DR Congo sealed a place in the World Cup Round of 16, he had a message for parents back home: let the children stay up to watch Sunday's showdown at the Azteca Stadium."
     }
   ],
   "education": [
