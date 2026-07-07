@@ -201,6 +201,11 @@
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-launches-strikes-on-iran-after-attacks-on-3-commercial-ships-in-strait-of-hormuz-2942956-2026-07-08",
+      "headline": "US launches strikes on Iran after attacks on 3 commercial ships in Strait of HormuzThe United States launched military strikes on Iran after accusing Tehran of attacking three commercial vessels in the Strait of Hormuz, while Iranian media reported multiple explosions in southern Iran. The escalation followed projectile attacks on three tankers in the strategic waterway."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-argentina-vs-egypt-report-epic-comeback-win-quarter-finals-2942932-2026-07-08",
       "headline": "Messi magic masks Argentina's flaws in epic comeback win over EgyptFIFA World Cup 2026: Argentina came from two goals down to beat Egypt 3-2 in Atlanta after Messi drove the fightback. The escape sent the holders into the quarter-finals but also exposed their reliance on the captain."
     },
@@ -215,11 +220,6 @@
       "headline": "US left with only nuke option: Tehran Deputy Mayor warns Trump over attacking IranResponding to a question on whether there were concerns about Israel or the US targeting the funeral procession, Hamidreza Gholamzadeh claimed both countries had considered disrupting the event but ultimately refrained."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/switzerland-vs-colombia-live-score-fifa-world-cup-round-of-16-updates-vancouver-rodriguez-xhaka-2942934-2026-07-08",
-      "headline": "SUI 0-0 COL Live: Swiss survive Colombia onslaught at half-timeSwitzerland vs Colombia Live, FIFA World Cup 2026: Switzerland have come alive. Fabian Rieder and Dan Ndoye both force saves from Camilo Vargas as the Swiss turn the tide after Colombia's bright start."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/gurugram/story/nh-48-road-cave-in-gurugram-traffic-jam-diversions-heavy-rain-north-india-weather-2942696-2026-07-07",
       "headline": "Watch: Road caves in on highway in Gurugram amid rain, triggers 10-km traffic jamA section of NH-48 caved in near Sunbeam company in Gurugram's Narsinghpur area. The collapse triggered a long jam from IFFCO Chowk to Narsinghpur and prompted a diversion advisory."
@@ -227,12 +227,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-live-score-quarterfinals-jannik-sinner-novak-djokovic-results-2942575-2026-07-07",
-      "headline": "QF live: Auger-Aliassime forces Novak Djokovic into 5th setWimbledon 2026: Novak Djokovic and Felix Auger-Aliassime are in action in the men's quarterfinal match. Djokovic is battling a calf injury, but has been able to hold up to the Canadian youngster. Both players have won two sets each and the game will now be decided by the fifth and final set of the match."
+      "headline": "QF live: Novak Djokovic defies the odds to beat Auger-AliassimeWimbledon 2026: Novak Djokovic and Felix Auger-Aliassime are in action in the men's quarterfinal match. Djokovic is battling a calf injury, but has been able to hold up to the Canadian youngster. Both players have won two sets each and the game will now be decided by the fifth and final set of the match."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/pakistan-cargo-plane-missing-k2-airways-boeing-737-loses-contact-near-karachi-2942954-2026-07-08",
-      "headline": "Pak cargo plane with five on board loses contact near Karachi after tech glitchA Pakistan-registered K2 Airways cargo Boeing 737 lost contact with controllers after reporting a navigational system problem on a Sharjah-Karachi flight."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/argentina-vs-egypt-var-controversy-ziko-goal-ruled-out-round-of-16-2942950-2026-07-08",
+      "headline": "Did VAR save Argentina again? Egypt left fuming after World Cup controversyFIFA World Cup 2026: Argentina beat Egypt 3-2 to reach the World Cup quarter-finals after VAR disallowed Mostafa Ziko's goal. The decision, and a later non-review before Enzo Fernandez's winner, left Egypt raging over inconsistency."
     },
     {
       "sentiment": "positive",
@@ -241,8 +241,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/third-tanker-hit-by-unidentified-projectile-in-hormuz-within-24-hours-amid-us-iran-tensions-2942726-2026-07-07",
-      "headline": "3 tankers hit in latest attacks in Hormuz within 24 hours amid US-Iran tensionsThe latest incident followed Qatar's accusation that Iran attacked its LNG carrier, Al Rekayyat, while it was sailing through the Strait of Hormuz overnight."
+      "url": "https://www.indiatoday.in/sports/football/story/switzerland-vs-colombia-live-score-fifa-world-cup-round-of-16-updates-vancouver-rodriguez-xhaka-2942934-2026-07-08",
+      "headline": "SUI 4-3 COL Live: Switzerland into maiden QFs, beat Colombia on penaltiesSwitzerland vs Colombia Live, FIFA World Cup 2026: (SUI 0-0 COL) The best chances of the night arrived in extra time, but the deadlock somehow survives. With only 15 minutes left, the next goal could send one team into the quarter-finals\u2014or this gripping contest will be decided from the spot."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/pakistan-cargo-plane-missing-k2-airways-boeing-737-loses-contact-near-karachi-2942954-2026-07-08",
+      "headline": "Pak cargo plane with five on board loses contact near Karachi after tech glitchA Pakistan-registered K2 Airways cargo Boeing 737 lost contact with controllers after reporting a navigational system problem on a Sharjah-Karachi flight."
     },
     {
       "sentiment": "negative",
@@ -251,13 +256,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/goa-news-mahindra-thar-rental-licenses-to-be-halted-transport-minister-mauvin-godinho-thar-accident-news-2942564-2026-07-07",
-      "headline": "No new Thars on rent in Goa now? State plans curbs after spate of accidentsFollowing a series of fatal accidents involving rented Mahaindra Thar SUVs, the Goa government is planning to stop issuing new rental permits for the vehicle. Goa Transport Minister Mauvin Godinho said that Thar has a high speed and lacks driver control."
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/anshula-kapoor-red-banarasi-saree-wedding-reception-look-2942888-2026-07-07",
+      "headline": "Anshula Kapoor let every wedding look tell a story. Her cocktail outfit brought it full circleAnshula Kapoor wore a reimagined Banarasi saree by Amit Aggarwal for her first post-wedding evening with Rohan Thakkar. The look brought together personal history, Indian craftsmanship and a modern couture edge."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/anshula-kapoor-red-banarasi-saree-wedding-reception-look-2942888-2026-07-07",
-      "headline": "Anshula Kapoor let every wedding look tell a story. Her cocktail outfit brought it full circleAnshula Kapoor wore a reimagined Banarasi saree by Amit Aggarwal for her first post-wedding evening with Rohan Thakkar. The look brought together personal history, Indian craftsmanship and a modern couture edge."
+      "url": "https://www.indiatoday.in/india/story/goa-news-mahindra-thar-rental-licenses-to-be-halted-transport-minister-mauvin-godinho-thar-accident-news-2942564-2026-07-07",
+      "headline": "No new Thars on rent in Goa now? State plans curbs after spate of accidentsFollowing a series of fatal accidents involving rented Mahaindra Thar SUVs, the Goa government is planning to stop issuing new rental permits for the vehicle. Goa Transport Minister Mauvin Godinho said that Thar has a high speed and lacks driver control."
     },
     {
       "sentiment": "positive",
@@ -270,14 +275,14 @@
       "headline": "I like her, but she made mistake: Trump on Meloni's stance on IranDonald Trump said Giorgia Meloni's refusal to support Washington during the Iran conflict had damaged their relationship. The dispute has exposed wider policy differences between Rome and Washington ahead of a tense NATO summit meeting."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agarwal-murder-pune-police-probe-siya-goyal-chetan-chaudhary-secret-marriage-2942697-2026-07-07",
-      "headline": "Were Siya and Chetan secretly married before Ketan Agarwal's murder? Cops probeInvestigators have uncovered fresh digital evidence that could change the direction of the Pune realtor murder case, with chats pointing to a possible secret marriage between the two accused and a deeper conspiracy."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/bangladesh-teesta-river-restoration-project-china-mou-tarique-rahman-india-siliguri-corridor-chickens-neck-2940059-2026-07-07",
       "headline": "How Bangladesh, China are putting India to a big Teesta testDuring Bangladesh PM Tarique Rahman's China visit, Beijing agreed to accelerate a feasibility study for the Teesta river project near India's Siliguri Corridor. China had been angling for it for years but was held back by the Sheikh Hasina government's caution. That's no longer the case. This is why India will be looking closely at this development."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agarwal-murder-pune-police-probe-siya-goyal-chetan-chaudhary-secret-marriage-2942697-2026-07-07",
+      "headline": "Were Siya and Chetan secretly married before Ketan Agarwal's murder? Cops probeInvestigators have uncovered fresh digital evidence that could change the direction of the Pune realtor murder case, with chats pointing to a possible secret marriage between the two accused and a deeper conspiracy."
     },
     {
       "sentiment": "positive",
@@ -290,14 +295,14 @@
       "headline": "Brace for heavy rain: Monsoon to drench Northwest, East India on WednesdayIMD has forecast widespread rain across India as the southwest monsoon continues to advance, getting closer to covering the entire country."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/e20-fuel-arai-study-older-vehicles-rubber-parts-gaskets-deterioration-can-ethanol-damage-engine-2942376-2026-07-07",
-      "headline": "E20 can damage rubber parts in older cars, says ARAI report that wasn't made publicThe use of E20 petrol in E10-compatible vehicles can damage fuel-system rubber parts, found a study by the Automotive Research Association of India (ARAI). The report, which was not made public, however, backed the use of E20 fuel. The findings align with the concerns expressed by owners of pre-2023 vehicles."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/kerala/story/wayanad-landslide-cctv-tanker-swept-away-near-twin-tunnel-site-2942617-2026-07-07",
       "headline": "Video: Miraculous escape for bystanders as landslide sweeps fuel tanker in WayanadWayanad: The landslide, which struck near Meenakshi Bridge following incessant rainfall, has claimed at least three lives, injured eight people and left seven workers missing, officials said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/e20-fuel-arai-study-older-vehicles-rubber-parts-gaskets-deterioration-can-ethanol-damage-engine-2942376-2026-07-07",
+      "headline": "E20 can damage rubber parts in older cars, says ARAI report that wasn't made publicThe use of E20 petrol in E10-compatible vehicles can damage fuel-system rubber parts, found a study by the Automotive Research Association of India (ARAI). The report, which was not made public, however, backed the use of E20 fuel. The findings align with the concerns expressed by owners of pre-2023 vehicles."
     },
     {
       "sentiment": "positive",
@@ -308,14 +313,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/e20-petrol-concerns-hardeep-puri-says-no-major-issues-e25-move-ethanol-2942880-2026-07-07",
       "headline": "Misrepresentation: Hardeep Puri dismisses concerns over E20 fuelHardeep Singh Puri said the transition towards higher ethanol blends would continue in a phased manner, based on technical studies and industry feedback."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/khamenei-funeral-iran-thanks-india-us-pressure-13-countries-withdraw-delegation-african-asian-marco-rubio-2941919-2026-07-07",
-      "headline": "Khamenei funeral: Iran thanks India, says US threats made 13 countries stay awayIran thanked India for attending Ayatollah Ali Khamenei's state funeral in Tehran. The message came even as Iran's semi-official Tasnim News Agency said that US pressure led at least 13 countries, including two Gulf nations, to scale back or cancel participation."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-sanju-samson-dropped-clarification-eng-vs-ind-3rd-t20i-2942957-2026-07-08",
+      "headline": "Is this the last of Sanju Samson in T20Is? Gambhir clarifies shock selection call Gautam Gambhir has insisted Sanju Samson remains in India's T20I plans despite his surprise omission against England. The India coach said selection is based on form and results, while leaving the door open for the World Cup hero to make a comeback."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/argentina-vs-egypt-var-controversy-ziko-goal-ruled-out-round-of-16-2942950-2026-07-08",
@@ -334,7 +339,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/switzerland-vs-colombia-live-score-fifa-world-cup-round-of-16-updates-vancouver-rodriguez-xhaka-2942934-2026-07-08",
-      "headline": "SUI 0-0 COL Live: Swiss survive Colombia onslaught at half-time Switzerland vs Colombia Live, FIFA World Cup 2026: Switzerland have come alive. Fabian Rieder and Dan Ndoye both force saves from Camilo Vargas as the Swiss turn the tide after Colombia's bright start."
+      "headline": "SUI 0-0 COL Live: Extra time to decide Messi's QF opponents Switzerland vs Colombia Live, FIFA World Cup 2026: (SUI 0-0 COL) The best chances of the night arrived in extra time, but the deadlock somehow survives. With only 15 minutes left, the next goal could send one team into the quarter-finals\u2014or this gripping contest will be decided from the spot."
     },
     {
       "sentiment": "positive",
@@ -364,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-live-score-quarterfinals-jannik-sinner-novak-djokovic-results-2942575-2026-07-07",
-      "headline": "QF live: Auger-Aliassime forces Novak Djokovic into 5th set Wimbledon 2026: Novak Djokovic and Felix Auger-Aliassime are in action in the men's quarterfinal match. Djokovic is battling a calf injury, but has been able to hold up to the Canadian youngster. Both players have won two sets each and the game will now be decided by the fifth and final set of the match."
+      "headline": "QF live: Novak Djokovic defies the odds to beat Auger-AliassimeWimbledon 2026: Novak Djokovic and Felix Auger-Aliassime are in action in the men's quarterfinal match. Djokovic is battling a calf injury, but has been able to hold up to the Canadian youngster. Both players have won two sets each and the game will now be decided by the fifth and final set of the match."
     },
     {
       "sentiment": "positive",
@@ -460,11 +465,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/kylian-mbappe-racist-attack-paraguayan-senator-france-fifa-world-cup-2942126-2026-07-07",
       "headline": "Mbappe slams Paraguayan senator's racist attack over World Cup defeatKylian Mbappe condemned Paraguayan senator Celeste Amarilla after her racist social media post following France's win over Paraguay. France's football authorities and Paraguay's government rejected the remarks, with the FFF preparing legal action."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-portugal-retirement-last-fifa-world-cup-2942127-2026-07-07",
-      "headline": "Ronaldo leaves Portugal future undecided, confirms he played his final World CupCristiano Ronaldo confirmed Spain's dramatic Round of 16 defeat marked his final FIFA World Cup but stopped short of announcing his retirement from Portugal duty. The 41-year-old said he would take time to reflect before deciding on his international future."
     }
   ],
   "education": [
