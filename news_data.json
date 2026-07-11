@@ -200,14 +200,14 @@
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/veteran-playback-singer-s-janaki-known-as-nightingale-of-south-india-dies-at-88-2945835-2026-07-11",
-      "headline": "Singer S Janaki dies; CM Vijay, Rajinikanth mourn Nightingale of South IndiaVeteran playback singer S Janaki, known as Nightingale of South India, died at the age of 88 in Mysore. Tamil Nadu Chief Minister Vijay and actors Rajinikanth, Kamal Haasan and Chiranjeevi paid tribute to the late singer."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/vietnam-speedboat-accident-15-indians-dead-phu-quoc-tourist-boat-capsize-2945672-2026-07-11",
       "headline": "How a Vietnam island-hopping tour ended in tragedy for 15 IndiansVietnam Boat Accident: The speedboat overturned about 400 metres off Hon May Rut Ngoai, near Phu Quoc Island, while it was carrying tourists from Hon May Rut Islet to An Thoi Port, according to Vietnamese news outlet VNExpress."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/veteran-playback-singer-s-janaki-known-as-nightingale-of-south-india-dies-at-88-2945835-2026-07-11",
+      "headline": "Singer S Janaki dies; CM Vijay, Rajinikanth mourn Nightingale of South IndiaVeteran playback singer S Janaki, known as Nightingale of South India, died at the age of 88 in Mysore. Tamil Nadu Chief Minister Vijay and actors Rajinikanth, Kamal Haasan and Chiranjeevi paid tribute to the late singer."
     },
     {
       "sentiment": "negative",
@@ -217,7 +217,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-2026-womens-singles-final-updates-karolina-muchova-vs-linda-noskova-2945810-2026-07-11",
-      "headline": "Final Live Updates: Karolina Muchova makes Linda Noskova work hard in 2nd setWimbledon Final Live Updates: Linda Noskova has won the first set 6-2 against Karolina Muchova in the women's singles final on Centre Court. Both players are looking to win their maiden Grand Slam title in the first-ever all-Czech clash at SW19."
+      "headline": "Final Live Updates: Linda Noskova beats Karolina Muchova, wins maiden SlamWimbledon Final Live Updates: Linda Noskova has won her maiden Grand Slam title after beating Karolina Muchova 6-2, 5-7, 6-3 in the women's singles final. Loskova dropped five championship points in the second set, but managed to finish it off clinically."
     },
     {
       "sentiment": "positive",
@@ -318,6 +318,11 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/indian-fielding-coach-sacked-t-dilip-2945929-2026-07-11",
+      "headline": "Sacked once before, India fielding coach unlikely to get another extension India fielding coach T Dilip is unlikely to receive a contract extension after the ongoing white-ball tour of England, India Today has learnt. While the BCCI is expected to retain Morne Morkel and Ryan ten Doeschate, Dilip's second stint with the national team appears to be nearing its end."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-india-5th-t20i-jos-buttler-harry-brook-2945872-2026-07-11",
       "headline": "Record partnership, highest total: Buttler, Brook add insult to India's injury Jos Buttler and Harry Brook smashed a record 233-run opening partnership as England posted 257/3 against India in the fifth T20I at Southampton. The total is England's highest-ever against India in T20Is and leaves the visitors staring at the possibility of losing their No. 1 ICC ranking."
     },
@@ -344,7 +349,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/wimbledon-2026-womens-singles-final-updates-karolina-muchova-vs-linda-noskova-2945810-2026-07-11",
-      "headline": "Final Live Updates: Karolina Muchova makes Linda Noskova work hard in 2nd set Wimbledon Final Live Updates: Linda Noskova has won the first set 6-2 against Karolina Muchova in the women's singles final on Centre Court. Both players are looking to win their maiden Grand Slam title in the first-ever all-Czech clash at SW19."
+      "headline": "Final Live Updates: Linda Noskova beats Karolina Muchova, wins maiden Slam Wimbledon Final Live Updates: Linda Noskova has won her maiden Grand Slam title after beating Karolina Muchova 6-2, 5-7, 6-3 in the women's singles final. Loskova dropped five championship points in the second set, but managed to finish it off clinically."
     },
     {
       "sentiment": "positive",
@@ -455,11 +460,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/spain-vs-belgium-mikel-merino-lamine-yamal-fifa-world-cup-semi-final-vs-france-2945372-2026-07-11",
       "headline": "Merino's super-sub magic sends Spain into second-ever World Cup semi-finalFIFA World Cup 2026: Mikel Merino came off the bench to score late as Spain beat Belgium 2-1 in the World Cup quarter-final. The win sent Spain into only their second World Cup semi-final and set up a meeting with France."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-wimbledon-semi-final-fifa-world-cup-2945363-2026-07-11",
-      "headline": "Sinner's new pre-match ritual: Watching FIFA World Cup, hanging out with friendsJannik Sinner said he stayed relaxed with friends and football before beating Novak Djokovic at Wimbledon. The straight-sets win sent him into the final and highlighted the calm behind his sharp form."
     }
   ],
   "education": [
