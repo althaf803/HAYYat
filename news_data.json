@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/wipro-hires-888-more-employees-in-q1-whats-driving-the-headcount-growth-2949302-2026-07-16",
+      "headline": "Wipro hires 888 more employees in Q1. What's driving the headcount growth?Wipro's total employee count rose by 888 during the quarter ended June 30, taking its workforce to 243,044. This follows a period in which most large IT companies either slowed hiring or trimmed headcount amid weak global technology spending."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/wipro-q1-results-revenue-rises-106-q2-looks-cautious-2949229-2026-07-16",
+      "headline": "Wipro Q1 Results: Profit rises 1%, revenue up 11%; declares Rs 2 interim dividendWipro reported a consolidated net profit of Rs 3,352 crore for the quarter ended June 30, up 1% from Rs 3,330 crore in the same period last year."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/why-the-rs-200-meal-voucher-tax-benefit-wont-apply-to-your-itr-this-year-income-tax-filing-2949180-2026-07-16",
       "headline": "Why the Rs 200 meal voucher tax benefit won't apply to your ITR this yearAs the ITR filing season gathers pace, our 'KNOW YOUR TAXES' series explains the tax rules that matter most. In this edition, we clear up one of the biggest misconceptions doing the rounds, whether you can claim the new Rs 200 per meal voucher tax benefit while filing your ITR this year."
     },
@@ -89,19 +99,39 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/kudankulam-nuclear-plant-data-breach-anil-ambani-reliance-blueprint-leak-2948376-2026-07-15",
       "headline": "Files linked to Kudankulam N-power plant exposed in data breach: ReutersA ransomware group has published a large cache of stolen data on the dark web, claiming it includes blueprints of parts of India's largest nuclear power plant Kudankulam. The hackers said the data was obtained from Anil Ambani's Reliance Group, a contractor at the plant."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/ibm-share-crash-impact-on-indian-it-tcs-infosys-wipro-hcltech-wipro-ai-spending-2948359-2026-07-15",
-      "headline": "IBM lost over $100 billion in just 42 days. Should Indian IT investors worry?IBM's $100 billion market value erosion in 42 days has jolted technology stocks and raised questions for Indian IT. The sell-off reflects a wider shift towards AI infrastructure spending, though recent Indian IT earnings remain steadier."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/bihar-to-offer-doorstep-property-registration-for-citizens-aged-75-and-above-2948340-2026-07-15",
-      "headline": "Bihar to offer doorstep property registration for citizens aged 75 and aboveSenior citizens who wish to use the service must first book an appointment through Bihar's official e-registration portal."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-gauri-spratt-wedding-amin-hajee-explains-why-marriage-happened-later-2949325-2026-07-16",
+      "headline": "Why Aamir Khan married Gauri Spratt at 60 after saying he wouldn't, reveals friend Amin Hajee said Aamir Khan's public hesitation about marriage reflected the stage of his relationship with Gauri Spratt. He said her need to balance the relationship with caring for her son was central to their eventual decision."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/half-man-review-richard-gadd-jamie-bell-excel-in-raw-toxic-drama-series-2949258-2026-07-16",
+      "headline": "Half Man review: Richard Gadd, Jamie Bell excel in raw, toxic drama series Actor-creator Richard Gadd's Half Man follows stepbrothers Ruben and Niall through years of violence, repression and dependence. The six-part drama series directed by Alexandra Brodski and written by Gadd, examines how trauma and masculinity trap both men in a destructive bond."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/99-on-rotten-tomatoes-glowing-reviews-nolans-the-odyssey-lives-up-to-the-hype-2949208-2026-07-16",
+      "headline": "99% on Rotten Tomatoes, glowing reviews: Nolan's The Odyssey lives up to the hype The first reviews for director Christopher Nolan's The Odyssey have praised its scale, emotion and ensemble cast. The early response points to strong expectations for its theatrical release despite some reservations about uneven stretches and dialogue."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/why-doesnt-india-have-a-true-imax-1570-screen-for-nolan-the-odyssey-real-reasons-explained-2949081-2026-07-16",
+      "headline": "Why doesn't India have a true IMAX 15/70 screen? Real reasons explained As Christopher Nolan's The Odyssey releases in India, the discussion once again moves to the country's lack of true 15/70mm IMAX theatres. Why hasn't India invested in the world's highest-quality IMAX format, and what does it reveal about the economics of premium cinema?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/neet-controversy-imran-khan-backs-students-seeks-accountability-amid-wangchuk-protest-2949230-2026-07-16",
+      "headline": "Actor Imran Khan demands accountability in NEET row amid Sonam Wangchuk's protest Actor Imran Khan has backed students in the NEET row and endorsed calls for accountability. His post adds to support for Sonam Wangchuk's hunger strike and wider exam reforms."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sohail-khan-childhood-sexual-harassment-alliance-prime-video-2949156-2026-07-16",
+      "headline": "Sohail Khan says he was sexually assaulted as a child, confided in his father On Alliance, Sohail Khan told fellow contestants he was sexually harassed as a child and stayed silent for years. His disclosure underscored why he urges his children to speak up and why the show has left him emotional."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/hollywood/story/the-story-of-christopher-nolan-solving-imax-decades-old-problem-with-the-odyssey-2949004-2026-07-16",
@@ -166,39 +196,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/prabhas-fauzi-release-date-announced-new-poster-reveals-intense-look-2948994-2026-07-16",
       "headline": "Prabhas's Fauzi gets December release date with blood-soaked new poster Prabhas's period action drama directed by Sita Ramam filmmaker Hanu Raghavapudi is all set for a December 2026 release, with a blood-soaked new poster raising anticipation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-sang-main-hoon-hero-tera-pr-move-take-heat-off-sooraj-pancholi-amaal-mallik-hero-film-2948985-2026-07-16",
-      "headline": "Salman Khan sang Main Hoon Hero Tera as a PR move to take heat off Sooraj Pancholi Composer Amaal Mallik revealed that Salman Khan recorded Main Hoon Hero Tera to shift attention away from the negativity surrounding Sooraj Pancholi ahead of Hero's release. He said the superstar wanted the focus on himself instead of the debutants."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/gv-prakash-immortal-the-dark-heaven-postponed-avoid-clash-with-vijay-jana-nayagan-2948986-2026-07-16",
-      "headline": "Tamil films Immortal, The Dark Heaven postponed to avoid clash with Jana Nayagan GV Prakash's Immortal and Sidhu Sid's The Dark Heaven have postponed their releases to avoid clashing with Vijay's Jana Nayagan. The decision reflects the exceptional buzz around the film, billed as Vijay's one last dance on screen."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/amid-sonam-wangchuk-hunger-strike-vir-das-says-being-apolitical-is-not-an-ideology-2948991-2026-07-16",
-      "headline": "Amid Sonam Wangchuk hunger strike, Vir Das says being apolitical is not an ideology As Sonam Wangchuk's hunger strike fuels conversations around civic responsibility and public participation, actor-comedian Vir Das has questioned the idea of being \"apolitical.\" In a strongly-worded Instagram post, he argued that staying silent on issues of public importance is a choice rather than an ideology."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-satluj-film-fee-director-honey-trehan-re-1-jaswant-singh-khalra-role-2948957-2026-07-16",
-      "headline": "Satluj director Honey Trehan reveals Diljit Dosanjh charged just Re 1 for the film Satluj director Honey Trehan said Diljit Dosanjh charged just Re 1 to play the role of human rights activist Jaswant Singh Khalra. He also said the film would not have been possible without the actor's support."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/did-deepika-padukone-back-sonam-wangchuk-amid-hunger-strike-heres-the-truth-2948914-2026-07-16",
-      "headline": "Did Deepika Padukone back Sonam Wangchuk amid hunger strike? Here's the truth A viral screenshot claimed Deepika Padukone had backed Sonam Wangchuk's hunger strike, sparking debate amid the wider silence from Bollywood, even as some film personalities publicly voiced their support for the activist."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/atul-kulkarni-one-day-hunger-strike-support-sonam-wangchuk-dialogue-call-2948928-2026-07-16",
-      "headline": "Atul Kulkarni to hold one-day fast, urges government to engage with Sonam Wangchuk Actor Atul Kulkarni has announced a one-day hunger strike from home in support of Sonam Wangchuk. He has urged the government to begin talks without delay as Wangchuk's indefinite fast enters Day 19."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/around-100-injured-in-stampede-like-situation-at-rath-yatra-in-puri-one-dead-reportedly-due-to-suffocation-2949293-2026-07-16",
+      "headline": "One dead, around 100 injured in stampede at Rath Yatra in PuriAround 100 devotees were injured and one person died of suffocation in a stampede during the Jagannath Rath Yatra in Puri, where lakhs of devotees had gathered to take part in the grand chariot procession."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bjp-mission-360-is-nda-six-mps-short-two-thirds-majority-monsoon-session-key-bills-delimitation-women-reservation-strategy-meetings-2949193-2026-07-16",
+      "headline": "BJP's 'Mission 360': Is the NDA 6 MPs short of a two-thirds majority?With days left before Parliament's Monsoon Session, the BJP is weighing shifting political equations and possible support from regional parties as it seeks to revive its legislative push on women's reservation and delimitation through the Constitution (131st Amendment) Bill and the Delimitation Bill."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/india-ethanol-surplus-explained-why-e20-success-created-extra-petrol-blending-2948013-2026-07-16",
@@ -206,18 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/fazlur-rehman-asim-munir-row-jui-f-chief-asks-army-boss-to-quit-uniform-contest-polls-2949122-2026-07-16",
-      "headline": "Quit army, fight elections: Pak MP dares Asim Munir to enter politicsAfter the Pak government decided to include army chief Asim Munir in a high-level committee regarding population, Fazlur Rehman publicly challenged the Field Marshal to leave the forces if he wants to do politics."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/dharwad-doctor-murder-dr-kiran-honannavar-killed-son-stabbed-alleged-wife-attack-2948896-2026-07-16",
-      "headline": "Karnataka doctor killed, son stabbed, wife found scrolling on phone beside bodiesDr Kiran Honannavar was allegedly killed by his doctor wife inside their apartment in Karnataka's Dharwad, while their eight-year-old son was also allegedly stabbed. A video from the scene showed Dr Honannavar's wife lying down and scrolling through her phone while the bodies of her husband and son lay in a pool of blood."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/tmc-mp-koel-mullick-resigns-from-rajya-sabha-in-fresh-setback-to-mamata-banerjee-2949094-2026-07-16",
-      "headline": "Actor Koel Mullick quits Rajya Sabha in new blow to Mamata, meets Union MinisterKoel Mullick, a leading name in Bengali cinema for over two decades, was elected to the Rajya Sabha on a Trinamool ticket just months back. Her resignation in such a short period of time is bound to raise eyebrows."
+      "url": "https://www.indiatoday.in/world/story/iran-donald-trump-coffin-billboard-us-president-death-threat-2949269-2026-07-16",
+      "headline": "Giant billboard in Iran shows Trump in coffin and a chilling 'kill' messageIran has installed a giant billboard in Tehran showing Donald Trump lying in an open coffin. It comes amid calls from Iranian hardliners to avenge Ayatollah Ali Khamenei and anger over the Minab school strike."
     },
     {
       "sentiment": "positive",
@@ -226,13 +226,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/india-rush-leela-e20-petrol-cbse-three-language-policy-preparedness-gap-ethanol-petrol-2949032-2026-07-16",
-      "headline": "India's Rush Leela is outrunning its preparedness. E20 and CBSE prove whyIndia's reform engine seems to be running at full throttle. But the problem is the road hasn't been built yet. E20 petrol and the three-language policy show the gap between policy ambition and implementation."
+      "url": "https://www.indiatoday.in/india/karnataka/story/dharwad-doctor-murder-dr-kiran-honannavar-killed-son-stabbed-alleged-wife-attack-2948896-2026-07-16",
+      "headline": "Karnataka doctor killed, son stabbed, wife found scrolling on phone beside bodiesDr Kiran Honannavar was killed by his doctor wife inside their apartment in Karnataka's Dharwad, while their eight-year-old son was also stabbed. A video from the scene showed Dr Honannavar's wife lying down and scrolling through her phone while the bodies of her husband and son lay in a pool of blood."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/thomas-tuchel-blunder-england-vs-argentina-english-pundits-noise-fifa-world-cup-semifinal-2949002-2026-07-16",
-      "headline": "Thomas Tuchel got it wrong but England's biggest problem is the noise around themThomas Tuchel's tactical retreat cost England against Argentina, but another World Cup exit exposed a deeper issue. From relentless scrutiny to former players creating needless narratives, the noise around the Three Lions may be hurting them more than they realise."
+      "url": "https://www.indiatoday.in/world/uk-news/story/uk-grooming-gang-leader-shabir-ahmed-pakistan-refuses-deportation-convicted-rochdale-child-rapist-2949297-2026-07-16",
+      "headline": "Born in Pak but spoilt in UK: Islamabad refuses to take back grooming gang leaderThe UK's attempt to deport convicted rapist and grooming gang ringleader Shabir Ahmed, who was born in Pakistan, has run into Islamabad's resistance. The Pakistani government argues that Ahmed's crimes are Britain's responsibility and has refused to accept his return despite London's efforts to amend deportation laws."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/india-rush-leela-e20-petrol-cbse-three-language-policy-preparedness-gap-ethanol-petrol-2949032-2026-07-16",
+      "headline": "There is a common thread linking E20 petrol and CBSE's language policyIndia's reform engine seems to be running at full throttle. But the problem is the road hasn't been built yet. E20 petrol and the three-language policy show the gap between policy ambition and implementation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/tarun-tejpal-acquittal-appeal-bombay-high-court-goa-sexual-assault-case-ptag-2949192-2026-07-16",
+      "headline": "Survivor's statements are contradictory: Tarun Tejpal to Bombay HCAdvocate Aabad Ponda argued that the complainant's statements contained material inconsistencies and challenged the prosecution's version of events by relying on technical evidence, CCTV footage and witness testimonies."
     },
     {
       "sentiment": "positive",
@@ -240,19 +250,9 @@
       "headline": "Bihar family hosts birthday party on Rs 26-crore bridge shut over safety concernsA birthday party with music and dancing was organised on a closed railway overbridge in Bihar. The viral videos have triggered outrage."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/isro-scientist-resignations-dos-tightens-exit-rules-for-gaganyaan-key-missions-2948963-2026-07-16",
-      "headline": "Over 100 scientists quit Isro, government tightens exit rules as brain drain peaksThe Department of Space has tightened approval rules for resignations and voluntary retirement by Isro scientists linked to Gaganyaan and other key missions. The move follows a rise in exits by experienced personnel, raising concern over the loss of mission-specific expertise."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/oneplus-to-shut-shop-in-us-europe-and-india-soon-report-says-2948894-2026-07-16",
-      "headline": "OnePlus to shut shop in US, Europe and India soon, report saysOnePlus may soon be winding down its operations in the US, Europe, and India soon. As per a new report, the company may announce plans to shut shop in select markets as early as this week."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/why-the-rs-200-meal-voucher-tax-benefit-wont-apply-to-your-itr-this-year-income-tax-filing-2949180-2026-07-16",
-      "headline": "Why the Rs 200 meal voucher tax benefit won't apply to your ITR this yearAs the ITR filing season gathers pace, our 'KNOW YOUR TAXES' series explains the tax rules that matter most. In this edition, we clear up one of the biggest misconceptions doing the rounds, whether you can claim the new Rs 200 per meal voucher tax benefit while filing your ITR this year."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/indian-origin-man-syed-sohailuddin-stabbed-in-us-for-being-muslim-recieves-2-crore-donation-treatment-2949243-2026-07-16",
+      "headline": "Man from Hyderabad stabbed in US for being Muslim receives Rs 2-crore donationAn Indian-origin man from Hyderabad was stabbed 15 times inside a US shopping mall for being Muslim. As he remains in critical condition following multiple surgeries, donations from around the world have now crossed Rs 2 crore."
     },
     {
       "sentiment": "positive",
@@ -261,13 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sonam-wangchuk-hunger-strike-jantar-mantar-cockroach-janta-party-eating-wont-take-away-anything-2948750-2026-07-16",
-      "headline": "Even if Sonam Wangchuk ate, it wouldn't take away anything from the protestActivist and educationist Sonam Wangchuk has been fasting at New Delhi's Jantar Mantar for the last 19 days. A night spent among the 'cockroaches' at the CJP's protest in New Delhi's Jantar Mantar made me realise the tough conditions there and why Wangchuk having a morsel won't take anything from the agitation."
+      "url": "https://www.indiatoday.in/science/story/isro-scientist-resignations-dos-tightens-exit-rules-for-gaganyaan-key-missions-2948963-2026-07-16",
+      "headline": "Over 100 scientists quit Isro, government tightens exit rules as brain drain peaksThe Department of Space has tightened approval rules for resignations and voluntary retirement by Isro scientists linked to Gaganyaan and other key missions. The move follows a rise in exits by experienced personnel, raising concern over the loss of mission-specific expertise."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/monsoon-revival-india-rain-returns-after-dry-spell-explained-2949131-2026-07-16",
-      "headline": "Is monsoon back? Satellites show 50% of India covered in rain cloudsAfter days of humid heat, satellite images are now showing a optimistic shift over India. What's driving the sudden change, and what could it mean for the rest of the monsoon season?"
+      "url": "https://www.indiatoday.in/india/law-news/story/justice-siddharth-mridul-lpg-dealership-row-bpcl-suspends-kitchen-flame-agency-2949029-2026-07-16",
+      "headline": "Ex-Manipur High Court Chief Justice ran LPG agency throughout judicial tenureBharat Petroleum Corporation Limited suspended the 'Kitchen Flame' LPG dealership after alleging Justice (Retd.) Siddharth Mridul remained associated with it during his judicial tenure despite judicial conduct rules. The controversy, triggered by an ownership dispute, has reached the Delhi High Court and drawn public scrutiny."
     },
     {
       "sentiment": "positive",
@@ -281,18 +281,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/dont-introduce-third-language-in-class-9-supreme-court-flags-extra-pressure-just-before-boards-2949034-2026-07-16",
-      "headline": "Why begin in Class 9? SC questions CBSE's three-language policyThe Supreme Court questioned introducing a third language in Class 9 under the CBSE curriculum, with Justice B V Nagarathna urging that it be introduced from Class 6 instead. The court said the NEP does not mandate Hindi and urged Tamil Nadu not to oppose the Centre's education policy."
+      "url": "https://www.indiatoday.in/science/story/thorium-india-nuclear-energy-benefits-three-stage-programme-monazite-kalpakkam-2949203-2026-07-16",
+      "headline": "Why thorium is India's ultimate weapon for clean and self-sufficient energyIndia's Prototype Fast Breeder Reactor at Kalpakkam attained first criticality on 6 April 2026. The milestone moves the country into stage two of its long-planned thorium-based nuclear programme."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/justice-siddharth-mridul-lpg-dealership-row-bpcl-suspends-kitchen-flame-agency-2949029-2026-07-16",
-      "headline": "Ex-Manipur High Court Chief Justice faces heat for running LPG agency during tenureBharat Petroleum Corporation Limited suspended the 'Kitchen Flame' LPG dealership after alleging Justice (Retd.) Siddharth Mridul remained associated with it during his judicial tenure despite judicial conduct rules. The controversy, triggered by an ownership dispute, has reached the Delhi High Court and drawn public scrutiny."
+      "url": "https://www.indiatoday.in/business/story/wipro-hires-888-more-employees-in-q1-whats-driving-the-headcount-growth-2949302-2026-07-16",
+      "headline": "Wipro hires 888 more employees in Q1. What's driving the headcount growth?Wipro's total employee count rose by 888 during the quarter ended June 30, taking its workforce to 243,044. This follows a period in which most large IT companies either slowed hiring or trimmed headcount amid weak global technology spending."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/relationship/story/finland-pink-shopping-baskets-singles-grocery-store-dating-trend-2948978-2026-07-16",
-      "headline": "Love in the aisles: Why grocery stores are becoming the new favourite dating spotLooking for love? In Finland, singles are carrying pink shopping baskets in grocery stores to signal they're open to meeting someone."
+      "url": "https://www.indiatoday.in/world/story/fazlur-rehman-asim-munir-row-jui-f-chief-asks-army-boss-to-quit-uniform-contest-polls-2949122-2026-07-16",
+      "headline": "Quit army, fight elections: Pak MP dares Asim Munir to enter politicsAfter the Pak government decided to include army chief Asim Munir in a high-level committee regarding population, Fazlur Rehman publicly challenged the Field Marshal to leave the forces if he wants to do politics."
     },
     {
       "sentiment": "positive",
@@ -306,16 +306,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-fy26-interest-credited-how-to-check-pf-balance-8-25-percent-34-crore-accounts-online-guide-umang-2948913-2026-07-16",
-      "headline": "EPFO credits FY26 interest to 34 crore accounts. Here's how to check your PF balanceEPFO has credited 8.25% FY26 interest to 34 crore member accounts by July 15. The early rollout, enabled by its centralised IT system, marks the fastest completion yet."
+      "url": "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-school-islamic-prayer-kalma-homework-parents-seek-action-2949027-2026-07-16",
+      "headline": "Student asked to read kalma as homework at Hyderabad school, parents seek actionA Hyderabad family has accused a private school of assigning Islamic prayers to their Class 2 child as homework. The allegation has sparked demands for an education inquiry and action against the management."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/icc-odi-world-cup-2027-format-associate-nations-india-pakistan-2948990-2026-07-16",
-      "headline": "World Cup needs more stories like Cape Verde. Cricket only wants India vs PakFootball just ran a 48-team World Cup and is debating 64. Cricket's next 50-over edition guarantees India-Pakistan up to three times over while asking associate nations to survive a qualifying maze even to get a foot in the door."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/why-doesnt-india-have-a-true-imax-1570-screen-for-nolan-the-odyssey-real-reasons-explained-2949081-2026-07-16",
+      "headline": "Why doesn't India have a true IMAX 15/70 screen? Real reasons explainedAs Christopher Nolan's The Odyssey releases in India, the discussion once again moves to the country's lack of true 15/70mm IMAX theatres. Why hasn't India invested in the world's highest-quality IMAX format, and what does it reveal about the economics of premium cinema?"
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-eng-2nd-odi-ishan-kishan-replaces-kl-rahul-illness-2949257-2026-07-16",
+      "headline": "Why is KL Rahul not playing the second ODI vs England? India reveal reason India made one change to their playing XI for the second ODI against England, with wicketkeeper-batter Ishan Kishan replacing the unwell KL Rahul after England won the toss and elected to field first."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-india-gurnoor-brar-icc-warning-ben-duckett-2949147-2026-07-16",
@@ -364,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-reaction-jordan-pickford-penalty-cheat-sheet-argentina-england-world-cup-semi-final-2948944-2026-07-16",
-      "headline": "Watch: Messi's priceless reaction as Argentina find ENG goalkeeper's cheat sheet After Argentina's late win over England, Lionel Messi and his teammates examined Jordan Pickford's penalty cheat sheet in Atlanta. Argentina moved to the final with Messi pulling off two stunning assists in the second half."
+      "headline": "Watch: Messi's priceless reaction as Argentina find ENG goalkeeper's cheat sheetAfter Argentina's late win over England, Lionel Messi and his teammates examined Jordan Pickford's penalty cheat sheet in Atlanta. Argentina moved to the final with Messi pulling off two stunning assists in the second half."
     },
     {
       "sentiment": "positive",
@@ -460,11 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-gautam-gambhir-india-england-second-odi-2948355-2026-07-15",
       "headline": "Rohit Sharma gets coach Gautam Gambhir's backing amid ODI World Cup speculationIndia head coach Gautam Gambhir has backed Rohit Sharma to continue playing his natural game, with the team management keen to free the veteran opener from any pressure over his future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-ready-captain-india-historic-womens-test-win-lords-2948322-2026-07-15",
-      "headline": "I am ready: Smriti Mandhana prepared to replace Harmanpreet as India captainSmriti Mandhana says she is ready to captain India in Harmanpreet Kaur's absence, with the vice-captain boasting an impressive record of 15 wins in 22 matches across T20Is and ODIs."
     }
   ],
   "education": [
