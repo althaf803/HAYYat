@@ -2,6 +2,26 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/it-stocks-rise-today-hcltech-tech-mahindra-ltimindtree-wipro-gain-ahead-of-earnings-2948937-2026-07-16",
+      "headline": "HCLTech, TechM, Infosys, TCS rise up to 3%. Why are IT stocks rising today?IT stocks rebounded in early trade on Thursday, led by HCLTech and LTTS ahead of key June-quarter earnings. Softer US inflation data supported sentiment, though Middle East tensions kept broader market gains limited."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/opening-bell-sensex-opens-250-points-higher-nifty-above-24100-it-stocks-rally-hcltech-infosys-tcs-2948915-2026-07-16",
+      "headline": "Sensex, Nifty open higher as IT stocks lead gains; investors await Q1 earningsThe S&P BSE Sensex rose 184.38 points to 77,369.81, while the NSE Nifty50 gained 42.40 points to 24,120.90 as of 9:30 am."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-fy26-interest-credited-how-to-check-pf-balance-8-25-percent-34-crore-accounts-online-guide-umang-2948913-2026-07-16",
+      "headline": "EPFO credits FY26 interest to 34 crore accounts. Here's how to check your PF balanceEPFO has credited 8.25% FY26 interest to 34 crore member accounts by July 15. The early rollout, enabled by its centralised IT system, marks the fastest completion yet."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/india-hikes-diesel-atf-export-duty-brent-crude-above-85-us-iran-tensions-2948906-2026-07-16",
+      "headline": "Diesel, jet fuel exports face higher tax as Brent crude stays above $85India has raised export duties on diesel and aviation turbine fuel after crude prices surged amid renewed US-Iran tensions. The move reflects supply concerns around key shipping routes and pressure from higher global oil prices."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/samsung-sk-hynix-shares-crash-despite-ai-chip-demand-selloff-kospi-wall-street-2948901-2026-07-16",
       "headline": "Why Samsung and SK Hynix shares crashed up to 9% despite the AI boomSamsung Electronics and SK Hynix shares slumped as a global semiconductor sell-off spread from Wall Street to Asia. The fall reflected profit booking, valuation worries and fresh questions over the pace of AI spending despite firm chip demand."
     },
@@ -79,29 +99,39 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/market-opening-bell-sensex-opens-300-points-higher-nifty-above-24100-it-stocks-tank-tcs-infosys-2948144-2026-07-15",
       "headline": "Dalal Street opens in green as banks lead gains, crude stays above $85The S&P BSE Sensex rose 530.01 points to 77,584.95, while the NSE Nifty50 gained 145.10 points to 24,197.15 as of 9:30 am."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/meta-layoffs-lawsuit-ai-bias-disabled-workers-legal-action-2948113-2026-07-15",
-      "headline": "Did AI help decide Meta's layoffs? Lawsuit makes a serious claimTwenty-six Meta employees have accused the company of using AI-assisted tools to score workers ahead of layoffs. The case could test how far employers can rely on such systems in workplace decisions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/russia-sanctions-bill-us-cuts-tariff-to-100-india-china-relief-oil-buying-trump-2948104-2026-07-15",
-      "headline": "From 500% to 100%: US eases tariff threat against India, China for Russian oil buysThe US Senate has updated a Russia sanctions bill by cutting the proposed tariff on buyers of Russian oil and gas. The change could ease pressure on major importers while giving Donald Trump room to waive penalties."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/commodities/story/the-changing-face-of-indias-gold-craze-2947760-2026-07-15",
-      "headline": "The changing face of India's gold crazeGold still holds a special place in Indian homes, but the reasons for buying it are quietly evolving. Is the yellow metal becoming less about tradition and more about investment?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/ibm-shares-plunge-26-as-ai-spending-shift-hits-software-business-2947841-2026-07-14",
-      "headline": "IBM shares plunge 26% as AI spending shift hits software businessThe company has been trying to reduce its reliance on the cyclical mainframe business by focusing on its software unit including its high-margin Red Hat business, which helps firms run applications across different cloud providers."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-satluj-film-fee-director-honey-trehan-re-1-jaswant-singh-khalra-role-2948957-2026-07-16",
+      "headline": "Satluj director Honey Trehan reveals Diljit Dosanjh charged just Re 1 for the film Satluj director Honey Trehan said Diljit Dosanjh charged just Re 1 to play the role of human rights activist Jaswant Singh Khalra. He also said the film would not have been possible without the actor's support."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/did-deepika-padukone-back-sonam-wangchuk-amid-hunger-strike-heres-the-truth-2948914-2026-07-16",
+      "headline": "Did Deepika Padukone back Sonam Wangchuk amid hunger strike? Here's the truth A viral screenshot claimed Deepika Padukone had backed Sonam Wangchuk's hunger strike, sparking debate amid the wider silence from Bollywood, even as some film personalities publicly voiced their support for the activist."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/atul-kulkarni-one-day-hunger-strike-support-sonam-wangchuk-dialogue-call-2948928-2026-07-16",
+      "headline": "Atul Kulkarni to hold one-day fast, urges government to engage with Sonam Wangchuk Actor Atul Kulkarni has announced a one-day hunger strike from home in support of Sonam Wangchuk. He has urged the government to begin talks without delay as Wangchuk's indefinite fast enters Day 19."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aamir-khan-friend-amin-hajee-reveals-why-ex-kiran-rao-and-reena-dutta-skipped-his-wedding-with-gauri-spratt-2948925-2026-07-16",
+      "headline": "Aamir Khan's friend reveals why ex Kiran and Reena skipped his wedding with Gauri Aamir Khan's friend Amin Hajee explained why Reena Dutta and Kiran Rao were absent from the actor's wedding to Gauri Spratt. He also shared details about the intimate ceremony and Aamir's bond with his former wives."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/the-odyssey-craze-pregnant-fan-puts-hospital-plans-on-hold-to-watch-nolans-epic-2948898-2026-07-16",
+      "headline": "Christopher Nolan fan delays pregnancy plans to watch The Odyssey on opening day Christopher Nolan's The Odyssey has sparked extraordinary fan reactions, with one moviegoer revealing she delayed plans for a second child to attend its opening-day screening."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jr-ntr-dhanush-murugan-films-god-vs-king-debate-2947548-2026-07-16",
+      "headline": "God or King? The fascinating divide between Jr NTR and Dhanush's Murugan films Jr NTR-Trivikram and Dhanush-Vetri Maaran have announced different Murugan films within days of each other. Their contrasting portrayals of Lord Murugan have sparked a wider debate on faith, history and Tamil identity."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/ride-or-die-hannah-waddingham-octavia-spencer-on-female-friendships-action-at-50-2948889-2026-07-16",
@@ -165,54 +195,19 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/reviews/story/the-odyssey-review-christopher-nolan-matt-damon-tom-holland-mythic-imax-epic-2948718-2026-07-15",
-      "headline": "The Odyssey review: A timeless epic reborn through Christopher Nolan's geniusRelease Date:Fri Jul 17, 2026 Director Christopher Nolan's The Odyssey reimagines Odysseus' journey home as a vast modern epic. The film pairs mythic scale with the emotional toll of war, family separation and survival."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/actor-sivakarthikeyan-meets-cm-vijay-ahead-of-jana-nayagan-release-2948727-2026-07-15",
-      "headline": "Actor Sivakarthikeyan meets CM Vijay ahead of Jana Nayagan release Actor Sivakarthikeyan met Tamil Nadu Chief Minister and actor Vijay ahead of Jana Nayagan's release and shared photographs from their meeting. In his note, he praised Vijay's journey and described their relationship as a continuing bond of brotherhood."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-advance-bookings-canada-vip-priority-uk-sales-surge-2948703-2026-07-15",
-      "headline": "Vijay's Jana Nayagan overseas bookings open; Canada prioritises VIP members Advance ticket sales for Vijay's final film Jana Nayagan has started in several overseas markets, with Canada adopting a phased booking system that gives early access to VIP members."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/haiwaan-teaser-akshay-kumar-saif-ali-khan-face-off-priyadarshan-oppam-remake-2948687-2026-07-15",
-      "headline": "Haiwaan: Akshay Kumar, Saif Ali Khan unleash vengeance in gritty first look The first look of Haiwaan hints at a sharp face-off between actors Akshay Kumar and Saif Ali Khan. The film also marks director Priyadarshan's official remake of his 2016 Malayalam film, Oppam."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/no-green-screens-real-ships-91-days-how-christopher-nolan-spent-250-million-on-the-odyssey-2948601-2026-07-15",
-      "headline": "No green screens, real ships, 91 days: How Nolan spent $250 million on The Odyssey The documentary The Odyssey: The Making of an Epic tracks Christopher Nolan's $250 million production across five countries without relying on green screens. It highlights a practical filmmaking approach shaped by real locations, physical training and historically rooted sound design."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pawan-kalyan-discharged-after-shoulder-surgery-begins-recovery-in-hyderabad-2948662-2026-07-15",
-      "headline": "Pawan Kalyan discharged after 4-day hospital stay following shoulder surgery Andhra Pradesh Deputy Chief Minister Pawan Kalyan has returned to Hyderabad after undergoing right shoulder surgery in Mumbai. Doctors have advised him to take three weeks of complete bed rest before beginning physiotherapy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/jaaved-jaaferi-says-society-is-intolerant-of-comedy-now-discusses-pranit-more-row-2927652-2026-07-15",
-      "headline": "Jaaved Jaaferi says society is intolerant of comedy now, discusses Pranit More row Jaaved Jaaferi backed Pranit More's right to perform after the comedian faced backlash over a crowd-work clip. He said the reaction showed how comedians become easy targets and humour is now judged without context."
+      "headline": "The Odyssey review: A timeless epic reborn through Christopher Nolan's geniusRelease Date:Fri Jul 17, 2026 Filmmaker Christopher Nolan's The Odyssey reimagines Odysseus' journey home as a vast modern epic. The film pairs mythic scale with the emotional toll of war, family separation and survival."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-argentina-vs-england-semi-final-match-report-comeback-thomas-tuchel-2948858-2026-07-16",
-      "headline": "Messi and Argentina punish timid England to storm into another World Cup finalEngland looked destined for the final after Anthony Gordon's opener, but Argentina once again found a way. Enzo Fernandez's stunning equaliser and Lautaro Martinez's late winner, inspired by Lionel Messi, sealed a dramatic comeback and sent the defending champions into back-to-back FIFA World Cup finals."
+      "url": "https://www.indiatoday.in/india/law-news/story/will-intervene-as-required-based-on-doctor-advice-centre-to-delhi-high-court-on-sonam-wangchuk-hunger-strike-2948973-2026-07-16",
+      "headline": "Will intervene based on doctors advice: Centre to court on Sonam Wangchuk's fastWill intervene as required based on doctor advice: Centre to Delhi High Court on Sonam Wangchuk hunger strike"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/sonam-wangchuk-hunger-strike-day-19-neet-protester-urges-july-20-parliament-march-2948888-2026-07-16",
-      "headline": "I'm not in good shape: Sonam Wangchuk enters day 19 of indefinite hunger strikeSonam Wangchuk, who entered the 19th day of his indefinite hunger strike at Jantar Mantar on Thursday, said he was \"not in good shape but not so bad either\" as doctors kept him under round-the-clock medical supervision after his weight dropped to 57.15 kg as of July 15."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/thomas-tuchel-england-vs-argentina-blunder-legends-slam-rooney-owen-shearer-2948869-2026-07-16",
-      "headline": "Tuchel's decisions cost us: England legends slam head coach for semi-final blunderFIFA World Cup 2026: Wayne Rooney led the criticism of Thomas Tuchel after England's 2-1 World Cup semi-final defeat to Argentina, saying the manager's tactical decisions \"cost us\" the match. Shearer, Neville, Richards and Owen also questioned England's passive approach."
+      "headline": "I'm not in good shape: Sonam Wangchuk enters Day 19 of indefinite hunger strikeAs per the latest health update shared by the doctor monitoring Sonam Wangchuk, the 59-year-old activist's weight has dropped to 56.65 kg, down 500 grams in the last 24 hours and over 9 kg since the start of his hunger strike."
     },
     {
       "sentiment": "positive",
@@ -221,18 +216,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/the-odyssey-review-christopher-nolan-matt-damon-tom-holland-mythic-imax-epic-2948718-2026-07-15",
-      "headline": "The Odyssey review: A timeless epic reborn through Christopher Nolan's geniusRelease Date:Fri Jul 17, 2026Director Christopher Nolan's The Odyssey reimagines Odysseus' journey home as a vast modern epic. The film pairs mythic scale with the emotional toll of war, family separation and survival."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/chhattisgarh-e20-petrol-consumer-court-raipur-car-owner-engine-damage-ruling-2948855-2026-07-16",
-      "headline": "India's first consumer court order on E20 goes in Chhattisgarh vehicle owner's favourThe Raipur consumer commission ruled for a vehicle owner who blamed E20 petrol for recurring engine trouble. The order highlights fuel choice constraints and fixes liability for repair costs and compensation."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/karnataka/story/dharwad-doctor-murder-dr-kiran-honannavar-killed-son-stabbed-alleged-wife-attack-2948896-2026-07-16",
-      "headline": "Doctor murdered, 8-year-old son stabbed. Cops find wife scrolling phone by bodiesDr Kiran Honannavar was allegedly killed by his doctor wife inside their Dharwad apartment, while their eight-year-old son was also stabbed. A video from the scene showed Dr Honannavar's wife lying down and scrolling through her phone while the bodies of her husband and son lay in pools of blood."
+      "headline": "Karnataka doctor killed, son stabbed, wife found scrolling on phone beside bodiesDr Kiran Honannavar was allegedly killed by his doctor wife inside their apartment in Karnataka's Dharwad, while their eight-year-old son was also allegedly stabbed. A video from the scene showed Dr Honannavar's wife lying down and scrolling through her phone while the bodies of her husband and son lay in a pool of blood."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-1992-punjab-police-a-satluj-of-excesses-2948617-2026-07-15",
+      "headline": "From the India Today archives (1992) | Punjab police: A Satluj of excessesHow the Punjab police rampantly transgressed the limits of law while battling insurgency"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/argentina-england-fifa-semi-final-malvinas-falklands-banner-controversy-explained-2948968-2026-07-16",
+      "headline": "Story behind Messi and Co holding Falklands banner after England winArgentina's players celebrated their stunning semi-final win over England with a banner reading 'The Falklands are Argentine'. It reopened a decades-old political wound right in the middle of football's biggest stage. What is the controversy all about?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/the-odyssey-explained-the-3000-year-old-story-behind-christopher-nolan-biggest-film-2948540-2026-07-16",
+      "headline": "The Odyssey explained: 3,000-year-old story behind Christopher Nolan's biggest filmAs Christopher Nolan's The Odyssey arrives in Indian cinemas, here's everything to know about Homer's 3,000-year-old epic, the legendary hero Odysseus and the timeless story that inspired the film."
     },
     {
       "sentiment": "positive",
@@ -241,68 +241,53 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-fifa-world-cup-semi-final-adaptation-masterclass-argentina-vs-england-2948867-2026-07-16",
-      "headline": "Is Messi really 39? Ageless, tireless and still football's greatest conductorAt 39, Lionel Messi no longer overwhelms football with pace. He now bends matches to his rhythm, turning intelligence into Argentina's greatest weapon. England discovered it the hard way. Spain are next to try and stop football's ultimate orchestrator."
+      "url": "https://www.indiatoday.in/movies/reviews/story/the-odyssey-review-christopher-nolan-matt-damon-tom-holland-mythic-imax-epic-2948718-2026-07-15",
+      "headline": "The Odyssey review: A timeless epic reborn through Christopher Nolan's geniusRelease Date:Fri Jul 17, 2026Filmmaker Christopher Nolan's The Odyssey reimagines Odysseus' journey home as a vast modern epic. The film pairs mythic scale with the emotional toll of war, family separation and survival."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-argentina-vs-england-fifa-world-cup-people-talk-crap-reaction-2948872-2026-07-16",
-      "headline": "Argentina didn't give people a chance to talk crap: Lionel Messi after England winFIFA World Cup 2026: Lionel Messi said Argentina denied critics the chance to \"talk crap\" after their 2-1 comeback win over England in the FIFA World Cup semi-final. The captain also said the reigning champions always believed they were the better football team."
+      "url": "https://www.indiatoday.in/sports/football/story/thomas-tuchel-england-vs-argentina-blunder-legends-slam-rooney-owen-shearer-2948869-2026-07-16",
+      "headline": "Tuchel's decisions cost us: England legends slam head coach for semi-final blunderFIFA World Cup 2026: Wayne Rooney led the criticism of Thomas Tuchel after England's 2-1 World Cup semi-final defeat to Argentina, saying the manager's tactical decisions \"cost us\" the match. Shearer, Neville, Richards and Owen also questioned England's passive approach."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sonam-wangchuk-hunger-strike-tmc-warns-centre-as-neet-protest-turns-critical-ptag-2948497-2026-07-15",
-      "headline": "Sonam Wangchuk in critical condition, Centre responsible if anything happens: TMCTMC urged Union Education Minister Dharmendra Pradhan to break his silence and open talks with Sonam Wangchuk, warning the activist's health had turned critical after 18 days on hunger strike."
+      "url": "https://www.indiatoday.in/lifestyle/society/story/are-prenups-only-for-the-rich-legal-india-2948370-2026-07-16",
+      "headline": "Are prenups only for the rich?Conversations around prenup mostly surface when it's either a celebrity wedding, or a celebrity divorce. By and large, prenup is mostly associated as just one of those rich people's things. But is it really the case?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/night-at-cockroach-janta-party-protest-jantar-mantar-sonam-wangchuk-hunger-strike-2948080-2026-07-15",
-      "headline": "I spent a night as a cockroach at CJP's Jantar Mantar protest. This is what I sawI stayed overnight at the Cockroach Janta Party (CJP) protest site at New Delhi's Jantar Mantar without revealing my identity. I spoke to the participants, ate the food being served and overheard the conversations around fasting activist Sonam Wangchuk. I also noticed the unease over absent CJP leaders."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sonam-wangchuk-cockroach-janta-party-protest-dharmendra-pradhan-resignation-hunger-strike-2948580-2026-07-15",
-      "headline": "When Dharmendra Pradhan met Sonam WangchukWhen Union Education Minister Dharmendra Pradhan and Ladakh-based activist and educationist Sonam Wangchuk held a meeting in 2023 over the National Education Policy, it reflected warmth and optimism. Three years later, Wangchuk is on an indefinite hunger strike, demanding Pradhan's resignation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/neet-paper-leak-cbi-says-maharashtra-coaching-owner-paid-rs-5-lakh-for-chemistry-questions-ptag-2948851-2026-07-16",
-      "headline": "Rs 5 lakh bribe to paper-setter, 111 questions matched: CBI in NEET leak caseThe CBI told a special court that a Latur coaching centre owner allegedly paid Rs 5 lakh for leaked NEET chemistry questions. The claim strengthens the prosecution's case as the agency opposes bail and cites matched handwritten notes."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/utah-mall-stabbing-muslim-man-attacked-valley-fair-suspect-targeted-religion-2948673-2026-07-15",
-      "headline": "Are you Muslim? Indian man survives after being stabbed 15 times at US mallAn Indian Muslim man was stabbed inside a Utah shopping mall after being questioned about his religion. Police said the suspect admitted targeting him because of his religion and warned that he posed a serious threat to the public."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/argentina-vs-england-falkland-celebration-fifa-rules-world-cup-semifinal-2948864-2026-07-16",
-      "headline": "Argentina celebrate England win with Falklands banner. Is it breach of FIFA rules?FIFA World Cup 2026: Argentina's post-match celebrations after beating England in the World Cup semi-final took a political turn as players displayed a \"Las Malvinas Son Argentinas\" banner. The incident could draw FIFA scrutiny over rules banning political messages inside stadiums."
+      "url": "https://www.indiatoday.in/sports/football/story/jude-bellingham-argentina-vs-england-post-match-clash-world-cup-semi-final-valentin-barco-2948921-2026-07-16",
+      "headline": "Watch: Bellingham slaps Argentina star as ugly scenes erupt after England's exitJude Bellingham became embroiled in a post-match confrontation with Argentina players after England's semi-final defeat. The flashpoint saw him slap Argentina's Valentin Barco right after the Three Lions were beaten."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/uttar-pradesh-ghaziabad-lift-brawl-cctv-former-aoa-office-bearers-clash-gs-7-society-2948873-2026-07-16",
-      "headline": "Video: Society row turns ugly as former office-bearers fight inside Ghaziabad liftTwo former AOA office-bearers were seen fighting inside a lift at Ghaziabad's GS-7 society. The viral CCTV clip has triggered a police inquiry and concern among residents."
+      "headline": "Video: MMA-style brawl inside Ghaziabad society lift as ex-office-bearers clashTwo former AOA office-bearers were seen fighting inside a lift at Ghaziabad's GS-7 society. The viral CCTV clip has triggered a police inquiry and concern among residents."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rajasthan-newborn-hospital-case-five-postpartum-women-refuse-dialysis-renew-euthanasia-plea-over-kidney-transplants-2948518-2026-07-15",
-      "headline": "Kidney transplant or euthanasia: 5 new mothers in Rajasthan refuse dialysisThe women allege their kidneys were damaged due to medical negligence and suspected spurious medicines during delivery, a charge the hospital denies. Hospital authorities say the women are stable, are receiving free treatment, and that it is too early under medical protocol to decide whether kidney transplants will be required."
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-fy26-interest-credited-how-to-check-pf-balance-8-25-percent-34-crore-accounts-online-guide-umang-2948913-2026-07-16",
+      "headline": "EPFO credits FY26 interest to 34 crore accounts. Here's how to check your PF balanceEPFO has credited 8.25% FY26 interest to 34 crore member accounts by July 15. The early rollout, enabled by its centralised IT system, marks the fastest completion yet."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/us-news/story/utah-mall-stabbing-muslim-man-attacked-valley-fair-suspect-targeted-religion-2948673-2026-07-15",
+      "headline": "'Are you Muslim?' Indian man stabbed 15 times over religion at US mallAn Indian Muslim man was critically injured in a suspected hate-motivated stabbing inside a Utah mall, prompting the Indian Consulate in San Francisco to extend consular assistance to his family."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pok-protests-jaac-march-muzaffarabad-4000-rangers-deployed-pakistan-crackdown-rawalakot-2948474-2026-07-15",
-      "headline": "POK on edge as showdown looms: 12 killed, 4,000 Rangers deployed, media blacked outCities and towns in Pakistan-Occupied Kashmir (POK) have been sealed, and an undeclared media blackout has been imposed on Rawalakot ahead of the march to Muzaffarabad on Wednesday. At least 12 people were killed in Tuesday's clashes as the Pakistani establishment stepped up its crackdown."
+      "url": "https://www.indiatoday.in/india/story/chhattisgarh-e20-petrol-consumer-court-raipur-car-owner-engine-damage-ruling-2948855-2026-07-16",
+      "headline": "India's first consumer court order on E20 goes in Chhattisgarh vehicle owner's favourThe Raipur consumer commission ruled for a vehicle owner who blamed E20 petrol for recurring engine trouble. The order highlights fuel choice constraints and fixes liability for repair costs and compensation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/monsoon-revival-india-bay-of-bengal-low-pressure-rainfall-july-2948384-2026-07-15",
-      "headline": "Monsoon warming up in Bay of Bengal after power nap. When will it rain?Something brewing in the Bay of Bengal is expected to revive the monsoon in coming days, bringing widespread rain to several states. Read when rain will arrive and where."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jr-ntr-dhanush-murugan-films-god-vs-king-debate-2947548-2026-07-16",
+      "headline": "God or King? The fascinating divide between Jr NTR and Dhanush's Murugan filmsJr NTR-Trivikram and Dhanush-Vetri Maaran have announced different Murugan films within days of each other. Their contrasting portrayals of Lord Murugan have sparked a wider debate on faith, history and Tamil identity."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/the-odyssey-explained-the-3000-year-old-story-behind-christopher-nolan-biggest-film-2948540-2026-07-16",
-      "headline": "The Odyssey explained: 3,000-year-old story behind Christopher Nolan's biggest filmAs Christopher Nolan's The Odyssey arrives in Indian cinemas, here's everything to know about Homer's 3,000-year-old epic, the legendary hero Odysseus and the timeless story that inspired the film."
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-fifa-world-cup-semi-final-adaptation-masterclass-argentina-vs-england-2948867-2026-07-16",
+      "headline": "Is Messi really 39? Ageless, tireless and still football's greatest conductorAt 39, Lionel Messi no longer overwhelms football with pace. He now bends matches to his rhythm, turning intelligence into Argentina's greatest weapon. England discovered it the hard way. Spain are next to try and stop football's ultimate orchestrator."
     },
     {
       "sentiment": "negative",
@@ -311,16 +296,51 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/dutch-woman-thought-mumbai-was-her-dream-city-until-bengaluru-changed-her-mind-2948440-2026-07-15",
-      "headline": "Dutch woman thought Mumbai was her dream city, until Bengaluru changed her mindA Dutch woman shared why moving to Mumbai from Bengaluru no longer matched the life she needed after becoming a mother. Her video sparked conversation on how cities can feel different as priorities shift with life stages."
+      "url": "https://www.indiatoday.in/india/story/maulana-jarjis-ansari-krishna-namaz-claim-protests-janmabhoomi-dispute-2948905-2026-07-16",
+      "headline": "Row after UP cleric says Lord Krishna was Muslim, offered namazA video of Maulana Jarjis Ansari claiming that Lord Krishna was a Muslim who offered namaz five times a day has sparked controversy, with Hindu organisations demanding his arrest."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/russia-seeks-more-petrol-from-india-after-ukrainian-attacks-on-refineries-reuters-2948834-2026-07-15",
-      "headline": "Russia seeks more petrol from India as Ukrainian strikes cripple oil refineriesAmong the Russian companies that have reportedly reached out are Rosneft, Gazprom Neft and Lukoil. The sources told Reuters that discussions have taken place with both private and government-owned refiners in India."
+      "url": "https://www.indiatoday.in/sports/football/story/argentina-vs-england-falkland-celebration-fifa-rules-world-cup-semifinal-2948864-2026-07-16",
+      "headline": "Argentina celebrate England win with Falklands banner. Is it breach of FIFA rules?FIFA World Cup 2026: Argentina's post-match celebrations after beating England in the World Cup semi-final took a political turn as players displayed a \"Las Malvinas Son Argentinas\" banner. The incident could draw FIFA scrutiny over rules banning political messages inside stadiums."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/neet-paper-leak-cbi-says-maharashtra-coaching-owner-paid-rs-5-lakh-for-chemistry-questions-ptag-2948851-2026-07-16",
+      "headline": "Rs 5 lakh bribe to paper-setter, 111 questions matched: CBI in NEET leak caseThe CBI told a special court that a Latur coaching centre owner allegedly paid Rs 5 lakh for leaked NEET chemistry questions. The claim strengthens the prosecution's case as the agency opposes bail and cites matched handwritten notes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/sonam-wangchuk-cockroach-janta-party-protest-dharmendra-pradhan-resignation-hunger-strike-2948580-2026-07-15",
+      "headline": "When Dharmendra Pradhan met Sonam WangchukWhen Union Education Minister Dharmendra Pradhan and Ladakh-based activist and educationist Sonam Wangchuk held a meeting in 2023 over the National Education Policy, it reflected warmth and optimism. Three years later, Wangchuk is on an indefinite hunger strike, demanding Pradhan's resignation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/monsoon-revival-india-bay-of-bengal-low-pressure-rainfall-july-2948384-2026-07-15",
+      "headline": "Monsoon warming up in Bay of Bengal after power nap. When will it rain?Something brewing in the Bay of Bengal is expected to revive the monsoon in coming days, bringing widespread rain to several states. Read when rain will arrive and where."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-lamine-yamal-viral-photo-history-fifa-world-cup-final-spain-vs-argentina-2948942-2026-07-16",
+      "headline": "Messi faces Lamine Yamal in World Cup final: The story of that iconic bathtub photo From a vintage charity photo to a New Jersey showpiece, Lionel Messi and Lamine Yamal, both iconic graduates of Barcelona's famed La Masia academy, set up the ultimate generational showdown in the FIFA World Cup 2026 final. Here's the story of that iconic bathtub photoshoot from 2007."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-reaction-jordan-pickford-penalty-cheat-sheet-argentina-england-world-cup-semi-final-2948944-2026-07-16",
+      "headline": "Watch: Messi's priceless reaction as Argentina find ENG goalkeeper's cheat sheet After Argentina's late win over England, Lionel Messi and his teammates examined Jordan Pickford's penalty cheat sheet in Atlanta. Argentina moved to the final with Messi pulling off two stunning assists in the second half."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/jude-bellingham-argentina-vs-england-post-match-clash-world-cup-semi-final-valentin-barco-2948921-2026-07-16",
+      "headline": "Watch: Bellingham slaps Argentina star as ugly scenes erupt after England's exit Jude Bellingham became embroiled in a post-match confrontation with Argentina players after England's semi-final defeat. The flashpoint saw him slap Argentina's Valentin Barco right after the Three Lions were beaten."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-jude-bellingham-spat-argentina-fans-roast-england-star-after-semi-final-loss-2948899-2026-07-16",
+      "headline": "Lionel Messi's reaction to Jude Bellingham provocation is unmissable: Watch video Jude Bellingham received a chilling reminder from Argentina fans not to mess with Lionel Messi, as the England midfielder's spat with the football legend went viral during the semi-final of the FIFA World Cup 2026."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/england-vs-argentina-romero-slams-gary-neville-stupid-comment-semi-final-2948892-2026-07-16",
@@ -359,22 +379,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/england-vs-argentina-thomas-tuchel-no-regrets-substitutions-tactics-fifa-world-cup-semi-final-2948862-2026-07-16",
-      "headline": "Thomas Tuchel has no regrets despite England's World Cup heartbreak vs Argentina Thomas Tuchel defended his tactical decisions after England's heartbreaking World Cup semi-final defeat to Argentina, insisting he had \"no regrets\" despite late criticism over his substitutions as the Three Lions surrendered a one-goal lead to miss out on a place in the final."
+      "headline": "Thomas Tuchel has no regrets despite England's World Cup heartbreak vs ArgentinaThomas Tuchel defended his tactical decisions after England's heartbreaking World Cup semi-final defeat to Argentina, insisting he had \"no regrets\" despite late criticism over his substitutions as the Three Lions surrendered a one-goal lead to miss out on a place in the final."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-argentina-vs-england-semi-final-match-report-comeback-thomas-tuchel-2948858-2026-07-16",
-      "headline": "Messi and Argentina punish timid England to storm into another World Cup final England looked destined for the final after Anthony Gordon's opener, but Argentina once again found a way. Enzo Fernandez's stunning equaliser and Lautaro Martinez's late winner, inspired by Lionel Messi, sealed a dramatic comeback and sent the defending champions into back-to-back FIFA World Cup finals."
+      "headline": "Messi and Argentina punish timid England to storm into another World Cup finalEngland looked destined for the final after Anthony Gordon's opener, but Argentina once again found a way. Enzo Fernandez's stunning equaliser and Lautaro Martinez's late winner, inspired by Lionel Messi, sealed a dramatic comeback and sent the defending champions into back-to-back FIFA World Cup finals."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/england-vs-argentina-live-score-messi-fifa-world-cup-semi-final-bellingham-kane-updates-2948777-2026-07-15",
-      "headline": "ENG 1-2 ARG Highlights: Argentina make late comeback to reach the final England (ENG) vs Argentina (ARG) Highlights, FIFA World Cup 2026 semi-final: (ENG 1-2 ARG) England came within touching distance of the FIFA World Cup final before Argentina produced another trademark comeback. Fernandez's equaliser and Lautaro Martinez's late winner, both inspired by Lionel Messi's brilliance, sent the defending champions into a mouthwatering final against Spain while leaving England heartbroken."
+      "headline": "ENG 1-2 ARG Highlights: Argentina make late comeback to reach the finalEngland (ENG) vs Argentina (ARG) Highlights, FIFA World Cup 2026 semi-final: (ENG 1-2 ARG) England came within touching distance of the FIFA World Cup final before Argentina produced another trademark comeback. Fernandez's equaliser and Lautaro Martinez's late winner, both inspired by Lionel Messi's brilliance, sent the defending champions into a mouthwatering final against Spain while leaving England heartbroken."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-durham-return-england-retirement-one-day-cup-2948759-2026-07-15",
-      "headline": "Ben Stokes returns to Durham with 'new lease of life' after England retirement Ben Stokes returns to Durham for the first time since retiring from international cricket, beginning a new chapter far from England's spotlight. The One-Day Cup opener offers the all-rounder a chance to rediscover the joy of playing where it all began."
+      "headline": "Ben Stokes returns to Durham with 'new lease of life' after England retirementBen Stokes returns to Durham for the first time since retiring from international cricket, beginning a new chapter far from England's spotlight. The One-Day Cup opener offers the all-rounder a chance to rediscover the joy of playing where it all began."
     },
     {
       "sentiment": "positive",
@@ -455,26 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/argentina-vs-england-world-cup-semi-final-scaloni-reaction-messi-kane-2948087-2026-07-15",
       "headline": "Argentina vs England: Coach Scaloni outlines formula to reach World Cup finalArgentina coach Lionel Scaloni has urged his players to combine their trademark grit with their attacking quality when they take on England in the FIFA World Cup semi-final on Wednesday, insisting that determination alone will not be enough to secure a place in the final."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/england-vs-argentina-semi-final-fifa-world-cup-lionel-messi-diego-maradona-hand-of-god-preview-2946450-2026-07-15",
-      "headline": "England vs Argentina semifinal guide: Messi steps into football's fiercest rivalryEngland vs Argentina semi-final: England and Argentina do not meet as ordinary opponents. Rooted in Maradona's infamous 1986 quarter-final, this rivalry carries weight few international fixtures can match. Now Messi faces the one team that has always eluded him with a spot in the final against Spain up for grabs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/messi-favourite-referee-ismail-elfath-argentina-vs-england-world-cup-semi-final-2948085-2026-07-15",
-      "headline": "Lionel Messi's perfect-record referee to officiate Argentina vs England semi-finalFIFA has appointed Ismail Elfath to officiate Argentina's World Cup semi-final against England in Atlanta. Messi has been unbeaten in all five matches involving the Moroccan-American referee."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/spain-fifa-world-cup-final-pedri-lamine-yamal-instagram-post-manifestation-2948081-2026-07-15",
-      "headline": "How Pedri and Lamine Yamal manifested Spain's World Cup final into existencePedri and Lamine Yamal's old Instagram post has resurfaced after Spain reached the World Cup final on 19 July. What once seemed cheeky now reflects the belief driving Spain's young side into a record-chasing title match."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/spain-vs-france-fifa-world-cup-2026-de-la-fuente-2010-spirit-back-2948079-2026-07-15",
-      "headline": "Spain have found their 2010 World Cup spirit: De La Fuente after France winSpain beat France 2-0 in Dallas to reach the 2026 World Cup final, after which Luis de la Fuente said his side had rediscovered the spirit of 2010. The coach said the squad's unity, humility and collective mindset have put La Roja one win from a second world title."
     }
   ],
   "education": [
