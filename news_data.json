@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shabana-azmi-meets-cjp-protesters-ahead-of-sansad-march-prakash-raj-joins-watch-2951559-2026-07-19",
+      "headline": "Shabana Azmi meets CJP protesters ahead of Sansad march; Prakash Raj joins. Watch Shabana Azmi and Prakash Raj joined the Cockroach Janata Party (CJP) protest at Jantar Mantar ahead of its planned Parliament march. Videos of the actors expressing solidarity with the protesters have gone viral on social media."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/tanishk-bagchi-claims-royalty-dues-for-saiyaara-track-in-deleted-post-yrf-reacts-2951503-2026-07-19",
       "headline": "Tanishk Bagchi claims royalty dues for Saiyaara track in deleted post; YRF reacts A royalty dispute has emerged between composer Tanishk Bagchi and Yash Raj Films over the hit Saiyaara title track. While Tanishk claimed that Rs 8 lakh in royalties remain unpaid, YRF said all payments have been made as per the agreed contract."
     },
@@ -191,23 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/katrina-kaif-birthday-photos-actor-shares-intimate-moments-with-vicky-kaushal-son-vihaan-2951159-2026-07-19",
       "headline": "Katrina Kaif's birthday album with Vicky Kaushal and son Vihaan is pure joy Actor Katrina Kaif shared beautiful moments from her 43rd birthday celebrations with Vicky Kaushal and son Vihaan. The post offered fans a rare look at her low-key family celebration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/national-film-awards-2024-dhanush-mammootty-raayan-brahmayugam-captain-miller-kalki-2898-ad-2951128-2026-07-19",
-      "headline": "National Film Awards: Dhanush, Mammootty celebrate Raayan and Brahmayugam wins Actors Dhanush and Mammootty shared posts on social media after winning major honours at the 72nd National Film Awards. They celebrated their win and congratulated other winners as well."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-police-deny-permission-cjp-march-to-parliament-monsoon-session-2951480-2026-07-19",
-      "headline": "No permission for CJP's Parliament march: Delhi Police warns of actionThe move comes a day after activist Sonam Wangchuk was forcibly shifted to Safdarjung Hospital after his health deteriorated on the 21st day of his hunger strike at Jantar Mantar. Wangchuk has described his hospitalisation as an \"illegal detention\" in his first message to supporters after being removed from the protest site."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/govt-right-to-shift-sonam-wangchuk-to-hospital-as-he-didnt-voluntarily-seek-medical-care-delhi-high-court-2951310-2026-07-19",
-      "headline": "Wangchuk didn't voluntarily check into hospital, govt right to shift him: Delhi HCA courtroom battle over Sonam Wangchuk's hospitalisation turns on conflicting medical reports, a 17-day hunger strike and questions over consent, as the Delhi High Court weighs health, autonomy and government responsibility."
+      "url": "https://www.indiatoday.in/cities/delhi/story/sonam-wangchuk-hunger-strike-parliament-assurance-education-accountability-2951550-2026-07-19",
+      "headline": "Sonam Wangchuk's wife reveals what it will take for him to end hunger strikeThe announcement comes a day before the CJP's planned march to Parliament, which the outfit says is aimed at pressing for a judicial probe into alleged examination irregularities and broader reforms in India's education system."
     },
     {
       "sentiment": "negative",
@@ -216,8 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/monsoon-comeback-next-week-rain-forecast-india-imd-monsoon-trough-low-pressure-2951098-2026-07-19",
-      "headline": "Monsoon set for a strong comeback: When and where will it rain next week?The monsoon is set for a strong comeback early next week, with widespread rain expected over North, East and Central India. A fresh Bay of Bengal low-pressure system will pull the monsoon trough back into position and end the sticky heat."
+      "url": "https://www.indiatoday.in/india/story/govt-right-to-shift-sonam-wangchuk-to-hospital-as-he-didnt-voluntarily-seek-medical-care-delhi-high-court-2951310-2026-07-19",
+      "headline": "Wangchuk didn't voluntarily check into hospital, govt right to shift him: Delhi HCA courtroom battle over Sonam Wangchuk's hospitalisation turns on conflicting medical reports, a 17-day hunger strike and questions over consent, as the Delhi High Court weighs health, autonomy and government responsibility."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-england-3rd-odi-live-score-lords-virat-kohli-rohit-sharma-2951224-2026-07-19",
+      "headline": "3rd ODI Live: Rohit responds to retirement rumours with Lord's hundredIndia (IND) vs England (ENG), 3rd ODI Live Score: IND (206/1 in 31 overs), Adil Rashid finally gave England the breakthrough they desperately needed, dismissing Shubman Gill for a well-made 77 to end a magnificent 147-run opening stand with Rohit Sharma in the series-deciding third ODI at Lord's on Sunday. Chasing a daunting 388, India had made the ideal start as Rohit and Gill dominated the England attack with positive strokeplay. Gill brought up his half-century off 53 balls before converting it into a fluent 77, while Rohit reached his fifty in just 50 deliveries."
     },
     {
       "sentiment": "positive",
@@ -226,23 +226,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-police-deny-permission-cjp-march-to-parliament-monsoon-session-2951480-2026-07-19",
+      "headline": "No permission for CJP's Parliament march: Delhi Police warns of actionThe move comes a day after activist Sonam Wangchuk was forcibly shifted to Safdarjung Hospital after his health deteriorated on the 21st day of his hunger strike at Jantar Mantar. Wangchuk has described his hospitalisation as an \"illegal detention\" in his first message to supporters after being removed from the protest site."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/law-news/story/sonam-wangchuk-hunger-strike-bns-section-226-police-intervention-delhi-high-court-2951376-2026-07-19",
       "headline": "Know your laws: Wangchuk case raises a bigger question on hunger strikesFrom Irom Sharmila to Sonam Wangchuk, India's history of hunger strikes meets a new legal question: when does a protest become attempted suicide, and how far can the State go to intervene?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/argentina-spain-messi-vs-yamal-fifa-world-cup-final-preview-barcelona-link-2951088-2026-07-19",
+      "headline": "Messi vs Yamal: The World Cup final where Barcelona's past and future collideFIFA World Cup 2026: Argentina and Spain meet in the World Cup final with Lionel Messi and Lamine Yamal at the centre of attention. A resurfaced Barcelona photograph and a clash of styles have given the match an added sense of history."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/monsoon-comeback-next-week-rain-forecast-india-imd-monsoon-trough-low-pressure-2951098-2026-07-19",
+      "headline": "Monsoon set for a strong comeback: When and where will it rain next week?The monsoon is set for a strong comeback early next week, with widespread rain expected over North, East and Central India. A fresh Bay of Bengal low-pressure system will pull the monsoon trough back into position and end the sticky heat."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/iran-us-strikes-abbas-araghchi-recalls-asking-trump-envoy-steve-witkoff-during-us-talks-2951447-2026-07-19",
       "headline": "Have you ever negotiated fearing death? Iran minister recalls asking US envoyAbbas Araghchi said he asked Steve Witkoff if he had ever negotiated under the threat of being bombed. His remarks came as US-Iran strikes resumed and criticism of diplomacy mounted in Tehran."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-england-3rd-odi-live-score-lords-virat-kohli-rohit-sharma-2951224-2026-07-19",
-      "headline": "3rd ODI Live Score: Shubman, Rohit keep India afloat in 388 chaseIndia (IND) vs England (ENG), 3rd ODI Live Score: IND (100/0 in 18.3 ovs), Shubman Gill has hit a 53-ball fifty, and along with Rohit Sharma, he has made a steady start as India are looking to chase down 388. Earlier, Ben Duckett's 141, Joe Root's half-century and Jos Buttler's cameo helped the hosts post the highest team total at the venue."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/isro-satellite-images-india-cloud-cover-insat-monsoon-imd-2026-rain-science-news-2951126-2026-07-19",
-      "headline": "Isro satellite images show clouds over nearly two-thirds of India: What to expectIsro's INSAT-3DR satellite images show clouds covering nearly two-thirds of India on July 19 as the monsoon turns active. Here is how satellites measure cloud cover and what cloud top temperatures reveal about storms."
     },
     {
       "sentiment": "positive",
@@ -253,11 +258,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/north-india-heavy-rain-forecast-imd-warns-of-monsoon-revival-uttarakhand-on-alert-landslides-flash-floods-science-2951381-2026-07-19",
       "headline": "Monsoon roars back on Monday, flash floods likely in North IndiaThe India Meteorological Department has forecast heavy to extremely heavy rainfall across North and Northeast India on Monday, July 20, with a flash flood alert issued for Uttarakhand and parts of Assam and Meghalaya."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/argentina-spain-messi-vs-yamal-fifa-world-cup-final-preview-barcelona-link-2951088-2026-07-19",
-      "headline": "Messi vs Yamal: The World Cup final where Barcelona's past and future collideFIFA World Cup 2026: Argentina and Spain meet in the World Cup final with Lionel Messi and Lamine Yamal at the centre of attention. A resurfaced Barcelona photograph and a clash of styles have given the match an added sense of history."
     },
     {
       "sentiment": "positive",
@@ -323,6 +323,11 @@
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-final-spain-vs-argentina-live-score-lionel-messi-lamine-yamal-2951554-2026-07-19",
+      "headline": "Spain vs Argentina Live: Will Lamine Yamal spoil Messi's perfect farewell? Spain vs Argentina Live Score, FIFA World Cup Final: Lionel Messi's Argentina are in their second straight final. Will they defend their title or will Lamine Yamal rise to the occasion and announce himself as the next big thing in world football?"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/eng-vs-ind-rohit-sharma-lords-dive-3rd-odi-video-chants-2951459-2026-07-19",
       "headline": "Rohit Sharma, 39 years young, sends Lord's crowd wild with electric diving effort Rohit Sharma turned back the clock at Lord's, producing a stunning diving stop and a crucial catch to delight the crowd during the third ODI against England. The fielding masterclass came amid speculation surrounding the Indian captain's ODI future."
     },
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-world-cup-2026-final-live-streaming-india-argentina-vs-spain-2951254-2026-07-19",
-      "headline": "World Cup final live streaming: All you need to know about Argentina vs Spain Argentina face Spain in the FIFA World Cup 2026 final at MetLife Stadium. Messi's charge for redemption meets Yamal's bid to own the game's biggest stage. Here's all you need to know about the livestreaming details of the clash."
+      "headline": "World Cup final live streaming: All you need to know about Argentina vs SpainArgentina face Spain in the FIFA World Cup 2026 final at MetLife Stadium. Messi's charge for redemption meets Yamal's bid to own the game's biggest stage. Here's all you need to know about the livestreaming details of the clash."
     },
     {
       "sentiment": "positive",
@@ -394,7 +399,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-england-3rd-odi-live-score-lords-virat-kohli-rohit-sharma-2951224-2026-07-19",
-      "headline": "3rd ODI Live Score: Shubman hits fifty, Rohit keeps India afloat in 388 chaseIndia (IND) vs England (ENG), 3rd ODI Live Score: IND (89/0 in 15 ovs), Shubman Gill has hit a 53-ball fifty, and along with Rohit Sharma, he has made a steady start as India are looking to chase down 388. Earlier, Ben Duckett's 141, Joe Root's half-century and Jos Buttler's cameo helped the hosts post the highest team total at the venue."
+      "headline": "3rd ODI Live: Rohit responds to retirement rumours with Lord's hundredIndia (IND) vs England (ENG), 3rd ODI Live Score: IND (206/1 in 31 overs), Adil Rashid finally gave England the breakthrough they desperately needed, dismissing Shubman Gill for a well-made 77 to end a magnificent 147-run opening stand with Rohit Sharma in the series-deciding third ODI at Lord's on Sunday. Chasing a daunting 388, India had made the ideal start as Rohit and Gill dominated the England attack with positive strokeplay. Gill brought up his half-century off 53 balls before converting it into a fluent 77, while Rohit reached his fifty in just 50 deliveries."
     },
     {
       "sentiment": "positive",
@@ -469,12 +474,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/france-vs-england-live-3rd-place-fifa-world-cup-mbappe-kane-tuchel-2951059-2026-07-19",
-      "headline": "FRA 4-6 ENG Highlights: Bellingham ends goal-fest as England win bronzeFrance vs England Highlights, FIFA World Cup 3rd place play-off: (FRA 4-5 ENG) England defeat France 6-4 in a breathtaking third-place playoff as Bukayo Saka scores a hat-trick and Jude Bellingham seals victory in stoppage time."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/kylian-mbappe-tribute-didier-deschamps-france-vs-england-fifa-world-cup-2951057-2026-07-19",
-      "headline": "Should've offered you a better ending but we failed: Mbappe's tribute to DeschampsHours before France's World Cup third-place playoff against England, Kylian Mbappe paid an emotional tribute to outgoing coach Didier Deschamps, saying Les Bleus had \"failed\" to give him the farewell he deserved after 14 years at the helm."
+      "headline": "FRA 4-6 ENG Highlights: Bellingham ends goal-fest as England win bronzeFrance vs England Highlights, FIFA World Cup 3rd place play-off: (FRA 4-6 ENG) England defeat France 6-4 in a breathtaking third-place playoff as Bukayo Saka scores a hat-trick and Jude Bellingham seals victory in stoppage time."
     }
   ],
   "education": [
