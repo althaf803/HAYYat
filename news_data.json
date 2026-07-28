@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-assam-relief-being-human-sends-food-and-essentials-to-affected-region-2958408-2026-07-28",
+      "headline": "Salman Khan launches multi-phase relief campaign for Assam flood victims: Source Salman Khan has teamed up with his fanclub in Assam to support the flood-affected region through his NGO, Being Human. The initiative includes distributing ready-to-eat food packets and essential supplies, with plans to provide ration kits and aid in rebuilding schools and hospitals."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/avoid-hate-allu-arjun-launches-fan-insurance-scheme-aafa-summit-2026-shares-message-on-positivity-2958394-2026-07-28",
       "headline": "Avoid hate: Allu Arjun launches fan insurance scheme, shares message on positivity At the AAFA Annual Summit 2026, Allu Arjun launched insurance cover for AAFA members and met fans for hours. The move underlined his fan welfare push as he urged people to spend their time and energy on what they love."
@@ -191,23 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/dhanush-politics-rumours-asuran-karnan-vaathi-reflect-tamil-nadu-issues-2957861-2026-07-28",
       "headline": "The politics of Dhanush's films: A groundwork for his possible political entry? A viral speech has put Dhanush's political ambitions back in the spotlight. But long before the rumours, his films had already begun speaking the language of politics. From Asuran to Captain Miller, here's how his cinema may have already laid the groundwork for a political future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/dheeraj-dhoopar-lock-upp-eviction-unfair-harshad-chopra-insecure-2957920-2026-07-28",
-      "headline": "Lock Upp's Dheeraj Dhoopar takes a dig at Harshad Chopra, calls him insecure After his Lock Upp eviction, Dheeraj Dhoopar questioned the return of eliminated challengers and took a swipe at Harshad Chopra. He said the twist gave rivals an unfair edge and that dignity defined his game."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cjp-protests-delhi-protesters-attacked-threatened-cp-after-dharmendra-pradhan-exit-2957997-2026-07-28",
-      "headline": "CJP protesters targeted after Pradhan's exit: Tracked, attacked, humiliatedThe CJP's protest at Jantar Mantar ended with Dharmendra Pradhan's resignation. But days later, the fallout has intensified and several of the protesters are being identified, abused, humiliated and even assaulted on the streets. Viral videos now show CJP protesters being confronted and heckled in public spaces."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/priyanka-gandhi-v-kamakoti-gaumutra-expert-iit-madras-director-nta-task-force-neet-science-2958185-2026-07-28",
-      "headline": "Priyanka Gandhi's 'gau mutra expert' jibe targets Prof. V Kamakoti: His credentialsCongress leader Priyanka Gandhi has called IIT Madras Director V Kamakoti a gau mutra expert, months after his cow urine remarks. Here is a look at his academic record, awards and his role on the NTA exam reform task force."
+      "url": "https://www.indiatoday.in/world/story/13-indian-seafarers-trapped-on-mv-amir1-at-chornomorsk-amid-ukraine-port-attacks-2958475-2026-07-28",
+      "headline": "13 Indian sailors stranded aboard ship in Ukraine as Black Sea attacks continueThe Forward Seamen's Union of India said 13 Indian seafarers on MV AMIR1 are stranded at Chornomorsk port amid nearby drone and missile attacks. The appeal for evacuation comes after recent strikes on merchant ships off Ukraine's southern coast raised fresh safety concerns for Indian crews."
     },
     {
       "sentiment": "positive",
@@ -216,8 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cjp-warns-it-will-resume-nationwide-protests-if-govt-fails-to-withdraw-firs-against-protesters-by-today-2958321-2026-07-28",
-      "headline": "Will resume protests if govt doesn't withdraw FIRs against protesters today: CJPThe CJP threatened to resume nationwide protests, accusing the Centre of reneging on its assurance to withdraw FIRs against student protesters despite the Supreme Court's interim order barring coercive action and directing the release of eligible detainees."
+      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-updates-july-28-india-medal-tally-boxing-weightlifting-jadumani-2957983-2026-07-28",
+      "headline": "CWG Live, July 28: Priya and Preeti assured of boxing medalsCommonwealth Games 2026 Live, July 28: India's Preeti beats Nicole Clyde in the quarterfinal of women's 54kg boxing. She wins by unanimous decision and is assured of a medal. Four more Indians will be in quarterfinal action tonight. There is a weightlifting final too. Stay with us."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/cjp-protests-delhi-protesters-attacked-threatened-cp-after-dharmendra-pradhan-exit-2957997-2026-07-28",
+      "headline": "CJP protesters targeted after Pradhan's exit: Tracked, attacked, humiliatedThe CJP's protest at Jantar Mantar ended with Dharmendra Pradhan's resignation. But days later, the fallout has intensified and several of the protesters are being identified, abused, humiliated and even assaulted on the streets. Viral videos now show CJP protesters being confronted and heckled in public spaces."
     },
     {
       "sentiment": "positive",
@@ -226,18 +226,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-updates-july-28-india-medal-tally-boxing-weightlifting-jadumani-2957983-2026-07-28",
-      "headline": "CWG Live, July 28: Nirupama Devi Seram fails to win weightlifting medalCommonwealth Games 2026 Live, July 28: India's Vishal TK advanced to the 400m semifinals. Srihari Natraj also went through to the men's 100m backstroke. Karthik Budigina and Ali Imam made their way through to the final of the men's 50m freestyle S13 event. Nirupama Devi Seram, meanwhile, failed to win a medal in the women's 63kg event in weightlifting."
+      "url": "https://www.indiatoday.in/education-today/story/cbi-files-chargesheet-against-13-accused-in-neet-ug-paper-leak-case-before-delhi-court-2958464-2026-07-28",
+      "headline": "3 NTA experts among 13 chargesheeted by CBI in NEET-UG paper leak caseThe Central Bureau of Investigation (CBI) has filed a chargesheet against 13 accused, including 3 National Testing Agency (NTA) experts, in the alleged NEET-UG paper leak case before the Rouse Avenue Court in Delhi."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kangana-ranaut-saurav-das-cjp-anti-neet-protests-firs-supreme-court-2958361-2026-07-28",
-      "headline": "Even BJP doesn't take her seriously: CJP's swipe at Kangana RanautSaurav Das's remarks came after Ranaut launched a scathing attack on the CJP-led agitation over the alleged NEET paper leak, describing viral videos from the protests as \"puke-inducing\" and referring to Gen Z as the \"generation gutter\"."
+      "url": "https://www.indiatoday.in/science/story/priyanka-gandhi-v-kamakoti-gaumutra-expert-iit-madras-director-nta-task-force-neet-science-2958185-2026-07-28",
+      "headline": "Priyanka Gandhi's 'gau mutra expert' jibe targets Prof. V Kamakoti: His credentialsCongress leader Priyanka Gandhi has called IIT Madras Director V Kamakoti a gau mutra expert, months after his cow urine remarks. Here is a look at his academic record, awards and his role on the NTA exam reform task force."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/parliament-monsoon-session-2026-live-updates-paper-leak-bill-debate-rajya-sabha-lok-sabha-2957708-2026-07-28",
-      "headline": "Live: Opposition focused on politics and not legislation, alleges Kiren RijijuParliament Monsoon Session Live Updates: After six consecutive days of disruptions over the NEET exam controversy and police action against student protesters, Parliament on Tuesday took up the Anti-Paper Leak Bill in the Lok Sabha. The Opposition agreed to participate in the debate after Speaker Om Birla reached out to floor leaders to break the deadlock. The Lok Sabha has allotted at least six hours for debate on the Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026, while the Rajya Sabha is also expected to witness intense deliberations on the legislation. Stay tuned to IndiaToday.in for the latest updates from the Monsoon Session of Parliament."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/delhi-police-asks-facebook-instagram-x-youtube-to-remove-fake-posts-deepfakes-linked-to-cjp-stir-violence-2958447-2026-07-28",
+      "headline": "Remove fake posts on CJP protest violence: Delhi Police to social media platformsThe Delhi Police said thousands of fake posts, manipulated videos and misleading content were circulated on Facebook, Instagram, X and YouTube platforms during the CJP protests, spreading misinformation and vitiating the atmosphere."
     },
     {
       "sentiment": "positive",
@@ -245,19 +245,19 @@
       "headline": "Toyota launches new Hilux in India at Rs 31.99 lakh with refreshed design and upgraded cabinToyota has launched the new Hilux in India with prices starting at Rs 31.99 lakh (ex-showroom) and for the first the Hilux is offered with a 4x2 automatic variant."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/south/story/tamil-nadu-bans-rough-stone-transport-neighbouring-states-three-months-kerala-seeks-exemption-national-highway-projects-2958298-2026-07-28",
-      "headline": "Tamil Nadu bans construction material transport to neighbouring states for 3 monthsTamil Nadu has imposed a three-month ban on transporting rough stones and construction materials to Karnataka, Kerala and Andhra Pradesh, citing shortages caused by rising domestic infrastructure demand. Kerala has sought exemptions, saying the curbs could delay key National Highway projects and affect port connectivity."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/rajkot-murder-youth-beaten-to-death-over-instagram-messages-to-friends-sister-2958367-2026-07-28",
-      "headline": "Gujarat man calls friend out for tea, beats him to death for messaging his sisterThree people, including the woman's brother, have been arrested, while proceedings have been started against a minor allegedly involved in the crime."
+      "url": "https://www.indiatoday.in/world/story/padilla-bill-green-card-path-h1b-long-term-us-residents-ptag-2957869-2026-07-28",
+      "headline": "US lawmaker revives bill offering Green Card pathway for H-1B visa holdersCalifornia Senator Alex Padilla renewed his push for a Bill that would allow more than eight million long-term US residents, including H-1B visa holders, to apply for green cards after seven years of continuous residence."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/indus-waters-treaty-row-india-rejects-pakistan-indus-valley-civilisation-claim-2958379-2026-07-28",
-      "headline": "India hits back at 'desperate' Pak's Indus Valley Civilisation heritage claimIndia has rejected Pakistan's attempt to invoke the 5,000-year-old Indus Valley Civilisation to bolster its position in the ongoing Indus Waters Treaty dispute after New Delhi placed the agreement in abeyance following the April 2025 Pahalgam terror attack."
+      "url": "https://www.indiatoday.in/india/story/cjp-warns-it-will-resume-nationwide-protests-if-govt-fails-to-withdraw-firs-against-protesters-by-today-2958321-2026-07-28",
+      "headline": "Will resume protests if govt doesn't withdraw FIRs against protesters today: CJPThe CJP threatened to resume nationwide protests, accusing the Centre of reneging on its assurance to withdraw FIRs against student protesters despite the Supreme Court's interim order barring coercive action and directing the release of eligible detainees."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/johnson-and-johnson-5-5-billion-baby-powder-cancer-lawsuit-settlement-2957827-2026-07-28",
+      "headline": "Johnson & Johnson to pay $5.5 billion to settle baby powder cancer lawsuitsJohnson & Johnson has agreed to a proposed $5.5 billion deal to settle about 76,000 baby powder ovarian cancer claims in the United States. The agreement could close a decade-long talc litigation battle if 95% of claimants accept it."
     },
     {
       "sentiment": "positive",
@@ -266,18 +266,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/2-army-personnel-injured-after-landmine-blast-near-line-of-control-in-jks-uri-hospitalised-in-srinagar-2958366-2026-07-28",
-      "headline": "2 Army personnel injured after landmine blast near LoC in J&K's UriThe incident took place during operational activities in the forward area, following which the injured soldiers were evacuated and shifted to the 92 Base Hospital in Srinagar for specialised medical treatment."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-bihar-protest-ak-47-row-speaks-to-injured-student-akash-yadav-2958320-2026-07-28",
-      "headline": "Video: Rahul Gandhi speaks to student protester injured in AK-47 firing in BiharRahul Gandhi's conversation with the student comes amid a nationwide political row over a video purportedly showing a Bihar Police constable firing an AK-47 during the July 25 'Bihar Bandh' called by opposition parties over alleged NEET paper leak."
+      "url": "https://www.indiatoday.in/india/story/dharmendra-pradhan-resignation-cjp-rejects-centre-offer-on-ministry-change-2957751-2026-07-28",
+      "headline": "Baseless: BJP rejects report that govt proposed middle ground to CJP on PradhanReports had claimed that the Centre offered the CJP a change in Dharmendra Pradhan's portfolio instead of his removal, but BJP spokesperson Sambit Patra rejected the claim as \"baseless, imaginary and unfounded\". Earlier accounts said the CJP had refused to accept any alternative to Pradhan's resignation, including a change of portfolio."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/board-marks-vs-entrance-exams-indias-ugliest-education-debate-2957851-2026-07-28",
-      "headline": "Can board marks replace some entrance exams? Here's why the debate is backShould one three-hour exam determine a student's future? A fresh debate is questioning whether India has become overly reliant on entrance tests such as NEET and CUET. Here's why experts are calling for fewer exams, stronger school education and a more balanced admissions system."
+      "url": "https://www.indiatoday.in/sports/cricket/story/saransh-jain-india-vs-sri-lanka-maiden-test-call-up-domestic-cricket-2957814-2026-07-28",
+      "headline": "Who is Saransh Jain, the 33-year-old who finally earned an India Test call-up?India have rewarded years of domestic excellence by handing Saransh Jain his maiden Test call-up at the age of 33. Here's everything you need to know about the Madhya Pradesh all-rounder and the journey that brought him to the national team."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/video/vande-bharat-glides-over-chenab-rail-bridge-amid-monsoon-mist-in-jammu-kashmir-2958439-2026-07-28",
+      "headline": "Watch: Vande Bharat glides over Chenab Rail Bridge amid monsoon mistThe Vande Bharat Express was seen crossing the iconic Chenab Rail Bridge in Jammu and Kashmir, offering a stunning view of the engineering marvel set against mist-covered mountains during the monsoon season."
     },
     {
       "sentiment": "negative",
@@ -286,18 +286,18 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-calls-prahlad-joshi-filthiest-type-of-man-accuses-him-of-protecting-rapists-2958172-2026-07-28",
-      "headline": "Filthy man, shields rapists: Rahul Gandhi attacks Education Minister Pralhad JoshiCongress MP Rahul Gandhi attacked newly appointed Union Education Minister Pralhad Joshi, calling him \"the most filthy type of man\" and accusing him of \"protecting rapists\"."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-bihar-protest-ak-47-row-speaks-to-injured-student-akash-yadav-2958320-2026-07-28",
+      "headline": "Video: Rahul Gandhi speaks to student protester injured in AK-47 firing in BiharRahul Gandhi's conversation with the student comes amid a nationwide political row over a video purportedly showing a Bihar Police constable firing an AK-47 during the July 25 'Bihar Bandh' called by opposition parties over alleged NEET paper leak."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/kangana-ranaut-saurav-das-cjp-anti-neet-protests-firs-supreme-court-2958361-2026-07-28",
+      "headline": "Even BJP doesn't take her seriously: CJP's swipe at Kangana RanautSaurav Das's remarks came after Ranaut launched a scathing attack on the CJP-led agitation over the alleged NEET paper leak, describing viral videos from the protests as \"puke-inducing\" and referring to Gen Z as the \"generation gutter\"."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/gitanjali-angmo-sanatana-dharma-posts-row-interview-subramanian-swamy-aisf-left-sonam-wangchuk-2957956-2026-07-28",
-      "headline": "Sonam Wangchuk's wife triggers Sanatana Dharma debate, critics play old interviewX posts by Gitanjali Angmo, wife of activist Sonam Wangchuk, invoking Sanatana Dharma to praise Gen Z protesters triggered a political row. Wangchuk had been the face of the CJP protest. The backlash against Angmo intensified with critics circulating clips of an interview with her views about secularism and Hindu Rashtra."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/johnson-and-johnson-5-5-billion-baby-powder-cancer-lawsuit-settlement-2957827-2026-07-28",
-      "headline": "Johnson & Johnson to pay $5.5 billion to settle baby powder cancer lawsuitsJohnson & Johnson has agreed to a proposed $5.5 billion deal to settle about 76,000 baby powder ovarian cancer claims in the United States. The agreement could close a decade-long talc litigation battle if 95% of claimants accept it."
+      "url": "https://www.indiatoday.in/india/south/story/tamil-nadu-bans-rough-stone-transport-neighbouring-states-three-months-kerala-seeks-exemption-national-highway-projects-2958298-2026-07-28",
+      "headline": "Tamil Nadu bans construction material transport to neighbouring states for 3 monthsTamil Nadu has imposed a three-month ban on transporting rough stones and construction materials to Karnataka, Kerala and Andhra Pradesh, citing shortages caused by rising domestic infrastructure demand. Kerala has sought exemptions, saying the curbs could delay key National Highway projects and affect port connectivity."
     },
     {
       "sentiment": "positive",
@@ -311,16 +311,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/ncrb-2024-child-suicide-data-exam-failure-family-problems-among-leading-causes-2958266-2026-07-28",
-      "headline": "Congress attacks Centre over exam deaths; NCRB says 1,071 child suicides due to examsExamination failure contributed to 1,071 suicides among children below 18 in 2024, according to the NCRB. The report also recorded 14,488 student suicides overall, showing that while exam pressure remains a major concern, family problems, illness and relationship issues also played a significant role."
+      "url": "https://www.indiatoday.in/opinion/story/iran-us-war-trump-carter-trap-deepens-as-conflict-widens-after-ceasefire-sandeep-unnithan-opinion-2958040-2026-07-28",
+      "headline": "Trump's Iran challenge: Is the US President heading into a Carter trap?The longer President Trump stays embroiled in Iran, the more deleterious the consequences to his Presidency and his legacy."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/know-your-laws-jantar-mantar-lathicharge-plain-clothes-police-name-tags-legal-questions-cops-identification-2958354-2026-07-28",
-      "headline": "Know Your Laws: Should plainclothes cops identify themselves during a lathicharge?Videos from the student protest show plain-clothes personnel and officers without visible name tags using lathis. The images have prompted legal scrutiny over police accountability and compliance with established safeguards."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-calls-prahlad-joshi-filthiest-type-of-man-accuses-him-of-protecting-rapists-2958172-2026-07-28",
+      "headline": "Filthy man, shields rapists: Rahul Gandhi attacks Education Minister Pralhad JoshiCongress MP Rahul Gandhi attacked newly appointed Union Education Minister Pralhad Joshi, calling him \"the most filthy type of man\" and accusing him of \"protecting rapists\"."
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/uefa-furious-over-fifa-infantino-world-cup-private-investment-report-2958430-2026-07-28",
+      "headline": "UEFA furious over reports of FIFA chief Infantino's plan to sell World Cup stakes European football's governing body UEFA has strongly criticised reports that FIFA president Gianni Infantino is considering selling stakes in the men's FIFA World Cup to investors, calling the proposal a threat to the game's governance and integrity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/cwg-2026-nirupama-devi-dnf-ends-indias-perfect-weightlifting-run-2958415-2026-07-28",
+      "headline": "Nirupama Devi stumbles as India's perfect weightlifting streak in Glasgow ends Nirupama Devi's harrowing DNF in the 63kg final snapped India's six-medal weightlifting streak at Glasgow 2026, leaving coach Vijay Sharma and mentor Mirabai Chanu searching for answers after an aggressive gamble backfired."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/marc-cucurella-luis-de-la-fuente-tattoo-spain-world-cup-promise-2958400-2026-07-28",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/sharmila-dhankar-cwg-bronze-domestic-abuse-womens-shot-put-glasgow-2957972-2026-07-28",
-      "headline": "Sharmila Dhankar, once victim of domestic abuse, now has a CWG bronze Sharmila Dhankar's CWG bronze is more than a sporting milestone. It is the story of a woman who overcame childhood polio and domestic abuse to rewrite her life through para athletics."
+      "headline": "Sharmila Dhankar, once victim of domestic abuse, now has a CWG bronzeSharmila Dhankar's CWG bronze is more than a sporting milestone. It is the story of a woman who overcame childhood polio and domestic abuse to rewrite her life through para athletics."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-updates-july-28-india-medal-tally-boxing-weightlifting-jadumani-2957983-2026-07-28",
-      "headline": "CWG Live, July 28: Nirupama Devi Seram fails to win weightlifting medal Commonwealth Games 2026 Live, July 28: India's Vishal TK advanced to the 400m semifinals. Srihari Natraj also went through to the men's 100m backstroke. Karthik Budigina and Ali Imam made their way through to the final of the men's 50m freestyle S13 event. Nirupama Devi Seram, meanwhile, failed to win a medal in the women's 63kg event in weightlifting."
+      "headline": "CWG Live, July 28: Priya and Preeti assured of boxing medalsCommonwealth Games 2026 Live, July 28: India's Preeti beats Nicole Clyde in the quarterfinal of women's 54kg boxing. She wins by unanimous decision and is assured of a medal. Four more Indians will be in quarterfinal action tonight. There is a weightlifting final too. Stay with us."
     },
     {
       "sentiment": "positive",
@@ -465,16 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/gyaneshwari-yadav-wins-silver-on-commonwealth-games-debut-indias-fourth-weightlifting-medal-2957501-2026-07-27",
       "headline": "Silver on debut: Chhattisgarh's Gyaneshwari wins India's 4th weightlifting medalGyaneshwari Yadav won silver in the women's 53kg event on her Commonwealth Games debut after lifting a career-best 199kg. The result gave India its fourth weightlifting medal of the Games and underlined her steady rise on the international stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/murali-sreeshankar-long-jump-final-indian-star-qualifies-8-01m-glasgow-2957416-2026-07-27",
-      "headline": "One and done: Murali Sreeshankar qualifies for long jump final, sparks medal hopesCommonwealth Games 2026: Murali Sreeshankar cleared 8.01m in his first attempt to reach the Glasgow long jump final, while Lokesh Sathyanathan also progressed. The effort underlined his recovery from a major knee injury and strengthened India's medal hopes for Wednesday's final."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-gurindervir-crashes-out-100m-2957303-2026-07-27",
-      "headline": "CWG: Gurindervir finished 2nd in 100m heats. Why did he crash out?India's fastest man Gurindervir Singh finished second in his Commonwealth Games 100m heat but still failed to qualify for the semifinals. So, what went wrong?"
     }
   ],
   "education": [
@@ -564,14 +564,9 @@
       "headline": "The brave new totsTutotials teaching children how to take on a highly competitive world are mushrooming in the city "
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
-      "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/magazine/education/story/19921015-st-stephens-college-rules-come-under-fire-766987-2012-12-26",
-      "headline": "Courting ChristiansSt Stephen's College rules come under fire."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/magazine/education/story/20220926-education-kota-factory-season-2-2000662-2022-09-16",
+      "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
     }
   ]
 }
