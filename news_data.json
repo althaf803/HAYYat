@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/donald-trump-financial-disclosure-2025-jpmorgan-schwab-ubs-858-million-portfolio-2959279-2026-07-29",
+      "headline": "Trump's secretive $858 million portfolio managed by 4 Wall Street giantsCNBC found no evidence that Trump's financial relationships affected government decisions or individual trades, but experts said the arrangements still pose compliance and reputational risks because they involve managing the wealth of a sitting president."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/commodities/story/brent-crude-nears-90-middle-east-conflict-hormuz-tensions-2959204-2026-07-29",
       "headline": "Oil jumps nearly 7% tp $90 a barrel as Middle East conflict escalatesBrent crude climbed near $90 a barrel after fresh strikes and shipping threats in the Middle East. The escalation renewed supply concerns, with analysts warning prices could swing towards $100."
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/we-are-done-renting-why-go-zero-will-no-longer-hire-influencers-2958094-2026-07-28",
       "headline": "We are done renting: Why Go Zero will no longer hire influencersShah explained that while the company was running around 30 influencer collaborations at a time, it was difficult to measure the return on the money being spent."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/tata-sons-gets-12-less-in-fy26-biggest-tcs-payout-drop-since-covid-2958070-2026-07-28",
-      "headline": "Tata Sons gets 12% less in FY26: Biggest TCS payout drop since CovidAccording to Tata Sons' annual report, the holding company received Rs 28,291 crore in dividends from TCS in FY26, down 12% from a record Rs 32,184 crore in FY25."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/friends-say-i-look-like-young-hrithik-roshan-cjp-saurav-das-jokes-after-kangana-ranaut-post-2959330-2026-07-29",
+      "headline": "Friends say I look like young Hrithik: CJP's Saurav Das jokes after Kangana's post Saurav Das, spokesperson of CJP, responded with humour after BJP MP Kangana Ranaut called him 'useless' and 'unemployed', joking that he might resemble young Hrithik Roshan. Despite the heated exchange, Das expressed willingness to have a respectful conversation."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/entertainment/ott/story/salman-khan-alliance-appearance-supports-sohail-khan-after-seema-sajdeh-exit-2959259-2026-07-29",
@@ -191,18 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/rajkumar-hiranis-pritam-and-pedro-in-talks-for-korean-remake-source-2958811-2026-07-29",
       "headline": "Rajkumar Hirani's Pritam and Pedro in talks for Korean remake: Source Rajkumar Hirani's Pritam and Pedro is in early talks for a Korean adaptation after interest from a production house there. The discussions remain preliminary, reflecting growing demand for Indian stories across markets."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/karan-johar-guru-purnima-post-shah-rukh-khan-aditya-chopra-storyteller-2958798-2026-07-29",
-      "headline": "You are the reason I can tell stories: KJo's Guru Purnima post for SRK, Aditya Karan Johar marked Guru Purnima with throwback pictures and a note for Shah Rukh Khan and Aditya Chopra. He said their early belief in him made his career in storytelling possible."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/engine-damage-mileage-drop-due-to-e20-petrol-not-substantiated-by-any-study-government-tells-parliament-2959245-2026-07-29",
-      "headline": "No evidence of engine damage, mileage drop due to E20, Centre tells ParliamentThe Centre said the roadmap to achieve 20% ethanol blending by December 2025 was based on scientific studies, field trials and consultations with automobile manufacturers and oil companies."
+      "url": "https://www.indiatoday.in/india/story/farmers-protest-madhya-pradesh-bhopal-barricades-scuffle-demands-not-met-government-talks-2959326-2026-07-29",
+      "headline": "Demands not met: Farmers scuffle with cops after talks with Madhya Pradesh govtThe tense scenes unfolded shortly after a three-hour meeting between the state government and farmer representatives, following which the government announced a series of concessions, including a sharp increase in procurement of moong at the Minimum Support Price (MSP)."
     },
     {
       "sentiment": "positive",
@@ -211,28 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mp-news-farmers-protest-in-bhopal-madhya-pradesh-mp-cm-mohan-yadav-gen-z-cjp-protests-2958894-2026-07-29",
-      "headline": "2,000 MP farmers breach barricades, march to CM's home, Gen Z protesters join inThousands of farmers have marched to the outskirts of Madhya Pradesh's capital Bhopal, and are planning to march to CM Mohan Yadav's residence. In the protest march over moong procurement policies of the state government, the protesting farmers received support from several GenZ individuals."
+      "url": "https://www.indiatoday.in/india/story/crpf-dg-gyanendra-pratap-singh-troops-bona-fide-action-taken-line-of-duty-continue-fearlessly-neet-paper-leak-protest-cjp-congress-2959129-2026-07-29",
+      "headline": "Continue fearlessly: CRPF chief backs bona fide action taken in line of dutyCRPF chief Gyanendra Pratap Singh told personnel he would own bona fide decisions taken on duty. His assurance came as the Delhi protest action faces internal scrutiny."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-vows-to-hit-iran-hard-surprise-attack-us-base-jordan-negotiations-pause-strikes-2959104-2026-07-29",
-      "headline": "Will beat f***ing s**t out of them: Trump after Iran's surprise attack on US baseDonald Trump on Wednesday said he will order heavy strikes on Iran in retaliation for surprise attack on US forces overnight, which punctured a pause in fighting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cjp-punjab-paper-leak-jharkhand-jpsc-irregularities-neet-protest-questions-cockroach-janta-party-2958939-2026-07-29",
-      "headline": "Why are cockroaches silent on paper leaks in Punjab and Jharkhand?CJP is facing questions over its poor response to exam controversies in Punjab and Jharkhand after leading the NEET agitation. The contrast has sharpened allegations of selective focus. The scrutiny is all the more significant as Punjab heads to the Assembly polls early next year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-updates-july-29-india-medal-tally-weightlifting-boxing-2958761-2026-07-29",
-      "headline": "CWG Live, July 29: Indian boxers guaranteed to add five medals, Jaismine up nextCommonwealth Games 2026 Live, July 29: India's boxing team is producing a medal rush in Glasgow as Sakshi, Arundhati Choudhary, Sachin, Ankush and Narendra have all stormed into the Commonwealth Games semi-finals, guaranteeing at least five bronze medals. On the athletics track, Animesh Kujur has qualified for the men's 200m semi-finals with a season's best run, while Tajinderpal Singh Toor and Samardeep Singh Gill have progressed to the shot put final. Earlier in the day, Sanjana narrowly missed out on a weightlifting medal."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/birbhum-stone-trader-minar-mondal-under-scanner-after-cash-and-gold-seizure-2958829-2026-07-29",
-      "headline": "Crores in cash, gold recovered from former govt bus driver's home in BengalPolice recovered Rs 20 crores in cash and 15 kilograms of gold from the residence of a former government bus driver in West Bengal's Birbhum district, with the counting of notes still underway."
+      "url": "https://www.indiatoday.in/india/story/india-objects-to-nyt-pakistani-kashmir-term-for-pakistan-occupied-kashmir-2959341-2026-07-29",
+      "headline": "No Pakistani Kashmir: India slams NYT over misleading headline on POK electionsIndia criticised The New York Times for referring to Pakistan-occupied Kashmir as \"Pakistani Kashmir\", calling the term misleading and reaffirming that the region is an integral part of India."
     },
     {
       "sentiment": "positive",
@@ -241,23 +226,38 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-updates-july-29-india-medal-tally-weightlifting-boxing-2958761-2026-07-29",
+      "headline": "CWG Live, July 29: Jaismine makes it 6 out of 6 for boxing, Sreeshankar eyes goldCommonwealth Games 2026 Live, July 29: India's boxing team is producing a medal rush in Glasgow as Jaismine, Sakshi, Arundhati Choudhary, Sachin, Ankush and Narendra have all stormed into the Commonwealth Games semi-finals, guaranteeing at least six bronze medals. On the athletics track, Animesh Kujur has qualified for the men's 200m semi-finals with a season's best run, while Tajinderpal Singh Toor and Samardeep Singh Gill have progressed to the shot put final. Earlier in the day, Sanjana narrowly missed out on a weightlifting medal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/drone-hits-us-owned-gas-tanker-at-egypts-damietta-port-in-possible-widening-of-middle-east-conflict-reuters-2959366-2026-07-29",
+      "headline": "Drone hits US-owned gas tanker at Egypt port in potential widening of Iran warThe attack triggered an explosion and fire at the Mediterranean port while liquefied natural gas (LNG) cargo was being handled. The blaze spread from one vessel to another, prompting emergency crews to rush to the scene and forcing the evacuation of sailors."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/birbhum-stone-trader-minar-mondal-under-scanner-after-cash-and-gold-seizure-2958829-2026-07-29",
+      "headline": "Crores in cash, gold recovered from former govt bus driver's home in BengalPolice recovered Rs 20 crores in cash and 15 kilograms of gold from the residence of a former government bus driver in West Bengal's Birbhum district, with the counting of notes still underway."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/jobs/story/iim-bangalore-student-zaid-khan-rs-5-crore-business-startup-advice-educ-2958716-2026-07-29",
       "headline": "Meet the 25-year-old IIM Bangalore student with an estimated Rs 5 crore net worthAt 25, IIM Bangalore student Zaid Khan has built an estimated Rs 5 crore business. The Zedital Media founder says aspiring entrepreneurs should start small, build confidence through selling, and create a strong digital presence because \"content is digital currency.\""
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/johnson-johnson-talc-settlement-us-baby-powder-case-india-asbestos-risk-2959140-2026-07-29",
-      "headline": "J&J talc payout raises bigger asbestos questions for IndiaJohnson & Johnson has agreed to a proposed $5.5 billion settlement in US lawsuits over its talc-based baby powder. The case does not directly affect India, but it brings wider attention to the country's unresolved asbestos use."
+      "url": "https://www.indiatoday.in/world/story/trump-vows-to-hit-iran-hard-surprise-attack-us-base-jordan-negotiations-pause-strikes-2959104-2026-07-29",
+      "headline": "Will beat f***ing s**t out of them: Trump after Iran's surprise attack on US baseDonald Trump on Wednesday said he will order heavy strikes on Iran in retaliation for surprise attack on US forces overnight, which punctured a pause in fighting."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/neet-paper-leak-protest-bihar-man-in-russia-for-months-says-he-was-wrongly-named-fir-viral-video-2959035-2026-07-29",
-      "headline": "NEET protest FIR names Bihar man. He says he has been in Russia for monthsA Kishanganj resident said he was named in a NEET protest FIR despite being in Russia. He made the claim in a video, which has gone viral, as Bihar moved to withdraw all protest cases and free detainees."
+      "url": "https://www.indiatoday.in/india/story/engine-damage-mileage-drop-due-to-e20-petrol-not-substantiated-by-any-study-government-tells-parliament-2959245-2026-07-29",
+      "headline": "No evidence of engine damage, mileage drop due to E20, Centre tells ParliamentThe Centre said the roadmap to achieve 20% ethanol blending by December 2025 was based on scientific studies, field trials and consultations with automobile manufacturers and oil companies."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/thailand-india-travel-kidnapped-cheap-tour-packages-indian-pakistan-gang-torture-ransom-pattaya-2958730-2026-07-29",
-      "headline": "Cheap Thailand trip turns into horror, 3 Indians kidnapped by Indians in PattayaWhat seemed like an inexpensive Thailand holiday turned into a week-long kidnapping ordeal for three Indian nationals. Investigators say the survivors were lured to Thailand by a gang comprising Indian and Pakistani nationals with a fake tour package, tortured into demanding ransom from their families, and held captive until Thai police tracked down the hideout."
+      "url": "https://www.indiatoday.in/science/story/deep-depression-western-disturbance-to-bring-heavy-rain-north-india-2958854-2026-07-29",
+      "headline": "Rain, thunderstorms to rise in North India as two weather systems crashTwo major weather systems are converging over northern India, setting the stage for an active monsoon phase. Coming days could see widespread rain, thunderstorms and cooler temperatures."
     },
     {
       "sentiment": "positive",
@@ -266,18 +266,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iraq-pm-orders-transport-minister-to-sign-major-deal-after-whatsapp-excuse-erdogan-watches-2959258-2026-07-29",
-      "headline": "Watch: Sitting beside Erdogan, Iraq PM orders minister to sign deal after excuseAsked why the document remained unsigned, the Iraqi minister replied, \"I'll write to you on WhatsApp.\" Al-Zaidi wasted no time. He ordered the minister to sign it immediately and instructed an interpreter to inform Erdogan of his decision."
+      "url": "https://www.indiatoday.in/india/story/cjp-punjab-paper-leak-jharkhand-jpsc-irregularities-neet-protest-questions-cockroach-janta-party-2958939-2026-07-29",
+      "headline": "Why are cockroaches silent on paper leaks in Punjab and Jharkhand?CJP is facing questions over its poor response to exam controversies in Punjab and Jharkhand after leading the NEET agitation. The contrast has sharpened allegations of selective focus. The scrutiny is all the more significant as Punjab heads to the Assembly polls early next year."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-to-arm-iran-with-hundreds-of-air-defence-manpads-deal-qw-12-fn-16-missiles-2959194-2026-07-29",
-      "headline": "China to arm Iran with hundreds of air defence missile systemsThe acquisition is one of Tehran's largest known efforts to reinforce its short-range air-defence network since the outbreak of the conflict, which exposed weaknesses in its ability to protect military facilities and critical infrastructure from sustained aerial attacks."
+      "url": "https://www.indiatoday.in/business/story/donald-trump-financial-disclosure-2025-jpmorgan-schwab-ubs-858-million-portfolio-2959279-2026-07-29",
+      "headline": "Trump's secretive $858 million portfolio managed by 4 Wall Street giantsCNBC found no evidence that Trump's financial relationships affected government decisions or individual trades, but experts said the arrangements still pose compliance and reputational risks because they involve managing the wealth of a sitting president."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/very-shameful-sonu-sood-slams-kangana-ranauts-gutter-remark-defends-gen-z-2959085-2026-07-29",
-      "headline": "Very shameful: Sonu Sood slams Kangana Ranaut's 'gutter' remark, defends Gen ZSonu Sood criticised Kangana Ranaut's 'Generation Gutter' remark about Gen Z protesters. He said public figures must weigh their words carefully because young people shape public support."
+      "url": "https://www.indiatoday.in/india/story/neet-paper-leak-protest-bihar-man-in-russia-for-months-says-he-was-wrongly-named-fir-viral-video-2959035-2026-07-29",
+      "headline": "NEET protest FIR names Bihar man. He says he has been in Russia for monthsA Kishanganj resident said he was named in a NEET protest FIR despite being in Russia. He made the claim in a video, which has gone viral, as Bihar moved to withdraw all protest cases and free detainees."
     },
     {
       "sentiment": "positive",
@@ -286,18 +286,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/crpf-dg-gyanendra-pratap-singh-troops-bona-fide-action-taken-line-of-duty-continue-fearlessly-neet-paper-leak-protest-cjp-congress-2959129-2026-07-29",
-      "headline": "Continue fearlessly: CRPF chief backs bona fide action taken in line of dutyCRPF chief Gyanendra Pratap Singh told personnel he would own bona fide decisions taken on duty. His assurance came as the Delhi protest action faces internal scrutiny, a Supreme Court plea amid a political row."
+      "url": "https://www.indiatoday.in/world/story/thailand-india-travel-kidnapped-cheap-tour-packages-indian-pakistan-gang-torture-ransom-pattaya-2958730-2026-07-29",
+      "headline": "Cheap Thailand trip turns into horror, 3 Indians kidnapped by Indians in PattayaWhat seemed like an inexpensive Thailand holiday turned into a week-long kidnapping ordeal for three Indian nationals. Investigators say the survivors were lured to Thailand by a gang comprising Indian and Pakistani nationals with a fake tour package, tortured into demanding ransom from their families, and held captive until Thai police tracked down the hideout."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/v-kamakoti-iit-madras-director-exam-reforms-task-force-no-passport-2959125-2026-07-29",
-      "headline": "This IIT director doesn't have a passport, has never travelled abroad. But why?The director of one of India's top IITs has never travelled to a foreign country, nor does he own a passport. By choice, he is the only IIT director in the country without one. Professor V Kamakoti's journey from a village to IIT Madras has had several ups and downs, but his firm beliefs have allowed him to learn more and share his knowledge with others."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/very-shameful-sonu-sood-slams-kangana-ranauts-gutter-remark-defends-gen-z-2959085-2026-07-29",
+      "headline": "Very shameful: Sonu Sood slams Kangana Ranaut's 'gutter' remark, defends Gen ZSonu Sood criticised Kangana Ranaut's 'Generation Gutter' remark about Gen Z protesters. He said public figures must weigh their words carefully because young people shape public support."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/band-aid-when-you-need-surgery-rahul-gandhi-after-lok-sabha-passes-anti-paper-leak-bill-2959133-2026-07-29",
-      "headline": "Band-aid when you need surgery: Rahul Gandhi on anti-paper leak billRahul Gandhi criticised the anti-paper leak amendment bill as a \"band-aid when you need surgery\", arguing it fails to address the root causes of exam irregularities, and claimed he was prevented from speaking in the Lok Sabha for targeting Amit Shah."
+      "url": "https://www.indiatoday.in/world/story/iraq-pm-orders-transport-minister-to-sign-major-deal-after-whatsapp-excuse-erdogan-watches-2959258-2026-07-29",
+      "headline": "Watch: Sitting beside Erdogan, Iraq PM orders minister to sign deal after excuseAsked why the document remained unsigned, the Iraqi minister replied, \"I'll write to you on WhatsApp.\" Al-Zaidi wasted no time. He ordered the minister to sign it immediately and instructed an interpreter to inform Erdogan of his decision."
     },
     {
       "sentiment": "positive",
@@ -306,8 +306,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/whatsapp-web-gets-calling-support-ceo-kunal-shah-sends-chrome-users-a-message-2958706-2026-07-29",
-      "headline": "WhatsApp web gets calling support, CEO Kunal Shah sends Chrome users a messageWhatsApp has announced browser-based voice and video calling on WhatsApp Web without requiring the desktop app. The update also introduces a new call transfer feature for seamless switching between devices."
+      "url": "https://www.indiatoday.in/world/story/china-to-arm-iran-with-hundreds-of-air-defence-manpads-deal-qw-12-fn-16-missiles-2959194-2026-07-29",
+      "headline": "China to arm Iran with hundreds of air defence missile systemsThe acquisition is one of Tehran's largest known efforts to reinforce its short-range air-defence network since the outbreak of the conflict, which exposed weaknesses in its ability to protect military facilities and critical infrastructure from sustained aerial attacks."
     },
     {
       "sentiment": "negative",
@@ -316,11 +316,16 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/monsoon-rain-india-imd-inland-deep-depression-no-new-bay-or-arabian-sea-storm-2958567-2026-07-29",
-      "headline": "Deep Depression weakens, no new vortex over Bay of Bengal, Arabian Sea: Isro imagesIsro satellite images and IMD data confirm the Deep Depression is weakening as it moves inland, with no new vortex forming over the Bay of Bengal or Arabian Sea. Here is what it means for monsoon rain in the coming days."
+      "url": "https://www.indiatoday.in/education-today/news/story/v-kamakoti-iit-madras-director-exam-reforms-task-force-no-passport-2959125-2026-07-29",
+      "headline": "This IIT director doesn't have a passport, has never travelled abroad. But why?The director of one of India's top IITs has never travelled to a foreign country, nor does he own a passport. By choice, he is the only IIT director in the country without one. Professor V Kamakoti's journey from a village to IIT Madras has had several ups and downs, but his firm beliefs have allowed him to learn more and share his knowledge with others."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/stephen-fleming-england-test-coach-csk-brendon-mccullum-ecb-2959334-2026-07-29",
+      "headline": "Former CSK coach Stephen Fleming set to take England Test team job Stephen Fleming is poised to become England's next Test coach after his exit from Chennai Super Kings earlier in the month. Fleming will replace McCullum as the new coach of England's red-ball team."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-india-boxing-sachin-siwach-jaismine-lamboria-glasgow-2959260-2026-07-29",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-updates-july-29-india-medal-tally-weightlifting-boxing-2958761-2026-07-29",
-      "headline": "CWG Live, July 29: Indian boxers guaranteed to add five medals, Jaismine up next Commonwealth Games 2026 Live, July 29: India's boxing team is producing a medal rush in Glasgow as Sakshi, Arundhati Choudhary, Sachin, Ankush and Narendra have all stormed into the Commonwealth Games semi-finals, guaranteeing at least five bronze medals. On the athletics track, Animesh Kujur has qualified for the men's 200m semi-finals with a season's best run, while Tajinderpal Singh Toor and Samardeep Singh Gill have progressed to the shot put final. Earlier in the day, Sanjana narrowly missed out on a weightlifting medal."
+      "headline": "CWG Live, July 29: Jaismine makes it 6 out of 6 for boxing, Sreeshankar eyes goldCommonwealth Games 2026 Live, July 29: India's boxing team is producing a medal rush in Glasgow as Jaismine, Sakshi, Arundhati Choudhary, Sachin, Ankush and Narendra have all stormed into the Commonwealth Games semi-finals, guaranteeing at least six bronze medals. On the athletics track, Animesh Kujur has qualified for the men's 200m semi-finals with a season's best run, while Tajinderpal Singh Toor and Samardeep Singh Gill have progressed to the shot put final. Earlier in the day, Sanjana narrowly missed out on a weightlifting medal."
     },
     {
       "sentiment": "positive",
@@ -414,7 +419,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/cwg-2026-july-28-wrap-gulveer-singh-10000m-silver-harjinder-kaur-boxing-medals-2958558-2026-07-29",
-      "headline": "July 28 wrap: Gulveer Singh's landmark 10,000m silver leads India's strong day HighlightsGulveer Singh claimed a historic 10,000m silver and Harjinder Kaur added weightlifting silver on Tuesday. India also secured three guaranteed boxing medals at Glasgow 2026. A late surge took India to 12 medals and kept them in the top 10 of the medal standings."
+      "headline": "July 28 wrap: Gulveer Singh's landmark 10,000m silver leads India's strong day  HighlightsGulveer Singh claimed a historic 10,000m silver and Harjinder Kaur added weightlifting silver on Tuesday. India also secured three guaranteed boxing medals at Glasgow 2026. A late surge took India to 12 medals and kept them in the top 10 of the medal standings."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/geneva-to-host-gukesh-vs-sindarov-chess-world-championship-november-december-2958317-2026-07-28",
       "headline": "Gukesh to defend Chess World Championship crown against Sindarov in GenevaThe FIDE World Championship Match 2026 between reigning champion D Gukesh and challenger Javokhir Sindarov will be held in Geneva, Switzerland, from November 25 to December 15, the International Chess Federation (FIDE) announced on Monday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/archie-goodburn-brain-cancer-swimming-glasgow-2026-commonwealth-games-final-2958250-2026-07-28",
-      "headline": "How Archie Goodburn defied brain cancer to produce Glasgow's most inspiring storyArchie Goodburn's seventh-place finish in the men's 50m breaststroke final became one of the most emotional moments of the Glasgow 2026 Commonwealth Games, just two years after he was diagnosed with inoperable and incurable brain cancer."
     }
   ],
   "education": [
@@ -555,18 +555,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/magazine/education/story/20240304-exam-scams-plugging-the-leaks-2506171-2024-02-23",
-      "headline": "Exam scams | Plugging the leaksA new central legislation aims to end the old scourge of exam paper scams for govt jobs, with heavy punishment and penalties"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/magazine/education/story/19920930-toddlers-learn-social-graces-and-sophisticated-airs-in-calcutta-to-remain-competitive-766952-2012-12-31",
-      "headline": "The brave new totsTutotials teaching children how to take on a highly competitive world are mushrooming in the city "
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/magazine/education/story/20220926-education-kota-factory-season-2-2000662-2022-09-16",
-      "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
+      "url": "https://www.indiatoday.in/magazine/education/story/19921015-st-stephens-college-rules-come-under-fire-766987-2012-12-26",
+      "headline": "Courting ChristiansSt Stephen's College rules come under fire."
     }
   ]
 }
