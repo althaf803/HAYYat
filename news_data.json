@@ -200,6 +200,16 @@
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/three-killed-15-injured-after-an-explosion-near-a-cafe-in-central-moscow-2961558-2026-08-02",
+      "headline": "Bomb-carrying woman among 3 dead as blast rocks central Moscow, 21 injuredThree people, including a woman carrying a homemade bomb, were killed and at least 21 others injured after an explosion outside the Balzi Rossi Italian restaurant in central Moscow. Authorities said the woman was stopped by security before the blast. Investigators are probing the incident."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/cjp-legal-fund-abhijeet-dipke-father-finances-rti-activist-scrutiny-2961537-2026-08-01",
+      "headline": "How did Abhijeet Dipke's father fund US education? RTI activist seeks probeRTI activist Amit Tiwari questioned the status of the CJP and whether it could receive funds while operating under the name of a political party."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-lovlina-borgohain-arundhati-chaudhary-gold-glasgow-2961540-2026-08-01",
       "headline": "Lovlina disappoints but India women boxers produce gold rush at CWG 2026India's women boxers won five gold medals in Glasgow, with Lovlina Borgohain settling for silver after a split decision defeat. It was almost a perfect day for the female boxers as India emerged as the new powerhouse in boxing."
@@ -208,6 +218,11 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/shehzad-poonawalla-pm-modi-neet-protests-opposition-dictator-jibe-2961302-2026-08-01",
       "headline": "PM Modi has failed, says Shehzad after dropping BJP from X bio. There's a twistInstead of behaving like a dictator, PM Modi appealed to society, the police and everyone else to forgive the students who used abusive language against him, Shehzad Poonawalla said as he spoke of the PM's \"failure\"."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/ceuta-migrant-surge-spain-morocco-go-that-way-claims-2961478-2026-08-01",
+      "headline": "60,000 migrants storm Spain's Ceuta after 'Go that way' directions from MoroccoAround 60,000 migrants reached Ceuta in two days after weeks of online mobilisation and accounts of Moroccan officers telling them, 'Go that way'. The rush overwhelmed the Spanish enclave, turned deadly in the water and triggered a political row across Europe."
     },
     {
       "sentiment": "positive",
@@ -221,23 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ceuta-migrant-surge-spain-morocco-go-that-way-claims-2961478-2026-08-01",
-      "headline": "60,000 migrants storm Spain's Ceuta after 'Go that way' directions from MoroccoAround 60,000 migrants reached Ceuta in two days after weeks of online mobilisation and accounts of Moroccan officers telling them, 'Go that way'. The rush overwhelmed the Spanish enclave, turned deadly in the water and triggered a political row across Europe."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cjp-legal-fund-abhijeet-dipke-father-finances-rti-activist-scrutiny-2961537-2026-08-01",
-      "headline": "How did Abhijeet Dipke's father fund US education? RTI activist seeks probeRTI activist Amit Tiwari questioned the status of the CJP and whether it could receive funds while operating under the name of a political party."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pakistan-handlers-adhikari-target-bengal-stf-burdwan-arrest-jantar-mantar-link-2961503-2026-08-01",
       "headline": "Pak terror groups had Bengal CM on hit list, tried to infiltrate CJP protest: CopsThe investigation has also thrown up a possible link to the recent student protests at Delhi's Jantar Mantar. According to the STF, Mondal was allegedly asked to procure police uniforms as part of an attempt by Pakistan-based operatives to create disturbances during the agitation."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/three-killed-15-injured-after-an-explosion-near-a-cafe-in-central-moscow-2961558-2026-08-02",
-      "headline": "Three killed, 15 injured after an explosion near a cafe in central MoscowThe blast occurred near Kudrinskaya Square. Investigators and emergency services are at the scene as authorities investigate the cause of the explosion."
     },
     {
       "sentiment": "positive",
@@ -280,7 +280,7 @@
       "headline": "Bomb-making document found at Ayodhya medical college, student detainedThe bomb-making document was recovered from the X-ray room of the medical college on Saturday. While one first-year medical student has been detained, two others are being questioned."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india-today-insight/story/exam-taskforce-iit-madras-head-v-kamakoti-says-question-paper-stage-biggest-challenge-2959931-2026-07-30",
       "headline": "Exam taskforce: IIT Madras head says question paper stage 'biggest challenge'As the Nandan Nilekani-led panel begins work to overhaul examinations, the highest vulnerability isn't technology or logistics but humans in the system"
     },
