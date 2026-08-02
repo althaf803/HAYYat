@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sooraj-pancholi-counters-unanswered-claims-in-jiah-khan-case-i-was-acquitted-2961881-2026-08-02",
+      "headline": "I was acquitted: Sooraj Pancholi counters 'unanswered' claims in Jiah Khan case Actor Sooraj Pancholi has objected to reports calling the Jiah Khan case unanswered after his acquittal. He said misleading coverage ignores the court verdict and revives years of personal trauma."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/felt-i-couldnt-punch-sunny-deol-sudesh-berry-on-losing-yash-chopras-darr-to-srk-2961844-2026-08-02",
       "headline": "Felt I couldn't punch Sunny Deol: Sudesh Berry on losing Yash Chopra's Darr to SRK Actor Sudesh Berry said he was offered Darr and had costumes ready before director Yash Chopra replaced him with actor Shah Rukh Khan. He said the change was linked to a scene where his character had to punch actor Sunny Deol, which the makers felt would not look convincing."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/salman-khan-makes-surprise-entry-in-alliance-hugs-emotional-sohail-khan-watch-2961364-2026-08-01",
       "headline": "Salman Khan makes surprise entry in Alliance, hugs emotional Sohail Khan. Watch Actor Salman Khan entered the Alliance house briefly and hugged an emotional Sohail Khan. The surprise visit came after Sohail's ex-wife Seema Sajdeh's exit from the show."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jason-sanjay-wants-to-direct-father-vijay-alongside-jason-statham-in-hollywood-film-2961299-2026-08-01",
-      "headline": "Jason Sanjay wants to direct father Vijay alongside Jason Statham in Hollywood film Jason Sanjay said he wants to direct Vijay and Jason Statham in a Hollywood film. The remark came as he discussed his move into filmmaking ahead of his debut, Sigma."
     }
   ],
   "general news": [
@@ -205,9 +205,39 @@
       "headline": "Two years after ouster, Sheikh Hasina to make first public appearance in IndiaNearly two years after being ousted from power, former Bangladesh Prime Minister Sheikh Hasina is set to address a virtual programme in New Delhi on August 5, where she will speak about her political roadmap and proposed return to Dhaka."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/taslima-nasreen-cjp-protests-bangladesh-2024-unrest-warning-india-sheikh-hasina-return-2961837-2026-08-02",
+      "headline": "Taslima Nasreen draws parallels between CJP protests and 2024 Bangladesh unrestDays after the CJP protests in Delhi, Taslima Nasreen said the events in Bangladesh in 2024 and afterwards should serve as a warning for India."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/pappu-yadav-delhi-attack-shoe-hurled-knife-threat-allegation-2961843-2026-08-02",
       "headline": "Pappu Yadav attacked with shoe in Delhi, MP claims attacker pulled out knifeIndependent MP from Bihar's Purnea, Pappu Yadav, was attacked after a man identified as Sumit from Bulandshahr allegedly hurled a shoe at him during a press conference in Delhi, sparking chaos and a scuffle."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-deploys-250-chinese-sh-15-howitzers-along-india-border-2961878-2026-08-02",
+      "headline": "Pakistan deploys 250 Chinese howitzers along India border; can strike up to 72 kmPakistan has deployed 250 Chinese-made SH-15 truck-mounted self-propelled howitzers along its border with India in a major boost to its artillery capabilities, top intelligence sources told India Today."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/broad-peak-pok-avalanche-nims-purja-six-nepali-climbers-dead-2961851-2026-08-02",
+      "headline": "A generation lost: The Broad Peak avalanche tragedy that claimed Nepal's finestAn avalanche on Broad Peak killed renowned mountaineer Nirmal Purja, five other Nepali guides and four foreign climbers during a multinational expedition. The tragedy has dealt a severe blow to Nepal's mountaineering industry, wiping out decades of high-altitude expertise, leadership and experience that cannot be quickly replaced."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-august-2-india-medal-tally-judo-cycling-2961642-2026-08-02",
+      "headline": "CWG Live: India finish with 39 medals, closing ceremony at 1:30 AMIndia at Commonwealth Games 2026 Live, August 2: Indian boxer and gold medallist Jaismine Lamboria will be the flagbearer during the closing ceremony in Glasgow on Sunday. The event will see the baton being handed to India for the Commonwealth Games 2030 in Ahmedabad."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-borabanda-car-crash-minor-driving-baleno-injures-two-brothers-2961884-2026-08-02",
+      "headline": "Video: Hyderabad teen takes friend's rental car for spin, crashes into elderly manA 17-year-old boy allegedly lost control of a Baleno in Borabanda and crashed into parked two-wheelers before hitting two brothers on a motorcycle. Police have registered a case and are examining how the minor accessed the rented car and whether negligence was involved."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/5-killed-15-injured-in-explosion-in-suspected-suicide-bombing-in-northwestern-pakistan-2961903-2026-08-02",
+      "headline": "7 killed, over 18 injured in suicide bombing outside Pak police stationThe Swat Peace Rally was organised by the Swat Aman Jirga, a local tribal council, with participants carrying placards and raising slogans demanding peace in the region, which has witnessed a deterioration in the security situation in recent months."
     },
     {
       "sentiment": "positive",
@@ -216,8 +246,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-august-2-india-medal-tally-judo-cycling-2961642-2026-08-02",
-      "headline": "CWG Live: Jaismine to be flagbearer at closing ceremonyIndia at Commonwealth Games 2026 Live, August 2: Indian boxer and gold medallist Jaismine Lamboria will be the flagbearer during the closing ceremony in Glasgow on Sunday. The event will see the baton being handed to India for the Commonwealth Games 2030 in Ahmedabad."
+      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/glasgow-restaurant-apologises-correct-india-map-lovlina-northeast-omission-2961764-2026-08-02",
+      "headline": "Glasgow restaurant to correct India map after Lovlina flags Northeast omissionIndian boxer Lovlina Borgohain told India Today that the popular Indian restaurant in Glasgow had apologised and assured the Indian contingent that it would correct a map of India displayed on its premises after she pointed out that the Northeast was missing from it."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sunday-special/story/indian-government-websites-irctc-railone-ugc-net-rti-epfo-umang-glitches-2939953-2026-08-02",
+      "headline": "Why India's govt websites are stuck in the 1990sFrom booking Tatkal train tickets and filing RTIs to accessing EPF claims and court records, millions in India rely on government websites every day. Yet many users say these portals remain slow, glitchy and difficult to navigate. We tested some of these websites and spoke to users and experts to understand why."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-boy-dies-after-choking-on-toy-ball-found-in-kurkure-packet-2961692-2026-08-02",
+      "headline": "Karnataka boy, 5, dies after choking on toy ball found inside snack packetPolice sources told India Today that the plastic ball had come as a complimentary item with the Kurkure packet and that the child accidentally swallowed it while playing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/nirmal-purja-broad-peak-avalanche-last-image-shows-team-before-tragedy-2961619-2026-08-02",
+      "headline": "Haunting image shows mountaineer Nirmal Purja and team moments before disasterA picture taken from base camp is believed to be the last visual of mountaineer Nirmal Purja and his expedition climbing Broad Peak before a deadly avalanche struck. Purja was declared dead, while a search is on for the rest of the team."
     },
     {
       "sentiment": "positive",
@@ -228,51 +273,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/nirmal-purja-broad-peak-avalanche-body-found-five-climbers-still-missing-ptag-2961716-2026-08-02",
       "headline": "Mountaineer Nirmal Purja's body found 3 days after deadly avalanche on POK peakThe club said the 43-year-old's body was found at an altitude of around 5,700 metres. So far, five bodies have been recovered, while efforts are continuing to locate the remaining five climbers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-boy-dies-after-choking-on-toy-ball-found-in-kurkure-packet-2961692-2026-08-02",
-      "headline": "Karnataka boy, 5, dies after choking on toy ball found inside snack packetPolice sources told India Today that the plastic ball had come as a complimentary item with the Kurkure packet and that the child accidentally swallowed it while playing."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/raj-thackeray-vivek-oberoi-r-madhavan-dubai-jab-modi-india-2961682-2026-08-02",
-      "headline": "If PM doing great, why live in Dubai? Raj Thackeray jabs Vivek Oberoi, R MadhavanRaj Thackeray questioned why Vivek Oberoi and R Madhavan had settled in Dubai while praising PM Modi and the work he's done in India. He also claimed that thousands of industrialists had packed up and left the country in the last 12 years."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sunday-special/story/indian-government-websites-irctc-railone-ugc-net-rti-epfo-umang-glitches-2939953-2026-08-02",
-      "headline": "Why India's govt websites are stuck in the 1990sFrom booking Tatkal train tickets and filing RTIs to accessing EPF claims and court records, millions in India rely on government websites every day. Yet many users say these portals remain slow, glitchy and difficult to navigate. We tested some of these websites and spoke to users and experts to understand why."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/glasgow-restaurant-apologises-correct-india-map-lovlina-northeast-omission-2961764-2026-08-02",
-      "headline": "Glasgow restaurant to correct India map after Lovlina flags Northeast omissionIndian boxer Lovlina Borgohain told India Today that the popular Indian restaurant in Glasgow had apologised and assured the Indian contingent that it would correct a map of India displayed on its premises after she pointed out that the Northeast was missing from it."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/taslima-nasreen-cjp-protests-bangladesh-2024-unrest-warning-india-sheikh-hasina-return-2961837-2026-08-02",
-      "headline": "Taslima Nasreen draws parallels between CJP protests and 2024 Bangladesh unrestDays after the CJP protests in Delhi, Taslima Nasreen said the events in Bangladesh in 2024 and afterwards should serve as a warning for India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/greece-wildfire-two-helicopters-crash-during-psatha-firefighting-mission-rescue-operation-underway-2961857-2026-08-02",
-      "headline": "2 firefighting choppers collide battling Greece wildfire; rescue op underwayThe crash occurred during an aerial firefighting mission over the Psatha area in Attica, where hundreds of firefighters, aircraft and heavy machinery have been deployed to contain one of the country's largest wildfires this summer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/features/story/samsung-built-the-foldable-of-the-future-but-will-apple-bite-2961673-2026-08-02",
-      "headline": "Samsung built the foldable of the future, but will Apple bite?Handcrafted ByOur Editors Here's why 2026 might finally be the year foldables go mainstream."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-pimpri-family-toxic-fumes-case-man-dead-wife-daughter-critical-morwadi-suicide-2961703-2026-08-02",
-      "headline": "Pune family inhales toxic fumes in suicide bid over financial distress, man diesA man died and his wife and daughter were left critical after the family inhaled toxic fumes in Maharashtra's Pimpri. Investigators found a note citing financial distress and are probing the online purchase of a restricted chemical."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/neet-paper-leak-row-nta-floats-rs-75-crore-tender-for-24x7-security-of-exam-papers-offices-2961602-2026-08-02",
-      "headline": "After NEET row, NTA floats Rs 7.5-crore tender for 24x7 security of exam papersFollowing the NEET-UG paper leak controversy, the NTA has launched a comprehensive overhaul of its operations with fresh tenders for security, housekeeping and secure printing, alongside stricter standards for agencies handling sensitive examination infrastructure."
     },
     {
       "sentiment": "negative",
@@ -291,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nirmal-purja-broad-peak-avalanche-last-image-shows-team-before-tragedy-2961619-2026-08-02",
-      "headline": "Haunting image shows mountaineer Nirmal Purja and team moments before disasterA picture taken from base camp is believed to be the last visual of mountaineer Nirmal Purja and his expedition climbing Broad Peak before a deadly avalanche struck. Purja was declared dead, while a search is on for the rest of the team."
+      "url": "https://www.indiatoday.in/technology/features/story/samsung-built-the-foldable-of-the-future-but-will-apple-bite-2961673-2026-08-02",
+      "headline": "Samsung built the foldable of the future, but will Apple bite?Handcrafted ByOur Editors Here's why 2026 might finally be the year foldables go mainstream."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-extortion-bjp-samik-bhattacharya-industrial-policy-ptag-2961436-2026-08-01",
-      "headline": "Unable to eliminate extortion despite being in power: Bengal BJP chief's admissionBJP state president Samik Bhattacharya said West Bengal could reverse the flight of capital only if partisan politics was kept out of business, and announced that the government would soon hold consultations before finalising a new industrial policy."
+      "url": "https://www.indiatoday.in/india/story/raj-thackeray-vivek-oberoi-r-madhavan-dubai-jab-modi-india-2961682-2026-08-02",
+      "headline": "If PM doing great, why live in Dubai? Raj Thackeray jabs Vivek Oberoi, R MadhavanRaj Thackeray questioned why Vivek Oberoi and R Madhavan had settled in Dubai while praising PM Modi and the work he's done in India. He also claimed that thousands of industrialists had packed up and left the country in the last 12 years."
     },
     {
       "sentiment": "positive",
@@ -311,13 +311,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/couple-turns-haldi-ceremony-purple-and-internet-wonders-if-thanos-was-invited-2961813-2026-08-02",
-      "headline": "Couple turns Haldi ceremony purple and internet wonders if Thanos was invitedA couple's purple Haldi ceremony has gone viral for turning the ritual's signature yellow theme into an unexpected talking point. The clip has split viewers between praise for its fresh look and jokes about how far wedding traditions can be remixed."
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-paper-leak-row-nta-floats-rs-75-crore-tender-for-24x7-security-of-exam-papers-offices-2961602-2026-08-02",
+      "headline": "After NEET row, NTA floats Rs 7.5-crore tender for 24x7 security of exam papersFollowing the NEET-UG paper leak controversy, the NTA has launched a comprehensive overhaul of its operations with fresh tenders for security, housekeeping and secure printing, alongside stricter standards for agencies handling sensitive examination infrastructure."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/lovlina-borgohain-glasgow-restaurant-missing-northeast-india-map-controversy-2961664-2026-08-02",
-      "headline": "Lovlina Borgohain flags missing Northeast on India map at Glasgow restaurantIndia's record-breaking boxing contingent had gathered to celebrate in Glasgow after a memorable Commonwealth Games campaign. Instead, an inaccurate map of India at the restaurant prompted Olympic medallist Lovlina Borgohain to speak out."
+      "url": "https://www.indiatoday.in/india/story/west-bengal-extortion-bjp-samik-bhattacharya-industrial-policy-ptag-2961436-2026-08-01",
+      "headline": "Unable to eliminate extortion despite being in power: Bengal BJP chief's admissionBJP state president Samik Bhattacharya said West Bengal could reverse the flight of capital only if partisan politics was kept out of business, and announced that the government would soon hold consultations before finalising a new industrial policy."
     }
   ],
   "sports": [
@@ -369,12 +369,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/commonwealth-games-2026-live-august-2-india-medal-tally-judo-cycling-2961642-2026-08-02",
-      "headline": "CWG Live: Jaismine to be flagbearer at closing ceremony India at Commonwealth Games 2026 Live, August 2: Indian boxer and gold medallist Jaismine Lamboria will be the flagbearer during the closing ceremony in Glasgow on Sunday. The event will see the baton being handed to India for the Commonwealth Games 2030 in Ahmedabad."
+      "headline": "CWG Live: India finish with 39 medals, closing ceremony at 1:30 AM India at Commonwealth Games 2026 Live, August 2: Indian boxer and gold medallist Jaismine Lamboria will be the flagbearer during the closing ceremony in Glasgow on Sunday. The event will see the baton being handed to India for the Commonwealth Games 2030 in Ahmedabad."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/cwg-2026-closing-ceremony-ahmedabad-handover-2030-rashmika-mandhana-2961637-2026-08-02",
-      "headline": "CWG 2026: Ahmedabad's road to 2030 begins with Glasgow closing ceremony Ahmedabad will officially begin its journey towards hosting the 2030 Commonwealth Games during Sunday's closing ceremony in Glasgow. The ceremonial handover will feature Indian performances led by Shankar Mahadevan and Rashmika Mandanna."
+      "headline": "CWG 2026: Ahmedabad's road to 2030 begins with Glasgow closing ceremonyAhmedabad will officially begin its journey towards hosting the 2030 Commonwealth Games during Sunday's closing ceremony in Glasgow. The ceremonial handover will feature Indian performances led by Shankar Mahadevan and Rashmika Mandanna."
     },
     {
       "sentiment": "positive",
@@ -470,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/saff-championship-2026-draw-india-pakistan-maldives-group-football-2961450-2026-08-01",
       "headline": "SAFF Championship: Defending champions India grouped with Pakistan, MaldivesSAFF Championships: Defending champions India have been drawn with Pakistan and Maldives in Group B of the SAFF Championship 2026. The Blue Tigers begin their campaign against Maldives on November 5 as they target a record-extending 10th South Asian title."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/mary-kom-fatima-zahra-pakistan-first-female-cwg-boxing-medallist-2961401-2026-08-01",
-      "headline": "Mary Kom inspired Pakistan's first female CWG boxing medallistMark Kom's influence in boxing has inspired many around the globe and now a fan from Pakistan stands on the podium at the Commonwealth Games in boxing. Pakistan's Fatima Zahra talks about how Kom inspired her to a bronze medal this year in Glasgow."
     }
   ],
   "education": [
@@ -567,6 +562,11 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/20220926-education-kota-factory-season-2-2000662-2022-09-16",
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
+      "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
       "sentiment": "positive",
