@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/ai-creating-more-jobs-than-it-cuts-in-india-but-there-is-a-catch-artificial-intelligence-2966309-2026-08-08",
+      "headline": "AI is creating more jobs than it cuts in India. But there's a catchIndia saw 83,100 AI-related hires, compared with 31,921 layoffs and attrition linked to AI, according to a Nomura report first accessed by Bloomberg News. That means there were about 2.6 AI-related hires for every job lost or affected."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/e20-petrol-quality-reject-chloride-moisture-contamination-claims-oil-companies-ethanol-2966123-2026-08-07",
       "headline": "E20 is safe: Oil firms reject contamination claims after nationwide testingState-owned oil marketing companies\u2014Indian Oil Corporation (IOC), Bharat Petroleum Corporation Limited (BPCL) and Hindustan Petroleum Corporation Limited (HPCL) said refinery, distillery, depot and retail outlet samples consistently met quality norms, with only four isolated cases detected and corrected promptly, adding that there is \"no cause for alarm\" over E20 fuel quality."
     },
@@ -94,18 +99,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/schengen-visa-rejection-rate-for-indians-hits-15-8-costing-travellers-rs-179-crore-2963173-2026-08-06",
       "headline": "Schengen visa rejections cost Indians Rs 154 crore despite record applicationsEuropean Commission data shows Indian citizens filed over 1.15 million Schengen visa applications in 2025, with a 15.8% rejection rate. The refusals have left more than 1.81 lakh applicants facing non-refundable losses and fresh scrutiny over how the system assesses travellers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-puts-tata-sons-on-upper-layer-nbfc-list-2965121-2026-08-06",
-      "headline": "RBI tags Tata Sons as Upper Layer NBFC. What does it mean?The RBI said Tata Sons' inclusion in the Upper Layer list will not have any impact on its application to give up its NBFC registration."
     }
   ],
   "entertainment": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-release-date-international-release-november-6-india-diwali-premiere-namit-malhotra-ranbir-kapoor-sai-pallavi-yash-sunny-deol-2966288-2026-08-08",
-      "headline": "Ramayana to release overseas 2 days before India, producer Namit Malhotra explains Producer Namit Malhotra said Ramayana will open internationally two days before its India premiere. He explained the dynamics behind the staggered release."
+      "headline": "Ramayana to release overseas before India. Producer Namit Malhotra explains why Producer Namit Malhotra said Ramayana will open internationally two days before its India premiere. He explained the dynamics behind the staggered release."
     },
     {
       "sentiment": "positive",
@@ -236,8 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/abhijeet-dipke-chhatrapati-sambhajinagar-cjp-chief-seeks-psi-removal-over-visitor-curbs-ptag-2966125-2026-08-07",
-      "headline": "Why behaving like Delhi Police, Abhijeet Dipke asks his security officer to leaveThe CJP founder accused the PSI of being rude to visitors and of trying to restrict and monitor those entering his residence in the Waluj MIDC area."
+      "url": "https://www.indiatoday.in/business/story/ai-creating-more-jobs-than-it-cuts-in-india-but-there-is-a-catch-artificial-intelligence-2966309-2026-08-08",
+      "headline": "AI is creating more jobs than it cuts in India. But there's a catchIndia saw 83,100 AI-related hires, compared with 31,921 layoffs and attrition linked to AI, according to a Nomura report first accessed by Bloomberg News. That means there were about 2.6 AI-related hires for every job lost or affected."
     },
     {
       "sentiment": "positive",
@@ -247,12 +247,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-xi-live-score-warm-up-test-match-day-2-live-score-colombo-2966257-2026-08-08",
-      "headline": "IND vs SL XI Live: Jaiswal gone for a duck, Padikkal in at No 3India (IND) vs Sri Lanka (SL) XI live score warm-up match Day 2: (IND 12/1) India suffered an early setback on Day 2 as Yashasvi Jaiswal fell for a duck off the second ball, flashing at a wide Vishwa Fernando delivery to hand Sri Lanka XI an immediate breakthrough."
+      "headline": "IND vs SL XI Live: Indian batters look to rebuild with Padikkal and RahulIndia (IND) vs Sri Lanka (SL) XI live score warm-up match Day 2: (IND 41/1) India suffered an early setback on Day 2 as Yashasvi Jaiswal fell for a duck off the second ball, flashing at a wide Vishwa Fernando delivery to hand Sri Lanka XI an immediate breakthrough."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/tamil-nadu-delimitation-meeting-aiadmk-dmk-boycott-cm-vijay-all-party-meet-2966114-2026-08-07",
-      "headline": "AIADMK's boycott clouds CM Vijay's bid for united Tamil Nadu front on delimitationThe AIADMK and the DMK will not attend Chief Minister Vijay's all-party meeting on delimitation in Tamil Nadu. Their absence exposes divisions over the Centre's proposed seat redraw linked to the 2011 Census."
+      "url": "https://www.indiatoday.in/india/story/abhijeet-dipke-chhatrapati-sambhajinagar-cjp-chief-seeks-psi-removal-over-visitor-curbs-ptag-2966125-2026-08-07",
+      "headline": "Why behaving like Delhi Police, Abhijeet Dipke asks his security officer to leaveThe CJP founder accused the PSI of being rude to visitors and of trying to restrict and monitor those entering his residence in the Waluj MIDC area."
     },
     {
       "sentiment": "positive",
@@ -271,38 +271,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/ashish-yadav-u20-world-athletics-javelin-silver-medal-neeraj-chopra-2966283-2026-08-08",
-      "headline": "10 years after Neeraj Chopra's gold, Ashish Yadav wins U20 Worlds javelin silverAshish Yadav won silver in the men's javelin at the 2026 World U20 Championships, becoming only the second Indian man to medal in the event after Neeraj Chopra. His breakthrough highlights India's growing javelin depth."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-bangladesh-retun-news-awami-league-bnp-tarique-rahman-nasir-uddin-chowdhury-dhaka-2965784-2026-08-07",
-      "headline": "BNP MP seeks merger with Awami League as Hasina vows Dhaka returnDays after Sheikh Hasina vowed to return to Bangladesh from India, her remarks triggered sharp reactions in Dhaka. However, an MP of the ruling party, the BNP, has called Hasina's Awami League and ally, asserting that the party would merge with the Tarique Rahman-led outfit."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-release-date-international-release-november-6-india-diwali-premiere-namit-malhotra-ranbir-kapoor-sai-pallavi-yash-sunny-deol-2966288-2026-08-08",
-      "headline": "Ramayana to release overseas 2 days before India, producer Namit Malhotra explainsProducer Namit Malhotra said Ramayana will open internationally two days before its India premiere. He explained the dynamics behind the staggered release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-624-07-08-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/arunachal-pradesh-map-india-marks-27-locations-amid-china-renaming-attempts-2966138-2026-08-07",
-      "headline": "India maps 27 key Arunachal locations after China's repeated renaming attemptsThe exercise was carried out in consultation with the Arunachal Pradesh government and is intended to ensure accurate identification of these places and improve public awareness, a statement said."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/metformin-anti-ageing-benefits-tame-trial-healthy-ageing-claims-2965948-2026-08-08",
-      "headline": "Common diabetes drug's big anti-ageing promiseHandcrafted ByOur Editors The US FDA has approved a landmark trial to assess metformin's anti-ageing role. Doctors say the interest is promising, but healthy people should wait for clinical evidence."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/mumbai-zeeshan-siddique-sister-threat-audio-bandra-police-probe-viral-clip-2966169-2026-08-07",
-      "headline": "Now it's your turn: Baba Siddique's son Zeeshan gets death threat in audio clipBandra Police registered an NC offence after Zeeshan Siddique's sister complained about a viral threat audio clip. Investigators are now verifying the recording and tracing its source before deciding further action."
+      "url": "https://www.indiatoday.in/science/story/monsoon-system-that-drenched-delhi-to-hit-rajasthan-next-with-heavy-rain-2965972-2026-08-08",
+      "headline": "Monsoon system that drenched Delhi to hit Rajasthan next with heavy rainThe monsoon system that battered Delhi-NCR is moving west towards Rajasthan with heavy rain likely in the next 24 to 48 hours. Authorities have warned of waterlogging and traffic disruption, while the showers may aid kharif cultivation."
     },
     {
       "sentiment": "positive",
@@ -311,16 +281,51 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/monsoon-system-that-drenched-delhi-to-hit-rajasthan-next-with-heavy-rain-2965972-2026-08-08",
-      "headline": "Monsoon system that drenched Delhi to hit Rajasthan next with heavy rainThe monsoon system that battered Delhi-NCR is moving west towards Rajasthan with heavy rain likely in the next 24 to 48 hours. Authorities have warned of waterlogging and traffic disruption, while the showers may aid kharif cultivation."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-release-date-international-release-november-6-india-diwali-premiere-namit-malhotra-ranbir-kapoor-sai-pallavi-yash-sunny-deol-2966288-2026-08-08",
+      "headline": "Ramayana to release overseas before India. Producer Namit Malhotra explains whyProducer Namit Malhotra said Ramayana will open internationally two days before its India premiere. He explained the dynamics behind the staggered release."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/yan-diomande-real-madrid-first-african-international-signing-since-2006-2966152-2026-08-08",
-      "headline": "The missing continent no more: How Yan Diomande rewrote Real Madrid's transfer mapThe Ivorian winger, Yan Diomande, is the first permanent African international signing since 2006 for Real Madrid. So, why did it take 20 years?"
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-624-07-08-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/7-killed-11-injured-after-private-bus-skids-off-the-road-in-himachals-chamba-2966306-2026-08-08",
+      "headline": "7 killed, 11 injured as bus skids off road after driver loses control in HimachalThe accident occurred in Chamba district on Saturday morning when the bus was travelling from Bairagarh to Chamba. The driver lost control while negotiating the treacherous mountain stretch."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/ashish-yadav-u20-world-athletics-javelin-silver-medal-neeraj-chopra-2966283-2026-08-08",
+      "headline": "10 years after Neeraj Chopra's gold, Ashish Yadav wins U20 Worlds javelin silverAshish Yadav won silver in the men's javelin at the 2026 World U20 Championships, becoming only the second Indian man to medal in the event after Neeraj Chopra. His breakthrough highlights India's growing javelin depth."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/metformin-anti-ageing-benefits-tame-trial-healthy-ageing-claims-2965948-2026-08-08",
+      "headline": "Common diabetes drug's big anti-ageing promiseHandcrafted ByOur Editors The US FDA has approved a landmark trial to assess metformin's anti-ageing role. Doctors say the interest is promising, but healthy people should wait for clinical evidence."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/arunachal-pradesh-map-india-marks-27-locations-amid-china-renaming-attempts-2966138-2026-08-07",
+      "headline": "India maps 27 key Arunachal locations after China's repeated renaming attemptsThe exercise was carried out in consultation with the Arunachal Pradesh government and is intended to ensure accurate identification of these places and improve public awareness, a statement said."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-bangladesh-retun-news-awami-league-bnp-tarique-rahman-nasir-uddin-chowdhury-dhaka-2965784-2026-08-07",
+      "headline": "BNP MP seeks merger with Awami League as Hasina vows Dhaka returnDays after Sheikh Hasina vowed to return to Bangladesh from India, her remarks triggered sharp reactions in Dhaka. However, an MP of the ruling party, the BNP, has called Hasina's Awami League and ally, asserting that the party would merge with the Tarique Rahman-led outfit."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/mumbai-zeeshan-siddique-sister-threat-audio-bandra-police-probe-viral-clip-2966169-2026-08-07",
+      "headline": "Now it's your turn: Baba Siddique's son Zeeshan gets death threat in audio clipBandra Police registered an NC offence after Zeeshan Siddique's sister complained about a viral threat audio clip. Investigators are now verifying the recording and tracing its source before deciding further action."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/formula-one/story/f1-sim-racing-india-open-lewis-hamilton-ferrari-monza-delhi-india-talent-hunt-2966221-2026-08-08",
+      "headline": "I drove Lewis Hamilton's Ferrari in Monza and saw F1's future in India A drive in a Ferrari around Monza was the dream but it led us to find India's roadmap to find the next F1 driver. The F1 Simulator racing is proving to be the first step on the grassroots programme to unearthing the next big racing talent from the country."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-fifa-world-cup-bomb-threats-police-dossier-terror-plans-2966287-2026-08-08",
@@ -334,7 +339,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-xi-live-score-warm-up-test-match-day-2-live-score-colombo-2966257-2026-08-08",
-      "headline": "IND vs SL XI Live: Jaiswal gone for a duck, Padikkal in at No 3 India (IND) vs Sri Lanka (SL) XI live score warm-up match Day 2: (IND 0/1) India suffered an early setback on Day 2 as Yashasvi Jaiswal fell for a duck off the second ball, flashing at a wide Vishwa Fernando delivery to hand Sri Lanka XI an immediate breakthrough."
+      "headline": "IND vs SL XI Live: Indian batters look to rebuild with Padikkal and Rahul India (IND) vs Sri Lanka (SL) XI live score warm-up match Day 2: (IND 41/1) India suffered an early setback on Day 2 as Yashasvi Jaiswal fell for a duck off the second ball, flashing at a wide Vishwa Fernando delivery to hand Sri Lanka XI an immediate breakthrough."
     },
     {
       "sentiment": "positive",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-trade-csk-kkr-mi-ashwin-says-deal-far-from-over-2966090-2026-08-07",
-      "headline": "Hardik Pandya to CSK or KKR? Ashwin shares the latest on IPL 2027 trade rumour Ravichandran Ashwin says Hardik Pandya's reported move from Mumbai Indians to CSK or KKR is nowhere near done. He says Mumbai will weigh every option carefully and resist any deal that strengthens a direct rival without enough return."
+      "headline": "Hardik Pandya to CSK or KKR? Ashwin shares the latest on IPL 2027 trade rumourRavichandran Ashwin says Hardik Pandya's reported move from Mumbai Indians to CSK or KKR is nowhere near done. He says Mumbai will weigh every option carefully and resist any deal that strengthens a direct rival without enough return."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/football/story/thailand-footballer-sofwan-awae-killed-by-lightning-during-golok-fa-cup-match-2965395-2026-08-06",
       "headline": "Video: 24-year-old Thailand footballer killed by lightning during matchThailand footballer Sofwan Awae died after lightning struck the pitch during a Golok FA Cup semi-final in Narathiwat. The strike injured 12 others, and the footage of the incident has now gone viral."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/diego-forlan-uruguay-coach-world-cup-2026-bielsa-exit-2965379-2026-08-06",
-      "headline": "Uruguay appoint legend Diego Forlan as new coach after World Cup 2026 debacleUruguay have appointed Diego Forlan to lead the senior side and Under-20 team after Marcelo Bielsa's exit. The move begins a rebuild after the World Cup failure this year."
     }
   ],
   "education": [
@@ -504,7 +504,7 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
@@ -567,6 +567,11 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/20220926-education-kota-factory-season-2-2000662-2022-09-16",
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
+      "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
       "sentiment": "positive",
