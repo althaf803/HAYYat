@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/can-ethanol-become-a-cooking-fuel-govt-says-no-plan-yet-2967767-2026-08-10",
+      "headline": "Can ethanol become a cooking fuel? Govt says no plan yetCould ethanol be the next fuel to enter Indian kitchens? As India expands its use of the biofuel, questions are growing over whether it could also find a place alongside LPG."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/lrs-180-day-rule-offshore-banks-foreign-credit-cards-resident-indians-amex-visa-2967733-2026-08-10",
       "headline": "Why global banks are pulling back credit cards from wealthy IndiansOffshore banks are turning cautious on issuing or renewing foreign credit cards for resident Indians because of the LRS 180-day deployment rule. The requirement is reshaping overseas banking relationships for wealthy families and raising practical issues for minors with foreign accounts."
     },
@@ -94,14 +99,44 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/ai-creating-more-jobs-than-it-cuts-in-india-but-there-is-a-catch-artificial-intelligence-2966309-2026-08-08",
       "headline": "AI is creating more jobs than it cuts in India. But there's a catchIndia saw 83,100 AI-related hires, compared with 31,921 layoffs and attrition linked to AI, according to a Nomura report first accessed by Bloomberg News. That means there were about 2.6 AI-related hires for every job lost or affected."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/e20-petrol-quality-reject-chloride-moisture-contamination-claims-oil-companies-ethanol-2966123-2026-08-07",
-      "headline": "E20 is safe: Oil firms reject contamination claims after nationwide testingState-owned oil marketing companies\u2014Indian Oil Corporation (IOC), Bharat Petroleum Corporation Limited (BPCL) and Hindustan Petroleum Corporation Limited (HPCL) said refinery, distillery, depot and retail outlet samples consistently met quality norms, with only four isolated cases detected and corrected promptly, adding that there is \"no cause for alarm\" over E20 fuel quality."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/bobby-beauty-parlour-review-shashwat-dwivedi-short-film-friendship-drama-2967740-2026-08-10",
+      "headline": "Bobby Beauty Parlour review: Small film with big feelings that stay with youRelease Date:Fri Aug 07, 2026 Bobby Beauty Parlour short film review: It follows Eelu and Manu through a final afternoon before college parts them. The 18-minute film turns everyday talk, silences and small rituals into a moving portrait of growing up."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pawan-singh-fan-viral-video-singer-brings-admirer-back-on-stage-in-basti-2967781-2026-08-10",
+      "headline": "Pawan Singh comes to fan's rescue after security pushes him off stage. Watch During an event in Uttar Pradesh's Basti district, Pawan Singh asked security to bring back a fan who had been removed from the stage. The viral moment ended with the Bhojpuri star making sure the fan got his much-awaited picture with him."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/dil-chahta-hai-turns-25-when-farhan-akhtar-said-aamir-khan-akshaye-khanna-saif-ali-khan-film-was-not-about-goa-road-trips-2967782-2026-08-10",
+      "headline": "Dil Chahta Hai turns 25: When Farhan Akhtar said film was not about Goa road trips Farhan Akhtar had earlier spoken to India Today about how Dil Chahta Hai's 10-minute Goa sequence became iconic despite not being a road film. He also recalled his worst Goa trip, when a breakup left him driving back alone."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/ajay-devgn-tv-debut-crime-patrol-host-new-season-exclusive-2967806-2026-08-10",
+      "headline": "Exclusive: Ajay Devgn to make TV debut as Crime Patrol host Ajay Devgn is set to make his television debut as the host and narrator of Crime Patrol's new season. The move gives the long-running franchise a fresh face while bringing Devgn's cop-screen image to television."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/25-years-of-dil-chahta-hai-how-farhan-akhtar-film-changed-the-hindi-film-grammar-2967700-2026-08-10",
+      "headline": "25 years of Dil Chahta Hai: How Farhan Akhtar's film changed the Hindi film grammar As Dil Chahta Hai completes 25 years, its portrait of Akash, Sameer and Siddharth remains a defining moment in Hindi cinema. The film widened mainstream Bollywood's space for urban friendship, conversational writing and character-led storytelling."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dhanush-coimbatore-fan-club-poster-political-speculation-welfare-associations-2967743-2026-08-10",
+      "headline": "Dhanush fan club asked to mobilise, enrol new members amid fresh political buzz Dhanush's fan club has called for welfare associations to be formed and new members to be enrolled across five Coimbatore Assembly constituencies. The outreach drive has revived speculation about the actor's political plans, though no official move has been announced."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-siddhivinayak-temple-visit-waves-at-fans-during-varanasi-shoot-2967723-2026-08-10",
+      "headline": "Priyanka Chopra seeks blessings at Siddhivinayak temple, waves at fans. Watch Priyanka Chopra visited Mumbai's Siddhivinayak Temple and sought blessings during her India trip for Varanasi. The actor was seen waving to fans outside the temple."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/shehnaaz-gill-ishqnama-nose-ring-mishap-video-saurabh-sachdeva-2967709-2026-08-10",
@@ -161,58 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/the-last-house-review-wagner-mouras-haunting-lockdown-nightmare-loses-its-way-2966448-2026-08-10",
       "headline": "The Last House review: Wagner Moura's haunting lockdown nightmare loses its wayRelease Date:Fri Aug 07, 2026 The Last House review: The Last House turns home into a nightmare, trapping a family with no way out. Wagner Moura and Greta Lee lead this eerie Netflix thriller, which captures the fear and isolation of the Covid era, though its promising premise has cracks in the script."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/kumar-sanu-udit-narayan-kiss-controversy-cheeky-dig-viral-video-2967515-2026-08-10",
-      "headline": "Neither gave a kiss nor received one: Kumar Sanu jokes about Udit Narayan kiss row Kumar Sanu jokingly said he had neither given nor received a kiss while discussing his female fan following. His remark revived attention to Udit Narayan's viral concert videos and the debate around consent."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/khatron-ke-khiladi-15-molten-wax-stunt-sparks-outrage-after-pellet-gun-row-2967514-2026-08-10",
-      "headline": "After pellet gun row, Khatron Ke Khiladi 15 draws flak over molten wax task Khatron Ke Khiladi 15 aired a molten wax elimination stunt that left contestants in visible pain. The task drew fresh criticism days after the pellet gun row, with viewers calling it brutal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/cintaa-members-resign-say-upasana-singh-allege-poonam-dhillon-padmini-kolhapure-misused-positions-2967486-2026-08-10",
-      "headline": "Film body members resign, allege Poonam Dhillon, Padmini Kolhapure misused positions Eleven CINTAA members have resigned, alleging that Poonam Dhillon and Padmini Kolhapure misused their positions and seeking fresh elections. The resignations have also raised concerns over transparency and the committee's status."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/operation-safed-sagar-netflix-premiere-10-years-india-new-delhi-siddharth-kargil-war-2967483-2026-08-10",
-      "headline": "Inside Operation Safed Sagar's Delhi premiere: Siddharth, Dia attend Netflix event Netflix organised a special premiere of Operation Safed Sagar at Bharat Mandapam in New Delhi last week. The event coincided with the platform's 10 years in India and spotlighted the IAF's Kargil story."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-fame-lopamudra-rauts-home-burglary-case-solved-main-accused-arrested-2967481-2026-08-10",
-      "headline": "Bigg Boss fame Lopamudra Raut's home burglary case solved, main accused arrested Police have solved the burglary case linked to actor Lopamudra Raut's Santacruz home. The main accused has been arrested and stolen property worth Rs 76 lakh has been seized."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-deverakonda-sandeep-vanga-visit-lal-darwaza-temple-for-bonalu-celebrations-2967455-2026-08-10",
-      "headline": "Vijay Deverakonda, Sandeep Vanga visit Lal Darwaza temple for Bonalu celebrations Actor Vijay Deverakonda visited Hyderabad's Lal Darwaza Mahankali Temple during the Bonalu celebrations. He offered prayers alongside his brother Anand Deverakonda and filmmaker Sandeep Reddy Vanga."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/kkk-15-internet-upset-as-vishal-aditya-singh-gets-evicted-after-losing-snake-stunt-2967388-2026-08-10",
-      "headline": "KKK 15: Internet upset as Vishal Aditya Singh gets evicted after losing snake stunt Actor Vishal Aditya Singh was eliminated from Khatron Ke Khiladi 15 after losing a reptile-based stunt to Ruhaanika Dhawan and Rubina Dilaik. Social media users, however, expressed disappointment over his eviction."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jharkhand-recruitment-exam-protest-police-use-tear-gas-water-cannons-students-march-assembly-session-jpsc-jssc-row-cm-hemant-soren-visuals-2967720-2026-08-10",
-      "headline": "Jharkhand erupts over exam row: Students clash with police, tear gas firedThousands of Jharkhand job aspirants marching to the Assembly clashed with police over alleged recruitment exam irregularities. The confrontation sharpened demands for cancelled tests, commission reforms and an independent inquiry."
+      "url": "https://www.indiatoday.in/india/story/not-interested-in-fantasy-conversations-rahul-gandhi-after-govt-says-amit-shah-will-speak-on-student-protest-2967915-2026-08-10",
+      "headline": "Not interested in fantasy conversations: Rahul Gandhi takes swipe at Amit ShahRahul Gandhi dismisses the government's proposed discussion on student issues as a \"fantasy conversation\", demanding Amit Shah answer whether he authorised police action against protesters."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/jharkhand-public-service-commission-ex-chairman-l-khiangte-arrested-amid-protests-over-paper-leak-2967670-2026-08-10",
-      "headline": "JPSC ex-chairman L Khiangte arrested amid protests over paper leakFormer JPSC chairman L Khiangte has been arrested by the state CID amid protests over an alleged paper leak. He faced questioning over the empanelment of blacklisted company TDPL for the 14th Civil Services Examination."
+      "url": "https://www.indiatoday.in/india/story/jharkhand-recruitment-exam-protest-police-use-tear-gas-water-cannons-students-march-assembly-session-jpsc-jssc-row-cm-hemant-soren-visuals-2967720-2026-08-10",
+      "headline": "Jharkhand erupts over exam row: Students clash with police, tear gas fired  Live UpdatesThe protesters are demanding cancellation of several exams, comprehensive JPSC-JSSC reforms and an independent probe into the alleged irregularities. The agitation comes amid an ED money-laundering probe and a CID investigation that has led to the arrest of former JPSC chief L Khiangte."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/amit-shah-will-reply-in-house-says-govt-amid-opposition-calls-for-home-ministers-statement-on-delhi-protest-2967615-2026-08-10",
-      "headline": "Amit Shah will speak on students' protest, says government amid Parliament logjamParliamentary Affairs Minister Kiren Rijiju informed the Parliament that the government is ready to discuss all issues related to students and will respond to the points raised by the Opposition."
+      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-domestic-help-assaulted-woman-video-fir-dlf-camellias-apartment-viral-2967790-2026-08-10",
+      "headline": "Outrage as video shows help being hit inside posh Gurugram apartment, FIR filedA viral video shows a woman assaulting a domestic help at DLF The Camellias in Gurugram. The footage, recorded by a neighbour, prompted police to file an FIR against the woman, who is the wife of a Gurugram-based liquor businessman."
     },
     {
       "sentiment": "positive",
@@ -225,49 +225,34 @@
       "headline": "It's not Gayatri Mantra: IIT Kanpur alum fact-checks Congress's Shama MohamedCongress spokesperson Shama Mohamed called the IIT Delhi convocation recitation the Gayatri Mantra, questioning its place at an academic event. But an IIT Kanpur alumnus says she got the mantra wrong. It is from the Siksavalli of the Taittiriya Upanishad, a text rooted in the teacher-student tradition."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/fake-ias-officer-claiming-ajit-doval-link-arrested-in-bihar-tesla-seized-2967728-2026-08-10",
+      "headline": "Fake IAS officer claims he's Ajit Doval's undercover agent, arrested, Tesla seizedA man allegedly posing as an IAS officer and Ajit Doval's undercover agent is arrested in Bihar, with police finding a Tesla, fake IDs, liquor, cards and suspected wildlife trophies."
+    },
+    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/prashant-kishor-vijay-annamalai-jan-suraaj-tvk-we-the-leaders-start-up-politics-india-bjp-congress-competition-2967032-2026-08-10",
-      "headline": "PK, Vijay and Annamalai: Has the start-up moment arrived in Indian politics?Indian politics has long been a market dominated by established players, built on caste, religion, dynasties and decades-old political machinery. But Prashant Kishor, C Joseph Vijay and K Annamalai are trying to disrupt like start-ups do. They are challenging the old business model in politics, with Vijay emerging as the first political unicorn."
+      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-delhi-monkey-whisperers-animal-proof-venue-2967801-2026-08-10",
+      "headline": "Delhi's monkey whisperers part of plan to animal-proof the World ChampionshipsThe organisers of the BWF World Championships have brought in monkey whisperers and new anti-bird measures ahead of the BWF World Championships. An exhaustive plan is ready to ensure Delhi hosts a world-class event, starting January 17."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/amit-shah-will-reply-in-house-says-govt-amid-opposition-calls-for-home-ministers-statement-on-delhi-protest-2967615-2026-08-10",
+      "headline": "Amit Shah will speak on students' protest, says government amid Parliament logjamParliamentary Affairs Minister Kiren Rijiju informed the Parliament that the government is ready to discuss all issues related to students and will respond to the points raised by the Opposition."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/trending-news/story/maharashtra-fda-chief-tukaram-mundhe-gets-heros-welcome-after-restaurant-crackdown-2967679-2026-08-10",
-      "headline": "Maharashtra FDA chief gets hero's welcome at Pune event after restaurant crackdownMaharashtra FDA chief Tukaram Mundhe received a standing ovation at a Pune event, with the audience breaking into thunderous applause as he took the stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lashkar-e-taiba-terrorist-ulc-warning-threaten-kashmiri-pandits-jammu-and-kashmir-2967531-2026-08-10",
-      "headline": "LeT-linked terror group issues threat letter to Kashmiri PanditsThe United Liberation Council (UCL) linked to the terrorist group Lashkar-e-Taiba, has threatened Kashmiri Pandit officials in Jammu and Kashmir, claiming it has access to the details of their families. The warning drew sharp condemnation and fresh demands for threat assessments in the region."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/jharkhand-student-protest-water-cannon-dance-echoes-bihar-protest-videos-2967622-2026-08-10",
-      "headline": "Dancing in the rain: Jharkhand student protesters take a leaf out of BiharAs students in Jharkhand marched towards the state Assembly demanding recruitment exam reforms, they danced. Security forces deployed water cannons on the protesters, and they jumped into an impromptu dance under the water."
+      "headline": "Viral: Standing ovation for Tukaram Mundhe, Maharashtra's feared food copMaharashtra FDA chief Tukaram Mundhe received a standing ovation at a Pune event, with the audience breaking into thunderous applause as he took the stage."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/jharkhand-jpsc-jssc-protests-aman-chopra-alleges-detention-fir-ranchi-2967726-2026-08-10",
-      "headline": "Journalist detained at breakfast table, questioned over Jharkhand protest coverageIn a video posted on X, journalist Aman Chopra claimed that several other journalists covering the protests and the march towards the Jharkhand Assembly were also detained and questioned by police."
+      "headline": "Journalist detained at breakfast table, questioned over 'Jharkhand protest' coverageIn a video posted on X, journalist Aman Chopra claimed that several other journalists covering the protests and the march towards the Jharkhand Assembly were also detained and questioned by police."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jharkhand-student-assembly-protest-live-updates-jharkhand-jpsc-jssc-exam-hemant-soren-devendra-nath-mahto-2967405-2026-08-10",
-      "headline": "Live: Cops appeal to student protesters to return home as Assembly session endsRanchi Students Assembly March Live Updates: The Jharkhand students' protest intensified as thousands of JPSC-JSSC aspirants marching towards the Assembly breached police barricades, prompting water cannons, lathicharge and tear gas. Some protesters were reportedly injured in clashes near the Vidhan Sabha. Fasting student leader Devendra Nath Mahto joined the march on a stretcher after nine days of hunger strike. Despite six rounds of talks, the protest continues. The government has offered a judicially monitored probe into alleged recruitment irregularities but said it cannot unilaterally cancel the JSSC-CGL exam. Follow indiatoday.in for live updates."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/rajasthan-farmer-buries-rs-5-lakh-to-keep-it-safe-forgets-spot-termites-eat-notes-2967474-2026-08-10",
-      "headline": "Rajasthan farmer buried Rs 5 lakh to keep it safe. Here's what happened year laterA Rajasthan farmer had buried Rs 5 lakh in his field at one point of time but he forgot the spot. What happened next left him in an utter state of shock because he found that the notes were destroyed by termites."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/syrax-from-house-of-dragon-is-real-meet-newly-discovered-species-in-thailand-2967753-2026-08-10",
-      "headline": "Syrax from House of Dragon is real: Meet newly discovered species in ThailandScientists have described a newly discovered lizard species from Thailand as Acanthosaura syrax, after the dragon linked to Queen Rhaenyra Targaryen in House of the Dragon."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/kanwariya-swept-away-ganga-video-helpless-brother-cries-take-rs-5-lakh-save-him-kanwar-yatra-2026-2967549-2026-08-10",
-      "headline": "Kanwariya swept away in Ganga, helpless brother cries 'take Rs 5 lakh, save him'A Kanwariya was swept away by the Ganga's strong current at a ghat in Devprayag as his elder brother pleaded for help."
+      "url": "https://www.indiatoday.in/technology/news/story/apple-to-soon-launch-9-devices-in-india-september-9-event-iphone-18-pro-macbook-pro-m6-and-more-2967748-2026-08-10",
+      "headline": "Apple to soon launch 9 devices in India: iPhone 18 Pro, MacBook Pro M6, and moreApple is reportedly lining up a September launch for its first foldable iPhone alongside the iPhone 18 Pro range. The wider rollout could stretch into late 2026 with new Watches, Macs and smart home devices."
     },
     {
       "sentiment": "negative",
@@ -276,28 +261,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/commonwealth-games/story/india-pm-modi-narender-boxer-commonwealth-games-2967533-2026-08-10",
-      "headline": "I hate the name Narender: Boxer's Pakistan story has PM Modi in splitsIndian boxer Narender Berwal had Prime Minister Narendra Modi in stitches as he recalled a hilarious exchange with a Pakistani opponent. Berwal, who won a silver medal at the 2026 Commonwealth Games, said his opponent joked about his name, his coach's name and the Prime Minister all being Narendra."
+      "url": "https://www.indiatoday.in/trending-news/story/bihar-man-makes-a-call-then-stops-train-with-hand-signal-railways-reacts-to-viral-video-2967751-2026-08-10",
+      "headline": "Bihar man waves, passenger train stops. Railways begins probeThe Bihar man stood near the railway crossing with his family when the train approached. Soon after, he made a phone call and then signalled with his hand for the train to stop. Moments later, the train actually stopped."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/cardiovascular-risk-dr-nene-says-normal-bmi-and-tests-may-miss-hidden-danger-2967610-2026-08-10",
-      "headline": "Dr Shriram Nene explains why 'normal' health results can be misleadingA normal BMI or blood test may look reassuring, but it does not always reveal your true heart health. Dr Shriram Nene explains why cardiovascular risk needs to be assessed through multiple markers, from waist size and glucose to cholesterol and family history."
+      "url": "https://www.indiatoday.in/india/story/prashant-kishor-vijay-annamalai-jan-suraaj-tvk-we-the-leaders-start-up-politics-india-bjp-congress-competition-2967032-2026-08-10",
+      "headline": "PK, Vijay and Annamalai: Has the start-up moment arrived in Indian politics?Indian politics has long been a market dominated by established players, built on caste, religion, dynasties and decades-old political machinery. But Prashant Kishor, C Joseph Vijay and K Annamalai are trying to disrupt like start-ups do. They are challenging the old business model in politics, with Vijay emerging as the first political unicorn."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-assembly-passes-unanimous-resolution-to-mandate-tamil-thaai-vazhthu-cm-vijay-gets-all-party-backing-2967525-2026-08-10",
-      "headline": "No compromise: Vijay's push to mandate Tamil anthem gets all-party backingThe Tamil Nadu Assembly unanimously passed a resolution requiring Tamil Thaai Vazhthu before government functions. The move, backed by all parties, came amid a row over the Centre's advisory on Vande Mataram."
+      "url": "https://www.indiatoday.in/india/story/lashkar-e-taiba-terrorist-ulc-warning-threaten-kashmiri-pandits-jammu-and-kashmir-2967531-2026-08-10",
+      "headline": "Have your address, contact: LeT-linked terror group threatens Kashmiri PanditsThe United Liberation Council (UCL) linked to the terrorist group Lashkar-e-Taiba, has threatened Kashmiri Pandit officials in Jammu and Kashmir, claiming it has access to the details of their families. The warning drew sharp condemnation and fresh demands for threat assessments in the region."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/story/renukaswamy-murder-case-what-darshan-aide-pradosh-claimed-in-plea-seeking-approver-status-2967356-2026-08-10",
-      "headline": "Actor Darshan's aide reveals gory details of fan's murder in plea to turn witnessIn his pardon plea, accused Pradosh has alleged a sustained assault on Renukaswamy and a later cover-up. The application could become significant as the court considers his approver request and protection plea."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/from-tamil-nadu-to-the-ivy-league-17-year-old-wins-rs-355-crore-scholarship-to-brown-university-2967031-2026-08-09",
-      "headline": "17-year-old from Tamil Nadu wins Rs 3.55 crore scholarship to Brown UniversityPranav Ilango from Tamil Nadu's Erode is set to study at Brown University in the US after securing a full scholarship worth Rs 3.55 crore. The scholarship covers his tuition and living expenses throughout his four-year undergraduate programme at the Ivy League university."
+      "url": "https://www.indiatoday.in/education-today/story/jharkhand-public-service-commission-ex-chairman-l-khiangte-arrested-amid-protests-over-paper-leak-2967670-2026-08-10",
+      "headline": "JPSC ex-chairman L Khiangte arrested amid protests over paper leakFormer JPSC chairman L Khiangte has been arrested by the state CID amid protests over an alleged paper leak. He faced questioning over the empanelment of blacklisted company TDPL for the 14th Civil Services Examination."
     },
     {
       "sentiment": "positive",
@@ -306,13 +286,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/germany-embassy-in-delhi-philipp-ackermann-german-ambassador-vikram-seth-suitable-boy-book-india-germany-relations-2967512-2026-08-10",
-      "headline": "How Vikram Seth's A Suitable Boy attracted German Ambassador to IndiaFor German diplomat Philipp Ackermann, India was more than a diplomatic posting. A chance encounter with Vikram Seth's A Suitable Boy at a New York bookstore in the early 2000s sparked a fascination with India that eventually brought him to New Delhi as the German Ambassador."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/25-years-of-dil-chahta-hai-how-farhan-akhtar-film-changed-the-hindi-film-grammar-2967700-2026-08-10",
+      "headline": "25 years of Dil Chahta Hai: How Farhan Akhtar's film changed the Hindi film grammarAs Dil Chahta Hai completes 25 years, its portrait of Akash, Sameer and Siddharth remains a defining moment in Hindi cinema. The film widened mainstream Bollywood's space for urban friendship, conversational writing and character-led storytelling."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/iit-delhi-convocation-chant-row-shikshavalli-not-gayatri-mantra-2967492-2026-08-10",
-      "headline": "What is Shikshavalli, the ancient chant that sparked a debate at IIT Delhi's convocation?A centuries-old Sanskrit chant at IIT Delhi's convocation became the subject of a very modern social media debate after Congress spokesperson Shama Mohamed identified it as the Gayatri Mantra. But the verses were from the Shikshavalli of the Taittiriya Upanishad, a text rooted in learning and the teacher-student bond. So what is Shikshavalli, and why was it recited at an IIT convocation?"
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/jharkhand-student-protest-water-cannon-dance-echoes-bihar-protest-videos-2967622-2026-08-10",
+      "headline": "Dancing in the rain: Jharkhand student protesters take a leaf out of BiharAs students in Jharkhand marched towards the state Assembly demanding recruitment exam reforms, they danced. Security forces deployed water cannons on the protesters, and they jumped into an impromptu dance under the water."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/from-tamil-nadu-to-the-ivy-league-17-year-old-wins-rs-355-crore-scholarship-to-brown-university-2967031-2026-08-09",
+      "headline": "17-year-old from Tamil Nadu wins Rs 3.55 crore scholarship to Brown UniversityPranav Ilango from Tamil Nadu's Erode is set to study at Brown University in the US after securing a full scholarship worth Rs 3.55 crore. The scholarship covers his tuition and living expenses throughout his four-year undergraduate programme at the Ivy League university."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/cardiovascular-risk-dr-nene-says-normal-bmi-and-tests-may-miss-hidden-danger-2967610-2026-08-10",
+      "headline": "Dr Shriram Nene explains why 'normal' health results can be misleadingA normal BMI or blood test may look reassuring, but it does not always reveal your true heart health. Dr Shriram Nene explains why cardiovascular risk needs to be assessed through multiple markers, from waist size and glucose to cholesterol and family history."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/rajasthan-farmer-buries-rs-5-lakh-to-keep-it-safe-forgets-spot-termites-eat-notes-2967474-2026-08-10",
+      "headline": "Rajasthan farmer buried Rs 5 lakh to keep it safe. Here's what happened year laterA Rajasthan farmer had buried Rs 5 lakh in his field at one point of time but he forgot the spot. What happened next left him in an utter state of shock because he found that the notes were destroyed by termites."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/apple-pay-india-launch-without-upi-credit-cards-apple-wallet-2967826-2026-08-10",
+      "headline": "Apple Pay might finally launch in India, but without UPI supportApple Pay could finally make its India debut as early as October, but the service may arrive without the country's most popular digital payment method, UPI. The initial rollout is expected to focus on credit card-based contactless payments."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,41 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/pakistan-hockey-bob-johan-veldhoft-head-coach-herman-kruis-2967918-2026-08-10",
+      "headline": "Pakistan name goalkeeping coach as head coach ahead of Hockey World Cup Pakistan have elevated goalkeeping coach Bob Johan Veldhof to the position of head coach ahead of the FIH Hockey World Cup, in a late coaching setback for the four-time world champions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/neeraj-chopra-india-u20-world-athletics-team-tribute-three-medals-in-oregon-2967902-2026-08-10",
+      "headline": "Neeraj Chopra pays tribute to India's U20 Athletics Championships contingent Neeraj Chopra hailed India's U20 World Athletics Championships contingent after a three-medal return in Oregon. Neeraj urged the athletes to keep the momentum going after the performance against some of the world's best."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/icc-2027-odi-world-cup-format-changes-scotland-netherlands-criticism-2967908-2026-08-10",
+      "headline": "Scotland, Netherlands launch fierce attack on ICC over 2027 World Cup format Cricket Scotland and the Netherlands have strongly criticised the ICC over late changes to the 2027 ODI World Cup qualification pathway and format. The two boards believe the revamp could hurt Associate nations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/jeff-bezos-amit-bhatia-near-deal-for-one-third-liverpool-stake-2967855-2026-08-10",
+      "headline": "Jeff Bezos nears deal to buy Liverpool stake with Amit Bhatia-led consortium A consortium led by Amit Bhatia and featuring Amazon founder Jeff Bezos is close to a deal to acquire roughly a one-third stake in Liverpool, according to multiple reports."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-womens-champions-trophy-india-asia-cup-injury-2967808-2026-08-10",
+      "headline": "Jemimah Rodrigues hungry for more, sets sights on inaugural Champions Trophy Jemimah Rodrigues is already looking ahead after helping India win their maiden ODI World Cup, with the inaugural Women's Champions Trophy now firmly in her sights."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-delhi-monkey-whisperers-animal-proof-venue-2967801-2026-08-10",
+      "headline": "Delhi's monkey whisperers part of plan to animal-proof the World Championships The organisers of the BWF World Championships have brought in monkey whisperers and new anti-bird measures ahead of the BWF World Championships. An exhaustive plan is ready to ensure Delhi hosts a world-class event, starting January 17."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/kumar-sangakkara-irfan-pathan-delhi-test-2005-sledging-2967780-2026-08-10",
+      "headline": "When Kumar Sangakkara lost his cool and accused Indian team of cheating Irfan Pathan recalled the 2005 Delhi Test in which Kumar Sangakkara accused India of cheating during a heated exchange. The row was sparked by a ball-change dispute as the former Sri Lankan skipper took a shot at the Indian team."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ajinkya-rahane-retirement-sachin-tendulkar-message-indian-cricket-2967731-2026-08-10",
@@ -339,42 +374,42 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/commonwealth-games/story/india-pm-modi-narender-boxer-commonwealth-games-2967533-2026-08-10",
-      "headline": "I hate the name Narender: Boxer's Pakistan story has PM Modi in splits Indian boxer Narender Berwal had Prime Minister Narendra Modi in stitches as he recalled a hilarious exchange with a Pakistani opponent. Berwal, who won a silver medal at the 2026 Commonwealth Games, said his opponent joked about his name, his coach's name and the Prime Minister all being Narendra."
+      "headline": "I hate the name Narender: Boxer's Pakistan story has PM Modi in splitsIndian boxer Narender Berwal had Prime Minister Narendra Modi in stitches as he recalled a hilarious exchange with a Pakistani opponent. Berwal, who won a silver medal at the 2026 Commonwealth Games, said his opponent joked about his name, his coach's name and the Prime Minister all being Narendra."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/indian-football-isl-mansukh-mandaviya-excellent-progress-crisis-2967493-2026-08-10",
-      "headline": "Sports Minister says Indian football is making excellent progress. But where? Indian football is desperate for stability, yet the Sports Minister sees \"excellent progress\". Between club exits, financial uncertainty, falling broadcast value and national-team confusion, the reality looks very different."
+      "headline": "Sports Minister says Indian football is making excellent progress. But where?Indian football is desperate for stability, yet the Sports Minister sees \"excellent progress\". Between club exits, financial uncertainty, falling broadcast value and national-team confusion, the reality looks very different."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/india-win-sepak-takraw-bronze-medal-at-thai-kings-cup-world-championships-2967505-2026-08-10",
-      "headline": "India win Sepak takraw bronze medal at Thai Kings Cup, video goes viral India secured a bronze medal in the men's quadrant event at the King's Cup Sepak Takraw Championship in Thailand. The snippets from the game went viral on social media over the weekend."
+      "headline": "India win Sepak takraw bronze medal at Thai Kings Cup, video goes viralIndia secured a bronze medal in the men's quadrant event at the King's Cup Sepak Takraw Championship in Thailand. The snippets from the game went viral on social media over the weekend."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-2027-world-cup-virat-kohli-ajinkya-rahane-bcci-odi-future-clarity-2967401-2026-08-10",
-      "headline": "Rohit Sharma should play 2027 World Cup: Ajinkya Rahane calls for BCCI clarity Ajinkya Rahane has asked the BCCI to give Rohit Sharma clarity on his ODI future and back him for the 2027 World Cup. He said senior players such as Rohit and Virat Kohli should be supported rather than judged series by series."
+      "headline": "Rohit Sharma should play 2027 World Cup: Ajinkya Rahane calls for BCCI clarityAjinkya Rahane has asked the BCCI to give Rohit Sharma clarity on his ODI future and back him for the 2027 World Cup. He said senior players such as Rohit and Virat Kohli should be supported rather than judged series by series."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sarfaraz-khan-india-test-recall-sri-lanka-series-second-chance-2967385-2026-08-10",
-      "headline": "Cricket has given Sarfaraz Khan another chance. He has to make it count now India vs Sri Lanka: Cricket has given Sarfaraz Khan another chance to revive his India career. After a long wait, the Mumbai batter is back in the Test squad, but this time, he has to make it count."
+      "headline": "Cricket has given Sarfaraz Khan another chance. He has to make it count nowIndia vs Sri Lanka: Cricket has given Sarfaraz Khan another chance to revive his India career. After a long wait, the Mumbai batter is back in the Test squad, but this time, he has to make it count."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sl-vs-ind-warm-up-devdutt-padikkal-ravindra-jadeja-day-3-report-verdict-2967276-2026-08-10",
-      "headline": "SL vs IND warm-up: Padikkal's rise, Jadeja's return and the questions in between IND vs SL Warm-ups: India's three-day warm-up against Sri Lanka XI offered plenty of positives, with Devdutt Padikkal and Ravindra Jadeja impressing. But concerns remain over Rishabh Pant, Dhruv Jurel, Auqib Nabi and Saransh Jain ahead of the first Test."
+      "headline": "SL vs IND warm-up: Padikkal's rise, Jadeja's return and the questions in betweenIND vs SL Warm-ups: India's three-day warm-up against Sri Lanka XI offered plenty of positives, with Devdutt Padikkal and Ravindra Jadeja impressing. But concerns remain over Rishabh Pant, Dhruv Jurel, Auqib Nabi and Saransh Jain ahead of the first Test."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-injury-update-india-captain-fit-for-sri-lanka-test-series-2967345-2026-08-09",
-      "headline": "Shubman Gill injury scare: India provide major update before Sri Lanka Test series Shubman Gill has been cleared of any major injury concerns after missing the first day of India's warm-up game as a precaution. The India captain returned to score 44 and is now preparing specifically for Sri Lanka's spin threat ahead of the Galle Test."
+      "headline": "Shubman Gill injury scare: India provide major update before Sri Lanka Test seriesShubman Gill has been cleared of any major injury concerns after missing the first day of India's warm-up game as a precaution. The India captain returned to score 44 and is now preparing specifically for Sri Lanka's spin threat ahead of the Galle Test."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/jannik-sinner-knee-injury-cincinnati-masters-us-open-doubts-2967330-2026-08-09",
-      "headline": "Jannik Sinner faces huge injury scare before US Open, withdraws from Cincinnati Jannik Sinner has withdrawn from the Cincinnati Masters with a right knee injury, raising concerns over his US Open fitness. Carlos Alcaraz is also facing a major fitness doubt after pulling out of the tournament with a persistent wrist injury."
+      "headline": "Jannik Sinner faces huge injury scare before US Open, withdraws from CincinnatiJannik Sinner has withdrawn from the Cincinnati Masters with a right knee injury, raising concerns over his US Open fitness. Carlos Alcaraz is also facing a major fitness doubt after pulling out of the tournament with a persistent wrist injury."
     },
     {
       "sentiment": "positive",
@@ -435,46 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-canadian-open-exit-ekaterina-alexandrova-us-open-2967096-2026-08-09",
       "headline": "Aryna Sabalenka in horror form before US Open after shock defeat in MontrealAryna Sabalenka suffered another setback ahead of the US Open after a shock fourth-round defeat to Ekaterina Alexandrova at the Canadian Open. The world No.1 has not reached a final since her Miami Open triumph but will retain the top ranking heading into the year's last major."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-injury-return-india-vs-sri-lanka-warm-up-match-2967050-2026-08-09",
-      "headline": "Shubman Gill returns to bat after injury scare in Sri Lanka warm-upShubman Gill returned to open India's chase in the Colombo warm-up after a finger injury lay-off. His comeback gives India a timely boost ahead of the first Test in Galle."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/indian-cricket-team-injuries-coe-vvs-laxman-2967010-2026-08-09",
-      "headline": "CoE not just a rehab centre: Laxman pushes back on criticism amid injury crisisVVS Laxman has defended the BCCI Centre of Excellence amid growing scrutiny over India's injury crisis, saying the facility's role goes beyond rehabilitating injured players. With several key players sidelined, Laxman stressed that injuries are part and parcel of a cricketer's career and that monitoring, rather than blame, should be the focus."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sourav-ganguly-yuvraj-singh-delhi-capitals-ipl-2027-coaching-trials-2966972-2026-08-09",
-      "headline": "Sourav Ganguly, Yuvraj Singh at DC trials fuels IPL 2027 coaching buzzSourav Ganguly and Yuvraj Singh were actively involved in Delhi Capitals trials in Bengaluru. Their presence has sharpened speculation over a coaching reset for the team before IPL 2027."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/isl-launch-fan-survey-new-season-jamshedpur-fc-turmoil-2966958-2026-08-09",
-      "headline": "ISL launches fan survey as Jamshedpur FC turmoil clouds new seasonThe ISL has gone directly to its fans for feedback ahead of the 2026-27 season. The move comes as the league enters a new club-led era while Jamshedpur FC's turmoil highlights the bigger challenges facing Indian football."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-rosario-return-father-jorge-messi-death-rodrigo-de-paul-tribute-2966952-2026-08-09",
-      "headline": "Messi returns to Rosario after father's death, De Paul leads Inter Miami tributeLionel Messi has returned to Rosario after the death of his father, Jorge Messi, aged 68. Inter Miami and Rodrigo De Paul paid tribute as the forward stepped away to be with his family."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/gianni-infantino-fifa-defends-president-uefa-campaign-against-elections-2966920-2026-08-09",
-      "headline": "FIFA hits back at 'concerted' campaign to oust President Gianni InfantinoFIFA has defended Gianni Infantino against what it called a concerted effort to undermine him. The response comes as UEFA pressure and scrutiny over his past at UEFA intensify."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-xi-live-score-warm-up-test-match-day-3-live-score-colombo-2966910-2026-08-09",
-      "headline": "Day 3 Highlights: Siraj's last-over heroics gives India win by 6 wicketsIndia (IND) vs Sri Lanka (SL) XI Highlights warm up match Day 3: Mohammed Siraj's sensational batting in the last-over gave India the win by six wickets to bring an end to their preparations ahead of the two-match Test series against India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/shahnavaz-khan-u20-world-athletics-championships-long-jump-bronze-medal-2966908-2026-08-09",
-      "headline": "Shahnavaz Khan bags long jump bronze for India at World U20 ChampionshipsShahnawaz Khan delivered a landmark performance in the men's long jump, winning bronze at the World U20 Championships. His 7.84m effort made him the first Indian men's long jumper to win a World-level championship medal."
     }
   ],
   "education": [
@@ -504,7 +499,7 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
@@ -552,6 +547,11 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/education/story/uttar-pradesh-police-constable-recruitment-exam-cancelled-after-paper-leak-re-examination-in-6-months-2506566-2024-02-24",
       "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/magazine/education/story/20240304-exam-scams-plugging-the-leaks-2506171-2024-02-23",
+      "headline": "Exam scams | Plugging the leaksA new central legislation aims to end the old scourge of exam paper scams for govt jobs, with heavy punishment and penalties"
     },
     {
       "sentiment": "positive",
