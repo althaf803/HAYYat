@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/why-nearly-rs-1-lakh-crore-in-bank-deposits-remains-unclaimed-2969311-2026-08-12",
+      "headline": "Why nearly Rs 1 lakh crore in bank deposits remains unclaimedWith nearly Rs 1 lakh crore already transferred to the DEA Fund, the scale of unclaimed deposits shows that keeping financial records updated and making family members aware of them can help prevent money from being forgotten."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/companies/story/n-chandrasekaran-tata-sons-exit-boardroom-deadlock-ipo-row-air-india-losses-2969320-2026-08-12",
       "headline": "Why N Chandrasekaran walked away from Tata Sons amid boardroom riftN Chandrasekaran's exit is only the visible outcome. Beneath it lies a much bigger Tata Sons battle over control, capital, the IPO and the group's future direction."
@@ -94,18 +99,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/rs-236-lakh-crore-flows-into-mutual-funds-in-july-debt-funds-steal-the-show-2968471-2026-08-11",
       "headline": "Rs 2.36 lakh crore flows into mutual funds in July: Debt funds steal the showThe mutual fund industry returned to net inflows in July as debt schemes staged a sharp reversal. Equity inflows moderated, while investor preference stayed tilted towards flexi cap, mid cap and small cap funds."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/94-of-corporate-employees-fear-medical-bills-whats-behind-the-financial-stress-2968438-2026-08-11",
-      "headline": "94% of corporate employees fear medical bills: What's behind the financial stress?A medical emergency can arrive without warning, and the bill that follows can be difficult to manage. For corporate employees, rising healthcare costs are emerging as a major threat to financial security."
     }
   ],
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/siddharth-is-no-longer-the-rang-de-basanti-boy-operation-safed-sagar-proves-it-2969183-2026-08-12",
+      "headline": "Siddharth is no longer the Rang De Basanti boy. Operation Safed Sagar proves it Operation Safed Sagar places Siddharth in the role of Squadron Leader Ajay Ahuja, bringing him back into the Hindi spotlight. The performance underlines how his screen presence has evolved far beyond the quiet restraint of Rang De Basanti."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vishal-says-no-enmity-with-udhayanidhi-stalin-even-if-he-enters-politics-trisha-row-2969401-2026-08-12",
+      "headline": "Actor Vishal says 'I love Udhayanidhi' after backing his arrest over 'Trisha' remark At the Magudam audio launch, actor Vishal said his love and friendship with Udhayanidhi Stalin and Kiruthiga would remain unchanged even if he entered politics. His remarks come days after he backed Udayanidhi's arrest in 'Trisha' remark row."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ranbir-kapoor-takes-dig-at-cgi-critics-bashing-ramayana-trailer-namit-malhotra-nitesh-tiwari-2969364-2026-08-12",
-      "headline": "Ranbir Kapoor takes dig at 'CGI critics' bashing Ramayana trailer Ranbir Kapoor has responded to criticism over Ramayana's VFX after its trailer launch. The actor called online viewers CG critics, while film producer Namit Malhotra said the film should be judged in IMAX."
+      "headline": "Ranbir Kapoor takes dig at 'CG critics' bashing Ramayana trailer Ranbir Kapoor has responded to criticism over Ramayana's VFX after its trailer launch. The actor called online viewers CG critics, while film producer Namit Malhotra said the film should be judged in IMAX."
     },
     {
       "sentiment": "positive",
@@ -186,33 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoor-delhi-high-court-obscene-content-takedown-fanpage-ban-questioned-2969122-2026-08-12",
       "headline": "Court orders takedown of obscene Janhvi Kapoor content, questions fanpage ban Janhvi Kapoor asked the Delhi High Court to act against obscene posts, impersonation and deepfakes using her identity. The court signalled immediate relief for clearly abusive and commercial misuse, while questioning any blanket ban on fan pages."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/thanks-to-those-who-banned-me-fans-listen-over-vpn-atif-aslam-on-india-ban-2969089-2026-08-12",
-      "headline": "Thanks to those who banned me, fans listen over VPN: Atif Aslam on India ban Pakistani singer Atif Aslam has opened up about the India ban and his continued reach among listeners there. He said the restrictions reshaped his career, pushing him towards independent music while fans kept seeking out his songs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/manu-rishi-chadha-pervez-musharraf-in-operation-safed-sagar-is-hard-to-ignore-2968816-2026-08-12",
-      "headline": "Who plays Musharraf in Operation Safed Sagar? Meet Manu Rishi, Bollywood's chameleon Manu Rishi Chadha's portrayal of Pervez Musharraf in Operation Safed Sagar has put the spotlight on an actor who has quietly built a versatile career. From Delhi theatre to films and streaming, Chadha has made a mark with roles that feel lived-in, never overplayed."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/fcra-bill-sent-to-joint-parliamentary-committee-via-voice-note-amid-fierce-protest-by-opposition-mps-2969377-2026-08-12",
-      "headline": "FCRA Bill sent to JPC via voice vote amid fierce protest by Opposition MPsThe FCRA Amendment Bill, 2026 was referred to a 31-member JPC through a voice vote amid Opposition protests and allegations that it targets minorities and NGOs. Akhilesh Yadav and Kiren Rijiju clashed over the claims, with Rijiju challenging the Opposition to identify any provision targeting minorities."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/imran-khan-death-claim-rumours-pti-protestslong-march-rawalpindi-jail-access-pakistan-2969321-2026-08-12",
-      "headline": "Imran Khan dead? Pak journo claims amid PTI's 2 million are ready warningA claim by a Pakistani journalist, who said at least three senior officers at the army's GHQ in Rawalpindi fear Imran Khan might no longer be alive, has revived questions over the jailed former PM's well-being. His party, the PTI, said that over two million people were ready to take to the streets if access to Khan was denied."
+      "url": "https://www.indiatoday.in/india/story/justice-yashwant-varma-probe-panel-finds-all-3-charges-proved-on-undisclosed-cash-evidence-lapses-2969426-2026-08-12",
+      "headline": "Charges proved against Justice Yashwant Verma in cash-at-home case: Probe panelThe panel, however, stopped short of concluding that Justice Varma personally owned the money in the criminal-law sense. Its finding was that substantial unexplained currency was found on premises under his control and that he failed to satisfactorily explain its presence, source or ownership."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/companies/story/n-chandrasekaran-tata-sons-exit-boardroom-deadlock-ipo-row-air-india-losses-2969320-2026-08-12",
       "headline": "Why N Chandrasekaran walked away from Tata Sons amid boardroom riftN Chandrasekaran's exit is only the visible outcome. Beneath it lies a much bigger Tata Sons battle over control, capital, the IPO and the group's future direction."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/imran-khan-death-claim-rumours-pti-protestslong-march-rawalpindi-jail-access-pakistan-2969321-2026-08-12",
+      "headline": "Imran Khan dead? Pak journo walks back on claim; PTI warns 2 million men readyA Pakistani journalist, who claimed that three senior officers at the Army's GHQ in Rawalpindi feared Imran Khan might no longer be alive, has walked back his claim. He said the assessment was based on fears within the military. Khan's party, the PTI, said that over two million people were ready to take to the streets if access to Khan was denied."
     },
     {
       "sentiment": "positive",
@@ -225,19 +225,19 @@
       "headline": "Administration failed the Kanwar YatraIn this satire, Tau argues that despite 12 years of a friendly sarkar, the biggest gift the kanwariyas got was a flower shower from a chopper. He asks why the administration doesn't build them a dedicated petal-covered corridor."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kashmiri-pandit-writer-sarwanand-koul-double-murder-case-raids-kashmir-2969360-2026-08-12",
-      "headline": "Eyes gouged out, nails in head: Raids in J&K in 1990 Kashmiri Pandit murder caseSarwanand Koul Premi, a Kashmiri Pandit writer, and his 27-year-old son were abducted from their Anantnag home on the night of April 29, 1990, and brutally killed by militants. Nearly four decades later, the case has got a fresh lease of life."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/unthinkable-incomprehensible-kiren-rijiju-slams-congress-for-running-away-from-discussion-on-student-stir-2969442-2026-08-12",
+      "headline": "Kiren Rijiju slams Congress for 'running away' from debate on student stirThe Parliamentary Affairs Minister said he was deeply disappointed with the opposition's conduct and called the current parliamentary deadlock unprecedented in his three decades of parliamentary experience."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ready-for-discussion-from-3-pm-today-to-3-pm-tomorrow-will-answer-at-the-end-amit-shah-on-parliament-logjam-2969246-2026-08-12",
-      "headline": "Amit Shah says will answer questions in Parliament, Rahul Gandhi says we don't careAs Parliament remained deadlocked over the Opposition's demand for a statement from Shah on the NEET student protest crackdown and a discussion on the Ram Temple donations theft, the Union Home Minister said they should formally submit a letter seeking a discussion, after which the government was ready to hold a debate in the House."
+      "url": "https://www.indiatoday.in/trending-news/story/hcl-co-founder-shares-how-6-men-rs-187-lakh-and-a-dream-changed-indias-tech-story-2969097-2026-08-12",
+      "headline": "Throwback: 6 HCL co-founders, Rs 1.87 lakh, Golf Links barsati as first officeHCL co-founder Ajai Chowdhry revisited the company's launch in a barsati in Delhi's Golf Links, when six founders set out to build an Indian computer and change the country's tech future."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/russia-picks-ex-cji-dy-chandrachud-for-oschadbank-ukraine-arbitration-invasion-moscow-kyiv-2969252-2026-08-12",
-      "headline": "Russia picks ex-CJI Chandrachud for legal battle with Ukrainian bankFormer Chief Justice of India DY Chandrachud has been appointed Russia's arbitrator in a treaty dispute with Ukrainian state-owned bank Oschadbank. This comes months after the ex-CJI reportedly declined offers to represent Moscow in arbitration proceedings involving Wintershall Dea and Ukrenergo."
+      "url": "https://www.indiatoday.in/india/story/fcra-bill-sent-to-joint-parliamentary-committee-via-voice-note-amid-fierce-protest-by-opposition-mps-2969377-2026-08-12",
+      "headline": "FCRA Bill sent to JPC via voice vote amid fierce protest by Opposition MPsThe FCRA Amendment Bill, 2026 was referred to a 31-member JPC through a voice vote amid Opposition protests and allegations that it targets minorities and NGOs. Akhilesh Yadav and Kiren Rijiju clashed over the claims, with Rijiju challenging the Opposition to identify any provision targeting minorities."
     },
     {
       "sentiment": "positive",
@@ -246,23 +246,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/4-billion-people-by-2200-research-study-elon-musk-population-collapse-women-birth-rates-sustainability-2969410-2026-08-12",
-      "headline": "4 billion people, not more: Why Elon Musk may be wrong on populationElon Musk sees falling birth rates as a threat to civilization. A new study argues the opposite: A gradual decline to 4 billion people could ease pressure on resources, cut pollution and improve human well-being."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/siddharth-is-no-longer-the-rang-de-basanti-boy-operation-safed-sagar-proves-it-2969183-2026-08-12",
+      "headline": "Siddharth is no longer the Rang De Basanti boy. Operation Safed Sagar proves itOperation Safed Sagar places Siddharth in the role of Squadron Leader Ajay Ahuja, bringing him back into the Hindi spotlight. The performance underlines how his screen presence has evolved far beyond the quiet restraint of Rang De Basanti."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/hcl-co-founder-shares-how-6-men-rs-187-lakh-and-a-dream-changed-indias-tech-story-2969097-2026-08-12",
-      "headline": "Throwback: 6 HCL co-founders, Rs 1.87 lakh, Golf Links barsati as first officeHCL co-founder Ajai Chowdhry revisited the company's launch in a barsati in Delhi's Golf Links, when six founders set out to build an Indian computer and change the country's tech future."
+      "url": "https://www.indiatoday.in/india/story/ready-for-discussion-from-3-pm-today-to-3-pm-tomorrow-will-answer-at-the-end-amit-shah-on-parliament-logjam-2969246-2026-08-12",
+      "headline": "Amit Shah says will answer questions in Parliament, Rahul Gandhi says we don't careAs Parliament remained deadlocked over the Opposition's demand for a statement from Shah on the NEET student protest crackdown and a discussion on the Ram Temple donations theft, the Union Home Minister said they should formally submit a letter seeking a discussion, after which the government was ready to hold a debate in the House."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/karnataka-imposes-1-year-ban-on-gutkha-and-pan-masala-containing-tobacco-or-nicotine-2969339-2026-08-12",
-      "headline": "Karnataka imposes 1-year ban on gutkha, pan masala containing tobacco or nicotineKarnataka has banned the manufacture, storage, distribution, transportation and sale of gutkha and pan masala containing tobacco or nicotine across the state for one year. The ban, issued on June 15, 2026, also covers separately marketed tobacco or nicotine products designed to be mixed by consumers."
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-advait-upadhyay-shivagange-trek-drone-spots-body-like-object-indore-2969289-2026-08-12",
+      "headline": "Techie missing during Bengaluru trek feared dead as drone spots body-like objectA drone team searching Shivagange Hill spotted an object resembling a body below Shantala Drop after tech professional Advait Upadhyay went missing during a solo trek. The sighting has heightened fears of an accident, while officials have not confirmed the identity and teams are yet to reach the spot."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/tukaram-mundhe-fda-raids-satire-clean-food-could-ruin-indians-hardiness-maharashtra-2969294-2026-08-12",
-      "headline": "Tukaram Mundhe and FDAs must stop, they will ruin health of IndiansIt is a fact, certifiable and verifiable, that Indians are as hardy as roaches, the real ones and not the Jantar Mantar variety. We are capable of surviving any apocalypse, any environment, irrespective of radiation and poison. Tukaram Mundhe and state FDAs must understand that they should not undo it."
+      "url": "https://www.indiatoday.in/world/story/4-billion-people-by-2200-research-study-elon-musk-population-collapse-women-birth-rates-sustainability-2969410-2026-08-12",
+      "headline": "4 billion people, not more: Why Elon Musk may be wrong on populationElon Musk sees falling birth rates as a threat to civilization. A new study argues the opposite: A gradual decline to 4 billion people could ease pressure on resources, cut pollution and improve human well-being."
     },
     {
       "sentiment": "negative",
@@ -271,13 +271,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-world-bank-loan-highest-borrower-pakistan-amount-debt-truth-explained-2968027-2026-08-12",
-      "headline": "Has India crossed Pak to become World Bank's largest borrower? Yes, no and truthFormer Prasar Bharati CEO Jawhar Sircar suggested that India surpassed Pakistan to become the World Bank's largest borrower. While this is true, it is only half the story. India became the World Bank's largest borrower in 1969. Here's how the quantum surged after 2010 and is on the decline since 2023."
+      "url": "https://www.indiatoday.in/opinion/story/tukaram-mundhe-fda-raids-satire-clean-food-could-ruin-indians-hardiness-maharashtra-2969294-2026-08-12",
+      "headline": "Tukaram Mundhe and FDAs must stop, they will ruin health of IndiansIt is a fact, certifiable and verifiable, that Indians are as hardy as roaches, the real ones and not the Jantar Mantar variety. We are capable of surviving any apocalypse, any environment, irrespective of radiation and poison. Tukaram Mundhe and state FDAs must understand that they should not undo it."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/karnataka-imposes-1-year-ban-on-gutkha-and-pan-masala-containing-tobacco-or-nicotine-2969339-2026-08-12",
+      "headline": "Karnataka imposes 1-year ban on gutkha, pan masala containing tobacco or nicotineKarnataka has banned the manufacture, storage, distribution, transportation and sale of gutkha and pan masala containing tobacco or nicotine across the state for one year. The ban, issued on June 15, 2026, also covers separately marketed tobacco or nicotine products designed to be mixed by consumers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dc-arun-matheswaran-lokesh-kanagaraj-wamiqa-gabbi-win-big-anirudh-ravichander-2968413-2026-08-12",
-      "headline": "Low hype, no goodwill, no safety net: How DC became a surprise box office winnerDirector Arun Matheswaran's DC has moved from muted pre-release buzz to strong audience and review backing. The film's accessible revenge-thriller design, standout performances and music have driven word of mouth."
+      "url": "https://www.indiatoday.in/lifestyle/food/story/is-jalebi-not-indian-the-sweets-history-is-as-complicated-as-its-shape-2969413-2026-08-12",
+      "headline": "Is jalebi not Indian? The sweet's history is as twisted as its shapeJalebi, often seen as a quintessential Indian sweet, may not be Indian actually. Surprised? Let's tell you more about this sweet's history."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/private-hospital-room-charges-ahpi-opposes-three-star-hotel-benchmark-in-metros-2969437-2026-08-12",
+      "headline": "Private hospitals push back against hotel-linked room charge benchmarkA parliamentary panel has proposed linking basic private hospital room charges in large metros to nearby three-star hotel tariffs. Private hospitals say the move ignores clinical costs and could disrupt pricing, transparency reforms and medical tourism."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/kashmiri-pandit-writer-sarwanand-koul-double-murder-case-raids-kashmir-2969360-2026-08-12",
+      "headline": "Eyes gouged out, nails in head: Raids in J&K in 1990 Kashmiri Pandit murder caseSarwanand Koul Premi, a Kashmiri Pandit writer, and his 27-year-old son were abducted from their Anantnag home on the night of April 29, 1990, and brutally killed by terrorists. Nearly four decades later, the case has got a fresh lease of life."
     },
     {
       "sentiment": "negative",
@@ -286,41 +301,36 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/kanpur-bank-locker-case-rs-50-lakh-jewellery-missing-rbi-liability-questions-2969161-2026-08-12",
-      "headline": "How safe are bank lockers? Rs 50 lakh missing jewellery case in UP raises alarmPutting jewellery in a bank locker feels like the safest option. But a Kanpur woman's jewellery worth Rs 50 lakh went missing, raising questions about what banks actually protect. In this article, we explain what banks are responsible for, how much you can claim and what happens when valuables go missing."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dc-arun-matheswaran-lokesh-kanagaraj-wamiqa-gabbi-win-big-anirudh-ravichander-2968413-2026-08-12",
+      "headline": "Low hype, no goodwill, no safety net: How DC became a surprise box office winnerDirector Arun Matheswaran's DC has moved from muted pre-release buzz to strong audience and review backing. The film's accessible revenge-thriller design, standout performances and music have driven word of mouth."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/planning-to-buy-iphone-18-pro-prepare-to-pay-apple-more-for-more-storage-2969235-2026-08-12",
-      "headline": "Planning to buy iPhone 18 Pro? Prepare to pay Apple more for more storageApple could raise iPhone 18 prices using a storage-based strategy. According to reports, the new line-up could become more expensive as Apple faces rising component costs, with higher-storage models potentially seeing bigger price increases."
+      "url": "https://www.indiatoday.in/business/story/india-world-bank-loan-highest-borrower-pakistan-amount-debt-truth-explained-2968027-2026-08-12",
+      "headline": "Has India crossed Pak to become World Bank's largest borrower? Yes, no and truthFormer Prasar Bharati CEO Jawhar Sircar suggested that India surpassed Pakistan to become the World Bank's largest borrower. While this is true, it is only half the story. India became the World Bank's largest borrower in 1969. Here's how the quantum surged after 2010 and is on the decline since 2023."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/cars/story/tesla-expands-india-charging-network-with-new-thane-facility-2969396-2026-08-12",
-      "headline": "Tesla expands India charging network with new Thane facilityTesla has expanded its Indian charging network with a new Destination Charging facility in Thane, while launching its Refer and Earn programme alongside an Experience event showcasing the Model Y range."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/russia-picks-ex-cji-dy-chandrachud-for-oschadbank-ukraine-arbitration-invasion-moscow-kyiv-2969252-2026-08-12",
+      "headline": "Russia picks ex-CJI Chandrachud for legal battle with Ukrainian bankFormer Chief Justice of India DY Chandrachud has been appointed Russia's arbitrator in a treaty dispute with Ukrainian state-owned bank Oschadbank. This comes months after the ex-CJI reportedly declined offers to represent Moscow in arbitration proceedings involving Wintershall Dea and Ukrenergo."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/health/story/i-was-135-kg-now-im-89-nitin-gadkari-reveals-his-weight-loss-secret-2969262-2026-08-12",
       "headline": "I was 135 kg, now I'm 89: Nitin Gadkari reveals his weight loss secretUnion Minister Nitin Gadkari has spoken about losing 46 kg and making exercise a regular part of his daily routine. The minister said a change in his outlook after the pandemic pushed him to prioritise his health, with exercise now becoming a non negotiable part of his day."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/manu-rishi-chadha-pervez-musharraf-in-operation-safed-sagar-is-hard-to-ignore-2968816-2026-08-12",
-      "headline": "Who plays Musharraf in Operation Safed Sagar? Meet Manu Rishi, Bollywood's chameleonManu Rishi Chadha's portrayal of Pervez Musharraf in Operation Safed Sagar has put the spotlight on an actor who has quietly built a versatile career. From Delhi theatre to films and streaming, Chadha has made a mark with roles that feel lived-in, never overplayed."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-gujarat-titans-ipl-trade-mumbai-indians-2969130-2026-08-12",
-      "headline": "Hardik seeks return to Gujarat Titans, team shuts doors after hearing demandsHardik Pandya's tenure at Mumbai Indians is likely to come to an end. Reports suggest that the all-rounder has held talks with multiple franchises, including his former team Gujarat Titans. Titans, however, have shut the doors on Pandya after hearing his demands."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-attacks-modi-after-us-court-dismisses-key-charges-against-gautam-adani-ptag-2969135-2026-08-12",
-      "headline": "India paying huge price: Rahul Gandhi targets PM after US dismisses Adani caseRahul Gandhi launched a sharp attack on PM Modi after a US court dismissed the criminal case against industrialist Gautam Adani, saying there was \"much more to this than meets the eye.\""
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ireland-vs-afghanistan-4th-odi-live-updates-belfast-rashid-khan-2969438-2026-08-12",
+      "headline": "Ireland vs Afghanistan, 4th ODI: Live Score and Updates from Belfast Ireland (IRE) vs Afghanistan (AFG), 4th ODI Live Score: Having already qualified for the ODI World Cup, the Afghans will now look to win the series against Ireland with a 3-0 lead on Wednesday in Belfast."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/icc-test-rankings-babar-azam-returns-to-top-10-after-west-indies-series-2969415-2026-08-12",
+      "headline": "Babar Azam returns to top 10 in ICC Test batting rankings after 2 years Babar Azam has returned to the ICC Test batting top 10 after Pakistan drew the West Indies series. The rise comes soon after he resumed the Test captaincy, marking a timely lift before England's assignment."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-squad-vs-india-dickwella-recalled-nissanka-kusal-mendis-out-first-test-2969378-2026-08-12",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/the-hundred-floodlights-on-throughout-matches-manchester-solar-eclipse-2969053-2026-08-11",
-      "headline": "Hundred to keep floodlights on throughout Wednesday matches during solar eclipse Floodlights will remain on throughout all four Hundred matches on Wednesday as the UK prepares for a solar eclipse, according to Sky Sports. Organisers are also issuing advisories to fans as fading daylight during the eclipse could affect visibility."
+      "headline": "Hundred to keep floodlights on throughout Wednesday matches during solar eclipseFloodlights will remain on throughout all four Hundred matches on Wednesday as the UK prepares for a solar eclipse, according to Sky Sports. Organisers are also issuing advisories to fans as fading daylight during the eclipse could affect visibility."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/psg-vs-aston-villa-luis-enrique-uefa-super-cup-2969021-2026-08-11",
-      "headline": "PSG seek UEFA Super Cup defence but Luis Enrique flags lack of preparation Paris St Germain will bid to retain the UEFA Super Cup against Aston Villa on Wednesday, but manager Luis Enrique expects a subdued contest after his squad had little time to prepare following the World Cup."
+      "headline": "PSG seek UEFA Super Cup defence but Luis Enrique flags lack of preparationParis St Germain will bid to retain the UEFA Super Cup against Aston Villa on Wednesday, but manager Luis Enrique expects a subdued contest after his squad had little time to prepare following the World Cup."
     },
     {
       "sentiment": "positive",
@@ -465,16 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-wtc-points-table-final-qualification-scenario-2968546-2026-08-11",
       "headline": "WTC points table: Do India have a chance of qualifying for the final?India return to the World Test Championship with their qualification hopes hanging by a thread after a prolonged run of poor results. With nine Tests remaining, Shubman Gill's side need a near-perfect finish to keep their final hopes alive."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abishek-porel-arrested-rape-allegations-delhi-capitals-2968530-2026-08-11",
-      "headline": "Delhi Capitals wicketkeeper Abishek Porel arrested over rape allegationsBengal and Delhi Capitals wicketkeeper-batter Abishek Porel has been arrested in Hooghly over allegations made by a medical student. The case involves claims of a relationship on the promise of marriage, intimidation and private recordings."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/asian-games-shooting-who-is-kamaljeet-2968394-2026-08-11",
-      "headline": "From broken track dream to Asian Games range, Kamaljeet's second shot at gloryAn injury ended Kamaljeet's athletics dream, but the Rewari youngster found a new calling with a pistol in his hand. After turning to shooting in 2019, he overcame financial struggles and built a strong second career, earning his place in India's Asian Games squad."
     }
   ],
   "education": [
