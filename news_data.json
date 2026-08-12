@@ -2,6 +2,21 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-openig-bell-sensex-slips-over-200-points-nifty-falls-68-points-in-cautious-trade-2969133-2026-08-12",
+      "headline": "Sensex slips over 200 points, Nifty falls 68 points in cautious tradeThe BSE Sensex was at 77,942.17, down 212.08 points or 0.27%, at 9:21 am. The index had opened at 78,154.25 and touched an early high of 78,155.62 before slipping to a low of 77,865.60."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-world-bank-loan-highest-borrower-pakistan-amount-debt-truth-explained-2968027-2026-08-12",
+      "headline": "Has India crossed Pak to become World Bank's largest borrower? Yes, no and truthFormer Prasar Bharati CEO Jawhar Sircar suggested that India surpassed Pakistan to become the World Bank's largest borrower. While this is true, it is only half the story. India became the World Bank's largest borrower in 1969. Here's how the quantum surged after 2010 and is on the decline since 2023."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/maharashtra-chakan-midc-industry-explore-khandala-relocation-over-potholes-traffic-woes-2969090-2026-08-12",
+      "headline": "Tired of potholes, traffic: 20 private firms want to leave this Maharashtra townAround 20 industrial units in Chakan are exploring relocation to Khandala after months of discussions over poor roads, congestion and recurring accidents. The proposed move has triggered concern over 4,000 jobs and Rs 1,000-crore business activity even as the government says wider exit fears are overstated."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/milky-mist-ipo-subscription-day-1-gmp-listing-gain-price-band-listing-date-2968625-2026-08-11",
       "headline": "Milky Mist IPO subscribed 70% on Day 1: GMP signals 15% listing gains for investorsMilky Mist Dairy Food's IPO opened with 70% subscription on day one, led by retail demand. Grey-market signals pointed to a possible 15% listing gain even as institutional participation stayed muted."
     },
@@ -84,24 +99,34 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/dhoot-transmission-ipo-day-2-gmp-29-percent-listing-gain-subscribe-or-not-2968232-2026-08-11",
       "headline": "Dhoot IPO shows 29% listing gains: Should you subscribe? Check GMPDhoot Transmission's IPO entered its second day of bidding with a grey market premium of Rs 250. The premium suggests strong listing interest, but investors are weighing valuation, margins and customer concentration."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/ipo/story/molbio-diagnostics-ipo-gmp-day-2-subscription-listing-gain-brokerage-review-2968230-2026-08-11",
-      "headline": "Molbio IPO enters 2nd day of bidding: Should you bid for the listing? Check GMPThe Rs 939.70 crore Molbio IPO opened for subscription on August 10 and will close on August 12. The price band has been fixed at Rs 768-807 per share, with a lot size of 18 shares."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/wipro-exits-nifty-50-bse-replaces-wipro-september-30-2026-2968228-2026-08-11",
-      "headline": "Wipro to exit Nifty50 after nearly 3 decades; BSE to replace it from September 30Wipro will exit the Nifty50 on September 30, 2026, with BSE taking its place after the latest NSE Indices review. The move ends Wipro's nearly three-decade run in the benchmark and reflects BSE's stronger free-float market capitalisation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/got-just-rs-5000-to-invest-every-month-which-is-better-fd-or-sip-2967952-2026-08-11",
-      "headline": "Got just Rs 5,000 to invest every month. Which is better: FD or SIP?With rising living costs and household expenses, finding even Rs 5,000 to invest each month can be a challenge. But if you have managed to set aside this amount, where should it go, whether to open an FD or start a SIP?"
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/samantha-ruth-prabhu-raj-nidimoru-high-five-maa-inti-bangaaram-success-meet-2969118-2026-08-12",
+      "headline": "Samantha and Raj's sweet high-five steals spotlight at Maa Inti Bangaaram event Samantha Ruth Prabhu and Raj Nidimoru celebrated Maa Inti Bangaaram's Rs 100 crore milestone in Hyderabad on Tuesday, where the couple shared a high-five. The moment drew warm reactions online as fans praised their bond and Raj's support."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoor-delhi-high-court-obscene-content-takedown-fanpage-ban-questioned-2969122-2026-08-12",
+      "headline": "Court orders takedown of obscene Janhvi Kapoor content, questions fanpage ban Janhvi Kapoor asked the Delhi High Court to act against obscene posts, impersonation and deepfakes using her identity. The court signalled immediate relief for clearly abusive and commercial misuse, while questioning any blanket ban on fan pages."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/thanks-to-those-who-banned-me-fans-listen-over-vpn-atif-aslam-on-india-ban-2969089-2026-08-12",
+      "headline": "Thanks to those who banned me, fans listen over VPN: Atif Aslam on India ban Pakistani singer Atif Aslam has opened up about the India ban and his continued reach among listeners there. He said the restrictions reshaped his career, pushing him towards independent music while fans kept seeking out his songs."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/manu-rishi-chadha-pervez-musharraf-in-operation-safed-sagar-is-hard-to-ignore-2968816-2026-08-12",
+      "headline": "You know him or do you? Meet Manu Rishi Chadha, Musharraf of Operation Safed Sagar Manu Rishi Chadha's portrayal of Pervez Musharraf in Operation Safed Sagar has put the spotlight on an actor who has quietly built a versatile career. From Delhi theatre to films and streaming, Chadha has made a mark with roles that feel lived-in, never overplayed."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/her-sexuality-was-questioned-arjun-bijlani-defends-mouni-roy-amid-dating-rumours-2969081-2026-08-12",
+      "headline": "Her sexuality was questioned: Arjun Bijlani defends Mouni Roy amid dating rumours Actor Arjun Bijlani has again refuted dating rumours involving actor Mouni Roy following a recent dinner outing in Mumbai. Addressing the speculation, the actor claimed that someone is attempting to malign Roy's reputation amid intense media attention after her split from Suraj Nambiar."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/dc-arun-matheswaran-lokesh-kanagaraj-wamiqa-gabbi-win-big-anirudh-ravichander-2968413-2026-08-12",
@@ -110,7 +135,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/urmila-matondkar-shares-cryptic-note-on-loyalty-as-ex-mohsin-posts-reception-pics-2969079-2026-08-12",
-      "headline": "Urmila Matondkar shares cryptic note on loyalty as ex Mohsin posts reception pics Actor Urmila Matondkar shared a brief note on love, loyalty and time as Mohsin Akhtar posted reception pictures with wife Nidhaa Bhatt. The posts arrived against the backdrop of their past marriage and Mohsin's recent second wedding announcement."
+      "headline": "Urmila Matondkar shares cryptic note on loyalty as ex Mohsin posts reception pics Actor Urmila Matondkar shared a brief note on love, loyalty and time as her ex-husband Mohsin Akhtar posted reception pictures with wife Nidhaa Bhatt. The posts arrived against the backdrop of their past marriage and Mohsin's recent second wedding announcement."
     },
     {
       "sentiment": "positive",
@@ -171,48 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/mirzapur-the-movie-trailer-the-battle-for-the-gaddi-returns-so-does-the-bhaukaal-2968716-2026-08-11",
       "headline": "Mirzapur The Movie trailer: The battle for Gaddi returns, so does the bhaukaal The Gaddi still isn't safe. Mirzapur: The Movie brings back Kaleen Bhaiya, Guddu and Munna, with new contenders joining the power game. This time, the chaos hits the big screen."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/film-federation-of-india-opens-applications-for-india-oscar-entry-2027-2968658-2026-08-11",
-      "headline": "Film Federation opens applications for India's entry to 99th Academy Awards The Film Federation of India has opened applications for films seeking to represent the country at the 99th Academy Awards in 2027. The process now moves towards jury screenings, voting and the announcement of India's official entry on September 19."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/vidhatri-bandi-influencer-casting-losing-roles-social-media-followers-2968645-2026-08-11",
-      "headline": "Actor Vidhatri Bandi says losing roles to influencers hurts, but actors grow thick skin Vidhatri Bandi says social media following is increasingly shaping casting decisions and costing actors roles. She says the rejection hurts, but actors learn to develop a thick skin and keep learning."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/deepika-padukone-pregnant-woman-janhvi-kapoor-tribal-queen-in-raaka-exclusive-2968585-2026-08-11",
-      "headline": "Deepika to play a pregnant woman and Janhvi a tribal queen in Raaka | Exclusive New details have emerged about the roles of Deepika Padukone, Janhvi Kapoor and Rashmika Mandanna in Raaka. The update points to story-driven female characters shaping the film alongside Allu Arjun."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-trailer-yash-raya-melissa-marriage-5-psychological-drama-theories-2968550-2026-08-11",
-      "headline": "Toxic trailer theories: Is Yash losing his mind? 5 clues hiding in plain sight Toxic: A Fairytale for Grown-Ups has left audiences with more questions than answers, with its trailer opening up a maze of theories. As the countdown to August 26 begins, the biggest question is whether Yash's gamble will pay off."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/house-of-the-dragon-season-3-finale-explained-who-dies-who-wins-what-that-ending-means-halaena-death-daemon-battle-rhaenyra-fate-2967631-2026-08-11",
-      "headline": "House of the Dragon 3 finale explained: Who dies, who wins, what that ending means The House of the Dragon season three finale follows Rhaenyra's brutal push for the Iron Throne as war engulfs Tumbleton and King's Landing. The battle ends decisively, but leads to death and destruction. The ending is sure to keep all viewers curious for the fourth and final season."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/ram-temple-ceo-selection-ayodhya-candidates-asked-about-janeu-diet-faith-2969108-2026-08-12",
+      "headline": "Do you wear janeu, eat non-veg? Ram temple CEO job interview gets personalThe interview for the post of Ayodhya Ram Mandir CEO went beyond questions about experience and leadership. The 18-shortlisted candidates were asked to fill a Google form inquiring about their dietary habits, family, and religious practices."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pan-masala-plastic-packaging-ban-fassai-paper-tin-glass-mandate-2968794-2026-08-11",
       "headline": "Pan masala's plastic packaging banned; FSSAI mandates paper, tin or glassThe FSSAI has targeted the plastic used in pan masala's packaging. Under the new rules, pan masala manufacturers can use only plastic-free paper, paperboard, cellulose or other naturally derived materials, along with tin or glass containers."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/azad-hind-party-netaji-chandra-kumar-bose-gen-z-jantar-mantar-protests-2969029-2026-08-11",
-      "headline": "Chandra Kumar Bose, Netaji's grandnephew, plans Azad Hind Party inspired by Gen ZChandra Kumar Bose says he will launch the Azad Hind Party, drawing inspiration from the Gen Z-led Jantar Mantar protests and seeking to channel growing youth frustration over corruption through Netaji Subhas Chandra Bose's inclusive and secular ideology."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/sheikh-hasina-extradition-india-examines-bangladesh-request-rahman-brics-invite-ptag-2968949-2026-08-12",
-      "headline": "India says Bangladesh's request to extradite Sheikh Hasina is being examinedIndia said it is examining Bangladesh's request to extradite former prime minister Sheikh Hasina. She, 78, has been living in India since fleeing Dhaka after the collapse of her government in August 2024 amid a massive anti-government agitation."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/chhattisgarh-ayushman-bharat-records-row-constable-gets-recovery-message-42-days-after-death-2969112-2026-08-12",
+      "headline": "Happy you are recovering: Ayushman Bharat's message to cop 42 days after deathForty two days after a police constable died during treatment at Ambikapur Medical College Hospital, his family received a WhatsApp message from Ayushman Sarathi saying that he was recovering and would be going home."
     },
     {
       "sentiment": "negative",
@@ -221,63 +221,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-marries-georgina-rodriguez-portugal-instagram-post-2969069-2026-08-12",
-      "headline": "Cristiano Ronaldo marries Georgina Rodriguez after years of wedding speculationCristiano Ronaldo and Georgina Rodriguez have finally tied the knot after years of speculation. The couple confirmed their marriage with a simple picture of their wedding bands, ending a long-running guessing game."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/phuket-delhi-air-india-pilots-confirmatory-dope-test-comes-positive-after-screening-flagged-concern-sources-2968783-2026-08-11",
-      "headline": "Phuket-Delhi Air India pilot tests positive for marijuana in 2nd dope test: SourcesBoth pilots had undergone mandatory psychoactive substance screening after the August 4 incident. While the co-pilot's screening did not raise a similar concern, the initial test of the Pilot-in-Command returned a result requiring further analysis."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-turkey-plane-switch-iran-threat-decoy-air-force-one-revives-bill-clinton-ruse-in-pakistan-trip-2968981-2026-08-11",
-      "headline": "Trump's secretive Turkey exit revives Clinton's ruse in Pak. But there's a contrastDonald Trump's secret plane switch in Turkey, prompted by an Iranian threat, has echoes of Bill Clinton's 2000 Pakistan trip, when a similar decoy aircraft was used to conceal the President's movements."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/ranjit-bajaj-aiff-india-u-15-coach-appointment-process-bibiano-fernandes-2969054-2026-08-11",
-      "headline": "Ranjit Bajaj blasts AIFF, questions India U-15 coach appointment processRanjit Bajaj has accused AIFF and M. Satyanarayan of mishandling the India U-15 appointment process. Bajaj claimed how his suggestions weren't taken up and he was given an administrative role."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/odyssey-movie-christopher-nolan-70mm-imax-in-india-bangkok-imax-theater-2968527-2026-08-11",
-      "headline": "Ego-ssey: How my Odyssey to watch Nolan's epic turned into an epic failTau went all the way to Bangkok to watch Odyssey the way Nolan wanted people to watch. He returned disappointed, with both the theatre and the movie. This is not a review, it's a lament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/prashant-kishor-vows-jobs-for-10000-bankipur-youths-asks-families-to-send-cvs-days-after-huge-bypoll-win-2968772-2026-08-11",
-      "headline": "Send CVs: Prashant Kishor vows jobs for 10,000 Bankipur youths days after poll winPrashant Kishor asked Bankipur families to send CVs of educated unemployed youths to his office. He said he would use his network to help 10,000 families find private-sector jobs over the next two years."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/opened-packets-bottles-garbage-raid-uncovers-filth-zepto-warehouse-hoskote-indira-canteens-bengaluru-hotels-restaurants-fsda-raids-2968969-2026-08-11",
-      "headline": "Opened packets, bottles: Raid uncovers filth at Bengaluru's Zepto warehouseFood safety officials inspected a Zepto warehouse in Hoskote and flagged unhygienic conditions. The action came during Karnataka's special enforcement drive, which also led to notices at three Indira Canteens."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/udayakumar-trisha-deputy-cm-jibe-vijay-protests-police-complaint-udhayanidhi-stalin-row-tamil-nadu-2968832-2026-08-11",
-      "headline": "'When will Trisha become Deputy CM?' After Stalin Jr, AIADMK leader sparks rowIn a viral video, AIADMK leader and former Tamil Nadu minister RB Udhayakumar mocked Chief Minister Vijay and made a reference to his friend Trisha, asking when the actor would be made the state's Deputy Chief Minister."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/assam-floods-nagaland-arunachal-hill-erosion-experts-solutions-2969082-2026-08-12",
-      "headline": "The rain falls in Nagaland, the ruin lands in Assam. Can it be fixed?Scientists explain how floods can be prevented in Assam, from healing stripped hills to trapping sediment, restoring wetlands and mending a cross-border warning system. But they warn that no fix survives the continued mining and deforestation of the catchment."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/urmila-matondkar-shares-cryptic-note-on-loyalty-as-ex-mohsin-posts-reception-pics-2969079-2026-08-12",
-      "headline": "Urmila Matondkar shares cryptic note on loyalty as ex Mohsin posts reception picsActor Urmila Matondkar shared a brief note on love, loyalty and time as Mohsin Akhtar posted reception pictures with wife Nidhaa Bhatt. The posts arrived against the backdrop of their past marriage and Mohsin's recent second wedding announcement."
+      "url": "https://www.indiatoday.in/business/story/india-world-bank-loan-highest-borrower-pakistan-amount-debt-truth-explained-2968027-2026-08-12",
+      "headline": "Has India crossed Pak to become World Bank's largest borrower? Yes, no and truthFormer Prasar Bharati CEO Jawhar Sircar suggested that India surpassed Pakistan to become the World Bank's largest borrower. While this is true, it is only half the story. India became the World Bank's largest borrower in 1969. Here's how the quantum surged after 2010 and is on the decline since 2023."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/technology/news/story/anthropic-adds-watermark-to-all-claude-generated-text-and-files-says-humans-cannot-see-it-2968287-2026-08-11",
-      "headline": "Anthropic adds watermark to all Claude generated text and files, says humans cannot see itAnthropic is adding watermarks to everything generated by Claude. Be it text or files, anything created or processed by Claude will carry a signature. Anthropic says that this watermark will not be visible to humans, and can be carried over even if you copy and paste the text."
+      "url": "https://www.indiatoday.in/india/story/azad-hind-party-netaji-chandra-kumar-bose-gen-z-jantar-mantar-protests-2969029-2026-08-11",
+      "headline": "Chandra Kumar Bose, Netaji's grandnephew, plans Azad Hind Party inspired by Gen ZChandra Kumar Bose says he will launch the Azad Hind Party, drawing inspiration from the Gen Z-led Jantar Mantar protests and seeking to channel growing youth frustration over corruption through Netaji Subhas Chandra Bose's inclusive and secular ideology."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/up-woman-opens-bank-locker-after-years-finds-jewellery-worth-rs-50-lakh-missing-2968801-2026-08-11",
-      "headline": "UP woman opens bank locker after years, finds jewellery worth Rs 50 lakh missingA woman claimed that jewellery and valuables worth nearly Rs 50 lakh vanished from her bank locker in Kanpur. Police have filed an FIR and are examining access records, CCTV footage and possible security lapses."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/noida/story/noida-international-airport-waterlogging-heavy-rain-floods-jewar-uttar-pradesh-akhilesh-yadav-viral-video-2969116-2026-08-12",
+      "headline": "Noida airport floods after heavy rain, Akhilesh Yadav jabs govt: Will boats run?Noida International Airport was waterlogged after heavy rain, with water accumulating near the terminal-parking passage and raising concerns over its drainage system. The airport said the water was cleared within 30 minutes with no flight disruptions."
     },
     {
       "sentiment": "positive",
@@ -286,41 +241,96 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/hcl-co-founder-shares-how-6-men-rs-187-lakh-and-a-dream-changed-indias-tech-story-2969097-2026-08-12",
+      "headline": "HCL co-founder shares how 6 men, Rs 1.87 lakh and a dream changed India's tech storyHCL co-founder Ajai Chowdhry revisited the company's humble beginning in 1976, when six founders set out to build an Indian computer and change the country's tech future."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-gujarat-titans-ipl-trade-mumbai-indians-2969130-2026-08-12",
+      "headline": "Hardik seeks return to Gujarat Titans. Team shuts doors after hearing demandsHardik Pandya's tenure at Mumbai Indians is likely to come to an end. Reports suggest that the all-rounder has held talks with multiple franchises, including his former team Gujarat Titans. Titans, however, have shut the doors on Pandya after hearing his demands."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/2-killed-around-six-trapped-under-debris-after-early-morning-landslide-in-mumbais-ghatkopar-2969103-2026-08-12",
+      "headline": "2 killed, 6 trapped after portion of hill collapses on homes in MumbaiA landslide in Mumbai's Ghatkopar killed at least two people after a large section of a hillside collapsed onto six to seven shanties, trapping several residents under the debris."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/opened-packets-bottles-garbage-raid-uncovers-filth-zepto-warehouse-hoskote-indira-canteens-bengaluru-hotels-restaurants-fsda-raids-2968969-2026-08-11",
+      "headline": "Opened packets, bottles: Raid uncovers filth at Bengaluru's Zepto warehouseFood safety officials inspected a Zepto warehouse in Hoskote and flagged unhygienic conditions. The action came during Karnataka's special enforcement drive, which also led to notices at three Indira Canteens."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-marries-georgina-rodriguez-portugal-instagram-post-2969069-2026-08-12",
+      "headline": "Cristiano Ronaldo marries Georgina Rodriguez after years of wedding speculationCristiano Ronaldo and Georgina Rodriguez have finally tied the knot after years of speculation. The couple confirmed their marriage with a simple picture of their wedding bands, ending a long-running guessing game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/manu-rishi-chadha-pervez-musharraf-in-operation-safed-sagar-is-hard-to-ignore-2968816-2026-08-12",
+      "headline": "You know him or do you? Meet Manu Rishi Chadha, Musharraf of Operation Safed SagarManu Rishi Chadha's portrayal of Pervez Musharraf in Operation Safed Sagar has put the spotlight on an actor who has quietly built a versatile career. From Delhi theatre to films and streaming, Chadha has made a mark with roles that feel lived-in, never overplayed."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-iran-assasination-threat-secret-flight-change-turkey-nato-summit-2969084-2026-08-12",
+      "headline": "Trump confirms jet swap during Turkey exit, says he gets a lot of threatsTrump confirmed he followed Secret Service instructions to switch to a Boeing C-32A, while the older Air Force One served as a decoy amid Iranian assassination threat."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/tamil-nadu-delimitation-resolution-cm-vijay-fixed-543-lok-sabha-seats-2029-womens-quota-2969033-2026-08-11",
       "headline": "Tamil Nadu CM Vijay to move resolution against delimitation in AssemblyTamil Nadu is set to take a fresh stand against the Centre's proposed delimitation exercise, with CM Vijay pushing to protect the state's representation while seeking women's reservation from 2029."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/houthi-attack-tihamah-bab-el-mandeb-six-killed-red-sea-shipping-pakistan-indonesia-yemen-iran-2969077-2026-08-12",
-      "headline": "Three Pakistanis, one Indonesian killed in Houthi strike in Bab el-MandebA Houthi attack on the cargo ship Tihamah in the Bab el-Mandeb left four crew members and 2 rescuers dead. The strike added to widening disruption across key regional sea lanes, with traffic falling in both the Red Sea and the Strait of Hormuz."
-    },
-    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/peter-navarro-on-100-us-tariff-threat-to-india-says-trump-pm-modi-will-work-that-out-2969064-2026-08-12",
-      "headline": "Trump, PM Modi will work that out: Peter Navarro on 100% tariff threat to IndiaTrump aide Peter Navarro says Donald Trump and PM Narendra Modi have a \"very good working relationship\" and will resolve the 100% tariff issue linked to India's Russian oil purchases."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/maharashtra-bus-stolen-from-depot-thieves-abandon-it-after-tyre-punctures-2968841-2026-08-11",
-      "headline": "Maharashtra bus stolen from depot, thieves abandon it after flat tyreCCTV footage of the incident has gone viral, showing the bus being driven away from the depot in Maharashtra. The thieves later left the bus near a village and fled after the tyre punctured."
+      "url": "https://www.indiatoday.in/science/story/india-mithai-climate-change-sugarcane-cashew-wheat-2968594-2026-08-12",
+      "headline": "From gulab jamun to ladoo: Climate change is stealing India's sweetsThis week, India Today Science's Climate On My Plate points the spotlight on India's beloved delicacies, and how a warming planet is harming the ingredients used to craft traditional sweets."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/monsoon-heavy-rain-rajasthan-delhi-madhya-pradesh-2968630-2026-08-11",
-      "headline": "Monsoon cruising: Heavy rain to dominate India on Wednesday. Read forecastThe IMD has pointed to a low-pressure system that is expected to keep the monsoon active across north and central India."
+      "url": "https://www.indiatoday.in/business/story/maharashtra-chakan-midc-industry-explore-khandala-relocation-over-potholes-traffic-woes-2969090-2026-08-12",
+      "headline": "Tired of potholes, traffic: 20 private firms want to leave this Maharashtra townAround 20 industrial units in Chakan are exploring relocation to Khandala after months of discussions over poor roads, congestion and recurring accidents. The proposed move has triggered concern over 4,000 jobs and Rs 1,000-crore business activity even as the government says wider exit fears are overstated."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/justice-yashwant-varma-inquiry-report-parliament-resignation-removal-process-2969065-2026-08-12",
-      "headline": "Cash row: Justice Yashwant Varma inquiry report to be tabled in Parliament todayThe enquiry report into allegations against former judge Justice Yashwant Varma will be tabled in both Houses of Parliament on Wednesday. The move sharpens the constitutional question of whether removal proceedings can continue after his resignation."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/urmila-matondkar-shares-cryptic-note-on-loyalty-as-ex-mohsin-posts-reception-pics-2969079-2026-08-12",
+      "headline": "Urmila Matondkar shares cryptic note on loyalty as ex Mohsin posts reception picsActor Urmila Matondkar shared a brief note on love, loyalty and time as her ex-husband Mohsin Akhtar posted reception pictures with wife Nidhaa Bhatt. The posts arrived against the backdrop of their past marriage and Mohsin's recent second wedding announcement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/total-solar-eclipse-august-12-india-visibility-sun-how-to-watch-moon-2968725-2026-08-12",
+      "headline": "Total solar eclipse to turn day into night today, make the Sun disappearThe Moon will block your view of the Sun today, shrouding the day hours in night-like conditions and mark the occurrence of a rare celestial event that offers spectacular views and teachings about our nearest star."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/society/story/the-classrooms-have-changed-and-so-has-the-cost-of-being-a-teacher-today-2967360-2026-08-12",
+      "headline": "The classrooms have changed, and so has the cost of being a teacher todayOnce considered a rather 'simple' profession, teaching is today more challenging than many corporate jobs. You can no longer simply walk into a classroom with a qualification and call it a day. Teaching was never easy, but the job now comes with a much longer list of expectations and far less room for getting things wrong."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/prashant-kishor-vows-jobs-for-10000-bankipur-youths-asks-families-to-send-cvs-days-after-huge-bypoll-win-2968772-2026-08-11",
+      "headline": "Send CVs: Prashant Kishor vows jobs for 10,000 Bankipur youths days after poll winPrashant Kishor asked Bankipur families to send CVs of educated unemployed youths to his office. He said he would use his network to help 10,000 families find private-sector jobs over the next two years."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/assam-floods-nagaland-arunachal-hill-erosion-experts-solutions-2969082-2026-08-12",
+      "headline": "Rain falls in Nagaland, ruin lands in Assam. Can the issue of floods be fixed?Scientists explain how floods can be prevented in Assam, from healing stripped hills to trapping sediment, restoring wetlands and mending a cross-border warning system. But they warn that no fix survives the continued mining and deforestation of the catchment."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/cybercrime-crackdown-india-blocks-3718-apps-rs-11158-crore-saved-2969074-2026-08-12",
-      "headline": "India blocks over 3,700 apps, flags 32 lakh mule accounts in cybercrime crackdownIndia has expanded its cybercrime crackdown by blocking thousands of apps, SIM cards and devices linked to fraud. The move is paired with faster complaint handling and new tools to freeze and restore stolen funds."
+      "url": "https://www.indiatoday.in/trending-news/story/up-woman-opens-bank-locker-after-years-finds-jewellery-worth-rs-50-lakh-missing-2968801-2026-08-11",
+      "headline": "UP woman opens bank locker after years, finds jewellery worth Rs 50 lakh missingA woman claimed that jewellery and valuables worth nearly Rs 50 lakh vanished from her bank locker in Kanpur. Police have filed an FIR and are examining access records, CCTV footage and possible security lapses."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-gujarat-titans-ipl-trade-mumbai-indians-2969130-2026-08-12",
+      "headline": "Hardik seeks return to Gujarat Titans. Team shuts doors after hearing demands Hardik Pandya's tenure at Mumbai Indians is likely to come to an end. Reports suggest that the all-rounder has held talks with multiple franchises, including his former team Gujarat Titans. Titans, however, have shut the doors on Pandya after hearing his demands."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/jonty-rhodes-etpl-odi-criucket-future-2969107-2026-08-12",
+      "headline": "Fans keeping ODI cricket alive, but format will be in trouble: Jonty Rhodes Jonty Rhodes believes passionate fans are keeping ODI cricket relevant despite the growing dominance of franchise T20 cricket. However, the former South Africa cricketer warned that the 50-over format could face an uncertain future, with bilateral series likely to decrease."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-marries-georgina-rodriguez-portugal-instagram-post-2969069-2026-08-12",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/andrew-flintoff-son-rocky-first-professional-century-lancashire-2968884-2026-08-11",
-      "headline": "Andrew Flintoff's son Rocky hits his first professional hundred for Lancashire Rocky Flintoff, the 18-year-old son of legendary former England all-rounder Andrew Flintoff, hit his maiden senior century for Lancashire against Somerset in the One-Day Cup at Taunton."
+      "headline": "Andrew Flintoff's son Rocky hits his first professional hundred for LancashireRocky Flintoff, the 18-year-old son of legendary former England all-rounder Andrew Flintoff, hit his maiden senior century for Lancashire against Somerset in the One-Day Cup at Taunton."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-2026-new-format-explained-fih-indian-team-2968834-2026-08-11",
-      "headline": "Hockey World Cup: All you need to know about new format as QFs scrapped The 2026 Hockey World Cup will run with a revised format after the FIH removed the quarterfinal stage. The change puts greater weight on pool results and makes each match crucial in the run-in to the semi-finals."
+      "headline": "Hockey World Cup: All you need to know about new format as QFs scrappedThe 2026 Hockey World Cup will run with a revised format after the FIH removed the quarterfinal stage. The change puts greater weight on pool results and makes each match crucial in the run-in to the semi-finals."
     },
     {
       "sentiment": "positive",
@@ -465,16 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-india-mens-womens-team-failure-analysis-harmanpreet-singh-salima-tete-2967326-2026-08-11",
       "headline": "Anatomy of a jinx: Why Indian hockey teams struggle at World CupsA jinx stretching more than 50 years continues to haunt the Indian men's and women's hockey teams at the World Cup. Romeo James and Pritam Rani Siwach analyse what is actually wrong with the teams historically, from the mental aspect of things and if they can end the wait for a semi-final spot."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/afghanistan-direct-qualification-2027-odi-world-cup-win-vs-ireland-2968206-2026-08-10",
-      "headline": "Afghanistan earn direct qualification for 2027 ODI World Cup with win over IrelandRashid Khan's all-round display helped Afghanistan beat Ireland by three wickets in the third ODI in Belfast, securing direct qualification for the 2027 World Cup after a late wobble in the chase."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/ronald-araujo-liverpool-loan-barcelona-defender-2026-27-premier-league-2968199-2026-08-10",
-      "headline": "Liverpool complete signing of Barcelona defender Ronald Araujo on loanLiverpool have agreed a season-long loan deal for Ronald Araujo from Barcelona, subject to clearance. The move gives the Reds a good defensive cover as they look to get back into the title hunt."
     }
   ],
   "education": [
@@ -504,7 +504,7 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
