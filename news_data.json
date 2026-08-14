@@ -103,6 +103,16 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-wife-ssunita-ahuja-says-hes-having-affair-with-woman-komal-rani-his-daughters-age-2971202-2026-08-14",
+      "headline": "Govinda's wife Ssunita says he's having affair with woman 'his daughter's age' Ssunita Ahuja addressed questions about Govinda's public outings with debutant Komal in Mumbai. Her sharp remarks have intensified attention on the rumours and their marriage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/awarapan-2-why-mohit-suri-did-not-direct-sequel-vishesh-bhatt-2971146-2026-08-14",
+      "headline": "Awarapan 2: Here's why Mohit Suri did not return to direct sequel | Exclusive Producer Vishesh Bhatt reveals why Mohit Suri did not return to direct Awarapan 2. He said the film continues Shivam's story while widening the franchise through new music, cast and voices."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/entertainment/ott/story/operation-sindoor-ajit-doval-says-strikes-targeted-pahalgam-attack-camps-2971203-2026-08-14",
       "headline": "India's tolerance is not its weakness: Ajit Doval's message to world in docuseries National Security Advisor Ajit Doval said Operation Sindoor was aimed at destroying camps linked to the Pahalgam attack. In his first interview since the operation, he said India can take risks and hit hard when required."
@@ -186,16 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/anup-soni-breaks-silence-as-ajay-devgn-takes-over-crime-patrol-as-new-host-2970854-2026-08-14",
       "headline": "Anup Soni breaks silence as Ajay Devgn takes over Crime Patrol as new host Actor Anup Soni has reacted after Ajay Devgn was announced as the new host of Crime Patrol 2026. His comments have refocused attention on the show's long association with him as it enters a new phase."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/yash-served-tea-for-rs-50-a-day-today-hes-the-king-of-rs-4000-crore-blockbusters-ramayana-toxic-2970295-2026-08-14",
-      "headline": "Yash served tea for Rs 50 a day. Today, he's the king of Rs 4,000 crore blockbusters From serving tea for Rs 50 a day to co-producing a Rs 4,000 crore Ramayana, Yash's journey is a testament to dreaming big. Now, four years after K.G.F: Chapter 2, the Rocking Star is setting his sights on the global stage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/batwara-1947-vs-awarapan-2-release-and-review-live-sunny-emraan-face-friday-test-2970856-2026-08-14",
-      "headline": "Live: Emraan takes the lead in this race Sunny Deol's patriotic drama Batwara 1947 locks horns with Emraan Hashmi's romantic action thriller Awarapan 2 at the box office. Track live updates, public reactions, early reviews, and box office collections right here."
     }
   ],
   "general news": [
@@ -203,11 +203,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/no-widespread-injuries-kiren-rijiju-rejects-allegations-of-pellet-gun-use-during-delhi-student-protest-2971164-2026-08-14",
       "headline": "No widespread injuries: Kiren Rijiju rejects claim of excess force at Gen Z protestKiren Rijiju spoke to India Today TV a day after Parliament was adjourned sine die after a largely disrupted Monsoon Session, during which the government and Opposition remained locked in confrontation over several issues, including the police crackdown on students during the July 20 NEET paper leak agitation and the Ram Temple donations theft."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/locals-concerns-related-to-grazing-valid-but-no-new-chinese-occupation-has-taken-place-kiren-rijiju-2971187-2026-08-14",
-      "headline": "Locals' concerns valid but no new Chinese occupation in Arunachal: Kiren RijijuKiren Rijiju addresses concerns over grazing areas in Arunachal Pradesh while rejecting reports of a new Chinese occupation, drawing a distinction between legitimate local worries and claims of fresh territorial encroachment."
     },
     {
       "sentiment": "positive",
@@ -221,11 +216,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/batwara-1947-review-sunny-deol-partition-drama-strong-ideas-weak-execution-2971083-2026-08-14",
-      "headline": "Batwara 1947 review: Sunny Deol is no Tara Singh in underwhelming Partition taleRelease Date:Fri Aug 14, 2026Batwara 1947 movie review: Rajkumar Santoshi's Batwara 1947 follows Sikandar Mirza as he forms an unlikely bond with a Hindu woman in post-Partition Pakistan. The film argues for communal coexistence, but flat performances and abrupt emotional turns blunt its impact."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/opinion/story/partition-india-pakistan-hindu-muslim-british-rule-independence-day-mughals-16th-century-communal-politics-2970981-2026-08-14",
       "headline": "Pakistan: A 300-year-old project that Jinnah completed with PartitionThe Partition of India and creation of Pakistan is conveniently attributed to Muhammad Ali Jinnah. However, it was the restlessness among Muslims and their aspiration to rule themselves and the Hindus that sowed the seeds of a separate nation 300 years before Pakistan's birth."
     },
@@ -235,14 +225,34 @@
       "headline": "Noida high-rise, family of four, and 3 days without electricity: Here's my storyI always thought a power cut was an inconvenience, something you complain about for a few hours and then forget. Three days without electricity changed that perspective completely."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/isro-lvm3-m5-rocket-stage-reenters-earth-atmosphere-space-debris-2971077-2026-08-14",
+      "headline": "Isro's Bahubali LVM3 rocket falls back to Earth safely after 9 months in spaceIndia's LVM3-M5 rocket left behind an upper stage after its satellite launch last year. Nearly nine months later, that stage has returned to Earth, illustrating how proper planning can help cut down on space debris."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/rahul-gandhi-pm-narendra-modi-hug-jibe-sparks-bjp-backlash-nishikant-dubey-digs-out-indira-castro-photos-2970975-2026-08-14",
       "headline": "Nishikant Dubey digs out Indira-Castro pics to counter Rahul Gandhi's PM 'hug' jabTo counter Rahul Gandhi's PM 'hug' jab, BJP's Nishikant Dubey shared photographs of Indira Gandhi with Cuban revolutionary Fidel Castro and Palestinian leader Yasser Arafat."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/us-woman-breaks-down-in-indian-neighbours-arms-as-they-prepare-to-leave-america-2971184-2026-08-14",
-      "headline": "US woman breaks down in Indian neighbours' arms as they prepare to leave AmericaAn Indian couple's American neighbour broke down while hugging them goodbye before their return to India. The farewell video led to discussions on bonds that endure after people move away."
+      "url": "https://www.indiatoday.in/india/story/west-bengal-netaji-subhas-cm-suvendu-adhikari-samik-bhattacharya-mamata-banerjee-forward-bloc-party-2970222-2026-08-14",
+      "headline": "Netaji Subhas Bose is beyond politics and Bengal BJP has shot itself in the footThe BJP has spent decades attacking the Congress and the Trinamool Congress for not celebrating the legacy of Netaji Shubas Chandra Bose enough. Now, the Bengal BJP has come under attack for anti-Netaji remarks and actions. West Bengal CM Suvendu Adhikari was forced to firefight, and an MP's award has been withdrawn."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/indira-gandhi-nancy-reagan-1982-white-house-dinner-colour-clash-rahul-gandhi-2971239-2026-08-14",
+      "headline": "Same-same, but different? Indira Gandhi, Nancy Reagan and the 1982 colour clashOne White House dinner, two of the world's most powerful women and a colour coincidence that Rahul Gandhi remembers 44 years later. Here's why..."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/reviews/story/batwara-1947-review-sunny-deol-partition-drama-strong-ideas-weak-execution-2971083-2026-08-14",
+      "headline": "Batwara 1947 review: Sunny Deol is no Tara Singh in underwhelming Partition taleRelease Date:Fri Aug 14, 2026Batwara 1947 movie review: Rajkumar Santoshi's Batwara 1947 follows Sikandar Mirza as he forms an unlikely bond with a Hindu woman in post-Partition Pakistan. The film argues for communal coexistence, but flat performances and abrupt emotional turns blunt its impact."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/history-of-it/story/15-august-independence-day-astrologers-rejected-mountbatten-jawaharlal-nehru-freedom-at-midnight-2970502-2026-08-14",
+      "headline": "August 15, 1947, inauspicious said astrologers. Nehru found a solutionLord Mountbatten, the last British Viceroy to India, fixed August 15 for the transfer of power to Indians, but seers objected to the date as inauspicious. Jawaharlal Nehru, the to-be first Indian Prime Minister, found a middle path. And that's why India got freedom at midnight."
     },
     {
       "sentiment": "positive",
@@ -251,18 +261,18 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/us-woman-breaks-down-in-indian-neighbours-arms-as-they-prepare-to-leave-america-2971184-2026-08-14",
+      "headline": "US woman breaks down in Indian neighbours' arms as they prepare to leave AmericaAn Indian couple's American neighbour broke down while hugging them goodbye before their return to India. The farewell video led to discussions on bonds that endure after people move away."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-president-masoud-pezeshkian-will-travel-to-delhi-for-brics-summit-next-month-sources-2971155-2026-08-14",
       "headline": "Iran's Masoud Pezeshkian will travel to Delhi for Brics Summit next month: ReportIranian President Masoud Pezeshkian will visit New Delhi in September to attend the 18th Brics Summit. The visit comes amid heightened West Asia tensions and growing India-Iran engagement, with Tehran welcoming a greater role for New Delhi in de-escalation efforts."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/isro-lvm3-m5-rocket-stage-reenters-earth-atmosphere-space-debris-2971077-2026-08-14",
-      "headline": "Isro's Bahubali LVM3 rocket falls back to Earth safely after 9 months in spaceIndia's LVM3-M5 rocket left behind an upper stage after its satellite launch last year. Nearly nine months later, that stage has returned to Earth, illustrating how proper planning can help cut down on space debris."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/15-august-independence-day-astrologers-rejected-mountbatten-jawaharlal-nehru-freedom-at-midnight-2970502-2026-08-14",
-      "headline": "August 15, 1947, inauspicious said astrologers. Nehru found a solutionLord Mountbatten, the last British Viceroy to India, fixed August 15 for the transfer of power to Indians, but seers objected to the date as inauspicious. Jawaharlal Nehru, the to-be first Indian Prime Minister, found a middle path. And that's why India got freedom at midnight."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vishwanath-and-sons-review-trauma-healing-and-a-whole-lot-of-charm-in-suriyas-film-2971098-2026-08-14",
+      "headline": "Vishwanath and Sons review: Trauma, healing and a whole lot of charm in Suriya's filmRelease Date:Fri Aug 14, 2026Vishwanath and Sons movie review: Director Venky Atluri's Vishwanath and Sons, starring Suriya and Mamitha Baiju, is a feel-good family drama that talks about childhood trauma, healing and what companionship mean."
     },
     {
       "sentiment": "positive",
@@ -275,24 +285,14 @@
       "headline": "IndiGo passenger climbs luggage belt, lashes out at staff after flight cancellationA woman passenger at Bhubaneswar Airport lost her cool after her IndiGo flight was cancelled and was seen screaming at ground staff as they tried to handle the situation."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/locals-concerns-related-to-grazing-valid-but-no-new-chinese-occupation-has-taken-place-kiren-rijiju-2971187-2026-08-14",
+      "headline": "Locals' concerns valid but no new Chinese occupation in Arunachal: Kiren RijijuKiren Rijiju addresses concerns over grazing areas in Arunachal Pradesh while rejecting reports of a new Chinese occupation, drawing a distinction between legitimate local worries related to developments of the past and claims of fresh territorial encroachment."
+    },
+    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/wont-allow-punjabs-peace-to-be-disturbed-sukhbir-badals-1st-reaction-after-kirpan-attack-by-nihang-2971110-2026-08-14",
-      "headline": "Won't let Punjab's peace be disturbed: Sukhbir Badal after Nihang's Kirpan attackShiromani Akali Dal chief Sukhbir Badal said he would not allow anyone to disturb peace in Punjab, asserting that the SAD would not bow down to such attempts."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vishwanath-and-sons-review-trauma-healing-and-a-whole-lot-of-charm-in-suriyas-film-2971098-2026-08-14",
-      "headline": "Vishwanath and Sons review: Trauma, healing and a whole lot of charm in Suriya's filmRelease Date:Fri Aug 14, 2026Vishwanath and Sons movie review: Director Venky Atluri's Vishwanath and Sons, starring Suriya and Mamitha Baiju, is a feel-good family drama that talks about childhood trauma, healing and what companionship mean."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-netaji-subhas-cm-suvendu-adhikari-samik-bhattacharya-mamata-banerjee-forward-bloc-party-2970222-2026-08-14",
-      "headline": "Netaji Subhas Bose is beyond politics and Bengal BJP has shot itself in the footThe BJP has spent decades attacking the Congress and the Trinamool Congress for not celebrating the legacy of Netaji Shubas Chandra Bose enough. Now, the Bengal BJP has come under attack for anti-Netaji remarks and actions. West Bengal CM Suvendu Adhikari was forced to firefight, and an MP's award has been withdrawn."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/awarapan-2-review-emraan-hashmi-is-still-the-king-of-beautiful-heartbreak-2971089-2026-08-14",
-      "headline": "Awarapan 2 review: Emraan Hashmi is still the king of beautiful heartbreakRelease Date:Fri Aug 14, 2026Awarapan 2 review: Emraan Hashmi returns as the brooding, wounded hero Bollywood has always loved, but does the sequel live up to the legacy of the cult original? With Disha Patani, Shabana Azmi, nostalgia-heavy music and a familiar darkness, here's what works, and what doesn't."
+      "url": "https://www.indiatoday.in/india/story/karnataka-bjp-mlas-daughter-booked-for-assaulting-cop-at-temple-files-counter-complaint-2970667-2026-08-14",
+      "headline": "FIR filed against Karnataka BJP MLA's daughter for allegedly assaulting woman copA woman police sub-inspector alleged she was assaulted and threatened by the daughter of a BJP MLA during a dispute over temple darshan in Karnataka's Mandya district. Police registered an FIR against the accused, while a counter-complaint has also been filed."
     },
     {
       "sentiment": "positive",
@@ -306,13 +306,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/jamshedpur-fc-tata-steel-churchill-brothers-indian-super-league-license-transfer-2971103-2026-08-14",
-      "headline": "Transfer for Rs 100: Tata Steel hands Jamshedpur FC ownership to Churchill BrothersTata Steel's exit marks the end of its Jamshedpur FC ownership era, but the club's ISL journey could continue under Churchill Brothers. The proposed Rs 100 transfer remains subject to AIFF approval."
+      "url": "https://www.indiatoday.in/india/story/wont-allow-punjabs-peace-to-be-disturbed-sukhbir-badals-1st-reaction-after-kirpan-attack-by-nihang-2971110-2026-08-14",
+      "headline": "Won't let Punjab's peace be disturbed: Sukhbir Badal after Nihang's Kirpan attackShiromani Akali Dal chief Sukhbir Badal said he would not allow anyone to disturb peace in Punjab, asserting that the SAD would not bow down to such attempts."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bar-council-chief-manan-mishra-on-cjp-nalsar-graduates-bci-withdraws-advocate-enrolment-bar-chief-justice-abhijeet-dipk-2970913-2026-08-14",
-      "headline": "Bar Council chief Manan Mishra, shredded over NALSAR students order, responds to CJPManan Mishra said the Bar Council and CJP shared the same goal of protecting students, and rejected allegations raised by Abhijeet Dipke and other CJP leaders."
+      "url": "https://www.indiatoday.in/movies/reviews/story/awarapan-2-review-emraan-hashmi-is-still-the-king-of-beautiful-heartbreak-2971089-2026-08-14",
+      "headline": "Awarapan 2 review: Emraan Hashmi is still the king of beautiful heartbreakRelease Date:Fri Aug 14, 2026Awarapan 2 review: Emraan Hashmi returns as the brooding, wounded hero Bollywood has always loved, but does the sequel live up to the legacy of the cult original? With Disha Patani, Shabana Azmi, nostalgia-heavy music and a familiar darkness, here's what works, and what doesn't."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,11 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/abishek-porel-rape-case-bail-denied-judicial-custody-delhi-capitals-2971245-2026-08-14",
+      "headline": "Abishek Porel denied bail in rape case, sent to judicial custody for 14 days Chinsurah Court denied Abishek Porel bail in the rape case and sent him to judicial custody for 14 days on Friday. Porel was arrested on August 11 after he was levelled with rape allegations by a medical student."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-denies-team-management-bcci-coe-communication-gap-2971224-2026-08-14",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/tanzid-hasan-australia-bangladesh-first-test-century-darwin-2970931-2026-08-14",
-      "headline": "Tanzid Hasan becomes first Bangladesh batter to hit Test century in Australia Tanzid Hasan has produced a landmark century in Darwin to become the first Bangladesh batter to reach three figures in a Test in Australia. His breakthrough knock has strengthened Bangladesh's grip after a stunning bowling display."
+      "headline": "Tanzid Hasan becomes first Bangladesh batter to hit Test century in AustraliaTanzid Hasan has produced a landmark century in Darwin to become the first Bangladesh batter to reach three figures in a Test in Australia. His breakthrough knock has strengthened Bangladesh's grip after a stunning bowling display."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/harbhajan-singh-defends-gautam-gambhir-bitter-truth-critics-2970444-2026-08-13",
       "headline": "Not many can digest bitter truth: Harbhajan hits back at Gautam Gambhir criticsHarbhajan Singh has defended Gautam Gambhir amid criticism of the India head coach, saying Gambhir speaks the \"bitter truth\" that many people struggle to digest and believes his blunt style is often misunderstood"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/india-vs-brazil-kolkata-fifa-asean-cup-aiff-kalyan-chaubey-2970433-2026-08-13",
-      "headline": "India prioritise Brazil friendly, pulls out of FIFA Asean CupThe All India Football Federation (AIFF) has said that they will be prioritising the friendly against Brazil over the FIFA ASEAN Cup. India was supposed to play the tournament during the September 21 to October 6 window and even thought of fielding two different squads for the Brazil tie and ASEAN Cup."
     }
   ],
   "education": [
@@ -504,7 +504,7 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
@@ -567,11 +567,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/20220926-education-kota-factory-season-2-2000662-2022-09-16",
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
-      "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
       "sentiment": "positive",
