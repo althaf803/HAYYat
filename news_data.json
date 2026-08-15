@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/samantha-fronts-celebrity-masterchef-tamil-all-you-need-to-know-about-the-cooking-show-2972130-2026-08-15",
+      "headline": "Samantha fronts Celebrity MasterChef Tamil: All you need to know about the show Celebrity MasterChef Tamil will see Samantha headline the Tamil adaptation of the popular cooking reality show. The announcement comes soon after the actor confirmed her pregnancy and said she would take a break from work for maternity leave."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/anurag-kashyap-shubhra-shetty-discuss-age-gap-marriage-how-he-almost-pushed-her-away-2972098-2026-08-15",
       "headline": "Anurag Kashyap, Shubhra discuss age gap, marriage, how he almost pushed her away Filmmaker Anurag Kashyap and his girlfriend Shubhra Shetty spoke about their relationship, age gap and marriage in a joint interview. The conversation turned emotional as Shubhra recalled a touching moment from their early days together."
     },
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-nayanthara-svc63-adds-muzammil-ibrahim-starts-shooting-2971422-2026-08-14",
       "headline": "Actor Muzammil Ibrahim joins Salman Khan and Nayanthara in SVC63, starts shooting Actor Muzammil Ibrahim has joined Salman Khan and Nayanthara's SVC63 and has begun shooting. The actor described his action-packed role and sharing screen space with Salman Khan as a bucket-list moment."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/reviews/story/magudam-review-vishal-directorial-debut-muddled-father-son-drama-disappoints-2971404-2026-08-14",
-      "headline": "Magudam review: Vishal's crown slips in his directorial debutRelease Date:Fri Aug 14, 2026 Magudam movie review: Starring Vishal, Anjali and Dushara Vijayan, Magudam marks Vishal's directorial debut. This revenge saga has a story that feels borrowed from the 1940s. But director Vishal dusts off the dated premise and brings it into 2026 with a lousy screenplay and hideous visual effects."
     }
   ],
   "general news": [
@@ -206,8 +206,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/vande-mataram-controversy-congress-hq-video-sonia-gandhi-kharge-independence-day-2971884-2026-08-15",
-      "headline": "Sonia Gandhi tried to stop Vande Mataram rendition at I-Day event? Congress reactsAs the rendition of Vande Mataram continues, Sonia Gandhi and Kharge can be seen making hand gestures towards those around them, which appear to signal that the singing or playing should be stopped."
+      "url": "https://www.indiatoday.in/india/story/nainar-nagenthran-bjp-cm-vijay-tvk-mother-father-remark-tamil-nadu-2972090-2026-08-15",
+      "headline": "Tamil Nadu BJP chief's 'ask mother' jibe months after CM Vijay's 'father' remarkBJP Tamil Nadu chief Nainar Nagenthran's \"father\" jibe at CM Vijay triggered a backlash, with TVK leaders and former BJP state chief K Annamalai condemning the remark for crossing the line of political decency."
     },
     {
       "sentiment": "positive",
@@ -216,8 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-islamic-state-hindus-asif-ali-zardari-tolerate-remark-census-rights-record-human-rights-2972025-2026-08-15",
-      "headline": "Tolerating 4% Hindus: Pak President says India thinks of Akhand BharatOn Pakistan's Independence Day, President Asif Ali Zardari said the country \"tolerates\" Hindus and claimed they are free in Pakistan. But what do Pakistan's own census figures and the record of its Hindu minority tell us about that claim? What does the word \"tolerate\" say about Pakistan's record?"
+      "url": "https://www.indiatoday.in/india/story/vande-mataram-controversy-congress-hq-video-sonia-gandhi-kharge-independence-day-2971884-2026-08-15",
+      "headline": "Sonia Gandhi tried to stop Vande Mataram rendition at I-Day event? Congress reactsAs the rendition of Vande Mataram continues, Sonia Gandhi and Kharge can be seen making hand gestures towards those around them, which appear to signal that the singing or playing should be stopped."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nainar-nagenthran-bjp-cm-vijay-tvk-mother-father-remark-tamil-nadu-2972090-2026-08-15",
-      "headline": "Ask mother about your father: Tamil Nadu BJP chief's remark on CM Vijay sparks rowThe Tamil Nadu Chief Minister had earlier narrated a \"kutti kathai\" (short story) in the Assembly following the DMK's defeat in the April 2026 Assembly election, making a humorous reference to the whereabouts of Udhayanidhi Stalin's father in an apparent allusion to the DMK chief's defeat in Kolathur."
+      "url": "https://www.indiatoday.in/world/story/pakistan-islamic-state-hindus-asif-ali-zardari-tolerate-remark-census-rights-record-human-rights-2972025-2026-08-15",
+      "headline": "Tolerating 4% Hindus: Pak President says India thinks of Akhand BharatOn Pakistan's Independence Day, President Asif Ali Zardari said the country \"tolerates\" Hindus and claimed they are free in Pakistan. But what do Pakistan's own census figures and the record of its Hindu minority tell us about that claim? What does the word \"tolerate\" say about Pakistan's record?"
     },
     {
       "sentiment": "positive",
@@ -281,8 +281,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/food/story/independence-day-india-pakistan-partition-sweets-food-indian-mithai-history-2971660-2026-08-15",
-      "headline": "What Partition left in India's mithai boxesHandcrafted ByOur Editors Welcome to the tales of Partition that are served as mithais today. From refugee-camp improvisations to recipes carried across the border, scroll down and find out the Partition stories hiding inside India's sweets."
+      "url": "https://www.indiatoday.in/science/story/indonesia-earthquakes-flores-quake-tectonic-plates-science-explained-2972070-2026-08-15",
+      "headline": "What triggered Indonesia's two powerful earthquakes? A look beneath the tectonic platesTwo powerful earthquakes, including a magnitude 7.7 tremor near Flores, jolted Indonesia on August 15. The shaking, tsunami warning and aftershocks underscored the pressure building where major tectonic plates collide."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-625-14-08-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -301,26 +306,31 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/army-dog-tyson-independence-day-2026-honour-mention-in-despatches-2971869-2026-08-15",
-      "headline": "Meet Tyson, the only Army dog honoured on Independence Day for his bravery this yearArmy dog Tyson, attached to 2 Para Special Forces, was recognised with a Mention-in-Despatches after helping troops locate terrorists in Kishtwar. The honour formally acknowledges the frontline role military working dogs play in counter-terror operations."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/jammu-and-kashmir-terrorist-abid-ramzan-sheikh-parents-hoist-tricolour-at-shopian-home-on-independence-day-2971863-2026-08-15",
       "headline": "Video: Wanted Lashkar commander's parents hoist national flag at J&K homeThe parents of a POK-based Lashkar commander, Abid Ramzan Sheikh, unfurled the Tricolour at their Shopian home as Jammu and Kashmir observed Independence Day peacefully."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/devendra-nath-mahto-ranchi-hospital-clash-tiranga-yatra-injury-claim-student-protests-2971909-2026-08-15",
-      "headline": "Fasting activist Mahto clashes with cops at Ranchi hospital, claims injuryFasting activist Devendra Nath Mahto confronted police after he was stopped from leaving a Ranchi hospital to join a Tiranga Yatra. The clash, amid his 14-day protest over alleged recruitment exam irregularities, led him to claim a chest injury."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-cm-vijay-independence-day-speech-end-caste-and-religious-barriers-real-freedom-2971811-2026-08-15",
+      "headline": "With 'Vanakkam' to Gen Z and no compromise vow, CM Vijay makes fiery I-Day debutFrom a \"Vanakkam\" to Gen Z and Tamilians across the world to a \"no compromise\" vow on Tamil Nadu's interests and a veiled warning to political rivals plotting against his government, Tamil Nadu Chief Minister Vijay packed his maiden Independence Day address with political messaging."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/trisha-krishnan-chennai-independence-day-celebrations-front-row-c-joseph-vijay-flag-hoisting-2971745-2026-08-15",
-      "headline": "Trisha takes front-row seat at CM Vijay's flag-hoisting ceremony. WatchActor Trisha Krishnan attended the Independence Day celebrations at Fort St George in Chennai on Saturday. Viral videos from the event showed her seated in the front row with Vijay's parents."
+      "url": "https://www.indiatoday.in/india/story/nupur-prasad-presidents-medal-sushant-singh-rajput-cbi-probe-ips-independence-day-2971655-2026-08-15",
+      "headline": "Nupur Prasad, officer who led Sushant Singh Rajput CBI probe, to get President's MedalSenior IPS officer Nupur Prasad has been selected for the President's Medal for Distinguished Service. The honour highlights her high-profile CBI tenure, including supervision of the Sushant Singh Rajput death probe."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pratika-rawal-india-t20i-call-up-warwickshire-county-debut-asia-cup-2972134-2026-08-15",
+      "headline": "Pratika Rawal to miss England county stint after maiden India T20I call-up Pratika Rawal's maiden T20I call-up has forced her to miss her planned Warwickshire stint in the Metro Bank One-Day Cup. The India opener will now join the Women's Asia Cup squad instead of making her county debut at Edgbaston."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/kl-rahul-fitness-update-sitanshu-kotak-india-vs-sri-lanka-galle-test-2972129-2026-08-15",
+      "headline": "India batting coach gives KL Rahul fitness update after cramps on Day 1 KL Rahul should be fit to resume his innings on Day 2 after retiring hurt on 77 due to cramps during the first Test against Sri Lanka in Galle, India batting coach Sitanshu Kotak said."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sl-vs-ind-devdutt-padikkal-no-3-sai-sudharsan-sanjay-manjrekar-2972106-2026-08-15",
@@ -364,12 +374,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-pakistan-decline-phf-issues-india-fih-2971458-2026-08-15",
-      "headline": "The fall and fall of Pakistan hockey: How a 4-time world champion lost its way Pakistan once set the standard for world hockey and were the envy of many teams around the globe. But from pushing India in a great rivalry that elevated the sport to being almost unrecognisable, the men in green are trying to find their way back to the glory days."
+      "headline": "The fall and fall of Pakistan hockey: How a 4-time world champion lost its wayHandcrafted ByOur Editors Pakistan once set the standard for world hockey and were the envy of many teams around the globe. But from pushing India in a great rivalry that elevated the sport to being almost unrecognisable, the men in green are trying to find their way back to the glory days."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/josh-hazlewood-300-test-wickets-australia-pacer-takes-6-89-vs-bangladesh-2971870-2026-08-15",
-      "headline": "Josh Hazlewood joins rare group of Australian bowlers with 300 Test wickets Josh Hazlewood marked his return from injury in style, taking 6/89 against Bangladesh in Darwin to become the ninth Australian bowler to reach 300 Test wickets."
+      "headline": "Josh Hazlewood joins rare group of Australian bowlers with 300 Test wicketsJosh Hazlewood marked his return from injury in style, taking 6/89 against Bangladesh in Darwin to become the ninth Australian bowler to reach 300 Test wickets."
     },
     {
       "sentiment": "positive",
@@ -455,16 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-tour-of-sri-lanka-kuldeep-yadav-test-career-revival-2971343-2026-08-14",
       "headline": "Odd man out: Will Sri Lanka tour set the tone for Kuldeep Yadav in Tests?Kuldeep Yadav has played only 18 Tests since making his debut in 2017, spending much of his career in and out of India's XI. With Ravichandran Ashwin retired and Ravindra Jadeja already in the twilight of his career, could Sri Lanka finally be the series where India give Kuldeep the continuity he has long been denied?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-600th-test-preview-predicted-xi-galle-weather-2971299-2026-08-14",
-      "headline": "SL vs IND: India's 600th Test offers chance to revive WTC campaignSri Lanka vs India, 1st Test preview: India's 600th Test comes at a crucial juncture in their WTC campaign. After a difficult run at home, Shubman Gill's side have little room for another slip-up, with nine Tests left and a third straight WTC final still in sight."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/abishek-porel-rape-case-bail-denied-judicial-custody-delhi-capitals-2971245-2026-08-14",
-      "headline": "Abishek Porel denied bail in rape case, sent to judicial custody for 14 daysChinsurah Court denied Abishek Porel bail in the rape case and sent him to judicial custody for 14 days on Friday. Porel was arrested on August 11 after he was levelled with rape allegations by a medical student."
     }
   ],
   "education": [
