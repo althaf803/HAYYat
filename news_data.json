@@ -103,6 +103,16 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/yash-radhika-pandit-reaction-toxic-intimate-scenes-kiara-advani-tara-sutaria-2972441-2026-08-16",
+      "headline": "Ahead of Toxic, Yash reveals his wife Radhika Pandit's reaction to intimate scenes Yash revealed how his wife and former actor Radhika Pandit reacted to his intimate scenes in Toxic: A Fairytale for Grown-Ups. He said she may be uncomfortable, but trusts him as an actor and husband."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/raja-sen-death-damu-director-national-award-winning-bengali-filmmaker-dies-at-71-2972430-2026-08-16",
+      "headline": "Raja Sen, National Award-winning Bengali filmmaker, dies in Kolkata at 71 Veteran Bengali filmmaker Raja Sen died in a Kolkata hospital on Sunday after multiple complications. His death has left the Bengali film and television industry mourning a career spanning films, serials and documentaries."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ramayana-budget-yash-rs-4000-crore-two-parts-release-promotion-2972380-2026-08-16",
       "headline": "That is a misconception: Yash clarifies Ramayana's Rs 4,000 crore budget Actor Yash defended Ramayana's Rs 4,000 crore budget, clarifying that the figure covers both parts, along with their release and promotion. He said the scale reflects the filmmakers' effort to take Indian cinema to a global audience."
@@ -186,16 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-hits-back-at-wife-ssunita-ahuja-amid-affair-rumours-stay-within-your-limits-2972009-2026-08-15",
       "headline": "Stay within your limits: Govinda hits back at wife Ssunita Ahuja amid affair rumours Actor Govinda has reacted to his wife Ssunita Ahuja's remarks about his public appearances with debutant and co-actor Komal Rani Swarnkar. Here's what he said amid the renewed rumours about his personal life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-celebrates-i-day-with-indian-army-in-uri-visits-kaman-aman-setu-2971971-2026-08-15",
-      "headline": "Saif Ali Khan celebrates I-Day with Indian Army in Uri, visits Kaman Aman Setu Photos of Saif Ali Khan's recent visit to Kaman Aman Setu in Uri surfaced on Independence Day, showing him interacting with soldiers stationed there."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/awarapan-3-emraan-hashmi-hints-sequel-soon-as-awarapan-2-opens-strongly-2971860-2026-08-15",
-      "headline": "Hopefully soon: Emraan Hashmi drops big hint on Awarapan 3 Actor Emraan Hashmi met fans at a Mumbai screening of Awarapan 2 and hinted that Awarapan 3 could arrive very soon."
     }
   ],
   "general news": [
@@ -205,14 +205,14 @@
       "headline": "Sin won't be forgiven: Amit Shah slams Sonia Gandhi over Vande Mataram rowAmit Shah alleged that Sonia Gandhi asked party leaders to stop the national song Vande Mataram midway during the Independence Day programme at Congress headquarters and called her action a \"sin\" that would never be forgiven."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/two-people-injured-after-air-india-passengers-gun-goes-off-at-varanasi-airport-2972308-2026-08-16",
-      "headline": "Air India Express passenger's gun goes off at Varanasi airport, two staffers shotAn Air India Express passenger's pistol went off during a weapons check at Varanasi airport on Sunday, injuring two staffers: a woman and man. The bullet first hit the ground before striking the staffers, who were taken to a private hospital."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/asish-banerjee-tmc-suicide-note-bengal-birbhum-rampurhat-ex-mla-deputy-speaker-2972335-2026-08-16",
       "headline": "Couldn't protest against party wrongdoings: TMC's Asish Banerjee in suicide noteAsish Banerjee allegedly died by suicide inside a TMC office near his residence in Birbhum district. The former Bengal minister's body was recovered on Sunday morning."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/two-people-injured-after-air-india-passengers-gun-goes-off-at-varanasi-airport-2972308-2026-08-16",
+      "headline": "Air India Express passenger's gun goes off at Varanasi airport, two staffers shotAn Air India Express passenger's pistol went off during a weapons check at Varanasi airport on Sunday, injuring two staffers: a woman and man. The bullet first hit the ground before striking the staffers, who were taken to a private hospital."
     },
     {
       "sentiment": "positive",
@@ -225,6 +225,11 @@
       "headline": "What stops babus from being Tukaram Mundhe or Ashok Khemka?IAS officer Tukaram Mudhe has shaken up the system as the Maharashtra FDA Commissioner. If bureaucrats win so much praise and adulation for just doing their job, why don't all of them serve honestly? Serving and retired officers shared what makes babus give in, and why integrity carries a personal cost."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/karnataka/story/kfc-mangaluru-sealed-stale-chicken-complaint-karnataka-food-safety-drive-2972442-2026-08-16",
+      "headline": "KFC outlet sealed in Mangaluru after customer complains of stale chickenThe action was part of an intensified food safety drive covering hotels, multinational food chains and other establishments across Karnataka."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/cami-clark-jeffrey-epstein-emails-eddice-investment-pitch-wsj-2972261-2026-08-16",
       "headline": "Anthropic CEO's wife asked Epstein to invest in her porn business, emails revealAnthropic CEO's wife approached Jeffrey Epstein seeking investment in Eddice, her \"luxury porn\" venture. She shared the company's funding requirements and proposed film projects with him, but Epstein ultimately declined, replying, \"Can't do TV sex.\""
@@ -235,14 +240,34 @@
       "headline": "Eighty years ago today, Calcutta burned. But India didn't heed the warningThe Muslim League called for Direct Action on August 16, 1946, which resulted in the Great Calcutta Killings. The Communists played a dubious role, Gandhi was missing, and Gopal Patha emerged into fame and infamy. But the day, coming a year before Partition, was also a warning. A warning India failed to heed."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/satellite-spots-monsoon-pulling-back-from-delhi-rain-belt-shifts-to-himalayas-2972334-2026-08-16",
-      "headline": "Satellite spots monsoon pulling back from Delhi, rain belt shiftingSatellite imagery shows the monsoon axis pulling away from Delhi as dry northwesterly winds spread across northwest India. The shift is set to bring a short spell of lower humidity before rain chances return later this week."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/el-nino-to-turn-monstrous-by-december-strongest-any-living-human-has-experienced-2972347-2026-08-16",
+      "headline": "El Nino will be strongest any living human has seen by DecemberScientists say the developing El Nino could peak around November and December. The build-up of ocean heat could intensify global warming and extreme weather worldwide."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/raja-sen-death-damu-director-national-award-winning-bengali-filmmaker-dies-at-71-2972430-2026-08-16",
+      "headline": "Raja Sen, National Award-winning Bengali filmmaker, dies in Kolkata at 71Veteran Bengali filmmaker Raja Sen died in a Kolkata hospital on Sunday after multiple complications. His death has left the Bengali film and television industry mourning a career spanning films, serials and documentaries."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/narendra-modi-morning-routine-video-cows-peacocks-red-fort-address-ptag-2972418-2026-08-16",
+      "headline": "Video: Cows, peacocks 'came to meet' PM Modi before his Independence Day speechPrime Minister Narendra Modi shared a video of himself feeding cows and peacocks before leaving for the Red Fort. The post highlighted his softer digital outreach as his Independence Day speech strongly targeted the youth."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-test-day-2-live-score-updates-devdutt-padikkal-rishabh-pant-galle-2972257-2026-08-16",
+      "headline": "1st Test Day 2: Ravindra Jadeja departs as SL spinners strike backIndia (IND) vs Sri Lanka (SL) live score, 1st Test Day 2: IND (377/6). The Sri Lankan spinners are taking control now. India have lost four wickets since the start of the day's play in the second session. Keshara, the debutant, has picked three, including that of Ravindra Jadeja, who fell for 13."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india-today-insight/story/how-sunny-deols-batwara-1947-slips-on-soap-opera-like-storytelling-2972126-2026-08-16",
       "headline": "How Sunny Deol's 'Batwara 1947' slips on soap opera-like storytellingFilmmaker Rajkumar Santoshi takes the road less travelled, but the crusade for inclusivity loses potency to in-your-face treatment and hammy performances"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/satellite-spots-monsoon-pulling-back-from-delhi-rain-belt-shifts-to-himalayas-2972334-2026-08-16",
+      "headline": "Satellite spots monsoon pulling back from Delhi, rain belt shiftingSatellite imagery shows the monsoon axis pulling away from Delhi as dry northwesterly winds spread across northwest India. The shift is set to bring a short spell of lower humidity before rain chances return later this week."
     },
     {
       "sentiment": "positive",
@@ -256,13 +281,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-test-day-2-live-score-updates-devdutt-padikkal-rishabh-pant-galle-2972257-2026-08-16",
-      "headline": "1st Test Day 2: Padikkal hits 150, rebuilds India innings after double blowIndia (IND) vs Sri Lanka (SL) live score, 1st Test Day 2: IND (333/4) India's innings briefly wobbled after Rishabh Pant and KL Rahul fell in quick succession, but Devdutt Padikkal has taken charge of the rebuild. His landmark 150 has restored India's control and given the middle order room to breathe."
+      "url": "https://www.indiatoday.in/lifestyle/food/story/dim-torka-how-this-humble-dal-with-an-egg-became-comfort-food-in-eastern-india-2972248-2026-08-16",
+      "headline": "Who put an egg in the dal? The curious story of dim torkaDim torka, a dal topped with scrambled egg, is a beloved roadside staple across parts of eastern India. Its murky origins and regional journey reveal how dishes travel, adapt and become markers of home."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/food/story/dim-torka-how-this-humble-dal-with-an-egg-became-comfort-food-in-eastern-india-2972248-2026-08-16",
-      "headline": "Who put an egg in the dal? The curious story of dim torkaDim torka, a dal topped with scrambled egg, is a beloved roadside staple across parts of eastern India. Its murky origins and regional journey reveal how dishes travel, adapt and become markers of home."
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-625-14-08-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -276,18 +301,13 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/raga-classification-melakarta-thaat-72-scales-32-thaats-indian-music-maths-science-of-sound-2972249-2026-08-16",
+      "headline": "72 parents, thousands of children: How India classified ragas using mathematicsThousands of ragas exist, and every one is built from the same 12 notes. Two musicologists, 250 years apart, sat down to count how many scales were even possible. The south arrived at 72 and published every one. The north arrived at 32 and kept 10. This instalment of Science of Sound follows both sums."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/trending-news/story/is-the-thumbs-up-emoji-actually-rude-and-passive-aggressive-2971234-2026-08-16",
       "headline": "Is the thumbs-up emoji actually rude?Some people said that the thumbs-up emoji is definitely passive-aggressive, basically just another way of saying that you are not interested in continuing the conversation. Or, better still, an emoji version of \"whatever.\" But many others believe that it is extremely convenient."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/maharashtra-fda-notices-ajay-devgn-shah-rukh-khan-tiger-shroff-over-vimal-elaichi-ad-2972337-2026-08-16",
-      "headline": "The advertisement you see, the cancer risk you don'tMaharashtra FDA notices Bollywood actors over alleged surrogate advertising, raising questions about how tobacco-linked brands influence consumers. The feature explores consumer exposure to such ads and the serious health risks of chewing tobacco, including its strong link to oral cancer."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-625-14-08-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
       "sentiment": "positive",
@@ -298,29 +318,14 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/karnatakas-latest-food-safety-raids-seize-expired-meat-chicken-in-mysuru-hotels-2972239-2026-08-16",
       "headline": "Expired meat seized from Mysuru hotels, KFC outlet also raided amid crackdownKarnataka food safety teams seized expired food and issued notices during statewide inspections. The drive widened to hotels, government canteens and storage hubs as violations mounted."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/raga-classification-melakarta-thaat-72-scales-32-thaats-indian-music-maths-science-of-sound-2972249-2026-08-16",
-      "headline": "72 parents, thousands of children: How India classified ragas using mathematicsThousands of ragas exist, and every one is built from the same 12 notes. Two musicologists, 250 years apart, sat down to count how many scales were even possible. The south arrived at 72 and published every one. The north arrived at 32 and kept 10. This instalment of Science of Sound follows both sums."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/hockey/story/pakistan-hockey-world-cup-forget-penalty-corner-gear-england-win-2972269-2026-08-16",
-      "headline": "Pakistan forget penalty-corner gear at Hockey World Cup, former captain fumesPakistan's World Cup return against England was overshadowed by a forgotten penalty-corner gear bag and a 4-1 defeat. Former captain Salman Akbar said the lapse raised serious questions about the team's preparation and organisation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/saif-ali-khan-sister-saba-pataudi-reveals-sharmila-tagore-did-convert-guide-her-kids-in-islam-2972189-2026-08-15",
-      "headline": "Amma did convert: Saba Pataudi on mother Sharmila Tagore, Islamic upbringingSaba Pataudi said her mother and actor Sharmila Tagore converted to Islam after marrying Mansoor Ali Khan Pataudi and taught her children the faith. She said religion was never imposed at home, where festivals across faiths were celebrated."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/polish-bus-overturns-hungary-mezokeresztes-tourists-killed-death-toll-poland-2972375-2026-08-16",
-      "headline": "12 Polish tourists killed in Hungary bus crash; cops suspect driver dozed offThe bus ran into a ditch and tipped over early on Sunday near the town of Mezokeresztes in eastern Hungary, police said, adding that the bus was heading towards the city of Nyiregyhaza on the motorway when the accident happened."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-vs-australia-shanto-test-match-2972444-2026-08-16",
+      "headline": "Once unwanted, Bangladesh warn Australia after greatest win in history Bangladesh captain Najmul Shanto has warned Australia of a cleansweep after winning their first-ever Test match Down Under. The skipper also called this Bangladesh's biggest ever in any format of the game."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-day-1-when-and-where-to-watch-pv-sindhu-and-indian-shuttlers-2972413-2026-08-16",
@@ -364,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-test-day-2-live-score-updates-devdutt-padikkal-rishabh-pant-galle-2972257-2026-08-16",
-      "headline": "1st Test Day 2: Padikkal hits 150, rebuilds India innings after double blow India (IND) vs Sri Lanka (SL) live score, 1st Test Day 2: IND (333/4) India's innings briefly wobbled after Rishabh Pant and KL Rahul fell in quick succession, but Devdutt Padikkal has taken charge of the rebuild. His landmark 150 has restored India's control and given the middle order room to breathe."
+      "headline": "1st Test Day 2: Tea called as India lose three quick wickets India (IND) vs Sri Lanka (SL) live score, 1st Test Day 2: IND (364/5) India looked firmly in control before Sri Lanka finally found a way into the game, picking up three wickets in the second session. Devdutt Padikkal's 167 has still left the visitors well placed at 364/5."
     },
     {
       "sentiment": "positive",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/enzo-fernandez-booed-chelsea-fans-real-sociedad-real-madrid-man-city-transfer-saga-2972251-2026-08-16",
-      "headline": "Enzo Fernandez booed by Chelsea supporters after transfer drama Enzo Fernandez returned at Stamford Bridge and drew boos as well as support during Chelsea's win over Real Sociedad. The reaction reflected lingering unease over his attempted move, even as Chelsea prepared to keep him."
+      "headline": "Enzo Fernandez booed by Chelsea supporters after transfer dramaEnzo Fernandez returned at Stamford Bridge and drew boos as well as support during Chelsea's win over Real Sociedad. The reaction reflected lingering unease over his attempted move, even as Chelsea prepared to keep him."
     },
     {
       "sentiment": "positive",
@@ -460,11 +465,6 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/josh-hazlewood-300-test-wickets-australia-pacer-takes-6-89-vs-bangladesh-2971870-2026-08-15",
       "headline": "Josh Hazlewood joins rare group of Australian bowlers with 300 Test wicketsJosh Hazlewood marked his return from injury in style, taking 6/89 against Bangladesh in Darwin to become the ninth Australian bowler to reach 300 Test wickets."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/mikel-arteta-arsenal-contract-wants-to-stay-fans-reassured-premier-league-2971842-2026-08-15",
-      "headline": "Mikel Arteta reassures Arsenal fans over contract, says he wants to stayMikel Arteta has reassured Arsenal fans that he wants to remain at the club despite having no new contract in place. The manager says he expects the situation to be resolved naturally."
     }
   ],
   "education": [
