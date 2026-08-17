@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/after-awarapan-2-producer-vishesh-bhatt-eyes-jannat-3-with-emraan-hashmi-2972784-2026-08-17",
+      "headline": "After Awarapan 2, producer Vishesh Bhatt eyes Jannat 3 with Emraan Hashmi Producer Vishesh Bhatt has said Jannat 3 is being explored, with script work under way. The update brings focus back to Emraan Hashmi's franchise as talks around Awarapan 2 continue."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/yash-responds-to-allu-aravinds-who-was-yash-before-kgf-remark-audience-is-never-wrong-2972741-2026-08-16",
       "headline": "Yash responds to Allu Aravind's 'Who was Yash before KGF?' remark Yash has responded to producer Allu Aravind's 2023 remark questioning his standing before KGF. The actor said KGF changed his career but stressed that an actor's contribution matters to a film's success."
     },
@@ -191,14 +196,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/to-those-who-call-me-kafir-actor-faria-abdullah-breaks-down-over-bonalu-celebration-trolling-viral-video-2972258-2026-08-16",
       "headline": "To those who call me kafir...: Actor Faria Abdullah breaks down over Bonalu trolling Actor Faria Abdullah addressed trolling over her Bonalu celebration participation in an emotional video. She said her multicultural upbringing shaped her faith and her response to hate."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/rajinikanth-51-years-in-cinema-dharman-sets-cake-cutting-video-2972214-2026-08-15",
-      "headline": "Rajinikanth marks 51 years in cinema with cake-cutting on Dharman sets. Video Rajinikanth completed 51 years in cinema on August 15. The milestone was celebrated on the sets of Dharman. Rajinikanth joined director Ashwath Marimuthu and the cast and crew for a special cake-cutting ceremony."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-cuts-us-south-korea-drills-after-seoul-rejects-iran-denuclearisation-request-kim-jong-2972782-2026-08-17",
+      "headline": "Trump cuts US-South Korea drills after Seoul rejects Iran denuclearisation pushDonald Trump said South Korea declined his request to join US efforts to denuclearise Iran. He said the refusal, along with his view of North Korea, led him to order a substantial reduction in joint military exercises with Seoul."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/dimagi-naxal-row-chidambaram-proud-remark-kiren-rijiju-three-point-reply-2972648-2026-08-16",
@@ -206,13 +211,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-cuts-us-south-korea-drills-after-seoul-rejects-iran-denuclearisation-request-kim-jong-2972782-2026-08-17",
-      "headline": "Trump cuts US-South Korea drills after Seoul rejects Iran denuclearisation pushDonald Trump said South Korea declined his request to join US efforts to denuclearise Iran. He said the refusal, along with his view of North Korea, led him to order a substantial reduction in joint military exercises with Seoul."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/karnataka-forest-firing-tamil-nadu-vijay-seeks-probe-into-deaths-of-three-tamils-2972723-2026-08-16",
-      "headline": "CM Vijay condemns 'massacre' of 3 Tamilians in Karnataka forest firingCM Vijay's intervention added to the political reactions in Tamil Nadu, where the DMK and PMK have also condemned the deaths and questioned the claim that the three men were poachers."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ananya-raj-death-family-confirms-actor-died-at-27-seeks-privacy-2972619-2026-08-16",
+      "headline": "Actor Ananya Raj, 27, dies after health struggles; family shares postActor Ananya Raj, known for 7 Hours to Go, The Final Exit and Ghost, has died at 27. Her family said she died peacefully in her sleep after over a year of physical and mental health struggles."
     },
     {
       "sentiment": "positive",
@@ -225,9 +225,24 @@
       "headline": "Indian-origin Sikh becomes first RAF fighter pilot graduate since World War IIFlight Lieutenant Arshdeep Singh Dang has graduated as a fighter pilot in the Royal Air Force. The milestone makes him the first Sikh to attain fighter wings in the RAF since World War II."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/karnataka-forest-firing-tamil-nadu-vijay-seeks-probe-into-deaths-of-three-tamils-2972723-2026-08-16",
+      "headline": "CM Vijay condemns 'massacre' of 3 Tamilians in Karnataka forest firingCM Vijay's intervention added to the political reactions in Tamil Nadu, where the DMK and PMK have also condemned the deaths and questioned the claim that the three men were poachers."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/akhilesh-yadav-slams-up-law-and-order-after-ips-officers-mother-found-dead-2972783-2026-08-17",
+      "headline": "Even police not safe: Akhilesh Yadav after IPS officer's mother found deadThe 91-year-old mother of IPS officer Ashutosh Mishra was found dead at her home in Ambedkar Nagar's Malipur area, with missing jewellery prompting a police probe. The case has triggered political attention after Akhilesh Yadav questioned Uttar Pradesh's law and order, while police await the post-mortem report."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/nlsiu-convocation-row-students-oppose-cji-surya-kant-bci-chief-over-nalsar-action-ptag-2972305-2026-08-16",
       "headline": "Bengaluru law students oppose CJI, Bar Council chief attending their convocationNLSIU students and alumni have opposed CJI Surya Kant and BCI Chairman Manan Kumar Mishra attending the university's convocation, citing the BCI's withdrawn order against NALSAR graduates. They demanded an apology from the BCI and expressed solidarity with NALSAR students."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/emraan-hashmi-awarapan-2-is-no-cash-grab-no-distributor-backed-it-producer-vishesh-bhatt-2972716-2026-08-16",
+      "headline": "No distributor backed Awarapan 2: Producer Vishesh Bhatt as film wins box officeProducer Vishesh Bhatt said Awarapan 2 was not designed as a cash grab and had no initial distributor support. He said the film's strong opening shows why audiences must back such releases in cinemas."
     },
     {
       "sentiment": "positive",
@@ -236,23 +251,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-karoline-leavitt-exit-president-jokes-floats-alexis-mcadams-for-press-secretary-2972773-2026-08-17",
-      "headline": "Leavitt likes her children more than me: Trump jokes over Press Secretary's exitUS President Donald Trump joked that White House press secretary Karoline Leavitt \"likes her children more than she likes Trump\" as she prepares to leave the post, praising her work and suggesting Fox News correspondent Alexis McAdams could replace her."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ukraine-attack-russia-822-drones-intercepted-wildberries-warehouse-hit-moscow-strikes-zelenskyy-hometown-2972632-2026-08-16",
-      "headline": "Ukraine launches its biggest attack of 2026, Russia strikes Zelenskyy's hometownRussia's Defence Ministry said 822 Ukrainian drones were shot down or neutralised across the country. The attacks were reported across 17 regions, with much of the activity concentrated in southern and western Russia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/israeli-minister-itamar-ben-gvir-calls-for-killing-30-40-people-in-gaza-every-night-2972754-2026-08-16",
-      "headline": "Israeli minister Ben-Gvir calls for killing 30-40 people in Gaza every nightItamar Ben-Gvir called for nightly targeted killings in Gaza and criticised Benjamin Netanyahu's approach. His remarks came as diplomacy around a new Gaza plan intensified and Israeli strikes continued."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/geomagnetic-storm-to-hit-earth-on-monday-it-erupted-from-the-sun-on-august-14-2972645-2026-08-16",
-      "headline": "Brace for impact: Geomagnetic storm from the Sun to hit Earth on MondayA coronal mass ejection triggered by an August 14 solar eruption is expected to brush Earth's magnetic field on Monday."
+      "url": "https://www.indiatoday.in/world/story/iran-bounty-us-soldiers-amir-hatami-offers-30000-dollars-doubles-reward-women-2972708-2026-08-16",
+      "headline": "Financial Jihad: Iran offers $30,000 bounty for killing, capturing US soldiersThe Iranian Army chief also claimed that the conflict has shattered Washington's military dominance and prompted countries to explore other ways of ensuring their security."
     },
     {
       "sentiment": "positive",
@@ -266,8 +266,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-hints-at-retirement-last-year-playing-football-2972674-2026-08-16",
-      "headline": "Ronaldo hints at retirement: It will probably be my last year playing footballCristiano Ronaldo has admitted that his playing career could be entering its final season, with the Portugal captain revealing that this will \"probably\" be his last year as a professional footballer."
+      "url": "https://www.indiatoday.in/world/us-news/story/trump-karoline-leavitt-exit-president-jokes-floats-alexis-mcadams-for-press-secretary-2972773-2026-08-17",
+      "headline": "Leavitt likes her children more than me: Trump jokes over Press Secretary's exitUS President Donald Trump joked that White House press secretary Karoline Leavitt \"likes her children more than she likes Trump\" as she prepares to leave the post, praising her work and suggesting Fox News correspondent Alexis McAdams could replace her."
     },
     {
       "sentiment": "positive",
@@ -276,8 +276,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ukraine-drone-attacks-wildberries-why-russias-amazon-like-retail-giant-being-attacked-2972726-2026-08-16",
-      "headline": "Russia's richest woman built Amazon-like retail giant. Why is Ukraine attacking it?Russia said it had intercepted or neutralised 822 Ukrainian drones across 17 regions in one of Kyiv's biggest aerial attacks of the war. One of the sites hit was a huge Wildberries warehouse in the Koledino industrial area."
+      "url": "https://www.indiatoday.in/world/story/ukraine-attack-russia-822-drones-intercepted-wildberries-warehouse-hit-moscow-strikes-zelenskyy-hometown-2972632-2026-08-16",
+      "headline": "Ukraine launches its biggest attack of 2026, Russia strikes Zelenskyy's hometownRussia's Defence Ministry said 822 Ukrainian drones were shot down or neutralised across the country. The attacks were reported across 17 regions, with much of the activity concentrated in southern and western Russia."
     },
     {
       "sentiment": "positive",
@@ -286,23 +286,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-bounty-us-soldiers-amir-hatami-offers-30000-dollars-doubles-reward-women-2972708-2026-08-16",
-      "headline": "Financial Jihad: Iran offers $30,000 bounty for killing, capturing US soldiersThe Iranian Army chief also claimed that the conflict has shattered Washington's military dominance and prompted countries to explore other ways of ensuring their security."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-extradition-bangladesh-ties-tarique-rahman-india-visit-2972495-2026-08-16",
-      "headline": "Bangladesh links Tarique Rahman's India visit to Hasina extradition demandBangladesh has said Prime Minister Tarique Rahman's proposed India visit depends on a propitious environment. Dhaka has asked New Delhi to act on Sheikh Hasina's extradition and awaits a response."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/ugc-net-nta-orders-re-test-for-english-commerce-sociology-after-errors-in-question-papers-2972671-2026-08-16",
-      "headline": "UGC NET: NTA orders September retest for Sociology, Commerce and English papersNTA has announced a re-examination for three UGC-NET papers held in June after a committee found errors, including major issues with the question papers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/el-nino-to-turn-monstrous-by-december-strongest-any-living-human-has-experienced-2972347-2026-08-16",
-      "headline": "El Nino will be strongest any living human has seen by DecemberScientists say the developing El Nino could peak around November and December. The build-up of ocean heat could intensify global warming and extreme weather worldwide."
+      "url": "https://www.indiatoday.in/world/story/israeli-minister-itamar-ben-gvir-calls-for-killing-30-40-people-in-gaza-every-night-2972754-2026-08-16",
+      "headline": "Israeli minister Ben-Gvir calls for killing 30-40 people in Gaza every nightItamar Ben-Gvir called for nightly targeted killings in Gaza and criticised Benjamin Netanyahu's approach. His remarks came as diplomacy around a new Gaza plan intensified and Israeli strikes continued."
     },
     {
       "sentiment": "negative",
@@ -311,16 +296,36 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/bengal-cjp-protesters-father-beaten-to-death-eight-arrested-2972641-2026-08-16",
-      "headline": "Cockroach Janta Party volunteer's father beaten to death in Bengal, 8 arrestedA group of assailants attacked Sheikh Abdul Hafiz's family in Bankura after his school inspection visit, fatally injuring his father. The death triggered tension in the area, led to a murder case and resulted in eight arrests."
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-hints-at-retirement-last-year-playing-football-2972674-2026-08-16",
+      "headline": "Ronaldo hints at retirement: It will probably be my last year playing footballCristiano Ronaldo has admitted that his playing career could be entering its final season, with the Portugal captain revealing that this will \"probably\" be his last year as a professional footballer."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/ips-officer-ashutosh-mishra-mother-death-up-jewellery-missing-ambedkar-nagar-2972679-2026-08-16",
-      "headline": "IPS officer's 91-year-old mother found dead at home in UP, jewellery missingThe 91-year-old mother of IPS officer Ashutosh Mishra was found dead at her Ambedkar Nagar home. Missing jewellery and blood from her mouth have led police to examine possible foul play."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/el-nino-to-turn-monstrous-by-december-strongest-any-living-human-has-experienced-2972347-2026-08-16",
+      "headline": "El Nino will be strongest any living human has seen by DecemberScientists say the developing El Nino could peak around November and December. The build-up of ocean heat could intensify global warming and extreme weather worldwide."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/geomagnetic-storm-to-hit-earth-on-monday-it-erupted-from-the-sun-on-august-14-2972645-2026-08-16",
+      "headline": "Brace for impact: Geomagnetic storm from the Sun to hit Earth on MondayA coronal mass ejection triggered by an August 14 solar eruption is expected to brush Earth's magnetic field on Monday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/ukraine-drone-attacks-wildberries-why-russias-amazon-like-retail-giant-being-attacked-2972726-2026-08-16",
+      "headline": "Russia's richest woman built Amazon-like retail giant. Why is Ukraine attacking it?Russia said it had intercepted or neutralised 822 Ukrainian drones across 17 regions in one of Kyiv's biggest aerial attacks of the war. One of the sites hit was a huge Wildberries warehouse in the Koledino industrial area."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-extradition-bangladesh-ties-tarique-rahman-india-visit-2972495-2026-08-16",
+      "headline": "Bangladesh links Tarique Rahman's India visit to Hasina extradition demandBangladesh has said Prime Minister Tarique Rahman's proposed India visit depends on a propitious environment. Dhaka has asked New Delhi to act on Sheikh Hasina's extradition and awaits a response."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-pv-sindhu-preview-new-delhi-2972777-2026-08-17",
+      "headline": "Fitter and still hungry, PV Sindhu chases record sixth medal at home Seven years after her last World Championships medal, PV Sindhu arrives in Delhi fitter and calmer, chasing a record sixth, backed by a rebuilt sports science team and facing a draw set to test her."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-women-squads-fatima-sana-asia-cup-2026-asian-games-2972733-2026-08-16",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bangladesh-vs-australia-test-darwin-sacrifices-ebadot-hossain-taskin-ahmed-hasan-mahmud-2972445-2026-08-16",
-      "headline": "3 pacers, 3 sacrifices: The untold story behind Bangladesh's Darwin triumph Bangladesh's historic nine-wicket win over Australia in Darwin was built on more than runs and wickets, with three pacers, Taskin Ahmed, Ebadot Hossain and Hasan Mahmud making significant sacrifices to be part of the Test."
+      "headline": "3 pacers, 3 sacrifices: The untold story behind Bangladesh's Darwin triumphBangladesh's historic nine-wicket win over Australia in Darwin was built on more than runs and wickets, with three pacers, Taskin Ahmed, Ebadot Hossain and Hasan Mahmud making significant sacrifices to be part of the Test."
     },
     {
       "sentiment": "positive",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pratika-rawal-india-t20i-call-up-warwickshire-county-debut-asia-cup-2972134-2026-08-15",
       "headline": "Pratika Rawal to miss England county stint after maiden India T20I call-upPratika Rawal's maiden T20I call-up has forced her to miss her planned Warwickshire stint in the Metro Bank One-Day Cup. The India opener will now join the Women's Asia Cup squad instead of making her county debut at Edgbaston."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kl-rahul-fitness-update-sitanshu-kotak-india-vs-sri-lanka-galle-test-2972129-2026-08-15",
-      "headline": "India batting coach gives KL Rahul fitness update after cramps on Day 1KL Rahul should be fit to resume his innings on Day 2 after retiring hurt on 77 due to cramps during the first Test against Sri Lanka in Galle, India batting coach Sitanshu Kotak said."
     }
   ],
   "education": [
