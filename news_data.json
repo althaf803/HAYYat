@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/ipo/story/milky-mist-ipo-listing-share-price-debut-at-rs-165-up-18-percent-over-issue-price-2973717-2026-08-18",
+      "headline": "Milky Mist IPO shares list at Rs 165, beats GMP with 18% debut gainMilky Mist Dairy Food shares listed at Rs 165 on the BSE, 18% above the issue price. The debut beat grey market signals and handed IPO allottees an immediate gain."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/market-opening-bell-sensex-opens-250-points-lower-nifty-below-24300-it-stocks-lead-decline-infosys-hcl-2973692-2026-08-18",
       "headline": "Sensex, Nifty fall as Iran tensions push crude above $91; IT stocks dragThe BSE Sensex opened at 77,418.97, down 309.19 points from the previous close. By 9:44 am, it was down 261.04 points, or 0.34%, at 77,467.12. The index moved between a high of 77,575.21 and a low of 77,362.19."
@@ -94,18 +99,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/dhoot-transmission-share-price-listing-buy-sell-hold-after-38-percent-premium-debut-2972946-2026-08-17",
       "headline": "Dhoot Transmission lists 38% above IPO price: Should investors buy, sell or hold?Dhoot Transmission listed at nearly 38 per cent above its IPO price on Monday, shifting focus to investor strategy. Analysts favour holding for the long term while warning on valuations, customer concentration and execution risks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-proposes-new-loan-rules-what-borrowers-need-to-know-about-emis-2972929-2026-08-17",
-      "headline": "RBI proposes new loan rules: What borrowers need to know about EMIsThe proposed framework provides for a one-time exercise to move existing loans linked to internal or external benchmarks to the new framework by April 1, 2029."
     }
   ],
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/karan-aujla-adelaide-concert-fan-throws-jacket-on-stage-2973716-2026-08-18",
+      "headline": "Karan Aujla confronts fan for throwing jacket on stage during Australia concert Karan Aujla confronted a fan after a jacket was thrown on stage during his Adelaide concert. The singer later calmed the situation, offered to sign the jacket and drew praise online."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/kashmera-shah-cryptic-love-post-govinda-ssunita-ahuja-infidelity-row-2973683-2026-08-18",
-      "headline": "Kashmera Shah shares cryptic post on love amid Govinda-Ssunita 'infidelity' row Kashmera Shah shared a social media post questioning whether true love exists amid public scrutiny of Govinda and Sunita Ahuja's marriage. The post appeared as fresh comments, allegations and responses kept attention on the family's strained equation."
+      "headline": "Kashmera Shah shares cryptic post on love amid Govinda-Ssunita 'infidelity' row Kashmera Shah shared a social media post questioning whether true love exists amid public scrutiny of Govinda and Ssunita Ahuja's marriage. The post appeared as fresh comments, allegations and responses kept attention on the family's strained equation."
     },
     {
       "sentiment": "positive",
@@ -191,11 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-performs-in-pattaya-as-feud-with-wife-sunita-ahuja-escalates-komal-rani-swarnkar-2973247-2026-08-17",
       "headline": "Govinda performs at Thailand club amid cheating allegations by wife Ssunita. Video Govinda performed at a Pattaya club as his public row with Ssunita Ahuja intensified. The latest videos surfaced amid their exchange over Komal Rani Swarnkar and his new films."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jana-nayagan-ott-release-date-vijay-final-film-zee5-august-21-2973263-2026-08-17",
-      "headline": "Jana Nayagan OTT premiere: When and where to watch CM Vijay's final film Vijay's final film Jana Nayagan is set for its OTT premiere. The H Vinoth-directorial marks the Tamil Nadu Chief Minister's farewell to cinema."
     }
   ],
   "general news": [
@@ -207,7 +207,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/law-news/story/neet-protest-bihar-supreme-court-trapped-constable-fired-ak-47-into-air-2973704-2026-08-18",
-      "headline": "Bihar says trapped cop fired AK-47 during NEET protestIn its affidavit, the Bihar government denied the use of excessive force during the NEET-UG protest. It told the Supreme Court that the constable fired four AK-47 rounds in the air after getting \"trapped\" in a crowd, adding that none were hurt in the incident."
+      "headline": "Trapped by crowd, cop fired AK-47 during NEET protest: Bihar govt to SCIn its affidavit, the Bihar government denied the use of excessive force during the NEET-UG protest. It told the Supreme Court that the constable fired four AK-47 rounds in the air after getting \"trapped\" in a crowd, adding that none were hurt in the incident."
     },
     {
       "sentiment": "positive",
@@ -227,22 +227,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-test-day-4-live-score-updates-rain-shubman-gill-galle-2973666-2026-08-18",
-      "headline": "IND vs SL, 1st Test Day 4: Jaiswal falls for duck as Sri Lanka land early blowIndia (IND)vs Sri Lanka (SL) live score, 1st Test Day 4: (12/1) India lost Yashasvi Jaiswal early, but Devdutt Padikkal has responded with intent. Sri Lanka have the early edge, yet India still hold a sizeable lead and will want to build on it without giving the hosts another opening."
+      "headline": "IND vs SL, 1st Test Day 4: Rahul survives DRS scare, India steady after early blowIndia (IND)vs Sri Lanka (SL) live score, 1st Test Day 4: (49/1) India have absorbed the early setback of losing Yashasvi Jaiswal, with KL Rahul and Devdutt Padikkal settling into the second innings. Rahul's DRS reprieve adds another twist as India gradually build towards a match-shaping lead."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/jharkhand/story/jssc-cgl-cancellation-jharkhand-scraps-tdpl-exams-mahato-ends-hunger-strike-2973605-2026-08-18",
-      "headline": "Students end hunger strike after Jharkhand cancels exam, but firm on CBI probeStudent leader Devendra Mahto ended his hunger strike after Jharkhand cancelled the JSSC-CGL exam and TDPL recruitment processes. Mahto demanded a law protecting students from fraud. Sonam Wangchuk praised the students and Chief Minister Hemant Soren for accepting their demands."
+      "url": "https://www.indiatoday.in/opinion/story/india-germany-submarine-deal-why-india-must-firewall-usd-9-billion-german-submarine-deal-against-political-risk-2973462-2026-08-18",
+      "headline": "Why India needs to firewall its $9-billion German submarine dealGermany's TKMS has emerged as the preferred bidder, with the submarines to be built at Mazagon Dock in Mumbai with technology transfer. The deal comes amid an urgent need to replenish India's ageing conventional submarine fleet, with most of its SSKs having crossed 25 years of service."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/uttar-pradesh-rampur-woman-murder-husband-held-after-electrocution-over-inherited-land-dispute-2973632-2026-08-18",
-      "headline": "Woman refuses to sell land, husband kills her with electric shocks to private partsThe accused, Israr, confessed to the crime and told investigators that he was angry with his wife as she had refused to sell a piece of land that she had inherited from her parents."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/awarapan-2-has-no-great-story-or-good-performances-so-why-is-india-watching-it-2973586-2026-08-18",
-      "headline": "Awarapan 2 has no great story or good performances. So why is India watching it?Awarapan 2 is minting money despite its familiar story, limited promotions and mixed reviews. So what is pulling audiences to theatres? The answer goes beyond nostalgia and box-office numbers. It lies in the enduring Emraan Hashmi effect and the emotional connect he built with an entire generation."
+      "url": "https://www.indiatoday.in/business/story/vishal-garg-layoff-better-home-finance-ceo-ouster-daniel-lewis-reason-firing-2972910-2026-08-17",
+      "headline": "Inside CEO Vishal Garg's termination: Company lays out reasons behind firingBetter Home & Finance has removed Indian-origin founder Vishal Garg as chief executive after a board vote. Garg is contesting the decision, calling it a boardroom coup as he seeks reinstatement."
     },
     {
       "sentiment": "positive",
@@ -251,8 +246,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/india-germany-submarine-deal-why-india-must-firewall-usd-9-billion-german-submarine-deal-against-political-risk-2973462-2026-08-18",
-      "headline": "Why India needs to firewall its $9 billion German submarine dealGermany's TKMS has emerged as the preferred bidder, with the submarines to be built at Mazagon Dock in Mumbai with technology transfer. The deal comes amid an urgent need to replenish India's ageing conventional submarine fleet, with most of its SSKs having crossed 25 years of service."
+      "url": "https://www.indiatoday.in/business/story/tata-sons-board-divided-over-n-chandrasekaran-exit-succession-debate-2973658-2026-08-18",
+      "headline": "Chandrasekaran's exit splits Tata Sons board over succession next stepsN Chandrasekaran has told Tata Sons he will not seek reappointment in 2027. The move has split the board between urging him to stay and starting succession."
     },
     {
       "sentiment": "positive",
@@ -261,18 +256,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-ayush-shetty-shi-yuqi-analysis-2973626-2026-08-18",
-      "headline": "Ayush Shetty stunned the world No. 1 in Delhi. To two men, it wasn't a surpriseBWF World Championships 2026: Ayush Shetty had lost to Shi Yuqi three times, including a brutal Asian Championships final. In Delhi, the 21-year-old finally solved the World No. 1, with his coaches insisting this day was coming."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/donald-trump-2028-president-hint-cap-photo-professor-jiang-prediction-raj-shamani-podcast-2973109-2026-08-18",
       "headline": "Trump hints at 2028 with a cap. Prof Jiang's third-term prediction to come true?Will US President Donald Trump find a way back to the White House in 2028? The US Constitution says no, and Trump himself admits the law is a hurdle. Yet, he keeps dropping hints that he is keen to return to the White House. That makes Professor Jiang's prediction harder to ignore."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nalsar-convocation-row-cji-surya-kant-says-he-never-accepted-invite-2973486-2026-08-17",
-      "headline": "Never accepted convocation invite: CJI Suryakant clarifies days after NALSAR rowChief Justice of India Surya Kant said he never consented to NALSAR University's convocation invitation. His clarification cools a row that drew in students, the Bar Council of India and the Supreme Court."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/awarapan-2-has-no-great-story-or-good-performances-so-why-is-india-watching-it-2973586-2026-08-18",
+      "headline": "Awarapan 2 has no great story or good performances. So why is India watching it?Awarapan 2 is minting money despite its familiar story, limited promotions and mixed reviews. So what is pulling audiences to theatres? The answer goes beyond nostalgia and box-office numbers. It lies in the enduring Emraan Hashmi effect and the emotional connect he built with an entire generation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/jharkhand/story/jssc-cgl-cancellation-jharkhand-scraps-tdpl-exams-mahato-ends-hunger-strike-2973605-2026-08-18",
+      "headline": "Students end hunger strike after Jharkhand cancels exam, but firm on CBI probeStudent leader Devendra Mahto ended his hunger strike after Jharkhand cancelled the JSSC-CGL exam and TDPL recruitment processes. Mahto demanded a law protecting students from fraud. Sonam Wangchuk praised the students and Chief Minister Hemant Soren for accepting their demands."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/ganga-expressway-crater-heavy-rain-damages-up-corridor-four-months-after-pm-modi-launch-2973667-2026-08-18",
+      "headline": "10-metre-deep crater on Rs 36,000-crore Ganga Expressway after heavy rainHeavy rain has opened a 10-metre-deep crater on the Ganga Expressway near kilometre 421. The collapse has renewed scrutiny of the corridor's construction quality and drainage within months of its inauguration."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/uttar-pradesh-rampur-woman-murder-husband-held-after-electrocution-over-inherited-land-dispute-2973632-2026-08-18",
+      "headline": "Woman refuses to sell land, husband kills her with electric shocks to private partsThe accused, Israr, confessed to the crime and told investigators that he was angry with his wife as she had refused to sell a piece of land that she had inherited from her parents."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/features/story/ai-promised-less-work-developers-say-in-reality-it-is-forcing-them-to-work-more-2973640-2026-08-18",
+      "headline": "AI promised less work, developers say in reality it is forcing them to work moreOne of the promises of AI is that humans will need to work less and hence have more time to focus on higher-level or creative tasks. The reality, however, is different. Developers tell India Today Tech that AI has added to their workload."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-cm-vijay-online-presence-less-registration-mandatory-first-sale-plots-flats-2973663-2026-08-18",
+      "headline": "Tamil Nadu govt makes online registration mandatory for first-sale plots, flatsThe Vijay-led government in Tamil Nadu has made online and presence-less registration mandatory for the first sale of plots and flats. The move is aimed at faster processing, fewer visits to sub-registrar offices and stronger safeguards against forgery."
     },
     {
       "sentiment": "positive",
@@ -281,28 +296,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-university-law-faculty-professor-assault-shubham-singh-suspended-inquiry-2973625-2026-08-18",
-      "headline": "Caught on CCTV: Delhi University scholar waits for professor, slaps him on campusDelhi University has suspended a PhD scholar of its Faculty of Law and barred him from entering the university after he assaulted a professor inside the campus."
+      "url": "https://www.indiatoday.in/india/story/nalsar-convocation-row-cji-surya-kant-says-he-never-accepted-invite-2973486-2026-08-17",
+      "headline": "Never accepted convocation invite: CJI Suryakant clarifies days after NALSAR rowChief Justice of India Surya Kant said he never consented to NALSAR University's convocation invitation. His clarification cools a row that drew in students, the Bar Council of India and the Supreme Court."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/upsc-civil-services-prelims-2026-cat-notice-8-disputed-gs-paper-1-questions-answer-key-cse-mains-2973682-2026-08-18",
-      "headline": "Exclusive: 8 UPSC CSE Prelims 2026 questions challenged, CAT issues notice to UPSCThe CAT has asked UPSC to respond to a plea challenging eight questions in the Civil Services Preliminary Examination 2026. The dispute focuses on alleged answer key errors, missing valid options and their effect on candidates' qualifying chances."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/tata-sons-board-divided-over-n-chandrasekaran-exit-succession-debate-2973658-2026-08-18",
-      "headline": "Chandrasekaran's exit splits Tata Sons board over succession next stepsN Chandrasekaran has told Tata Sons he will not seek reappointment in 2027. The move has split the board between urging him to stay and starting succession."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-cites-indias-voter-id-rules-while-renewing-his-push-for-the-save-america-act-2973620-2026-08-18",
-      "headline": "Trump cites India's voter ID rules while renewing push for the SAVE America ActUS President Donald Trump cited India's election system and voter ID requirements while renewing his call for passage of the SAVE America Act. Trump said India's Chief Election Commissioner Gyanesh Kumar had questioned how US elections could be held without valid photo identification."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/vande-mataram-row-congress-kharge-sings-first-two-stanzas-in-goa-2973450-2026-08-17",
-      "headline": "Kharge on dais, Congress sticks to first two stanzas of Vande Mataram at Goa eventCongress sticks to two stanzas of Vande Mataram at Kharge's Goa event, defying the new law mandating its full rendition."
+      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-ayush-shetty-shi-yuqi-analysis-2973626-2026-08-18",
+      "headline": "Ayush Shetty stunned the world No. 1 in Delhi. To two men, it wasn't a surpriseBWF World Championships 2026: Ayush Shetty had lost to Shi Yuqi three times, including a brutal Asian Championships final. In Delhi, the 21-year-old finally solved the World No. 1, with his coaches insisting this day was coming."
     },
     {
       "sentiment": "positive",
@@ -311,13 +311,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/ryanair-malta-to-birmingham-flight-delay-no-ac-cabin-passengers-fainted-2973660-2026-08-18",
-      "headline": "No AC, Ryanair passengers strip, vomit, collapse as aircraft turns air fryerPassengers on a Ryanair flight from Malta to the UK said they were stuck in a hot cabin for more than an hour without air conditioning. One flyer claimed that a few people on board passed out due to the sweltering heat."
+      "url": "https://www.indiatoday.in/science/story/monsoon-to-begin-its-exit-rain-deficit-at-13-hopes-to-shrink-the-gap-fading-2972930-2026-08-17",
+      "headline": "Monsoon to begin exit: Dry air taking control, rain deficit hangs at 13%There have been early signs of the southwest monsoon's retreat as dry winds enter northwest India. With rainfall still 13% below normal, any revival now hinges on new Bay of Bengal systems."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/monsoon-to-begin-its-exit-rain-deficit-at-13-hopes-to-shrink-the-gap-fading-2972930-2026-08-17",
-      "headline": "Monsoon to begin exit: Dry air taking control, rain deficit hangs at 13%There have been early signs of the southwest monsoon's retreat as dry winds enter northwest India. With rainfall still 13% below normal, any revival now hinges on new Bay of Bengal systems."
+      "url": "https://www.indiatoday.in/india/story/himachal-pradesh-bureaucracy-cut-sukhvinder-sukhu-plans-ias-ifs-ips-cadre-reduction-2973686-2026-08-18",
+      "headline": "Himachal may cut IAS, IFS posts in big move; Chief Minister says officers sitting idleHimachal Pradesh is planning to cut sanctioned IAS, IFS and IPS posts after Chief Minister Sukhvinder Singh Sukhu said several officers lacked enough work. Sukhu said the move will trim expenditure, speed up file clearances and align staffing with actual needs."
     }
   ],
   "sports": [
@@ -329,7 +329,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-test-day-4-live-score-updates-rain-shubman-gill-galle-2973666-2026-08-18",
-      "headline": "IND vs SL, 1st Test Day 4: Jaiswal falls for duck as Sri Lanka land early blow India (IND)vs Sri Lanka (SL) live score, 1st Test Day 4: India are back at the crease with Yashasvi Jaiswal and KL Rahul opening the second innings. Sri Lanka need early wickets, while India will be weighing runs against the time and weather still available."
+      "headline": "IND vs SL, 1st Test Day 4: Rahul survives DRS scare, India steady after early blow India (IND)vs Sri Lanka (SL) live score, 1st Test Day 4: (49/1) India have absorbed the early setback of losing Yashasvi Jaiswal, with KL Rahul and Devdutt Padikkal settling into the second innings. Rahul's DRS reprieve adds another twist as India gradually build towards a match-shaping lead."
     },
     {
       "sentiment": "positive",
@@ -567,6 +567,11 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/20220926-education-kota-factory-season-2-2000662-2022-09-16",
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
+      "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
       "sentiment": "positive",
