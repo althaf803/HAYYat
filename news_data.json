@@ -103,6 +103,11 @@
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/mini-mathur-says-she-lost-indian-idol-5-hosting-job-after-revealing-pregnancy-2975356-2026-08-20",
+      "headline": "Mini Mathur says she lost Indian Idol 5 hosting job after revealing pregnancy Mini Mathur said she was dropped from Indian Idol Season 5 after telling the team she was pregnant with her second child. She said the decision left her feeling let down and later led her to decline a return for Season 6."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/bollywood/story/haiwaan-song-mere-hero-hai-woh-brings-out-saif-ali-khans-softer-side-2975302-2026-08-20",
       "headline": "Haiwaan song Mere Hero Hai Woh brings out Saif Ali Khan's softer side The first song from Haiwaan, titled Mere Hero Hai Woh, featuring actor Saif Ali Khan, focusses on an emotional narrative. Saif plays a visually challenged character in the upcoming film directed by Priyadarshan."
@@ -191,14 +196,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/amid-toxic-buzz-kiara-advani-says-growth-means-saying-yes-to-what-scares-you-2974789-2026-08-19",
       "headline": "Amid Toxic buzz, Kiara Advani says growth means saying yes to 'what scares you' Actor Kiara Advani revealed that playing Nadia in Toxic meant saying yes to things that scare her, addressing the online response to the film's trailer and the song Tabaahi. The statement follows co-actor Yash's recent comments on Aap Ki Adalat regarding their on-screen sequence ahead of the film's August 26 release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/hong-min-gi-dating-violence-allegations-fable-company-response-details-2974812-2026-08-19",
-      "headline": "K-drama actor Hong Min-gi faces dating violence allegations. What we know so far A woman claiming to be K-drama actor Hong Min-gi's former girlfriend has accused him of assault, threats and other misconduct. The allegations remain unverified, and Fable Company says it is preparing an official response."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-warns-countries-supporting-iran-of-tremendous-economic-consequences-2975352-2026-08-20",
+      "headline": "Trump warns countries supporting Iran of tremendous economic consequencesHe described the measures as \"economic warfare and isolation on an unprecedented scale\" and called on US allies to join Washington in isolating Iran."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/vande-mataram-row-congress-reaffirms-1937-stand-first-two-stanzas-2975101-2026-08-19",
@@ -211,8 +216,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/west-bengal-bar-council-election-results-tmc-trinamool-wins-15-seats-after-assembly-setback-2974800-2026-08-19",
+      "headline": "Amid setbacks, TMC sweeps Bengal Bar Council polls, BJP manages just 3 seatsFor Mamata Banerjee-led TMC, the Bar Council verdict is more than just a victory in a professional body, as it comes at a politically difficult juncture for the party as it seeks to rebuild after a series of setbacks."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/tourists-walk-into-dehraduns-robbers-cave-with-boom-box-dance-to-haryanvi-songs-2974732-2026-08-19",
+      "headline": "Tourists walk into Dehradun's Robber's Cave with boom box, dance to Haryanvi songsA viral video showed a group of men dancing through Dehradun's Robber's Cave with a boom box playing a Haryanvi song. The clip triggered criticism over tourist etiquette, loud music and behaviour at public attractions."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/us-green-card-public-charge-rule-raises-scrutiny-for-indian-applicants-ptag-2975063-2026-08-19",
       "headline": "US expands green card 'public charge' test, putting Indians under scrutinyThe Trump administration has expanded the US public charge rule for green card applicants. The change gives officers wider discretion and could affect Indian applicants seeking permanent residency."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/india-weather-forecast-august-20-imd-heavy-rain-delhi-ncr-low-pressure-system-2975017-2026-08-19",
+      "headline": "Thursday to be wet: Moving low-pressure system to bring monsoon rainA weather system moving across central India is keeping the monsoon active, with several regions facing another day of intense rainfall. Read where all it will rain on August 20."
     },
     {
       "sentiment": "negative",
@@ -221,8 +241,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/tourists-walk-into-dehraduns-robbers-cave-with-boom-box-dance-to-haryanvi-songs-2974732-2026-08-19",
-      "headline": "Tourists walk into Dehradun's Robber's Cave with boom box, dance to Haryanvi songsA viral video showed a group of men dancing through Dehradun's Robber's Cave with a boom box playing a Haryanvi song. The clip triggered criticism over tourist etiquette, loud music and behaviour at public attractions."
+      "url": "https://www.indiatoday.in/trending-news/story/omar-abdullah-reacts-to-kargil-tourist-old-we-are-gen-z-video-after-it-goes-viral-2974971-2026-08-19",
+      "headline": "Omar Abdullah reacts to tourist's old 'We are Gen Z' video after it goes viralOmar Abdullah has reacted to an old video showing a tourist confronting security personnel after a long halt at a Dras checkpoint."
     },
     {
       "sentiment": "positive",
@@ -241,8 +261,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/omar-abdullah-reacts-to-kargil-tourist-old-we-are-gen-z-video-after-it-goes-viral-2974971-2026-08-19",
-      "headline": "Omar Abdullah reacts to tourist's old 'We are Gen Z' video after it goes viralOmar Abdullah has reacted to an old video showing a tourist confronting security personnel after a long halt at a Dras checkpoint."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-baba-ramdev-row-supreme-court-generation-z-remarks-2974989-2026-08-19",
+      "headline": "Don't day dream: Kangana hits back at Baba Ramdev over Gen Z remarks rowKangana Ranaut hit back at Baba Ramdev after he criticised her remarks on Gen Z and called her comments a sign of a corrupted mind. She also referred to the Supreme Court's 2024 action against Ramdev and Patanjali over misleading advertisements."
     },
     {
       "sentiment": "negative",
@@ -261,8 +281,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-baba-ramdev-row-supreme-court-generation-z-remarks-2974989-2026-08-19",
-      "headline": "Don't day dream: Kangana hits back at Baba Ramdev over Gen Z remarks rowKangana Ranaut hit back at Baba Ramdev after he criticised her remarks on Gen Z and called her comments a sign of a corrupted mind. She also referred to the Supreme Court's 2024 action against Ramdev and Patanjali over misleading advertisements."
+      "url": "https://www.indiatoday.in/sports/badminton/story/lakshya-sen-loses-to-garret-tan-as-pv-sindhu-and-ayush-shetty-reach-bwf-worlds-pre-quarters-2975168-2026-08-19",
+      "headline": "Lakshya falls to World No. 92, Ayush and Sindhu march into pre-quartersBWF World Championships: Lakshya Sen suffered a shock second-round exit to World No. 92 Garret Tan, while Ayush Shetty and PV Sindhu marched into the pre-quarters on Wednesday. Satwik-Chirag advanced without hitting a shuttle after receiving a walkover."
     },
     {
       "sentiment": "negative",
@@ -275,19 +295,14 @@
       "headline": "Pak TikToker with 1.3M followers shot dead; 5th killing of woman influencer in a yearPakistani influencer Shamso Bibi, who had over 1.3 million followers on TikTok, was shot dead in Rawalpindi district's Taxila city on the country's Independence Day while she was travelling with her siblings. Her family has alleged that a financial dispute was behind her murder, but her killing comes amid rising violence against women influencers in Pakistan."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/india-weather-forecast-august-20-imd-heavy-rain-delhi-ncr-low-pressure-system-2975017-2026-08-19",
-      "headline": "Thursday to be wet: Moving low-pressure system to bring monsoon rainA weather system moving across central India is keeping the monsoon active, with several regions facing another day of intense rainfall. Read where all it will rain on August 20."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/lakshya-sen-loses-to-garret-tan-as-pv-sindhu-and-ayush-shetty-reach-bwf-worlds-pre-quarters-2975168-2026-08-19",
-      "headline": "Lakshya falls to World No. 92, Ayush and Sindhu march into pre-quartersBWF World Championships: Lakshya Sen suffered a shock second-round exit to World No. 92 Garret Tan, while Ayush Shetty and PV Sindhu marched into the pre-quarters on Wednesday. Satwik-Chirag advanced without hitting a shuttle after receiving a walkover."
-    },
-    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-luxury-car-theft-stolen-toyota-fortuner-recovered-rajasthan-two-arrested-2974852-2026-08-19",
       "headline": "Luxury cars stolen across India using duplicate keys, sold in Rajasthan; 2 arrestedBengaluru City Police arrested two people for allegedly stealing luxury cars using duplicate keys and selling them in Rajasthan. A stolen Rs 35-lakh Toyota Fortuner was recovered from Barmer. Police said the accused had been involved in 21 cases registered across Bengaluru, Hyderabad, Rajasthan and Tamil Nadu."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/kala-hiran-producer-amit-jani-approaches-supreme-court-over-delhi-high-court-order-2975097-2026-08-19",
+      "headline": "Kala Hiran producer approaches Supreme Court in Salman's personality rights caseProducer Amit Jani has approached the Supreme Court against a Delhi High Court order concerning his film Kala Hiran: The Battle for Legacy. The dispute turns on allegations that the film's promotional material commercially exploits Salman Khan's personality rights without authorisation."
     },
     {
       "sentiment": "positive",
@@ -301,23 +316,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/kala-hiran-producer-amit-jani-approaches-supreme-court-over-delhi-high-court-order-2975097-2026-08-19",
-      "headline": "Kala Hiran producer approaches Supreme Court in Salman's personality rights caseProducer Amit Jani has approached the Supreme Court against a Delhi High Court order concerning his film Kala Hiran: The Battle for Legacy. The dispute turns on allegations that the film's promotional material commercially exploits Salman Khan's personality rights without authorisation."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/bengaluru-footpath-encroachment-clearance-august-30-deadline-waste-abandoned-vehicles-ptag-2974877-2026-08-19",
       "headline": "Bengaluru footpath encroachments to be cleared by August-end, says ministerKrishna Byre Gowda has ordered officials to finish clearing footpath encroachments, waste and abandoned vehicles by August 30. The directive tightens enforcement against repeat violations and puts accountability on civic officials for lasting results."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-summons-us-envoy-over-sergio-gor-jammu-and-kashmir-india-remark-2975265-2026-08-19",
-      "headline": "Pakistan summons US envoy over Sergio Gor's 'J&K important part of India' remarkUS Ambassador to India Sergio Gor called Jammu and Kashmir an important part of India during his first Srinagar visit. Pakistan responded by summoning the US Charg\u00e9 d'Affaires and said the remark departed from Washington's stated position."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/telangana/story/telangana-school-principal-murder-former-students-roopa-reddy-cash-theft-2975246-2026-08-19",
-      "headline": "Class 10 students stab Telangana school principal 27 times for money; detainedTelangana police alleged that two minor former students killed school principal Roopa Reddy at her home in Nalgonda for cash. Investigators tracked them through CCTV footage, her final \"Babu\" clue and bloodstained currency notes recovered from one of the accused."
     }
   ],
   "sports": [
