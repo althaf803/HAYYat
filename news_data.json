@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/companies/story/moderna-melanoma-vaccine-trial-merck-stock-surge-mrna-cancer-treatment-2975488-2026-08-20",
+      "headline": "From Covid vaccine to cancer breakthrough, Moderna's 177% surge explainedModerna's shares soared during the Covid vaccine boom before crashing as demand faded. A cancer breakthrough has now triggered the company's biggest-ever one-day gain, with the stock jumping 177%. Now, investors are asking whether cancer could give Moderna the next big growth story it has been searching for."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-open-higher-infosys-tcs-hdfc-bank-lead-gains-2975468-2026-08-20",
       "headline": "Sensex jumps over 550 points at open, Nifty above 24,200 as IT stocks leadThe BSE Sensex rose 554.88 points, or 0.72%, to 77,464.56 at around 9:36 am. The Nifty 50 gained 127.30 points, or 0.53%, to 24,205.60, after touching an early high of 24,225.45."
     },
@@ -94,14 +99,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/public-sector-banks-gen-z-outreach-sitharaman-urges-govt-banks-become-cool-coupons-vouchers-2974566-2026-08-19",
       "headline": "Make banking cool: Sitharaman wants state-run banks to crack the Gen Z codeFinance Minister Nirmala Sitharaman urged PSBs to shed their \"government bank\" image and become \"cool\" by offering personalised services, youth-focused perks and dedicated banking support."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/loan-recovery-harassment-india-borrowers-report-threats-workplace-visits-300-calls-day-2974561-2026-08-19",
-      "headline": "300 calls a day, threats, home visits: When loan recovery turns into harassmentA missed EMI can lead to more than a payment reminder. Borrowers describe relentless recovery calls, threats, abusive language and agents visiting their homes and workplaces, sometimes contacting relatives, bosses and neighbours. Their accounts, shared with India Today Digital, show how loan recovery can cross the line into harassment. Their names have been changed to protect their identities."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/operation-safed-sagar-raju-srivastava-tribute-every-episode-2975496-2026-08-20",
+      "headline": "Why Operation Safed Sagar ends every episode with a Raju Srivastava tribute Every episode of Operation Safed Sagar ends with a thank-you note to Raju Srivastava. The tribute reflects his role in backing Kushal Srivastava and the family's journey with the series."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rajpal-yadav-cheque-bounce-case-money-cannot-define-cinema-journey-2975475-2026-08-20",
+      "headline": "No one can buy me: Rajpal Yadav says money can't define his 26-year journey Rajpal Yadav said his financial and legal troubles do not define him as an artist. He said his bond with cinema and theatre remains unchanged despite the dispute."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/anjali-arora-sita-vfx-criticism-mahakavya-shri-ramayan-katha-teaser-respect-adipurush-2975433-2026-08-20",
@@ -186,19 +196,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/akshaye-khanna-looks-unrecognisable-as-shukracharya-in-mahakali-first-glimpse-out-2974999-2026-08-19",
       "headline": "Akshaye Khanna looks unrecognisable as Shukracharya in Mahakali. First glimpse out Akshaye Khanna's look as Shukracharya from Mahakali sets has been unveiled. The reveal positions the film as the next chapter in Prasanth Varma's cinematic universe following Hanu-Man (2024)."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-baba-ramdev-row-supreme-court-generation-z-remarks-2974989-2026-08-19",
-      "headline": "Don't day dream: Kangana hits back at Baba Ramdev over Gen Z remarks row Kangana Ranaut responded to Baba Ramdev's criticism of her remarks on Gen Z, after he described her comments as a reflection of a \"corrupted mind\". Hitting back, the actor-politician invoked the Supreme Court's 2024 action against Ramdev and Patanjali in the misleading advertisements case."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/hayden-panettiere-death-police-report-shows-on-and-off-boyfriend-present-at-scene-2974888-2026-08-19",
-      "headline": "Hayden Panettiere death: Police report shows on-and-off boyfriend present at scene A police report reveals Brian Hickerson and his brother were present at Hayden Panettiere's South Carolina apartment when emergency services arrived. With an official cause of death yet to be established, authorities confirm the investigation into the actor's sudden death remains ongoing."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/moderna-merck-mrna-cancer-vaccine-cuts-melanoma-recurrence-late-stage-trial-2975465-2026-08-20",
+      "headline": "Moderna cancer vaccine steps closer to clinic use after late-stage trial milestoneModerna and Merck said their personalised mRNA cancer vaccine cut melanoma recurrence and spread in a late-stage trial. The result marks a significant step for mRNA-based cancer treatment and sparked a sharp market reaction."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-security-barricades-outside-pakistani-high-commission-removed-in-tit-for-tat-move-2975472-2026-08-20",
+      "headline": "Tit-for-tat bulldozer action outside Pak High Commission in Delhi, barricades razedAuthorities demolished structures and barricades outside the Pakistan High Commission in Delhi after finding them beyond the approved boundary. The tit-for-tat move came days after Pakistan removed security barriers outside the Indian High Commission in Islamabad."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/iit-madras-medical-school-doctors-mbbs-degrees-professor-kamakoti-2975359-2026-08-20",
@@ -211,18 +221,28 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-manav-suthar-classical-spin-galle-test-2975043-2026-08-20",
+      "headline": "Manav Suthar reminded India what classical spin looks likeManav Suthar's 10-wicket haul in Galle showcased the qualities of classical Test spin, with the young left-armer using drift, overspin, bounce, pace and subtle variations to dismantle Sri Lanka"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/telangana/story/telangana-school-principal-murder-former-students-roopa-reddy-cash-theft-2975246-2026-08-19",
+      "headline": "Class 10 students stab Telangana school principal 27 times for money; detainedTelangana police alleged that two minor former students killed school principal Roopa Reddy at her home in Nalgonda for cash. Investigators tracked them through CCTV footage, her final \"Babu\" clue and bloodstained currency notes recovered from one of the accused."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/congress-caste-question-census-2027-open-ended-column-row-jairam-ramesh-obc-mandal-army-2974706-2026-08-20",
+      "headline": "Congress casts a caste shadow on Census 2027. Did Centre make a U-turn?The Congress has launched an attack on the BJP-led central government, alleging it was trying to undercount the number of the OBC population. It is trying to corner the NDA government through the latter's argument on the validity of the 2011 caste census. SC and OBC groups have raised concerns too."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/companies/story/moderna-cancer-vaccine-trial-shares-jump-177-after-melanoma-breakthrough-2975432-2026-08-20",
       "headline": "Moderna shares skyrocket 177% after cancer vaccine breakthroughModerna and Merck said their experimental mRNA cancer treatment met goals in a late-stage melanoma trial. The result reduced the risk of recurrence or spread versus Keytruda alone and lifted Moderna shares sharply."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/congress-caste-question-census-2027-open-ended-column-row-jairam-ramesh-obc-mandal-army-2974706-2026-08-20",
-      "headline": "Conspiracy against OBCs: Why Congress is on warpath over caste census 2027The Congress has launched an attack on the BJP-led central government, alleging it was trying to undercount the number of the OBC population. It is trying to corner the NDA government through the latter's argument on the validity of the 2011 caste census. SC and OBC groups have raised concerns too."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-garret-tan-profile-american-badminton-lakshya-sen-2975391-2026-08-20",
-      "headline": "This 18-year-old came to BWF Worlds with a Friday return ticket. Then he beat LakshyaGarret Tan arrived in Delhi as an 18-year-old American ranked 92nd in the world, with little more than a first World Championships experience in mind. He left Lakshya Sen stunned, his return ticket and plans back home suddenly up in the air."
+      "url": "https://www.indiatoday.in/trending-news/story/tourists-walk-into-dehraduns-robbers-cave-with-boom-box-dance-to-haryanvi-songs-2974732-2026-08-19",
+      "headline": "Tourists walk into Dehradun's Robber's Cave with boom box, dance to Haryanvi songsA video showed a group of men dancing through Dehradun's Robber's Cave with a boom box playing a Haryanvi song."
     },
     {
       "sentiment": "negative",
@@ -235,14 +255,24 @@
       "headline": "Sergio Gor in Ladakh after J&K visit: Signal to China?Sergio Gor has become the first US ambassador to visit Jammu and Kashmir in more than six years. The visit to the politically sensitive Union Territory is an important signal from Washington."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-secret-hormuz-oil-shipping-corridor-iran-war-stalemate-axios-trump-threats-2975385-2026-08-20",
-      "headline": "US opens secret oil shipping corridor through Hormuz amid Iran stalemate: ReportThe US military has secretly established an oil shipping corridor through the Strait of Hormuz amid the Iran war stalemate, Axios reported, citing two US officials. The operation has been running for weeks, with 15-20 tankers crossing the strait each night off Oman's coast."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/science/story/india-weather-forecast-august-20-imd-heavy-rain-delhi-ncr-low-pressure-system-2975017-2026-08-19",
+      "headline": "Thursday to be wet: Moving low-pressure system to bring monsoon rainA weather system moving across central India is keeping the monsoon active, with several regions facing another day of intense rainfall. Read where all it will rain on August 20."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/tourists-walk-into-dehraduns-robbers-cave-with-boom-box-dance-to-haryanvi-songs-2974732-2026-08-19",
-      "headline": "Tourists walk into Dehradun's Robber's Cave with boom box, dance to Haryanvi songsA video showed a group of men dancing through Dehradun's Robber's Cave with a boom box playing a Haryanvi song."
+      "url": "https://www.indiatoday.in/lifestyle/travel/story/attaining-moksha-but-make-it-premium-2975376-2026-08-20",
+      "headline": "Attaining moksha, but make it premiumFrom Char Dham helicopter journeys to private Ganga Aarti and exclusive puja experiences, spirituality and pilgrimage now come soaked in luxury."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-garret-tan-profile-american-badminton-lakshya-sen-2975391-2026-08-20",
+      "headline": "This 18-year-old came to BWF Worlds with a Friday return ticket. Then he beat LakshyaGarret Tan arrived in Delhi as an 18-year-old American ranked 92nd in the world, with little more than a first World Championships experience in mind. He left Lakshya Sen stunned, his return ticket and plans back home suddenly up in the air."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-secret-hormuz-oil-shipping-corridor-iran-war-stalemate-axios-trump-threats-2975385-2026-08-20",
+      "headline": "US opens secret oil shipping corridor through Hormuz amid Iran stalemate: ReportThe US military has secretly established an oil shipping corridor through the Strait of Hormuz amid the Iran war stalemate, Axios reported, citing two US officials. The operation has been running for weeks, with 15-20 tankers crossing the strait each night off Oman's coast."
     },
     {
       "sentiment": "positive",
@@ -251,18 +281,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-security-barricades-outside-pakistani-high-commission-removed-in-tit-for-tat-move-2975472-2026-08-20",
-      "headline": "Barricades outside Pak High Commission in Delhi removed in tit-for-tat moveAuthorities demolished structures and barricades outside the Pakistan High Commission in Delhi after finding them beyond the approved boundary. The move came days after Pakistan removed security barriers outside the Indian High Commission in Islamabad."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/telangana/story/telangana-school-principal-murder-former-students-roopa-reddy-cash-theft-2975246-2026-08-19",
-      "headline": "Class 10 students stab Telangana school principal 27 times for money; detainedTelangana police alleged that two minor former students killed school principal Roopa Reddy at her home in Nalgonda for cash. Investigators tracked them through CCTV footage, her final \"Babu\" clue and bloodstained currency notes recovered from one of the accused."
+      "url": "https://www.indiatoday.in/india/story/meghalaya-ksu-rally-violence-shillong-three-leaders-booked-vandalism-vehicles-torched-2975364-2026-08-20",
+      "headline": "Arson, assault, vandalism rock Shillong as students' rally turns violentWidespread vandalism was witnessed across Shillong, with at least 31 vehicles damaged, two government vehicles set ablaze, people assaulted and statues of Swami Vivekananda and Netaji Subhas Chandra Bose damaged."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/i-am-a-fertility-specialist-being-healthy-doesnt-mean-you-can-conceive-at-any-age-2975300-2026-08-20",
-      "headline": "I am a fertility specialist. Being healthy doesn't mean you can conceive at any ageRegular periods, a healthy lifestyle and normal health reports do not stop the biological ageing of the ovaries. As a fertility specialist, this is one of the most important realities I explain to women planning pregnancy later in life."
+      "url": "https://www.indiatoday.in/world/story/prince-harry-meghan-plan-to-move-back-to-uk-after-six-years-in-us-2975357-2026-08-20",
+      "headline": "Prince Harry, Meghan to return to UK after 6 years, won't resume royal dutiesPrince Harry and Meghan Markle will return to the UK from the US this month after six years in California, but they will not resume official royal duties. The Sussexes are expected to stay in the UK for an extended period, with Prince Archie and Princess Lilibet starting school there in September."
     },
     {
       "sentiment": "positive",
@@ -271,23 +296,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/moderna-merck-mrna-cancer-vaccine-cuts-melanoma-recurrence-late-stage-trial-2975465-2026-08-20",
-      "headline": "Personalised mRNA cancer vaccine cuts melanoma recurrence risk by 49%Moderna and Merck said their personalised mRNA cancer vaccine cut melanoma recurrence and spread in a late-stage trial. The result marks a significant step for mRNA-based cancer treatment and sparked a sharp market reaction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/prince-harry-meghan-plan-to-move-back-to-uk-after-six-years-in-us-2975357-2026-08-20",
-      "headline": "Prince Harry, Meghan to return to UK after 6 years, won't resume royal dutiesPrince Harry and Meghan Markle will return to the UK from the US this month after six years in California, but they will not resume official royal duties. The Sussexes are expected to stay in the UK for an extended period, with Prince Archie and Princess Lilibet starting school there in September."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/meghalaya-ksu-rally-violence-shillong-three-leaders-booked-vandalism-vehicles-torched-2975364-2026-08-20",
-      "headline": "Arson, assault, vandalism rock Shillong as students' rally turns violentWidespread vandalism was witnessed across Shillong, with at least 31 vehicles damaged, two government vehicles set ablaze, people assaulted and statues of Swami Vivekananda and Netaji Subhas Chandra Bose damaged."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/cockroach-janta-party-bar-council-manan-kumar-mishra-nalsar-row-cjp-protest-bci-resignation-demand-2975392-2026-08-20",
       "headline": "Legal cockroaches unite: CJP joins protest seeking BCI chief's exit over NALSAR rowThe All India Young Advocates Association has called a protest against BCI Chairman Manan Kumar Mishra, with CJP spokesperson Saurav Das backing the demonstration and supporting the demand for his resignation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/i-am-a-fertility-specialist-being-healthy-doesnt-mean-you-can-conceive-at-any-age-2975300-2026-08-20",
+      "headline": "I am a fertility specialist. Being healthy doesn't mean you can conceive at any ageRegular periods, a healthy lifestyle and normal health reports do not stop the biological ageing of the ovaries. As a fertility specialist, this is one of the most important realities I explain to women planning pregnancy later in life."
     },
     {
       "sentiment": "positive",
@@ -301,26 +316,21 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/travel/story/attaining-moksha-but-make-it-premium-2975376-2026-08-20",
-      "headline": "Attaining moksha, but make it premiumFrom Char Dham helicopter journeys to private Ganga Aarti and exclusive puja experiences, spirituality and pilgrimage now come soaked in luxury."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/west-bengal-bar-council-election-results-tmc-trinamool-wins-15-seats-after-assembly-setback-2974800-2026-08-19",
       "headline": "Amid setbacks, TMC sweeps Bengal Bar Council polls, BJP manages just 3 seatsFor Mamata Banerjee-led TMC, the Bar Council verdict is more than just a victory in a professional body, as it comes at a politically difficult juncture for the party as it seeks to rebuild after a series of setbacks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-luxury-car-theft-stolen-toyota-fortuner-recovered-rajasthan-two-arrested-2974852-2026-08-19",
-      "headline": "Luxury cars stolen across India using duplicate keys, sold in Rajasthan; 2 arrestedTwo people have been arrested by Bengaluru Police for allegedly stealing luxury cars using duplicate keys and selling them in Rajasthan. A stolen Toyota Fortuner, worth Rs 35 lakh, was recovered from Barmer. The accused were involved in 21 cases registered across Bengaluru, Hyderabad, Rajasthan and Tamil Nadu, the police said."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-baba-ramdev-row-supreme-court-generation-z-remarks-2974989-2026-08-19",
-      "headline": "Don't day dream: Kangana hits back at Baba Ramdev over Gen Z remarks rowKangana Ranaut responded to Baba Ramdev's criticism of her remarks on Gen Z, after he described her comments as a reflection of a \"corrupted mind\". Hitting back, the actor-politician invoked the Supreme Court's 2024 action against Ramdev and Patanjali in the misleading advertisements case."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/bwf-world-championships-india-schedule-pv-sindhu-ayush-shetty-satwik-chirag-2975506-2026-08-20",
+      "headline": "Badminton World Championships: India stars set for tricky games in Round of 16 BWF World Championships: India are set for some really tricky games in the Badminton World Championships on August 20. Ayush Shetty, PV Sindhu face their toughest opponents yet, while Satwiksairaj Rankireddy and Chirag Shetty play their first game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-manav-suthar-classical-spin-galle-test-2975043-2026-08-20",
+      "headline": "Manav Suthar reminded India what classical spin looks like Manav Suthar's 10-wicket haul in Galle showcased the qualities of classical Test spin, with the young left-armer using drift, overspin, bounce, pace and subtle variations to dismantle Sri Lanka"
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-pakistan-ollie-robinson-josh-tongue-split-ball-after-twin-five-fors-2975461-2026-08-20",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/lakshya-sen-garret-tan-vimal-kumar-no-excuse-world-championships-loss-2975288-2026-08-19",
-      "headline": "Lakshya Sen was very ordinary, no excuse for his loss to Garret Tan: Coach Garret Tan produced the biggest win of his young career, stunning Lakshya Sen in three games at the Delhi World Championships on Wednesday. But coach Vimal Kumar felt the Indian was passive, error-prone and far below his best."
+      "headline": "Lakshya Sen was very ordinary, no excuse for his loss to Garret Tan: CoachGarret Tan produced the biggest win of his young career, stunning Lakshya Sen in three games at the Delhi World Championships on Wednesday. But coach Vimal Kumar felt the Indian was passive, error-prone and far below his best."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/saransh-jain-likely-india-debut-vs-sri-lanka-colombo-test-2975261-2026-08-19",
-      "headline": "SL vs IND: Saransh Jain likely to make India debut in Colombo Test Saransh Jain is on the verge of making his India debut in the second Test against Sri Lanka in Colombo, with the Madhya Pradesh all-rounder emerging as a strong contender for a place in the playing XI."
+      "headline": "SL vs IND: Saransh Jain likely to make India debut in Colombo TestSaransh Jain is on the verge of making his India debut in the second Test against Sri Lanka in Colombo, with the Madhya Pradesh all-rounder emerging as a strong contender for a place in the playing XI."
     },
     {
       "sentiment": "positive",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/badminton-world-championships-ashith-surya-amrutha-pramuthesh-journey-heartbreak-2974538-2026-08-19",
       "headline": "1,800km trip, 30-point heartbreak. But, journey goes on for Ashith and AmruthaThey came to Delhi as reserves, leaving a tournament midway and travelling 1,800km for a World Championships debut. Seventy-one minutes later, the dream was over, but perhaps something bigger had begun for India's mixed doubles pair of Ashith Surya and Amrutha Pramuthesh."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-test-day-5-live-score-updates-galle-rain-jadeja-suthar-2974531-2026-08-19",
-      "headline": "1st Test Day 5 Highlights: Suthar's 10 wicket haul sees India win by 165 runsIndia (IND) vs Sri Lanka (SL) Highlights, 1st Test Day 5: India sealed a dramatic Test victory before rain arrived, with a dominant final-day performance ending Sri Lanka's resistance and giving the visitors a memorable win in their 600th Test."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/india-vs-pakistan-hockey-world-cup-2026-preview-handshake-livestream-2974469-2026-08-19",
-      "headline": "Handshake or not, India face Pakistan at World Cup in a do-or-die situationIndia meet Pakistan in a must-win Hockey World Cup clash with even the pre-match handshake under watch. Beyond the symbolism, the result will decide knockout hopes and test India's tactical nerve."
     }
   ],
   "education": [
@@ -562,6 +562,11 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/20220926-education-kota-factory-season-2-2000662-2022-09-16",
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
+      "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
       "sentiment": "positive",
