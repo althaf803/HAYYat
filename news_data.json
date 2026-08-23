@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/yeh-rishta-kya-kehlata-hai-mohsin-khan-gets-engaged-to-longtime-partner-tamanna-2977935-2026-08-23",
+      "headline": "Yeh Rishta Kya Kehlata Hai's Mohsin Khan gets engaged to longtime partner Tamanna Actor Mohsin Khan announced his engagement to longtime partner Tamanna with photos from an intimate ceremony. His heartfelt note and congratulatory messages from television colleagues drew attention online."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/story/salman-khan-sanjay-dutt-7-dogs-directors-film-school-bollywood-experience-2977911-2026-08-23",
       "headline": "Can never be enough of Salman Khan, Sanjay Dutt: 7 Dogs directors on stars' cameos Directors Adil El Arbi and Bilall Fallah said working with Salman Khan and Sanjay Dutt on 7 Dogs introduced them to contemporary Indian cinema. The directors said the Mumbai shoot, 360-degree action sequence and fan frenzy deepened their interest in making a project in India."
     },
@@ -191,23 +196,38 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/conan-obrien-tries-to-crack-bollywood-leaves-ali-fazal-richa-chadha-stunned-2977254-2026-08-22",
       "headline": "Conan O'Brien tries to crack Bollywood, leaves Ali Fazal-Richa Chadha stunned Conan O'Brien tried to convince Richa Chadha and Ali Fazal that he could be a Bollywood star. His claim that he could not speak Hindi but could \"sing Hindi\" became the promo's standout gag."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/michael-wright-dies-at-70-five-heartbeats-actor-eddie-king-jr-2977263-2026-08-22",
-      "headline": "Michael Wright, The Five Heartbeats actor, dies at 70 Michael Wright, best known as Eddie King Jr in The Five Heartbeats, has died at 70. His death marks the loss of an actor remembered for Eddie King Jr and a career across film and television."
     }
   ],
   "general news": [
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/red-suitcase-to-biryani-vessel-body-parts-on-train-lead-cops-to-chennai-home-2977923-2026-08-23",
-      "headline": "Red suitcase to biryani vessel: Body parts on train lead cops to Chennai homePolice probing a woman's body parts found in a red suitcase on a train in Agra on August 6 have reached a rented Chennai house belonging to the accused. CCTV footage, railway records and forensic tests are key to identifying the victim and the two suspects."
+      "headline": "In body parts on train case, cops follow CCTV trail to Chennai house of horrorsPolice probing a woman's body parts found in a red suitcase on a train in Agra on August 6 have reached a rented Chennai house belonging to the accused. CCTV footage, railway records and forensic tests are key to identifying the victim and the two suspects."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/jaish-e-mohammed-bahawalpur-base-rebuilt-15-months-after-operation-sindoor-india-masood-azhar-2977961-2026-08-23",
+      "headline": "15 months on, Jaish rebuilds Bahawalpur base hit by India during Op SindoorThe reconstruction of Jaish-e-Mohammed's (JeM) Markaz Subhan Allah headquarters in Pakistan's Bahawalpur, damaged in India's Operation Sindoor strikes last May, has been completed, exclusive visuals accessed by India Today TV show. The camp has been restored with new marble, fresh paint and plaster, with damaged domes rebuilt."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-family-deaths-retired-teacher-wife-two-children-found-locked-house-2977934-2026-08-23",
+      "headline": "Retired Hindu teacher, family found dead inside locked Bangladesh homeA retired teacher, his wife and their two children were found dead inside their locked house in Rangpur on Saturday night. Police suspect strangulation and are awaiting autopsy findings as multiple units investigate."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/delhi/story/pregnant-defence-ministry-officer-naziya-khanam-dies-by-suicide-husband-in-laws-harassment-delhi-dwarka-2977857-2026-08-23",
       "headline": "Twisha 2.0? Pregnant govt official found hanging, family calls it staged suicideDefence Ministry officer Naziya Khanam was found dead at her Dwarka home. Her family has claimed she faced mental and physical abuse at her in-laws' hands while 3-months pregnant."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/animesh-kujur-gurindervir-singh-continental-tour-defeat-asian-games-bhubaneswar-2977783-2026-08-23",
+      "headline": "Kujur, Gurindervir humbled at home before Asian Games. And that is a good thingAnimesh Kujur and Gurindervir Singh were humbled at home in Bhubaneswar, but their defeat could prove to be exactly what they needed before the Asian Games. For India's leading sprinters, the Continental Tour in Bhubaneshwar, was in some ways, the perfect preparation they needed."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/punjab-man-shot-dead-in-new-york-while-delivering-pizza-family-seeks-body-return-kapurthala-gurdeep-singh-2977893-2026-08-23",
+      "headline": "Punjab man, 28, shot dead in New York City while delivering pizzaGurdeep Singh, a 28-year-old from Punjab's Kapurthala district, was shot dead in New York City while delivering pizza. His family has sought the return of his body and action against those responsible."
     },
     {
       "sentiment": "positive",
@@ -221,13 +241,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/animesh-kujur-gurindervir-singh-continental-tour-defeat-asian-games-bhubaneswar-2977783-2026-08-23",
-      "headline": "Kujur, Gurindervir humbled at home before Asian Games. And that is a good thingAnimesh Kujur and Gurindervir Singh were humbled at home in Bhubaneswar, but their defeat could prove to be exactly what they needed before the Asian Games. For India's leading sprinters, the Continental Tour in Bhubaneshwar, was in some ways, the perfect preparation they needed."
+      "url": "https://www.indiatoday.in/sunday-special/story/indias-got-latent-season-1-unaired-contestants-left-behind-balraj-ghai-habitat-khar-mumbai-beerbiceps-2976830-2026-08-23",
+      "headline": "The latents in Samay Raina's show who remained latentThey were counting on a few minutes on Samay Raina's India's Got Latent to boost their following and earnings. The episode got recorded but was never aired after the Ranveer Allahbadia controversy last year. We spoke to two such participants whose episodes never aired, and who, like a dozen participants with them, remained latent."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-2nd-test-day-1-live-score-updates-colombo-shubman-gill-kuldeep-yadav-2977818-2026-08-23",
-      "headline": "2nd Test Live: IND (136/2) Shubman Gill, Devdutt Padikkal steady inningsIndia (IND) vs Sri Lanka (SL) live score, 2nd Test Day 1: IND (136/2). Shubman Gill and Devdutt Padikkal have started off the 2nd session in dominant fashion. They will be looking to post a big partnership to get them one step closer to winning this Test and thereby securing a series win."
+      "headline": "2nd Test Live: Rishabh Pant retires hurt due to injuryIndia (IND) vs Sri Lanka (SL) live score, 2nd Test Day 1: IND (215/3). Rishabh Pant has retired hurt after being struck on the left forearm by Lahiru Kumara. Ravindra Jadeja comes in to replace him, with India now hoping Pant's injury is not serious."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/tehseen-poonawalla-detained-before-jantar-mantar-protest-over-sugar-prices-e20-policy-2977512-2026-08-22",
+      "headline": "Tehseen Poonawalla under house arrest before E20 protest, offers cops sugarcane juiceActivist Tehseen Poonawalla claimed he was put under house arrest by the Delhi Police as he tried to leave home for a Jantar Mantar protest against sugar prices and the E20 policy. He posted a video of the confrontation on his social media, claiming that he was being denied the right to protest over sugar and ethanol policies."
     },
     {
       "sentiment": "negative",
@@ -236,18 +261,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/canada-news/story/canada-us-tariffs-mark-carney-retaliatory-duties-september-8-2977785-2026-08-23",
-      "headline": "We got attacked: Carney says Canada at war with US over Trump's 50% tariffsCanadian Prime Minister Mark Carney announced \"dollar-for-dollar\" retaliatory tariffs on American goods from September 8 after US President Donald Trump imposed 50 per cent levies on around USD 20 billion worth of Canadian goods, saying, \"You're at war when you're attacked, and we got attacked.\""
+      "url": "https://www.indiatoday.in/lifestyle/food/story/from-tribal-chutney-to-tasting-menus-how-ants-went-gourmet-in-india-chhattisgarh-jharkhand-odisha-west-bengal-2977875-2026-08-23",
+      "headline": "From tribal chutney to tasting menus: How ants went gourmet in IndiaIndian chefs and bartenders are bringing ants and other insects into tasting menus and cocktails. The shift draws on long-standing tribal food knowledge rather than treating the ingredient as a novelty."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sunday-special/story/indias-got-latent-season-1-unaired-contestants-left-behind-balraj-ghai-habitat-khar-mumbai-beerbiceps-2976830-2026-08-23",
-      "headline": "The latents in Samay Raina's show who remained latentThey were counting on a few minutes on Samay Raina's India's Got Latent to boost their following and earnings. The episode got recorded but was never aired after the Ranveer Allahbadia controversy last year. We spoke to two such participants whose episodes never aired, and who, like a dozen participants with them, remained latent."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/bali-nyepi-festival-insult-swiss-tourist-one-year-jail-term-court-apologises-regret-2977861-2026-08-23",
-      "headline": "Swiss tourist gets 1-year jail in Bali for insulting Hindu festival in vlogA 26-year-old Swiss tourist was sentenced to one-year jail in Bali after posting a video mocking the Hindu festival of Nyepi, or the Day of Silence, and violating its restrictions. The case has sharpened scrutiny of tourist conduct as authorities respond to complaints over disrespect towards local customs."
+      "url": "https://www.indiatoday.in/world/canada-news/story/canada-us-tariffs-mark-carney-retaliatory-duties-september-8-2977785-2026-08-23",
+      "headline": "We got attacked: Carney says Canada at war with US over Trump's 50% tariffsCanadian Prime Minister Mark Carney announced \"dollar-for-dollar\" retaliatory tariffs on American goods from September 8 after US President Donald Trump imposed 50 per cent levies on around USD 20 billion worth of Canadian goods, saying, \"You're at war when you're attacked, and we got attacked.\""
     },
     {
       "sentiment": "positive",
@@ -261,26 +281,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/food/story/from-tribal-chutney-to-tasting-menus-how-ants-went-gourmet-in-india-chhattisgarh-jharkhand-odisha-west-bengal-2977875-2026-08-23",
-      "headline": "From tribal chutney to tasting menus: How ants went gourmet in IndiaIndian chefs and bartenders are bringing ants and other insects into tasting menus and cocktails. The shift draws on long-standing tribal food knowledge rather than treating the ingredient as a novelty."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/american-airlines-laptop-battery-fire-passengers-suffer-burns-atlanta-dallas-flight-2977862-2026-08-23",
-      "headline": "Thought this is it: Laptop catches fire on US flight; 4-5 passengers burnedA laptop battery caught fire on American Airlines Flight 2398 as it approached Dallas, burning passengers' hands. The crew contained the device, but the incident adds to ongoing concern over lithium-ion battery risks onboard."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-attacks-narendra-modi-over-jantar-mantar-girls-protest-abusive-language-remark-cultural-shock-chhatron-ki-goonj-2977788-2026-08-23",
-      "headline": "No problem when boys abuse, cultural shock if girls do it: Rahul Gandhi slams PMAt his Chhatron Ki Goonj programme, Rahul Gandhi framed PM Modi's comment as part of a wider patriarchal and 'Manusmriti' mindset while also hearing students' concerns on exams and tribal issues."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/tehseen-poonawalla-detained-before-jantar-mantar-protest-over-sugar-prices-e20-policy-2977512-2026-08-22",
-      "headline": "Tehseen Poonawalla under house arrest before E20 protest, offers cops sugarcane juiceActivist Tehseen Poonawalla claimed he was put under house arrest by the Delhi Police as he tried to leave home for a Jantar Mantar protest against sugar prices and the E20 policy. He posted a video of the confrontation on his social media, claiming that he was being denied the right to protest over sugar and ethanol policies."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/india-once-hid-from-spy-satellites-now-an-indian-startup-digantara-is-ready-to-expose-them-with-mosaic-2976486-2026-08-23",
       "headline": "They spy on India from space. Now an Indian startup is ready to expose themDigantara is developing MOSAIC, an autonomous system to detect and track objects moving above India. The effort reflects a wider push to build independent space awareness as satellite activity grows."
     },
@@ -290,14 +290,14 @@
       "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/yash-speech-sound-box-collapses-toxic-hyderabad-event-2-students-injured-2977807-2026-08-23",
-      "headline": "Yash pauses speech after sound box setup collapses at Toxic event, 2 injuredYash's speech at the Hyderabad pre-release event of Toxic was interrupted after a sound box setup collapsed near students, leaving two injured. The incident briefly shifted attention from the film's promotions to crowd safety at the packed venue."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/bali-nyepi-festival-insult-swiss-tourist-one-year-jail-term-court-apologises-regret-2977861-2026-08-23",
+      "headline": "Swiss tourist gets 1-year jail in Bali for insulting Hindu festival in vlogA 26-year-old Swiss tourist was sentenced to one-year jail in Bali after posting a video mocking the Hindu festival of Nyepi, or the Day of Silence, and violating its restrictions. The case has sharpened scrutiny of tourist conduct as authorities respond to complaints over disrespect towards local customs."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-man-thought-hed-miss-flight-after-2-hours-in-traffic-then-came-the-twist-2977866-2026-08-23",
-      "headline": "Bengaluru man thought he'd miss flight after 2 hours in traffic. Then came the twistA Bengaluru man spent over two hours getting from Indiranagar to the airport after rain, but needed just nine minutes to reach his gate. His post contrasted the city's chaotic roads with the airport's DigiYatra-enabled efficiency."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/american-airlines-laptop-battery-fire-passengers-suffer-burns-atlanta-dallas-flight-2977862-2026-08-23",
+      "headline": "Thought this is it: Laptop catches fire on US flight; 4-5 passengers burnedA laptop battery caught fire on American Airlines Flight 2398 as it approached Dallas, burning passengers' hands. The crew contained the device, but the incident adds to ongoing concern over lithium-ion battery risks onboard."
     },
     {
       "sentiment": "positive",
@@ -311,8 +311,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/bihar-boy-global-student-prize-winner-adarsh-kumar-rs-35-crore-georgetown-scholarship-2976869-2026-08-23",
-      "headline": "At 14 he left home with Rs 1,000. Now this Bihar boy has a Rs 3.5 crore scholarshipHandcrafted ByOur Editors At 14, Adarsh Kumar left home in Bihar with Rs 1,000 and an old laptop. He went on to build Skillzo, became the first Indian winner of the prestigious Global Student Prize, and now has a fully funded Georgetown University scholarship worth around Rs 3.5 crore."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-attacks-narendra-modi-over-jantar-mantar-girls-protest-abusive-language-remark-cultural-shock-chhatron-ki-goonj-2977788-2026-08-23",
+      "headline": "No problem when boys abuse, cultural shock if girls do it: Rahul Gandhi slams PMAt his Chhatron Ki Goonj programme, Rahul Gandhi framed PM Modi's comment as part of a wider patriarchal and 'Manusmriti' mindset while also hearing students' concerns on exams and tribal issues."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,11 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/karn-sharma-retirement-india-leg-spinner-cricket-career-2977937-2026-08-23",
+      "headline": "India leg-spinner Karn Sharma retires from international, domestic cricket India leg-spinner Karn Sharma has announced his retirement from international and domestic cricket at 38, bringing the curtain down on a career that included four international appearances and three IPL titles with three different teams."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-cricket-chairman-ftp-rejig-more-tests-india-england-australia-2977921-2026-08-23",
@@ -354,7 +359,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-2nd-test-day-1-live-score-updates-colombo-shubman-gill-kuldeep-yadav-2977818-2026-08-23",
-      "headline": "2nd Test Live: IND (136/2) Shubman Gill, Devdutt Padikkal steady innings India (IND) vs Sri Lanka (SL) live score, 2nd Test Day 1: IND (136/2). Shubman Gill and Devdutt Padikkal have started off the 2nd session in dominant fashion. They will be looking to post a big partnership to get them one step closer to winning this Test and thereby securing a series win."
+      "headline": "2nd Test Live: Rishabh Pant retires hurt due to injury India (IND) vs Sri Lanka (SL) live score, 2nd Test Day 1: IND (208/3). Rishabh Pant has retired hurt after being struck on the left forearm by Lahiru Kumara. Ravindra Jadeja comes in to replace him, with India now hoping Pant's injury is not serious."
     },
     {
       "sentiment": "positive",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/athletics/story/animesh-kujur-gurindervir-singh-continental-tour-defeat-asian-games-bhubaneswar-2977783-2026-08-23",
-      "headline": "Kujur, Gurindervir humbled at home before Asian Games. And that is a good thing Animesh Kujur and Gurindervir Singh were humbled at home in Bhubaneswar, but their defeat could prove to be exactly what they needed before the Asian Games. For India's leading sprinters, the Continental Tour in Bhubaneshwar, was in some ways, the perfect preparation they needed."
+      "headline": "Kujur, Gurindervir humbled at home before Asian Games. And that is a good thingAnimesh Kujur and Gurindervir Singh were humbled at home in Bhubaneswar, but their defeat could prove to be exactly what they needed before the Asian Games. For India's leading sprinters, the Continental Tour in Bhubaneshwar, was in some ways, the perfect preparation they needed."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-india-vs-sri-lanka-test-critics-win-trophies-not-likes-press-conference-2977312-2026-08-22",
       "headline": "My job is to win trophies, not likes and views: Gautam GambhirGautam Gambhir believes India are not as poor in Test cricket as recent results suggest, viewing their struggles as temporary blips during a team in transition."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/roman-dolidze-light-heavyweight-return-ufc-title-two-year-plan-exclusive-2977303-2026-08-22",
-      "headline": "Roman Dolidze sets perfect timeline to become Georgia's next UFC championRoman Dolidze returns to light heavyweight to face Reinier de Ridder at UFC Fight Night on Saturday, August 22. He believes the move will protect his body and put him on course for a title shot within two years."
     }
   ],
   "education": [
