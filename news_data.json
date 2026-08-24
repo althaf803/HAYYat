@@ -2,13 +2,23 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-affluent-consumers-to-reach-11-crore-by-2036-overtake-china-niq-report-2978313-2026-08-24",
+      "headline": "India's affluent consumer class could quadruple by 2036, overtake ChinaA report projects India's affluent consumer base to rise to 10.8 crore by 2036, slightly ahead of China's 10.3 crore. The estimate points to a shift in spending power, though the category is based on daily expenditure and actual outcomes may differ."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-bell-sensex-opens-200-points-higher-nifty-tops-24300-infosys-it-shares-up-2-2978317-2026-08-24",
+      "headline": "Sensex, Nifty rise as IT stocks lead gains; crude prices cap upsideSensex opens 200 points higher, Nifty tops 24,300; Infosys up 2%"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/alibaba-shares-down-8-percent-after-usd-10-billion-fund-raise-ai-spending-share-placement-2978279-2026-08-24",
       "headline": "Alibaba shares fall 8%: Why its $10 billion AI bet is worrying investorsAlibaba shares fell sharply after the company finalised a $10 billion share placement to fund its AI push. The market reaction reflected concern over dilution, discounted pricing and pressure on near-term profits."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/he-left-behind-crores-she-got-rs-1000-a-month-a-money-lesson-for-couples-2978216-2026-08-24",
-      "headline": "He left behind crores. She got Rs 1,000 a month: A money lesson for couplesA crorepati husband, a lifetime of comfort and then just Rs 1,000 a month. Anuradha's story shows how quickly financial security can unravel when one spouse is kept out of the family finances."
+      "headline": "He left behind crores. She got Rs 1,000 a month: A money lesson for couplesA crorepati husband, a lifetime of comfort and then a struggle to access money. Anuradha's story shows how quickly financial security can unravel when one spouse is kept out of the family finances."
     },
     {
       "sentiment": "positive",
@@ -89,16 +99,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/hdfc-bank-lic-stake-hike-10-percent-rbi-approves-to-raise-holding-2975549-2026-08-21",
       "headline": "LIC gets green light from RBI to raise HDFC Bank stake to nearly 10%The Reserve Bank of India has allowed LIC to raise its HDFC Bank stake up to 9.99%. The approval gives LIC the room to buy more shares."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/why-every-fintech-needs-a-fraud-strategy-before-a-growth-strategy-2976521-2026-08-21",
-      "headline": "Why every fintech needs a fraud strategy before a growth strategyFor fintechs, growth is exciting, but it can also attract a growing fraud problem. As scams become smarter, companies need to build strong fraud defences before they chase the next wave of customers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/companies/story/tata-sons-chairman-succession-meeting-noel-tata-deepak-parekh-tata-group-tata-trust-2976450-2026-08-21",
-      "headline": "Tata Sons succession search moves into action, meetings begin to find next chiefTata Trusts chairman Noel Tata met former HDFC chairman Deepak Parekh in Mumbai as Tata Trusts begin shaping the committee to pick Tata Sons' next chairman. The move sets the succession process in motion after N Chandrasekaran decided not to seek another term."
     }
   ],
   "entertainment": [
@@ -200,9 +200,14 @@
   ],
   "general news": [
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-cm-vijay-announces-3-free-lpg-cylinders-per-year-per-family-free-bus-travel-for-transgenders-2978348-2026-08-24",
+      "headline": "Vijay announces 3 free LPG cylinders per family, free bus travel for transgendersTamil Nadu CM Vijay announces 3 free LPG cylinders per year per family, free bus travel for transgenders"
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-modi-donals-trump-g7-meeting-sergio-gor-says-india-wanted-media-present-but-no-questions-press-conference-2978255-2026-08-24",
-      "headline": "India wanted no questions at PM-Trump presser, US President forgot it: US envoyUS Ambassador Sergio Gor said India had asked to avoid questions during PM Modi's June 17 meeting with Donald Trump in France, but Trump invited reporters anyway, turning it into a 45-minute press interaction."
+      "headline": "India wanted no questions at PM-Trump presser, US President forgot: Sergio GorUS Ambassador Sergio Gor said India had asked to avoid questions during PM Modi's June 17 meeting with Donald Trump in France, but Trump invited reporters anyway, turning it into a 45-minute press interaction."
     },
     {
       "sentiment": "positive",
@@ -215,29 +220,24 @@
       "headline": "India's ethanol math isn't mathing. Despite the great rice diversionIndia rushed the E20 mandate and built a huge ethanol set-up with ready loans. Now, it is diverting rice bought with taxpayers' money to ethanol distilleries at a 40% less price. Despite that, ethanol remains costlier than petrol. The questions here. Who's subsiding whom, and who is really gaining?"
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/hockey/story/india-pakistan-hockey-world-cup-high-fives-cricket-handshake-debate-2978291-2026-08-24",
+      "headline": "India and Pakistan can high-five in hockey. Why can't cricket shake hands?India-Pakistan hockey's high-fives have left fans divided, with some praising the sporting gesture while others question why cricket follows a different path. The contrasting approaches have reignited debate over rivalry, respect and patriotism."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/he-left-behind-crores-she-got-rs-1000-a-month-a-money-lesson-for-couples-2978216-2026-08-24",
+      "headline": "He left behind crores. She got Rs 1,000 a month: A money lesson for couplesA crorepati husband, a lifetime of comfort and then a struggle to access money. Anuradha's story shows how quickly financial security can unravel when one spouse is kept out of the family finances."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/turkish-military-aircraft-pakistan-trips-drone-transfer-focus-2978094-2026-08-23",
       "headline": "Why Turkish military planes made repeated Pakistan trips in 3 daysMultiple Turkish C-130 military transport planes were observed shuttling between Turkey and Pakistan over three days. The trips have drawn attention to suspected drone and air-defence transfers to Islamabad."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/he-left-behind-crores-she-got-rs-1000-a-month-a-money-lesson-for-couples-2978216-2026-08-24",
-      "headline": "He left behind crores. She got Rs 1,000 a month: A money lesson for couplesA crorepati husband, a lifetime of comfort and then just Rs 1,000 a month. Anuradha's story shows how quickly financial security can unravel when one spouse is kept out of the family finances."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/other-cities/story/kurukshetra-husband-murder-wife-takes-intenstines-out-jumps-from-terrace-haryana-2978265-2026-08-24",
-      "headline": "Woman kills husband, disembowels him, jumps off terrace as landlord catches herThe victim has been identified as 40-year-old Rajesh. The accused, his wife, Vimala, was allegedly putting his intestines into a bag when the couple's landlord reached the terrace of the house after hearing them shout at each other."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jdu-leader-backs-nishant-kumar-as-future-bihar-chief-minister-ptag-2978137-2026-08-23",
-      "headline": "Follow in father's footsteps: JDU leader backs Nishant Kumar as future Bihar CMDevesh Chandra Thakur publicly backed Nishant Kumar's future rise in Bihar politics. The endorsement during the Sitamarhi visit underscored growing JDU confidence in Nitish Kumar's successor."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/stella-bossi-mumbai-techno-music-gig-german-dj-stopped-excise-missing-antisocial-event-licence-2978282-2026-08-24",
-      "headline": "We tried everything: German DJ Stella Bossi's Mumbai gig stopped over venue licenceGerman DJ Stella Bossi's Mumbai performance in Mumbai was cut short after Excise officials intervened over missing venue permissions."
+      "headline": "Woman kills husband, disembowels him, jumps off terrace as landlord walks inThe victim has been identified as 40-year-old Rajesh. The accused, his wife, Vimala, was allegedly putting his intestines into a bag when the couple's landlord reached the terrace of the house after hearing them shout at each other."
     },
     {
       "sentiment": "positive",
@@ -251,13 +251,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/maharashtra/story/3-babies-killed-as-massive-fire-rips-through-hospital-in-maharashtras-amravati-2978276-2026-08-24",
-      "headline": "3 babies dead after ventilator blast causes massive fire at Maharashtra hospitalThree newborns died after a fire broke out at the Amravati District Women's Hospital early Monday. Around 39 babies were admitted when the blaze erupted, while six others were shifted to a super-speciality hospital."
+      "url": "https://www.indiatoday.in/india/story/jdu-leader-backs-nishant-kumar-as-future-bihar-chief-minister-ptag-2978137-2026-08-23",
+      "headline": "Follow in father's footsteps: JDU leader backs Nishant Kumar as future Bihar CMDevesh Chandra Thakur publicly backed Nishant Kumar's future rise in Bihar politics. The endorsement during the Sitamarhi visit underscored growing JDU confidence in Nitish Kumar's successor."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gavaskar-kapil-dev-21-former-captains-appeal-pakistan-imran-khan-medical-care-2978119-2026-08-23",
-      "headline": "21 former cricket captains urge Pakistan PM to ensure Imran Khan's careA group of 21 former international captains, including Kapil Dev and Sunil Gavaskar, has urged Pakistan Prime Minister Shehbaz Sharif to ensure proper medical care for Imran Khan. They called for the Supreme Court-ordered medical assessment and weekly family visits to be carried out without interruption and with dignity."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/stella-bossi-mumbai-techno-music-gig-german-dj-stopped-excise-missing-antisocial-event-licence-2978282-2026-08-24",
+      "headline": "We tried everything: German DJ Stella Bossi's Mumbai gig stopped over venue licenceGerman DJ Stella Bossi's Mumbai performance in Mumbai was cut short after Excise officials intervened over missing venue permissions."
     },
     {
       "sentiment": "positive",
@@ -270,9 +270,19 @@
       "headline": "Watch: Worm in your sandwich? Gurugram diner gets a shocking surpriseA customer reportedly found a live worm inside a sandwich at a Gurugram restaurant while eating breakfast with friends. A video of the incident later surfaced online, drawing attention and capturing the diners' shock."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/mumbai-ed-cyber-fraud-probe-two-held-in-rs-30000-crore-digital-arrest-racket-ptag-2978289-2026-08-24",
-      "headline": "ED arrests 2 in Rs 30,000 crore digital arrest racket probe in MumbaiThe Enforcement Directorate has arrested two Mumbai men in a money laundering probe linked to an alleged nationwide digital arrest racket. Investigators say the case exposes a vast network using shell firms, cash withdrawals and forex channels."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/maharashtra/story/3-babies-killed-as-massive-fire-rips-through-hospital-in-maharashtras-amravati-2978276-2026-08-24",
+      "headline": "3 babies dead after ventilator blast causes massive fire at Maharashtra hospitalThree newborns died after a fire broke out at the Amravati District Women's Hospital early Monday. Around 39 babies were admitted when the blaze erupted, while six others were shifted to a super-speciality hospital."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/gavaskar-kapil-dev-21-former-captains-appeal-pakistan-imran-khan-medical-care-2978119-2026-08-23",
+      "headline": "21 former cricket captains urge Pakistan PM to ensure Imran Khan's careA group of 21 former international captains, including Kapil Dev and Sunil Gavaskar, has urged Pakistan Prime Minister Shehbaz Sharif to ensure proper medical care for Imran Khan. They called for the Supreme Court-ordered medical assessment and weekly family visits to be carried out without interruption and with dignity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-hospitals-music-night-came-with-a-rulebook-internet-wasnt-comfortable-2978295-2026-08-24",
+      "headline": "Bengaluru hospital hosts music night with strict rules, faces criticism onlineA live music event held at a Bengaluru hospital raised many questions after videos surfaced online. The hospital setting triggered a debate over patient sensitivity and the limits of such programmes."
     },
     {
       "sentiment": "positive",
@@ -280,14 +290,19 @@
       "headline": "Record Rs 92 crore spent on Union Ministers' Delhi homes repair in 2025-26: RTIAn RTI reply shows spending on Union Ministers' official bungalow repairs in Delhi hit Rs 92.35 crore in 2025-26. The sharp rise, which tripled in 11 years, highlights the mounting cost of maintaining ageing colonial-era residences."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-hospitals-music-night-came-with-a-rulebook-internet-wasnt-comfortable-2978295-2026-08-24",
-      "headline": "Bengaluru hospital's music night came with a rulebook. Internet wasn't comfortableA live music event held at a Bengaluru hospital raised many questions after videos surfaced online. The hospital setting triggered a debate over patient sensitivity and the limits of such programmes."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/mumbai-ed-cyber-fraud-probe-two-held-in-rs-30000-crore-digital-arrest-racket-ptag-2978289-2026-08-24",
+      "headline": "ED arrests 2 in Rs 30,000 crore digital arrest racket probe in MumbaiThe Enforcement Directorate has arrested two Mumbai men in a money laundering probe linked to an alleged nationwide digital arrest racket. Investigators say the case exposes a vast network using shell firms, cash withdrawals and forex channels."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/hockey/story/india-pakistan-hockey-world-cup-high-fives-cricket-handshake-debate-2978291-2026-08-24",
-      "headline": "India and Pakistan can high-five in hockey. Why can't cricket shake hands?India-Pakistan hockey's high-fives have left fans divided, with some praising the sporting gesture while others question why cricket follows a different path. The contrasting approaches have reignited debate over rivalry, respect and patriotism."
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-pg-2026-paper-leak-claims-go-viral-on-telegram-instagram-nbems-warns-candidates-2978292-2026-08-24",
+      "headline": "NEET PG 2026 paper leak on Telegram, Instagram? NBEMS warns against fake claimsDays ahead of NEET PG 2026, NBEMS cautioned candidates against social media posts falsely claiming to provide leaked question papers. Aspirants have been urged to ignore such misleading claims and rely only on official sources ahead of the August 30 examination."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/child-coughs-for-10-days-indian-woman-in-new-zealand-told-to-wait-a-week-for-doctor-2978041-2026-08-23",
+      "headline": "Child coughs for 10 days, Indian woman in New Zealand told to wait a week for doctorAn Indian woman in New Zealand said she could not get an urgent doctor's appointment for her child's illness. Her video prompted wider discussion about access to healthcare in foreign countries."
     },
     {
       "sentiment": "positive",
@@ -301,23 +316,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/child-coughs-for-10-days-indian-woman-in-new-zealand-told-to-wait-a-week-for-doctor-2978041-2026-08-23",
-      "headline": "Child coughs for 10 days, Indian woman in New Zealand told to wait a week for doctorAn Indian woman in New Zealand said she could not get an urgent doctor's appointment for her child's illness. Her video prompted wider discussion about access to healthcare in foreign countries."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/bangladesh-rangpur-hindu-family-murder-men-caught-taking-yaba-drug-kill-family-of-4-stay-6-hours-eat-and-bathe-after-killing-2978126-2026-08-23",
       "headline": "Caught taking drugs, men kill Hindu family in Bangladesh; stay to eat after murdersTwo men killed a Hindu family of four in Bangladesh after allegedly being confronted over drug use on their rooftop. After the killings, they stayed inside the home for hours, ate dates and cucumbers, and took a bath."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/sambhaji-nagar-family-suicide-case-mother-youtube-videos-allege-harassment-relatives-sangita-chandgude-family-deaths-2978170-2026-08-23",
-      "headline": "Before Maharashtra family suicide, mother posted video alleging family harassmentSangita Chandgude, who died along with her husband and 18-year-old son after the three fell from a hill in Waluj on Friday, had shared a video on YouTube a day before the tragedy. In the video, she spoke about giving love and making sacrifices only for people who value them."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/madhya-pradesh-dsp-neha-pachisia-untraceable-after-katni-land-deal-fir-2978147-2026-08-23",
-      "headline": "Air hostess-turned-cop untraceable after FIR in Madhya Pradesh land dealPachisia, a former air hostess who later joined the police force, was attending a departmental training programme in Bhopal from August 18 to 20 when the FIR was registered. She allegedly left after learning about the case and has not been traced since."
     }
   ],
   "sports": [
@@ -329,7 +329,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-live-score-2nd-test-day-2-rishabh-pant-shubman-gill-jadeja-2978311-2026-08-24",
-      "headline": "Day 2 Live: Rishabh Pant's injury in focus as India target 450 India (IND) vs Sri Lanka (SL) Live Score 2nd Test Day 2: India begin the day with an overnight score of 300 runs for the loss of 5 wickets. Dhruv Jurel and Saransh Jain are at the crease as the match resumes on Day 2."
+      "headline": "Day 2 Live: Rishabh Pant braves injury, comes out to bat India (IND) vs Sri Lanka (SL) Live Score 2nd Test Day 2: IND (307/6), Sri Lana did not take long to get their first wicket of the day. But the good news is that Rishabh Pant has come back out to bat after walking off yesterday due to an injury,"
     },
     {
       "sentiment": "negative",
@@ -504,7 +504,7 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
@@ -544,7 +544,7 @@
       "headline": "JNU students' body election on March 22 after 4 yearsThe Jawaharlal Nehru University Students' Union (JNUSU) polls will take place on March 22, more than four years after the last elections were held in September 2019."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/up-12th-board-exam-math-biology-question-papers-leaked-on-whatsapp-uttar-pradesh-2508890-2024-03-01",
       "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
     },
