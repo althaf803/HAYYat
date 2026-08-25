@@ -2,8 +2,23 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/why-onion-prices-are-rising-despite-high-output-2979576-2026-08-25",
+      "headline": "Why onion prices are rising despite high outputIndia produced 307.37 lakh tonnes of onions this year, which is higher than domestic demand. But heavy rain during the harvesting of the rabi crop changed the situation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/delhi-hc-halts-fssai-action-against-itc-over-100-claims-2979509-2026-08-25",
+      "headline": "Delhi HC halts FSSAI action against ITC over '100%' claimsThe matter relates to ITC's Aashirvaad MP Chakki Atta. FSSAI had directed the company to remove claims using the term \"100%\" from the product's labels, packaging and advertisements."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/missed-epf-coverage-firms-can-add-workers-till-october-31-2979505-2026-08-25",
+      "headline": "Missed EPF coverage? Firms can add workers till October 31EPFO has asked establishments to use the Employees' Enrolment Campaign, 2026 to regularise past records and bring eligible workers who were left outside EPF coverage into the social security system."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/stock-market-closing-bell-sensex-closes-287-points-higher-nifty-above-24300-indigo-up-2-2979487-2026-08-25",
-      "headline": "Sensex closes 287 points higher, Nifty above 24,300; IndiGo up 2%Sensex closes 287 points higher, Nifty above 24,300; IndiGo up 2%"
+      "headline": "Sensex closes 287 points higher, Nifty above 24,300; IndiGo up 2%The BSE Sensex gained 286.98 points, or 0.37%, to close at 77,656.09, while the Nifty 50 advanced 115.50 points, or 0.48%, to end at 24,334.55."
     },
     {
       "sentiment": "positive",
@@ -13,7 +28,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/onion-prices-rise-govt-sends-kanda-express-train-5-cities-control-hike-nashik-lasalgaon-2979423-2026-08-25",
-      "headline": "Onion prices rise 59%: Govt sends 'Kanda Express' trains to cool ratesThe government has started transporting onions by rail from Nashik in Maharashtra to five major cities \u2014 Delhi, Chennai, Kochi, Madurai and Guwahati, under the 'Kanda Express' initiative."
+      "headline": "Govt sends 'Kanda Express' trains to 5 cities as onion prices rise 59%The government has started transporting onions by rail from Nashik in Maharashtra to five major cities \u2014 Delhi, Chennai, Kochi, Madurai and Guwahati, under the 'Kanda Express' initiative."
     },
     {
       "sentiment": "positive",
@@ -84,24 +99,34 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/piyush-goyal-urges-japanese-firms-to-invest-in-india-boost-localisation-and-gccs-2979130-2026-08-25",
       "headline": "Piyush Goyal invites Japanese firms to invest, localise and innovate in IndiaPiyush Goyal urged Japanese companies to invest more in India, deepen localisation and set up innovation centres. He said faster growth, free trade pacts and government support position India for new factories, GCCs and partnerships."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/sugar-prices-surge-ashok-gulati-lower-output-low-stocks-ethanol-diversion-2979117-2026-08-25",
-      "headline": "Sugar price surge: Economist Ashok Gulati blames delayed action, ethanol diversionProfessor Ashok Gulati said lower sugar output, depleted stocks and ethanol diversion have driven the recent price surge. He said delayed imports and tight government control could worsen supplies before the festive season."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/wheat-export-ban-lifted-india-frees-wheat-and-flour-shipments-to-support-farmers-2979039-2026-08-24",
-      "headline": "India lifts 4-year wheat export ban in bid to boost farmers' earningsIndia, the world's second-largest wheat producer, had banned wheat exports in May 2022 to control rising domestic prices."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indias-first-tokenised-bonds-to-launch-in-september-2978848-2026-08-24",
-      "headline": "India's first tokenised bonds to launch in SeptemberThe pilot issue will be launched by state-owned power financier REC and will be worth less than Rs 500 crore ($57 million), according to three people familiar with the matter."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/taapsee-thinks-media-is-responsible-for-kangana-feud-says-aapko-maza-aa-raha-hai-2979604-2026-08-25",
+      "headline": "Taapsee thinks media is responsible for Kangana feud, says 'aapko maza aa raha hai' At the Gandhari trailer launch, actor Taapsee Pannu was asked about making peace with actor-politician Kangana Ranaut. She questioned the repeated questions on the same issue and even suggested some people enjoy the exchange."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/when-yash-believed-everyone-believed-director-geetu-mohandas-on-kgf-stars-support-2979525-2026-08-25",
+      "headline": "When Yash believed, everyone believed: Director Geetu Mohandas on KGF star's support Geetu Mohandas opened up about her struggles as a filmmaker and how Yash's belief in Toxic gave her the confidence to dream bigger. She called his support the start of a \"chain reaction.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/nora-fatehi-claims-influencers-were-paid-to-amplify-sarke-chunar-teri-song-backlash-2979493-2026-08-25",
+      "headline": "Nora Fatehi claims influencers were paid to amplify Sarke Chunar Teri song backlash Actor-singer Nora Fatehi revealed she saw the backlash over Sarke Chunar Teri Sarke coming, claiming some influencers were paid to fuel the outrage. She mentioned that she never approved the Hindi track, highligting that it was pulled down after severe criticism of its lyrics and visuals."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/gandhari-trailer-a-blind-taapsee-pannu-wages-a-fierce-war-to-find-her-daughter-2979517-2026-08-25",
+      "headline": "Gandhari trailer: A blind Taapsee Pannu wages a fierce war to find her daughter Netflix has unveiled the trailer of Gandhari, with Taapsee Pannu playing a mother searching for her abducted daughter. Set in Joypurra, the film follows her through fear, hidden truths and a deepening investigation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/one-dm-changed-rukmini-vasanth-life-3-years-later-this-toxic-girl-is-everywhere-2978919-2026-08-25",
+      "headline": "One DM changed Rukmini Vasanth's life. 3 years later, this Toxic girl is everywhere From an Instagram DM to three back-to-back pan-India films, actor Rukmini Vasanth has made smart choices, embraced bold roles and built a career that is expanding far beyond Kannada cinema."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-ticket-prices-hiked-ap-telangana-rs-600-special-show-rs-1-crore-welfare-order-2979466-2026-08-25",
@@ -115,7 +140,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/story/culture-and-traditions-are-in-her-heart-not-neckline-kriti-sanon-hits-back-amid-raksha-bandhan-ad-outfit-row-2979449-2026-08-25",
-      "headline": "Culture is in woman's heart, not her neckline: Kriti Sanon fires back amid ad row Actor Kriti Sanon addressed the controversy over her Raksha Bandhan ad by emphasising that the festival's true spirit lies in emotions and traditions, not attire. She also highlighted the inclusion of her pet in the ad, underlining that dogs are considered family in her celebrations."
+      "headline": "Kriti Sanon shreds trolls over Rakshabandhan ad, says don't tell women what to wear Actor Kriti Sanon has spoken about the controversy surrounding her Raksha Bandhan ad, saying the festival should be about emotions and traditions rather than the clothes a woman wears. She also pointed out that her pet features in the ad, reflecting her belief that dogs are an integral part of the family."
     },
     {
       "sentiment": "positive",
@@ -171,48 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/sidhu-moosewala-hologram-concert-tour-to-begin-from-october-check-details-2979343-2026-08-25",
       "headline": "Sidhu Moosewala's hologram concert tour to begin from October. Check details Sidhu Moosewala will return to the stage as a hologram when the Signed To God World Tour opens in Toronto on 8 October 2026. The show will blend his original vocals with 3D visuals and also unveil the music video for 295."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/lollapalooza-india-returns-to-mumbai-in-january-heres-all-you-need-to-know-2979341-2026-08-25",
-      "headline": "Lollapalooza India returns to Mumbai in January. Here's all you need to know Lollapalooza India has set January 23 and 24, 2027, for its fifth Mumbai edition at the Mahalaxmi Racecourse. Ticket sales and recent attendance trends signal strong interest as line-up details are awaited."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/shriya-saran-rajinikanth-reunion-selfie-sparks-dharman-cameo-speculation-2979311-2026-08-25",
-      "headline": "Shriya Saran reunites with Rajinikanth after 19 years. Is she a part of Dharman? Actor Shriya Saran shared a selfie with Rajinikanth, nearly two decades after Sivaji: The Boss. The picture has triggered talk around her reported cameo in Dharman."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-reputation-album-hate-frenzy-grammy-museum-2979292-2026-08-25",
-      "headline": "Used art to escape: Taylor Swift on 'hate frenzy' during Reputation era At the Grammy Museum, singer Taylor Swift said the Reputation era followed a period of deliberate misreading and mockery. She said the album let her turn that hostility into music and urged young songwriters to keep their enthusiasm."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/nana-patekar-kargil-war-indian-army-60-days-quick-reaction-team-2979282-2026-08-25",
-      "headline": "Did you know Nana Patekar served with the Army for 60 days during Kargil War? Nana Patekar said he joined Indian Army troops during the Kargil War after seeking George Fernandes's permission. He said he spent around 60 days with a Quick Reaction Team but declined to discuss operational details."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-advance-booking-yash-film-rs-41-03-crore-day-1-sales-rs-50-crore-2979261-2026-08-25",
-      "headline": "Yash's Toxic goes on advance booking rampage, nears Rs 50 crore despite A-rating Yash-starrer Toxic has made a strong start in advance sales ahead of its August 26 release. With bookings yet to fully open across Telugu markets, the Day 1 tally, which currently stands at Rs 41 crore, could climb further."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-trinamool-congress-rebels-abhishek-banerjee-om-birla-disqualification-defection-plea-lok-sabha-2979379-2026-08-25",
-      "headline": "Supreme Court notice to 20 rebel MPs in Trinamool's disqualification pleaThe notice was issued on a writ petition by TMC MP and party's general secretary, Abhishek Banerjee, who has challenged the delay in the disqualification proceedings against the 20 parliamentarians by Lok Sabha Speaker Om Birla."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nitin-gadkari-new-generation-should-take-over-amid-cabinet-expansion-buzz-2979283-2026-08-25",
-      "headline": "Can no longer work as much: Nitin Gadkari says new generation should take overUnion Minister Nitin Gadkari's remarks that it was time to hand over work to the new generation sparked speculation about his political future. His office, however, clarified that the comments had no political connotation and were made specifically in the context of the work of his education-related trust."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rafale-fighter-jet-china-j16-combat-exercise-pakistan-india-impact-2979312-2026-08-25",
-      "headline": "Rafales face China's J-16 jets in rare drill: Why India is watching closelyChinese J-16 fighters engaged in direct aerial combat drills against Rafale jets for the first time during a joint military exercise between China and Egypt. For India, the exercise carries significance well beyond a routine military drill. Here's why."
+      "url": "https://www.indiatoday.in/world/story/us-air-force-military-aircraft-lands-in-russia-moscow-theories-2979526-2026-08-25",
+      "headline": "Mystery US military aircraft lands in Russia, triggers wild theoriesAccording to Flightradar, the jet was likely a Boeing C-17 Globemaster III - a transport aircraft primarily used by the US Air Force for long-distance transportation of personnel, military equipment, and cargo."
     },
     {
       "sentiment": "positive",
@@ -221,8 +211,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-trinamool-congress-rebels-abhishek-banerjee-om-birla-disqualification-defection-plea-lok-sabha-2979379-2026-08-25",
+      "headline": "Supreme Court notice to 20 rebel MPs in Trinamool's disqualification pleaThe notice was issued on a writ petition by TMC MP and party's general secretary, Abhishek Banerjee, who has challenged the delay in the disqualification proceedings against the 20 parliamentarians by Lok Sabha Speaker Om Birla."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/kolkata/story/park-street-eviction-row-agnimitra-pal-kolkata-pavement-woman-political-flashpoint-mamata-2979587-2026-08-25",
+      "headline": "A mother, her baby's milk and pavement: Eviction drive opens new Mamata-BJP battleA pavement eviction drive on Kolkata's Park Street involving minister Agnimitra Paul sparked controversy after a video showed her confronting a woman heating milk for her baby. The episode drew criticism, with Paul later saying she could have handled it differently. Mamata Banerjee offered shelter and support, triggering a political war with the BJP."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/mumbai-cab-shortage-auto-fares-surge-mumbaikars-paying-more-amid-marathi-test-row-2979378-2026-08-25",
-      "headline": "Rs 500 for 10km in auto: Mumbaikars paying tourists-like fares amid Marathi checksMumbai's Marathi-test for auto and cab drivers has left commuters paying steeply as the strike following the government's move has squeezed supply. On Tuesday, app fares on several everyday routes rose above usual levels, with some short rides costing as much as Rs 430. The fare surge comes days after Maharashtra approved higher base fares for autos and kaali-peeli taxis."
+      "headline": "Mumbaikars forced to pay tourists-like auto, cab fares amid Marathi checksMumbai's Marathi-test for auto and cab drivers has left commuters paying steeply as the strike following the government's move has squeezed supply. On Tuesday, app fares on several everyday routes rose above usual levels, with some short rides costing as much as Rs 430. The fare surge comes days after Maharashtra approved higher base fares for autos and kaali-peeli taxis."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/kejriwal-challenges-bjp-to-compare-1000-punjab-and-gujarat-schools-ptag-2979368-2026-08-25",
+      "headline": "Compare 1,000 schools in Punjab, Gujarat: Kejriwal's open challenge to BJPAAP chief Arvind Kejriwal challenged the BJP to jointly inspect 1,000 schools each in Punjab and Gujarat. He said the exercise would test rival education claims amid allegations of AI-led defamation."
     },
     {
       "sentiment": "negative",
@@ -231,33 +236,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bihar-government-job-protest-bpsc-70th-exam-march-patna-police-clash-aspirants-raj-bhavan-2979344-2026-08-25",
-      "headline": "Water cannons used as students break barricades on way to Bihar CM's residenceBihar government job aspirants marched towards the Chief Minister's residence in Patna, breaking through police barricades and clashing with security personnel."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/kejriwal-challenges-bjp-to-compare-1000-punjab-and-gujarat-schools-ptag-2979368-2026-08-25",
-      "headline": "Compare 1,000 schools in Punjab, Gujarat: Kejriwal's open challenge to BJPAAP chief Arvind Kejriwal challenged the BJP to jointly inspect 1,000 schools each in Punjab and Gujarat. He said the exercise would test rival education claims amid allegations of AI-led defamation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/a-taiwanese-actor-cheng-chnag-fan-an-indian-girl-and-a-hotel-why-their-story-went-viral-2978611-2026-08-25",
-      "headline": "A Taiwanese actor, an Indian girl and a hotel: Why their story went viralPhotos and videos of Cheng Chang Fan, a Taiwanese actor, with an Indian woman have triggered romance rumours online."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/onion-prices-rise-govt-sends-kanda-express-train-5-cities-control-hike-nashik-lasalgaon-2979423-2026-08-25",
-      "headline": "Onion prices rise 59%: Govt sends 'Kanda Express' trains to cool ratesThe government has started transporting onions by rail from Nashik in Maharashtra to five major cities \u2014 Delhi, Chennai, Kochi, Madurai and Guwahati, under the 'Kanda Express' initiative."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-islamic-nato-mecca-pact-dhaka-weighs-entry-nears-indias-eastern-flank-2978473-2026-08-25",
-      "headline": "Mecca Pact inches towards India's eastern flank. What's Bangladesh's price of entry?Bangladesh has kept the door open to joining the Saudi Arabia-Pakistan-Turkey Mecca Pact while saying any decision would depend on national interest. But Dhaka's possible entry will hinge on what Riyadh, Ankara and Islamabad offer. And, also on how much strategic freedom Bangladesh might have to give up while it exercises its 'Bangladesh First' policy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/culture-and-traditions-are-in-her-heart-not-neckline-kriti-sanon-hits-back-amid-raksha-bandhan-ad-outfit-row-2979449-2026-08-25",
-      "headline": "Culture is in woman's heart, not her neckline: Kriti Sanon fires back amid ad rowActor Kriti Sanon addressed the controversy over her Raksha Bandhan ad by emphasising that the festival's true spirit lies in emotions and traditions, not attire. She also highlighted the inclusion of her pet in the ad, underlining that dogs are considered family in her celebrations."
+      "url": "https://www.indiatoday.in/india/story/drdo-missile-technology-transfer-rajnath-singh-indian-defence-companies-2979532-2026-08-25",
+      "headline": "Rajnath Singh approves transfer of DRDO missile tech to Indian defence industryThe government has cleared the transfer of DRDO-developed conventional missile technologies to eligible Indian companies, in a move aimed at strengthening domestic defence manufacturing and expanding MSME participation in the sector."
     },
     {
       "sentiment": "positive",
@@ -266,13 +246,63 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-live-score-2nd-test-day-3-suthar-jadeja-gill-2979204-2026-08-25",
-      "headline": "Day 3 Live: Dinusha, Nuwantha fight but India on topIndia (IND) vs Sri Lanka (SL) Live Score 2nd Test Day 3: SL (216/7) vs IND (503/9d). Sonal Dinusha has fought hard in the first innings, but India are still on top as Sri Lanka are looking to avoid the follow on in Colombo."
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-delhi-student-suicide-alumnus-recalls-administrative-indifference-in-2011-2979527-2026-08-25",
+      "headline": "Prove your grandfather died: IIT Delhi alumnus recalls 2011 ordeal amid protestsAfter Rishikesh Kumar's death triggered protests at IIT Delhi, alumnus Shashant Shekhar recalled a 2011 incident when he was asked to prove his grandfather's death before getting a re-exam. His account raises a larger question: are institutions training faculty and staff to respond sensitively when students face grief or crisis?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/iit-delhi-rishikesh-kumar-death-external-inquiry-student-protest-2979298-2026-08-25",
-      "headline": "IIT Delhi students' protest spurs external probe into postgraduate's suicideIIT Delhi has ordered an external inquiry and formed a 5-member committee to probe into the death of MSc Physics student Rishikesh Kumar after a campus protest. The report, due in two weeks, will test the institute's response as students seek accountability."
+      "url": "https://www.indiatoday.in/entertainment/ott/story/netflix-breaks-silence-tapsee-pannu-gandhari-plagiarism-row-kanika-dhillon-defends-originality-2979413-2026-08-25",
+      "headline": "Netflix breaks silence on Gandhari plagiarism row, defends originality of filmAt the trailer launch of Gandhari, Netflix and Kanika Dhillon rejected writer Kalyan Bandi's plagiarism allegations. The dispute centres on Bandi's claim that the film resembles his 2019 registered story and title."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/onion-prices-rise-govt-sends-kanda-express-train-5-cities-control-hike-nashik-lasalgaon-2979423-2026-08-25",
+      "headline": "Govt sends 'Kanda Express' trains to 5 cities as onion prices rise 59%The government has started transporting onions by rail from Nashik in Maharashtra to five major cities \u2014 Delhi, Chennai, Kochi, Madurai and Guwahati, under the 'Kanda Express' initiative."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/kids-who-get-smartphones-early-may-have-weaker-memory-and-lower-academic-performance-study-2979431-2026-08-25",
+      "headline": "Kids who get smartphones early may have weaker memory: StudyWondering how bad smartphone use is for kids? A new study suggests too much screen time at certain ages can make kids struggle with memory and academic performance later."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-live-score-2nd-test-day-3-suthar-jadeja-gill-2979204-2026-08-25",
+      "headline": "Day 3 Highlights: Rain forces early stumps with India on topIndia (IND) vs Sri Lanka (SL) Highlights 2nd Test Day 3: SL (265/8) vs IND (503/9d). Rain has forced early stumps with India firmly on top in the Colombo Test. Sonal Dinusha has fought hard for his unbeaten 85, but Sri Lanka still need 38 more runs to avoid the follow-on."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bihar-newborn-sale-rs-3-lakh-dispute-leads-to-arrests-baby-rescued-2979523-2026-08-25",
+      "headline": "Newborn sold for Rs 4.5 lakh in Bihar; police arrest parents, ASHA workerThe parents had reportedly planned to sell the baby after birth because of poverty or other personal circumstances. Police are investigating the exact motive."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/rafale-fighter-jet-china-j16-combat-exercise-pakistan-india-impact-2979312-2026-08-25",
+      "headline": "Rafales face China's J-16 jets in rare drill: Why India is watching closelyChinese J-16 fighters engaged in direct aerial combat drills against Rafale jets for the first time during a joint military exercise between China and Egypt. For India, the exercise carries significance well beyond a routine military drill. Here's why."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/up-techie-video-call-with-father-after-layoff-leaves-him-ready-to-fight-back-2979419-2026-08-25",
+      "headline": "UP techie's video call with father after layoff leaves him ready to fight backAfter the techie was laid off, he informed his father and shared a video of their conversation on Instagram, giving a glimpse into the words that helped him stay positive after the setback."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/nitin-gadkari-new-generation-should-take-over-amid-cabinet-expansion-buzz-2979283-2026-08-25",
+      "headline": "Can no longer work as much: Nitin Gadkari says new generation should take overUnion Minister Nitin Gadkari's remarks that it was time to hand over work to the new generation sparked speculation about his political future. His office, however, clarified that the comments had no political connotation and were made specifically in the context of the work of his education-related trust."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/bangladesh-openness-to-mecca-pact-raises-indias-strategic-concerns-in-east-and-bay-of-bengal-2979580-2026-08-25",
+      "headline": "Will Dhaka join the Mecca Pact? The strategic stakes for IndiaThe Mecca Joint Defence Agreement was signed by Saudi Arabia, Pakistan and Turkey on 7 August 2026. It provides that an armed attack against one member will be regarded as an attack against all three."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/a-taiwanese-actor-cheng-chnag-fan-an-indian-girl-and-a-hotel-why-their-story-went-viral-2978611-2026-08-25",
+      "headline": "A Taiwanese actor, an Indian girl and a hotel: Why their story went viralPhotos and videos of Cheng Chang Fan, a Taiwanese actor, with an Indian woman have triggered romance rumours online."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/france-bwf-world-championships-gold-alex-lanier-thom-delphine-badminton-revolution-2979122-2026-08-25",
+      "headline": "A French revolution: How France produced badminton world championsAlex Lanier, Thom Gicquel, Delphine Delrue and the Popov brothers embody France's badminton revolution, built over 46 years through clubs, coaching, science and investment. It culminated in two historic BWF World Championships golds in Delhi on Sunday."
     },
     {
       "sentiment": "positive",
@@ -281,50 +311,45 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/piyush-goyal-wont-disappear-india-japan-investors-alibaba-jack-ma-china-2979415-2026-08-25",
-      "headline": "You won't disappear in India: Did Piyush Goyal take Jack Ma swipe at China?While presenting India as the most trusted destination for investments, Piyush Goyal took a veiled swipe at China without naming it. The Union Minister used the example of Alibaba founder Jack Ma to tell Japanese investors why they should pick India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/iit-student-suicides-government-measures-campus-safeguards-and-status-today-2979429-2026-08-25",
-      "headline": "Students protest after IIT deaths: Are campus suicide safeguards really working?Recent student deaths at IIT Delhi, IISc, IIT Bombay, IIT Kanpur and IIT Kharagpur have triggered fresh questions about campus safety and student suicides. As students protest, a look at the government's mental health measures, institutional safeguards and the latest NCRB data shows what has changed, what remains unfinished and where gaps persist."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/iit-delhi-student-death-family-alleges-ignored-suicidal-alerts-housing-denial-2979421-2026-08-25",
-      "headline": "Told them he was suicidal, no help: Brother of IIT Delhi student who jumped to deathRishikesh Kumar, an M.Sc. Physics student, jumped from the sixth floor of the Lecture Hall Complex in IIT Delhi. Police said no suicide note was recovered from the spot and are examining his counselling records, mobile phone and other materials as part of the investigation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-china-border-ajit-doval-china-visit-beijing-boundary-talks-wang-yi-arunachal-dispute-galwan-xi-jinping-2979182-2026-08-25",
-      "headline": "Ajit Doval, Chinese Foreign Minister hold key border talks amid Arunachal tensionsThe Ajit Doval-Wang Yi talks come as India and China seek to sustain the fragile thaw in ties along with unresolved territorial claims, renewed activity along the Arunachal frontier and the possibility of a PM Modi-Xi meeting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/gwalior-mans-girlfriend-gives-car-3400-bumper-to-bumper-kisses-cops-make-him-wipe-it-2979231-2026-08-25",
-      "headline": "Gwalior man's girlfriend plants 3,400 kisses on car, cops fine him Rs 5,500A car covered with around 3,400 lipstick kiss marks in Gwalior was traced by traffic police after its photos went viral. The social media-inspired makeover ended with a Rs 5,500 challan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mumbai-auto-rickshaw-strike-taxi-cab-ola-uber-shortage-drivers-face-out-of-syllabus-marathi-test-2979015-2026-08-25",
-      "headline": "Auto, taxi shortage in Mumbai as drivers face out-of-syllabus Marathi questionsMumbai's taxi and autorickshaw drivers say they are willing to learn Marathi, but claim RTO officials are asking questions beyond their training. As a three-day auto and taxi strike hits the city, commuters are struggling to find rides during peak monsoon season. Drivers are worried that the language test could threaten their livelihoods."
+      "url": "https://www.indiatoday.in/science/story/more-rain-coming-satellite-captures-massive-cloud-buildup-reviving-monsoon-delhi-ncr-rain-2979187-2026-08-25",
+      "headline": "More rain coming: Satellite captures massive cloud buildup reviving monsoonAn INSAT-3DS satellite image shows a vast build-up of monsoon clouds over eastern and central India. The pattern points to more uneven rainfall, with wetter eastern areas and relatively drier western and southern regions."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/jobs/story/iim-bangalore-graduate-rs-10-coolie-rs-681-crore-business-educ-2978842-2026-08-24",
       "headline": "IIM Bangalore graduate earned Rs 10 as coolie. Now runs Rs 681 crore businessPC Musthafa once left school to help his father earn a living, with his family surviving on Rs 10 a day. A teacher helped him return to school. Years later, he built iD Fresh Food into a Rs 681 crore company."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/sc-directs-rape-convict-tarun-tejpal-surrender-in-2-weeks-appeal-against-conviction-2979414-2026-08-25",
-      "headline": "Surrender in 2 weeks: SC denies Tarun Tejpal urgent relief in rape convictionThe Supreme Court rejected the contention raised by senior advocate Kapil Sibal, representing Tarun Tejpal, that he need not surrender for his appeal against the conviction in the 2013 rape case to be heard."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sl-vs-ind-colombo-test-day-3-match-report-prasidh-krishna-manav-suthar-rain-2979646-2026-08-25",
+      "headline": "Sri Lanka's resistance fails to loosen India's grip on rain-hit Day 3 in Colombo Sri Lanka resisted India's attack through Pasindu Sooriyabandara and Sonal Dinusha, but Prasidh Krishna and Manav Suthar kept chipping away as India remained firmly in control. Rain ended Day 3 early with Sri Lanka on 265/8."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/video/hong-kong-skills-india-womens-asia-cup-natasha-miles-interview-2979621-2026-08-25",
+      "headline": "Hong Kong ready for test of skills against India in Women's Asia Cup: Natasha Miles In an interview with India Today, Hong Kong captain Natasha Miles acknowledged India's star power but urged her team to focus on the game rather than reputations. She admitted facing big names like Smriti Mandhana, Renuka Thakur, Deepti Sharma and Harmanpreet Kaur would be a major challenge."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/womens-hockey-india-league-indian-womens-team-salima-tete-world-cup-2979553-2026-08-25",
+      "headline": "Don't kill Women's HIL: India's World Cup heroes make plea India's women's hockey players have urged authorities and team owners to keep the Women's Hockey India League alive. The women's edition of the HIL is in turmoil, with multiple teams considering pulling out of the tournament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/east-bengal-emami-group-exits-investor-role-continues-sponsor-2979568-2026-08-25",
+      "headline": "East Bengal: Emami Group exits investor role, to continue as sponsor Emami Group has exited its investor role in East Bengal, transferring its shares and voting rights back to the club, but will continue its association with the Red and Gold as a sponsor."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sunil-gavaskar-mackay-pitch-rating-australia-vs-bangladesh-test-2979502-2026-08-25",
+      "headline": "Hypocrisy is mind-boggling: Sunil Gavaskar slams Mackay pitch for AUS vs BAN Test Sunil Gavaskar tore into the Mackay surface after Australia wrapped up the second Test against Bangladesh inside two days. He said Australia escapes the scrutiny India faces for similar finishes, exposing double standards over pitch ratings."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sl-vs-ind-prabath-jayasuriya-icc-sanction-code-of-conduct-2979486-2026-08-25",
-      "headline": "ICC sanctions Prabath Jayasuriya for outburst against umpires in second Test Sri Lanka spinner Prabath Jayasuriya was officially reprimanded by the ICC on Tuesday for a Level 1 breach of the Code of Conduct during the second Test against India in Colombo."
+      "headline": "After Yashasvi and Asitha, ICC sanctions Prabath for outburst against umpires Sri Lanka spinner Prabath Jayasuriya was officially reprimanded by the ICC on Tuesday for a Level 1 breach of the Code of Conduct during the second Test against India in Colombo."
     },
     {
       "sentiment": "positive",
@@ -354,27 +379,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/michael-vaughan-severe-punishment-england-brydon-carse-nightclub-incident-2979242-2026-08-25",
-      "headline": "Michael Vaughan demands severe punishment after England's latest nightclub incident Michael Vaughan has called for severe punishment after England dropped Brydon Carse from their second Test squad amid an ongoing investigation into a nightclub incident in Derby."
+      "headline": "Michael Vaughan demands severe punishment after England's latest nightclub incidentMichael Vaughan has called for severe punishment after England dropped Brydon Carse from their second Test squad amid an ongoing investigation into a nightclub incident in Derby."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-live-score-2nd-test-day-3-suthar-jadeja-gill-2979204-2026-08-25",
-      "headline": "Day 3 Live: Dinusha, Nuwantha fight but India on top India (IND) vs Sri Lanka (SL) Live Score 2nd Test Day 3: SL (216/7) vs IND (503/9d). Sonal Dinusha has fought hard in the first innings, but India are still on top as Sri Lanka are looking to avoid the follow on in Colombo."
+      "headline": "Day 3 Highlights: Rain forces early stumps with India on topIndia (IND) vs Sri Lanka (SL) Highlights 2nd Test Day 3: SL (265/8) vs IND (503/9d). Rain has forced early stumps with India firmly on top in the Colombo Test. Sonal Dinusha has fought hard for his unbeaten 85, but Sri Lanka still need 38 more runs to avoid the follow-on."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gen-z-protests-uttar-pradesh-ekana-stadium-cricket-2979181-2026-08-25",
-      "headline": "Gen Z cricketers want 3 Ranji teams from Uttar Pradesh, stage protest Around 250 'Gen Z' cricketers and their parents staged a protest at Lucknow's Ekana Stadium, demanding three Ranji Trophy teams in Uttar Pradesh. The protesters argued that the state's size and population mean a single team cannot provide enough opportunities for young players."
+      "headline": "Gen Z cricketers want 3 Ranji teams from Uttar Pradesh, stage protestAround 250 'Gen Z' cricketers and their parents staged a protest at Lucknow's Ekana Stadium, demanding three Ranji Trophy teams in Uttar Pradesh. The protesters argued that the state's size and population mean a single team cannot provide enough opportunities for young players."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-india-mens-team-harmanpreet-singh-craig-fulton-2979087-2026-08-25",
-      "headline": "Kings vs Pakistan, paupers vs big teams: India's hockey reality exposed at WC India's defeat to Argentina closed a World Cup that exposed the men's limits against elite opposition. While India continues to dominate Asian sides like kings, against the world's best, they continue to underachieve."
+      "headline": "Kings vs Pakistan, paupers vs big teams: India's hockey reality exposed at WCIndia's defeat to Argentina closed a World Cup that exposed the men's limits against elite opposition. While India continues to dominate Asian sides like kings, against the world's best, they continue to underachieve."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/france-bwf-world-championships-gold-alex-lanier-thom-delphine-badminton-revolution-2979122-2026-08-25",
-      "headline": "A French revolution: How France produced badminton world champions Alex Lanier, Thom Gicquel, Delphine Delrue and the Popov brothers embody France's badminton revolution, built over 46 years through clubs, coaching, science and investment. It culminated in two historic BWF World Championships golds in Delhi on Sunday."
+      "headline": "A French revolution: How France produced badminton world championsAlex Lanier, Thom Gicquel, Delphine Delrue and the Popov brothers embody France's badminton revolution, built over 46 years through clubs, coaching, science and investment. It culminated in two historic BWF World Championships golds in Delhi on Sunday."
     },
     {
       "sentiment": "positive",
@@ -450,31 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/yashasvi-jaiswal-fine-icc-asitha-fernando-fight-controversy-sl-vs-ind-colombo-test-2978560-2026-08-24",
       "headline": "ICC hands Yashasvi Jaiswal, Asitha Fernando sanctions for Colombo altercationYashasvi Jaiswal and Asitha Fernando have both been fined 25 per cent of their match fees after their heated Colombo Test altercation. The pair also received one demerit point each after admitting to breaching the ICC Code of Conduct."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/brazil-vs-india-friendly-dhaka-training-base-kolkata-pitch-concerns-2978462-2026-08-24",
-      "headline": "No facility to train in India? Brazil plan practice in Dhaka before Kolkata matchBrazil are considering Dhaka as a training base before their October 3 friendly against India in Kolkata. The discussions come amid pitch concerns at Salt Lake Stadium and wider scrutiny over the match."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/fifa-presidency-election-ceferin-rules-out-bid-gianni-infantino-2978441-2026-08-24",
-      "headline": "UEFA chief Ceferin rules out FIFA presidency bid, says Infantino may face rivalUEFA chief Aleksander Ceferin has ruled out challenging Gianni Infantino for the FIFA presidency but expects an opposition candidate to emerge. Infantino, meanwhile, is courting smaller associations with a promise to narrow football's financial divide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rishabh-pant-six-colombo-roof-solar-panel-ind-vs-sl-2978396-2026-08-24",
-      "headline": "Injured Rishabh Pant braves sharp blows, breaks roof in Colombo with huge sixRishabh Pant battled through his wrist injury and Sri Lanka's relentless short-ball barrage to produce a trademark moment of defiance on Day 2 of the second Test in Colombo. The India wicketkeeper-batter smashed a 95m six off Lahiru Kumara that shattered a solar panel on the roof of the SSC Stadium."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sl-vs-ind-yashasvi-jaiswal-asitha-fernando-clash-will-fight-reply-colombo-test-2978383-2026-08-24",
-      "headline": "India will fight and reply: Yashasvi Jaiswal breaks silence on Fernando clashYashasvi Jaiswal has responded to the heated exchange with Asitha Fernando in Colombo, urging people not to judge the incident without knowing what was said. The India opener said the team will fight back when pushed."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/asian-games-tennis-selections-rohan-bopanna-slams-changes-five-qualifiers-hit-2978314-2026-08-24",
-      "headline": "Why have qualification at all? Rohan Bopanna slams Asian Games tennis selectionsRohan Bopanna has questioned India's revised Asian Games tennis selections, arguing that players who earned their rankings through international competition deserve their chance. The two-time gold medallist urged officials to let sporting performances decide."
     }
   ],
   "education": [
@@ -544,7 +544,7 @@
       "headline": "JNU students' body election on March 22 after 4 yearsThe Jawaharlal Nehru University Students' Union (JNUSU) polls will take place on March 22, more than four years after the last elections were held in September 2019."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/up-12th-board-exam-math-biology-question-papers-leaked-on-whatsapp-uttar-pradesh-2508890-2024-03-01",
       "headline": "UP 12th board exam math, biology papers leaked on WhatsApp, complaint filedThe mathematics and biology question papers for the Uttar Pradesh class 12 board exam were allegedly leaked on a WhatsApp group."
     },
