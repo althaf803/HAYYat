@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-canada-remittances-easier-payments-indian-students-sitharaman-champagne-2981551-2026-08-27",
+      "headline": "India, Canada explore easier cross-border remittances for 4 lakh studentsIndia and Canada are working to ease cross-border remittances and payments, potentially benefiting more than four lakh Indian students in Canada and their families in India. The issue was discussed at the inaugural Economic and Financial Dialogue in Toronto between Finance Minister Nirmala Sitharaman and Canadian Finance Minister Francois-Philippe Champagne, with further talks planned."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/subhash-chandras-office-issues-clarification-on-rs-22000-crore-insolvency-case-2981305-2026-08-27",
       "headline": "Subhash Chandra's office issues clarification on Rs 22,000-crore insolvency caseSubhash Chandra's office on Thursday clarified reports related to the Zee founder's personal insolvency case before the National Company Law Tribunal (NCLT)."
     },
@@ -94,14 +99,59 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/intern-earning-rs-30-lakh-salary-tech-jobs-engineering-students-skill-to-know-trading-algorithm-2980150-2026-08-26",
       "headline": "Why are firms paying interns Rs 30 lakh a month? The skill behind the big payHigh-frequency trading firms are offering engineering students internship packages running into tens of lakhs. The payouts reflect an intensifying race for quantitative talent as firms chase an edge in faster, data-led markets."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/demagnetise-bengaluru-experts-on-traffic-growth-and-what-the-city-wants-2980229-2026-08-26",
-      "headline": "Demagnetise Bengaluru: Experts on traffic, growth and what the city wantsAt the India Today Karnataka Summit 2026, experts discussed how Bengaluru can manage its rapid growth without losing what makes it one of India's most attractive cities."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/the-social-reckoning-trailer-2-mikey-madison-jeremy-allen-white-fight-big-tech-2981597-2026-08-28",
+      "headline": "The Social Reckoning trailer 2: Mikey Madison, Jeremy Allen White fight big tech The second trailer for The Social Reckoning follows Frances Haugen as she joins reporter Jeff Horwitz to expose Facebook's internal secrets. The film frames their clash with the company as a wider reckoning over social media's effect on young people and society."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/the-love-hypothesis-trailer-review-reinhart-bateman-spark-intense-chemistry-2981556-2026-08-27",
+      "headline": "The Love Hypothesis trailer review: Reinhart, Bateman spark intense chemistry The trailer for The Love Hypothesis introduces Lili Reinhart and Tom Bateman as Olive and Adam. Their chemistry and the familiar book moments suggest the adaptation is staying true to fans' expectations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/hollywood/story/peter-cullen-iconic-voice-of-optimus-prime-in-transformers-dies-at-85-2981541-2026-08-27",
+      "headline": "Peter Cullen, iconic voice of Optimus Prime in Transformers, dies at 85 Veteran voice actor Peter Cullen, celebrated for playing Optimus Prime in Transformers film series, died at his Los Angeles home on Wednesday. His family remembered a long career and asked fans to honour his compassion, integrity and loyalty."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/gv-narayana-rao-dies-at-73-chiranjeevi-mourns-close-friend-and-producer-2981506-2026-08-27",
+      "headline": "GV Narayana Rao dies at 73; Chiranjeevi mourns close friend and producer Veteran Telugu actor-producer GV Narayana Rao died in Hyderabad after a heart attack. Chiranjeevi remembered their close association, underlining Rao's long screen and production legacy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/daily-wager-requests-job-for-son-on-kbc-18-internet-calls-it-indias-reality-check-2981346-2026-08-27",
+      "headline": "Daily-wager requests job for son on KBC 18, Internet calls it India's reality check On Kaun Banega Crorepati 18, contestant Vivek Rathod's father appealed to the audience for a suitable job for his son. The moment triggered an emotional response in the studio and a wider debate online about employment and hardship."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/shweta-tiwari-says-online-abuser-wasnt-mns-worker-thanks-raj-thackeray-for-action-2981401-2026-08-27",
+      "headline": "Shweta Tiwari says online abuser wasn't MNS worker, thanks Raj Thackeray for action Actor Shweta Tiwari said the man who abused her online was not an MNS worker and thanked Raj Thackeray's team for tracing him. She said the response mattered, but added that online abuse against women remains a much larger problem."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/how-shahneel-gill-went-from-being-a-cricketers-sister-to-the-traitors-standout-2980969-2026-08-27",
+      "headline": "How Shahneel Gill went from being a cricketer's sister to The Traitors' standout Shahneel Gill's under-the-radar game drew praise from fellow contestants and made her one of the season's surprise standouts. Before The Traitors 2, she was known as Shubhman Gill's sister and was often seen supporting him in the stands."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/what-message-are-we-giving-sunil-pal-takes-aim-at-samay-raina-felicitation-2981349-2026-08-27",
+      "headline": "Sunil Pal questions Samay Raina's felicitation, says dark times have come Comedian Sunil Pal has expressed strong disapproval over Samay Raina's felicitation by the Maharashtra government. In a video, he questioned the message it sends given the controversy surrounding India's Got Latent."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/fans-defend-rukmini-vasanth-against-trolls-over-implied-intimate-scene-in-toxic-2981250-2026-08-27",
+      "headline": "Fans defend Rukmini Vasanth against trolls over implied intimate scene in Toxic Actor Rukmini Vasanth's fans pushed back after trolls targeted her over an implied intimate scene in Toxic: A Fairy Tale for Grown-Ups. The exchange turned into a wider argument about purity, parasocial behaviour and moral policing online."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/babita-singh-reporting-nimisha-sajayan-reveals-why-female-directors-are-more-understanding-2981286-2026-08-27",
+      "headline": "Babita Singh Reporting's Nimisha reveals why female directors are more understanding Actor Nimisha Sajayan says she enjoys working with female directors and felt an immediate connection to her character Baby in her next, Babita Singh Reporting. The film will premiere on Prime Video on August 28."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/what-toxics-worldwide-box-office-opening-means-for-yash-and-kannada-cinema-2981228-2026-08-27",
@@ -146,63 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/court-mein-goli-maarenge-haryanvi-song-at-centre-of-singer-ankit-baliyan-murder-2980995-2026-08-27",
       "headline": "Court Mein Goli Maarenge: Haryanvi song at centre of singer Ankit Baliyan's murder Bhari Court Mein Goli, late YouTuber Ankit Baliyan's popular Haryanvi track, is back in focus after his murder, for its violent courtroom narrative and striking parallels with the circumstances of his death. The official song video was released in 2025."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-box-office-geetu-mohandas-old-interview-resurfaces-amid-mixed-reviews-2981007-2026-08-27",
-      "headline": "Toxic backlash grows as Geetu's 'I never stick to script' remark resurfaces Director Geetu Mohandas' old comments about her fluid filmmaking process have resurfaced after Toxic received negative reviews. The director had earlier said she does not always stick to the script, sparking fresh discussion about the film's creative execution."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/shah-rukh-khan-abhay-verma-king-srk-changed-his-idea-of-stardom-2980932-2026-08-27",
-      "headline": "That's the man of my dreams: Abhay Verma on working with idol SRK in King Abhay Verma has opened up about sharing screen space with Shah Rukh Khan in King. He said the experience reshaped his idea of stardom and deepened his admiration for the actor."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/entertainment/music/story/who-was-ankit-baliyan-haryanvi-singer-gunned-down-after-20-rounds-outside-gym-2980927-2026-08-27",
-      "headline": "Who was Ankit Baliyan, Haryanvi singer gunned down after 12 rounds outside gym? Haryanvi singer and YouTuber Ankit Baliyan was shot dead outside a gym in Shamli. The killing has drawn attention to his rising career as police probe the attackers and motive."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/drishyam-4-announcement-triggers-memes-over-georgekutty-arrest-mohanlal-jeethu-joseph-2980914-2026-08-27",
-      "headline": "Arrest us and end it: Internet reacts to Drishyam 4 with hilarious memes The announcement of Drishyam 4 sparked a flood of memes about Mohanlal's Georgekutty and the unresolved case. The jokes reflected both excitement for Mohanlal's return and fatigue over the franchise's long-running murder mystery."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/video/samay-raina-jokes-about-past-run-in-with-maharashtra-cyber-cell-video-2980921-2026-08-27",
-      "headline": "Samay Raina goes from India's Got Latent accused to Maharashtra Cyber honouree Samay Raina joked about his past exchanges with the Maharashtra Cyber Cell after being felicitated by Devendra Fadnavis in Mumbai. His remarks turned the public honour into a callback to his earlier run-in with the cyber cell during India's Got Latent controversy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-baba-ramdev-row-bedroom-bat-jawani-remark-businessman-2980884-2026-08-27",
-      "headline": "Was Baba Ramdev hanging in my bedroom like a bat? Kangana Ranaut steps up attack Kangana Ranaut has hit back at Baba Ramdev over his remarks on her past and youth. The exchange has deepened their feud, which began over her comments on Gen Z protesters."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/spirit-has-37-days-to-roar-before-varanasi-sandeep-vanga-says-itll-be-enough-2980876-2026-08-27",
-      "headline": "Spirit has 37 days to roar before Varanasi; Sandeep Vanga says 'it'll be enough' Director Sandeep Reddy Vanga said Spirit has enough room before Varanasi and called Rajamouli's film the bigger one. He also said Spirit is likely to get an A certificate and that half the film has been shot."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/samay-raina-honoured-by-maharashtra-cm-devendra-fadnavis-jokes-about-past-cyber-cell-run-in-2980890-2026-08-27",
-      "headline": "Samay Raina, honoured by Cyber Cell, leaves CM in splits with jokes on Latent row Once summoned by Maharashtra Cyber over the India's Got Latent row, Samay Raina was back on its stage- this time being honoured. The comedian had the CM in splits as he turned his controversial past with the agency into fresh jokes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-kriti-sanon-raksha-bandhan-ad-criticism-festival-culture-2980865-2026-08-27",
-      "headline": "Bralette wasn't major point: Kangana flips on Kriti's Rakhi ad after 'bikini' jibe Kangana Ranaut said her criticism of Kriti Sanon's Raksha Bandhan advertisement was aimed at the festival's cultural context, not the actor. She said the controversy reflected concerns over missing traditions, family settings and religious symbolism in festive advertising."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-mourns-kuku-kohlis-death-offers-condolences-to-aruna-irani-2980850-2026-08-27",
-      "headline": "Salman Khan mourns Kuku Kohli's death, offers condolences to Aruna Irani Actor Salman Khan mourned filmmaker Kuku Kohli's death and offered condolences to his wife Aruna Irani and family. Kuku Kohli, known for directing Phool Aur Kaante, died at 77 in Mumbai."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-still-going-strong-nda-projected-to-win-326-seats-if-lok-sabha-polls-were-held-today-mood-of-the-nation-2981276-2026-08-27",
-      "headline": "PM still going strong, NDA likely to win 326 seats if polls held today: MOTNThe BJP-led NDA remains firmly in the driver's seat, and is expected to retain power with a comfortable majority of 326 seats if Lok Sabha elections are held today, as per the MOTN survey. However, its numbers have slipped from the previous survey."
+      "headline": "PM still going strong, NDA likely to win 326 seats if polls held today: MOTNThe BJP-led NDA remains firmly in the driver's seat, and is expected to retain power with a comfortable majority of 326 seats if Lok Sabha elections are held today, as per the India Today-CVoter Mood of the Nation survey. However, its numbers have slipped from the previous survey."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/nepal-tibet-floods-dead-indians-untraceable-barrier-lake-risk-2981566-2026-08-28",
+      "headline": "Nepal toll nears 400 as another flood threatens, 290 Indians untraceableNepal's deadliest floods in years have left hundreds missing, including Indians, while destroyed infrastructure hampers rescue efforts and a rapidly filling barrier lake raises fears of another devastating surge downstream."
     },
     {
       "sentiment": "positive",
@@ -211,13 +216,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/kathmandu-says-china-warned-barrier-lake-near-nepal-tibet-border-could-result-in-fresh-floods-2981229-2026-08-27",
-      "headline": "Fresh flood likely in 3 days due to barrier lake, China alerts NepalChina has warned Nepal of another possible flood within three days as a barrier lake upstream overflows, following a glacier-triggered flood and mudslide that devastated areas along the border."
+      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-india-women-beat-germany-best-finish-fifth-place-2981383-2026-08-27",
+      "headline": "India Women seal best Hockey World Cup finish since 1974, beat Germany 3-1India women beat Germany 3-1 on Thursday in Amstelveen and finished fifth at the 2026 Hockey World Cup. The result marked their best World Cup finish since their fourth-place finish in the inaugural 1974 edition."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/story/delhi-ncr-traffic-raksha-bandhan-rakhi-rush-slows-dme-nh-9-noida-ncr-ghaziabad-roads-2981518-2026-08-27",
+      "headline": "Raksha bandhan rush chokes Delhi-NCR as traffic stretches for milesRaksha Bandhan traffic caused major congestion across Delhi-NCR on Thursday evening, with long queues reported on the Delhi-Meerut Expressway, NH-9 and key roads in Ghaziabad, including Lal Kuan and GT Road. Traffic also moved slowly near Noida's Botanical Garden Metro Station as festive travellers and office-goers crowded the roads."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jp-nadda-meets-reservation-reform-activists-harsh-dubey-ajeet-bharti-quota-cjp-abhijeet-dipke-poser-2981142-2026-08-27",
-      "headline": "Nadda meets quota-reform activists; plot against General class, says Ajeet BhartiUnion minister JP Nadda met some reservation-reform activists, including Harsh Dubey, on Thursday. Nadda said another meeting with members of the general category will be held soon. Quota reform activist, Ajeet Bharti dismissed the outreach as a staged negotiation that he said ignored the movement's actual demands."
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-england-lords-test-pcb-complaint-imran-khan-sons-sky-sports-interview-2981603-2026-08-28",
+      "headline": "Pakistan threaten to boycott Lord's Test over interview with Imran Khan's sonsThe Pakistan Cricket Board lodged a formal complaint with Sky Sports after Mike Atherton's interview with Imran Khan's sons was aired during the lunch break on Day 1 of the second Test at Lord's."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-motn-survey-2026-india-bloc-projected-ahead-of-nda-lok-sabha-seats-mood-of-nation-yogi-adityanath-modi-2981297-2026-08-27",
+      "headline": "UP turns tricky for BJP if Lok Sabha polls held today: Mood of the NationThe August 2026 Mood of the Nation survey suggests growing anti-incumbency sentiment across the Hindi heartland, with poll-bound Uttar Pradesh emerging as the starkest example. The state's projected numbers mark a sharp reversal from January, when the BJP-led NDA held a clear advantage over the INDIA bloc."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/nepal-tibet-floods-texas-couple-deepak-madhu-ahuja-missing-kailash-pilgrimage-2981484-2026-08-27",
+      "headline": "We just want them home: Texas sisters search for parents lost in Nepal floodsDeepak and Madhu Ahuja, a Texas-based Indian-origin couple, went missing after flash floods hit the Nepal-Tibet border as they returned from a Mount Kailash pilgrimage. Their daughters have been seeking answers from officials as rescuers search for hundreds still untraced across the disaster zone."
     },
     {
       "sentiment": "positive",
@@ -226,18 +246,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nearly-300-indian-tourists-missing-after-flash-floods-says-nepals-foreign-minister-shisir-khanal-2980912-2026-08-27",
-      "headline": "332 dead as Nepal flash floods leave trail of destruction; 288 Indians missing Live updatesFlash floods triggered by a possible ice avalanche in Nepal and Tibet have killed 332 people so far and left nearly 1,500 missing, police said. India has confirmed that 288 of its nationals are missing in Nepal."
+      "url": "https://www.indiatoday.in/india/west-bengal/story/abhishek-banerjee-tmc-office-action-calcutta-high-court-vendetta-allegations-2981596-2026-08-28",
+      "headline": "Abhishek Banerjee alleges political vendetta after action at TMC officeAbhishek Banerjee alleged political vendetta after action at a TMC office, claiming workers were manhandled and the party signboard removed without due process. TMC has moved the Calcutta High Court, with the matter likely to be heard on Friday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/cockroach-janta-party-protest-success-electoral-politics-motn-survey-2981299-2026-08-27",
-      "headline": "Would CJP get votes if it contested polls today? What MOTN survey saysThe Cockroach Janta Party has chosen to remain a pressure group after emerging from the NEET leak protest. The Mood of the Nation survey shows more respondents backed that course than wanted it to enter electoral politics."
+      "url": "https://www.indiatoday.in/india/story/jp-nadda-meets-reservation-reform-activists-harsh-dubey-ajeet-bharti-quota-cjp-abhijeet-dipke-poser-2981142-2026-08-27",
+      "headline": "Nadda meets quota-reform activists; plot against General class, says Ajeet BhartiUnion minister JP Nadda met some reservation-reform activists, including Harsh Dubey, on Thursday. Nadda said another meeting with members of the general category will be held soon. Quota reform activist, Ajeet Bharti dismissed the outreach as a staged negotiation that he said ignored the movement's actual demands."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delimitation-parliament-session-kharge-modi-all-party-meet-rijiju-hint-2981135-2026-08-27",
-      "headline": "Kharge writes to PM after Rijiju drops Parliament session hint in India Today interviewHours after Kiren Rijiju hinted at the possibility of a special Parliament session in an exclusive interview with India Today, Mallikarjun Kharge, in a fresh letter to PM Modi, reiterated his demand for an all-party meeting on the government's proposed delimitation exercise."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/muskan-murder-accused-imran-arrested-after-west-delhi-police-encounter-tilak-nagar-delhi-2981598-2026-08-28",
+      "headline": "Gym trainer accused in Delhi model's murder shot in legs during encounterPolice arrested Imran after an encounter in the Muskan murder case in Delhi's Tilak Nagar. The development ended a manhunt as investigators continued to examine the motive."
     },
     {
       "sentiment": "positive",
@@ -245,69 +265,39 @@
       "headline": "He's 16, in Class 12, and pays his father Rs 2 lakh a month: Meet Kerala's AI prodigyAt 16, while most teenagers are still figuring out what comes after Class 12, Raul John Aju is already running an AI startup, and paying his father Rs 2 lakh a month. But behind the startling headline is a bigger story of curiosity, ambition and the humility to keep learning."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/subhash-chandras-office-issues-clarification-on-rs-22000-crore-insolvency-case-2981305-2026-08-27",
-      "headline": "Subhash Chandra's office issues clarification on Rs 22,000-crore insolvency caseSubhash Chandra's office on Thursday clarified reports related to the Zee founder's personal insolvency case before the National Company Law Tribunal (NCLT)."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-suspends-two-government-school-teachers-over-rss-march-participation-citing-service-rules-yadgir-2981469-2026-08-27",
+      "headline": "Karnataka suspends 2 govt school teachers for participating in RSS marchesYadgir education authorities suspended two government school teachers over alleged participation in RSS marches. The action coincides with Karnataka's push to regulate private use of government premises and public grounds."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-motn-survey-2026-india-bloc-projected-ahead-of-nda-lok-sabha-seats-mood-of-nation-yogi-adityanath-modi-2981297-2026-08-27",
-      "headline": "UP turns tricky for BJP if Lok Sabha polls held today: Mood of the NationThe August 2026 Mood of the Nation survey suggests growing anti-incumbency sentiment across the Hindi heartland, with Uttar Pradesh emerging as the starkest example. The state's projected numbers mark a sharp reversal from January, when the BJP-led NDA held a clear advantage over the INDIA bloc."
+      "url": "https://www.indiatoday.in/mood-of-the-nation/story/modi-government-corruption-price-rise-inflation-biggest-failure-mood-of-the-nationa-survey-2981362-2026-08-27",
+      "headline": "43% say corruption increased under NDA govt; lack of jobs biggest failureThe latest India Today-CVoter Mood of the Nation survey found 43% of respondents believe corruption has increased under the Modi government. The survey also revealed that respondents identified unemployment as India's biggest problem and price rise as the NDA government's top failure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/kathmandu-says-china-warned-barrier-lake-near-nepal-tibet-border-could-result-in-fresh-floods-2981229-2026-08-27",
+      "headline": "Fresh flood likely in 3 days due to barrier lake, China alerts NepalChina has warned Nepal of another possible flood within three days as a barrier lake upstream overflows, following a glacier-triggered flood and mudslide that devastated areas along the border."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/how-shahneel-gill-went-from-being-a-cricketers-sister-to-the-traitors-standout-2980969-2026-08-27",
+      "headline": "How Shahneel Gill went from being a cricketer's sister to The Traitors' standoutShahneel Gill's under-the-radar game drew praise from fellow contestants and made her one of the season's surprise standouts. Before The Traitors 2, she was known as Shubhman Gill's sister and was often seen supporting him in the stands."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/nepal-floods-sadhguru-breaks-down-isha-foundation-pilgrims-rescue-operation-2980994-2026-08-27",
-      "headline": "Sadhguru breaks down, gloom at Isha camp after 80 pilgrims lost in Nepal floodsStruggling to hold back his tears, Sadhguru's hands trembled as he announced that 80 Isha Foundation members were lost in the devastating flash floods that struck the Nepal-Tibet border on Wednesday."
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/nepal-floods-up-high-alert-maharajganj-kushinagar-gandak-levels-rise-2981609-2026-08-28",
+      "headline": "UP sounds high alert in border districts after deadly Nepal floodsUttar Pradesh has sounded a high alert in border districts and sent rescue teams to Nepal after deadly flash floods. The move comes as river levels rise, Indian tourists remain missing and vulnerable villages are being warned."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/nepal-flood-doald-trump-offers-help-as-toll-nears-400-over-1300-missing-tibet-border-2981590-2026-08-28",
+      "headline": "Anything they want, we'll have: Trump offers Nepal help as flood toll nears 400Donald Trump said the US had offered Nepal any help it needed after flash floods and landslides along the Nepal-Tibet border. The offer came as rescuers searched cut-off areas, with hundreds still missing and fresh flooding risks flagged."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/egg-price-ike-by-40-winter-demand-ethanol-diversion-of-maize-factors-2981020-2026-08-27",
-      "headline": "Egg price hits record high at Rs 14 apiece. Is there an ethanol angle?India's eggs are getting costlier, and a key poultry feed ingredient is at the heart of the problem. As more maize is diverted to ethanol production, poultry farmers are facing higher feed costs. This is raising questions over whether the pressure on egg prices could intensify when winter demand picks up."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-extends-deadline-for-auto-cab-drivers-to-learn-marathi-by-one-year-amid-protests-2981238-2026-08-27",
-      "headline": "Maharashtra extends Marathi deadline for auto, cab drivers by a year amid protestsThe Chief Minister said representatives of auto-rickshaw and taxi drivers' organisations had met him and sought an additional year for drivers to learn Marathi. Accepting their demand, the government decided to give them the extension."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-baba-ramdev-row-bedroom-bat-jawani-remark-businessman-2980884-2026-08-27",
-      "headline": "Was Baba Ramdev hanging in my bedroom like a bat? Kangana Ranaut steps up attackKangana Ranaut has hit back at Baba Ramdev over his remarks on her past and youth. The exchange has deepened their feud, which began over her comments on Gen Z protesters."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/arjun-singh-firs-calcutta-high-court-closes-plea-after-police-file-closure-reports-ptag-2981032-2026-08-27",
-      "headline": "Calcutta HC disposes of BJP leader's plea after cops call 10 FIRs mistake of factsThe Calcutta High Court closed BJP leader and Bengal Minister Arjun Singh's petition after Barrackpore Police filed closure reports in all 10 FIRs. The case underscores how politically tinged complaints can collapse when investigations find no offence."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-ending-explained-ticket-death-raya-guilt-final-twist-2980983-2026-08-27",
-      "headline": "Toxic ending explained: The Raya-Ticket twist that changes everything you watchedYash and director Geetu Mohandas's Toxic traces Raya's rise from a brutal childhood to a criminal empire in Goa and Macau. The final reveal around Ticket turns the gangster saga into a story about guilt, trauma and inherited violence."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/mark-zuckerberg-wanted-to-cut-meta-teams-by-60-but-ai-agents-had-other-plans-2980877-2026-08-27",
-      "headline": "Mark Zuckerberg wanted to cut Meta teams by 60%, but AI agents had other plansMeta wanted to build an AI-native company with fewer humans and more AI agents. But the plan appeared harder than expected. Here's what went wrong."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nirmala-sitharaman-imf-sri-lanka-financial-crisis-ali-sabry-india-help-gita-gopinath-2980958-2026-08-27",
-      "headline": "Sri Lanka faced a cold IMF, then Sitharaman turned the tide: Ex-minister on India helpFormer Sri Lankan Finance Minister Ali Sabry has revealed how his Indian counterpart Nirmala Sitharaman's intervention helped the island nation secure IMF support amid its worst financial crisis. Sitharaman's intervention \"laid the foundation for its economic recovery\", Sabry said."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/mumbai-bhandup-newlywed-jumps-survives-fall-after-landing-on-tree-rescued-2980841-2026-08-27",
-      "headline": "Woman jumps from building, lands on tree. Video shows her stuck in branches26-year-old newlywed Pratiksha Hiwrale allegedly jumped from the 10th floor of a building but survived after landing in an adjacent tree, where she was rescued by the fire brigade."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/samay-raina-honoured-by-maharashtra-cm-devendra-fadnavis-jokes-about-past-cyber-cell-run-in-2980890-2026-08-27",
-      "headline": "Samay Raina, honoured by Cyber Cell, leaves CM in splits with jokes on Latent rowOnce summoned by Maharashtra Cyber over the India's Got Latent row, Samay Raina was back on its stage- this time being honoured. The comedian had the CM in splits as he turned his controversial past with the agency into fresh jokes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/china-medog-dam-near-india-nepal-tibet-flood-experts-warning-2980761-2026-08-27",
-      "headline": "Ticking Chinese bomb near India: Experts flag China's monster dam after Nepal devastationOver 100 have been killed and at least 750 are missing in Nepal after floods triggered by an avalanche in Tibet. The devastation has made experts raise a red flag over the 60,000-MW dam that China is building in the high seismic zone in Medog county, close to the border with Arunachal Pradesh."
+      "url": "https://www.indiatoday.in/world/story/lake-ontario-renamed-lake-america-trump-us-order-canada-trade-tensions-ptag-2981562-2026-08-27",
+      "headline": "Trump signs order renaming Lake Ontario as Lake America in provocation to CanadaDonald Trump signed an order renaming Lake Ontario as Lake America for US official use. Lake Ontario is one of North America's five Great Lakes and forms part of the border between Canada's Ontario province and New York state."
     },
     {
       "sentiment": "negative",
@@ -316,60 +306,135 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-kriti-sanon-old-national-award-look-resurfaces-amid-ad-row-2981027-2026-08-27",
-      "headline": "Kangana Ranaut's old National Award look goes viral amid Kriti Sanon ad rowOld video and photos of Kangana Ranaut receiving the National Award has resurfaced as criticism over her comments on Kriti Sanon's Raksha Bandhan advertisement continues. The comparison has widened the social media debate over cultural standards, festival imagery and women's clothing choices."
+      "url": "https://www.indiatoday.in/india/story/delimitation-parliament-session-kharge-modi-all-party-meet-rijiju-hint-2981135-2026-08-27",
+      "headline": "Kharge writes to PM after Rijiju drops Parliament session hint in India Today interviewHours after Kiren Rijiju hinted at the possibility of a special Parliament session in an exclusive interview with India Today, Mallikarjun Kharge, in a fresh letter to PM Modi, reiterated his demand for an all-party meeting on the government's proposed delimitation exercise."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/subhash-chandras-office-issues-clarification-on-rs-22000-crore-insolvency-case-2981305-2026-08-27",
+      "headline": "Subhash Chandra's office issues clarification on Rs 22,000-crore insolvency caseSubhash Chandra's office on Thursday clarified reports related to the Zee founder's personal insolvency case before the National Company Law Tribunal (NCLT)."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/apple-is-launching-iphone-18-pro-on-september-9-here-is-everything-you-can-expect-from-it-2981154-2026-08-27",
+      "headline": "Apple is launching iPhone 18 Pro on September 9, here is everything you can expect from itThe iPhone 18 Pro is shaping up to be far more than another yearly refresh, with a new A20 Pro chip, bigger battery, smarter cameras and a smaller Dynamic Island. Here's what we know so far."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-england-lords-test-pcb-complaint-imran-khan-sons-sky-sports-interview-2981603-2026-08-28",
+      "headline": "Pakistan threaten to boycott Lord's Test over interview with Imran Khan's sons The Pakistan Cricket Board lodged a formal complaint with Sky Sports after Mike Atherton's interview with Imran Khan's sons was aired during the lunch break on Day 1 of the second Test at Lord's."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/athletics/story/neeraj-chopra-diamond-league-final-rumesh-pathirage-wins-zurich-92-07m-2981601-2026-08-28",
+      "headline": "Neeraj qualifies for Diamond League Finals, Rumesh wins with 92.07m in Zurich Neeraj Chopra sneaked into the Diamond League Final in Brussels despite skipping three meetings. Rumesh Pathirage underlined his status as the form athlete with a 92.07m win in Zurich Diamond League on Thursday, August 27."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-pakistan-lords-test-day-1-report-abbas-bad-light-early-stumps-2981570-2026-08-27",
+      "headline": "2nd Test: Abbas puts Pakistan on top before bad light forces early stumps England vs Pakistan: Mohammad Abbas and Mohammad Ali starred with the ball as Pakistan reduced England to 248/9 on a rain-hit opening day of the second Test at Lord's."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sonal-dinusha-sri-lanka-vs-india-twin-centuries-save-colombo-test-2981476-2026-08-27",
+      "headline": "Sonal Dinusha lights up Colombo Test vs India with superhuman effort: Stat Pack SL vs IND: Sonal Dinusha was Sri Lanka's standout batter in the two-Test series against India, scoring 420 runs at an average of 140. His unbeaten 133 in Colombo helped Sri Lanka survive the follow-on and secure a hard-fought draw."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/champions-league-2026-27-full-draw-psg-madrid-bayern-manchester-asenal-2981540-2026-08-27",
+      "headline": "PSG to meet Barcelona, Manchester United face Bayern Munich in league stage Champions League: Paris Saint-Germain and Real Madrid have been handed blockbuster fixtures in the 2026-27 league phase, with the defending champions drawn against Barcelona and Manchester City, while the record 15-time winners will face Arsenal and Inter Milan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/india-women-sjoerd-marijne-fifth-hockey-world-cup-win-over-germany-2981535-2026-08-27",
+      "headline": "Chak De: Sjoerd Marijne proud as India women cap Hockey World Cup campaign in style Sjoerd Marijne celebrated India women's historic fifth-place finish at the Hockey World Cup with a spirited \"Chak De India\" after their 3-1 victory over Germany. The Dutch coach praised his young side's achievement while stressing the need for greater consistency ahead of the Asian Games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-t20-asia-cup-harmanpreet-kaur-asian-teams-improve-2981507-2026-08-27",
+      "headline": "Harmanpreet Kaur expects competitive Asia Cup with Asian teams improving rapidly India captain Harmanpreet Kaur said on Thursday that her team will not single out any opponent at the Women's T20 Asia Cup, with the focus instead on playing good cricket as Asian teams continue to improve."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-2026-draw-carlos-alcaraz-novak-djokovic-aryna-sabalenka-2981500-2026-08-27",
+      "headline": "Carlos Alcaraz, Novak Djokovic in same half as US Open announces singles draw Carlos Alcaraz and Novak Djokovic have landed in the same half of the 2026 US Open draw, setting up the possibility of a blockbuster semi-final clash. Aryna Sabalenka begins her bid for a historic three-peat, with Elena Rybakina, Coco Gauff and Iga Swiatek among the leading challengers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/suryakumar-yadav-eyes-india-comeback-hard-work-statement-2981477-2026-08-27",
+      "headline": "Suryakumar Yadav hopeful of India comeback: Putting in all the hard work Former India T20I captain Suryakumar Yadav, who has lost his spot in the national side, said on Thursday that he is putting in all the hard work and hoping things fall into place in the future."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/football/story/uefa-criminal-proceedings-gianni-infantino-fifa-world-cup-sale-2981435-2026-08-27",
+      "headline": "UEFA prepares Swiss criminal complaint against Gianni Infantino over World Cup sale UEFA has stepped up its legal challenge against FIFA president Gianni Infantino, seeking evidence that could be used in criminal proceedings over a controversial plan to sell stakes in the governing body's most valuable competitions to private investors."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-vs-india-2nd-test-gary-kirsten-praises-sonal-dinusha-2981396-2026-08-27",
+      "headline": "Sonal thrives in tough situations: Kirsten praises SL batter after gritty draw Sri Lanka vs India: Sonal Dinusha impressed Sri Lanka coach Gary Kirsten with his ability to thrive under pressure after his twin hundreds helped secure a draw against India in Colombo."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-india-women-beat-germany-best-finish-fifth-place-2981383-2026-08-27",
+      "headline": "India Women seal best Hockey World Cup finish since 1974, beat Germany 3-1India women beat Germany 3-1 on Thursday in Amstelveen and finished fifth at the 2026 Hockey World Cup. The result marked their best World Cup finish since their fourth-place finish in the inaugural 1974 edition."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-mohammed-siraj-injury-colombo-test-draw-india-sri-lanka-2981333-2026-08-27",
+      "headline": "Siraj not injured: Gill offers bizarre explanation for scratchy Colombo Test showSL vs IND: Shubman Gill defended Mohammed Siraj and India's bowlers after Sri Lanka batted out a draw in the Colombo Test. The result gave India a 1-0 series win but weakened their World Test Championship position."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/yastika-bhatia-captain-india-a-captain-australia-a-series-2981295-2026-08-27",
-      "headline": "After Asia Cup snub, Yastika Bhatia named India A captain for Australia A series Yastika Bhatia has been named India A captain in the One-Day and Multi-Day fixtures against Australia A. The left-handed batter recently played in the T20 World Cup before being left out of the Women's Asia Cup squad."
+      "headline": "After Asia Cup snub, Yastika Bhatia named India A captain for Australia A seriesYastika Bhatia has been named India A captain in the One-Day and Multi-Day fixtures against Australia A. The left-handed batter recently played in the T20 World Cup before being left out of the Women's Asia Cup squad."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/atletico-madrid-rule-out-julian-alvarez-sale-barcelona-2981277-2026-08-27",
-      "headline": "Atletico Madrid rule out Julian Alvarez sale to Barcelona in new statement Atletico Madrid have ruled out selling Julian Alvarez to La Liga rivals Barcelona, despite the Argentine striker's desire to play for the Catalan club."
+      "headline": "Atletico Madrid rule out Julian Alvarez sale to Barcelona in new statementAtletico Madrid have ruled out selling Julian Alvarez to La Liga rivals Barcelona, despite the Argentine striker's desire to play for the Catalan club."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/wtc-2025-27-india-vs-sri-lanka-shubman-gill-backs-final-hopes-after-colombo-draw-2981261-2026-08-27",
-      "headline": "Shubman Gill confident India can reach WTC final despite Colombo Test draw Shubman Gill remains confident that India can still reach the WTC 2025-27 final despite the drawn Colombo Test denting their qualification hopes. India will now turn their focus towards the crucial two-Test series against New Zealand in November."
+      "headline": "Shubman Gill confident India can reach WTC final despite Colombo Test drawShubman Gill remains confident that India can still reach the WTC 2025-27 final despite the drawn Colombo Test denting their qualification hopes. India will now turn their focus towards the crucial two-Test series against New Zealand in November."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-wtc-final-chances-after-colombo-test-draw-sri-lanka-2981214-2026-08-27",
-      "headline": "SL vs IND: Can India still reach the WTC Final after the Colombo draw? Sonal Dinusha's unbeaten 133 helped Sri Lanka hold India to a draw in Colombo and deny them a 2-0 series win. India still took the series 1-0 after their 165-run win in Galle, but the result hurt their WTC hopes. The draw left India fifth with a PCT of 51.51%. With seven Tests left, India now has little room for dropped points."
+      "headline": "SL vs IND: Can India still reach the WTC Final after the Colombo draw?Sonal Dinusha's unbeaten 133 helped Sri Lanka hold India to a draw in Colombo and deny them a 2-0 series win. India still took the series 1-0 after their 165-run win in Galle, but the result hurt their WTC hopes. The draw left India fifth with a PCT of 51.51%. With seven Tests left, India now has little room for dropped points."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shubman-gill-captaincy-manjrekar-gives-7-10-after-sri-lanka-draw-colombo-test-2981175-2026-08-27",
-      "headline": "Hit or miss? Shubman Gill gets 7 out of 10 for captaincy in Colombo Test draw Sri Lanka held India to a draw in the second and final Test of the series in Colombo. Despite India enforcing the follow-on on the morning of Day 4, they were unable to bowl Sri Lanka out in their second innings. Former India cricketer Sanjay Manjrekar said it was important to consider the conditions when judging Shubman Gill's captaincy."
+      "headline": "Hit or miss? Shubman Gill gets 7 out of 10 for captaincy in Colombo Test drawSri Lanka held India to a draw in the second and final Test of the series in Colombo. Despite India enforcing the follow-on on the morning of Day 4, they were unable to bowl Sri Lanka out in their second innings. Former India cricketer Sanjay Manjrekar said it was important to consider the conditions when judging Shubman Gill's captaincy."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-2nd-test-match-report-sonal-dinusha-shubman-gill-gautam-gambhir-2981160-2026-08-27",
-      "headline": "First away series win for Gambhir, but Dinusha dents India's WTC Final charge Gautam Gambhir finally has his first away Test series win as India head coach, but the achievement came under tough conditions in Colombo. Playing the 2nd Test match, Sri Lanka's lower order batted out the entire final day to deny India a series cleansweep."
+      "headline": "First away series win for Gambhir, but Dinusha dents India's WTC Final chargeGautam Gambhir finally has his first away Test series win as India head coach, but the achievement came under tough conditions in Colombo. Playing the 2nd Test match, Sri Lanka's lower order batted out the entire final day to deny India a series cleansweep."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/india-vs-uruguay-football-friendly-fifa-world-cup-october-2981131-2026-08-27",
-      "headline": "India to face two-time FIFA World Cup winner Uruguay after Brazil clash India will face three World Cup-playing nations in a packed international window, with Panama in Bengaluru followed by Brazil and Uruguay in Kolkata. The Uruguay clash on October 6 completes the high-profile schedule."
+      "headline": "India to face two-time FIFA World Cup winner Uruguay after Brazil clashIndia will face three World Cup-playing nations in a packed international window, with Panama in Bengaluru followed by Brazil and Uruguay in Kolkata. The Uruguay clash on October 6 completes the high-profile schedule."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/india-vs-panama-friendly-bengaluru-sree-kanteerava-stadium-september-26-2981115-2026-08-27",
-      "headline": "Bengaluru confirmed as venue for India vs Panama friendly on September 26 Bengaluru will host India's September 26 friendly against Panama at the Sree Kanteerava Stadium. The venue confirmation adds another major fixture to India's build-up for their October 3 clash against Brazil in Kolkata."
+      "headline": "Bengaluru confirmed as venue for India vs Panama friendly on September 26Bengaluru will host India's September 26 friendly against Panama at the Sree Kanteerava Stadium. The venue confirmation adds another major fixture to India's build-up for their October 3 clash against Brazil in Kolkata."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/athletics/story/pm-modi-khelo-india-dialogue-olympics-medal-tally-urges-more-sports-participation-2981008-2026-08-27",
-      "headline": "PM Modi urges India to target more Olympic sports beyond its medal strengths Prime Minister Narendra Modi has urged India to expand its Olympic footprint, saying the country misses out on a large share of medal events. He also called for greater focus on sports such as surfing and sport climbing."
+      "headline": "PM Modi urges India to target more Olympic sports beyond its medal strengthsPrime Minister Narendra Modi has urged India to expand its Olympic footprint, saying the country misses out on a large share of medal events. He also called for greater focus on sports such as surfing and sport climbing."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/talent-hunt-for-2036-olympics-announced-focus-on-emerging-sports-ecosystem-youth-infrastructure-ytvd-2980992-2026-08-27",
-      "headline": "Talent Hunt For 2036 Olympics Announced; Focus On Emerging Sports Ecosystem & Youth Infrastructure A major sports initiative was highlighted during the Khelo India Dialogue, emphasizing the need to expand success into emerging sports such as surfing, sports climbing, water sports, and winter sports by capitalizing on the nation's diverse geography and coastline. To build a robust sports ecosystem, district-level potential will be identified to foster specialized training environments. A key focus was placed on preparing athletes for the 2036 Olympics through a comprehensive talent hunt campaign targeting children aged five to fifteen, ensuring early identification based on physical fitness and interest. The government reaffirmed its commitment to establishing a modern twenty-first-century sports framework, featuring specialized universities, modern training centers, sports science, and international collaboration in coaching. Furthermore, the youth dialogue platform will integrate ideas, governance suggestions, and aspirations into national sports policy process. The program underscored the vital role of sportsperson spirit in instilling resilience, discipline, and healthy competition required for building a stronger nation."
+      "headline": "Talent Hunt For 2036 Olympics Announced; Focus On Emerging Sports Ecosystem & Youth InfrastructureA major sports initiative was highlighted during the Khelo India Dialogue, emphasizing the need to expand success into emerging sports such as surfing, sports climbing, water sports, and winter sports by capitalizing on the nation's diverse geography and coastline. To build a robust sports ecosystem, district-level potential will be identified to foster specialized training environments. A key focus was placed on preparing athletes for the 2036 Olympics through a comprehensive talent hunt campaign targeting children aged five to fifteen, ensuring early identification based on physical fitness and interest. The government reaffirmed its commitment to establishing a modern twenty-first-century sports framework, featuring specialized universities, modern training centers, sports science, and international collaboration in coaching. Furthermore, the youth dialogue platform will integrate ideas, governance suggestions, and aspirations into national sports policy process. The program underscored the vital role of sportsperson spirit in instilling resilience, discipline, and healthy competition required for building a stronger nation."
     },
     {
       "sentiment": "positive",
@@ -405,71 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/india-women-vs-germany-hockey-world-cup-fifth-place-preview-livestreaming-head-to-head-2980776-2026-08-27",
       "headline": "Hockey World Cup: Indian women look to finish on a high vs Schopman's GermanyIndia meet Germany in the fifth-sixth place match to close their Women's Hockey World Cup campaign. India will be up against a familiar face in Janneke Schopman, who will look to prove a point against her former side."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/kylian-mbappe-hat-trick-real-madrid-vs-real-sociedad-jose-mourinho-insane-2980846-2026-08-27",
-      "headline": "Mbappe's 'insane' hattrick extends perfect start for Mourinho's Real MadridKylian Mbappe scored a second-half hat-trick as Real Madrid beat Real Sociedad 4-1 at the Bernabeu. The win kept Jose Mourinho's side perfect in LaLiga despite first-half boos from home supporters."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/guendouzi-marseille-taunt-fenerbahce-vs-lyon-brawl-uefa-champions-league-2980840-2026-08-27",
-      "headline": "Guendouzi taunts, provokes heated Lyon brawl as Fenerbahce seal UCL returnMatteo Guendouzi was involved in a heated post-match confrontation after Fenerbahce beat Lyon to reach the Champions League league phase. The flashpoint followed taunts towards the home support and could draw disciplinary scrutiny."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-asia-cup-sri-lanka-harshitha-samarawickrama-interview-2980350-2026-08-27",
-      "headline": "Sri Lanka tasted Women's Asia Cup glory in 2024. Now they want to make it a habitSri Lanka return to the Women's Asia Cup as defending champions, with Harshitha Samarawickrama drawing confidence from their historic 2024 triumph. With strong recent T20I form and valuable UAE experience, Sri Lanka will look to stay composed and make another title run."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/anaya-bangar-cricket-comeback-transgender-cricket-australia-clearance-2980838-2026-08-27",
-      "headline": "Anaya Bangar addresses pro cricket comeback: Thought I'd never play againCricket Australia has cleared Anaya Bangar to return to women's community and Premier cricket. The decision opens a pathway to elite competition from 2027, subject to eligibility rules and performance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sl-vs-ind-2nd-test-day-5-weather-rain-threat-india-colombo-win-2980742-2026-08-27",
-      "headline": "SL vs IND 2nd Test, Day 5: Will rain spoil India's march to win in Colombo?India are edging close to a famous win in Colombo against Sri Lanka. But rain could play spoilsport on Thursday, August 27, as India look to push for a clean sweep of the series."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/afghanistan-premier-league-return-koh-e-zafar-trophy-franchises-2980775-2026-08-26",
-      "headline": "Afghanistan Premier League returns after 8 years, set to start on December 27The Afghanistan Premier League will return on December 27 after an eight-year hiatus, with three franchises already confirmed for the revived competition. The APL has also unveiled the Koh-E-Zafar (Mountain of Victory) trophy ahead of its second edition."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-t20i-series-rights-awarded-pakistan-company-2980748-2026-08-26",
-      "headline": "Afghanistan vs India T20I series media rights given to Pakistan companyPakistan-based TransGroup has been awarded the global media rights syndication for the Afghanistan-India T20I series, with the company also associated with the PSL and PCB."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-2026-wild-cards-serena-venus-williams-stan-wawrinka-2980673-2026-08-26",
-      "headline": "Williams sisters reunite at US Open, Wawrinka gets wild cardSerena and Venus Williams will reunite in the 2026 US Open women's doubles after receiving a wild card from the USTA. Stan Wawrinka has also secured a singles wild card after Patrick Kypson withdrew with an injury."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/anaya-bangar-cricket-australia-elite-womens-cricket-march-2027-2980652-2026-08-26",
-      "headline": "Anaya Bangar eligible to play cricket in Australia from March 2027, CA confirmsAnaya Bangar has been cleared by Cricket Australia to participate in elite women's cricket from March 2027, with the decision unaffected by recent policy amendments."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-fit-lords-test-pakistan-vs-england-second-test-2980635-2026-08-26",
-      "headline": "Babar Azam declares himself 90 percent fit, confirms availability for Lord's TestPakistan captain Babar Azam has confirmed his availability for the second Test against England at Lord's starting Thursday, despite not having fully recovered from a finger injury."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/uefa-fifa-boycott-infantino-pressure-italy-withdraws-support-2980592-2026-08-26",
-      "headline": "UEFA set to drop FIFA boycott threat as Italy withdraws support for InfantinoUEFA is set to lift its threatened boycott of FIFA tournaments after securing assurances that plans to sell stakes in major competitions will not return, amid growing pressure on Gianni Infantino."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/video/shreyanka-patil-dance-moves-popular-bollywood-song-karnataka-roundtable-2980617-2026-08-26",
-      "headline": "Shreyanka Patil steals the show with her dance moves to a popular Bollywood songShreyanka Patil showcased her dancing skills as she grooved to the popular song 'Babli Badmaash Hai' from the 2013 Bollywood film Shootout at Wadala. During the Karnataka Roundtable, Shreyanka said she does not view trolls on her dance videos negatively, adding that both appreciation and criticism keep people talking about her."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-vs-india-second-test-manav-suthar-sairaj-bahutule-colombo-2980595-2026-08-26",
-      "headline": "No worries with Manav Suthar leaking runs, he is well prepared: India spin coachSairaj Bahutule backed Manav Suthar after Sri Lanka attacked him on day four in Colombo. Bahutule feels that Suthar is well prepared to tackle such situations and praised him for the way he bounced back."
     }
   ],
   "education": [
