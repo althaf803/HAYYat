@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/hdfc-bank-ceo-sashidhar-jagdishan-not-seeking-reappointment-to-step-down-when-term-ends-in-october-2982540-2026-08-29",
+      "headline": "HDFC Bank CEO Sashidhar Jagdishan to step down when term ends in OctoberThe announcement of Jagdishan's exit comes months after Atanu Chakraborty resigned as the bank's part-time chairman in March, citing ethical differences. His departure had raised concerns among investors over the bank's internal governance."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/india-data-centres-ai-jobs-employment-outside-server-rooms-how-many-artifcial-intelligence-2982401-2026-08-29",
       "headline": "Data centres are India's new AI infrastructure. But what's in it for jobs?India is rapidly expanding data-centre capacity to back its AI ambitions. The bigger jobs story may lie in the wider ecosystem these facilities enable."
@@ -94,14 +99,29 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/who-is-subhash-chandra-why-is-he-facing-rs-22000-crore-in-claims-2981265-2026-08-27",
       "headline": "Who is Subhash Chandra? How he came to face Rs 22,000 crore in claimsThe National Company Law Tribunal has now approved a repayment plan under which Subhash Chandra will pay Rs 6.5 crore against admitted creditor claims of around Rs 22,006.57 crore."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/nestle-india-top-performing-market-2026-product-quality-differences-fssai-2980929-2026-08-27",
-      "headline": "India is among Nestle's best markets. Why product quality remains a questionNestle has identified India as its top-performing market in the first half of 2026. The strong growth comes alongside scrutiny over how some products sold in India differ from versions in other markets."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/samay-raina-sharon-verma-indias-got-latent-bihar-kashmir-jokes-backlash-internet-slams-questions-2982595-2026-08-29",
+      "headline": "How can you laugh? Internet questions Samay Raina's Bihari-Kashmiri Latent banter Comedians Samay Raina and Sharon Verma traded jokes about Bihar and Kashmir on India's Got Latent Season 2. The roast segment drew reactions online over humour and stereotypes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/who-is-chello-meme-arunachal-influencer-won-rs-1-lakh-indias-got-latent-2-2982535-2026-08-29",
+      "headline": "Who Is Chello Meme, Arunachal influencer who won Rs 1 lakh on Latent 2 Influencer Chello Meme's appearance on India's Got Latent 2, including a roast of Samay Raina, has put her back in the spotlight. The renewed attention has revived interest in her rise as an influencer."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/after-kriti-sanon-ad-celina-jaitly-trolled-over-deep-neck-outfit-at-raksha-bandhan-event-2982479-2026-08-29",
+      "headline": "After Kriti Sanon, Celina Jaitly trolled over deep-neck outfit at Rakhi event Actor Celina Jaitly drew criticism online after attending a Raksha Bandhan event in Mumbai in a floral saree and deep-neck blouse. The reaction followed the recent row over Kriti Sanon's festive campaign."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/vishal-mishra-to-hold-concerts-in-nepal-and-assam-donate-proceeds-to-flood-relief-2982436-2026-08-29",
+      "headline": "Vishal Mishra to hold concerts in Nepal and Assam, donate proceeds to flood relief Singer Vishal Mishra has announced plans to hold concerts in Nepal and Assam, with the proceeds from both shows set to be donated towards flood relief efforts."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/the-last-salute-aalok-shrivastav-poem-mig-21-tribute-indian-air-force-sharad-kelkar-2982403-2026-08-29",
@@ -176,43 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/exclusive-abhay-verma-on-operation-safed-sagar-industry-love-and-choosing-roles-2981975-2026-08-28",
       "headline": "Exclusive: Abhay Verma on Operation Safed Sagar, industry love and choosing roles Abhay Verma spoke about the response to Operation Safed Sagar and the praise it has received. He said the series has connected with viewers beyond performance and keeps the audience at the centre of his choices."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-proudly-flaunts-his-colourful-rakhis-outside-sister-alvira-agnihotri-house-2981932-2026-08-28",
-      "headline": "Salman Khan proudly flaunts his colourful rakhis outside sister Alvira's house Salman Khan joined his family at sister Alvira Khan Agnihotri's Mumbai home for Raksha Bandhan, stepping out later with a wrist full of colourful rakhis, a tilak and his signature swag."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kriti-sanon-takes-swipe-at-fashion-committee-in-new-post-celebrating-rakhi-with-nupur-sanon-2981876-2026-08-28",
-      "headline": "Kriti Sanon takes swipe at 'fashion committee' in new post celebrating Rakhi Kriti Sanon shared a Raksha Bandhan post with sister Nupur Sanon on social media. The post lightly referenced the ongoing debate around her Rakhi-themed advertisement while keeping the focus on their bond."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/tamil-film-producers-strike-postponed-ott-release-window-talks-2981871-2026-08-28",
-      "headline": "Tamil film producers postpone September 1 strike after TN government assurance Tamil producers' bodies have postponed their September 1 strike after the state government promised talks with distributors and theatre owners. The move keeps releases, shooting and post-production work going while a tripartite meeting is awaited."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/toxic-annamalai-slams-yash-film-women-portrayal-tamil-nadu-coimbatore-2981774-2026-08-28",
-      "headline": "How can this be approved? Annamalai slams film body over Yash's Toxic The ex-BJP leader expressed concerns about the impact a movie like Toxic could have on young impressionable minds. Annamalai also wondered how films like this could possibly get cleared by the censor board."
     }
   ],
   "general news": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/chirag-paswan-asks-jitan-ram-manjhi-resign-reservation-row-nda-rift-2982492-2026-08-29",
+      "headline": "Minister vs Minister: Chirag Paswan asks Jitan Manjhi to resign amid quota rowA rift seems to be brewing in the NDA, with Chirag Paswan seeking the resignation of fellow Union Minister Jitan Ram Manjhi after his HAM (Secular) demanded a review of the reservation policy."
+    },
+    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/nepal-floods-rescue-team-gyirong-immigration-centre-indians-sadhguru-team-2982279-2026-08-29",
-      "headline": "Nothing but ruins: Rescuers reach border office where Sadhguru team was stuckNothing remains of the Gyirong checkpoint or its surrounding infrastructure, with large parts of the area buried under debris and thick layers of mud after flash floods wreaked havoc near the Nepal-Tibet border region."
+      "url": "https://www.indiatoday.in/india/story/everest-faces-fssai-notice-over-misbranded-substandard-hing-non-compliance-in-three-other-masalas-2982498-2026-08-29",
+      "headline": "FSSAI cracks down on Everest: Hing banned, 3 masalas found non-compliantEverest Food Products has been asked to explain the violations and submit action plans detailing how they will ensure compliance with the prescribed standards."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bjp-nitin-nabin-reprimands-three-delhi-mps-over-sajjan-kumar-condolence-visit-2982338-2026-08-29",
-      "headline": "3 Delhi BJP MPs face Nitin Nabin's ire over Sajjan Kumar condolence visitBJP president Nitin Nabin reprimanded three Delhi MPs after they visited Sajjan Kumar's family to offer condolences. The visit drew sharp criticism from HS Phoolka and prompted the party to stress it was a personal act."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/xi-jinping-china-removes-pla-army-general-zhao-zongqi-doklam-galwan-clash-india-2982293-2026-08-29",
-      "headline": "Xi's purge hits PLA General who ordered Galwan ops to 'teach India a lesson'China has stripped former PLA Western Theatre Command chief Zhao Zongqi of his top political posts. Zhao commanded PLA forces during the 2017 Doklam and 2020 Galwan clashes against India. His removal is part of Xi Jinping's military purge, which has seen 101 senior PLA officers dismissed or disappear."
+      "url": "https://www.indiatoday.in/india/story/pm-modi-tashkent-visit-uzbek-president-receives-him-ahead-of-mirziyoyev-talks-2982600-2026-08-29",
+      "headline": "PM Modi gets airport welcome from Uzbek President, the two leaders share a ridePrime Minister Narendra Modi arrived in Tashkent, where President Shavkat Mirziyoyev received him at the airport. The visit will focus on reviewing strategic cooperation and setting the agenda for future ties."
     },
     {
       "sentiment": "positive",
@@ -221,68 +221,68 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bjp-dimagi-naxal-memes-social-media-pm-modi-congress-outrage-2982345-2026-08-29",
-      "headline": "Munna Bhaiya, Rocky Bhai join BJP's 'Dimagi Naxal' meme war, backlash followsDimagi Naxals, a phrase coined by PM Modi in his Independence Day speech, has now become a key part of the BJP's online campaign. Several state units have repurposed popular scenes from KGF, Mirzapur and RRR into memes to push the party's narrative."
+      "url": "https://www.indiatoday.in/opinion/story/pilgrims-tragedy-can-we-make-sense-of-inscrutable-nature-2982513-2026-08-29",
+      "headline": "Pilgrim's Tragedy: Can we make sense of inscrutable nature?The fate of the Kailash-Mansarovar yatris missing after the Nepal flash floods reminds us of the destructive aspect of the creator, stunning us into silence."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-fda-withdraws-cipla-licence-cancellation-after-bombay-hc-rap-2982521-2026-08-29",
+      "headline": "Going overboard: HC raps FDA over Cipla Pune licence cancellation; order withdrawnThe Bombay High Court pulled up the Maharashtra FDA after Cipla challenged the cancellation of its Pune unit's drug sale licence. The regulator withdrew the order, promised a fresh show-cause notice and said it would pass a reasoned decision after hearing the company."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/nepal-flash-flood-us-american-couple-san-francisco-death-die-recalls-escape-survivors-account-tibet-pilgrimage-2982359-2026-08-29",
-      "headline": "Saw death in front of our eyes: Indian-origin couple survives monster Nepal floodsAnjana Raja and her partner Pattabiraman Venkatesan were on their first pilgrimage to Tibet when tragedy struck. Inside the tour bus in Nepal's Rasuwa district, a light-hearted environment soon turned into sheer tragedy. There was not much time to comprehend, and they acted on pure adrenalin to stay alive."
+      "headline": "Jumped off bus, climbed 500 steps: How Indian-origin couple survived Nepal floodsAnjana Raja and her partner Pattabiraman Venkatesan were on their first pilgrimage to Tibet when tragedy struck. Inside the tour bus in Nepal's Rasuwa district, a light-hearted environment soon turned into sheer tragedy. There was not much time to comprehend, and they acted on pure adrenalin to stay alive."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/mamata-banerjee-fir-kolkata-student-rally-high-court-order-breach-2982423-2026-08-29",
-      "headline": "FIR against Mamata Banerjee for violation of court order during Kolkata rallyAccording to the complaint, the High Court had permitted the foundation day programme on one flank of Cathedral Road. However, the police alleged that TMC workers and supporters also occupied the other flank, causing an obstruction to vehicular movement."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/nepal-flash-floods-bodies-found-in-uttar-pradesh-gandak-river-victims-alert-deaths-2982409-2026-08-29",
-      "headline": "Nepal flood horror reaches UP as 10 bodies recovered from Gandak riverTen bodies were recovered from multiple locations across Uttar Pradesh, with police saying they were found in rivers carrying waters downstream from flood-hit Nepal."
+      "url": "https://www.indiatoday.in/business/story/hdfc-bank-ceo-sashidhar-jagdishan-not-seeking-reappointment-to-step-down-when-term-ends-in-october-2982540-2026-08-29",
+      "headline": "HDFC Bank CEO Sashidhar Jagdishan to step down when term ends in OctoberThe announcement of Jagdishan's exit comes months after Atanu Chakraborty resigned as the bank's part-time chairman in March, citing ethical differences. His departure had raised concerns among investors over the bank's internal governance."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sachin-tendulkar-greatest-indian-cricketer-ashwin-bumrah-kohli-dhoni-2982330-2026-08-29",
-      "headline": "Sachin the best, Bumrah over Kohli: Ashwin picks his all-time India cricketerFormer India spinner Ravichandran Ashwin picked Sachin Tendulkar as India's greatest cricketer, with Jasprit Bumrah beating Virat Kohli and Virender Sehwag pipping MS Dhoni in his all-time bracket."
+      "headline": "Sachin the best, Bumrah over Kohli: Ashwin rates India cricketersFormer India spinner Ravichandran Ashwin picked Sachin Tendulkar as India's greatest cricketer, with Jasprit Bumrah beating Virat Kohli and Virender Sehwag pipping MS Dhoni in his all-time bracket."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bombay-high-court-mca-restaurants-fda-withdraws-suspension-after-food-safety-compliance-ptag-2982349-2026-08-29",
-      "headline": "Do you feel you are a lord? HC raps Maharashtra FDA, allows 5 eateries to reopenThe Bombay High Court allowed five MCA premises restaurants to resume services after the FDA agreed to withdraw its suspension order. The judges warned officials of contempt action, saying they had ignored directions and taken a rigid view."
+      "url": "https://www.indiatoday.in/india/story/haldwani-purification-row-rahul-gandhi-bjp-congress-kharge-rally-2982634-2026-08-29",
+      "headline": "Kharge 'purification' row: Rahul demands FIR, BJP hits back with anti-Dalit jibeAn alleged purification ritual at Mallikarjun Kharge's Haldwani rally venue has triggered a sharp BJP-Congress confrontation. Rahul Gandhi called it untouchability, while the BJP turned the charge back on Congress over its Dalit record."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/up-punjab-uttarakhand-yogi-adityanath-bhagwant-maansurvey-voter-anger-mlas-state-governments-2981031-2026-08-29",
-      "headline": "Voters angrier with MLAs than with CM, reveal surveys in poll-bound UP, PunjabTwo surveys in poll-bound states of Uttar Pradesh, Punjab and Uttarakhand reveal voter anger against sitting MLAs. But they also show that the anger might not have transformed into anti-incumbency against the chief minister. The BJP remains competitive in UP and Uttarakhand, and the AAP retains an edge in Punjab."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/south/story/tamil-nadu-cm-vijay-surprise-inspection-puzhal-central-prison-inmate-welfare-amenities-2982318-2026-08-29",
-      "headline": "CM Vijay's surprise visit to Chennai prison, interacts with inmatesChief Minister C Joseph Vijay paid a surprise visit to Puzhal Central Prison and met inmates. The inspection focused on welfare facilities, food quality, medical care and prison operations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-data-centres-ai-jobs-employment-outside-server-rooms-how-many-artifcial-intelligence-2982401-2026-08-29",
-      "headline": "Data centres are India's new AI infrastructure. But what's in it for jobs?India is rapidly expanding data-centre capacity to back its AI ambitions. The bigger jobs story may lie in the wider ecosystem these facilities enable."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-mallikarjun-kharge-uttarakhand-rally-venue-shuddhikaran-haldwani-purification-row-sparks-sc-st-act-fir-demand-2982365-2026-08-29",
-      "headline": "This is BJP-RSS mindset: Rahul Gandhi slams 'shuddhikaran' after Kharge eventRahul Gandhi hits out at BJP and RSS over the 'shuddhikaran' (purification) ceremony held at Mallikarjun Kharge's Haldwani rally venue, calling it a \"crime\" and saying an FIR under the SC/ST Act should be registered against those responsible."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/neeraj-chopra-out-of-asian-games-after-ankle-tear-2026-season-over-2982377-2026-08-29",
-      "headline": "Neeraj Chopra ruled out of Asian Games after ankle ligament tear ends 2026 seasonNeeraj Chopra has been ruled out of the Asian Games and the rest of the 2026 season after suffering an ankle ligament tear in training. The injury also ends his hopes of competing in the Diamond League Final."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/greater-noida-child-murder-cctv-leads-police-to-suspect-after-girl-found-in-sack-2982530-2026-08-29",
+      "headline": "6-year-old lured by man, stuffed in sack, strangled; family alleges rape-murderA six-year-old girl who went missing in Greater Noida's Haldoni village was later found dead in a sack, and police detained a suspect after examining CCTV footage. The family has alleged rape and murder, while police say all angles are under investigation."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/nepal-flash-flood-live-updates-bhotekoshi-river-tibet-border-death-toll-casualties-rescue-operations-2981615-2026-08-28",
-      "headline": "Live: Authorities begin mass burial of 229 unidentified bodies in Nepal's ChitwanNepal Flash Flood Live Updates: Nepal's flood death toll has risen to 626, with 2,426 people still missing, as rescue operations intensify at the Trishuli-3A hydropower project tunnel where people are believed trapped. The Silkyara tunnel rescue team has reached Nepal to assist, while Kathmandu seeks specialised technical help for tunnel rescue, transport links, body identification and preservation, and has requested Bailey bridges from India and China. Rescue efforts have been hampered by rain and grounded helicopters, while authorities remain vigilant over the Bhote Koshi and Trishuli rivers and a temporary lake at the flood source in Tibet. India has rescued 84 citizens, though around 320 remain missing or uncontactable; 106 Maharashtra tourists have returned home. Nepal has also thanked India for its support and said billions of dollars may be needed for reconstruction after widespread damage to roads, bridges, hydropower projects and other infrastructure."
+      "url": "https://www.indiatoday.in/world/story/nepal-floods-rescue-team-gyirong-immigration-centre-indians-sadhguru-team-2982279-2026-08-29",
+      "headline": "Nothing but ruins: Rescuers reach border office where Sadhguru team was stuckNothing remains of the Gyirong checkpoint or its surrounding infrastructure, with large parts of the area buried under debris and thick layers of mud after flash floods wreaked havoc near the Nepal-Tibet border region."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/nepal-china-flood-tibet-gyirong-port-huang-peng-chinese-immigration-police-officer-kailash-mansarovar-2982045-2026-08-29",
-      "headline": "Hero border cop missing, helped people escape as flood swept away Gyirong portAs flash floods hit the Tibet-Nepal border, a CCTV video from Gyirong Port is drawing attention to a police officer's bravery. In the clip, Huang Peng is seen helping people evacuate before disaster struck. Gyirong Port is used by Kailash Mansarovar pilgrims. Hero Huang remains unaccounted for."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/after-kriti-sanon-ad-celina-jaitly-trolled-over-deep-neck-outfit-at-raksha-bandhan-event-2982479-2026-08-29",
+      "headline": "After Kriti Sanon, Celina Jaitly trolled over deep-neck outfit at Rakhi eventActor Celina Jaitly drew criticism online after attending a Raksha Bandhan event in Mumbai in a floral saree and deep-neck blouse. The reaction followed the recent row over Kriti Sanon's festive campaign."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/kailash-mansarovar-uk-couple-anal-sanjukta-kar-missing-nepal-floods-2982581-2026-08-29",
+      "headline": "Trying to reach safety: NRI couple's last message before going missing in NepalAnal Kar and his wife, Sanjukta Kar, reached Kathmandu on August 18 after meeting relatives in Kolkata. They were last traced to Timure near the Nepal-Tibet border, according to reports."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bjp-nitin-nabin-reprimands-three-delhi-mps-over-sajjan-kumar-condolence-visit-2982338-2026-08-29",
+      "headline": "3 Delhi BJP MPs face Nitin Nabin's ire over Sajjan Kumar condolence visitBJP president Nitin Nabin reprimanded three Delhi MPs after they visited Sajjan Kumar's family to offer condolences. The visit drew sharp criticism from HS Phoolka and prompted the party to stress it was a personal act."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/ai-in-iit-education-manindra-agarwal-says-assignments-are-dead-maths-training-must-grow-2980802-2026-08-29",
+      "headline": "AI is ending assignments at IITs: IIT Kanpur director on the future of educationIIT Kanpur director Manindra Agarwal, in an exclusive interview with India Today Digital, outlined how AI is changing learning at IITs and how his interest in mathematics shaped his research path. He said institutions must move beyond assignments, use new AI tools and build stronger training in mathematics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nepal-floods-safe-looted-29-detained-92-lakh-nepalese-rupees-recovered-2982448-2026-08-29",
+      "headline": "Nepal floods wash bank locker down river, locals break it open and steal Rs 58 lakhNepal Police have yet to determine how much money was originally inside the safe. They are also trying to establish its ownership, the source of the cash and whether others took some of the money before authorities secured the area."
     },
     {
       "sentiment": "positive",
@@ -291,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/russia-strikes-drones-ukraine-kyiv-casualties-2982378-2026-08-29",
-      "headline": "27 killed, 42 injured in Russian strikes on Ukraine, Zelenskyy vows punishmentWriting on the Telegram messaging app, Kyiv region's Governor, Tymur Tkachenko, said that more than 380 were being evacuated from the strike area in the Bucha district."
+      "url": "https://www.indiatoday.in/india/story/bjp-dimagi-naxal-memes-social-media-pm-modi-congress-outrage-2982345-2026-08-29",
+      "headline": "Munna Bhaiya, Rocky Bhai join BJP's 'Dimagi Naxal' meme war, backlash followsDimagi Naxals, a phrase coined by PM Modi in his Independence Day speech, has now become a key part of the BJP's online campaign. Several state units have repurposed popular scenes from KGF, Mirzapur and RRR into memes to push the party's narrative."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/nepal-flash-floods-kill-626-after-glacial-collapse-near-china-border-2982257-2026-08-29",
-      "headline": "Nepal flood toll hits 626, over 2,400 still missing as rains hinder search ops Live UpdatesFlash floods tore through Rasuwa and central Nepal after a glacial collapse near the China border. Authorities have warned of renewed flooding as water levels rise again in the Bhotekoshi area."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/samay-raina-sharon-verma-indias-got-latent-bihar-kashmir-jokes-backlash-internet-slams-questions-2982595-2026-08-29",
+      "headline": "How can you laugh? Internet questions Samay Raina's Bihari-Kashmiri Latent banterComedians Samay Raina and Sharon Verma traded jokes about Bihar and Kashmir on India's Got Latent Season 2. The roast segment drew reactions online over humour and stereotypes."
     },
     {
       "sentiment": "positive",
@@ -306,13 +306,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/ai-in-iit-education-manindra-agarwal-says-assignments-are-dead-maths-training-must-grow-2980802-2026-08-29",
-      "headline": "AI is ending assignments at IITs: IIT Kanpur director on the future of educationIIT Kanpur director Manindra Agarwal, in an exclusive interview with India Today Digital, outlined how AI is changing learning at IITs and how his interest in mathematics shaped his research path. He said institutions must move beyond assignments, use new AI tools and build stronger training in mathematics."
+      "url": "https://www.indiatoday.in/india/story/bombay-high-court-mca-restaurants-fda-withdraws-suspension-after-food-safety-compliance-ptag-2982349-2026-08-29",
+      "headline": "Do you feel you are a lord? HC raps Maharashtra FDA, allows 5 eateries to reopenThe Bombay High Court allowed five MCA premises restaurants to resume services after the FDA agreed to withdraw its suspension order. The judges warned officials of contempt action, saying they had ignored directions and taken a rigid view."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/chhattisgarh/story/cbi-arrests-cgst-additional-commissioner-vinay-kanheti-raigad-rs-40-lakh-bribery-case-2982092-2026-08-28",
-      "headline": "CBI arrests IRS officer in Rs 40 lakh bribe case; court calls arrest illegalThe CBI arrested an IRS officer, a CGST superintendent and a private person in an alleged Rs 40 lakh bribery case involving a Rs 1.5 crore demand. However, the Thane Special Court held their arrests illegal, rejected further custodial interrogation and ordered their release on bonds, directing them to cooperate with the ongoing probe."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/xi-jinping-china-removes-pla-army-general-zhao-zongqi-doklam-galwan-clash-india-2982293-2026-08-29",
+      "headline": "Xi's purge hits PLA General who ordered Galwan ops to 'teach India a lesson'China has stripped former PLA Western Theatre Command chief Zhao Zongqi of his top political posts. Zhao commanded PLA forces during the 2017 Doklam and 2020 Galwan clashes against India. His removal is part of Xi Jinping's military purge, which has seen 101 senior PLA officers dismissed or disappear."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,41 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/india-hockey-asian-games-gold-target-harmanpreet-singh-la-olympics-qualification-2982607-2026-08-29",
+      "headline": "India wants to win Asian Games hockey gold, qualify for Olympics: Harmanpreet After India's eighth-place finish, Harmanpreet Singh said the team will now target Asian Games gold and qualify for the Los Angeles Olympics in 2028. India will be aiming to defend their Asian Games crown in Japan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/prasidh-krishna-impact-player-india-vs-sri-lanka-test-series-2982578-2026-08-29",
+      "headline": "Prasidh Krishna bags Impact Player award after India's 1-0 series win vs Sri Lanka Prasidh Krishna's consistent bowling earned him the Impact Player of the Series award after India's 1-0 Test series win in Sri Lanka. The fast bowler took seven wickets in two Tests at an average of 24.57, with best figures of 3/52."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/video/it-felt-like-theres-hope-yet-again-anaya-bangar-ytvd-2982550-2026-08-29",
+      "headline": "'It Felt Like There's Hope Yet Again': Anaya Bangar In an exclusive interaction with India Today, transgender Indian cricketer Anaya Bangar spoke about her recent breakthrough with Cricket Australia permitting her to play community-level cricket and establishing a pathway toward the Women's Big Bash League from March 2027. Reflecting on the approval after facing silence from the Board of Control for Cricket in India (BCCI), she noted, \"it felt like there's hope yet again.\" Bangar detailed undergoing scientific testing at Manchester University to demonstrate that her parameters align with cisgender female athletes following testosterone suppression. She addressed public debate and sports eligibility criteria, advocating for a case-by-case scientific evaluation rather than blanket bans. Opening up about her personal journey, Bangar described transitioning as a mode of survival during which she endured social backlash, family resistance, and living in dressing rooms in the UK. Looking ahead, she expressed her dream of seeing BCCI adopt inclusive policies and representing India to win a World Cup."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/bradley-barcola-to-liverpool-psg-deal-premier-league-2982534-2026-08-29",
+      "headline": "Liverpool reach agreement with PSG for Bradley Barcola in 123 million pound deal Liverpool have agreed a deal with PSG for Bradley Barcola worth up to 123 million pounds. The move would deepen Andoni Iraola's rebuild and quicken the reshaping of a post-Salah attack."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/video/neeraj-chopra-to-miss-asian-games-diamond-league-due-to-ankle-ligament-tear-ytvd-2982485-2026-08-29",
+      "headline": "Neeraj Chopra To Miss Asian Games & Diamond League Due To Ankle Ligament Tear India's javelin star Neeraj Chopra has been ruled out of the upcoming Asian Games and the remainder of the season after sustaining an ankle ligament tear during training in Switzerland. Confirming the injury, Chopra stated that he sustained the ligament tear shortly after achieving his season-best throw in Lausanne. Following medical advice, he decided to sit out the rest of the season to focus on recovery. The injury serves as a major setback for India's medal prospects at the Asian Games, where Chopra was a strong contender. He will also miss the Diamond League for which he had qualified."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/suryakumar-yadav-india-t20i-captaincy-sacking-bcci-shreyas-iyer-2982460-2026-08-29",
+      "headline": "Suryakumar on India T20I captaincy sacking: Thought I'd lead for 2 more years Suryakumar Yadav said he expected to lead India in T20Is for two more years before being removed as captain. Suryakumar helped India win the T20 World Cup this year at home but was dropped from the side before the England tour."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/duleep-trophy-gurnoor-brar-north-zone-auqib-nabi-county-stint-2982440-2026-08-29",
+      "headline": "North Zone add Gurnoor Brar to Duleep squad as Auqib Nabi eyes county stint Gurnoor Brar is set to feature for North Zone in the Duleep Trophy semi-final as selectors continue to give him red-ball exposure. Auqib Nabi, meanwhile, could get a county stint ahead of India's New Zealand tour."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/formula-one/story/f1-2026-lando-norris-mclaren-contract-extension-2030-retirement-2982430-2026-08-29",
@@ -334,42 +369,42 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/athletics/story/neeraj-chopra-out-of-asian-games-after-ankle-tear-2026-season-over-2982377-2026-08-29",
-      "headline": "Neeraj Chopra ruled out of Asian Games after ankle ligament tear ends 2026 season Neeraj Chopra has been ruled out of the Asian Games and the rest of the 2026 season after suffering an ankle ligament tear in training. The injury also ends his hopes of competing in the Diamond League Final."
+      "headline": "Neeraj Chopra ruled out of Asian Games after ankle ligament tear ends 2026 seasonNeeraj Chopra has been ruled out of the Asian Games and the rest of the 2026 season after suffering an ankle ligament tear in training. The injury also ends his hopes of competing in the Diamond League Final."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-ishan-kishan-wicket-taker-bowling-claim-2982357-2026-08-29",
-      "headline": "Ishan doesn't know I'm a wicket-taker: Sooryavanshi's cheeky bowling claim Vaibhav Sooryavanshi has already made a name for himself with his explosive batting, but the 15-year-old also loves bowling. After picking up two wickets in a three-over spell for East Zone against North East Zone, the teenager cheekily reminded captain Ishan Kishan that he is a wicket-taker."
+      "headline": "Ishan doesn't know I'm a wicket-taker: Sooryavanshi's cheeky bowling claimVaibhav Sooryavanshi has already made a name for himself with his explosive batting, but the 15-year-old also loves bowling. After picking up two wickets in a three-over spell for East Zone against North East Zone, the teenager cheekily reminded captain Ishan Kishan that he is a wicket-taker."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/velavan-senthilkumar-budapest-open-2026-psa-copper-title-asian-games-2982335-2026-08-29",
-      "headline": "Velavan Senthilkumar Budapest Open 2026 squash title win boosts Asian Games hopes Velavan Senthilkumar capped an impressive week in Budapest by securing his maiden PSA Tour title. The Indian defeated home favourite Bal\u00e1zs Farkas in straight games, setting up a timely boost ahead of the Asian Games."
+      "headline": "Velavan Senthilkumar Budapest Open 2026 squash title win boosts Asian Games hopesVelavan Senthilkumar capped an impressive week in Budapest by securing his maiden PSA Tour title. The Indian defeated home favourite Bal\u00e1zs Farkas in straight games, setting up a timely boost ahead of the Asian Games."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sachin-tendulkar-greatest-indian-cricketer-ashwin-bumrah-kohli-dhoni-2982330-2026-08-29",
-      "headline": "Sachin the best, Bumrah over Kohli: Ashwin picks his all-time India cricketer Former India spinner Ravichandran Ashwin picked Sachin Tendulkar as India's greatest cricketer, with Jasprit Bumrah beating Virat Kohli and Virender Sehwag pipping MS Dhoni in his all-time bracket."
+      "headline": "Sachin the best, Bumrah over Kohli: Ashwin rates India cricketersFormer India spinner Ravichandran Ashwin picked Sachin Tendulkar as India's greatest cricketer, with Jasprit Bumrah beating Virat Kohli and Virender Sehwag pipping MS Dhoni in his all-time bracket."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/us-open-carlos-alcaraz-returns-four-month-injury-layoff-title-defence-2982314-2026-08-29",
-      "headline": "US Open: Carlos Alcaraz ready to be Carlitos again on return, eyes title defence Carlos Alcaraz begins his US Open title defence on Monday after a four-month injury lay-off, with questions over how quickly he can rediscover his best form."
+      "headline": "US Open: Carlos Alcaraz ready to be Carlitos again on return, eyes title defenceCarlos Alcaraz begins his US Open title defence on Monday after a four-month injury lay-off, with questions over how quickly he can rediscover his best form."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-us-open-live-streaming-three-peat-title-defence-2982303-2026-08-29",
-      "headline": "Aryna Sabalenka eyes dream US Open hat-trick, but shaky form raises questions Aryna Sabalenka heads into the US Open chasing a third consecutive title, but her recent struggles have raised questions over her confidence and consistency. With Iga Swiatek, Coco Gauff, Elena Rybakina and several other contenders in the field, Sabalenka faces a stern challenge in New York."
+      "headline": "Aryna Sabalenka eyes dream US Open hat-trick, but shaky form raises questionsAryna Sabalenka heads into the US Open chasing a third consecutive title, but her recent struggles have raised questions over her confidence and consistency. With Iga Swiatek, Coco Gauff, Elena Rybakina and several other contenders in the field, Sabalenka faces a stern challenge in New York."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/eng-vs-pak-imran-khan-interview-pcb-sky-sports-lords-test-boycott-threat-2982268-2026-08-29",
-      "headline": "Pakistan's Lord's Test boycott threat raises questions far beyond one interview ENG vs PAK: The Lord's Test row is not merely a dispute over one interview. It exposes a deeper problem within Pakistan cricket, where political power, administration and the sport itself have become increasingly difficult to separate."
+      "headline": "Pakistan's Lord's Test boycott threat raises questions far beyond one interviewENG vs PAK: The Lord's Test row is not merely a dispute over one interview. It exposes a deeper problem within Pakistan cricket, where political power, administration and the sport itself have become increasingly difficult to separate."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-vs-india-tests-spin-batting-new-grammar-devdutt-padikkal-colombo-2982250-2026-08-29",
-      "headline": "Beyond the numbers, Sri Lanka offered India a new grammar against spin SL vs IND: Devdutt Padikkal's breakthrough in Sri Lanka has offered India a potential blueprint for tackling turning pitches. But with tougher challenges still ahead, the real test will be whether the left-hander and India can sustain that approach."
+      "headline": "Beyond the numbers, Sri Lanka offered India a new grammar against spinSL vs IND: Devdutt Padikkal's breakthrough in Sri Lanka has offered India a potential blueprint for tackling turning pitches. But with tougher challenges still ahead, the real test will be whether the left-hander and India can sustain that approach."
     },
     {
       "sentiment": "positive",
@@ -430,41 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/sjoerd-marijne-pre-world-cup-leave-india-women-coach-critics-context-2982094-2026-08-28",
       "headline": "Marijne defends pre-World Cup leave after India finish fifthSjoerd Marijne has defended his pre-World Cup leave, saying India's preparations were fully covered. Marijne helped India finish fifth at the women's hockey World Cup 2026 as they produced an impressive performance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/us-open-2026-gael-monfils-elina-svitolina-mixed-doubles-semi-final-family-run-2982072-2026-08-28",
-      "headline": "Gael Monfils on US Open doubles with Elina Svitolina: Memory for us and daughterGael Monfils and Elina Svitolina turned their US Open mixed-doubles into a memorable semi-final run. Though they fell short against Belinda Bencic and Flavio Cobolli, the couple cherished playing together for the first and last time, creating a memory their daughter can treasure."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/auqib-nabi-county-stint-bcci-surrey-new-zealand-tests-2982036-2026-08-28",
-      "headline": "BCCI looking to set up county stint for Auqib Nabi with NZ series in mindThe BCCI is working with English counties to county games for Auqib Nabi. The move is being done with the New Zealand away series in mind."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-sl-vs-ind-indian-team-sonal-dinusha-colombo-test-2982001-2026-08-28",
-      "headline": "Gambhir hails India's Test series win, gives special praise to Sri Lanka starGautam Gambhir praised India's character after the away Test series in Sri Lanka and singled out Sonal Dinusha for his resistance. The Colombo draw kept India in the World Test Championship hunt but cost them valuable ground."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/imran-khan-health-pat-cummins-backs-medical-care-family-access-2981916-2026-08-28",
-      "headline": "Treat Imran Khan with dignity: Pat Cummins joins Sunil Gavaskar, Kapil Dev in pleaAustralia captain Pat Cummins has backed Greg Chappell's concerns over Imran Khan's health, calling for the former Pakistan captain to be treated with dignity and given proper medical care and family access."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/premier-league-buzz-tottenham-seek-unity-zirkzee-nears-manchester-united-exit-2981900-2026-08-28",
-      "headline": "Premier League buzz: Spurs looking for unity, Zirkzee out of Manchester United?Tottenham head into the weekend under pressure to turn expensive talent into a functioning side, while Joshua Zirkzee edges towards an exit from Manchester United. Around them, Villa are wobbling, Liverpool still want reinforcements and the early Premier League noise already says plenty about squad-building and judgement."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/alexandra-eala-us-open-filipino-star-gets-surprise-fan-proposal-in-new-york-2981872-2026-08-28",
-      "headline": "Alexandra Eala gets surprise proposal from fan, right in front of her fatherAlexandra Eala received a hilarious surprise proposal from a fan armed with a candy ring during a visit to a Nike store in New York, right in front of her father. The Filipino star now turns her attention to the US Open after recently making history by winning her maiden WTA 500 title."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-sl-vs-ind-colombo-test-mohammed-kaif-2981857-2026-08-28",
-      "headline": "If Kohli played in Colombo, result would have been different: Ex-IND batterMohammed Kaif said Virat Kohli's presence could have changed the result of the Colombo Test between Sri Lanka and India. Kaif felt that the Indian players had a lack of intensity during the final day of play."
     }
   ],
   "education": [
