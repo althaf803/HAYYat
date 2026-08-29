@@ -2,8 +2,13 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/subhash-chandra-essel-group-insolvency-rs-43000-crore-repaid-audit-call-2982215-2026-08-29",
+      "headline": "We sold our house: Subhash Chandra says Essel repaid Rs 43,000 croreSubhash Chandra defended his personal insolvency proceedings and disputed the Rs 22,006 crore claims figure. He said the amount arose from personal guarantees for group loans and sought an independent audit of repayments."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/delhi-cng-price-hiked-by-rs-389-to-cost-rs-8698-per-kg-from-august-29-amid-middle-east-crisis-2982210-2026-08-28",
-      "headline": "Delhi CNG to cost Rs 86.98 per kg after Rs 3.89 hike from today amid Middle East crisisDelhi CNG prices have risen by Rs 3.89 per kg to Rs 86.98 from August 29, as IGL increased rates across all its geographical areas from 6 am amid the ongoing Middle East crisis."
+      "headline": "CNG price hiked by Rs 3.89 in Delhi-NCR. Check new ratesDelhi CNG prices have risen by Rs 3.89 per kg to Rs 86.98 from August 29, as IGL increased rates across all its geographical areas from 6 am amid the ongoing Middle East crisis."
     },
     {
       "sentiment": "negative",
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-539-points-lower-nifty-below-24100-hdfc-bank-down-2-2981097-2026-08-27",
       "headline": "Sensex ends 539 points lower, Nifty below 24,100; HDFC Bank down 2%The BSE Sensex fell 539.35 points, or 0.70%, to 76,933.59, while the Nifty 50 declined 116.90 points, or 0.48%, to 24,090.85."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/nestle-urges-india-to-consult-food-firms-on-packaging-warning-rules-2981068-2026-08-27",
-      "headline": "Nestle urges India to consult food firms on packaging warning rulesNestle wants manufacturers to have a voice in the process, while health activists argue that companies should not be involved in deciding public health labelling standards."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-box-office-collection-day-3-detailed-report-yash-film-nears-rs-200-crore-mark-trails-kgf-2-2982234-2026-08-29",
+      "headline": "Toxic box office Day 3: Yash's film nears Rs 200 crore mark; trails KGF 2 Yash's Toxic added Rs 26.60 crore nett on Day 3, pushing its India gross to Rs 197.70 crore. The Friday drop widened its three-day gap with KGF: Chapter 2 despite a historic opening."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/dil-chahta-hai-turns-25-aamir-khan-saif-ali-khan-and-farhan-akhtar-reunite-akshaye-khanna-gives-a-miss-2982201-2026-08-28",
@@ -191,23 +196,43 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-kriti-sanon-row-kunickaa-sadanand-shares-old-raksha-bandhan-ad-2981667-2026-08-28",
       "headline": "Actor Kunickaa Sadanand takes dig at Kangana's outfit as old ad resurfaces on Rakhi Actor Kunickaa Sadanand shared an old Raksha Bandhan campaign featuring Kangana Ranaut and took a swipe at her on X. The post has intensified the row over Kriti Sanon's GIVA advertisement and scrutiny of women's clothing."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/amaal-mallik-takes-a-break-from-music-says-no-new-film-songs-till-next-year-2981635-2026-08-28",
-      "headline": "Amaal Mallik takes a break from music, says no new film songs till next year Music composer Amaal Mallik has announced a temporary break from Bollywood film music until next year to focus on his health. The composer shared a hospital photo and opened up about personal healing."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-flash-flood-death-toll-rescue-operation-indians-missing-mea-tibet-china-dam-lake-formation-overflow-glacier-2982200-2026-08-28",
-      "headline": "Nepal toll nears 600, search for 2,500 missing continues as 2nd flood threat loomsAt least 579 people have died and nearly 2,500 remain missing on both sides of the Nepal-Tibet border after flash floods swept through central Nepal on Wednesday, triggered by an ice-rock avalanche following a glacial collapse near the border."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/nepal-agrees-foreign-help-flash-flood-search-rescue-allows-india-china-send-teams-2982227-2026-08-29",
+      "headline": "Nepal's U-turn on no foreign help for flood rescue, allows teams from India, ChinaNepal has reversed its decision to reject foreign rescue assistance following international pressure over missing nationals. India, China, Australia and South Korea will provide specialised support for tunnel rescues, DNA testing and forensic identification after devastating flash floods."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/targeted-because-im-dalit-b-nagendra-to-step-down-as-karnataka-minister-amid-corruption-allegations-2982024-2026-08-28",
-      "headline": "In tears, Karnataka minister quits once again over scam allegationsCongress leader B Nagendra has once again resigned from the Karnataka Cabinet amid the controversy over his alleged involvement in the Valmiki Corporation scam case."
+      "url": "https://www.indiatoday.in/world/story/nepal-flash-flood-china-cautions-of-possible-dammed-lake-burst-tibet-2982231-2026-08-29",
+      "headline": "Lake could burst at any moment: China's fresh warning amid Nepal devastationIn its message shared with Nepal's Ministry of Foreign Affairs, Chinese authorities said the colour of the lake, which began forming following the deadly flash flood that swept parts of Nepal and Tibet earlier this week, had been steadily darkening."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/subhash-chandra-essel-group-insolvency-rs-43000-crore-repaid-audit-call-2982215-2026-08-29",
+      "headline": "We sold our house: Subhash Chandra says Essel repaid Rs 43,000 croreSubhash Chandra defended his personal insolvency proceedings and disputed the Rs 22,006 crore claims figure. He said the amount arose from personal guarantees for group loans and sought an independent audit of repayments."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nepal-flash-floods-isha-pilgrims-missing-gyirong-death-toll-indian-origin-man-2982170-2026-08-28",
+      "headline": "I was supposed to go: Indian-origin man in tears after wife goes missing in NepalA wall of mud and water swallowed a Nepal-Tibet border immigration centre, leaving 80 Isha Foundation pilgrims missing. Among them is Sridevi Vejella, whose tearful husband said the pilgrimage to Kailash Mansarovar was her \"lifetime dream\" and that he was supposed to join her."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/up-punjab-uttarakhand-yogi-adityanath-bhagwant-maansurvey-voter-anger-mlas-state-governments-2981031-2026-08-29",
+      "headline": "In poll-bound UP, Punjab voters are angrier with MLAs than with the CMTwo surveys in poll-bound states of Uttar Pradesh, Punjab and Uttarakhand reveal voter anger against sitting MLAs. But they also show that the anger might not have transformed into anti-incumbency against the chief minister. The BJP remains competitive in UP and Uttarakhand, and the AAP retains an edge in Punjab."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/chhattisgarh/story/cbi-arrests-cgst-additional-commissioner-vinay-kanheti-raigad-rs-40-lakh-bribery-case-2982092-2026-08-28",
+      "headline": "CBI arrests IRS officer in Rs 40 lakh bribe case; court calls arrest illegalThe CBI arrested an IRS officer, a CGST superintendent and a private person in an alleged Rs 40 lakh bribery case involving a Rs 1.5 crore demand. However, the Thane Special Court held their arrests illegal, rejected further custodial interrogation and ordered their release on bonds, directing them to cooperate with the ongoing probe."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/nepal-china-flood-tibet-gyirong-port-huang-peng-chinese-immigration-police-officer-kailash-mansarovar-2982045-2026-08-29",
+      "headline": "Hero border cop missing, helped people escape as flood swept away Gyirong portAs flash floods hit the Tibet-Nepal border, a CCTV video from Gyirong Port is drawing attention to a police officer's bravery. In the clip, Huang Peng is seen helping people evacuate before disaster struck. Gyirong Port is used by Kailash Mansarovar pilgrims. Hero Huang remains unaccounted for."
     },
     {
       "sentiment": "negative",
@@ -215,9 +240,14 @@
       "headline": "Infosys executive Lax Gopisetty missing after deadly Nepal flash floodsInfosys said its Infosys Public Services chief Lax Gopisetty remains unreachable after flash floods in Nepal, where he was visiting personally. The company is working with authorities to locate him and is supporting his family. The MEA said 320 Indians remain missing and 400 stranded on the Chinese side."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/video/nepal-flood-crisis-air-rescues-intensive-missing-lists-grow-as-families-wait-for-news-at-ground-zero-frvd-2981980-2026-08-28",
-      "headline": "Inside Nepal's flood rescue hub where families search for missing loved onesA report by India Today's Ashutosh Mishra from ground zero in Nepal's Nuwakot airbase captures the ongoing humanitarian crisis following devastating floods that disrupted road connectivity across the region."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/parliament-disruptions-monsoon-session-2026-bills-passed-without-debate-2982149-2026-08-29",
+      "headline": "Laws sans debateThe 2026 Monsoon Session saw repeated disruptions, low productivity and several Bills passed without debate, renewing concerns over legislative scrutiny and the quality of law-making in Parliament."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/venezuela-oil-reserves-deal-trump-majority-us-control-2982223-2026-08-29",
+      "headline": "Biggest oil deal in history: Trump as US gains control of Venezuelan reservesDonald Trump announced a deal that allows the US to control 65 billion barrels of Venezuelan oil reserves. Venezuela will also be signing agreements granting new oil exploration and production rights to American firms."
     },
     {
       "sentiment": "positive",
@@ -226,18 +256,43 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-flash-floods-isha-pilgrims-missing-gyirong-death-toll-indian-origin-man-2982170-2026-08-28",
-      "headline": "I was supposed to go: Indian-origin man in tears after wife goes missing in NepalA wall of mud and water swallowed a Nepal-Tibet border immigration centre, leaving 80 Isha Foundation pilgrims missing. Among them is Sridevi Vejella, whose tearful husband said the pilgrimage to Kailash Mansarovar was her \"lifetime dream\" and that he was supposed to join her."
+      "url": "https://www.indiatoday.in/sports/other-sports/story/asian-games-2026-india-abhishek-pal-nada-notice-doping-case-2982235-2026-08-29",
+      "headline": "India's Asian Games-bound runner Abhishek Pal served NADA notice over dopingAsian Games-bound runner Abhishek Pal has been served a NADA notice after a banned substance was detected in his sample. With no provisional suspension yet, his place in India's squad remains uncertain ahead of the Games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/health/story/h1n1-h3n2-and-covid-at-once-why-multiple-infections-are-becoming-common-2981709-2026-08-29",
+      "headline": "H1N1, H3N2 and COVID at once? Why multiple infections are becoming commonYou survived COVID, the flu or H1N1 once, so you may assume your body knows how to fight it the next time. But doctors say immune memory is more complicated than simply remembering or forgetting a virus."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/priyank-kanoongo-schools-should-allow-mehndi-and-rakhis-during-raksha-bandhan-2982214-2026-08-29",
-      "headline": "NHRC member Priyank Kanoongo warns schools against restricting mehndi, rakhisNHRC member Priyank Kanoongo has asked schools not to stop Hindu children from applying mehndi or tying rakhis during Raksha Bandhan. He said these practices are part of religious freedom and warned of action if complaints are received."
+      "url": "https://www.indiatoday.in/world/story/nepal-flash-flood-live-updates-bhotekoshi-river-tibet-border-death-toll-casualties-rescue-operations-2981615-2026-08-28",
+      "headline": "Live: Need foreign help in technical areas, not rescue ops, says Nepal ministerNepal Flash Flood Live Updates: The death toll from the catastrophic flash flood that devastated several parts of Nepal earlier this week has risen to at least 475. Meanwhile, in Tibet, according to Chinese state media, at least three people died and 558, including 260 foreigners, were missing. Both Nepal and China have warned of fresh risks of flooding in the Himalayas as two lakes that have developed on either side of their border threaten to burst in the area most severely impacted by the natural calamity. Search and rescue operations are still underway in the debris-strewn valleys and hillsides of Nepal, with nearly 1,000 people still missing. The deadly flash flood originated in the Bhotekoshi River. Follow indiatoday.in for all the latest updates on the Nepal flood."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/chhattisgarh/story/cbi-arrests-cgst-additional-commissioner-vinay-kanheti-raigad-rs-40-lakh-bribery-case-2982092-2026-08-28",
-      "headline": "CBI arrests IRS officer in Rs 40 lakh bribe case; court calls arrest illegalThe CBI arrested an IRS officer, a CGST superintendent and a private person in an alleged Rs 40 lakh bribery case involving a Rs 1.5 crore demand. However, the Thane Special Court held their arrests illegal, rejected further custodial interrogation and ordered their release on bonds, directing them to cooperate with the ongoing probe."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nepal-flash-flood-death-toll-rescue-operation-indians-missing-mea-tibet-china-dam-lake-formation-overflow-glacier-2982200-2026-08-28",
+      "headline": "Nepal toll nears 600, search for 2,500 missing continues as 2nd flood threat loomsAt least 579 people have died and nearly 2,500 remain missing on both sides of the Nepal-Tibet border after flash floods swept through central Nepal on Wednesday, triggered by an ice-rock avalanche following a glacial collapse near the border."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/delhi-cng-price-hiked-by-rs-389-to-cost-rs-8698-per-kg-from-august-29-amid-middle-east-crisis-2982210-2026-08-28",
+      "headline": "CNG price hiked by Rs 3.89 in Delhi-NCR. Check new ratesDelhi CNG prices have risen by Rs 3.89 per kg to Rs 86.98 from August 29, as IGL increased rates across all its geographical areas from 6 am amid the ongoing Middle East crisis."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/wellness/story/a-weight-loss-drug-glp-1-is-now-a-food-label-people-are-asking-if-thats-okay-2981910-2026-08-29",
+      "headline": "A weight-loss drug is now a food label. People are asking if that's okayA Zomato-listed cloud kitchen drew attention for selling food labelled 'GLP-1 friendly and high protein'. The label triggered a split online reaction over utility, diet culture and medical marketing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-635-28-08-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/mood-of-the-nation/story/cjp-abhijeet-dipke-pm-choice-aap-arvind-kejriwal-mood-of-the-nation-suvey-2981725-2026-08-28",
+      "headline": "CJP's Dipke beats ex-boss Kejriwal on list of preferred PM: MOTN surveyCockroach Janta Party (CJP) founder and Convenor Abhijeet Dipke is ahead of AAP chief Arvind Kejriwal as the preferred choice for Prime Minister, reveals the latest India Today-CVoter Mood of the Nation (MOTN) survey. Dipke was earlier associated with the AAP."
     },
     {
       "sentiment": "positive",
@@ -246,23 +301,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-india-vs-belgium-shootout-report-harmanpreet-singh-amstelveen-2982209-2026-08-28",
-      "headline": "India men finish Hockey WC campaign in 8th after shootout heartbreak to BelgiumThe Indian men's team ended their hockey World Cup 2026 with a heartbreaking 3-4 shootout loss to Belgium on Friday, August 28."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/delhi-cng-price-hiked-by-rs-389-to-cost-rs-8698-per-kg-from-august-29-amid-middle-east-crisis-2982210-2026-08-28",
-      "headline": "Delhi CNG to cost Rs 86.98 per kg after Rs 3.89 hike from today amid Middle East crisisDelhi CNG prices have risen by Rs 3.89 per kg to Rs 86.98 from August 29, as IGL increased rates across all its geographical areas from 6 am amid the ongoing Middle East crisis."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/fda-cancels-cipla-pune-units-drug-licence-over-reactin-plus-storage-record-keeping-lapses-2982065-2026-08-28",
-      "headline": "FDA cancels Cipla Pune unit's licence over Reactin Plus violations; firm contestsThe cancellation came into effect on August 27, following an inspection of the company's main warehouse at Wadki in Pune district, according to the FDA."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-flood-bodies-hospital-morgues-overflow-identification-crisis-bhotekoshi-flash-flood-2981838-2026-08-28",
-      "headline": "Nepal morgues overflow with bodies washed downstream, police resort to QR codeBodies are turning up hundreds of kilometres downstream in Nepal and morgues are overflowing even as families search desperately for their missing relatives. Authorities are racing to preserve, identify and store bodies while preparing for an even larger recovery operation."
+      "url": "https://www.indiatoday.in/education-today/news/story/5-iim-lucknow-friends-reunite-after-34-years-recreate-1992-hostel-photograph-2981412-2026-08-28",
+      "headline": "One friend came home from Sydney. And 34 years later, five IIM friends met againWhen Ajay Varma came to Delhi from Sydney, Manish Maheshwari saw a chance to bring five old IIM Lucknow hostel mates together. A WhatsApp group, one 'White House' reunion and a recreated 1992 photograph later, 34 years seemed to disappear."
     },
     {
       "sentiment": "positive",
@@ -271,56 +311,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/nta-declares-ugc-net-june-2026-results-for-84-subjects-2982205-2026-08-28",
-      "headline": "NTA declares UGC-NET June 2026 results for 84 subjectsThe results for 84 subjects have been declared, while candidates who appeared for English, Commerce and Sociology will have to wait for the re-examination."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/933-workers-missing-after-floods-hit-13-hydropower-projects-in-nepal-says-energy-producers-body-2982199-2026-08-28",
-      "headline": "Fears grow for over 650 workers after Nepal floods devastate hydropower projectsOf the 933 workers, 254 have so far been rescued, while contact has been established with some others. However, a large number of workers remain unaccounted for."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-assembly-cm-vijay-breaks-seating-tradition-sits-with-ministers-2981683-2026-08-28",
+      "headline": "In a first, Vijay ditches his CM chair, sits with ministers in Tamil Nadu AssemblyChief Minister C Joseph Vijay moved from his designated chair and sat beside ministers in the Tamil Nadu Assembly. The unusual shift came amid a discussion on officials' presence in the House and broke with established seating practice."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/nepal-floods-why-kathmandu-declined-india-china-us-uk-bangladesh-rescue-offers-aid-2981700-2026-08-28",
       "headline": "Past lessons: Why Nepal declined rescue help offer from India, China and othersThe Balen Shah-led Nepalese government has said it is capable of handling the search-and-rescue operation in the aftermath of the devastating floods. Nepal turned down the offer of help from several countries, and opted for a domestic chain of command. This has been shaped by its 2015 earthquake experience."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/anaya-bangar-marizanne-kapp-wbbl-criticism-cricket-australia-clearance-2982182-2026-08-28",
-      "headline": "Educate yourself: Anaya Bangar slams Marizanne Kapp criticism of playing in WBBLAnaya Bangar has hit back at Marizanne Kapp's criticism of her possible path to the WBBL. Anaya said that people need to educate themselves about the topic before speaking on it."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/nepal-flash-flood-live-updates-bhotekoshi-river-tibet-border-death-toll-casualties-rescue-operations-2981615-2026-08-28",
-      "headline": "Live: Authorities issue fresh flood alert; 53 Indians cross over from China to NepalNepal Flash Flood Live Updates: The death toll from the catastrophic flash flood that devastated several parts of Nepal earlier this week has risen to at least 475. Meanwhile, in Tibet, according to Chinese state media, at least three people died and 558, including 260 foreigners, were missing. Both Nepal and China have warned of fresh risks of flooding in the Himalayas as two lakes that have developed on either side of their border threaten to burst in the area most severely impacted by the natural calamity. Search and rescue operations are still underway in the debris-strewn valleys and hillsides of Nepal, with nearly 1,000 people still missing. The deadly flash flood originated in the Bhotekoshi River. Follow indiatoday.in for all the latest updates on the Nepal flood."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-javelin-antitank-missile-system-us-envoy-sergio-gor-2981783-2026-08-28",
-      "headline": "India sets sights on US Javelin anti-tank missile system. What is it?One of the most famous anti-tank weapons in the world, the Javelin missile system uses fire-and-forget technology. It will be a potent addition to India's arsenal after last year's Operation Sindoor."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-assembly-cm-vijay-breaks-seating-tradition-sits-with-ministers-2981683-2026-08-28",
-      "headline": "In a first, Vijay ditches his CM chair, sits with ministers in Tamil Nadu AssemblyChief Minister C Joseph Vijay moved from his designated chair and sat beside ministers in the Tamil Nadu Assembly. The unusual shift came amid a discussion on officials' presence in the House and broke with established seating practice."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/mood-of-the-nation/story/cjp-abhijeet-dipke-pm-choice-aap-arvind-kejriwal-mood-of-the-nation-suvey-2981725-2026-08-28",
-      "headline": "CJP's Dipke beats ex-boss Kejriwal on list of preferred PM: MOTN surveyCockroach Janta Party (CJP) founder and Convenor Abhijeet Dipke is ahead of AAP chief Arvind Kejriwal as the preferred choice for Prime Minister, reveals the latest India Today-CVoter Mood of the Nation (MOTN) survey. Dipke was earlier associated with the AAP."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/karnataka-rss-teachers-suspension-pralhad-joshi-demands-rollback-ptag-2981735-2026-08-28",
-      "headline": "Vindictiveness: Pralhad Joshi on Karnataka suspending 2 teachers over RSS marchUnion Minister Pralhad Joshi accused the Karnataka government of targeting two teachers suspended for participating in an RSS march. He said the move was vindictive and legally untenable."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-elections-bjp-challenge-upper-castes-ugc-reservation-motn-survey-2981750-2026-08-28",
-      "headline": "Not Gen Z, BJP faces a bigger worry ahead of UP polls, shows MOTNThe latest Mood of the Nation (MOTN) survey predicts a tougher road ahead for the BJP in Uttar Pradesh, which goes to assembly polls next year. Experts said the bigger worry for the BJP may not be the Gen Z, but the generation that raised them. Here's why."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/asian-games-2026-india-abhishek-pal-nada-notice-doping-case-2982235-2026-08-29",
+      "headline": "India's Asian Games-bound runner Abhishek Pal served NADA notice over doping Asian Games-bound runner Abhishek Pal has been served a NADA notice after a banned substance was detected in his sample. With no provisional suspension yet, his place in India's squad remains uncertain ahead of the Games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/eng-vs-pak-test-sarfaraz-ahmed-no-knowledge-boycott-imran-khan-sons-interview-2982232-2026-08-29",
+      "headline": "Pak coach Sarfaraz Ahmed denies players knew of England tour boycott threat ENG vs PAK: Pakistan head coach Sarfaraz Ahmed has denied knowing about the PCB's reported threat to halt the England tour. The dispute followed Sky Sports' broadcast of an interview with Imran Khan's sons during the Lord's Test."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-world-cup-india-vs-belgium-shootout-report-harmanpreet-singh-amstelveen-2982209-2026-08-28",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/auqib-nabi-county-stint-bcci-surrey-new-zealand-tests-2982036-2026-08-28",
-      "headline": "BCCI looking to set up county stint for Auqib Nabi with NZ series in mind The BCCI is working with English counties to county games for Auqib Nabi. The move is being done with the New Zealand away series in mind."
+      "headline": "BCCI looking to set up county stint for Auqib Nabi with NZ series in mindThe BCCI is working with English counties to county games for Auqib Nabi. The move is being done with the New Zealand away series in mind."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-sl-vs-ind-indian-team-sonal-dinusha-colombo-test-2982001-2026-08-28",
-      "headline": "Gambhir hails India's Test series win, gives special praise to Sri Lanka star Gautam Gambhir praised India's character after the away Test series in Sri Lanka and singled out Sonal Dinusha for his resistance. The Colombo draw kept India in the World Test Championship hunt but cost them valuable ground."
+      "headline": "Gambhir hails India's Test series win, gives special praise to Sri Lanka starGautam Gambhir praised India's character after the away Test series in Sri Lanka and singled out Sonal Dinusha for his resistance. The Colombo draw kept India in the World Test Championship hunt but cost them valuable ground."
     },
     {
       "sentiment": "positive",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-vs-pakistan-lords-test-day-1-report-abbas-bad-light-early-stumps-2981570-2026-08-27",
       "headline": "2nd Test: Abbas puts Pakistan on top before bad light forces early stumpsEngland vs Pakistan: Mohammad Abbas and Mohammad Ali starred with the ball as Pakistan reduced England to 248/9 on a rain-hit opening day of the second Test at Lord's."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/sonal-dinusha-sri-lanka-vs-india-twin-centuries-save-colombo-test-2981476-2026-08-27",
-      "headline": "Sonal Dinusha lights up Colombo Test vs India with superhuman effort: Stat PackSL vs IND: Sonal Dinusha was Sri Lanka's standout batter in the two-Test series against India, scoring 420 runs at an average of 140. His unbeaten 133 in Colombo helped Sri Lanka survive the follow-on and secure a hard-fought draw."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/champions-league-2026-27-full-draw-psg-madrid-bayern-manchester-asenal-2981540-2026-08-27",
-      "headline": "PSG to meet Barcelona, Manchester United face Bayern Munich in league stageChampions League: Paris Saint-Germain and Real Madrid have been handed blockbuster fixtures in the 2026-27 league phase, with the defending champions drawn against Barcelona and Manchester City, while the record 15-time winners will face Arsenal and Inter Milan."
     }
   ],
   "education": [
