@@ -2,8 +2,13 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/unacademy-upgrad-deal-free-upsc-coaching-revolution-94-percent-markdown-roman-saini-explained-2985344-2026-09-03",
+      "headline": "Unacademy started a free-coaching revolution, then got sold at a 94% discountRoman Saini- and Gaurav Munjal-led Unacademy transformed the preparation for the UPSC Civil Services Examination and other competitive exams with free online classes before its valuation peaked at $3.44 billion. Rival upGrad has now acquired the ed-tech platform for just over $200 million, about 94% below that peak. But Unacademy's real impact lies somewhere between these numbers."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/india-gdp-figures-subhash-garg-questions-rs-6-lakh-crore-revision-gaurav-vallabh-defends-methodology-2985834-2026-09-03",
-      "headline": "7.8% GDP faceoff: Subhash Garg, Gaurav Vallabh clash over Rs 6 lakh crore revisionSubhash Chandra Garg said the key concern was not the deflator or base-year change, but the sharp drop in current-price GDP estimates from Rs 86 lakh crore to Rs 80 lakh crore."
+      "headline": "7.8% GDP face-off: Subhash Garg, Gaurav Vallabh clash over Rs 6 lakh crore revisionSubhash Chandra Garg said the key concern was not the deflator or base-year change, but the sharp drop in current-price GDP estimates from Rs 86 lakh crore to Rs 80 lakh crore."
     },
     {
       "sentiment": "positive",
@@ -94,14 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/subhash-chandra-nclt-order-explained-stayed-personal-guarantor-asset-transfer-bar-2985023-2026-09-02",
       "headline": "Rs 6-cr Subhash Chandra plan was never the real issue. Now there isn't even an orderA five-member NCLT bench has stayed the Subhash Chandra repayment plan, issued a notice, and barred him from moving a rupee of property. In one interim direction, the tribunal has done what no lender managed by covenant in two decades. That, and not the arithmetic, is the story."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/irdai-public-insurance-registry-pir-proposal-transparency-competition-mis-selling-fraud-curb-2985022-2026-09-02",
-      "headline": "IRDAI proposes public insurance registry to boost transparency and competitionThe regulator has proposed a Public Insurance Registry (PIR), a digital public infrastructure aimed at making insurance-related information more accessible and reducing information gaps between consumers and market participants."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/padmaavat-jauhar-scene-row-prakash-kapadia-defends-film-after-swara-bhasker-remarks-2985867-2026-09-03",
+      "headline": "It was the reality: Padmaavat writer defends jauhar scene amid Swara Bhasker row Padmaavat co-writer Prakash Kapadia has defended the film's jauhar scene as a researched depiction of the period. His comments came amid actor Swara Bhasker's criticism of the scene and its portrayal of sexual violence and women's honour."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/meena-kumaris-classic-pakeezah-restored-in-4k-for-lyon-london-film-festivals-2985845-2026-09-03",
@@ -191,33 +196,38 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/mirzapur-the-movie-homework-watch-season-1-till-episode-6-says-ali-fazal-2985108-2026-09-02",
       "headline": "Your Mirzapur homework: What to watch before Guddu, Munna and Kaleen Bhaiya return Ali Fazal has asked fans to revisit Mirzapur Season 1 only till Episode 6 before the film arrives in cinemas. The cue suggests Mirzapur: The Movie branches from that point rather than continuing the series in a conventional way."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/standpoint/story/rape-is-forced-jauhar-doesnt-shame-survivors-the-fatal-flaw-in-swara-bhasker-argument-2985135-2026-09-02",
-      "headline": "Rape is forced. Jauhar doesn't shame survivors: The fatal flaw in Swara's argument Rape is forced. Jauhar, however tragic, was a choice made in the face of anticipated captivity and violence. So why is Swara Bhasker comparing the two? A closer look at the crucial distinction her argument misses."
     }
   ],
   "general news": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/raghav-chadha-punjab-draft-electoral-rolls-deletion-political-vendetta-claim-aap-2985890-2026-09-03",
+      "headline": "Raghav Chadha's name deleted from Punjab voter rolls, he says AAP burning with angerRaghav Chadha's name has been removed from Punjab's draft electoral rolls under the SIR exercise. He has called the move political vendetta and said his voter ID remains registered in Mohali."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/india-iran-talks-rubio-warns-against-helping-tehran-evade-us-sanctions-modi-pezeshkian-meeting-2985855-2026-09-03",
-      "headline": "No country should help Iran evade sanctions: Rubio on Modi-Pezeshkian meetingMarco Rubio warned India and other countries against helping Iran evade US sanctions after Prime Minister Narendra Modi met Iranian President Masoud Pezeshkian in Bishkek. India and Iran discussed trade, regional tensions and shipping safety."
+      "headline": "No country should help Tehran evade sanctions: Rubio after India-Iran SCO meetMarco Rubio warned India and other countries against helping Iran evade US sanctions after Prime Minister Narendra Modi met Iranian President Masoud Pezeshkian in Bishkek. India and Iran discussed trade, regional tensions and shipping safety."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/78-gdp-growth-looks-good-but-subhash-chandra-garg-on-indias-gdp-data-2985643-2026-09-02",
-      "headline": "Growth less than 2.5% at current prices: Subhash Chandra Garg stands by GDP claimGarg said the 7.8% growth recorded in the quarter looks impressive at first glance, but there are reasons to look more closely at the number."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/alarming-failure-india-slams-pakistan-over-demolition-of-century-old-hindu-temple-2985737-2026-09-02",
-      "headline": "Alarming failure: India slams Pakistan over demolition of century-old Hindu templeThe Hindu temple in Siraj village of Narowal, about 130 kilometres from Lahore, was reportedly demolished on August 21. While minority representatives and local residents have alleged that the structure was deliberately brought down to facilitate the use of its land for a madrassa, Pakistani authorities have said the structure collapsed following torrential rains."
+      "url": "https://www.indiatoday.in/business/story/india-gdp-figures-subhash-garg-questions-rs-6-lakh-crore-revision-gaurav-vallabh-defends-methodology-2985834-2026-09-03",
+      "headline": "7.8% GDP face-off: Subhash Garg, Gaurav Vallabh clash over Rs 6 lakh crore revisionSubhash Chandra Garg said the key concern was not the deflator or base-year change, but the sharp drop in current-price GDP estimates from Rs 86 lakh crore to Rs 80 lakh crore."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/minneapolis-shooting-downtown-injures-several-including-police-officers-2985862-2026-09-03",
-      "headline": "One killed, 2 cops among 6 injured after shooting in MinneapolisOne person was killed and six others, including two police officers, were injured in a shooting at a downtown Minneapolis apartment building, officials said."
+      "url": "https://www.indiatoday.in/business/story/unacademy-upgrad-deal-free-upsc-coaching-revolution-94-percent-markdown-roman-saini-explained-2985344-2026-09-03",
+      "headline": "Unacademy started a free-coaching revolution, then got sold at a 94% discountRoman Saini- and Gaurav Munjal-led Unacademy transformed the preparation for the UPSC Civil Services Examination and other competitive exams with free online classes before its valuation peaked at $3.44 billion. Rival upGrad has now acquired the ed-tech platform for just over $200 million, about 94% below that peak. But Unacademy's real impact lies somewhere between these numbers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/vijay-puts-mobile-phones-flight-mode-temples-gods-know-why-tamil-nadu-temple-mobile-ban-enforced-52-major-shrines-september-1-2985611-2026-09-03",
+      "headline": "Vijay puts mobiles on flight mode in Tamil Nadu's temples. Gods know whyThe Tamil Nadu government has banned mobiles from the premises of 52 temples. While the Gods must be relieved that temples will now be less about content creation and more about devotion, administering the ban might require nothing less than divine grace."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/supreme-court-neet-protesters-criminal-case-article-142-special-power-ayodhya-babri-land-explained-2985736-2026-09-03",
+      "headline": "SC uses special powers to quash CJP FIRs. What's Article 142 used for Babri land?The Supreme Court invoked its exclusive special power under Article 142 of the Constitution to quash FIRs against protesters in the CJP-led agitation. The same \"complete justice\" power was used in the Ayodhya verdict to allot land for a mosque. Here's more about how the special power works, and if it's limitless."
     },
     {
       "sentiment": "positive",
@@ -226,18 +236,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-prince-harry-meghan-left-us-for-britain-2985860-2026-09-03",
-      "headline": "Trump says he is happy Harry and Meghan left US, calls them disrespectfulTrump said he was \"happy\" Prince Harry and his family had left the US, accusing Harry and Meghan of treating the royal family with \"great disrespect.\""
+      "url": "https://www.indiatoday.in/india/story/delhi-police-ashish-joshi-sandeep-dikshit-claims-ex-bureaucrat-taken-for-questioning-2985797-2026-09-02",
+      "headline": "Ex-bureaucrat picked up by Delhi Police Special Cell over X post: Congress leaderFormer bureaucrat Ashish Joshi was picked up by Delhi Police Special Cell personnel while on his morning walk. He was dropped home in the evening. Congress leader Sandeep Dikshit earlier said two constables took Joshi for questioning over a recent tweet. There was no confirmation from the police."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-news-fcnr-b-deposit-india-forex-reserves-inr-value-in-dollar-non-resident-indian-2985252-2026-09-02",
-      "headline": "NRIs put $100 billion in RBI scheme to take India's forex reserves to record highThe RBI's latest attempt to attract deposits from NRIs has been such a success that the central bank closed the scheme a month early. In just three months, the FCNR(B) has added $100 billion to India's forex reserves amid volatile crude prices and a depreciating rupee."
+      "url": "https://www.indiatoday.in/health/story/i-am-a-colorectal-surgeon-and-i-tell-patients-to-look-at-their-poop-before-they-flush-2985347-2026-09-03",
+      "headline": "I am a colorectal surgeon and I tell patients to look at their poop before they flushDuring a 12-hour anorectal screening drive in Pune, I screened 352 people and saw just how easily bowel symptoms are normalised. What stayed with me was not the Guinness World Record, but how many people had been quietly living with symptoms for months or even years."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/maldives-news-thilamale-bridge-update-mohamed-muizzu-india-out-campaign-narendra-modi-2985572-2026-09-02",
-      "headline": "India-Out President of Maldives makes a U-turn with India's bridge of friendshipThe man who rode the \"India Out\" wave to power is now thanking PM Narendra Modi for India's role in transforming the infrastructure of the Maldives. President Mohamed Muizzu's dramatic pivot underscores how economic realities have made the island nation keep New Delhi close."
+      "url": "https://www.indiatoday.in/world/us-news/story/minneapolis-shooting-downtown-injures-several-including-police-officers-2985862-2026-09-03",
+      "headline": "Two killed, suspect dead after shooting at Minneapolis apartment buildingTwo people were killed and the suspect died after a shooting at a downtown Minneapolis apartment building, while three police officers were injured."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-suggests-renaming-strait-of-hormuz-trump-strait-says-us-control-makes-it-hotter-than-ever-2985787-2026-09-02",
+      "headline": "Trump Strait: US President floats renaming Strait of Hormuz after himselfThe proposal of Donald Trump is striking not simply because of the name he wants to give the strait, but because the waterway is not US territory. The Strait of Hormuz lies between Iran and Oman and is an international maritime passage vital to global energy supplies."
     },
     {
       "sentiment": "positive",
@@ -245,19 +260,14 @@
       "headline": "Was GDP revised down to boost 2026 growth? Govt issues FAQs after 7.8% riseThe updated GDP series answers key questions on the 2022-23 base year, double deflation and sectoral deflators. It sets out why manufacturing, agriculture and mining estimates diverged and how revisions are handled."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/south/story/tamil-nadu-cm-vijay-ai-deepfake-video-cb-cid-registers-case-over-whatsapp-scam-2985839-2026-09-03",
-      "headline": "Tamil Nadu cops file case over Hindi AI deepfake impersonating CM VijayTamil Nadu CB-CID has registered a case over an AI-generated deepfake video impersonating Chief Minister Vijay. Police said the clip was used to push a WhatsApp scam and warned the public not to engage."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-hookah-video-rishabh-pant-viral-party-clip-2985870-2026-09-03",
+      "headline": "Did Dhoni talk about smoking hookah? Viral party clip with Pant sparks frenzyA video appearing to show MS Dhoni and Rishabh Pant at a gathering has gone viral after Dhoni was heard apparently mentioning hookah. The unverified clip has fuelled online chatter while renewing attention on the long-standing bond between the two wicketkeepers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delhi-police-ashish-joshi-sandeep-dikshit-claims-ex-bureaucrat-taken-for-questioning-2985797-2026-09-02",
-      "headline": "Ex-bureaucrat picked up by Delhi Police Special Cell over X post: Congress leaderFormer bureaucrat Ashish Joshi was picked up by Delhi Police Special Cell personnel while on his morning walk. He was dropped home in the evening. Congress leader Sandeep Dikshit earlier said two constables took Joshi for questioning over a recent tweet. There was no confirmation from the police."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/trump-suggests-renaming-strait-of-hormuz-trump-strait-says-us-control-makes-it-hotter-than-ever-2985787-2026-09-02",
-      "headline": "Trump Strait: US President floats renaming Strait of Hormuz after himselfThe proposal of Donald Trump is striking not simply because of the name he wants to give the strait, but because the waterway is not US territory. The Strait of Hormuz lies between Iran and Oman and is an international maritime passage vital to global energy supplies."
+      "url": "https://www.indiatoday.in/india/story/pm-modi-latest-genz-outreach-has-an-avocado-toast-sorry-twist-instagram-reel-tells-how-avocados-moved-imports-indian-farms-cafe-menus-2985747-2026-09-02",
+      "headline": "PM Modi's latest GenZ outreach has an avocado toast. Sorry, twistIn an Instagram reel posted on Tuesday, PM Modi spoke about how the fruit has gradually found its way into Indian kitchens and dining tables, while also drawing attention to farmers who are experimenting with avocado cultivation."
     },
     {
       "sentiment": "negative",
@@ -266,13 +276,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bulandshahr-murder-case-husbands-death-reported-as-suicide-affair-and-property-angles-surface-2985741-2026-09-02",
-      "headline": "Woman, brother-in-law kill husband to continue affair, gain control of propertyA Bulandshahr man's death, initially reported as suicide, is now being treated as murder involving his wife and brother-in-law. The post-mortem findings pointed investigators towards an alleged illicit relationship and property motive."
+      "url": "https://www.indiatoday.in/world/story/maldives-news-thilamale-bridge-update-mohamed-muizzu-india-out-campaign-narendra-modi-2985572-2026-09-02",
+      "headline": "India-Out President of Maldives makes a U-turn with India's bridge of friendshipThe man who rode the \"India Out\" wave to power is now thanking PM Narendra Modi for India's role in transforming the infrastructure of the Maldives. President Mohamed Muizzu's dramatic pivot underscores how economic realities have made the island nation keep New Delhi close."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-gdp-figures-subhash-garg-questions-rs-6-lakh-crore-revision-gaurav-vallabh-defends-methodology-2985834-2026-09-03",
-      "headline": "7.8% GDP faceoff: Subhash Garg, Gaurav Vallabh clash over Rs 6 lakh crore revisionSubhash Chandra Garg said the key concern was not the deflator or base-year change, but the sharp drop in current-price GDP estimates from Rs 86 lakh crore to Rs 80 lakh crore."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/padmaavat-jauhar-scene-row-prakash-kapadia-defends-film-after-swara-bhasker-remarks-2985867-2026-09-03",
+      "headline": "It was the reality: Padmaavat writer defends jauhar scene amid Swara Bhasker rowPadmaavat co-writer Prakash Kapadia has defended the film's jauhar scene as a researched depiction of the period. His comments came amid actor Swara Bhasker's criticism of the scene and its portrayal of sexual violence and women's honour."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-prince-harry-meghan-left-us-for-britain-2985860-2026-09-03",
+      "headline": "Trump says he is happy Harry and Meghan left US, calls them disrespectfulTrump said he was \"happy\" Prince Harry and his family had left the US, accusing Harry and Meghan of treating the royal family with \"great disrespect.\""
     },
     {
       "sentiment": "positive",
@@ -281,23 +296,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-latest-genz-outreach-has-an-avocado-toast-sorry-twist-instagram-reel-tells-how-avocados-moved-imports-indian-farms-cafe-menus-2985747-2026-09-02",
-      "headline": "PM Modi's latest GenZ outreach has an avocado toast. Sorry, twistIn an Instagram reel posted on Tuesday, PM Modi spoke about how the fruit has gradually found its way into Indian kitchens and dining tables, while also drawing attention to farmers who are experimenting with avocado cultivation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-champions-trophy-2027-india-mumbai-vadodara-icc-confirms-schedule-2985617-2026-09-02",
-      "headline": "India to host inaugural Women's Champions Trophy in Mumbai, Vadodara in 2027The inaugural edition of the Women's Champions Trophy will be hosted by India in 2027. The six-team T20I tournament will be played in Mumbai and Vadodara from February 14 to 28."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/nepal-floods-aid-pm-shah-thanks-india-us-china-friendly-nations-2985832-2026-09-02",
-      "headline": "Nepal PM Balen Shah expresses gratitude towards India, China for aidPrime Minister Balendra Shah thanked India, China, the US and other countries for helping flood-hit Nepal. He said their messages and assistance were giving Nepal strength as rescue and relief operations continued."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/madhya-pradesh-shivpuri-mystery-illness-four-boys-die-waterfall-2985859-2026-09-03",
-      "headline": "4 Madhya Pradesh boys from a family die within 10 days after waterfall visitFour boys from the same family in Madhya Pradesh's Shivpuri died within 10 days after falling ill following a visit to a waterfall, with fever, abdominal pain, vomiting and diarrhoea reported."
+      "url": "https://www.indiatoday.in/india/story/india-us-relations-quad-sherpa-meeting-delhi-trump-pm-modi-2985866-2026-09-03",
+      "headline": "Quad Sherpa meet in Delhi today to set stage for this India-US quarterThe Quad Sherpa meeting in Delhi will lay the groundwork for the next leaders' summit and comes amid an intense India-US diplomatic calendar through December."
     },
     {
       "sentiment": "positive",
@@ -305,22 +305,37 @@
       "headline": "Harry Potter trailer: Dominic, Alastair, Arabella begin Hogwarts journeyThe teaser trailer for the new Harry Potter series offers a captivating first look at Dominic McLaughlin, Alastair Stout, and Arabella Stanton as the iconic trio embarking on their Hogwarts journey."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/tamil-nadu-tasmac-extra-charge-row-60-plus-staff-suspended-over-liquor-bottles-2985744-2026-09-02",
-      "headline": "Vijay govt suspends over 60 TASMAC staff for overcharging customers for liquorA heated Assembly debate over extra charges at TASMAC outlets spills into a wider crackdown, with the Tamil Nadu government suspending staff across major cities and trading accusations with the Opposition."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-parking-rules-paid-parking-no-parking-zones-tax-breaks-vacant-sites-2985756-2026-09-02",
+      "headline": "Bengaluru proposes 100% property tax waiver for plots used for car parkingKarnataka has published draft parking rules for Bengaluru that propose paid parking, no-parking restrictions and stricter enforcement. The plan links pricing, tax incentives and penalties to a wider push to ease congestion and protect public road space."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/iran-us-war-live-updates-strikes-missiles-drones-irgc-trump-strait-of-hormuz-jordan-attack-2984979-2026-09-02",
-      "headline": "Live: Iran Health Minister says 18 killed, 108 injured in US strikesUS-Iran War Live Updates: The US-Iran conflict has intensified with Tehran launching retaliatory missile and drone attacks after US strikes on Iran, while Washington has completed another wave of attacks targeting Iranian military and maritime assets. The latest escalation has raised fresh concerns over the Strait of Hormuz, a critical global oil route. US Energy Secretary Chris Wright said more than 17 million barrels of oil passed through the Strait of Hormuz on Monday, marking the highest level of transit since wartime disruptions began. The figure comes as Iran has threatened further retaliation and accused the US of tightening a blockade of the strategic waterway. Follow indiatoday.in for the latest updates on the US-Iran war."
+      "headline": "Live: Kuwait says confronting Iranian drones and missiles, air defences activatedUS-Iran War Live Updates: The US-Iran conflict has intensified with Tehran launching retaliatory missile and drone attacks after US strikes on Iran, while Washington has completed another wave of attacks targeting Iranian military and maritime assets. The latest escalation has raised fresh concerns over the Strait of Hormuz, a critical global oil route. US Energy Secretary Chris Wright said more than 17 million barrels of oil passed through the Strait of Hormuz on Monday, marking the highest level of transit since wartime disruptions began. The figure comes as Iran has threatened further retaliation and accused the US of tightening a blockade of the strategic waterway. Follow indiatoday.in for the latest updates on the US-Iran war."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-gdp-growth-7-8-piyush-goyal-opposition-2-6-claim-mospi-2985632-2026-09-02",
-      "headline": "Jobless economists: Piyush Goyal hits out at critics questioning India's 7.8% growthPiyush Goyal has defended India's 7.8% first-quarter growth figure and attacked critics questioning the data. The dispute has sharpened scrutiny of the revised GDP series, deflators and sector-wise measurement changes."
+      "url": "https://www.indiatoday.in/business/story/78-gdp-growth-looks-good-but-subhash-chandra-garg-on-indias-gdp-data-2985643-2026-09-02",
+      "headline": "Growth less than 2.5% at current prices: Subhash Chandra Garg stands by GDP claimGarg said the 7.8% growth recorded in the quarter looks impressive at first glance, but there are reasons to look more closely at the number."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/eng-vs-pak-babar-azam-king-charles-pakistan-tour-signed-bat-gift-2985877-2026-09-03",
+      "headline": "Babar Azam gifts signed Pakistan bat to King Charles amid England tour chaos ENG vs PAK: Babar Azam presented King Charles III with a bat signed by the Pakistan squad in London. The meeting offered brief respite from an England tour marked by defeats, changes and scrutiny."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/cafu-darjeeling-visit-brazil-legend-launch-futsal-teams-resort-project-2985876-2026-09-03",
+      "headline": "Brazil legend Cafu to visit Darjeeling, launch futsal teams this weekend Brazil World Cup-winning captain Cafu will attend a Darjeeling event to launch two futsal teams and remotely lay the foundation stone for a sports and wellness resort. His visit links a local tourism and football push with one of the sport's most decorated international careers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-hookah-video-rishabh-pant-viral-party-clip-2985870-2026-09-03",
+      "headline": "Did Dhoni talk about smoking hookah? Viral party clip with Pant sparks frenzy A video appearing to show MS Dhoni and Rishabh Pant at a gathering has gone viral after Dhoni was heard apparently mentioning hookah. The unverified clip has fuelled online chatter while renewing attention on the long-standing bond between the two wicketkeepers."
+    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-contingent-sports-ministry-approves-athletes-staff-2985843-2026-09-02",
@@ -364,17 +379,17 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/china-masters-satwik-chirag-beat-arif-xing-asian-games-prep-2985674-2026-09-02",
-      "headline": "Encouraging start for Satwik and Chirag as they seek form before Asian Games Satwiksairaj Rankireddy and Chirag Shetty beat Malaysia's Junaidi Arif and Kang Khai Xing in the China Masters opener. The World No. 5 pair will take on Popov brothers in the second round in Shenzhen."
+      "headline": "Encouraging start for Satwik and Chirag as they seek form before Asian GamesSatwiksairaj Rankireddy and Chirag Shetty beat Malaysia's Junaidi Arif and Kang Khai Xing in the China Masters opener. The World No. 5 pair will take on Popov brothers in the second round in Shenzhen."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/womens-champions-trophy-2027-india-mumbai-vadodara-icc-confirms-schedule-2985617-2026-09-02",
-      "headline": "India to host inaugural Women's Champions Trophy in Mumbai, Vadodara in 2027 The inaugural edition of the Women's Champions Trophy will be hosted by India in 2027. The six-team T20I tournament will be played in Mumbai and Vadodara from February 14 to 28."
+      "headline": "India to host inaugural Women's Champions Trophy in Mumbai, Vadodara in 2027The inaugural edition of the Women's Champions Trophy will be hosted by India in 2027. The six-team T20I tournament will be played in Mumbai and Vadodara from February 14 to 28."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-future-injury-timelines-bcci-review-meeting-odi-world-cup-roadmap-2985566-2026-09-02",
-      "headline": "Rohit Sharma's future, injury issues to be discussed in BCCI review meeting Gautam Gambhir, Ajit Agarkar and VVS Laxman are set to attend the review meeting alongside BCCI secretary Devajit Saikia in Mumbai on Thursday, September 3. India's injury management system, player availability for the 2027 World Cup and Agarkar's tenure as chairman of selectors are likely to be on the agenda."
+      "headline": "Rohit Sharma's future, injury issues to be discussed in BCCI review meetingGautam Gambhir, Ajit Agarkar and VVS Laxman are set to attend the review meeting alongside BCCI secretary Devajit Saikia in Mumbai on Thursday, September 3. India's injury management system, player availability for the 2027 World Cup and Agarkar's tenure as chairman of selectors are likely to be on the agenda."
     },
     {
       "sentiment": "positive",
@@ -460,21 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/us-open-thea-frodin-serena-williams-body-double-debut-vs-elena-rybakina-2985021-2026-09-02",
       "headline": "Thea Frodin goes from Serena body double to grand slam debut vs RybakinaTeenager Thea Frodin lost to Elena Rybakina in her US Open debut after earning a wildcard into the main draw. The former Serena Williams body double still impressed with her power and 11 aces, underlining her promise."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/flavio-cobolli-us-open-2026-french-open-final-wimbledon-quarter-final-belief-2984797-2026-09-02",
-      "headline": "French Open and Wimbledon have prepared me for US Open: Flavio CobolliFlavio Cobolli enters the US Open after reaching the French Open final and the Wimbledon quarter-finals. He says those runs, along with mixed doubles time in New York, have made him better prepared."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/enzo-fernandez-manchester-city-chelsea-transfer-joint-british-record-fee-premer-league-2984996-2026-09-02",
-      "headline": "Enzo Fernandez completes Manchester City move for joint-British record feeManchester City have signed Enzo Fernandez from Chelsea for a joint-British record 125 million pounds fee. The move takes City's summer spending to a Premier League-record 458 million pounds after a major squad rebuild."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-women-vs-thailand-shafali-verma-batting-collapse-mars-asia-cup-win-2983835-2026-09-02",
-      "headline": "India Women hammer Thailand, but batting shows nothing has changed in T20IsIndia began their Women's Asia Cup campaign with a 94-run win over Thailand, but another middle-order collapse exposed a familiar T20 batting problem. Despite Shafali Verma's 64, India lost eight wickets for 46 runs, leaving serious questions over their ability to consistently challenge the world's best."
     }
   ],
   "education": [
