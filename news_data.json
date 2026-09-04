@@ -2,8 +2,18 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-piyush-goyal-no-deadline-us-tariff-framework-2987242-2026-09-04",
+      "headline": "We never negotiate with a deadline: Piyush Goyal on India-US trade dealHis remarks come amid continuing uncertainty over US tariffs and the timeline for finalising the first tranche of the India-US trade agreement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/byjus-nclt-freezes-disputed-asset-auction-rs-150-crore-rs-16-crore-2987154-2026-09-04",
+      "headline": "NCLT freezes Byju's parent company assets sold in disputed auctionThe NCLT has frozen Byju's parent TLPL's disputed asset sale and ordered the inventory preserved. The order shifts focus to ownership, valuation and the RP's authority ahead of the next hearing."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/gdp-data-economists-surjit-bhalla-montek-singh-ahluwalia-manipulation-jobs-reforms-rajdeep-sardesai-2986930-2026-09-04",
-      "headline": "GDP data accurate or dressed up? Surjit Bhalla, Montek Singh Ahluwalia settle debateIndia's GDP numbers might be looking strong, but the bigger picture is complicated. Economists Surjit Bhalla, Montek Singh Ahluwalia and Neelkanth Mishra broadly agree there is no evidence of data manipulation. Here's how they have discounted the argument of former Finance Secretary SC Garg."
+      "headline": "GDP growth of 7.8% or 2.5%? Surjit Bhalla, Montek Singh Ahluwalia settle debateIndia's GDP numbers might be looking strong, but the bigger picture is complicated. Economists Surjit Bhalla, Montek Singh Ahluwalia and Neelkanth Mishra broadly agree there is no evidence of data manipulation. Here's how they have discounted the argument of former Finance Secretary SC Garg."
     },
     {
       "sentiment": "negative",
@@ -89,19 +99,34 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/neelkanth-mishra-backs-strong-gdp-momentum-calls-critics-ill-educated-2986063-2026-09-03",
       "headline": "World Bank's Neelkanth Mishra backs strong GDP momentum, calls critics ill-educatedNeelkanth Mishra defended India's latest GDP numbers and rejected criticism over the revised base. He said credit, vehicle sales, tax collections and construction point to broader economic strength."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indias-services-growth-improves-in-august-but-remains-near-four-year-low-2986004-2026-09-03",
-      "headline": "India's services growth improves in August, but remains near four-year lowThe HSBC India Services Purchasing Managers' Index (PMI), compiled by S&P Global, rose to 54.1 in August, from 53.3 in July. A PMI reading above 50 indicates growth, while a reading below 50 points to a contraction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/real-estate/story/supreme-court-warns-builders-project-brochures-are-promises-not-just-marketing-2985982-2026-09-03",
-      "headline": "SC warns builders that project brochures are promises, not just marketingThe court made it clear that what developers deliver must match the representations made to homebuyers."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/salman-khan-channels-inner-cowboy-on-bigg-boss-20-sets-poses-with-paps-and-crew-2987212-2026-09-04",
+      "headline": "Salman Khan channels inner cowboy on Bigg Boss 20 sets, poses with paps and crew Actor Salman Khan was seen on the sets of Bigg Boss 20 in behind-the-scenes footage. The glimpse comes ahead of the reality show's premiere on September 6."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/shaguns-long-stay-contestants-returning-orry-on-fans-calling-kkk-15-unfair-2987147-2026-09-04",
+      "headline": "Shagun's long stay, contestants returning: Orry on fans calling KKK 15 unfair Orry has responded to criticism over fairness on Khatron Ke Khiladi 15 as well as Shagun Sharma's long stay. He said the stunt order and Shagun's tear gas proxy raised concerns, keeping the debate over advantage alive."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pv-sindhu-leaves-with-a-little-more-family-as-nayanthara-vignesh-host-her-2987105-2026-09-04",
+      "headline": "PV Sindhu leaves with 'a little more family' as Nayanthara, Vignesh host her Double Olympic medallist PV Sindhu and her technology professional husband Venkata Datta Sai joined actor Nayanthara and filmmaker Vignesh Shivan for an intimate dinner in Chennai. Sindhu later thanked Nayanthara and Vignesh for their hospitality."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/when-akshaye-khanna-slapped-aamir-khan-17-times-on-dil-chahta-hai-sets-2987020-2026-09-04",
+      "headline": "When Akshaye Khanna slapped Aamir Khan 17 times on Dil Chahta Hai sets At a Dil Chahta Hai reunion, actor Aamir Khan recalled Akshaye Khanna slapping him 17 times for a scene. The exchange opened up more set memories, including actor Suchitra Pillai's slap scene with Saif Ali Khan and Sharmila Tagore's wry response."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/bethlehem-kudumba-unit-tamil-nadu-release-rs-230-crore-hit-200-screens-2987042-2026-09-04",
+      "headline": "Malayalam's Rs 230-crore hit Bethlehem Kudumba Unit releases in 200 screens in TN Bethlehem Kudumba Unit has opened in more than 200 screens in Tamil Nadu and has also released in Telugu markets. The dubbed rollout follows the Malayalam hit's Rs 231.25 crore worldwide run and tests its reach beyond Kerala."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/kayadu-lohar-immortal-promotions-row-date-clash-gv-prakash-2986931-2026-09-04",
@@ -171,53 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/actor-karthi-recalls-meeting-cm-vijay-discussing-film-piracy-ahead-of-sardar-2-2986806-2026-09-04",
       "headline": "Actor Karthi recalls meeting CM Vijay, discussing film piracy ahead of Sardar 2 While promoting Sardar 2, actor Karthi said he asked Chief Minister C Joseph Vijay to take strong action against film piracy in Kollywood. He said Vijay knows the damage closely because Jana Nayagan was leaked online before release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/javed-akhtar-recall-8-year-old-farhan-akhtar-asking-are-we-muslim-2986795-2026-09-04",
-      "headline": "What Javed Akhtar told 8-year-old Farhan when he asked 'Are we Muslim?' Javed Akhtar shared how he chose not to impose any religious identity on his children, encouraged them to develop their own values instead. He recounted a touching moment when his young son Farhan asked if they were Muslims."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/toxic-box-office-collection-day-9-falls-as-hanuman-ansh-continues-surprise-run-2986765-2026-09-04",
-      "headline": "Toxic box office Day 9: Another 30 per cent drop, Yash film shows no recovery signs Yash's Toxic fell 30 per cent on Day 9 as Hanuman Ansh continued its unexpected box-office rise. The contrast has sharpened focus on Toxic's second-week hold and the industry's late response to Hanuman Ansh."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/jagamae-sangeetham-review-prakash-raj-family-drama-bandish-bandits-adaptation-2986298-2026-09-04",
-      "headline": "Jagamae Sangeetham review: A grandfather's legacy gets buried under many subplotsRelease Date:Fri Sep 04, 2026 Jagamae Sangeetham review: Director Palnati Surya Pratap's Jagamae Sangeetham follows Balu as he collides with his grandfather's strict musical code and Pallavi's pop ambitions. The adaptation builds a strong conflict around legacy, art and control, but too many subplots blunt its impact."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-director-vishal-chaturvedi-bollywood-did-not-support-film-2986773-2026-09-04",
-      "headline": "Hanuman Ansh director says Bollywood only reached out after film succeeded Director Vishal Chaturvedi said Hanuman Ansh found its audience without pre-release backing from Bollywood. Strong word of mouth has since turned its slow start into a major box-office surge."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/neem-karoli-baba-follower-virender-sehwag-moved-by-hanuman-ansh-urges-fans-to-watch-2986752-2026-09-04",
-      "headline": "Devotee Virender Sehwag moved by Hanuman Ansh, urges fans to watch Virender Sehwag has praised Hanuman Ansh after watching the film on Neem Karoli Baba. He said one scene stayed with him and urged both devotees and new viewers to watch it."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-floods-workers-rescued-trishuli-hydropower-project-tunnel-2986919-2026-09-04",
-      "headline": "A second life: How engineer survived 9 days trapped in Nepal tunnelAs rescue efforts in flood-ravaged Nepal entered the 10th day, two workers were rescued from a hydropower tunnel near the Trishuli River. Mechanical engineer Sanjay Sah, who was among the rescued, narrated the ordeal to India Today."
+      "url": "https://www.indiatoday.in/india/story/us-india-defence-ties-pm-modi-trump-built-on-trust-says-envoy-sergio-gor-2987072-2026-09-04",
+      "headline": "US trusts India, not everyone gets to co-manufacture our best weapons: Sergio GorThe US, Sergio Gor said, does not simply sell military equipment to every country around the world. India, instead, is among the countries Washington trusts, he said, adding that the US believes it has \"the best equipment\" and \"the most advanced technology\" and sees working with trusted partners such as India as an \"incredible opportunity.\""
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/belgium-pm-bart-de-wever-says-europe-ignored-indias-warning-on-economic-dependence-amid-chinese-dumping-2986939-2026-09-04",
-      "headline": "India warned us: Belgian PM on Europe's rude awakening amid Chinese dumpingBelgian Prime Minister Bart De Wever said Europe ignored India's early warning on economic dependence during his Delhi visit. His remarks came as India and Belgium deepened defence ties and signalled greater strategic trust."
+      "url": "https://www.indiatoday.in/business/story/gdp-data-economists-surjit-bhalla-montek-singh-ahluwalia-manipulation-jobs-reforms-rajdeep-sardesai-2986930-2026-09-04",
+      "headline": "GDP growth of 7.8% or 2.5%? Surjit Bhalla, Montek Singh Ahluwalia settle debateIndia's GDP numbers might be looking strong, but the bigger picture is complicated. Economists Surjit Bhalla, Montek Singh Ahluwalia and Neelkanth Mishra broadly agree there is no evidence of data manipulation. Here's how they have discounted the argument of former Finance Secretary SC Garg."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/air-india-sacks-phuket-delhi-pilot-who-tested-positive-for-psychoactive-substance-2987205-2026-09-04",
+      "headline": "Air India sacks Phuket-Delhi pilot who tested positive for psychoactive substanceThe action comes exactly a month after the Phuket-Delhi flight suddenly lost around 300 feet in altitude and left 24 passengers and crew members injured on August 4."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/law-news/story/nia-matthew-vandyke-us-mercenary-ukrainian-myanmar-drone-attack-civilian-aircraft-delhi-court-2986929-2026-09-04",
-      "headline": "US mercenary VanDyke, others behind drone attack on Myanmar plane: NIA to courtThe NIA made the claim before a Delhi court while seeking permission to interview US mercenary Matthew Aaron VanDyke and Ukrainian Kaminskyi Viktor inside Tihar Jail, where they are currently lodged. The agency's application was approved on August 31."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-semiconductor-mission-former-rbi-governor-raghuram-rajan-semiconductor-china-chip-manufacturing-2986899-2026-09-04",
-      "headline": "Why make, just smuggle? Raghuram Rajan questions India's chip push, gets trolledEven as India pours billions into building a semiconductor ecosystem, former RBI Governor Raghuram Rajan has questioned the effort, saying chips are easy to smuggle. He said India needs to focus on improving its fundamentals. But the economist is now being ridiculed and trolled."
+      "url": "https://www.indiatoday.in/india/story/activist-swatantra-bhardwaj-accused-of-assaulting-students-father-at-cjp-protest-detained-in-bulandshahr-2987135-2026-09-04",
+      "headline": "Swatantra Bhardwaj, accused of assault at CJP protest, detained in BulandshahrBhardwaj had been accused of assaulting Sanjay Kumar, the father of a student who was participating in a protest over alleged examination paper leaks. The FIR registered by Delhi Police names Bhardwaj and Suraj Kumar as accused."
     },
     {
       "sentiment": "positive",
@@ -225,19 +225,24 @@
       "headline": "Mirzapur The Movie review: Goli, gaali, bhaukaal and a whole lot of nostalgiaRelease Date:Fri Sep 04, 2026Mirzapur The Movie review: The film has moved from OTT to theatres with a parallel story set alongside season one. The film revives key characters and delivers familiar chaos, though its scale proves overindulgent."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/swatantra-bhardwaj-activist-cjp-student-protest-cracked-skull-rahul-gandhi-delhi-police-2986826-2026-09-04",
-      "headline": "After influencer boasts of 'cracking man's skull' at CJP protest, an FIR twistIn a viral podcast, Swatantra Bhardwaj is seen brazenly boasting that he 'cracked open the skull' of the father of a student protester during the CJP agitation, but did not even go to jail as he had political connections."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/harpercollins-says-will-publish-sonia-gandhis-memoir-amid-row-over-penguin-backing-out-release-on-nov-10-2986861-2026-09-04",
-      "headline": "HarperCollins to publish Sonia Gandhi's memoir amid row over Penguin backing outHarperCollins India will publish Congress leader Sonia Gandhi's memoir Belonging: A Journey of Love, following Penguin Random House India's decision to withdraw as publisher, with the book set for global release on November 10."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/rain-lashes-delhi-ncr-thunderstorms-darken-skies-imd-issues-red-alert-2987032-2026-09-04",
+      "headline": "Delhi airport flooded, streets waterlogged after an hour of heavy rainHeavy rain and thunderstorms lashed Delhi-NCR on Friday, triggering waterlogging at IGI Airport and disrupting flight operations. Nine flights were diverted between 3:30 pm and 4:30 pm, while the IMD forecast more rain and thunderstorms on Saturday."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/fssai-wai-wai-noodles-bhujia-cg-foods-india-stop-production-hygiene-violations-nepal-billionaire-binod-chaudhary-2986753-2026-09-04",
-      "headline": "Wai Wai's bhujia made from noodles lying on factory floor, FSSAI cracks downThe findings came after a raid at a CG Foods India factory in Rajasthan. The company is part of CG Corp Global, the conglomerate led by Binod Chaudhary, Nepal's only billionaire who is widely known as the 'Noodle King' for building the Wai Wai instant-noodle brand."
+      "url": "https://www.indiatoday.in/india/story/other-nations-jealous-of-india-us-ties-pm-modi-top-leader-who-trump-wants-to-meet-sergio-gor-2987057-2026-09-04",
+      "headline": "Others jealous of India-US ties, Modi top leader Trump wants to meet: Sergio GorUS Ambassador Sergio Gor highlights the strength of the India-US partnership, pointing to close defence, trade and diplomatic ties and more high-level engagement between New Delhi and Washington."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/belgium-pm-bart-de-wever-says-europe-ignored-indias-warning-on-economic-dependence-amid-chinese-dumping-2986939-2026-09-04",
+      "headline": "India warned us: Belgian PM on Europe's rude awakening amid Chinese dumpingBelgian Prime Minister Bart De Wever said Europe ignored India's early warning on economic dependence during his Delhi visit. His remarks came as India and Belgium deepened defence ties and signalled greater strategic trust."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/auto/cars/story/kia-unveils-syros-flex-fuel-concept-gets-turbo-engine-and-6-speed-automatic-gearbox-2987168-2026-09-04",
+      "headline": "This compact Kia SUV can run on 100% ethanolKia has showcased the Syros flex-fuel concept in India, capable of running on petrol, ethanol or blends, with a turbo engine and automatic gearbox."
     },
     {
       "sentiment": "positive",
@@ -246,28 +251,63 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/sikkim-glacial-lakes-glof-risk-40-high-hazard-lakes-2986904-2026-09-04",
-      "headline": "16 out of 40 glacial lakes in Sikkim at high risk of catastrophic outburstWith 40 glacial lakes flagged as high risk, Sikkim is turning to satellite monitoring, early warnings and lake-specific plans to prevent disaster."
+      "url": "https://www.indiatoday.in/business/story/india-us-trade-deal-piyush-goyal-no-deadline-us-tariff-framework-2987242-2026-09-04",
+      "headline": "We never negotiate with a deadline: Piyush Goyal on India-US trade dealHis remarks come amid continuing uncertainty over US tariffs and the timeline for finalising the first tranche of the India-US trade agreement."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nepal-floods-workers-rescued-trishuli-hydropower-project-tunnel-2986919-2026-09-04",
+      "headline": "A second life: How engineer survived 9 days trapped in Nepal tunnelAs rescue efforts in flood-ravaged Nepal entered the 10th day, two workers were rescued from a hydropower tunnel near the Trishuli River. Mechanical engineer Sanjay Sah, who was among the rescued, narrated the ordeal to India Today."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/kuwait-domestic-worker-abuse-kallakurichi-woman-viral-rescue-appeal-tamil-nadu-2986912-2026-09-04",
-      "headline": "They're torturing me: Tamil Nadu woman's SOS video after 3 months in KuwaitThe Tamil Nadu native alleges that she has been subjected to severe torture and abuse, denied food for more than 50 days and threatened with harm in Kuwait."
+      "url": "https://www.indiatoday.in/world/story/pakistan-news-narowal-temple-demolished-ministry-of-external-affairs-hindus-islamabad-lahore-2987021-2026-09-04",
+      "headline": "Pak denies century-old Hindu temple razed, says rain brought it downPakistan has rejected allegations that a century-old Hindu temple in its Punjab province was deliberately demolished. Officials have said torrential rain damaged the temple on July 21, while reports suggest it was demolished on August 21, raising questions over the month-long gap between the two accounts."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/air-india-delhi-phuket-flight-preliminary-report-turbulence-hydraulic-pressure-loss-action-pilot-drug-abuse-serious-concern-2986832-2026-09-04",
-      "headline": "AI Phuket flight prelim probe confirms hydraulic failure, pilot positive for drugsAn AAIB preliminary report says Air India flight AI 2379 suffered simultaneous failure of all three hydraulic systems, causing an altitude upset and nearly 300-foot descent. The captain tested non-negative for a psychoactive substance, while the investigation continues."
+      "url": "https://www.indiatoday.in/india/story/india-semiconductor-mission-former-rbi-governor-raghuram-rajan-semiconductor-china-chip-manufacturing-2986899-2026-09-04",
+      "headline": "Why make, just smuggle? Raghuram Rajan questions India's chip push, gets trolledEven as India pours billions into building a semiconductor ecosystem, former RBI Governor Raghuram Rajan has questioned the effort, saying chips are easy to smuggle. He said India needs to focus on improving its fundamentals. But the economist is now being ridiculed and trolled."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/cars/story/kia-sorento-launched-at-rs-2799-lakh-becomes-brands-first-hybrid-awd-suv-2986902-2026-09-04",
-      "headline": "Kia Sorento launched at Rs 27.99 lakh: Becomes brand's first hybrid AWD SUVKia has launched the Sorento in India, bringing a three-row SUV with strong-hybrid and diesel powertrains, six- and seven-seat options, and premium features."
+      "url": "https://www.indiatoday.in/india/story/giorgia-meloni-italy-longest-serving-pm-narendra-modi-congratulates-2987177-2026-09-04",
+      "headline": "PM cheers Meloni's record; she thanks him, says India ties are stronger than everItalian Prime Minister Giorgia Meloni thanked Narendra Modi for congratulating her on becoming Italy's longest-serving prime minister since World War II. She said India-Italy ties were stronger than ever and expressed confidence in deepening the Special Strategic Partnership and cooperation on the India-Middle East-Europe Economic Corridor."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/estonia-defence-minister-hanno-pevkur-resigns-over-70m-ukraine-ammunition-deal-with-india-linked-firm-that-never-arrived-2986458-2026-09-03",
-      "headline": "Estonia minister quits amid scandal over Rs 769-crore arms deal with Indian firmEstonia's Defence Minister Hanno Pevkur resigned after a 70-million Euro ammunition deal for Ukraine unravelled. The sum was paid to a company that had never previously sold artillery shells."
+      "url": "https://www.indiatoday.in/cities/story/bengaluru-club-kitchen-shut-after-food-safety-raid-finds-expired-chillies-ptag-2986811-2026-09-04",
+      "headline": "40 kg expired chillies seized, Bengaluru club kitchen shut after food safety raidA food safety inspection shut the kitchen of a popular Bengaluru private club after officials found expired ingredients and unhygienic conditions. The action has triggered legal proceedings and signals stricter enforcement against hygiene violations in eateries."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/jelly-firkin-goes-viral-as-affordable-birkin-dupe-bag-2975707-2026-09-04",
+      "headline": "The Birkin has a new rival and this one is way more affordableWant to own a Birkin? The internet has an affordable version for your aesthetic. No long wait, not burning big hole in the pocket."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/law-news/story/nia-matthew-vandyke-us-mercenary-ukrainian-myanmar-drone-attack-civilian-aircraft-delhi-court-2986929-2026-09-04",
+      "headline": "US mercenary VanDyke, others behind drone attack on Myanmar plane: NIA to courtThe NIA made the claim before a Delhi court while seeking permission to interview US mercenary Matthew Aaron VanDyke and Ukrainian Kaminskyi Viktor inside Tihar Jail, where they are currently lodged. The agency's application was approved on August 31."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/fssai-wai-wai-noodles-bhujia-cg-foods-india-stop-production-hygiene-violations-nepal-billionaire-binod-chaudhary-2986753-2026-09-04",
+      "headline": "Wai Wai's bhujia made from noodles lying on factory floor, FSSAI cracks downThe findings came after a raid at a CG Foods India factory in Rajasthan. The company is part of CG Corp Global, the conglomerate led by Binod Chaudhary, Nepal's only billionaire who is widely known as the 'Noodle King' for building the Wai Wai instant-noodle brand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-japan-historic-t20i-bcci-diplomatic-relations-75th-anniversary-2987091-2026-09-04",
+      "headline": "India to play T20I in Japan to celebrate 75th anniversary of diplomatic relationsIndia will face Japan in a T20 International on September 22, just days before entering the Asian Games. The fixture, set to be played in Tochigi Prefecture, will mark 75 years of India-Japan diplomatic relations and take cricket to new territory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-bandra-cafe-warning-tukaram-mundhe-hygiene-2987004-2026-09-04",
+      "headline": "Hygiene maintained or...: Salman's warning to friend has a Tukaram Mundhe twistSalman Khan joked with a friend's Bandra cafe about refilling his coffee and maintaining standards. The post also appeared to nod to Tukaram Mundhe's food safety crackdown in Maharashtra."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/who-is-singai-ramachandran-iim-ahmedabad-graduate-now-heads-tamil-nadu-startup-mission-2986505-2026-09-03",
+      "headline": "Singai Ramachandran, IIM-A grad who skipped placements, is Tamil Nadu's startup chiefIIM Ahmedabad alumnus Singai G Ramachandran has been appointed chairperson of Tamil Nadu Startup and Innovation Mission. His career has taken an unusual route, from engineering and entrepreneurship to politics and now a key role in the state's startup ecosystem."
     },
     {
       "sentiment": "negative",
@@ -276,51 +316,41 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-rohit-yadav-age-discrepancy-ban-cab-crackdown-2986898-2026-09-04",
-      "headline": "BCCI hands Rohit Yadav 2-year ban for age fraud, CAB acts against 62 cricketersBengal leg-spinner Rohit Yadav has been handed a two-year ban by the BCCI for allegedly misrepresenting his age, weeks after earning a place in India's Under-19 squad for the upcoming series against Australia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/meet-mit-indian-couple-shruti-and-manuj-dhariwal-teaching-kids-ai-through-creative-learning-2986819-2026-09-04",
-      "headline": "One did MBA, one went to IIT. Now this MIT couple is changing the way kids learn AITwo MIT researchers were already designing ways for children to learn through play. Now, they want children to understand AI by creating with it, not just using it. Shruti and Manuj Dhariwal have developed CoCo at MIT to help children create and learn together online."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/pune-founder-finds-team-has-a-secret-whatsapp-group-against-him-then-learns-the-truth-2986744-2026-09-04",
-      "headline": "Pune founder finds team has a WhatsApp group against him, then learns the truthA Pune founder was left fearing the worst after discovering that his entire team had a WhatsApp group he knew nothing about. His first thought was that the group had been created \"against\" him - until he found out what it was actually for."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-floods-india-to-rebuild-nuwakot-school-after-principal-saves-1643-children-2986417-2026-09-04",
-      "headline": "1,600 kids saved, but India-built Nepal school swept away. Will rebuild, vows IndiaNepal's Tribhuvan Trishuli Secondary School, established with Indian assistance in 1951 and rebuilt with an Indian grant in 2022, was swept away by the swelling Trishuli River. Indian Ambassador to Nepal Naveen Srivastava met principal Rajendra Dawadi, who saved over 1,600 children, and promised support for the school's reconstruction."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-bcci-sachin-tendulkar-long-term-career-plan-devajit-saikia-2986741-2026-09-04",
-      "headline": "Vaibhav Sooryavanshi gets BCCI backing to build a career like Sachin TendulkarVaibhav Sooryavanshi's rapid rise has prompted the BCCI to take a long-term approach to his development. Secretary Devajit Saikia said the 15-year-old must be carefully nurtured to build a sustained international career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/archana-puran-singh-son-breaks-silence-on-samay-raina-indias-got-latent-nalla-joke-2986869-2026-09-04",
-      "headline": "Archana Puran Singh's son breaks silence on Samay Raina's 'nalla' jokeArchana Puran Singh's son Aaryamann Sethi said Samay Raina's jokes about their family on India's Got Latent did not offend them. His response pushes back against online criticism and frames the exchange as comedy understood by everyone involved."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/who-is-singai-ramachandran-iim-ahmedabad-graduate-now-heads-tamil-nadu-startup-mission-2986505-2026-09-03",
-      "headline": "Singai Ramachandran, IIM-A grad who skipped placements, is Tamil Nadu's startup chiefIIM Ahmedabad alumnus Singai G Ramachandran has been appointed chairperson of Tamil Nadu Startup and Innovation Mission. His career has taken an unusual route, from engineering and entrepreneurship to politics and now a key role in the state's startup ecosystem."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/mirzapur-the-movie-review-and-release-live-updates-pankaj-tripathi-ali-fazal-divyenndu-film-2986724-2026-09-04",
-      "headline": "Mirzapur The Movie Review and Release Live: Fans get the bhaukaal they wantedMirzapur The Movie Review and Release Live Updates: After three seasons of blood, betrayal and bhaukaal on the small screen, the Mirzapur gang is finally stepping into theatres. Mirzapur: The Movie brings back the OGs for a story that promises to reveal a chapter from the franchise that fans have never seen before."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/before-you-eat-your-next-mithai-with-chandi-varak-read-this-doctors-warning-2986788-2026-09-04",
-      "headline": "Kaju barfi may contain aluminium varak that can harm your liver, warns doctorOccasional consumption of contaminated foil on sweets may not be harmful, but regular consumption could increase the risk of heavy metal exposure. Dr Anil Arora of Sir Ganga Ram Hospital explains how aluminium and other contaminated foil may affect the brain, kidneys and liver over time."
+      "url": "https://www.indiatoday.in/world/story/estonia-defence-minister-hanno-pevkur-resigns-over-70m-ukraine-ammunition-deal-with-india-linked-firm-that-never-arrived-2986458-2026-09-03",
+      "headline": "Estonia minister quits amid scandal over Rs 769-crore arms deal with Indian firmEstonia's Defence Minister Hanno Pevkur resigned after a 70-million Euro ammunition deal for Ukraine unravelled. The sum was paid to a company that had never previously sold artillery shells."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/satwik-chirag-beat-astrup-rasmussen-reach-fourth-straight-china-masters-semifinal-2987259-2026-09-04",
+      "headline": "Satwik and Chirag pass tough test to reach 4th straight China Masters semifinals Satwiksairaj Rankireddy and Chirag Shetty survived a stern test from Denmark's Kim Astrup and Anders Rasmussen to reach the China Masters semi-finals, gaining valuable match practice ahead of the Asian Games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-womens-asia-cup-deepti-sharma-dubai-sree-charani-2987171-2026-09-04",
+      "headline": "India always one step ahead of Pakistan: Deepti ahead of Women's Asia Cup clash Deepti Sharma has claimed that India have always stayed one step ahead of Pakistan in recent clashes ahead of the Women's Asia Cup tie in Dubai on Saturday, September 5."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/nick-kyrgios-cocaine-ban-cut-omar-jasika-questions-fairness-of-two-year-suspension-2987162-2026-09-04",
+      "headline": "Same cocaine offence, different punishment: Aussie player questions Kyrgios ban Nick Kyrgios' cocaine ban has been reduced from three months to one, prompting fellow Australian Omar Jasika, who served a two-year suspension for the same offence, to question whether old cases deserve reconsideration."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/magnus-carlsen-future-retirement-global-chess-league-2987073-2026-09-04",
+      "headline": "Limited time for me: Magnus Carlsen tells chess to start looking beyond him Magnus Carlsen said chess organisers should not shape the sport's future around his preferences. As he returns for the Global Chess League, he said the game must keep evolving beyond his time at the top."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-japan-historic-t20i-bcci-diplomatic-relations-75th-anniversary-2987091-2026-09-04",
+      "headline": "India to play T20I in Japan to celebrate 75th anniversary of diplomatic relations India will face Japan in a T20 International on September 22, just days before entering the Asian Games. The fixture, set to be played in Tochigi Prefecture, will mark 75 years of India-Japan diplomatic relations and take cricket to new territory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/gael-monfils-retirement-alpha-suisse-wealth-management-after-tennis-2987031-2026-09-04",
+      "headline": "9-5 job next: Gael Monfils prepares for very different life after tennis retirement Gael Monfils said he will move into wealth management with a Swiss firm after his final tournaments. The 40-year-old showman played his last Grand Slam match on Friday, losing to Learner Tien in the US Open second round."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-t20i-squad-afghanistan-badrinath-questions-gambhir-sundar-nitish-2987010-2026-09-04",
@@ -349,32 +379,32 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/kidambi-srikanth-china-masters-quarter-final-loss-lee-cheuk-yiu-2986774-2026-09-04",
-      "headline": "Kidambi Srikanth's China Masters run ends with defeat to Lee Cheuk Yiu Kidambi Srikanth's China Masters campaign ended with a straight-games quarter-final defeat to Lee Cheuk Yiu in Shenzhen. The run still marked his first Super 750 quarter-final appearance in three years."
+      "headline": "Kidambi Srikanth's China Masters run ends with defeat to Lee Cheuk YiuKidambi Srikanth's China Masters campaign ended with a straight-games quarter-final defeat to Lee Cheuk Yiu in Shenzhen. The run still marked his first Super 750 quarter-final appearance in three years."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/naomi-osaka-raises-concerns-influencer-culture-us-open-2986764-2026-09-04",
-      "headline": "Respect the sport: Naomi Osaka raises concerns over influencer boom at US Open Naomi Osaka has urged the growing number of social media influencers attending the US Open to respect the sport's \"etiquette\" after reaching the third round in New York."
+      "headline": "Respect the sport: Naomi Osaka raises concerns over influencer boom at US OpenNaomi Osaka has urged the growing number of social media influencers attending the US Open to respect the sport's \"etiquette\" after reaching the third round in New York."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/tamil-nadu-cm-announces-dedicated-motorsport-city-in-chennai-international-track-planned-ytvd-2986762-2026-09-04",
-      "headline": "Tamil Nadu CM Announces Dedicated Motorsport City in Chennai; International Track Planned The Tamil Nadu government has announced plans to build a dedicated motorsport city in Chennai to boost motorsport and sports tourism. The project features an international standard racetrack designed to host events ranging from Formula 1 to Formula 4, alongside modern infrastructure and driver training facilities. Racer and actor Ajith Kumar commended the initiative, noting that state recognition, corporate backing, and simplified customs regulations are essential for hosting international racing series in India."
+      "headline": "Tamil Nadu CM Announces Dedicated Motorsport City in Chennai; International Track PlannedThe Tamil Nadu government has announced plans to build a dedicated motorsport city in Chennai to boost motorsport and sports tourism. The project features an international standard racetrack designed to host events ranging from Formula 1 to Formula 4, alongside modern infrastructure and driver training facilities. Racer and actor Ajith Kumar commended the initiative, noting that state recognition, corporate backing, and simplified customs regulations are essential for hosting international racing series in India."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/fifa-uefa-gianni-infantino-feud-smear-campaign-2986745-2026-09-04",
-      "headline": "FIFA accuses UEFA of smear campaign against Gianni Infantino FIFA has accused UEFA of using a US court filing to wage a \"smear campaign\" against Gianni Infantino. The row over the shelved commercial rights proposal has intensified pressure on the FIFA president ahead of the 2027 election."
+      "headline": "FIFA accuses UEFA of smear campaign against Gianni InfantinoFIFA has accused UEFA of using a US court filing to wage a \"smear campaign\" against Gianni Infantino. The row over the shelved commercial rights proposal has intensified pressure on the FIFA president ahead of the 2027 election."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-bcci-sachin-tendulkar-long-term-career-plan-devajit-saikia-2986741-2026-09-04",
-      "headline": "Vaibhav Sooryavanshi gets BCCI backing to build a career like Sachin Tendulkar Vaibhav Sooryavanshi's rapid rise has prompted the BCCI to take a long-term approach to his development. Secretary Devajit Saikia said the 15-year-old must be carefully nurtured to build a sustained international career."
+      "headline": "Vaibhav Sooryavanshi gets BCCI backing to build a career like Sachin TendulkarVaibhav Sooryavanshi's rapid rise has prompted the BCCI to take a long-term approach to his development. Secretary Devajit Saikia said the 15-year-old must be carefully nurtured to build a sustained international career."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/imam-ul-haq-injury-investigation-pcb-lords-test-calf-strain-controversy-2986666-2026-09-04",
-      "headline": "The curious case of Imam-ul-Haq: Why the Pakistan batter's injury raises questions Imam-ul-Haq's calf injury at Lord's has come under scrutiny after he was seen practising despite being unavailable to bat, prompting a PCB investigation. With previous injury-related allegations resurfacing, the probe could determine not only whether Imam misrepresented his condition but also whether Pakistan can continue to trust him."
+      "headline": "The curious case of Imam-ul-Haq: Why the Pakistan batter's injury raises questionsImam-ul-Haq's calf injury at Lord's has come under scrutiny after he was seen practising despite being unavailable to bat, prompting a PCB investigation. With previous injury-related allegations resurfacing, the probe could determine not only whether Imam misrepresented his condition but also whether Pakistan can continue to trust him."
     },
     {
       "sentiment": "positive",
@@ -445,36 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-cricket-aaqib-javed-row-rashid-khan-mocks-selector-england-tour-changes-2986534-2026-09-03",
       "headline": "Make Aaqib Javed non-playing captain: Ex-Pakistan cricketer mocks PCB selectorFormer Pakistan all-rounder Rashid Khan has mocked senior selector Aaqib Javed by suggesting he should be made the team's non-playing captain. The comments come amid Pakistan's 2-0 Test series defeat in England and a major squad overhaul ahead of the final Test in Birmingham."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-ipl-2027-impact-player-s-badrinath-csk-future-2986496-2026-09-03",
-      "headline": "MS Dhoni told me he won't play IPL 2027 as Impact Player: Ex-CSK teammateSubramaniam Badrinath says MS Dhoni has ruled out playing only as an Impact Player in IPL 2027. Dhoni's future has been in focus since he missed the entirety of IPL 2026 due to an injury."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-review-meeting-players-rest-new-ftp-devajit-saikia-2986433-2026-09-03",
-      "headline": "Too much cricket, too little rest: BCCI keen on player-friendly schedulingBCCI secretary Devajit Saikia acknowledged the toll of India's packed schedule, saying the board wants to build in more rest and acclimatisation time for players before major assignments, particularly overseas."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/womens-asia-cup-india-vs-hong-kong-live-score-harmanpreet-kaur-dubai-2986432-2026-09-03",
-      "headline": "India vs Hong Kong Highlights: India advance to semis with 137-run winIND vs HKG, Women's Asia Cup Highlights: India beat Hong Kong by 137 runs on Thursday and made their way through to the semifinals of the tournament. Smriti Mandhana won the Player of the Match award."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ajit-agarkar-bcci-review-meeting-absence-explained-devajit-saikia-2986410-2026-09-03",
-      "headline": "Ajit Agarkar didn't attend BCCI review meeting. Devajit Saikia explains whyAjit Agarkar did not attend the BCCI review meeting as he was out of station and could not join online due to connectivity issues. BCCI secretary Devajit Saikia said no discussion took place on changes to the selection committee or Agarkar's future."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/yuzvendra-chahal-bowls-ben-stokes-northamptonshire-vs-durham-county-championship-2986377-2026-09-03",
-      "headline": "Chahal's peach leaves Ben Stokes bowled again in county cricketYuzvendra Chahal clean bowled Ben Stokes with a sharply turning ball in the County Championship. It extended a curious run of Indian spinners troubling Stokes in the tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/icc-womens-champions-trophy-2027-pakistan-women-miss-out-2986378-2026-09-03",
-      "headline": "Pakistan out of Women's Champions Trophy: When did they last miss an ICC event?Pakistan have failed to qualify for the inaugural ICC Women's Champions Trophy 2027 after slipping outside the top six in the T20I rankings. Their recent struggles, including a poor 2026 T20 World Cup campaign, have contributed to their absence from a major ICC event for the first time since 2005."
     }
   ],
   "education": [
