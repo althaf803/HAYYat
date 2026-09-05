@@ -103,6 +103,21 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/burden-on-parents-kangana-ranaut-savage-reply-x-user-cooking-janmashtami-bhog-2987811-2026-09-05",
+      "headline": "Burden on parents: Kangana slams X user objecting to her bhog making skills Actor and BJP MP Kangana Ranaut hit back at an X user who questioned her cooking skills after watching her Janmashtami bhog preparation video. Kangana clarified that she was making bhog, not halwa, before telling the user to \"focus only on eating\" and not worry about cooking."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/after-bigg-boss-20-promo-isha-rikhi-breaks-silence-badshah-marriage-rumours-2987733-2026-09-05",
+      "headline": "It's shocking: After BB 20 promo, Isha Rikhi breaks silence on marriage rumours Isha Rikhi has asked people not to believe rumours about her marriage and separation unless she confirms them herself. Her statement came as speculation over Badshah, their split and a possible Bigg Boss 20 entry intensified."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/smriti-irani-calls-uday-shankar-for-work-after-amethi-defeat-kyunki-2-comeback-2987753-2026-09-05",
+      "headline": "Smriti Irani recalls being 'unemployed' and asking for work before Kyunki 2 Actor Smriti Irani revealed that she called Uday Shankar to ask for work after her 2024 Amethi defeat. The conversation eventually paved the way for her return to television, as she opened up about starting afresh and adjusting to the demands of life on a set."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/taapsee-pannu-objectification-women-indian-cinema-demand-supply-peddi-toxic-2987693-2026-09-05",
       "headline": "Taapsee Pannu says audience must help battle objectification in cinema Taapsee Pannu said Indian cinema often defends objectification by citing audience demand. Her remarks, amid the Peddi and Toxic backlash, linked the issue to both makers and viewers."
@@ -181,24 +196,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/shaguns-long-stay-contestants-returning-orry-on-fans-calling-kkk-15-unfair-2987147-2026-09-04",
       "headline": "Shagun's long stay, contestants returning: Orry on fans calling KKK 15 unfair Orry has responded to criticism over fairness on Khatron Ke Khiladi 15 as well as Shagun Sharma's long stay. He said the stunt order and Shagun's tear gas proxy raised concerns, keeping the debate over advantage alive."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pv-sindhu-leaves-with-a-little-more-family-as-nayanthara-vignesh-host-her-2987105-2026-09-04",
-      "headline": "PV Sindhu leaves with 'a little more family' as Nayanthara, Vignesh host her Double Olympic medallist PV Sindhu and her technology professional husband Venkata Datta Sai joined actor Nayanthara and filmmaker Vignesh Shivan for an intimate dinner in Chennai. Sindhu later thanked Nayanthara and Vignesh for their hospitality."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/when-akshaye-khanna-slapped-aamir-khan-17-times-on-dil-chahta-hai-sets-2987020-2026-09-04",
-      "headline": "When Akshaye Khanna slapped Aamir Khan 17 times on Dil Chahta Hai sets At a Dil Chahta Hai reunion, actor Aamir Khan recalled Akshaye Khanna slapping him 17 times for a scene. The exchange opened up more set memories, including actor Suchitra Pillai's slap scene with Saif Ali Khan and Sharmila Tagore's wry response."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/bethlehem-kudumba-unit-tamil-nadu-release-rs-230-crore-hit-200-screens-2987042-2026-09-04",
-      "headline": "Malayalam's Rs 230-crore hit Bethlehem Kudumba Unit releases in 200 screens in TN Bethlehem Kudumba Unit has opened in more than 200 screens in Tamil Nadu and has also released in Telugu markets. The dubbed rollout follows the Malayalam hit's Rs 231.25 crore worldwide run and tests its reach beyond Kerala."
     }
   ],
   "general news": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/us-military-says-it-destroyed-3-iranian-oil-tankers-after-irgc-attacks-on-its-navy-ships-2987869-2026-09-05",
+      "headline": "US military says it destroyed 3 Iranian oil tankers after IRGC attacks on its Navy shipsThe strikes represent another escalation in the growing military confrontation between Washington and Tehran, with maritime security and energy supplies emerging as major flashpoints."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/putin-orders-3-day-halt-to-kyiv-strikes-as-witkoff-kushner-arrive-in-moscow-2987789-2026-09-05",
+      "headline": "Putin orders 3-day halt to Kyiv strikes as Witkoff, Kushner arrive in MoscowKremlin spokesman Dmitry Peskov said Putin would meet US envoys Witkoff and Kushner on Saturday, as they arrived in Moscow for talks aimed at advancing Ukraine peace efforts."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-asia-cup-india-vs-pakistan-group-a-live-score-harmanpreet-kaur-2987778-2026-09-05",
+      "headline": "India vs Pakistan Live Score: Pakistan bat first in Dubai, India unchangedIND vs PAK, Women's Asia Cup Live Updates: Pakistan have won the toss and opted to bat first in Dubai. Both teams are unchanged for the blokbuster clash. India have already qualified for the semis while Pakistan are one win away from a berth in the top four."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/influencer-swatantra-bharadwaj-who-claimed-to-have-broken-cjp-protesters-skull-arrested-2987635-2026-09-05",
@@ -206,28 +221,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/nepal-floods-chinese-worker-rescued-alive-upper-trishuli-tunnel-11-days-ptag-2987651-2026-09-05",
-      "headline": "Another worker rescued from tunnel, woman found in rubble 11 days after Nepal floodsThe two rescues offered a rare glimmer of hope as authorities continued large-scale search operations across flood-ravaged areas of the Himalayan country."
+      "url": "https://www.indiatoday.in/trending-news/story/dutch-ceo-offers-job-to-bittu-tabahi-the-man-who-cleaned-filthy-river-by-himself-2987719-2026-09-05",
+      "headline": "Dutch CEO offers job to Bittu Tabahi, the man who cleaned filthy river by himselfAfter months of cleaning the polluted Ajnar River on his own, Surendra Singh Choudhry caught the attention of Dutch CEO Boyan Slat. The Ocean Cleanup founder's invitation has turned a local effort into a global opening."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lashkar-commander-from-pakistan-killed-in-gunfight-with-forces-in-jks-yusmarg-2987645-2026-09-05",
-      "headline": "Lashkar commander from Pakistan killed in gunfight with forces in J&KAfter Yasir's death, the security agencies are now probing his networks, his links with other Lashkar operatives and whether he was involved in planning or facilitating any recent terror activities in the region."
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-delhi-retrofit-device-recd-to-cut-old-diesel-vehicle-pollution-nitin-gadkari-backs-2987777-2026-09-05",
+      "headline": "Gadkari backs IIT Delhi innovation that can cut old diesel vehicle pollution by 90%Nitin Gadkari said the government will allow older diesel trucks and buses to use an IIT Delhi retrofit device. The low-cost technology has cleared testing and could sharply cut emissions while complementing vehicle replacement efforts."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/fort-st-george-tamil-nadu-government-relocation-new-power-centre-2987348-2026-09-05",
-      "headline": "Vijay wants to change coordinates of power in TN: Why it's needed, what he must doFort St George is a fine heritage building but ill-equipped to house a government of eight crore people. How must Chief Minister Vijay go about looking for a new place?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/bengal-tourism-ad-logo-mocked-russia-pyramids-suvendu-adhikari-2987607-2026-09-05",
-      "headline": "Bengal's new tourism ad takes you everywhere except Bengal, gets trolledThe ad was released as Bengal Chief Minister Suvendu Adhikari unveiled a new logo, along with a fresh brand identity, for Bengal tourism. However, it has come under intense ridicule. Here's why."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/kangana-ranaut-raps-mandi-officials-over-unspent-mplads-funds-2987665-2026-09-05",
-      "headline": "Don't give me jumlas: Kangana Ranaut raps Mandi officials over unspent MP fundsBJP MP Kangana Ranaut pulled up officials during a Disha Committee (DISHA) meeting in Mandi over the slow utilisation of her MPLADS funds. She said only Rs 50 lakh had been spent out of Rs 11 crore available and demanded a performance report on the expenditure."
+      "url": "https://www.indiatoday.in/education-today/news/story/pm-modi-takes-delhi-metro-to-srcc-100-year-celebration-interacts-with-students-2987853-2026-09-05",
+      "headline": "PM Modi takes Delhi Metro to SRCC, chats with students on way to centenary eventPrime Minister Narendra Modi took the Delhi Metro to reach Shri Ram College of Commerce on Saturday, carrying a Metro card and chatting with students and fellow passengers before heading to the college's centenary celebrations."
     },
     {
       "sentiment": "positive",
@@ -236,13 +241,73 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/auto/cars/story/2026-maruti-baleno-facelift-launched-at-rs-610-lakh-gets-adas-new-engine-and-more-2987880-2026-09-05",
+      "headline": "2026 Maruti Baleno facelift launched at Rs 6.10 lakh: Gets ADAS, new engine and moreMaruti Suzuki has refreshed the Baleno for 2026, bringing a new three-cylinder petrol engine, Level 2 ADAS and added premium features to its popular hatchback."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/satwik-chirag-china-masters-final-beat-malaysia-azriyn-tan-semifinal-2987866-2026-09-05",
+      "headline": "Satwik-Chirag enter China Masters final for 3rd time, beat Malaysian pairWith their eyes firmly set on their first China Masters title, India's Satwiksairaj Rankireddy and Chirag Shetty defeated Malaysia's Nur Mohd Ayub Azriyn and Tan Wee Kiong in three games to make it to the final."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/nepal-floods-chinese-worker-rescued-alive-upper-trishuli-tunnel-11-days-ptag-2987651-2026-09-05",
+      "headline": "Another worker rescued from tunnel, woman found in rubble 11 days after Nepal floodsThe two rescues offered a rare glimmer of hope as authorities continued large-scale search operations across flood-ravaged areas of the Himalayan country."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/kangana-ranaut-raps-mandi-officials-over-unspent-mplads-funds-2987665-2026-09-05",
+      "headline": "Don't give me jumlas: Kangana Ranaut raps Mandi officials over unspent MP fundsBJP MP Kangana Ranaut pulled up officials during a Disha Committee (DISHA) meeting in Mandi over the slow utilisation of her MPLADS funds. She said only Rs 50 lakh had been spent out of Rs 11 crore available and demanded a performance report on the expenditure."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bengal-tourism-ad-logo-mocked-russia-pyramids-suvendu-adhikari-2987607-2026-09-05",
+      "headline": "Bengal's new tourism ad takes you everywhere except Bengal, gets trolledThe ad was released as Bengal Chief Minister Suvendu Adhikari unveiled a new logo, along with a fresh brand identity, for Bengal tourism. However, it has come under intense ridicule. Here's why."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/lashkar-commander-from-pakistan-killed-in-gunfight-with-forces-in-jks-yusmarg-2987645-2026-09-05",
+      "headline": "Lashkar commander from Pakistan killed in gunfight with forces in J&KAfter Yasir's death, the security agencies are now probing his networks, his links with other Lashkar operatives and whether he was involved in planning or facilitating any recent terror activities in the region."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/old-monk-maharashtra-sales-ban-bombay-high-court-label-flavouring-dispute-2987593-2026-09-05",
       "headline": "Court flags misleading label on Old Monk bottles, ban on Maharashtra sale continuesThe Bombay High Court refused immediate interim relief against the FSSAI order stopping Old Monk sales in Maharashtra. The hearing centred on whether the rum's label and flavour disclosures could mislead ordinary consumers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/who-is-student-geng-phd-dropout-sparks-chinas-biggest-academic-misconduct-probe-2987626-2026-09-05",
-      "headline": "Who is Student Geng? PhD dropout sparks China's biggest academic misconduct probeStudent Geng, a former Chinese PhD student turned science blogger, went from examining suspicious research papers online to triggering investigations into prominent academics. His April allegations are now linked to China's largest public disclosure of academic misconduct by the country's leading basic research funding body."
+      "url": "https://www.indiatoday.in/opinion/story/fort-st-george-tamil-nadu-government-relocation-new-power-centre-2987348-2026-09-05",
+      "headline": "Vijay wants to change coordinates of power in TN: Why it's needed, what he must doFort St George is a fine heritage building but ill-equipped to house a government of eight crore people. How must Chief Minister Vijay go about looking for a new place?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/national-teacher-awards-2026-teachers-day-escape-child-marriage-poverty-migration-2987822-2026-09-05",
+      "headline": "Child marriage, poverty, migration: 6 teachers who fought to keep children in schoolFor some children, reaching school is only half the battle. These National Teacher Award winners have tackled poverty, migration, disability, child marriage and poor attendance, helping students stay in classrooms and build futures they may otherwise have lost."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-636-04-09-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-airport-employee-killed-airport-taxi-hits-motorcycle-shamshabad-road-2987775-2026-09-05",
+      "headline": "Caught on CCTV: Hyderabad airport staff killed after taxi rams her bike from behindAn airport taxi hit a motorcycle on Shamshabad Airport Road, killing airport employee Radhika and seriously injuring her friend. CCTV footage helped police identify the vehicle and take Umakant into custody as the crash is investigated."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/telangana/story/ktr-convoy-accident-lorry-hits-kt-rama-rao-car-near-karimnagar-brs-leader-unhurt-2987780-2026-09-05",
+      "headline": "Lorry brushes against KTR's car on way to public meeting, BRS leader escapes unhurtA lorry travelling alongside subsequently struck the vehicle, damaging one of its doors. KTR was inside the car at the time but did not suffer any injuries."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/yeshanagula-telangana-folk-song-success-trolling-identity-debate-2986843-2026-09-05",
+      "headline": "Yeshanagula from The Paradise went global. So why is Telangana Telugu still a joke?The success of Yeshanagula from Nani's The Paradise has pushed Telangana folk music to the centre of Telugu pop culture. The backlash around the song has reopened questions about how Telangana dialect and identity are treated online and in cinema."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/education-today/news/story/who-is-anupriya-nagar-21-year-old-economics-student-behind-hanuman-anshs-run-2987791-2026-09-05",
+      "headline": "Who is Anupriya Nagar? 21-year-old economics student behind Rs 72 cr Hanuman AnshAt 21, University of Bath economics student Anupriya Nagar has made an unusual leap into filmmaking. Her debut production, Hanuman Ansh, inspired by Neem Karoli Baba, opened to Rs 10 lakh but has since crossed Rs 72 crore in India, according to Sacnilk figures."
     },
     {
       "sentiment": "positive",
@@ -251,76 +316,36 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-strike-iran-kuhestak-wedding-aftermath-five-killed-over-50-injured-2987507-2026-09-05",
-      "headline": "Lungs torn out, shoes scattered: Eyewitnesses recount US strike on Iran weddingA US missile strike hit Kuhestak in southern Iran, with residents reporting a wedding gathering was caught in the blast. The attack, which killed at least five people and injured more than 50, is now under US scrutiny amid escalating hostilities with Tehran."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/could-a-nepal-like-flood-tragedy-hit-india-next-himalayas-sending-warning-signs-2986892-2026-09-05",
-      "headline": "Nepal's flood disaster raises a chilling question: Could India be next?A deadly avalanche-driven flood in Nepal has raised fresh concern across the Indian Himalayas. Scientists say India cannot predict an identical event, but expanding lakes and unstable slopes need closer monitoring."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/athletics/story/diamond-league-final-1500m-jakob-ingebrigtsen-bunch-of-cowards-rant-2987502-2026-09-05",
-      "headline": "Olympic champion loses Diamond League final, calls opponents a bunch of cowardsJakob Ingebrigtsen finished fourth in the Diamond League 1500m final in Brussels on Friday. The Olympic champion was furious with the tactics of his rivals after the race, branding them \"a bunch of cowards\" and accusing them of hiding behind the pacemaker."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/tamil-nadu-erode-man-mixes-cow-dung-powder-in-school-sambar-after-wife-fired-from-job-2987568-2026-09-05",
-      "headline": "Cow dung powder in sambar: Man's revenge after wife sacked by schoolThe accused has been identified as Arumugam. He allegedly plotted the act as revenge after his wife was dismissed from her job as a cook at the school."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/delhi-mumbai-monsoon-rainfall-comparison-september-2026-2987632-2026-09-05",
-      "headline": "Delhi vs Mumbai: How monsoon kept them on edge and which one got more rainOne of the two cities is leading by a huge margin in seasonal rainfall, but the other one has been wetter recently. Here's what the latest numbers reveal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/telangana/story/revanth-reddy-bjp-sir-telangana-voter-deletion-claim-bengal-bihar-opposition-states-2987588-2026-09-05",
-      "headline": "Did it in Bengal, Telangana next: Revanth Reddy claims BJP plot to win via SIRTelangana Chief Minister Revanth Reddy accused the BJP of plotting a \"backdoor entry\" into the state through the Special Intensive Revision (SIR). He alleged that the BJP was using the exercise to delete votes favouring the Congress like it did in West Bengal, Bihar and Maharashtra."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/threatened-with-a-pistol-for-wanting-to-study-monika-arya-now-helps-tribal-kids-stay-in-school-2986192-2026-09-05",
-      "headline": "She was threatened with a pistol for wanting to study. Now she fights for tribal educationHandcrafted ByOur Editors As India celebrates Teachers' Day today, Monika Arya's story is a reminder that education can sometimes be a fight before it becomes freedom. She once fought family resistance and threats to continue college. After a 12-year break, she returned to complete her MSc. Today, in tribal Jharkhand, she works to ensure vulnerable children do not have to fight for their education alone."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/news/weekly-quiz-636-04-09-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/explosions-heard-in-irans-kharg-island-after-reported-us-missile-strike-on-iranian-oil-tanker-2987597-2026-09-05",
-      "headline": "Explosions heard near Kharg Island after US missile targets Iranian tanker: ReportThe latest strike comes amid a fresh escalation in the months-long US-Iran conflict, with fighting intensifying around the strategically vital Strait of Hormuz in recent days."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/latent-2-samay-raina-trolls-varun-dhawans-viral-smile-medha-shankar-joins-watch-2986292-2026-09-03",
-      "headline": "Latent 2: Samay Raina trolls Varun Dhawan's viral smile, Medha Shankar joins. WatchStandup comedian Samay Raina returned with a new episode of India's Got Latent Season 2, joined by guest panellists Varun Dhawan and Medha Shankar. The panel delivered playful ribbing over Dhawan's viral smile, trademark banter, and unscripted chaos."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/yeshanagula-telangana-folk-song-success-trolling-identity-debate-2986843-2026-09-05",
-      "headline": "Yeshanagula from The Paradise went global. So why is Telangana Telugu still a joke?The success of Yeshanagula from Nani's The Paradise has pushed Telangana folk music to the centre of Telugu pop culture. The backlash around the song has reopened questions about how Telangana dialect and identity are treated online and in cinema."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/society/story/after-60-you-can-find-your-new-tribe-at-supperclubs-pickleball-community-indias-new-social-life-for-seniors-2987365-2026-09-05",
-      "headline": "After 60, you can find your new tribe at\u2026: India's new social life for seniorsRetirement used to mean slowing down, but today it's anything but. India's 60-somethings are finding new tribes, new hobbies and surprisingly lively ways to spend their time."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-health-minister-dengue-schools-full-sleeves-salwar-suits-guidelines-2987544-2026-09-05",
-      "headline": "To tackle dengue, Bengal minister asks girls to swap skirts for salwars in schoolsWest Bengal Health Minister Sharadwat Mukherjee has urged schools to let students wear clothing that fully covers their arms and legs during the dengue season. The proposed three-month change is aimed at cutting mosquito exposure as the state steps up prevention and awareness efforts."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/delhi-ncr-heavy-rain-why-raining-weather-systems-september-2987521-2026-09-05",
-      "headline": "What's behind the intense rain hitting Delhi-NCR? It's not just monsoonDelhi-NCR faces another wet Saturday after intense rain on Friday. Find out what is driving the rain and when the spell is expected to ease."
+      "url": "https://www.indiatoday.in/india/story/dahi-handi-pune-woman-dies-42-govindas-injured-mumbai-thane-ptag-2987742-2026-09-05",
+      "headline": "Woman killed, 42 Govindas injured during Dahi Handi celebrations in MaharashtraDahi Handi is celebrated as part of Janmashtami, which marks the birth of Lord Krishna. Participants form multi-tier human pyramids to break clay pots filled with curd and suspended above the ground."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/satwik-chirag-china-masters-final-beat-malaysia-azriyn-tan-semifinal-2987866-2026-09-05",
+      "headline": "Satwik-Chirag enter China Masters final for 3rd time, beat Malaysian pair With their eyes firmly set on their first China Masters title, India's Satwiksairaj Rankireddy and Chirag Shetty defeated Malaysia's Nur Mohd Ayub Azriyn and Tan Wee Kiong in three games to make it to the final."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/tennis/story/yuki-bhambri-us-open-2026-michael-venus-doubles-return-2987850-2026-09-05",
+      "headline": "Yuki Bhambri determined to perform at US Open 2026 after dream 2025 run Yuki Bhambri will draw inspiration from his breakthrough US Open 2025 semi-final run as he returns to New York with Michael Venus. The Indian will look to stay focused and take the 2026 campaign match by match without being weighed down by past success."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-birthday-post-jemimah-rodrigues-recalls-world-cup-wpl-2987825-2026-09-05",
+      "headline": "Smriti Mandhana wins hearts with sweet birthday wish for Jemimah Rodrigues Smriti Mandhana made Jemimah Rodrigues' 26th birthday special with a heartfelt video celebrating their close friendship. From World Cup celebrations to WPL rivalry, the two have continued to share a strong bond both on and off the field."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/womens-asia-cup-india-vs-pakistan-group-a-live-score-harmanpreet-kaur-2987778-2026-09-05",
+      "headline": "India vs Pakistan Live Score: Pakistan bat first in Dubai, India unchanged IND vs PAK, Women's Asia Cup Live Updates: Pakistan have won the toss and opted to bat first in Dubai. Both teams are unchanged for the blokbuster clash. India have already qualified for the semis while Pakistan are one win away from a berth in the top four."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/gianni-infantino-attend-fifa-u20-womens-world-cup-opener-poland-2987729-2026-09-05",
+      "headline": "Gianni Infantino to attend FIFA U-20 Women's World Cup opener in Poland FIFA President Gianni Infantino will attend the opening match of the FIFA U-20 Women's World Cup in Katowice, Poland, on Saturday, September 5, as hosts Poland take on Argentina."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-shami-india-comeback-ishan-kishan-duleep-trophy-final-east-zone-2987696-2026-09-05",
@@ -354,27 +379,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/brydon-carse-sidelined-england-vs-sri-lanka-series-2987587-2026-09-05",
-      "headline": "Brydon Carse sidelined again as England ask him to address off-field issues Brydon Carse has been omitted from England's white-ball squads for the upcoming Sri Lanka series and urged to \"work through the issues\" surrounding the incident that saw him handcuffed by police outside a Derby bar last month."
+      "headline": "Brydon Carse sidelined again as England ask him to address off-field issuesBrydon Carse has been omitted from England's white-ball squads for the upcoming Sri Lanka series and urged to \"work through the issues\" surrounding the incident that saw him handcuffed by police outside a Derby bar last month."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-duleep-trophy-kris-srikkanth-2987575-2026-09-05",
-      "headline": "Even my wife watched Duleep Trophy for Vaibhav Sooryavanshi: Kris Srikkanth Kris Srikkanth believes Vaibhav Sooryavanshi's growing appeal could take cricket beyond the IPL, with the teenager now drawing attention to domestic cricket after another impressive performance in the Duleep Trophy semifinal in Bengaluru."
+      "headline": "Even my wife watched Duleep Trophy for Vaibhav Sooryavanshi: Kris SrikkanthKris Srikkanth believes Vaibhav Sooryavanshi's growing appeal could take cricket beyond the IPL, with the teenager now drawing attention to domestic cricket after another impressive performance in the Duleep Trophy semifinal in Bengaluru."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/athletics/story/emmanouil-karalis-wins-diamond-league-final-mondo-duplantis-2987566-2026-09-05",
-      "headline": "In the era of Mondo Duplantis, Karalis wins his maiden Diamond League title Emmanouil Karalis made the most of Mondo Duplantis' absence to win his maiden Diamond League final title in Brussels. The Greek cleared 6.12 metres to not only claim the biggest title of his career but also break the meeting record previously held by Duplantis."
+      "headline": "In the era of Mondo Duplantis, Karalis wins his maiden Diamond League titleEmmanouil Karalis made the most of Mondo Duplantis' absence to win his maiden Diamond League final title in Brussels. The Greek cleared 6.12 metres to not only claim the biggest title of his career but also break the meeting record previously held by Duplantis."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/anahat-singh-london-squash-classic-quarter-final-loss-subramaniam-2987554-2026-09-05",
-      "headline": "Anahat Singh's impressive London Squash Classic run ends in quarters India's Anahat Singh's campaign at the London Squash Classic ended in the quarterfinals on Friday after she was beaten 4-11, 4-11 by Malaysian world No. 5 Sivasangari Subramaniam at the PSA Gold event."
+      "headline": "Anahat Singh's impressive London Squash Classic run ends in quartersIndia's Anahat Singh's campaign at the London Squash Classic ended in the quarterfinals on Friday after she was beaten 4-11, 4-11 by Malaysian world No. 5 Sivasangari Subramaniam at the PSA Gold event."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/us-open-daniil-medvedev-daughter-hilarious-racket-throwing-moment-2987534-2026-09-05",
-      "headline": "Just like Dad: Medvedev's daughter breaks racket in hilarious tennis moment Daniil Medvedev's daughter may not watch many of her father's matches yet, but she has already shown one striking similarity with the former world No. 1. During a tennis practice session, she launched a racket across the court, leaving her coach to jokingly wonder where she had learned it from."
+      "headline": "Just like Dad: Medvedev's daughter breaks racket in hilarious tennis momentDaniil Medvedev's daughter may not watch many of her father's matches yet, but she has already shown one striking similarity with the former world No. 1. During a tennis practice session, she launched a racket across the court, leaving her coach to jokingly wonder where she had learned it from."
     },
     {
       "sentiment": "positive",
@@ -450,31 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/aryna-sabalenka-us-open-third-round-weed-smell-kamila-rakhimova-louis-armstrong-stadium-2987389-2026-09-04",
       "headline": "High drama: Aryna Sabalenka halts match, claims spectator smoked weedAryna Sabalenka stopped play during her US Open match against Kamila Rakhimova, claiming that a spectator was smoking weed inside the Louis Armstrong stadium on Friday, September 4."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-indian-athletes-train-in-container-rooms-for-japan-stay-2987353-2026-09-04",
-      "headline": "A night in a container: How Indian athletes are preparing for unusual Asian GamesWith no conventional athletes' village in Japan, SAI has built container rooms in Patiala and Bengaluru, allowing Indian athletes to experience their unusual Asian Games accommodation before they leave for the Games."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-cricket-board-clean-up-aqib-javed-may-go-after-rizwan-imam-return-2987333-2026-09-04",
-      "headline": "Pakistan sent Rizwan and Imam home due to dressing room behaviour concerns: ReportThe PCB is considering changes to its selection committee after sending seven players, including Mohammad Rizwan, Imam-ul-Haq and Salman Ali Agha, back from England. The move has raised questions over dressing-room conduct and selection policy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/satwik-chirag-beat-astrup-rasmussen-reach-fourth-straight-china-masters-semifinal-2987259-2026-09-04",
-      "headline": "Satwik and Chirag pass tough test to reach 4th straight China Masters semifinalsSatwiksairaj Rankireddy and Chirag Shetty survived a stern test from Denmark's Kim Astrup and Anders Rasmussen to reach the China Masters semi-finals, gaining valuable match practice ahead of the Asian Games."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-pakistan-womens-asia-cup-deepti-sharma-dubai-sree-charani-2987171-2026-09-04",
-      "headline": "India always one step ahead of Pakistan: Deepti ahead of Women's Asia Cup clashDeepti Sharma has claimed that India have always stayed one step ahead of Pakistan in recent clashes ahead of the Women's Asia Cup tie in Dubai on Saturday, September 5."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/nick-kyrgios-cocaine-ban-cut-omar-jasika-questions-fairness-of-two-year-suspension-2987162-2026-09-04",
-      "headline": "Same cocaine offence, different punishment: Aussie player questions Kyrgios banNick Kyrgios' cocaine ban has been reduced from three months to one, prompting fellow Australian Omar Jasika, who served a two-year suspension for the same offence, to question whether old cases deserve reconsideration."
     }
   ],
   "education": [
