@@ -1,6 +1,36 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/listing-will-destroy-its-character-noel-tata-pushes-back-after-tata-sons-board-backs-ipo-2997079-2026-09-17",
+      "headline": "Listing will destroy its character: Noel Tata pushes back after Tata Sons board backs IPOListing will destroy its character: Noel Tata pushes back after Tata Sons board backs IPO"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/tata-sons-board-clears-chandras-reappointment-moves-ahead-with-listing-plan-2996952-2026-09-17",
+      "headline": "Tata Sons backs Chandrasekaran's reappointment, listing plan; Trusts may challengeThe Tata Sons board has backed N Chandrasekaran for another five-year term and begun steps towards listing the holding company. The moves have triggered opposition from Tata Trusts, which has called them illegal and may challenge them."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/edelweiss-radhika-gupta-advice-to-investors-volatility-rises-the-more-you-look-2996809-2026-09-17",
+      "headline": "Radhika Gupta advice to investors: Volatility rises the more you lookEdelweiss' Radhika Gupta explained how easy access to real-time investment data can shape the way investors view their money."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-closing-sensex-flat-nifty-gains-53-tata-stocks-rally-nse-ipo-focus-2996862-2026-09-17",
+      "headline": "Sensex, Nifty end flat as Tata stocks rallyThe BSE Sensex opened at 74,182.62 and closed at 74,314.59, down 21.86 points or 0.03%. The Nifty 50 opened at 23,195.25 and ended at 23,270.60, gaining 53 points or 0.23%."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/noel-tata-opposes-n-chandrasekarans-reappointment-calls-vote-illegal-2996837-2026-09-17",
+      "headline": "Noel Tata opposes N Chandrasekaran's reappointment, calls vote illegalThe Tata Sons board has approved N Chandrasekaran's continuation as chairman, but Noel Tata has opposed the move and termed the vote \"illegal.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/tata-sons-board-approves-reappointment-of-n-chandrasekaran-for-5-years-as-chairman-2996764-2026-09-17",
+      "headline": "Tata Sons board approves reappointment of N Chandrasekaran for 5 years as chairmanAll board members voted in favour of N Chandrasekaran's reappointment except Noel Tata, chairman of Tata Trusts, who voted against the resolution. The resolution was passed by a majority."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/iran-fed-rate-hike-hormuz-ghalibaf-you-cant-25bp-a-chokepoint-mocks-2996690-2026-09-17",
       "headline": "You can't 25bp a chokepoint: Iran mocks US Fed rate hike with equation linked to HormuzIranian Parliament Speaker Mohammad Bagher Ghalibaf mocked the Federal Reserve's 25-basis-point rate hike with a satirical Hormuz-linked equation on X. His post argued that monetary tightening cannot resolve an oil and shipping shock centred on key maritime chokepoints."
@@ -36,11 +66,6 @@
       "headline": "Stock market today: Will Sensex, Nifty rise or fall after Fed rate hike?GIFT Nifty futures were trading around 23,243 points at 8:57 am, indicating a largely flat start for the Nifty 50, which closed at 23,217.60 on Wednesday. The US Fed raised rates by 25 basis points in a unanimous decision, marking its first rate increase in more than three years."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/ipo/story/nse-ipo-open-gmp-today-review-good-bad-grey-market-premium-falls-43-percent-subscribe-skip-2996445-2026-09-17",
-      "headline": "NSE IPO open for bidding: GMP crashes 43% from last week. Should you subscribe?The NSE IPO opened for subscription on September 17 as the grey market premium fell to Rs 125. The drop has sharpened focus on valuation, trading-linked earnings and regulatory risks for investors."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/windfall-tax-petrol-diesel-atf-exports-cut-oil-price-volatility-india-2996433-2026-09-17",
       "headline": "Govt cuts windfall tax on petrol, diesel, ATF exports amid oil price volatilityThe government has cut windfall tax on petrol, diesel and ATF exports from September 16. The move partly reverses the previous hike as oil prices stay volatile amid Middle East tensions."
@@ -74,34 +99,74 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/upi-charges-govt-cannot-provide-subsidies-for-everything-says-ashok-lahiri-2996179-2026-09-16",
       "headline": "Govt can't subsidise everything: Niti Aayog Vice Chairman backs new UPI chargesNITI Aayog Vice Chairman Ashok Kumar Lahiri backed the proposed UPI MDR on certain transactions, saying digital payments have costs and businesses should pay reasonable charges rather than rely on government subsidies. He said the fee should support further growth, while stressing that India needs to diversify its exports and export markets."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/petrol-pump-dealers-seek-full-upi-mdr-exemption-on-payments-above-rs-2000-2996140-2026-09-16",
-      "headline": "Petrol pump dealers seek full UPI MDR exemption on payments above Rs 2,000The All India Petroleum Dealers Association has written to the Finance Minister seeking intervention over the payment processing costs. The letter was sent by association President Ajay Bansal on Wednesday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/no-rollback-of-04-upi-mdr-above-rs-2000-says-govt-official-2996020-2026-09-16",
-      "headline": "No rollback of 0.4% UPI MDR above Rs 2,000, says govt officialThe government sources said the decision has been taken in the larger interest of the UPI ecosystem and to strengthen its safety and security."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/anthropic-ipo-openai-2026-ipo-decision-ai-valuations-safety-costs-2995992-2026-09-16",
-      "headline": "OpenAI says no to 2026 IPO: Should anthropic hit pause too?Anthropic is reportedly moving towards a public listing around mid-October, even as concerns over AI safety, the enormous cost of developing frontier models and the sustainability of the industry's spending continue to grow."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/upi-mdr-merchant-payments-why-finance-ministry-brought-fee-above-rs-2000-2995846-2026-09-16",
-      "headline": "Why has govt added 0.4% MDR on merchant UPI payments above Rs 2,000?The government has imposed MDR on select high-value UPI merchant transactions from October 15, 2026. It says the fee will fund infrastructure, security and expansion while keeping consumer payments free."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-wage-ceiling-raised-from-rs-15000-to-rs-25000-who-will-benefit-2995850-2026-09-16",
-      "headline": "EPFO wage ceiling raised from Rs 15,000 to Rs 25,000: Who will benefitThe Union Cabinet on Wednesday approved raising the wage ceiling for mandatory coverage under the Employees' Provident Fund Organisation (EPFO) from Rs 15,000 to Rs 25,000 per month."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/anjali-arora-addresses-sita-casting-backlash-mahakavya-shri-ramayan-katha-2997003-2026-09-17",
+      "headline": "Not ashamed of dance: Kacha Badam's Anjali Arora reacts to Sita casting backlash Actor Anjali Arora addressed criticism over her casting as Sita at the trailer launch of Mahakavya Shri Ramayan Katha. She said public figures are open to judgment and asked viewers to separate her online image from her role."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/standpoint/story/sydney-sweeney-novig-ad-backlash-women-in-sports-sexualisation-debate-2996987-2026-09-17",
+      "headline": "Sydney Sweeney's latest ad shows what happens when women's bodies become products Actor Sydney Sweeney's latest ad has reignited the debate around women, sexualisation and the male gaze, raising questions about whether agency alone can make a commercial empowering."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/srk-wishes-pm-modi-on-76th-birthday-and-hopes-he-always-inspires-the-nation-2996953-2026-09-17",
+      "headline": "Salman Khan wishes 'PM Sahab' on 76th birthday, SRK hopes he always inspires nation Actors Shah Rukh Khan and Salman Khan wished Prime Minister Narendra Modi on his 76th birthday. Several other prominent actors, including Akshay Kumar, Ajay Devgn, Mahesh Babu, Mohanlal, Kangana Ranaut, and Anupam Kher, also shared their wishes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/vikramaditya-motwane-radhika-apte-konkona-they-made-my-life-easy-lust-stories-3-2996901-2026-09-17",
+      "headline": "Radhika Apte, Konkona made my life easy: Vikramaditya Motwane on Lust Stories 3 Vikramaditya Motwane said directing Radhika Apte and Konkona Sen Sharma in Lust Stories 3 was made easier by their performances. He said the film explores older desire and trusted viewers to grasp its intent and humour."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ravie-dubey-backs-ranbir-kapoor-lord-ram-amid-casting-criticism-ramayana-nitesh-tiwari-2996895-2026-09-17",
+      "headline": "He's the best we have: Ravie Dubey backs Ranbir as Lord Ram amid casting criticism Actor Ravie Dubey praised Ranbir Kapoor's sincerity, preparation and grounded nature on the set of Ramayana. His remarks back Kapoor's casting as Lord Ram amid criticism."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sonu-nigam-reacts-to-edited-clip-of-him-mocking-salman-khans-song-main-hoon-hero-2996801-2026-09-17",
+      "headline": "Sonu Nigam reacts to edited clip of him mocking Salman Khan's song Main Hoon Hero Singer Sonu Nigam claimed that a viral video linking his reaction to actor Salman Khan's Main Hoon Hero Tera music track was edited. He said the original clip showed his response to a young Pakistani girl's singing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/sonarika-bhadoria-katrina-kaif-postpartum-body-trolling-kindness-2996883-2026-09-17",
+      "headline": "She owes you nothing: Actor Sonarika calls for kindness amid Katrina Kaif trolling Actor Sonarika Bhadoria shared a post urging people to stop judging postpartum bodies amid the online chatter around Katrina Kaif's appearance. The actor said motherhood changes the body and called for compassion instead of scrutiny."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/aakasamlo-oka-tara-dulquer-salmaans-next-has-a-release-date-and-ambition-at-heart-2996735-2026-09-17",
+      "headline": "Aakasamlo Oka Tara: Dulquer Salmaan's next has a release date and ambition at heart The makers of Aakasamlo Oka Tara have announced a worldwide theatrical release on November 20, 2026. Dulquer Salmaan's romantic drama pairs him with debutant Satvika Veeravalli in a story of dreams and ambition."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/qazi-touqeer-bigg-boss-20-rockstar-comeback-at-40-2995818-2026-09-17",
+      "headline": "How Bigg Boss 20's Qazi Touqeer is having his rockstar moment at 40 Qazi Touqeer has returned to national television on Bigg Boss 20 with his old rockstar flair intact. The comeback has revived interest in his long journey from Fame Gurukul to friendship with Arijit Singh and years away from the mainstream."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/anant-nag-dadasaheb-phalke-award-is-more-than-an-honour-its-a-five-decade-story-2996604-2026-09-17",
+      "headline": "Anant Nag's Dadasaheb Phalke Award is more than an honour. It's a five-decade story From parallel cinema to commercial blockbusters, Anant Nag has spent over five decades evolving with Kannada cinema, moving from a romantic hero to character actor, author and politician."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-nick-jonas-birthday-malti-marie-sings-diamonds-2996778-2026-09-17",
+      "headline": "Priyanka Chopra's birthday wish for Nick comes with a sweet song from Malti. Watch Actor Priyanka Chopra marked Nick Jonas's 34th birthday with a social media post featuring family moments and a video of Malti Marie singing as he played the piano."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/anant-nag-says-pm-modi-praise-felt-like-two-dadasaheb-phalke-awards-2996720-2026-09-17",
+      "headline": "PM Modi's praise felt like two Dadasaheb Phalke awards: Actor Anant Nag Anant Nag said Prime Minister Narendra Modi's praise made his Dadasaheb Phalke honour feel even more special. He also described the award as a moment of pride for Karnataka and recalled late Kannada superstar Rajkumar as a guiding influence."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/chiranjeevi-kaaka-sankranthi-2027-release-confirmed-amid-vishwambhara-speculation-2996693-2026-09-17",
+      "headline": "Chiranjeevi's Kaaka set for Sankranthi release, makers put delay rumours to rest The makers of Chiranjeevi's Kaaka and director Bobby have reaffirmed its worldwide release on January 13. The clarification came as reports linked delayed film Vishwambhara to the same Sankranthi window."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/ms-subbulakshmi-biopic-rashmika-mandanna-meets-singers-family-at-temple-2996628-2026-09-17",
@@ -131,93 +196,43 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/gouri-kishan-patriarchy-malayalam-cinema-misogyny-womens-agency-2996616-2026-09-17",
       "headline": "I've experienced discrimination: Actor Gouri Kishan on cinema's gender problem At the India Today Roundtable Keralam, actor Gouri Kishan spoke about patriarchy, misogyny and women's lack of agency in the film industry. She said change will require men and women to challenge bias on sets, in meetings and on screen."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/richie-mehta-phoolan-standing-ovation-toronto-film-festival-tiff-2996595-2026-09-17",
-      "headline": "Richie Mehta's Phoolan gets standing ovation at Toronto Film Festival Richie Mehta's Phoolan premiered at TIFF to a packed theatre and strong applause. The response underscored the film's attempt to present Phoolan Devi beyond mythology."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/rise-fall-2-swara-bhasker-karan-patel-priyanka-chahar-choudhary-shehzad-poonawalla-first-four-contestants-virendra-sehwag-show-2996568-2026-09-17",
-      "headline": "Rise & Fall 2: Swara Bhasker, Karan Patel among first four to join Sehwag's show Actors Swara Bhasker, Karan Patel, Priyanka Chahar Choudhary and politician Shehzad Poonawalla are set to join Rise & Fall Season 2. The Virender Sehwag-hosted reality show will stream on MX Player from September 26."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pa-ranjith-vettuvam-poster-mallakhamba-pan-india-film-2996580-2026-09-17",
-      "headline": "Vettuvam: Pa Ranjith brings India's traditional Mallakhamba sport to cinema Filmmaker Pa Ranjith's Pan-India film Vettuvam has unveiled its first poster, hinting at a story rooted in the traditional Indian sport of Mallakhamba. The striking poster has sparked curiosity about how the centuries-old discipline will feature in the film."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ajith-kumar-daredevil-shoot-begins-november-2-after-racing-break-2996576-2026-09-17",
-      "headline": "Ajith Kumar's Dare Devil gets new poster, to begin filming on November 2 Actor and racer Ajith Kumar's next film Dare Devil, directed by Adhik Ravichandran, will begin shooting on November 2. The film brings him back to cinema after a year in racing and marks Shalini Ajithkumar's producing debut."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-box-office-success-vishal-chaturvedi-beyond-understanding-2996565-2026-09-17",
-      "headline": "Hanuman Ansh director surprised by film's success, calls it 'beyond understanding' Hanuman Ansh director Vishal Chaturvedi expresses immense gratitude for the film's unexpected box-office success, crediting his focus on duty rather than results. The film, made on a modest budget, has resonated widely, crossing Rs 300 crore worldwide and reaching diverse audiences."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/swara-bhasker-recalls-being-upset-by-ram-janmabhoomi-verdict-texted-aamir-khan-shah-rukh-khan-2996518-2026-09-17",
-      "headline": "Swara Bhasker felt 'ashamed as Hindu' by Ram Janmbhoomi verdict, texted SRK-Salman Swara Bhasker recalled her reaction to the 2019 Ayodhya verdict. The actor said she felt the decision was very unfair and told Muslim friends that she was really sorry and really ashamed as a Hindu."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/ms-subbulakshmi-110th-birth-anniversary-nirmala-sitharaman-emotional-bengaluru-2996512-2026-09-17",
-      "headline": "Nirmala Sitharaman tears up at MS Subbulakshmi anniversary event. Watch Nirmala Sitharaman became emotional while listening to an MS Subbulakshmi song at a Bengaluru event marking the singer's 110th birth anniversary. Her remarks on bhakti, discipline and humility reflected the enduring reach of Subbulakshmi's legacy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/daayra-review-kareena-kapoor-khan-prithviraj-sukumaran-meghna-gulzar-2996492-2026-09-17",
-      "headline": "Daayra review: Kareena, Prithviraj's justice tale talks sharp, cuts shallowRelease Date:Fri Sep 18, 2026 Daayra movie review: Two people, two ideas of justice, one system that failed a young woman. Meghna Gulzar's Daayra, starring Kareena Kapoor and Prithviraj, has all the right ingredients \u2014 it just doesn't push them far enough."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/duniya-vijay-the-director-vs-the-star-can-city-lights-prove-he-can-stand-alone-2995512-2026-09-17",
-      "headline": "Duniya Vijay the director vs the star: Can City Lights prove he can stand alone? City Lights marks Duniya Vijay's third outing as director, with Vinay Raj Kumar and Monisha Vijay Kumar leading the cast. The film serves as a test of whether Vijay Kumar's directorial identity can draw audiences without his star presence on screen."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/macklemore-pledges-1m-asks-us-promoter-robert-krant-who-dropped-him-from-ed-sheeran-tour-to-match-2996475-2026-09-17",
-      "headline": "Rapper Macklemore fires back after Ed Sheeran tour ouster, pledges $1m for Palestine Rapper Macklemore said he will donate his $1 million net earnings from Ed Sheeran's Loop Tour to six groups supporting Palestinians and urged US promoter Robert Kraft to match it. The pledge came after his removal from the tour over pro-Palestine remarks, with Kraft and other support acts responding publicly."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/swara-bhasker-fahad-ahmad-love-story-umar-khalid-played-cupid-2996459-2026-09-17",
-      "headline": "How Umar Khalid played cupid in Swara Bhasker and Fahad Ahmad's love story Fahad Ahmad said Umar Khalid gave him Swara Bhasker's number and urged him to call her. The call, made during the anti-CAA protests, led to a friendship that ended in a marriage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-box-office-day-41-rs-300-25-crore-worldwide-despite-slowdown-2996449-2026-09-17",
-      "headline": "Hanuman Ansh powers into Rs 300-crore club worldwide despite Day 41 dip Hanuman Ansh has crossed Rs 300.25 crore worldwide after 41 days in theatres. The milestone comes even as its sixth Wednesday collections and occupancy declined sharply."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/preity-zinta-to-pankaj-tripathi-meet-the-18-new-censor-board-panel-members-2996414-2026-09-17",
-      "headline": "Preity Zinta to Pankaj Tripathi: Meet the 18 new censor board panel members Actors Preity Zinta, Pankaj Tripathi and filmmaker Priyadarshan are among the 18 new CBFC panel members. Here's everything to know about their careers, popular work and role in film certification."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-pakistan-warship-collision-ins-kolkata-pns-hunain-capabilities-2996570-2026-09-17",
-      "headline": "INS Kolkata vs PNS Hunain: Pakistan picked the wrong warship to mess withWhile the PNS Hunain is an offshore patrol vessel, INS Kolkata is one of India's most powerful and advanced warships, nearly three times its weight. Clearly, Pakistan picked the wrong ship to mess with. We explain why."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/listing-will-destroy-its-character-noel-tata-pushes-back-after-tata-sons-board-backs-ipo-2997079-2026-09-17",
+      "headline": "Listing will destroy its character: Noel Tata pushes back after Tata Sons board backs IPOListing will destroy its character: Noel Tata pushes back after Tata Sons board backs IPO"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-energy-crisis-natural-gas-power-plant-india-electricity-export-new-delhi-dhaka-relations-2995997-2026-09-17",
-      "headline": "Nurses use torches as energy crisis grips Bangladesh, and India can't help easilyBangladesh is facing its worst energy crisis in almost 20 years. Districts are grappling with hours-long blackouts, crucial industries are struggling, and nurses at a hospital had to use torches to tend to patients. And India might not be able to help its neighbour bridge the widening power gap."
+      "url": "https://www.indiatoday.in/india/story/india-pakistan-naval-collision-pns-hunain-ins-kolkata-indian-warship-deliberate-china-intimidation-playbook-2996749-2026-09-17",
+      "headline": "Pak navy brings Chinese playbook to Arabian Sea, dashes Indian warshipPakistani warship PNS Hunain's collision with an Indian Navy destroyer in the North Arabian Sea was deliberate, say experts. This reveals that Pakistan has not just brought China's ships but also Chinese tactics to the Arabian Sea."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/fathima-thahaliya-on-kanthapuram-abubakkar-musliyar-woman-remarks-respect-disagree-move-forward-iuml-muslim-league-2996622-2026-09-17",
-      "headline": "Leave it, move forward: IUML MLA downplays Keralam cleric's anti-woman remarksFathima Thahaliya said she disagrees with Kanthapuram's remarks but maintained that he had the constitutional right to express his views, urging people to respect differences."
+      "url": "https://www.indiatoday.in/jobs/story/layoffs-in-corporate-india-why-turning-45-is-becoming-a-workplace-risk-educ-2996505-2026-09-17",
+      "headline": "Is 45 the new layoff age in corporate India's job market?Layoffs at Oracle and Adidas have sharpened concerns among mid-career professionals in India. The issue is less about a fixed age and more about keeping skills relevant as AI and restructuring change corporate hiring."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-lockdown-austerity-measures-middle-east-us-iran-saudi-arabia-red-sea-fuel-crisis-itspc-2997038-2026-09-17",
+      "headline": "Lockdown-like curbs in Pakistan over fuel crisis: Ban on new cars, one dish at weddingsPakistan has imposed sweeping austerity measures as a fuel crisis deepens amid the war in the Middle East. From banning new vehicle purchases to limiting wedding menus to one dish, to ban on foreign travel and shutting down markets at 9 pm, Pakistan's curbs resemble Covid-time restrictions."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/opinion/story/mahua-moitra-egg-attack-west-bengal-news-abhishek-banerjee-tmc-bageshwar-dham-samik-bhattacharya-bjp-2996831-2026-09-17",
+      "headline": "Bengali politics is so eggalitarian, it's done broEggs as a weapon are cruder than the crude bombs Bengal was so used to. Now, they have brought about an eggjistantial crisis to a state that prided itself in the Bhadralok culture."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/tamil-nadu/story/annamalai-periyar-birthday-tribute-post-controversy-dmk-anna-university-case-flogging-itspc-2996592-2026-09-17",
       "headline": "Why Annamalai's tribute to Periyar brought back his BJP-time flogging videoFormer Tamil Nadu BJP president K Annamalai's tribute to social reformer Periyar has brought his self-flagellation video from 2024 into the spotlight. His description of Periyar as a leader who fought against 'inequalities and superstitions' is being seen by some as a change of stance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/tata-sons-board-clears-chandras-reappointment-moves-ahead-with-listing-plan-2996952-2026-09-17",
+      "headline": "Tata Sons backs Chandrasekaran's reappointment, listing plan; Trusts may challengeThe Tata Sons board has backed N Chandrasekaran for another five-year term and begun steps towards listing the holding company. The moves have triggered opposition from Tata Trusts, which has called them illegal and may challenge them."
     },
     {
       "sentiment": "positive",
@@ -227,42 +242,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/pm-narendra-modi-birthday-2026-live-updates-september-17-birthday-celebrations-semicon-india-om-birla-bjp-rahul-gandhi-2996415-2026-09-17",
-      "headline": "Live: Impossible to overstate your contribution, Putin's birthday message for PMPM Modi birthday 2026 Live Updates: Lok Sabha Speaker Om Birla, Union Minister Hardeep Singh Puri and Sikkim Chief Minister Prem Singh Tamang extended warm birthday greetings to Prime Minister Narendra Modi on his 76th birthday. Birla praised Modi's more than 25 years of public life and his contribution to development, self-reliance, innovation, digital progress, infrastructure and welfare. Puri highlighted the Centre's flagship schemes and reforms, including Swachh Bharat, Ujjwala, Jan Dhan, Ayushman Bharat, PM Awas Yojana and Jal Jeevan Mission, while also crediting Modi's government with strengthening India's energy security and global standing. Tamang thanked the Prime Minister for his support to Sikkim and the Northeast and expressed hope for continued progress towards the vision of Viksit Bharat."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/keralam-minister-cp-john-indias-only-communist-minister-on-why-left-disappeared-from-power-2996588-2026-09-17",
-      "headline": "China adapted, CPM didn't: India's only communist minister decodes Left's declineKeralam minister CP John attributed the Left's decline in India and globally to its failure to adapt to changing democratic aspirations and post-1991 economic realities, including private participation and new development models."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-hit-and-run-drunk-driver-chased-woman-biker-for-2-km-sit-2996554-2026-09-17",
-      "headline": "Gurugram hit-and-run: Driver, friends were drunk, returning from party, say copsSIT sources said Kalyan Bainsla chased Sia on Golf Course Road before hitting her motorcycle. The viral video has intensified scrutiny of rash driving, the role of the other occupants and women bikers' safety."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/daayra-review-kareena-kapoor-khan-prithviraj-sukumaran-meghna-gulzar-2996492-2026-09-17",
-      "headline": "Daayra review: Kareena, Prithviraj's justice tale talks sharp, cuts shallowRelease Date:Fri Sep 18, 2026Daayra movie review: Two people, two ideas of justice, one system that failed a young woman. Meghna Gulzar's Daayra, starring Kareena Kapoor and Prithviraj, has all the right ingredients \u2014 it just doesn't push them far enough."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/nashik-activists-release-stray-dogs-on-officials-table-after-complaints-go-unheard-2996457-2026-09-17",
-      "headline": "Frustrated by dog menace, Yuva Sena workers release strays on Nashik official's tableA group of activists released stray dogs into the Niphad Nagar Panchayat chief officer's office and placed a garland of currency notes on the table. The protest targeted alleged inaction over rising dog bites and fear during Ganeshotsav."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/delta-education-founder-hemkesh-telegram-student-group-10-lakh-startup-2996321-2026-09-16",
-      "headline": "He started with 300 students on Telegram in college, then built a Rs 10 lakh startupHemkesh, during his 2nd year at the college, turned a student Telegram community into Delta Education. The venture reflects how college questions on admissions and skills became a profitable business."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/unanimous-adoption-of-brics-new-delhi-declaration-sign-of-worlds-trust-in-india-pm-modi-2996573-2026-09-17",
-      "headline": "Adoption of BRICS New Delhi Declaration shows world's trust in India: PM ModiPM Modi said the unanimous adoption of the New Delhi Declaration at the 2026 BRICS Summit reflects the world's growing trust in India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/travis-kelce-victim-siddharth-jawahar-35-million-ponzi-scheme-2996516-2026-09-17",
-      "headline": "Travis Kelce among 64 people duped by Indian-origin man in $35-million Ponzi schemeTravis Kelce, Taylor Swift's husband, was among 64 victims of a USD 35-million (around Rs 336 crore) Ponzi scheme run by an Indian-origin businessman. The accused, Siddharth Jawahar, pleaded guilty to wire fraud and was sentenced to 11 years in prison."
+      "headline": "Live: Delhi CM Rekha Gupta lights diyas at Kartavya Path on PM Modi's birthdayPM Modi birthday 2026 Live Updates: Lok Sabha Speaker Om Birla, Union Minister Hardeep Singh Puri and Sikkim Chief Minister Prem Singh Tamang extended warm birthday greetings to Prime Minister Narendra Modi on his 76th birthday. Birla praised Modi's more than 25 years of public life and his contribution to development, self-reliance, innovation, digital progress, infrastructure and welfare. Puri highlighted the Centre's flagship schemes and reforms, including Swachh Bharat, Ujjwala, Jan Dhan, Ayushman Bharat, PM Awas Yojana and Jal Jeevan Mission, while also crediting Modi's government with strengthening India's energy security and global standing. Tamang thanked the Prime Minister for his support to Sikkim and the Northeast and expressed hope for continued progress towards the vision of Viksit Bharat."
     },
     {
       "sentiment": "positive",
@@ -271,18 +251,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/ipo/story/nse-ipo-open-gmp-today-review-good-bad-grey-market-premium-falls-43-percent-subscribe-skip-2996445-2026-09-17",
-      "headline": "NSE IPO open for bidding: GMP crashes 43% from last week. Should you subscribe?The NSE IPO opened for subscription on September 17 as the grey market premium fell to Rs 125. The drop has sharpened focus on valuation, trading-linked earnings and regulatory risks for investors."
+      "url": "https://www.indiatoday.in/india/story/third-front-without-congress-buzz-kanimozhi-uddhav-thackeray-mamata-banerjee-2996975-2026-09-17",
+      "headline": "Third front in works? After Uddhav, Kanimozhi likely to meet MamataKanimozhi's meeting with Uddhav Thackeray, along with her possible visit to Kolkata, has sparked speculation over whether the DMK is initiating a third front to take on the BJP while keeping the Congress out of the equation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/layoffs-in-corporate-india-why-turning-45-is-becoming-a-workplace-risk-educ-2996505-2026-09-17",
-      "headline": "Is 45 the new layoff age in corporate India's job market?Layoffs at Oracle and Adidas have sharpened concerns among mid-career professionals in India. The issue is less about a fixed age and more about keeping skills relevant as AI and restructuring change corporate hiring."
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/donald-trumps-daughter-tiffany-goes-full-desi-in-manish-malhotra-at-ambani-ganpati-2996828-2026-09-17",
+      "headline": "Donald Trump's daughter Tiffany goes full desi in Manish MalhotraTiffany Trump attended the Ambani Ganpati celebration in Mumbai wearing a Manish Malhotra lehenga."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/malaysia-pm-anwar-ibrahim-viral-video-hindi-song-brics-delhi-pianist-backstory-2995904-2026-09-17",
-      "headline": "Malaysian PM, a Delhi pianist and a Hindi song: The story of the viral BRICS momentIn an interview with India Today Digital, the Delhi pianist behind Malaysian PM Anwar Ibrahim's viral Hindi song moment reveals the backstory of how it all unfolded."
+      "url": "https://www.indiatoday.in/cities/delhi/story/dtc-drivers-protest-day-3-delhi-commuters-stranded-travel-impacted-itspc-2996935-2026-09-17",
+      "headline": "DTC contractual drivers protest enters third day, commuters stranded across DelhiThe protest by contractual drivers of the Delhi Transport Corporation (DTC) buses has entered the third day with commuters being left stranded. The drivers who are protesting over salary and other benefits have warned the agitation will be intensified if their demands aren't fulfilled."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/noel-tata-opposes-n-chandrasekarans-reappointment-calls-vote-illegal-2996837-2026-09-17",
+      "headline": "Noel Tata opposes N Chandrasekaran's reappointment, calls vote illegalThe Tata Sons board has approved N Chandrasekaran's continuation as chairman, but Noel Tata has opposed the move and termed the vote \"illegal.\""
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/prithvi-shaw-akriti-agarwal-breakup-engagement-called-off-2996930-2026-09-17",
+      "headline": "Prithvi Shaw, girlfriend Akriti Agarwal part ways months after engagementPrithvi Shaw and his fiancee Akriti Agarwal have mutually decided to part ways nearly six months after announcing their engagement. Agarwal cited different future goals and circumstances while requesting privacy and urging people not to speculate about the separation."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/nashik-activists-release-stray-dogs-on-officials-table-after-complaints-go-unheard-2996457-2026-09-17",
+      "headline": "Frustrated by dog menace, Yuva Sena workers release strays on Nashik official's tableA group of activists released stray dogs into the Niphad Nagar Panchayat chief officer's office and placed a garland of currency notes on the table. The protest targeted alleged inaction over rising dog bites and fear during Ganeshotsav."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/gujarat-man-eats-28-laddus-in-30-minutes-to-win-rural-olympics-competition-2997004-2026-09-17",
+      "headline": "Gujarat man eats 28 laddus in 30 minutes to win competition, gets Rs 2,000 cash prizeGujarat's Balwantbhai Raghwani emerged victorious in the competition, which featured 28 contestants and was held as part of the rural Olympics at the renowned Tarnetar Fair."
     },
     {
       "sentiment": "positive",
@@ -291,18 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-box-office-day-41-rs-300-25-crore-worldwide-despite-slowdown-2996449-2026-09-17",
-      "headline": "Hanuman Ansh powers into Rs 300-crore club worldwide despite Day 41 dipHanuman Ansh has crossed Rs 300.25 crore worldwide after 41 days in theatres. The milestone comes even as its sixth Wednesday collections and occupancy declined sharply."
+      "url": "https://www.indiatoday.in/india/kerala/story/keralam-pm-shri-scheme-rajeev-chandrasekhar-urges-state-to-work-with-centre-2996984-2026-09-17",
+      "headline": "Keralam can't flourish at loggerheads with Centre: Chandrasekhar to CM SatheesanBJP Keralam chief Rajeev Chandrasekhar said that the state cannot prosper by being at odds with the Centre, urging CM VD Satheesan to cooperate with the Modi government, including on PM SHRI. He also attacked the state government over jobs, investment, education and rising debt, while questioning its 120-day record."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/vd-satheesan-kerala-reforms-manmohan-singh-1991-moment-2996561-2026-09-17",
-      "headline": "VD Satheesan on why Keralam economy needs Manmohan Singh-like reformsVD Satheesan said Kerala was at a reform moment when he was asked if he was taking a role similar to Dr Manmohan Singh in 1991. He said the comparison reflected his responsibility to move beyond conventional practices and pursue new reforms."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/moon-crater-discovered-nasa-finds-mcgetchin-after-rare-2024-asteroid-impact-2996542-2026-09-17",
-      "headline": "Once-in-a-century crater discovered on the Moon after giant asteroid crashNasa's Lunar Reconnaissance Orbiter has identified McGetchin, a vast new crater created by a 2024 impact on the Moon's eastern edge. The find shows how a rare strike can reshape surrounding regolith and cool the surface beyond the crater."
+      "url": "https://www.indiatoday.in/science/story/earths-day-is-changing-how-the-moon-and-melting-ice-are-slowing-its-spin-itexp-2996619-2026-09-17",
+      "headline": "Earth's day is changing: How the Moon and melting ice are slowing its spinScientists say the Moon's tidal pull and melting ice are lengthening Earth's day by tiny fractions. The shift is minuscule for people but matters for precise timekeeping and rotation forecasts."
     },
     {
       "sentiment": "positive",
@@ -311,16 +306,51 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/prayagraj-atiq-ahmed-prayagraj-land-76-families-pm-modi-birthday-diwali-celebration-2995775-2026-09-16",
-      "headline": "Families on land reclaimed from Atiq Ahmed to celebrate Diwali on PM's birthdayPrayagraj's 76 PM Awas Yojana flats, built on land reclaimed from Atiq Ahmed, will be lit with diyas on the eve of PM Modi's birthday. The event has sparked a political row, with the BJP highlighting welfare for the poor and SP accusing the government of selective action and communal politics."
+      "url": "https://www.indiatoday.in/india/story/tamil-nadu-vijay-london-visit-investments-bjp-dmk-pleasure-trip-criticism-2996745-2026-09-17",
+      "headline": "Vijay boasts of Rs 15,000 crore investments after BJP's 'pleasure UK tour' jabAmid allegations by the DMK and BJP that CM Vijay's six-day London trip was a 'pleasure tour', the TVK has released a detailed list of investments secured by the Chief Minister."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/adani-power-godda-plant-shutdown-bnp-links-bangladesh-supply-outage-to-skipped-brics-summit-2996153-2026-09-16",
-      "headline": "Jharkhand power plant shut after Bangladesh PM skipped Brics meet, alleges BNP leaderA unit of Adani Power's Godda plant in Jharkhand, which supplies electricity to Bangladesh, had to be shut down last week due to a boiler problem. Ruhul Kabir Rizvi, the Acting General Secretary of PM Tarique Rahman's BNP, has alleged that the shutdown was linked to the Bangladesh leader skipping the Brics Summit in New Delhi."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/kerala/story/fathima-thahaliya-on-kanthapuram-abubakkar-musliyar-woman-remarks-respect-disagree-move-forward-iuml-muslim-league-2996622-2026-09-17",
+      "headline": "Leave it, move forward: IUML MLA downplays Keralam cleric's anti-woman remarksFathima Thahaliya said she disagrees with Kanthapuram's remarks but maintained that he had the constitutional right to express his views, urging people to respect differences."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-benched-again-afg-vs-ind-3rd-t20i-delhi-2997056-2026-09-17",
+      "headline": "Vaibhav Sooryavanshi benched for third successive T20I in bizarre call India again left Vaibhav Sooryavanshi out for the third T20I against Afghanistan in Delhi in what was a bizarre call. India had already wrapped up the series and could have given the 15-year-old some time in the middle before the Japan T20I and Asian Games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/video/mohammed-basil-disability-does-not-matter-ytvd-2997011-2026-09-17",
+      "headline": "Mohammed Basil: 'Disability does not matter' In an interview at the Keralam Round Table, Commonwealth Games silver medalist Mohammed Basil discussed his journey as a 21-year-old sprinter from Kerala. Basil, who started running in sixth standard after initially playing Kho Kho, mentioned that Usain Bolt is his role model. He shared that his personal best timing in the hundred meters is 10.63 seconds, while he clocked 10.83 seconds to win the silver medal at his first international competition. Basil highlighted the early difficulties he faced regarding training facilities and upper body workouts, as well as the guidance provided by his coach and parents. Emphasizing his routine of training morning and evening with rest only on Sundays, Basil stated, \"Disability does not matter,\" encouraging aspiring athletes to work hard in their chosen fields. He also noted the need for equal support from the government for athletes across all sports and expressed optimism about progressing toward future competitions."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/prithvi-shaw-akriti-agarwal-breakup-engagement-called-off-2996930-2026-09-17",
+      "headline": "Prithvi Shaw, girlfriend Akriti Agarwal part ways months after engagement Prithvi Shaw and his fiancee Akriti Agarwal have mutually decided to part ways nearly six months after announcing their engagement. Agarwal cited different future goals and circumstances while requesting privacy and urging people not to speculate about the separation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/muhammad-rizwan-lahore-hc-plea-dismissed-pcb-awaits-nccia-report-2996826-2026-09-17",
+      "headline": "Rizwan plea dismissed by Lahore HC, PCB awaits cyber agency report The Pakistan Cricket Board is awaiting the National Cyber Crime Investigation Agency's forensic findings before deciding whether to take disciplinary action against Muhammad Rizwan and Imam-ul-Haq after Rizwan's Lahore High Court plea was dismissed."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/manchester-united-vs-brighton-carrick-takes-blame-after-league-cup-collapse-2996811-2026-09-17",
+      "headline": "It doesn't feel good: Carrick takes blame after Man United's Carabao Cup exit Manchester United's difficult start to the season took another blow as Brighton overturned a two-goal deficit to knock them out of the League Cup. Michael Carrick accepted responsibility and acknowledged the frustration among the Old Trafford supporters."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-india-gonsalves-beg-knocked-out-teqball-group-stage-2996800-2026-09-17",
+      "headline": "Asian Games: India's Gonsalves-Beg pair knocked out of Teqball competition Asian Games: Declan Marshall Gonsalves and Mohamed Anas Imran Beg were knocked out of the men's doubles teqball competition after suffering two defeats in the group stage."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/leicestershire-sourav-ganguly-biopic-filming-poor-pitch-27-point-penalty-2996771-2026-09-17",
+      "headline": "Leicestershire blame Ganguly biopic filming for poor pitch, get 27-point penalty Leicestershire's claim that filming for Sourav Ganguly's biopic disrupted pitch preparations was rejected by a disciplinary panel. The county were handed a 27-point penalty and \u00a35,000 fine, leaving them facing fresh relegation danger."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/pakistan-women-vs-thailand-women-asian-games-quarter-final-late-scare-semi-finals-2996722-2026-09-17",
@@ -329,7 +359,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-accommodation-mess-varun-sanyal-confirms-indian-athletes-stranded-nagoya-2996701-2026-09-17",
-      "headline": "Indian MMA star confirms Nagoya accommodation mess, athletes stranded for hours The Asian Games 2026 have begun with an unexpected accommodation headache in Nagoya, with Indian athletes among those facing lengthy waits for rooms. MMA fighter Varun Sanyal has confirmed the disruption, while Thailand's sepak takraw team faced a similar ordeal."
+      "headline": "Indian MMA star confirms accommodation chaos, athletes stranded for hours The Asian Games 2026 have begun with an unexpected accommodation headache in Nagoya, with Indian athletes among those facing lengthy waits for rooms. MMA fighter Varun Sanyal has confirmed the disruption, while Thailand's sepak takraw team faced a similar ordeal."
     },
     {
       "sentiment": "positive",
@@ -339,37 +369,37 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/mohammad-rizwan-lahore-high-court-nccia-summons-pakistan-england-tour-2996591-2026-09-17",
-      "headline": "Mohammad Rizwan moves Lahore High Court, challenges summons over England tour Mohammad Rizwan has moved the Lahore High Court challenging an NCCIA summons linked to an investigation stemming from Pakistan's troubled England tour. Pakistan, meanwhile, will look to put the 3-0 Test series defeat behind them when they begin their Asian Games 2026 campaign in the quarter-finals."
+      "headline": "Mohammad Rizwan moves Lahore High Court, challenges summons over England tourMohammad Rizwan has moved the Lahore High Court challenging an NCCIA summons linked to an investigation stemming from Pakistan's troubled England tour. Pakistan, meanwhile, will look to put the 3-0 Test series defeat behind them when they begin their Asian Games 2026 campaign in the quarter-finals."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-inter-miami-campeones-cup-100th-goal-48-trophy-tally-2996581-2026-09-17",
-      "headline": "Lionel Messi leads Inter Miami to Campeones Cup win, takes trophy tally to 49 Lionel Messi scored his 100th Inter Miami goal and set up another in the 2-0 Campeones Cup win over Cruz Azul. The result gave Miami a fourth trophy since his arrival and took his career haul to 49."
+      "headline": "Lionel Messi leads Inter Miami to Campeones Cup win, takes trophy tally to 49Lionel Messi scored his 100th Inter Miami goal and set up another in the 2-0 Campeones Cup win over Cruz Azul. The result gave Miami a fourth trophy since his arrival and took his career haul to 49."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/steve-smith-ball-tampering-trauma-south-africa-test-return-2996569-2026-09-17",
-      "headline": "Steve Smith recalls traumatic ball-tampering scandal: Felt thrown to the wolves Steve Smith has recalled the lasting emotional impact of the 2018 ball-tampering scandal, describing his return to Australia and the subsequent press conference as traumatic. Ahead of his first Test series in South Africa since the incident, Smith says memories of the episode still trigger emotional flashbacks."
+      "headline": "Steve Smith recalls traumatic ball-tampering scandal: Felt thrown to the wolvesSteve Smith has recalled the lasting emotional impact of the 2018 ball-tampering scandal, describing his return to Australia and the subsequent press conference as traumatic. Ahead of his first Test series in South Africa since the incident, Smith says memories of the episode still trigger emotional flashbacks."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/afg-vs-ind-3rd-t20i-preview-vaibhav-sooryavanshi-predicted-xi-livestreaming-2996549-2026-09-17",
-      "headline": "AFG vs IND 3rd T20I: Sooryavanshi waits as India's bench gets the spotlight India have nothing left to prove in the series after two commanding wins, but the final T20I in Delhi offers a different kind of intrigue. The big question now is whether Vaibhav Sooryavanshi and India's waiting players finally get their moment."
+      "headline": "AFG vs IND 3rd T20I: Sooryavanshi waits as India's bench gets the spotlightIndia have nothing left to prove in the series after two commanding wins, but the final T20I in Delhi offers a different kind of intrigue. The big question now is whether Vaibhav Sooryavanshi and India's waiting players finally get their moment."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/raphinha-hat-trick-barcelona-vs-santander-seven-straight-laliga-wins-2996539-2026-09-17",
-      "headline": "Raphinha runs riot as Barcelona make history with 7-2 Santander rout Raphinha scored a hat-trick as Barcelona thrashed Racing Santander 7-2 on Wednesday. The win gave Hansi Flick's side a record seven victories from their first seven games and kept them three points clear of Real Madrid."
+      "headline": "Raphinha runs riot as Barcelona make history with 7-2 Santander routRaphinha scored a hat-trick as Barcelona thrashed Racing Santander 7-2 on Wednesday. The win gave Hansi Flick's side a record seven victories from their first seven games and kept them three points clear of Real Madrid."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/afg-vs-ind-s-badrinath-sanju-samson-abhishek-sharma-india-t20i-openers-2996540-2026-09-17",
-      "headline": "Abhishek, Samson should open in next 10 T20Is, Sooryavanshi can wait: Badrinath AFG vs IND: S Badrinath has backed Abhishek Sharma and Sanju Samson to open for India in the next 10 T20Is, calling for consistency in selection. He believes Vaibhav Sooryavanshi can wait for his chance, with Samson deserving an extended run after his recent half-century against Afghanistan."
+      "headline": "Abhishek, Samson should open in next 10 T20Is, Sooryavanshi can wait: BadrinathAFG vs IND: S Badrinath has backed Abhishek Sharma and Sanju Samson to open for India in the next 10 T20Is, calling for consistency in selection. He believes Vaibhav Sooryavanshi can wait for his chance, with Samson deserving an extended run after his recent half-century against Afghanistan."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/manav-suthar-five-wicket-haul-warwickshire-beat-essex-county-championship-2996481-2026-09-17",
-      "headline": "Fresh from India Test duty, Manav Suthar stars with five-wicket haul for Warwickshire Manav Suthar followed his impressive start to Test cricket with another starring performance in County Championship. The India spinner claimed five wickets as Warwickshire beat Essex by eight wickets to strengthen their title push."
+      "headline": "Fresh from India Test duty, Manav Suthar stars with five-wicket haul for WarwickshireManav Suthar followed his impressive start to Test cricket with another starring performance in County Championship. The India spinner claimed five wickets as Warwickshire beat Essex by eight wickets to strengthen their title push."
     },
     {
       "sentiment": "positive",
@@ -430,46 +460,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/pakistan-hockey-wants-asian-champions-trophy-matches-shifted-india-neutral-venue-2996175-2026-09-16",
       "headline": "Asian Champions Trophy: Pakistan hockey refuses to play in India, seeks neutral venuePakistan have asked the Asian Hockey Federation to shift the Asian Champions Trophy from India or allow them to play their matches at a neutral venue. The decision from Pakistan comes just days after Punjab Chief Minister said that the men in green to play in Mohali and Jalandhar during the tournament."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-olympiad-accommodation-chaos-fide-reimburse-india-teams-samarkand-2996117-2026-09-16",
-      "headline": "Chess Olympiad chaos: FIDE promises reimbursement after India lodging woesFIDE has promised to reimburse teams after accommodation failures left India and other teams without proper rooms in Samarkand. The Indian contingent was left stranded in the city's airport for more than five hours."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/fide-chess-olympiad-2026-pakistan-boycotts-israel-walkover-2996120-2026-09-16",
-      "headline": "FIDE Chess Olympiad: Pakistan refuses to play Israel, gives 4-0 walkoverPakistan refused to face Israel in the opening round of the FIDE Chess Olympiad in Samarkand, handing Israel a 4-0 walkover. The Chess Federation of Pakistan said the boycott was in line with the government's policy towards Israel."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-boxing-medallists-direct-entry-2027-world-championships-2996070-2026-09-16",
-      "headline": "Asian Games boxing medallists to get direct entry into 2027 World ChampionshipsThe Boxing Federation of India has given 2026 Asian Games medallists direct entry to the 2027 World Championships. The policy creates a structured four-stage route to Los Angeles 2028 and sharpens selection around results."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/eng-vs-sl-harry-brook-hundred-kevin-pietersen-mentor-england-2995993-2026-09-16",
-      "headline": "England captain Brook eager to learn from hero Pietersen after historic tonHarry Brook is eager to learn from Kevin Pietersen after scoring a brilliant hundred in the first T20I win against Sri Lanka in Southampton on September 15. Pietersen joined England setup as their mentor in white-ball cricket."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ash-barty-cricket-return-former-world-no-1-cairns-gold-clash-2026-2996038-2026-09-16",
-      "headline": "Ash Barty set to make cricket comeback 10 years after last matchAsh Barty is set to return to cricket nearly a decade after her last competitive appearance, featuring in the T20 Cairns Gold Clash on November 22, 2026. The former world No.1 previously played for Brisbane Heat and Queensland before returning to tennis and winning three Grand Slam titles."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/alexandra-eala-asian-games-choice-wta-exemption-china-open-2995994-2026-09-16",
-      "headline": "Alexandra Eala chooses country over China Open, seeks exemption for Asian GamesAlexandra Eala has chosen to represent the Philippines at the Asian Games over the mandatory China Open, with PHILTA seeking a WTA exemption. The world No.18 heads to Aichi-Nagoya after a breakthrough season featuring a WTA 500 title and strong Grand Slam runs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-india-impact-player-rule-bcci-review-2995905-2026-09-16",
-      "headline": "IPL 2027 auction to return to India after three years abroad, says Arun DhumalThe IPL players' auction for the 2027 season is set to be held in India with league chairman Arun Dhumal saying that he is keen to bring the event back home after holding it overseas for the past three years."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/f1-2027-calendar-monaco-10-sprints-24-races-2995872-2026-09-16",
-      "headline": "10 sprint races, 24 races: FIA reveals F1 2027 calendarFormula 1 has put Monaco on the sprint roster and expanded the 2027 calendar to 24 races. There will be a total of 10 sprint races next season with Portugal and Turkey also returning to the calendar."
     }
   ],
   "education": [
