@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/salman-khan-shreds-trolls-bigg-boss-20-mocking-katrina-kaif-post-pregnancy-weight-calls-them-parasites-2998534-2026-09-20",
+      "headline": "Salman shreds trolls mocking Katrina's post-pregnancy weight, calls them parasites On Bigg Boss 20, Salman Khan addressed the rampant trolling culture, condemning body-shaming, age-shaming and intrusive paparazzi behaviour faced by celebrities, especially women post-pregnancy."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatts-ganesh-chaturthi-album-has-family-faith-and-a-little-raha-moment-2998499-2026-09-19",
       "headline": "Alia Bhatt's Ganesh Chaturthi album has family, faith and a little Raha moment Alia Bhatt has posted glimpses of her family's Ganesh Chaturthi celebrations, from the home puja to the visarjan. The pictures also continue the couple's decision to keep daughter Raha away from public photographs."
     },
@@ -191,23 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/anant-nag-on-being-an-accidental-actor-from-theatre-to-dadasaheb-phalke-award-2998009-2026-09-18",
       "headline": "Anant Nag on being an 'accidental actor', from theatre to Dadasaheb Phalke Award Following his Dadasaheb Phalke Award recognition, veteran actor Anant Nag, in an exclusive interview with India Today spoke about his unconventional entry into the performing arts, his theatre mentors, and his commitment to naturalistic acting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/health-comes-from-within-katrina-kaif-redefines-beauty-norms-after-motherhood-2997939-2026-09-18",
-      "headline": "New mother Katrina on feeling confident, beautiful amid post-pregnancy body-shaming Katrina Kaif spoke about post-pregnancy skin changes and self-care after welcoming son Vihaan. Her remarks came amid postpartum weight trolling and renewed debate over beauty standards."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/arvind-kejriwal-family-delhi-election-commission-sir-notices-new-delhi-2998431-2026-09-19",
-      "headline": "Kejriwal, family get notices as Delhi voter records fail to match past SIR dataArvind Kejriwal and four family members have been served notices in Delhi's SIR exercise. The action places the family among electors flagged for verification under the Unmapped with Last SIR category."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/nsa-ajit-doval-career-seemed-over-mission-china-captured-indian-agents-2998297-2026-09-19",
-      "headline": "Career seemed over: Ajit Doval recalls mission when China captured his agentsNational Security Advisor Ajit Doval shared a personal account from the early years of his intelligence career, describing an episode in Sikkim that he says nearly ended his career. What was the mission? Read on to find out."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/amritsar-asi-murder-accused-deepak-singh-killed-in-retaliatory-firing-2998624-2026-09-20",
+      "headline": "Amritsar ASI murder accused gunned down, Pakistan terror link under probeAmritsar Police gunned down the murder accused in an encounter following ASI Harjeet Singh's killing. Police said Deepak was linked to Pakistan-based terrorist Shahzad Bhatti and his module. Another suspect escaped, as investigators probe the alleged cross-border terror conspiracy behind the murder."
     },
     {
       "sentiment": "positive",
@@ -216,13 +211,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/story/abvp-sweeps-3-posts-retains-president-position-in-close-contest-with-nsui-independent-candidate-wins-vp-seat-2998296-2026-09-19",
-      "headline": "DUSU polls: ABVP retains president seat in close battle, sweeps two other postsDelhi University declared the 2026 DUSU results after a close contest across four central posts with ABVP securing the President, Secretary and Joint Secretary Positions, and an Independent candidate winning the Vice-President post."
+      "url": "https://www.indiatoday.in/india/story/nsa-ajit-doval-career-seemed-over-mission-china-captured-indian-agents-2998297-2026-09-19",
+      "headline": "Career seemed over: Ajit Doval recalls mission when China captured his agentsNational Security Advisor Ajit Doval shared a personal account from the early years of his intelligence career, describing an episode in Sikkim that he says nearly ended his career. What was the mission? Read on to find out."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/arvind-kejriwal-family-delhi-election-commission-sir-notices-new-delhi-2998431-2026-09-19",
+      "headline": "Kejriwal, family get notices as Delhi voter records fail to match past SIR dataArvind Kejriwal and four family members have been served notices in Delhi's SIR exercise. The action places the family among electors flagged for verification under the Unmapped with Last SIR category."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/story/deepika-padukone-and-ranveer-singh-welcome-second-daughter-2998447-2026-09-19",
       "headline": "Deepika Padukone-Ranveer Singh blessed with second child, a baby girlDeepika Padukone and Ranveer Singh welcomed their second daughter on September 19. They announced the arrival of the little one with an Instagram post on Saturday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/story/abvp-sweeps-3-posts-retains-president-position-in-close-contest-with-nsui-independent-candidate-wins-vp-seat-2998296-2026-09-19",
+      "headline": "DUSU polls: ABVP retains president seat in close battle, sweeps two other postsDelhi University declared the 2026 DUSU results after a close contest across four central posts with ABVP securing the President, Secretary and Joint Secretary Positions, and an Independent candidate winning the Vice-President post."
     },
     {
       "sentiment": "positive",
@@ -235,14 +240,34 @@
       "headline": "India men's cricket team hit by kit delays before Nagoya departureIndia's men's cricket team is dealing with kit-sizing issues ahead of its Asian Games departure, with some players still awaiting the correct jerseys. The problem comes after Tajinderpal Singh Toor's similar kit delay forced a late change to India's flag-bearer."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/dusu-election-results-2026-caste-protests-and-gen-z-reshape-campus-politics-2998504-2026-09-19",
+      "headline": "DUSU Polls 2026: One-vote swings, Gen Z politics and the Deepanshu Shokeen shockDelhi University's 2026 student union election has unfolded amid a year of protests, education controversies, caste debates and campus safety concerns. With NSUI fielding an Adivasi candidate, ABVP betting on established student-political networks and an NSUI rebel leading the VP race as an Independent, DUSU is reflecting a changing Gen Z political landscape."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/technology/story/donald-trump-ai-czar-ai-force-xi-jinping-us-china-ai-race-2998620-2026-09-20",
+      "headline": "Trump announces plans for new AI czar, 'AI force' as US-China AI race intensifiesUS President Donald Trump said he will appoint a new AI czar and create an AI force. The move comes as Washington debates AI risks and the US-China contest intensifies."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/sri-ranganathaswamy-temple-land-fraud-tamil-nadu-fir-illegal-title-transfer-ptag-2998507-2026-09-20",
+      "headline": "Tamil Nadu opens probe into Sri Ranganathaswamy temple alleged land fraudTamil Nadu has registered an FIR over the alleged illegal transfer of Sri Ranganathaswamy temple land. The probe will scrutinise old land records, registration lapses and possible official collusion."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/cities/mumbai/story/iit-bombay-student-death-caste-discrimination-sc-st-act-abetment-probe-2998594-2026-09-19",
       "headline": "IIT Bombay suicide: SC/ST Act invoked after parents allege caste discriminationThe protesting students alleged that he had been threatened with suspension after being caught using his phone during the examination. They also sought the resignation of IIT Bombay Director Shireesh Kedare."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/dusu-election-results-2026-caste-protests-and-gen-z-reshape-campus-politics-2998504-2026-09-19",
-      "headline": "DUSU Polls 2026: One-vote swings, Gen Z politics and the Deepanshu Shokeen shockDelhi University's 2026 student union election has unfolded amid a year of protests, education controversies, caste debates and campus safety concerns. With NSUI fielding an Adivasi candidate, ABVP betting on established student-political networks and an NSUI rebel leading the VP race as an Independent, DUSU is reflecting a changing Gen Z political landscape."
+      "url": "https://www.indiatoday.in/entertainment/television/story/salman-khan-shreds-trolls-bigg-boss-20-mocking-katrina-kaif-post-pregnancy-weight-calls-them-parasites-2998534-2026-09-20",
+      "headline": "Salman shreds trolls mocking Katrina's post-pregnancy weight, calls them parasitesOn Bigg Boss 20, Salman Khan addressed the rampant trolling culture, condemning body-shaming, age-shaming and intrusive paparazzi behaviour faced by celebrities, especially women post-pregnancy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-schedule-sunday-september-20-medal-events-timings-2998456-2026-09-19",
+      "headline": "India at Asian Games, September 20: Shooting, teqball medal events headline busy dayAsian Games 2026: India's schedule on Sunday, September 20, features several high-profile contests and medal opportunities, with the women's cricket semifinal against Bangladesh, hockey clashes against Uzbekistan and Indonesia, and two teqball bronze-medal matches among the key events."
     },
     {
       "sentiment": "positive",
@@ -256,31 +281,6 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/h1b-visa-trump-order-companies-laying-off-americans-indians-impact-2998202-2026-09-19",
-      "headline": "Trump targets H-1B employers laying off Americans. What it means for IndiansThe new order signed by Trump directs federal agencies to scrutinise H-1B visa applications of companies laying off American workers. It comes as the US extended the USD 1,00,000 fee for H-1B visas by another year."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/ticketless-woman-tears-her-clothes-to-falsely-accuse-tte-passenger-records-it-all-2998518-2026-09-19",
-      "headline": "Ticketless woman tears her clothes to falsely accuse TTE, passenger records it allA ticketless passenger's argument with a TTE took a dramatic turn when she tore her own clothes. What she did not know was that a passenger sitting across from her had recorded it all."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-schedule-sunday-september-20-medal-events-timings-2998456-2026-09-19",
-      "headline": "India at Asian Games, September 20: Shooting, teqball medal events headline busy dayAsian Games 2026: India's schedule on Sunday, September 20, features several high-profile contests and medal opportunities, with the women's cricket semifinal against Bangladesh, hockey clashes against Uzbekistan and Indonesia, and two teqball bronze-medal matches among the key events."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/south-india-heavy-rain-thunderstorm-forecast-september-monsoon-withdrawal-deep-depression-weather-2998339-2026-09-19",
-      "headline": "Monsoon leaving, rain staying: Heavy showers, storms to arrive on SundaySeveral southern states face another wet Sunday as a Bay of Bengal system strengthens and the monsoon begins withdrawing from northwest India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/dusu-election-results-2026-who-is-deepanshu-shokeen-dusu-vice-president-2998221-2026-09-19",
-      "headline": "Meet Deepanshu Shokeen, the NSUI rebel who won DUSU Vice President postDeepanshu Shokeen has won the Delhi University Students' Union vice-president election as an independent candidate. He defeated candidates from the Akhil Bharatiya Vidyarthi Parishad and the National Students' Union of India to emerge as one of the biggest names of DUSU 2026."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/ratan-tata-old-guard-russi-mody-darbari-seth-ajit-kerkar-fight-sucession-chandrasekaran-noel-battle-itspc-2997756-2026-09-19",
       "headline": "The dad of all Tata group battles: When Ratan Tata took on old guard, and wonOne of South Asia's largest conglomerates, the Tata Group, is facing a battle over its leadership. Three decades ago, a power struggle, considered the daddy of all battles in the group's history, unfolded at Bombay House, when then-chairman Ratan Tata sought to bring the sprawling group of companies, each dominated by powerful barons, under more centralised leadership."
     },
@@ -291,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/riyadh-airport-fire-flames-black-smoke-eyewitness-says-houthi-escalation-2998478-2026-09-19",
-      "headline": "Blasts heard, thick smoke seen near Riyadh airport as Houthi tensions escalateAn eyewitness said flames and a large plume of black smoke rose near Riyadh airport on Saturday. There was no immediate statement from the Saudi government media office."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/ticketless-woman-tears-her-clothes-to-falsely-accuse-tte-passenger-records-it-all-2998518-2026-09-19",
+      "headline": "Ticketless woman tears her clothes to falsely accuse TTE, passenger records it allA ticketless passenger's argument with a TTE took a dramatic turn when she tore her own clothes. What she did not know was that a passenger sitting across from her had recorded it all."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/iit-bombay-student-death-mother-alleges-torture-police-file-case-2998401-2026-09-19",
-      "headline": "My son was killed: IIT Bombay student's mother alleges torture, cops file caseThe mother of IIT Bombay student Sahil Wakode, who died by suicide on campus, has alleged that her son was tortured and killed. Her allegations come as police register a case on a complaint by his father and begin an investigation into the death."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/h1b-visa-trump-order-companies-laying-off-americans-indians-impact-2998202-2026-09-19",
+      "headline": "Trump targets H-1B employers laying off Americans. What it means for IndiansThe new order signed by Trump directs federal agencies to scrutinise H-1B visa applications of companies laying off American workers. It comes as the US extended the USD 1,00,000 fee for H-1B visas by another year."
     },
     {
       "sentiment": "positive",
@@ -306,13 +306,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/dusu-election-results-abvp-wins-three-posts-nsui-congress-student-outreach-2998464-2026-09-19",
-      "headline": "Why ABVP's DUSU sweep matters for BJP's Gen Z outreach after youth protestsDUSU elections 2026: The result is not a nationwide Gen Z verdict, but gives the BJP a counter to Rahul Gandhi's student outreach."
+      "url": "https://www.indiatoday.in/science/story/south-india-heavy-rain-thunderstorm-forecast-september-monsoon-withdrawal-deep-depression-weather-2998339-2026-09-19",
+      "headline": "Monsoon leaving, rain staying: Heavy showers, storms to arrive on SundaySeveral southern states face another wet Sunday as a Bay of Bengal system strengthens and the monsoon begins withdrawing from northwest India."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/kerala/story/bangladeshi-national-arrested-indian-naval-academy-kannur-ezhimala-total-arrests-six-2998193-2026-09-19",
-      "headline": "Bangladeshi working at Indian Naval Academy held, 6th arrest this week in KannurPolice arrested a Bangladeshi temporary employee from the Indian Naval Academy in Ezhimala. The detention took the number of Bangladeshi nationals held in Kannur over four days to six."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/dusu-election-results-2026-who-is-deepanshu-shokeen-dusu-vice-president-2998221-2026-09-19",
+      "headline": "Meet Deepanshu Shokeen, the NSUI rebel who won DUSU Vice President postDeepanshu Shokeen has won the Delhi University Students' Union vice-president election as an independent candidate. He defeated candidates from the Akhil Bharatiya Vidyarthi Parishad and the National Students' Union of India to emerge as one of the biggest names of DUSU 2026."
     },
     {
       "sentiment": "negative",
