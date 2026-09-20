@@ -1,9 +1,14 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-exports-to-china-south-africa-brazil-and-russia-rise-34-to-19-9-billion-2999120-2026-09-20",
+      "headline": "China leads surge as India's exports to BRICS nations rise 34% in April-AugustThe data pertains to the four other founding BRICS members: Brazil, Russia, China and South Africa."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/tata-trusts-n-chandrasekaran-tata-sons-reappointment-dispute-board-vote-2999085-2026-09-20",
-      "headline": "Tata Trusts calls N Chandrasekaran's reappointment legally invalidTata Trusts's statement came after the Tata Sons Board voted 4:1 on September 17 in favour of Chandrasekaran continuing as chairman of the group holding company."
+      "headline": "N Chandrasekaran's reappointment is invalid: Tata TrustsTata Trusts's statement came after the Tata Sons Board voted 4:1 on September 17 in favour of Chandrasekaran continuing as chairman of the group holding company."
     },
     {
       "sentiment": "positive",
@@ -94,14 +99,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/tata-trusts-sp-group-rs-25000-crore-tata-sons-stake-liquidity-proposal-noel-chandrasekaran-reappointment-2997136-2026-09-17",
       "headline": "Tata Sons listing row: Tata Trusts tables Rs 25,000 crore SP Group proposalThe proposal was placed before the Tata Sons board during its meeting on Thursday, the same day the board approved N Chandrasekaran's reappointment as chairman for another five-year term."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/upi-mdr-charges-october-15-centre-monitor-merchants-gst-rumour-2997131-2026-09-17",
-      "headline": "Govt to monitor UPI MDR rollout, ensure merchants do not pass charges to consumersThe government will closely monitor the implementation of UPI MDR and work with payment aggregators to plug enforcement gaps and ensure merchants do not pass the additional cost on to consumers, government sources said, adding that the move is unlikely to trigger a significant rise in cash transactions or a decline in UPI usage."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/angh-wins-at-toronto-film-festival-theja-rios-nagaland-story-gets-global-honour-2999133-2026-09-20",
+      "headline": "Angh wins at Toronto Film Festival: Theja Rio's Nagaland story gets global honour Theja Rio's debut feature Angh won the Platform Prize at TIFF 2026. The award places a story rooted in Nagaland's Konyak culture on a major global stage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mysaa-teaser-rashmika-mandanna-is-a-force-to-reckon-with-in-period-action-drama-2999114-2026-09-20",
+      "headline": "Mysaa teaser: Rashmika Mandanna is a force to reckon with in period action-drama The teaser for Mysaa shows Rashmika Mandanna in a fierce, action-heavy role as a Gond woman. It positions the film as a violent emotional thriller built around her transformation."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/sunny-kaushal-isabelle-kaif-fuel-dating-rumours-with-matching-instagram-posts-2999058-2026-09-20",
@@ -186,23 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatts-ganesh-chaturthi-album-has-family-faith-and-a-little-raha-moment-2998499-2026-09-19",
       "headline": "Alia Bhatt's Ganesh Chaturthi album has family, faith and a little Raha moment Alia Bhatt has posted glimpses of her family's Ganesh Chaturthi celebrations, from the home puja to the visarjan. The pictures also continue the couple's decision to keep daughter Raha away from public photographs."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/gladiators-trailer-ajith-kumars-racing-obsession-gets-a-full-throttle-showcase-2998424-2026-09-19",
-      "headline": "Gladiators trailer: Ajith Kumar's racing obsession gets a full-throttle showcase The Gladiators: In Pursuit of Challenges trailer puts Ajith Kumar's racing journey front and centre, with insights from his team, the demands of endurance racing, and rare appearances by wife Shalini and their children."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/deepika-padukone-and-ranveer-singh-welcome-second-daughter-2998447-2026-09-19",
-      "headline": "Deepika Padukone-Ranveer Singh blessed with second child, a baby girl Deepika Padukone and Ranveer Singh welcomed their second daughter on September 19. They announced the arrival of the little one with an Instagram post on Saturday."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/houthis-red-sea-yemen-war-us-vessels-safe-saudi-allies-warning-ptag-2999121-2026-09-20",
+      "headline": "Houthis tell US they won't target American ships, warn Saudi alliesA senior Houthi official said the group will not target US vessels in the Red Sea but warned countries against joining Saudi Arabia's renewed war. The message signals an effort to avoid a clash with Washington even as fighting with Riyadh intensifies."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/trump-xi-meeting-why-donald-trump-softened-china-stance-before-white-house-visit-2999029-2026-09-20",
       "headline": "China was once Trump's target. Now he's turning on the charm for XiDonald Trump will host Xi Jinping at the White House for talks on trade, technology, rare earths and artificial intelligence. That is a long way from the Trump who once presented China as the main villain in America's economic decline."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/karnataka-fda-bidadi-fake-drug-racket-pfizer-7-licenses-suspended-2999051-2026-09-20",
+      "headline": "Karnataka busts fake drug racket, suspends license of Pfizer depot, 7 other firmsA raid at a Bidadi farmhouse uncovered an unlicensed unit repacking and relabelling medicines as costly imported brands. The case has triggered licence cancellations, supply chain scrutiny and warnings over patient safety."
     },
     {
       "sentiment": "negative",
@@ -211,13 +221,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/meet-3-indians-who-hacked-openai-using-claude-and-shook-up-ai-world-2998815-2026-09-20",
-      "headline": "Meet 3 Indians who hacked OpenAI using Claude and shook up AI worldMeet the three Indian-origin researchers, Harsh Jaiswal, Mohan Pedhapati and Rahul Maini who used Anthropic's Claude to hack into OpenAI's systems, gaining access to employee accounts and a private GitHub repository."
+      "url": "https://www.indiatoday.in/world/story/us-saudi-arabia-f35-deal-china-spy-fifth-gen-fighter-aircraft-uranium-discovery-trump-ties-itspc-2997711-2026-09-20",
+      "headline": "Saudi trying to bribe Trump with uranium, F-35 and exit from China-led initiative?Saudi Arabia has announced a major uranium discovery, is looking for help against the Houthis, is spending $24.3 billion on F-35s and has exited from a China-led digital currency initiative. The developments might sound unrelated. But taken together, it is hard not to ask what exactly is Riyadh offering Trump, and what does it expect in return?"
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bjp-criticises-congress-rahul-gandhi-over-stage-act-with-comedian-mocking-pm-modi-2998723-2026-09-20",
-      "headline": "Vulgar, crude circus: BJP tears into Rahul Gandhi over comedian's PM Modi skitCriticising the skit as 'foul-mouthed antics' performed by 'cheap, vulgar trolls,' BJP spokesperson CR Kesavan said no decent and right-thinking person would find it amusing."
+      "url": "https://www.indiatoday.in/business/story/tata-trusts-n-chandrasekaran-tata-sons-reappointment-dispute-board-vote-2999085-2026-09-20",
+      "headline": "N Chandrasekaran's reappointment is invalid: Tata TrustsTata Trusts's statement came after the Tata Sons Board voted 4:1 on September 17 in favour of Chandrasekaran continuing as chairman of the group holding company."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-kharagpur-director-chakraborty-says-exams-grades-do-not-define-students-iit-bombay-case-2999101-2026-09-20",
+      "headline": "Exam stress? IIT-Kharagpur director's message for students amid IIT Bombay caseIIT Kharagpur director Suman Chakraborty urged students not to let exams or grades define them. His message came amid fresh concern over student welfare and mental-health support after Sahil Wakode's death at IIT Bombay."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/india-hockey-asian-games-saffron-jersey-blue-kit-dilip-tirkey-2998887-2026-09-20",
+      "headline": "Why India's hockey teams turned up in saffron at Asian GamesIndian hockey's kit controversy resurfaced at the Asian Games as both the men's and women's teams wore saffron in their opening matches, despite Hockey India president Dilip Tirkey's assurance that they would return to blue. The federation's conflicting claims have added to the row."
     },
     {
       "sentiment": "positive",
@@ -226,13 +246,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/e20-petrol-protest-tehseen-poonawalla-claims-detention-delhi-police-jantar-mantar-2998827-2026-09-20",
-      "headline": "When sugar daddy is scared...: Tehseen Poonawalla claims detention at E20 protestSunday's incident marked the latest confrontation between Poonawalla and Delhi Police over his opposition to the E20 policy."
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-day-1-wrap-elavenil-double-silver-suchika-mma-medal-shafali-century-2998987-2026-09-20",
+      "headline": "Day 1 wrap: Elavenil shoots a double, Suchika makes MMA debut memorableAsian Games 2026 Day 1 results and wrap: Elavenil Valarivan's double silver, Suchika Tariyal's historic MMA medal and Shafali Verma's record-breaking century headlined India's eventful opening day, as hockey and badminton teams also made emphatic starts in Aichi-Nagoya."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/india-hockey-asian-games-saffron-jersey-blue-kit-dilip-tirkey-2998887-2026-09-20",
-      "headline": "Why India's hockey teams turned up in saffron at Asian GamesIndian hockey's kit controversy resurfaced at the Asian Games as both the men's and women's teams wore saffron in their opening matches, despite Hockey India president Dilip Tirkey's assurance that they would return to blue. The federation's conflicting claims have added to the row."
+      "url": "https://www.indiatoday.in/world/story/ukraine-sexual-violence-un-report-russian-forces-89-percent-cases-2999135-2026-09-20",
+      "headline": "1,004 cases, victims aged 4 to 82: UN's grim account of sex violence in Ukraine warA UN report has documented 1,004 cases of conflict-related sexual violence in Ukraine since 2022, most attributed to Russian forces. The findings describe sexual violence as a recurring tool of torture, intimidation and coercion, while calling for accountability on both sides."
     },
     {
       "sentiment": "positive",
@@ -245,29 +265,19 @@
       "headline": "Speeding BMW flies off Mumbai bridge, flips twice mid-air, crashes; 3 killedThree people were killed and one critically injured after a speeding BMW crashed on Mumbai's Coastal Road early Sunday."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-day-1-wrap-elavenil-double-silver-suchika-mma-medal-shafali-century-2998987-2026-09-20",
-      "headline": "Day 1 wrap: Elavenil shoots a double, Suchika makes MMA debut memorableAsian Games 2026 Day 1 results and wrap: Elavenil Valarivan's double silver, Suchika Tariyal's historic MMA medal and Shafali Verma's record-breaking century headlined India's eventful opening day, as hockey and badminton teams also made emphatic starts in Aichi-Nagoya."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-saudi-arabia-f35-deal-china-spy-fifth-gen-fighter-aircraft-uranium-discovery-trump-ties-itspc-2997711-2026-09-20",
-      "headline": "Saudi trying to bribe Trump with uranium, F-35 and exit from China-led initiative?Saudi Arabia has announced a major uranium discovery, is looking for help against the Houthis, is spending $24.3 billion on F-35s and has exited from a China-led digital currency initiative. The developments might sound unrelated. But taken together, it is hard not to ask what exactly is Riyadh offering Trump, and what does it expect in return?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/porsche-layoffs-volkswagen-restructuring-plan-could-trigger-4100-more-job-cuts-educ-2998882-2026-09-20",
-      "headline": "Porsche may see 4,100 more layoffs under Volkswagen's turnaround plan: ReportVolkswagen's sweeping turnaround plan could lead to 4,100 additional layoffs at Porsche, adding to thousands of previously agreed cuts, as the German automaker restructures amid falling China sales, EV strategy setbacks and lower profit expectations."
-    },
-    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/education-today/news/story/85-year-old-former-soldier-completes-masters-degree-sets-sights-on-phd-2998967-2026-09-20",
-      "headline": "At 85, former soldier completes Master's degree from IGNOU, eyes PhD or lawAt 85, former soldier Lal Chand Godara has completed his Master's degree from IGNOU after resuming studies at 76. Inspired by his grandchildren's questions, he now plans to pursue a PhD or a law degree."
+      "url": "https://www.indiatoday.in/world/story/mount-manaslu-avalanche-kills-dhruva-jyoti-guha-fursemba-sherpa-ptag-2998995-2026-09-20",
+      "headline": "Indian-origin climber, Sherpa guide killed in avalanche on Nepal's Mount ManasluAn avalanche struck the tent of India-origin German climber Dhruva Jyoti Guha and his guide, Fursemba Sherpa, at Camp 3 on Mount Manaslu, killing both. The tragedy has pushed the mountain's death toll to four this climbing season."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/south/story/telangana-outdoor-advertising-entrepreneur-flags-cm-aide-guest-house-invite-2998868-2026-09-20",
-      "headline": "Telangana businesswoman claims CM's aide called her to guest house for meetA Telangana entrepreneur said a person she believed to be close to the Chief Minister asked her to come to a guest house to discuss her business representation. She has urged the government to examine her proposal and ensure a transparent, dignified process in the outdoor advertising sector."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/india-exports-to-china-south-africa-brazil-and-russia-rise-34-to-19-9-billion-2999120-2026-09-20",
+      "headline": "China leads surge as India's exports to BRICS nations rise 34% in April-AugustThe data pertains to the four other founding BRICS members: Brazil, Russia, China and South Africa."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/ahmedabad/story/rent-a-garba-partner-posts-viral-in-ahmedabad-cyber-cell-warns-before-navratri-2999037-2026-09-20",
+      "headline": "'Rent garba partner' posts go viral before Navratri, Gujarat cops urge cautionViral social media posts in Ahmedabad are offering paid 'garba partners' ahead of Navratri. The cyber cell has warned against payments to unknown profiles. Bajrang Dal seeks a probe into the matter."
     },
     {
       "sentiment": "positive",
@@ -276,8 +286,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/india-asian-games-schedule-september-21-medal-events-timings-full-list-2999057-2026-09-20",
-      "headline": "India at Asian Games, September 21: IND vs PAK in spotlight, shooting medals at stakeIndia at Asian Games, schedule for September 21: India face Pakistan in men's and women's table tennis, while the women's hockey team takes on Indonesia. Shooting and swimming offer medal chances, with Suchika Tariyal, Sumit, Roshibina Devi and Aryan also set for key contests."
+      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-639-18-09-2026",
+      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/bjp-criticises-congress-rahul-gandhi-over-stage-act-with-comedian-mocking-pm-modi-2998723-2026-09-20",
+      "headline": "Vulgar, crude circus: BJP tears into Rahul Gandhi over comedian's PM Modi skitCriticising the skit as 'foul-mouthed antics' performed by 'cheap, vulgar trolls,' BJP spokesperson CR Kesavan said no decent and right-thinking person would find it amusing."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/meet-3-indians-who-hacked-openai-using-claude-and-shook-up-ai-world-2998815-2026-09-20",
+      "headline": "Meet 3 Indians who hacked OpenAI using Claude and shook up AI worldMeet the three Indian-origin researchers, Harsh Jaiswal, Mohan Pedhapati and Rahul Maini who used Anthropic's Claude to hack into OpenAI's systems, gaining access to employee accounts and a private GitHub repository."
     },
     {
       "sentiment": "positive",
@@ -286,41 +306,41 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/interactive/quiz/entertainment/weekly-quiz-639-18-09-2026",
-      "headline": "Question Time: Weekly News QuizThink you read the headlines this week? Let's test that!"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/academic-freedom-india-iit-bombay-shobha-shukla-academia-will-not-bend-2998977-2026-09-20",
-      "headline": "We will revolt: IIT Bombay professor on academic freedom and scientific temperamentIIT Bombay professor Shobha Shukla told India Today that academics would resist any attempt to dictate how they should think or conduct their work. Her remarks came in the wake of the Free to Think 2026 report, which placed India in the \"severely restricted\" category in its assessment of academic freedom."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mayawati-bsp-akash-anand-sister-out-ishan-anand-party-role-2998828-2026-09-20",
-      "headline": "Mayawati keeps Akash Anand, his sister away from BSP roles, picks another nephewMayawati said Akash Anand and his sister will remain outside party responsibilities, while Ishan Anand will be brought forward in the BSP. She framed the move as putting the party above family ties ahead of the September 23 All-India meeting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/tea-vendor-spots-exhausted-mother-dances-to-comfort-her-crying-child-on-train-2998837-2026-09-20",
-      "headline": "Tea vendor spots exhausted mother, dances to comfort her crying child on trainA tea vendor on a passenger train danced to soothe a crying child after offering tea to his exhausted mother. The viral moment has garnered praise online."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/bengal-bjp-non-veg-row-durga-puja-remarks-baba-bageshwar-vhp-tmc-2990864-2026-09-20",
       "headline": "TMC, Left, Cong out of action, how BJP has invented its biggest rival in BengalAs the BJP faces little political resistance in West Bengal, a row over non-vegetarian food during Durga Puja and Navratri has caused unease. The problem for the BJP is that the distinction between the party and the larger Hindu-right ecosystem is increasingly becoming irrelevant to people in Bengal."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/uk-news/story/telford-bus-hijack-sikh-driver-assaulted-suspect-arrested-viral-video-2998769-2026-09-20",
-      "headline": "Video: Man in UK hijacks bus after assaulting Sikh driver, pulling his beardA man assaulted a Sikh bus driver, pulled his beard and headbutted him before hijacking a travel bus and crashing it into several vehicles in Telford, UK."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/e20-petrol-protest-tehseen-poonawalla-claims-detention-delhi-police-jantar-mantar-2998827-2026-09-20",
+      "headline": "When sugar daddy is scared...: Tehseen Poonawalla claims detention at E20 protestSunday's incident marked the latest confrontation between Poonawalla and Delhi Police over his opposition to the E20 policy."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/ticketless-woman-tears-her-clothes-to-falsely-accuse-tte-passenger-records-it-all-2998518-2026-09-19",
-      "headline": "Ticketless woman tears her clothes to falsely accuse TTE, passenger records it allA ticketless passenger's argument with a TTE took a dramatic turn when she tore her own clothes. What she did not know was that a passenger sitting across from her had recorded it all."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/kalkaji-property-dealer-murder-family-alleges-assault-by-neighbours-delhi-2998759-2026-09-20",
+      "headline": "Property dealer dies after brawl with neighbours in Delhi's KalkajiThe victim's brother, Dilbag Singh, was also injured in the alleged physical assault and was undergoing treatment. According to the police, a PCR call was received regarding the altercation a little after midnight."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/premier-league-man-united-fulham-man-city-sunderland-liverpool-bournemouth-2999131-2026-09-20",
+      "headline": "Premier League: Cunha rescues Man United, Man City survive Sunderland scare Matheus Cunha's late deflected strike rescued Manchester United in a 1-1 draw at Fulham, while Manchester City survived a Sunderland scare to win 5-3. Liverpool also claimed a 1-0 victory at Bournemouth through Alexander Isak."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/atletico-beat-real-madrid-mourinho-blasts-la-liga-referees-missed-red-cards-2999128-2026-09-20",
+      "headline": "Mourinho blasts refs after Atletico loss, produces 'evidence' of two red cards Jose Mourinho launched a furious attack on La Liga's refereeing after Real Madrid suffered a 2-1 defeat to Atletico Madrid in the Madrid derby on Sunday. Mourinho needed only a sheet of paper to make his point."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/vedaant-madhavan-asian-games-swimming-4x200m-freestyle-2026-2999126-2026-09-20",
+      "headline": "Vedaant Madhavan takes next step as Asian Games swimming debut beckons Vedaant Madhavan will make his Asian Games swimming debut in the men's 4x200m freestyle relay. The 2022 national junior record-holder has made steady progress at youth and senior level and will now look to make his mark on the continental stage."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-olympiad-india-men-beat-holland-women-lose-to-poland-round-5-2999115-2026-09-20",
+      "headline": "Chess Olympiad: Indian men cruise 3-1 against Holland; women shocked by Poland India's men continued their strong run at the Chess Olympiad with a 3-1 win over the Netherlands in the fifth round, while the women suffered a 1.5-2.5 defeat to Poland. The results kept the men among the joint leaders, while the women will look to bounce back with six rounds still to play."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/irfan-pathan-yashasvi-jaiswal-chances-west-indies-odi-series-world-cup-2999091-2026-09-20",
@@ -359,22 +379,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-kabaddi-men-women-begin-title-defence-gold-double-2998988-2026-09-20",
-      "headline": "Asian Games: Gold double in sight as India's kabaddi teams begin campaign Defending champions India begin their Asian Games kabaddi campaign on September 21, with the men's and women's teams aiming to retain the gold medals they won at Hangzhou 2022."
+      "headline": "Asian Games: Gold double in sight as India's kabaddi teams begin campaignDefending champions India begin their Asian Games kabaddi campaign on September 21, with the men's and women's teams aiming to retain the gold medals they won at Hangzhou 2022."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-table-tennis-indian-women-beat-singapore-men-lose-iran-2998949-2026-09-20",
-      "headline": "Asian Games, table tennis: Indian women stun Singapore 3-2, men lose 0-3 to Iran The Indian women's table tennis team staged a spirited comeback to beat Singapore 3-2 in their Group F match at the Asian Games on Sunday, while the men's team suffered a 0-3 defeat to Iran."
+      "headline": "Asian Games, table tennis: Indian women stun Singapore 3-2, men lose 0-3 to IranThe Indian women's table tennis team staged a spirited comeback to beat Singapore 3-2 in their Group F match at the Asian Games on Sunday, while the men's team suffered a 0-3 defeat to Iran."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/wasim-akram-slams-babar-azam-captaincy-pakistan-england-test-2998923-2026-09-20",
-      "headline": "Wasim Akram slams Babar over England tour chaos: Were you here to sell chickpeas? Pakistan legend Wasim Akram has slammed Babar Azam's leadership during the England tour, questioning what the star batter was doing as captain if he was unaware of major changes to the team."
+      "headline": "Wasim Akram slams Babar over England tour chaos: Were you here to sell chickpeas?Pakistan legend Wasim Akram has slammed Babar Azam's leadership during the England tour, questioning what the star batter was doing as captain if he was unaware of major changes to the team."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/india-hockey-asian-games-saffron-jersey-blue-kit-dilip-tirkey-2998887-2026-09-20",
-      "headline": "Why India's hockey teams turned up in saffron at Asian Games Indian hockey's kit controversy resurfaced at the Asian Games as both the men's and women's teams wore saffron in their opening matches, despite Hockey India president Dilip Tirkey's assurance that they would return to blue. The federation's conflicting claims have added to the row."
+      "headline": "Why India's hockey teams turned up in saffron at Asian GamesIndian hockey's kit controversy resurfaced at the Asian Games as both the men's and women's teams wore saffron in their opening matches, despite Hockey India president Dilip Tirkey's assurance that they would return to blue. The federation's conflicting claims have added to the row."
     },
     {
       "sentiment": "positive",
@@ -450,26 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/england-beat-sri-lanka-3rd-t20i-series-sweep-no-1-t20i-ranking-2998586-2026-09-19",
       "headline": "England complete 3-0 sweep of Sri Lanka, return to No. 1 in T20I rankingsEngland completed a commanding 3-0 T20I series sweep over Sri Lanka with an eight-wicket win at Old Trafford, reclaiming the No. 1 spot in the ICC T20I rankings from India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-shooting-preview-india-squad-manu-bhaker-medal-hopes-schedule-2998571-2026-09-19",
-      "headline": "Locked, loaded and ready: India's shooting stars take aim in JapanIndia's 30-member shooting squad, led by Manu Bhaker, Rudrankksh Patil and Esha Singh, enters the Asian Games with medal hopes across rifle, pistol and shotgun. But Jaspal Rana's absence adds an emotional layer to India's campaign."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/arsenal-brighton-tottenham-aston-villa-premier-league-wrap-2998557-2026-09-19",
-      "headline": "Arsenal get pecked by the seagulls in Brighton rout, Spurs' losing streak continuesArsenal's perfect start to the Premier League season came crashing down as Brighton stunned the champions 3-0. Tottenham also remained winless after a 3-2 home defeat to Aston Villa, while Everton and Newcastle picked up victories."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-olympiad-india-men-beat-spain-women-vs-mongolia-2998533-2026-09-19",
-      "headline": "Indian men score resounding 3-1 victory over Spain, women crush MongoliaIndia's men's team beat Spain 3-1 in Round 4 of the Chess Olympiad, with D Gukesh and Arjun Erigaisi securing wins. In the women's section meanwhile, the Indians scored an identical 3-1 win over Mongolia."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-shardul-thakur-bat-gift-lords-ton-england-odis-2998496-2026-09-19",
-      "headline": "A gift from the Lord: How Rohit Sharma found his mojo at the Home of CricketRohit Sharma revealed that the bat he used to smash 138 at Lord's in the England ODIs was gifted by Shardul Thakur. After scores of 11 and 26 in the first two games, Rohit bounced back with a memorable ton."
     }
   ],
   "education": [
