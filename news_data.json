@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/saudi-arabia-increases-gulf-oil-exports-days-after-houthis-attack-hits-east-west-pipeline-2999906-2026-09-22",
+      "headline": "Saudi Arabia increases Gulf oil exports days after Houthis attack key pipelineSaudi Arabia has increased crude loadings from Gulf terminals after drone attacks shut the East-West Pipeline. The shift suggests a partial export recovery, but disruption around the Red Sea and Strait of Hormuz remains a concern."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/bitcoin-crosses-85000-3-key-reasons-fuelling-the-crypto-rally-2999625-2026-09-21",
       "headline": "Bitcoin crosses $85,000. 3 key reasons fuelling the crypto rallyBitcoin is back in the spotlight after crossing $85,000. The rally has also spread to altcoins and meme coins, with several popular tokens posting strong gains."
@@ -94,11 +99,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/net-direct-tax-collection-fy27-rises-13-percent-rs-12-lakh-crore-september-17-2998006-2026-09-18",
       "headline": "Net direct tax collection rises 13% to Rs 12.12 lakh crore in FY27 so farNet corporate tax mop-up rose 19.48 per cent to about Rs 5.56 lakh crore, while non-corporate tax (individuals and HUFs) mop-up increased 6 per cent to over Rs 6.16 lakh crore. Securities Transactions Tax (STT) collection grew 53 per cent to Rs 40,214 crore between April 1 and September 17."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indias-growth-story-is-intact-but-ai-and-oil-are-the-big-risks-jefferies-christopher-wood-2997814-2026-09-18",
-      "headline": "India's growth story is intact, but AI and oil are the big risks: Christopher WoodWood said that India's economic data has been encouraging, with credit growth strengthening and private companies beginning to show signs of higher capital spending."
     }
   ],
   "entertainment": [
@@ -201,13 +201,13 @@
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/major-us-tv-networks-suspend-white-house-pool-coverage-after-trump-ban-on-cnn-ms-now-and-politico-2999825-2026-09-21",
-      "headline": "Major US TV networks suspend coverage of Trump after White House bans CNNThe decision was announced on Monday after CNN was prevented from carrying out its scheduled duties as part of the White House television pool. Fox News Media, ABC News, CBS News, CNN and NBC News jointly said they would no longer provide the rotating pool coverage."
+      "url": "https://www.indiatoday.in/world/story/trump-baulked-yemen-request-to-provide-military-support-against-houthis-middle-east-conflict-2999911-2026-09-22",
+      "headline": "Yemen asked US to provide military support against defiant Houthis. Trump held backYemeni President Rashad al-Alimi asked US President Donald Trump for military support for his Saudi-backed government in its fight against the Houthis, who have seized key areas near Red Sea in a rapid offensive this month."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/jamui-minors-harassment-case-sit-formed-three-arrested-action-32-social-media-accounts-outrage-viral-video-bihar-girl-2999668-2026-09-21",
-      "headline": "Bihar harassment case: 3 arrested, SIT formed; action against 32 social media accountsThe incident took place near Jamui's Madwa Pahad on Saturday evening, when the two students were returning from coaching on a scooter. The viral video has also triggered action against several social media accounts for circulating footage identifying the minors."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/un-security-council-india-wins-support-from-4-european-nations-for-permanent-unsc-seat-2999914-2026-09-22",
+      "headline": "Upcoming superpower: 4 European nations back India's bid for permanent UNSC seatIndia's push for a permanent seat on the UN Security Council gets fresh backing from Hungary, Poland, Slovakia and the Czech Republic. The Visegrad Four support New Delhi's bid at the 81st UN General Assembly."
     },
     {
       "sentiment": "negative",
@@ -216,8 +216,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/maharashtra/story/maharashtra-fda-seizes-4765-kg-fake-mawa-from-mumbai-dargah-before-festive-season-2999794-2026-09-21",
-      "headline": "Mundhe's team seizes over 4,000 kg fake khoya, warns sweet shops of more raidsThe Maharashtra FDA seized 4,765 kg of a 'mawa-like' product worth Rs 7.67 lakh in Sambhajinagar and warned of more inspections ahead of Diwali. The latest action follows recent licence suspensions and cancellations against eateries and food businesses across Maharashtra over alleged food safety and hygiene violations."
+      "url": "https://www.indiatoday.in/world/story/major-us-tv-networks-suspend-white-house-pool-coverage-after-trump-ban-on-cnn-ms-now-and-politico-2999825-2026-09-21",
+      "headline": "Major US TV networks suspend coverage of Trump after White House bans CNNThe decision was announced on Monday after CNN was prevented from carrying out its scheduled duties as part of the White House television pool. Fox News Media, ABC News, CBS News, CNN and NBC News jointly said they would no longer provide the rotating pool coverage."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,23 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/jamui-minors-harassment-case-sit-formed-three-arrested-action-32-social-media-accounts-outrage-viral-video-bihar-girl-2999668-2026-09-21",
+      "headline": "Bihar harassment case: 3 arrested, SIT formed; action against 32 social media accountsThe incident took place near Jamui's Madwa Pahad on Saturday evening, when the two students were returning from coaching on a scooter. The viral video has also triggered action against several social media accounts for circulating footage identifying the minors."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/maharashtra/story/maharashtra-fda-seizes-4765-kg-fake-mawa-from-mumbai-dargah-before-festive-season-2999794-2026-09-21",
+      "headline": "Mundhe's team seizes over 4,000 kg fake khoya, warns sweet shops of more raidsThe Maharashtra FDA seized 4,765 kg of a 'mawa-like' product worth Rs 7.67 lakh in Sambhajinagar and warned of more inspections ahead of Diwali. The latest action follows recent licence suspensions and cancellations against eateries and food businesses across Maharashtra over alleged food safety and hygiene violations."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/gujarat-pilgrim-crash-scorpio-hits-ambaji-walkers-sabarkantha-himmatnagar-idar-highway-one-dead-angry-mob-sets-suv-fire-2999874-2026-09-21",
       "headline": "Scorpio rams into Ambaji pilgrims in Gujarat, 1 dead; angry crowd sets SUV on fireA Scorpio allegedly entered a pilgrim-only corridor near Dolgarh and struck walkers heading to Ambaji. The crash killed one pilgrim, seriously injured seven others and triggered a police probe after the vehicle was set ablaze."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/from-kachoris-to-tiramisu-why-food-is-the-new-fuel-for-run-clubs-2999247-2026-09-21",
+      "headline": "Why Indians are running for kachoris, tiramisu and modak at 5 amWould you join a run club that treats you to kachori, ice cream or tiramisu along the way?"
     },
     {
       "sentiment": "positive",
@@ -241,23 +256,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/what-s-hot/story/from-kachoris-to-tiramisu-why-food-is-the-new-fuel-for-run-clubs-2999247-2026-09-21",
-      "headline": "Why Indians are running for kachoris, tiramisu and modak at 5 amWould you join a run club that treats you to kachori, ice cream or tiramisu along the way?"
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/google-india-child-sexual-abuse-material-direct-reporting-law-enforcement-2999863-2026-09-21",
       "headline": "Google to report online child sexual abuse material directly to governmentA Google spokesperson described the proposed change as part of Google's ongoing discussions with the Indian government."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/wasseypur-firing-faheem-khan-brother-shanu-khan-shot-three-injured-dhanbad-2999662-2026-09-21",
-      "headline": "'Gangs of Wasseypur' redux: Real-life Faizal Khan's brother injured in firingShanu Khan suffered bullet wounds, while Shaham was hit twice. A woman caught in the firing was also injured."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/kanpur/story/kanpur-woman-leaves-husband-three-children-to-live-with-female-partner-she-met-on-instagram-in-delhi-2999801-2026-09-21",
-      "headline": "UP woman moves in with female partner she met on Instagram, leaves husband, 3 kidsMaharajpur police traced a Kanpur woman to Delhi after her husband filed a missing person complaint. After counselling at the police station, officers let her leave with her partner while legal questions remained over child maintenance."
     },
     {
       "sentiment": "negative",
@@ -271,33 +271,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-ganesh-pandal-qr-code-linked-to-porn-videos-three-men-in-police-custody-2999724-2026-09-21",
-      "headline": "Porn website QR code found near Ganesh idol at Maharashtra pandal, 3 detainedA QR code placed near a Ganesh idol at a Washim pandal led users to pornographic videos. Police have taken three young men into custody and are probing similar placements elsewhere in the city."
+      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-division-ajay-rai-attacks-op-rajbhar-purvanchal-cm-remark-2999883-2026-09-21",
+      "headline": "OP Rajbhar wants UP split into 4; Ajay Rai slams his 'intellectual bankruptcy'Asked about the Congress's position on dividing Uttar Pradesh, Ajay Rai said it was a policy matter and that he could comment only after consulting the party's national leadership."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/academic-freedom-india-iit-bombay-shobha-shukla-academia-will-not-bend-2998977-2026-09-20",
-      "headline": "IIT Bombay professor on academic freedom and the need to question established ideasIIT Bombay professor Shobha Shukla told India Today Digital that academics would resist any attempt to dictate how they should think or conduct their work. Her remarks came in the wake of the Free to Think 2026 report, which placed India in the \"severely restricted\" category in its assessment of academic freedom."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-visits-lalbaugcha-raja-with-suhana-and-gauri-greets-fans-pics-2999820-2026-09-21",
-      "headline": "SRK bows down to Lalbaugcha Raja, visits pandal with Suhana and Gauri. VideoActor Shah Rukh Khan offered prayers at Mumbai's Lalbaugcha Raja pandal, joined by Gauri and Suhana. The visit continued his annual association with the festival as crowds and tight security marked the occasion."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/suchika-tariyal-asian-games-mma-rules-hui-hoon-teo-bronze-2999290-2026-09-21",
-      "headline": "How 700 grams cost Suchika Tariyal a shot at historic Asian Games MMA gold medalSuchika Tariyal's dream of making it to the final of the women's traditional 60 kg category was ended with a loss to Hui Hoon Teo with the weight rule proving to be the difference. Here's how the Indian MMA star suffered a heartbreaking loss in the semi-final due to the rules of the sport."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-free-bus-travel-women-vetri-payanam-october-2-launch-ptag-2999430-2026-09-21",
-      "headline": "Vijay govt expands free bus scheme for Tamil Nadu women ahead of Oct 2 launchTamil Nadu Chief Minister C Joseph Vijay reviewed final preparations for the statewide launch of the 'Vetri Payanam' scheme on October 2. The expanded free bus scheme aims to widen women's access to work, education and healthcare."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/iit-bombay-student-suicide-shama-mohamed-backs-professor-suryanarayana-doolla-after-protests-later-clarifies-2999413-2026-09-21",
-      "headline": "I stand with Professor Doolla: Congress's Shama Mohamed on IIT-B student suicide rowCongress leader Shama Mohamed backed IIT-Bombay professor Suryanarayana Doolla after his removal following student Sahil Wakode's death. Her remarks drew criticism and came as protests, an FIR and fresh demands for an independent enquiry continued."
+      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-hotel-lift-incident-ias-officers-wife-trapped-five-star-hotel-sealed-after-safety-lapses-2999869-2026-09-21",
+      "headline": "IAS officer's wife stuck in lift, rescued. Then came fire, food checks, more lapsesA senior IAS officer's wife was rescued after being trapped in a lift at a Bhopal five-star hotel. A civic inspection found lapses in lift maintenance, fire safety and documentation, prompting the sealing of three lifts and plans for wider inspections of hotels, hospitals and multi-storey buildings."
     },
     {
       "sentiment": "positive",
@@ -306,13 +286,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india-today-insight/story/as-india-eyes-new-warnings-for-morning-after-pill-what-women-must-know-2999733-2026-09-21",
-      "headline": "As India eyes new warnings for morning-after pill, what women must knowThe message shouldn't be 'don't take the pill' but to use it when needed, early on and not mistake emergency contraception for everyday contraception"
+      "url": "https://www.indiatoday.in/cities/other-cities/story/wasseypur-firing-faheem-khan-brother-shanu-khan-shot-three-injured-dhanbad-2999662-2026-09-21",
+      "headline": "'Gangs of Wasseypur' redux: Real-life Faizal Khan's brother injured in firingShanu Khan suffered bullet wounds, while Shaham was hit twice. A woman caught in the firing was also injured."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/trending-news/story/up-men-caught-cooking-meat-on-funeral-pyre-as-part-of-tantric-ritual-arrested-2999521-2026-09-21",
-      "headline": "UP men caught cooking meat on funeral pyre as part of tantric ritual, arrestedThree men were arrested in Uttar Pradesh's Shahjahanpur after the deceased's son found them cooking chicken on his father's burning pyre."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/kanpur/story/kanpur-woman-leaves-husband-three-children-to-live-with-female-partner-she-met-on-instagram-in-delhi-2999801-2026-09-21",
+      "headline": "UP woman moves in with female partner she met on Instagram, leaves husband, 3 kidsMaharajpur police traced a Kanpur woman to Delhi after her husband filed a missing person complaint. After counselling at the police station, officers let her leave with her partner while legal questions remained over child maintenance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-ganesh-pandal-qr-code-linked-to-porn-videos-three-men-in-police-custody-2999724-2026-09-21",
+      "headline": "Porn website QR code found near Ganesh idol at Maharashtra pandal, 3 detainedA QR code placed near a Ganesh idol at a Washim pandal led users to pornographic videos. Police have taken three young men into custody and are probing similar placements elsewhere in the city."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-visits-lalbaugcha-raja-with-suhana-and-gauri-greets-fans-pics-2999820-2026-09-21",
+      "headline": "SRK bows down to Lalbaugcha Raja, visits pandal with Suhana and Gauri. VideoActor Shah Rukh Khan offered prayers at Mumbai's Lalbaugcha Raja pandal, joined by Gauri and Suhana. The visit continued his annual association with the festival as crowds and tight security marked the occasion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/academic-freedom-india-iit-bombay-shobha-shukla-academia-will-not-bend-2998977-2026-09-20",
+      "headline": "IIT Bombay professor on academic freedom and the need to question established ideasIIT Bombay professor Shobha Shukla told India Today Digital that academics would resist any attempt to dictate how they should think or conduct their work. Her remarks came in the wake of the Free to Think 2026 report, which placed India in the \"severely restricted\" category in its assessment of academic freedom."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-free-bus-travel-women-vetri-payanam-october-2-launch-ptag-2999430-2026-09-21",
+      "headline": "Vijay govt expands free bus scheme for Tamil Nadu women ahead of Oct 2 launchTamil Nadu Chief Minister C Joseph Vijay reviewed final preparations for the statewide launch of the 'Vetri Payanam' scheme on October 2. The expanded free bus scheme aims to widen women's access to work, education and healthcare."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,16 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-familiar-face-zaheer-khan-csk-head-coach-stephen-fleming-2999903-2026-09-21",
+      "headline": "MS Dhoni's call for a familiar face leads CSK to Zaheer Khan as new head coach MS Dhoni's preference for a familiar face played a key role in Chennai Super Kings appointing former India pacer Zaheer Khan as head coach. Zaheer replaces Stephen Fleming, who led CSK for 18 seasons."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/hess-olympiad-india-vs-uzbekistan-nih-al-sarin-loss-defending-champions-2999902-2026-09-21",
+      "headline": "Chess Olympiad: India's men lose to Uzbekistan, surrender sole lead Defending champions India suffered their first defeat at the Chess Olympiad, losing 1.5-2.5 to Uzbekistan as Nihal Sarin lost to Nodirbek Yakubboev and the Uzbek team moved into sole lead"
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-japan-t20i-shreyas-iyer-weather-allows-historic-match-2999877-2026-09-21",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/varun-sanyal-asian-games-mma-forced-cut-weight-alone-sauna-withdrawal-2999658-2026-09-21",
-      "headline": "Forced to cut weight alone: MMA fighter Varun Sanyal breaks silence on withdrawal Asian Games 2026: Varun Sanyal was forced to withdraw from the Asian Games MMA event after blacking out during a sauna session while cutting weight alone. The 23-year-old has now questioned why he was left without support after his late call-up."
+      "headline": "Forced to cut weight alone: MMA fighter Varun Sanyal breaks silence on withdrawalAsian Games 2026: Varun Sanyal was forced to withdraw from the Asian Games MMA event after blacking out during a sauna session while cutting weight alone. The 23-year-old has now questioned why he was left without support after his late call-up."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/csk-zaheer-khan-new-head-coach-ipl-2999660-2026-09-21",
-      "headline": "IPL: CSK appoint Zaheer Khan as head coach, replacing Stephen Fleming World Cup-winning former India fast bowler Zaheer Khan takes over as the head coach of Chennai Super Kings, ending weeks of speculation after Stephen Fleming stepped down from the role. Zaheer is expected to work closely with MS Dhoni at CSK, who will look to bounce back in IPL 2027."
+      "headline": "IPL: CSK appoint Zaheer Khan as head coach, replacing Stephen FlemingWorld Cup-winning former India fast bowler Zaheer Khan takes over as the head coach of Chennai Super Kings, ending weeks of speculation after Stephen Fleming stepped down from the role. Zaheer is expected to work closely with MS Dhoni at CSK, who will look to bounce back in IPL 2027."
     },
     {
       "sentiment": "positive",
@@ -465,16 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/elavenil-valarivan-to-india-today-taking-lessons-is-actually-more-important-ytvd-2999060-2026-09-20",
       "headline": "Elavenil Valarivan to India Today: 'Taking Lessons Is Actually More Important'Indian shooter Elavenil Valarivan reflected on opening India's medal account at the Asian Games with two silver medals in the team and individual ten-meter air rifle events in an interview with India Today. She described her journey since the 2018 Jakarta Asian Games as pleasant, emphasizing the value of continuous learning. Speaking about her performance, Valarivan admitted, \"I did fumble a bit in the end\" and noted that she must work on her pace for the final shots. She credited the Indian shooting contingent's success to strong team confidence, mutual support, and inspiration drawn from younger athletes. Valarivan also highlighted the importance of mental focus in the sport, explaining that success relies on tuning out external distractions and concentrating fully on executing one single shot at a time."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/india-asian-games-schedule-september-21-medal-events-timings-full-list-2999057-2026-09-20",
-      "headline": "India at Asian Games, September 21: IND vs PAK in spotlight, shooting medals at stakeIndia at Asian Games, schedule for September 21: India face Pakistan in men's and women's table tennis, while the women's hockey team takes on Indonesia. Shooting and swimming offer medal chances, with Suchika Tariyal, Sumit, Roshibina Devi and Aryan also set for key contests."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-india-do-not-rush-sanath-jayasuriya-playing-xi-2999050-2026-09-20",
-      "headline": "Don't rush Vaibhav Sooryavanshi in playing XI: Sri Lanka great warns IndiaVaibhav Sooryavanshi could be India's future, but the teenager should not be rushed into the playing XI, former Sri Lanka captain Sanath Jayasuriya said on Sunday, backing the young batter to make the most of his opportunities when they come his way."
     }
   ],
   "education": [
@@ -554,7 +554,7 @@
       "headline": "UP Police Constable recruitment exam cancelled days after paper leakThe Uttar Pradesh Police Constable recruitment exam held on February 17 and 18 was canceled due to a paper leak. The Chief Minister has announced a re-examination within the next six months."
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/20240304-exam-scams-plugging-the-leaks-2506171-2024-02-23",
       "headline": "Exam scams | Plugging the leaksA new central legislation aims to end the old scourge of exam paper scams for govt jobs, with heavy punishment and penalties"
     },
