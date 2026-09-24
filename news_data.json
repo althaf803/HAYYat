@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/tata-sons-noel-tata-chandrasekaran-reappointment-valid-governance-row-3002307-2026-09-24",
+      "headline": "Tata Sons rejects Noel Tata's objections, hold Chandrasekaran's reappointment validTata Sons has told Noel Tata that N Chandrasekaran's reappointment was approved validly under its rules. The standoff has widened into a larger battle over governance, voting rights and the group's listing plans."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/market-crash-irdai-commission-reform-sensex-ends-1248-points-lower-nifty-below-23100-pb-fintech-down-34-3001934-2026-09-24",
       "headline": "Sensex ends 1,248 points lower, Nifty below 23,100; PB Fintech down 34%The Sensex closed at 73,580.54, down 1,247.71 points or 1.67%. The index had opened at 74,272.40. The Nifty 50 ended at 23,063.10, down 383.70 points or 1.64%, after opening at 23,221.80."
@@ -94,14 +99,29 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/bank-open-sunday-before-strike-september-28-to-30-three-day-shutdown-union-ufbu-warning-3000956-2026-09-23",
       "headline": "Banks to open on Sunday before 3-day strike starting September 28Public sector banks and Regional Rural Banks will open on Sunday, September 27, before a three-day nationwide strike. The move is aimed at easing customer disruption as unions press for a five-day banking week."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/govt-to-examine-adani-airline-plan-cautiously-over-airport-airline-conflict-report-3000935-2026-09-23",
-      "headline": "Govt to examine Adani airline plan cautiously over airport-airline conflict: ReportAdani Airports CEO Arun Bansal wrote to the government in June saying that Adani Defence & Aerospace was considering starting an airline as an extension of the group's existing aviation business, the report mentioned."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mushtaq-khan-death-welcome-and-hera-pheri-actor-dies-in-mumbai-3002258-2026-09-24",
+      "headline": "Mushtaq Khan death: Revisiting his 3-decade journey from Welcome to Gadar Actor Mushtaq Khan died of liver cancer in Mumbai while undergoing treatment at Nanavati Hospital. Over three decades, he became a recognisable supporting presence across Hindi film, television and comedy."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-rakhi-sawant-row-lalbaugcha-raja-ssunita-ahuja-komal-rani-swarnkar-cheating-allegations-3002230-2026-09-24",
+      "headline": "Should've taken wife: Rakhi Sawant slams Govinda over pandal visit with co-star Rani Actor Rakhi Sawant publicly questioned Govinda after he was seen at Lalbaugcha Raja with his co-star Rani Swarnkar instead of Ssunita Ahuja."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mushtaq-khan-popular-for-his-roles-in-welcome-and-aashiqui-dies-at-56-of-liver-cancer-3002202-2026-09-24",
+      "headline": "Welcome actor Mushtaq Khan dies of liver cancer in Mumbai Actor Mushtaq Khan, popular for his roles in Welcome and Aashiqui, died of liver cancer today. He had been undergoing treatment in Mumbai for the past 15 days."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/shah-rukh-khan-ranbir-kapoor-alia-bhatt-rungta-steel-ad-fans-ask-for-film-3002048-2026-09-24",
+      "headline": "Watch: SRK, Ranbir, Alia roast each other in new ad. Fans want a film together Shah Rukh Khan, Ranbir Kapoor and Alia Bhatt roasted each other in a new advertisement. The playful commercial has prompted fans to ask for a comedy film starring the trio."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/yash-steps-away-from-toxic-buzz-for-a-beach-holiday-with-family-radhika-pandit-3002085-2026-09-24",
@@ -176,58 +196,33 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ayushmann-khurrana-breaks-silence-on-chanting-pakistan-zindabad-in-udta-teer-3001750-2026-09-24",
       "headline": "Ayushmann Khurrana breaks silence on chanting 'Pakistan Zindabad' in Udta Teer Ayushmann Khurrana opened up about chanting 'Pakistan Zindabad' in Udta Teer and playing a Pakistani spy. The actor spoke about the scene at the film's trailer launch and his approach to the role."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ranbir-kapoor-love-and-war-first-look-bruised-arm-vintage-avatar-3001736-2026-09-24",
-      "headline": "Love & War: Ranbir Kapoor is all rugged charm in film's vintage second poster After sharing the first poster in the morning, the makers of Love & War have now unveiled a second poster featuring Ranbir Kapoor. The retro-styled image offers another glimpse into the film's world, with the actor's bruised arm adding to the intrigue ahead of its 2027 release."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/taylor-lautner-wife-tay-welcome-baby-girl-reveal-daughter-name-3001695-2026-09-24",
-      "headline": "Twilight star Taylor Lautner welcomes baby girl with wife Tay, reveals name Taylor Lautner and wife Taylor 'Tay' Lautner have welcomed their first child, a baby girl. The Twilight star and Tay announced the birth and revealed their daughter's name on Instagram."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/udta-teer-trailer-mukul-dev-final-appearance-ayushmann-khurrana-tribute-3001694-2026-09-24",
-      "headline": "Udta Teer, a tribute to Mukul Dev: Ayushmann remembers late actor at trailer launch The Udta Teer trailer offers a final glimpse of Mukul Dev alongside Ayushmann Khurrana. At the launch, the team remembered him as a brilliant talent and hailed the film as a tribute."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/jamui-assault-case-neeraj-pandey-open-letter-maithili-thakur-bihar-safety-3001680-2026-09-24",
-      "headline": "Everyone's Bihar is not same: Writer Neeraj Pandey's open letter to Maithili Thakur Lyricist and screenwriter Neeraj Pandey has written an open letter to Maithili Thakur emphasising that her feeling of safety in Bihar does not reflect everyone's reality, especially after the Jamui incident involving minors. He urges people to listen to survivors and recognise that the state's experience with safety varies widely among its residents"
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/indian-elections-being-rigged-rahul-gandhi-mounts-big-attack-on-ec-government-over-sir-dissent-row-3002041-2026-09-24",
-      "headline": "From vote chori comes kanoon chori: Rahul Gandhi says laws passed are illegalRahul Gandhi attacked CEC Gyanesh Kumar and the Narendra Modi government over alleged irregularities in the electoral process, linking \"vote chori\" to \"kanoon chori\". He said that if votes were stolen, laws and institutional changes made by lawmakers elected through such votes would also be illegal."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/97-voters-left-out-of-final-roll-processed-separately-many-enrolled-goa-chief-electoral-officer-amid-sir-row-3002336-2026-09-24",
+      "headline": "Goa Chief Electoral Officer clarifies row over 97 voters, says many now enrolledInitially flagged for discrepancies during SIR, 97 voters were subsequently deemed eligible after EROs and AEROs reviewed their documents and provided opportunities for hearings."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ecinet-no-rollback-goa-97-voters-final-electoral-roll-sir-controversy-3001987-2026-09-24",
-      "headline": "Couldn't undo Goa voter deletions because\u2026: EC cites Form 7 amid outrageThe ECI said its ECINet software had no rollback option to reverse voter deletions. In Goa, 97 voters flagged for \"logical discrepancies\" were later found eligible, but eight requests from the CEO's office between February 11 and 17 to enable the facility were not acted upon before the final roll was published."
+      "url": "https://www.indiatoday.in/world/story/china-us-should-ensure-ai-is-developed-under-human-control-used-for-good-says-xi-at-white-house-3002238-2026-09-24",
+      "headline": "China, US must ensure AI develops under human control, used for good: Xi to TrumpSpeaking alongside Trump in the White House Grand Foyer on Thursday, Xi said the two countries had both emerged as global leaders in AI and therefore carried a special responsibility over how the technology develops."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/gyanesh-kumar-resignation-cjp-protests-poll-freeze-abhijeet-dipke-jantar-mantar-cec-election-commission-itspc-3001904-2026-09-24",
-      "headline": "CJP demands CEC's resignation in 48 hours, warns of Delhi sit in, pan-India protestThe Cockroach Janta Party warned that a nationwide agitation will be started if CEC Gyanesh Kumar didn't resign within 48 hours. The CJP also demanded that all upcoming elections be frozen for now and the SIR be rolled back to 2025 status."
+      "url": "https://www.indiatoday.in/world/story/us-iran-talks-hormuz-reopening-blockade-phased-deal-new-york-3002331-2026-09-24",
+      "headline": "Hormuz for sanctions relief? US, Iran explore phased deal to end warUS and Iranian negotiators in New York are discussing a phased swap of Hormuz access for relief from Washington's blockade. The exploratory talks show limited flexibility on both sides, even as Gulf states seek de-escalation without ceding control of key waterways."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/irdai-insurance-distribution-draft-paper-reforms-commission-disclosure-mis-selling-bundling-3001663-2026-09-24",
-      "headline": "IRDAI proposes sweeping changes to how insurance is soldIRDAI has proposed a sweeping revamp of insurance distribution rules through a new consultation paper. The changes could improve transparency, curb mis-selling and widen digital access for policyholders."
+      "url": "https://www.indiatoday.in/sports/football/story/india-football-world-cup-thomas-christiansen-explains-panama-brazil-uruguay-3002078-2026-09-24",
+      "headline": "India can face Brazil, Panama, Uruguay. But World Cup when? Christiansen explainsIndia are preparing to face three World Cup-bound teams, but Panama coach Thomas Christiansen says the bigger challenge lies at home. He has pointed to the league, facilities, coaching, ambition and long-term player development."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/veeramani-child-sex-abuse-case-video-chennai-india-today-3001799-2026-09-24",
-      "headline": "Veeramani child sex abuse: India Today accesses video at heart of Chennai horrorIndia Today TV has exclusively accessed footage at the centre of the child sexual abuse case against 84-year-old granite baron R Veeramani, dubbed as the \"Epstein of Tamil Nadu\". The shocking visuals show Veeramani with a girl, while another frame captures him on a bed in a compromising position."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-24-events-shooting-athletics-wushu-medals-3001576-2026-09-23",
-      "headline": "Live: Seema wins historic bronze in women's 10,000m, mixed relay coming upAsian Games Live Updates, September 24: India have won four medals so far, with Anant Jeet Singh and Parinaaz Dhaliwal taking bronze in mixed team skeet, alongside silver in wushu and bronze in rowing. Roshibina Devi also won silver. In athletics, both Animesh Kujur and Gurindervir Singh qualified for the men's 100m semifinals by finishing third and second respectively in the heats, Pooja finished fourth in the women's heptathlon shot-put event, while Anamika finished eighth. Asha Ilango came close with a fourth-place finish in the women's triple jump final. But India got their first athletics medal with Seema Kumari winning bronze in the women's 10,000m final."
+      "url": "https://www.indiatoday.in/world/story/xi-jinping-us-visit-donald-trump-meeting-india-factor-brics-summit-iran-war-sanctions-itspc-3000283-2026-09-24",
+      "headline": "A hidden India factor in Trump-Xi talks?Chinese President Xi Jinping is on a three-day visit to the US, as Washington and Beijing seek to manage their ties amid growing vulnerabilities. But Xi's India visit just two weeks earlier adds another layer to the Trump-Xi talks, bringing New Delhi's growing strategic relevance into focus."
     },
     {
       "sentiment": "positive",
@@ -241,33 +236,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/xi-jinping-us-visit-donald-trump-meeting-india-factor-brics-summit-iran-war-sanctions-itspc-3000283-2026-09-24",
-      "headline": "A hidden India factor in Trump-Xi talks?Chinese President Xi Jinping is on a three-day visit to the US, as Washington and Beijing seek to manage their ties amid growing vulnerabilities. But Xi's India visit just two weeks earlier adds another layer to the Trump-Xi talks, bringing New Delhi's growing strategic relevance into focus."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/why-is-market-down-sensex-nifty-fall-crash-financial-stocks-decline-crude-oil-iran-us-tensions-3001696-2026-09-24",
-      "headline": "Sensex crashed over 1,200 points: Why stock market fell today?The Sensex closed at 73,580.54, down 1,247.71 points or 1.67%. The index had opened at 74,272.40. The Nifty 50 ended at 23,063.10, down 383.70 points or 1.64%, after opening at 23,221.80."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/election-commission-eci-rift-objections-sir-joint-briefings-gyanesh-kumar-3001900-2026-09-24",
-      "headline": "14 objections in 10 months, but 6 joint briefings: Tracking the ECI muddleThe three-member ECI presented a united front at key briefings over the past 10 months, even as the two Election Commissioners recorded objections to several decisions of the poll panel."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/bangladesh-news-russia-ukraine-war-black-sea-attack-india-wheat-exports-shipping-attack-3001795-2026-09-24",
       "headline": "Bangladesh looks to India for wheat as high rice prices push people to rotiAs the ongoing Russia-Ukraine war disrupts wheat shipments and pushes up prices, Bangladesh is looking closer to home. Indian wheat is cheaper and faster to transport than supplies from distant markets, prompting Dhaka to resume purchases from India after a four-year gap."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/kanpur/story/kanpur-murder-case-subrat-claims-vineet-minocha-killing-son-subrat-wife-shalu-probe-uttar-pradesh-3001703-2026-09-24",
-      "headline": "Son admits to Kanpur millionaire's murder, told hitmen to name wife: PoliceSubrat changed his statement, realising that his arrest was imminent and confessed to killing his millionaire father, Vineet Minocha, while claiming that his wife, Shalu, was not involved."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/veeramani-child-sex-abuse-case-video-chennai-india-today-3001799-2026-09-24",
+      "headline": "Veeramani child sex abuse: India Today accesses video at heart of Chennai horrorIndia Today TV has exclusively accessed footage at the centre of the child sexual abuse case against 84-year-old granite baron R Veeramani, dubbed as the \"Epstein of Tamil Nadu\". The shocking visuals show Veeramani with a girl, while another frame captures him on a bed in a compromising position."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/massive-4000-km-long-cloud-band-connecting-india-and-china-seen-from-space-3001810-2026-09-24",
-      "headline": "Massive 4,000-km-long cloud band connecting India and China seen from spaceA satellite image has captured a vast cloud band stretching from India towards China. It shows the monsoon atmosphere remains active as India enters the withdrawal phase."
+      "url": "https://www.indiatoday.in/india/story/iit-bombay-student-death-sahil-wakode-parents-hunger-strike-caste-bias-probe-ptag-3002199-2026-09-24",
+      "headline": "Parents of IIT-B student who died by suicide begin hunger strike, demand actionThe parents of IIT-Bombay student Sahil Wakode began a hunger strike in Mumbai, demanding action against those they accuse of tormenting him amid allegations of caste discrimination."
     },
     {
       "sentiment": "positive",
@@ -276,8 +256,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/rs-krishnan-iisc-physicist-cv-raman-successor-krishnan-effect-3001926-2026-09-24",
-      "headline": "From CV Raman's lab to discovering the Krishnan Effect: Meet the IISc titanRappal Sangameswara Krishnan, an IISc titan, worked under C V Raman, carried out key research at Cambridge, and later led the Physics Department at IISc. His career linked the Krishnan Effect with the wider expansion of physics research at the institute."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mushtaq-khan-popular-for-his-roles-in-welcome-and-aashiqui-dies-at-56-of-liver-cancer-3002202-2026-09-24",
+      "headline": "Welcome actor Mushtaq Khan dies of liver cancer in MumbaiActor Mushtaq Khan, popular for his roles in Welcome and Aashiqui, died of liver cancer today. He had been undergoing treatment in Mumbai for the past 15 days."
     },
     {
       "sentiment": "positive",
@@ -286,18 +266,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/shaque-trust-no-one-review-parineeti-chopra-thriller-too-many-twists-3001785-2026-09-24",
-      "headline": "Shaque Trust No One review: Parineeti Chopra's thriller gets lost in too many twistsRelease Date:Thu Sep 24, 2026Shaque: Trust No One review: The film follows a mother searching for the daughter taken from her at birth. The series piles on twists and secrets, blunting both its suspense and emotional force."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/south-africa-heritage-day-nelson-mandela-hamid-mir-pakistan-india-map-1995-auckland-gandhi-3001815-2026-09-24",
-      "headline": "Where's Pakistan? Mandela asked Pak journo; India helped him place it on mental mapWhen Pakistani journalist Hamid Mir met then South African President Nelson Mandela in 1995, the anti-Apartheid icon asked, \"Where is Pakistan?\" Mir, speaking in a podcast, revealed, he then used India to help Mandela place Pakistan on his mental map during the interview in New Zealand."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/r-veeramani-pocso-case-stalin-denies-dmk-shield-tamil-nadu-probe-3002323-2026-09-24",
+      "headline": "No such order...:Stalin rejects TVK claims of shielding Veeramani in sex abuse caseTamil Nadu CM MK Stalin rejected TVK allegations that the DMK government shielded granite baron R Veeramani in a high-profile POCSO case, calling the claims \"false and defamatory.\" The case was reopened after a special POCSO court rejected a closure report, with the expanded probe identifying more than seven survivors who were minors."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/goa-sir-deletion-congress-opposition-attacks-eci-eligible-voters-left-out-of-final-roll-election-commission-ecinet-3001778-2026-09-24",
-      "headline": "Opposition's fresh attack on EC as report says 97 valid Goa voters were left outThe Opposition alleged that the Goa case shows how centralised control of the EC's voter-roll software can override ground-level decisions and leave eligible voters off the electoral roll."
+      "url": "https://www.indiatoday.in/cities/patna/story/jan-suraaj-leader-anil-yadav-shot-five-times-buddha-colony-apartment-son-killed-firing-days-ago-prashant-kishor-visits-hospital-3002292-2026-09-24",
+      "headline": "Jan Suraaj leader shot five times in Patna apartment days after son's killingJan Suraaj leader Anil Yadav was shot multiple times in the parking area of his Patna apartment on Wednesday evening. The attack came days after his son was killed in a separate firing, prompting police to probe a possible link."
     },
     {
       "sentiment": "positive",
@@ -306,21 +281,96 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/171-iit-student-suicides-and-unnatural-deaths-in-20-years-what-data-shows-3001301-2026-09-23",
-      "headline": "IIT student suicides more than doubled in 10 years, Kharagpur tops 20-year listA compilation of RTI responses and media reports records 171 student suicides and unnatural deaths across IITs in the last 20 years (between January 2006 and September 2026). The data shows 120 deaths in the last 11 years, compared with 51 in the previous decade, offering a stark look at student deaths across India's premier institutes."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/the-vvaan-inspiration-van-devi-temple-400-year-old-bihar-folklore-after-sunset-ban-3001808-2026-09-24",
+      "headline": "The Vvaan: All about the 400-year-old Devi temple in Bihar that inspired the filmSidharth Malhotra and Tamannaah Bhatia's The Vvaan: Force of the Forest is set to hit cinemas on September 25. The film draws from the folklore surrounding Bihar's Van Devi Temple. Here's what we know about the centuries-old shrine."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/indian-scientists-just-did-a-probability-experiment-that-could-change-physics-maths-forever-quantumn-measure-3002066-2026-09-24",
-      "headline": "Can probability go beyond 100%? Indian scientists just did something unexpectedScientists at the Raman Research Institute measured a quantum measure of 1.17 using photons. The result shows that Quantum Measure Theory can be tested in a laboratory without overturning ordinary probability."
+      "url": "https://www.indiatoday.in/world/story/south-africa-heritage-day-nelson-mandela-hamid-mir-pakistan-india-map-1995-auckland-gandhi-3001815-2026-09-24",
+      "headline": "Where's Pakistan? Mandela asked Pak journo; India helped him place it on mental mapWhen Pakistani journalist Hamid Mir met then South African President Nelson Mandela in 1995, the anti-Apartheid icon asked, \"Where is Pakistan?\" Mir, speaking in a podcast, revealed, he then used India to help Mandela place Pakistan on his mental map during the interview in New Zealand."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/haryana-mainpal-dhilla-badli-village-wedding-parole-meta-chan-jhajjar-cambodia-extradition-crime-3001844-2026-09-24",
-      "headline": "Jhajjar gets a Cambodian bahu: Gangster Dhilla gets 12 hours to marry Meta ChanHe once used a six-week parole to disappear from India and build a new life in Cambodia. Now, after being extradited back to India, gangster Mainpal Dhilla has been granted just 12 hours out of jail to marry his Cambodian partner, Meta Chan, in Haryana's Jhajjar."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/sheetalnath-temple-srinagar-reopens-after-36-years-welcomes-kashmiri-pandits-echoes-vedic-chants-prayers-jammu-kashmir-historic-restoration-see-photos-3002222-2026-09-24",
+      "headline": "Srinagar temple reopens after decades of damage, neglect; welcomes Kashmiri PanditsSrinagar's Sheetalnath Temple has reopened after 36 years, drawing Kashmiri Pandits from across India and welcome from local Muslims. The restoration revives a shrine central to Kashmiri Shaivism and the Valley's shared cultural memory."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/mahadev-betting-app-case-cbi-arrests-abhishek-kumar-at-hyderabad-airport-3002195-2026-09-24",
+      "headline": "CBI arrests Mahadev betting app kingpin Abhishek Kumar as he returns to HyderabadThe CBI arrested Mahadev betting app accused Abhishek Kumar after he landed in Hyderabad from Dubai. Investigators say the move advances the wider probe into the betting network, its absconding accused and alleged crime proceeds."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/in-focus/story/gen-z-friends-quit-their-jobs-to-build-a-pickle-startup-its-now-worth-rs-816-crore-educ-3002138-2026-09-24",
+      "headline": "Gen Z friends quit their jobs to start a pickle company, now valued at Rs 81.6 croreTwo USC friends turned their habit of sharing pickle videos into Good Girl Snacks and launched Hot Girl Pickles in 2024. The startup has since moved from online sales to major retailers and reached an $8.5 million valuation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/abhay-karandikar-niti-aayog-iit-bombay-dst-secretary-3001207-2026-09-23",
+      "headline": "From IIT Kanpur student to IIT Bombay professor: The scientist behind India's 5G and 6GA journey that began as a student at IIT Kanpur led Abhay Karandikar to nearly 30 years as a professor at IIT Bombay, where his work in telecommunications and wireless networks helped shape India's contribution to 5G and emerging 6G technologies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/indian-elections-being-rigged-rahul-gandhi-mounts-big-attack-on-ec-government-over-sir-dissent-row-3002041-2026-09-24",
+      "headline": "From vote chori comes kanoon chori: Rahul Gandhi says laws passed are illegalRahul Gandhi attacked CEC Gyanesh Kumar and the Narendra Modi government over alleged irregularities in the electoral process, linking \"vote chori\" to \"kanoon chori\". He said that if votes were stolen, laws and institutional changes made by lawmakers elected through such votes would also be illegal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/kanpur/story/kanpur-murder-case-subrat-claims-vineet-minocha-killing-son-subrat-wife-shalu-probe-uttar-pradesh-3001703-2026-09-24",
+      "headline": "Son admits to Kanpur millionaire's murder, told hitmen to name wife: PoliceSubrat changed his statement, realising that his arrest was imminent and confessed to killing his millionaire father, Vineet Minocha, while claiming that his wife, Shalu, was not involved."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-australia-1st-odi-report-breetzke-hundred-maharaj-3002328-2026-09-24",
+      "headline": "1st ODI: Matthew Breetzke hundred, Keshav Maharaj spin sink Australia South Africa vs Australia, 1st ODI: Matthew Breetzke's superb hundred and Keshav Maharaj's match-turning spell powered South Africa to a 67-run victory over Australia in the first ODI in Durban on Thursday."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-olympiad-savitha-helps-india-draw-kazakhstan-men-draw-azerbaijan-3002287-2026-09-24",
+      "headline": "Chess Olympiad: Savitha rescues India women as men settle for draw vs Azerbaijan India drew 2-2 with Kazakhstan in the women's Chess Olympiad on Thursday, with B Savitha Shri delivering a crucial seventh win to rescue the defending champions after R Vaishali's defeat. The Indian men also drew 2-2 against Azerbaijan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/suchika-tariyal-asian-games-mma-bronze-700g-tiebreak-final-3002271-2026-09-24",
+      "headline": "I was robbed: Suchika Tariyal fumes after weight rule ends Asian Games campaign Suchika Tariyal won India's first-ever Asian Games MMA medal but missed the final after a 700-gram weight tiebreaker decided her drawn semifinal. The Indian fighter questioned the rule while taking pride in her historic bronze and turning her focus towards future competitions."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-india-schedule-event-timing-medal-september-25-day-6-3002266-2026-09-24",
+      "headline": "Day 6 schedule: Shooters, Gulveer among India's medal contenders Day 6 of the Asian Games 2026 brings another packed schedule for India, with the country's athletes looking to add to their medal tally. India will have seven confirmed medal opportunities, with shooting, canoe sprint, weightlifting and athletics offering chances to reach the podium."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-skeet-mixed-team-bronze-india-anantjeet-singh-naruka-medal-3002244-2026-09-24",
+      "headline": "How India shook off slow start to win historic skeet bronze: Anantjeet Naruka reveals Anantjeet Singh Naruka and Parinaaz Dhaliwal overcame a shaky start to win India's first-ever Asian Games medal in the skeet mixed team event. Their belief, mutual support and refusal to give up until the final target powered a remarkable fightback to bronze."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/india-football-world-cup-thomas-christiansen-explains-panama-brazil-uruguay-3002078-2026-09-24",
+      "headline": "India can face Brazil, Panama, Uruguay. But World Cup when? Christiansen explains India are preparing to face three World Cup-bound teams, but Panama coach Thomas Christiansen says the bigger challenge lies at home. He has pointed to the league, facilities, coaching, ambition and long-term player development."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-medals-athletics-rowing-medals-seema-mixed-relay-skeet-wushu-3002204-2026-09-24",
+      "headline": "Asian Games Day 5: Roshibina, relay team deliver silver; Seema leads bronze rush India added five medals on Day 5, with athletics contributing Seema Kumari's 10,000m bronze and silver in the mixed 4x400m relay. Shooting, wushu and rowing also added to the haul, while India advanced across hockey, kabaddi, squash and table tennis."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-athletics-animesh-kujur-gurindervir-singh-100m-semis-india-relay-silver-seema-bronze-3002191-2026-09-24",
+      "headline": "Animesh, Gurindervir shine in India's strong start in Asian Games athletics Animesh Kujur and Gurindervir Singh powered into the men's 100m semifinals as India made a strong start to its Asian Games athletics campaign. India also won silver in the mixed 4x400m relay and bronze through Seema in the women's 10,000m final."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-silver-mixed-4x400m-relay-3002161-2026-09-24",
+      "headline": "India bag silver in mixed 4x400m relay after Vithya's stunning finish Asian Games: India won the silver medal in the mixed 4x400m relay, with the quartet of Poovamma Raju, Vishal Thennarasu, Vithya Ramraj and Manu TS clocking 3:14.46 in the final."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-seema-kumari-10000m-bronze-india-16-year-medal-wait-3002130-2026-09-24",
+      "headline": "16-year wait ends as Seema Kumari wins bronze in women's 10,000m at Asian Games Indian track and field athlete Seema Kumari won a landmark bronze medal for the country in women's 10,000m final at the Asian Games on Thursday. Seema finished with a time of 32:50.05."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/khalid-jamil-responds-carlo-ancelotti-india-football-culture-jibe-3002001-2026-09-24",
@@ -329,52 +379,52 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-indian-rowers-anti-national-threat-crew-changes-satnam-singh-salman-khan-3001947-2026-09-24",
-      "headline": "In fear of being called anti-national, Indian rowers race against will at Asian Games Indian rowers Satnam Singh and Salman Khan won bronze at the Asian Games but raised concerns over last-minute crew changes, alleging they felt pressured to compete amid fears of being branded 'anti-national' if they refused."
+      "headline": "In fear of being called anti-national, Indian rowers race against will at Asian GamesIndian rowers Satnam Singh and Salman Khan won bronze at the Asian Games but raised concerns over last-minute crew changes, alleging they felt pressured to compete amid fears of being branded 'anti-national' if they refused."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/india-vs-south-korea-hockey-asian-games-2026-harmanpreet-singh-craig-fulton-3001853-2026-09-24",
-      "headline": "Asian Games: Clinical India hit record 8-2 score vs Korea to remain unbeaten India dismantled South Korea 8-2 in the men's hockey competition at the Asian Games to remain unbeaten and at the top of the standings in Pool A."
+      "headline": "Asian Games: Clinical India hit record 8-2 score vs Korea to remain unbeatenIndia dismantled South Korea 8-2 in the men's hockey competition at the Asian Games to remain unbeaten and at the top of the standings in Pool A."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-naruka-parinaaz-mixed-skeet-bronze-china-world-record-3001838-2026-09-24",
-      "headline": "Asian Games 2026: Two medals each for Anant Jeet, Parinaaz after mixed skeet bronze Asian Games 2026: Anant Jeet Singh Naruka and Parinaaz Dhaliwal won mixed team skeet bronze at the Asian Games 2026, taking two medals each. China won gold with a world-record 52 points, while India's shooting tally rose to eight medals."
+      "headline": "Asian Games 2026: Two medals each for Anant Jeet, Parinaaz after mixed skeet bronzeAsian Games 2026: Anant Jeet Singh Naruka and Parinaaz Dhaliwal won mixed team skeet bronze at the Asian Games 2026, taking two medals each. China won gold with a world-record 52 points, while India's shooting tally rose to eight medals."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-kabaddi-india-steamroll-semifinal-win-chinese-taipei-3001782-2026-09-24",
-      "headline": "India storm into men's, women's kabaddi semi-finals with dominant wins Defending champions India stormed into the men's and women's kabaddi semi-finals at the 2026 Asian Games after completing unbeaten Group A campaigns with commanding wins over Chinese Taipei and hosts Japan on Thursday."
+      "headline": "India storm into men's, women's kabaddi semi-finals with dominant winsDefending champions India stormed into the men's and women's kabaddi semi-finals at the 2026 Asian Games after completing unbeaten Group A campaigns with commanding wins over Chinese Taipei and hosts Japan on Thursday."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-shooting-10m-air-rifle-team-3001754-2026-09-24",
-      "headline": "India's disastrous 10m air pistol campaign continues in Asian Games India endured another disappointing day in 10m air pistol at the Asian Games, with the men's team finishing fourth. None of the three shooters reached the individual final either."
+      "headline": "India's disastrous 10m air pistol campaign continues in Asian GamesIndia endured another disappointing day in 10m air pistol at the Asian Games, with the men's team finishing fourth. None of the three shooters reached the individual final either."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/india-vs-brazil-football-match-carlo-ancelotti-comments-3001743-2026-09-24",
-      "headline": "India does not have a football culture: Brazil coach Brazil head coach Carlo Ancelotti has said India lacks a football culture and needs to build a stronger grassroots system to develop the next generation of players. His comments come just before India's friendly match against Brazil."
+      "headline": "India does not have a football culture: Brazil coachBrazil head coach Carlo Ancelotti has said India lacks a football culture and needs to build a stronger grassroots system to develop the next generation of players. His comments come just before India's friendly match against Brazil."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-rowing-who-is-salman-khan-3001671-2026-09-24",
-      "headline": "Drove an Uber in Delhi, rower Salman Khan now has an Asian Games medal Salman Khan used to drive a cab in New Delhi, now he has a medal at the Asian Games. Alongside Satnam Singh, Salman won India's first ever bronze medal in the men's double sculls on Thursday, September 24."
+      "headline": "Drove an Uber in Delhi, rower Salman Khan now has an Asian Games medalSalman Khan used to drive a cab in New Delhi, now he has a medal at the Asian Games. Alongside Satnam Singh, Salman won India's first ever bronze medal in the men's double sculls on Thursday, September 24."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-roshibina-devi-silver-medal-wushu-controversy-3001652-2026-09-24",
-      "headline": "Roshibina Devi beats controversy, wins her 3rd Asian Games medal Roshibina Devi won silver in the women's 60kg Sanda event at the Asian Games 2026 after losing to China's Zhang Xiaoyu in the final. Roshibina was added to India's squad at the 11th hour, has now won medals at three successive editions of the Asian Games."
+      "headline": "Roshibina Devi beats controversy, wins her 3rd Asian Games medalRoshibina Devi won silver in the women's 60kg Sanda event at the Asian Games 2026 after losing to China's Zhang Xiaoyu in the final. Roshibina was added to India's squad at the 11th hour, has now won medals at three successive editions of the Asian Games."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-athletics-preview-medal-contenders-javelin-tejaswin-shankar-3001642-2026-09-24",
-      "headline": "Preview: No Neeraj Chopra, but here's what Indian athletics offers in Asian Games India's athletics campaign at the 2026 Asian Games begins on September 24. India are without Neeraj Chopra, but the 74-member contingent still has plenty of medal contenders across the track and field events. Here's what you need to know about them."
+      "headline": "Preview: No Neeraj Chopra, but here's what Indian athletics offers in Asian GamesIndia's athletics campaign at the 2026 Asian Games begins on September 24. India are without Neeraj Chopra, but the 74-member contingent still has plenty of medal contenders across the track and field events. Here's what you need to know about them."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-24-events-shooting-athletics-wushu-medals-3001576-2026-09-23",
-      "headline": "Live: Seema wins historic bronze in women's 10,000m, mixed relay coming upAsian Games Live Updates, September 24: India have won four medals so far, with Anant Jeet Singh and Parinaaz Dhaliwal taking bronze in mixed team skeet, alongside silver in wushu and bronze in rowing. Roshibina Devi also won silver. In athletics, both Animesh Kujur and Gurindervir Singh qualified for the men's 100m semifinals by finishing third and second respectively in the heats, Pooja finished fourth in the women's heptathlon shot-put event, while Anamika finished eighth. Asha Ilango came close with a fourth-place finish in the women's triple jump final. But India got their first athletics medal with Seema Kumari winning bronze in the women's 10,000m final."
+      "headline": "Highlights: India bag silver medal in 4x400m mixed relay finalAsian Games Highlights, September 24: India have won five medals so far, including Seema Kumari's historic bronze in the women's 10,000m. Animesh Kujur and Gurindervir Singh reached the 100m semis, while Asha Ilango finished fourth in triple jump. The mixed 4x400m relay saw the Indian team win silver after a sensational push in the final stretch."
     },
     {
       "sentiment": "positive",
@@ -420,56 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-rowing-crew-changes-india-rowers-sports-ministry-3001413-2026-09-23",
       "headline": "Rowing issue deepens as rowers mull complaint to Ministry over crew changesIndia's Asian Games rowing controversy continues as some male rowers consider approaching the Sports Ministry over last-minute crew changes. RFI president Balaji Maradapa defended the reshuffle, citing the compressed schedule and workload concerns."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-september-24-india-schedule-medal-events-time-roshibina-athletics-3001394-2026-09-23",
-      "headline": "Asian Games, Sep 24 schedule: Rowers, Roshibina headline India's medal hopesDay 5 of the Asian Games will see India chase medals across rowing, wushu, shooting, canoe sprint and athletics, with Roshibina Devi, the rowers and several track-and-field athletes among the key medal contenders."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/mirabai-chanu-i-will-definitely-eat-pizza-this-time-ytvd-3001366-2026-09-23",
-      "headline": "Mirabai Chanu: 'I will definitely eat pizza this time'Indian weightlifter Mirabai Chanu discussed ending India's 28-year medal drought in weightlifting at the Asian Games by winning a silver medal. Having previously secured Olympic, World Championship, and Commonwealth Games podium finishes, she noted that this was the only missing accolade in her career, stating, \"Finally now the medal list is complete.\" Mirabai explained her disciplined preparation, revealing that she cuts off social media and phone access before major competitions to prevent injuries and maintain peak focus. She added that her coach has granted permission to celebrate the achievement, confirming she will enjoy pizza before turning her attention to future tournaments."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-to-be-held-in-goa-in-december-3001352-2026-09-23",
-      "headline": "Goa to host IPL 2027 auction in December after three overseas editionsIPL 2027 will return to India for its players' auction, with BCCI secretary Devajit Saikia confirming Goa as the venue for the December event. The auction has been held overseas for the past three editions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/yastika-bhatia-australia-a-india-a-second-unofficial-odi-mohali-3001337-2026-09-23",
-      "headline": "Yastika Bhatia keeps fighting for India comeback, smashes heroic 112 vs Australia AYastika Bhatia smashed a stunning 112 against Australia A as she continued her push for an India limited-overs comeback. Her century helped India A post 338 for six, but Australia A chased down the target to win the second unofficial ODI by two wickets."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-shooting-range-dress-code-blue-jeans-camouflage-media-3001338-2026-09-23",
-      "headline": "Asian Games shooting venue enforces dress code for photographers, TV cameramenThe Asian Games shooting venue has enforced a strict dress code for photographers and TV cameramen, banning blue jeans and camouflage on the field of play."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-womens-skeet-bronze-maheshwari-chauhan-india-shotgun-shooting-3001308-2026-09-23",
-      "headline": "Maheshwari Chauhan disappointed despite India's skeet bronze. Here's whyMaheshwari Chauhan helped India win its first-ever women's skeet medal at the Asian Games, but was disappointed that the bronze could not be a better colour. The Olympian believes India's improving shotgun depth, training and sporting infrastructure can usher in a stronger era for the discipline."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-day-3-mirabai-chanu-wins-silver-manu-bhaker-misses-10m-air-pistol-medal-3001260-2026-09-23",
-      "headline": "Day 4 wrap: Mirabai ends drought, Manu misses shooting medalMirabai Chanu ended India's 28-year wait for an Asian Games weightlifting medal with silver, while Manu Bhaker missed out on the shooting podium. India also added medals in badminton, skeet, soft tennis and wushu as Roshibina Devi booked her place in the final on a busy Day 4 in Aichi-Nagoya."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-skeet-shooting-india-win-mens-womens-team-bronze-medals-3001249-2026-09-23",
-      "headline": "Asian Games: Twin skeet bronze medals brighten India's day at shooting rangeSkeet shooters gave India a much-needed boost at the Asian Games on Wednesday, securing two bronze medals in the men's and women's team events as the country's pistol shooters struggled to find their rhythm."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-mirabai-chanu-silver-india-weightlifting-medal-3001179-2026-09-23",
-      "headline": "My life is complete now: Mirabai Chanu after Asian Games medal dream comes trueMirabai Chanu finally won her first Asian Games medal, claiming silver in the women's 49kg category with a 198kg total in Nagoya. The medal ended India's 28-year wait for an Asian Games weightlifting podium finish and completed a long-standing gap in Chanu's decorated career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-hints-white-ball-break-key-batters-new-zealand-test-series-3001177-2026-09-23",
-      "headline": "Coach Gambhir hints at white-ball break for key batters ahead of NZ Test seriesGautam Gambhir has hinted that India could rest some key batters from white-ball cricket ahead of the New Zealand Test series, with a packed 12-match tour leaving just two days between the final ODI and first Test."
     }
   ],
   "education": [
