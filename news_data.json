@@ -104,6 +104,21 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/the-vvaan-box-office-collection-day-2-sidharth-malhotra-tamannaah-bhatia-film-picks-up-steam-3003975-2026-09-27",
+      "headline": "The Vvaan box office Day 2: Sidharth Malhotra, Tamannaah's film picks up steam Sidharth Malhotra and Tamannaah's The Vvaan - Force of the Forest saw a rise in box office occupancy on Day 2, with stronger footfall in night shows. The film gained momentum across key cities amid competition from Nani's The Paradise and Hanuman Ansh."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-paradise-box-office-collection-day-3-nani-film-tops-rs-100-crore-worldwide-3003950-2026-09-27",
+      "headline": "The Paradise box office Day 3: Nani's film tops Rs 100 crore worldwide Nani's The Paradise crossed Rs 100 crore worldwide by Day 3 after a strong opening. The film's run remains driven by the Telugu market as Saturday collections held steady."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-box-office-collection-day-51-spiritual-film-stays-strong-despite-competition-3003946-2026-09-27",
+      "headline": "Hanuman Ansh box office Day 51: Spiritual film stays strong despite competition Hanuman Ansh posted another weekend jump on Day 51 and stayed firm despite fresh releases. The sustained turnout pushed its worldwide gross to Rs 389.85 crore and underscored its long theatrical run."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/mahakavya-shri-ramayan-katha-poster-vanar-wearing-glasses-triggers-memes-anjali-arora-sita-3003830-2026-09-27",
       "headline": "Vanar wearing glasses in Mahakavya Shri Ramayan Katha poster triggers memes A promotional poster for Mahakavya Shri Ramayan Katha has sparked widespread online discourse after viewers spotted Sugriv wearing spectacles, prompting jokes about the Treta Yuga and fresh scrutiny over the film's production values."
     },
@@ -181,24 +196,59 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-paradise-box-office-day-2-nanis-film-nears-rs-100-crore-worldwide-3003321-2026-09-26",
       "headline": "The Paradise box office Day 2: Nani's film nears Rs 100 crore worldwide Nani's The Paradise is closing in on Rs 100 crore worldwide after two days at the box office. The strong start, driven by the Telugu states and overseas sales, marks the biggest opening of his career."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/mushtaq-khan-death-son-mohsin-khan-says-actor-smiled-through-final-illness-dialogues-3003247-2026-09-25",
-      "headline": "Mushtaq Khan laid to rest; son urges fans to celebrate his work, dialogues Actor Mushtaq Khan was laid to rest in Mumbai as members of the film fraternity paid their last respects. His son, Mohsin Khan, said the actor faced aggressive cancer with a smile and asked people to celebrate his work and legacy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/netflix-love-tamil-series-aishwarya-lekshmi-arjun-das-october-2-release-3003230-2026-09-25",
-      "headline": "#Love: Aishwarya Lekshmi, Arjun Das's romantic drama to premiere in October Tamil series Love will premiere on Netflix on October 2. It stars Aishwarya Lekshmi and Arjun Das in key roles."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-love-and-war-video-alleged-cabaret-dance-clip-surfaces-online-ranbir-kapoor-vicky-kaushal-3003113-2026-09-25",
-      "headline": "Love & War: Viral dance clip sparks buzz over Alia Bhatt's sequence. Watch An alleged dance video linked to Love And War has surfaced online after Alia Bhatt's first-look posters were released. The unverified clip has sparked fan speculation about her cabaret dancer role and the film's visual world."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/lpu-punjab-protest-students-vandalise-campus-gangrape-suicide-rumours-police-deny-incident-3003935-2026-09-27",
+      "headline": "Students vandalise Punjab university over woman being 'gangraped'; cops denySeveral Lovely Professional University students protested after unverified social media claims surfaced that a female student had allegedly been gangraped or had died by suicide on campus, allegations denied by police. The rumours sparked unrest, with students vandalising university property and setting parts of the building on fire."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-27-events-archery-athletics-shooting-squash-medals-3003835-2026-09-26",
+      "headline": "Live: Sindhu loses, India finish with 0 badminton medals in individual eventsAsian Games Live, September 27: India's badminton campaign ends at the Asian Games 2026. PV Sindhu loses to Chen Yu Fei on a day where India lost 4 quarter-final matches. Later in the day, Anahat Singh and Abhay Singh are playing their individual squash finals. Stay tuned."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sunday-special/story/iit-bombay-sahil-wakode-devendrakula-vellalars-sc-delisting-tamil-nadu-scheduled-caste-list-bjp-3003746-2026-09-27",
+      "headline": "An SC community that doesn't want to be a Scheduled Caste anymoreIn India, which wants to be counted among developed nations, there is a rush among communities to be counted as backwards, because of caste-based reservation benefits. A post on X after the IIT Bombay suicide sent me researching about Devendrakula Vellalar, an SC community in Tamil Nadu that is demanding it be removed from the Scheduled Caste list. Here's what I found out about the unique demand of the DKV."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/karur-stampede-victims-cm-vijay-remembers-41-dead-one-year-on-3003974-2026-09-27",
+      "headline": "Wound that doesn't heal: A year on, CM Vijay remembers Karur stampede victimsHe described the tragedy as a \"sorrowful event\" that had left a lasting wound in the lives of the victims' relatives and the party's supporters."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/111-mps-mlas-switched-parties-in-4-years-bjp-got-29-npf-32-ncpi-tmc-says-adr-itspc-3002654-2026-09-27",
+      "headline": "111 sitting MPs, MLAs switched parties in 4 years, 26% of them joined BJP: ADRBetween 2022 and 2026, 111 sitting MPs and MLAs changed the parties they were elected from. The BJP took in 26% of them, second only to the Naga People's Front, revealed an analysis by the Association for Democratic Reforms (ADR)."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/lucknow-agra-expressway-constable-couple-smash-car-windows-with-rifle-five-from-overturned-car-viral-video-3003962-2026-09-27",
+      "headline": "Video: UP cop-couple smash car windows with rifle, rescue 5 trapped after crashA police constable couple stopped on the Lucknow-Agra Expressway and rescued five people from an overturned car. A video of the operation later circulated widely, drawing praise for their prompt response and presence of mind."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/us-news/story/caleb-flynn-ashley-murder-us-american-idol-alumnus-trial-mistress-alleigha-botner-3003954-2026-09-27",
+      "headline": "107,000 texts, love songs: Ex-American Idol star, lover on trial for wife's murderFormer American Idol contestant Caleb Flynn is on trial over the fatal shooting of his wife Ashley in Ohio. Prosecutors say thousands of messages with his mistress point to motive, while the defence disputes that they prove murder."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/creator-takes-swiggy-rider-on-surprise-detour-for-milkshake-at-a-5-star-hotel-3003960-2026-09-27",
+      "headline": "Creator takes Swiggy rider on surprise detour for milkshake at a 5-star hotelA content creator invited a Swiggy Instamart delivery rider to a five-star hotel for a milkshake. The video has gone viral because of the wholesome reactions of the rider."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/india-vs-panama-football-friendly-bengaluru-traffic-logistics-performance-1-1-draw-3003893-2026-09-27",
+      "headline": "Panama coach blames Bengaluru traffic, poor logistics for 1-1 draw against IndiaPanama coach Thomas Christiansen pointed to Bengaluru's traffic, travel and limited preparation after his side's 1-1 draw with India, while also accepting responsibility for a transitional team that struggled to cope with the hosts' intensity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/tamil-nadu-pocso-case-r-veeramani-probe-bypoll-battle-media-restraint-order-3003828-2026-09-27",
+      "headline": "One heartless granite baron and many hearts of stone: The continuing agony of R Veeramani's child victimsHow allegations of child sexual abuse, media voyeurism, and suspected institutional complicity collided with electoral realpolitik."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/india-permanent-unsc-seat-russia-lavrov-backs-bid-western-expansion-3003869-2026-09-26",
@@ -206,58 +256,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/at-unga-jaishankar-says-governments-that-engage-in-cross-border-terrorism-must-be-called-out-3003863-2026-09-26",
-      "headline": "Serial practitioner of terrorism: Jaishankar's blunt message to Pak at UNExternal Affairs Minister S Jaishankar at the UNGA on Saturday reiterated India's zero-tolerance approach towards terrorism, asserting its right to defend itself against terror attacks. He also backed a two-state solution for West Asia and flagged challenges facing the Global South."
+      "url": "https://www.indiatoday.in/science/story/satellite-images-western-disturbance-monsoon-withdrawal-india-insat-3ds-weather-3003978-2026-09-27",
+      "headline": "Satellite images reveal dramatic weather change over India within daysINSAT-3DS satellite images showed a Western Disturbance spreading across northern India as the southwest monsoon retreated. The shift highlighted India's move towards the post-monsoon season, though local systems may still bring rain."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-27-events-archery-athletics-shooting-squash-medals-3003835-2026-09-26",
-      "headline": "Live: Manju Rani eyeing marathon race walk medal, archers in actionAsian Games Live, September 27: India faces a packed day at the Asian Games, with early medal opportunities in marathon race walk and dressage before Manu Bhaker leads the shooting action. Harjinder Kaur features in the weightlifting final, while Abhay Singh and Anahat Singh headline the squash finals. The evening brings a host of athletics medal events."
+      "url": "https://www.indiatoday.in/movies/celebrities/video/aishwarya-rai-bachchan-new-airport-look-fuels-paris-fashion-week-buzz-video-3004001-2026-09-27",
+      "headline": "Video: Aishwarya Rai's new airport look fuels Paris Fashion Week buzzAishwarya Rai made a rare appearance at Mumbai airport on Saturday, drawing attention with her new look. The sighting triggered social media speculation about a possible Paris Fashion Week visit, though she has not confirmed it."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/kerala/story/rahul-gandhi-gyanesh-kumar-jiji-thomson-bjp-ticket-row-3003736-2026-09-26",
-      "headline": "Ex-Keralam chief secy says Gyanesh Kumar offered him BJP ticket in 2019, Rahul reactsThe claim comes amid a row over reported objections by two Election Commissioners to decisions concerning the Special Intensive Revision (SIR) of electoral rolls."
+      "url": "https://www.indiatoday.in/cities/delhi/story/assam-woman-lawyer-assault-delhi-property-dispute-outsider-allegation-3003940-2026-09-27",
+      "headline": "Targeted as I'm an outsider: Assam woman lawyer alleges assault in DelhiA purported video of the incident has surfaced on social media, showing the woman in tears. In the video, the woman also claimed that she was assaulted in the presence of police personnel."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mig-21-retirement-what-happens-to-indias-retired-iaf-fighter-jets-the-last-salute-fighters-3003040-2026-09-26",
-      "headline": "MiG-21s retired from service a year ago. What is IAF doing with the jets?What happens to a fighter jet after its final sortie? For the MiG-21, there is no single answer. The jet that defined generations of Indian fighter pilots is slowly becoming a piece of history. Here, we tell you what happens next."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/uttar-pradesh-heavy-rain-kills-10-injures-17-63-districts-above-normal-rainfall-ptag-3003912-2026-09-27",
-      "headline": "Ganga Express Waterway: Akhilesh takes swipe at BJP as UP rains kill 10, injure 17Heavy rain and strong winds killed 10 people and injured 17 across Uttar Pradesh on Saturday. The widespread downpour damaged homes and crops, disrupted movement and kept flood-prone districts on high alert."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-china-tariffs-cut-30-billion-goods-xi-visit-ai-dialogue-3003927-2026-09-27",
-      "headline": "US, China agree tariff cuts on $30 billion goods, launch AI dialogueThe United States and China agreed to cut tariffs on $30 billion of goods and start formal AI talks during Xi Jinping's Washington visit. The deals extend their trade truce and add new channels on technology, diplomacy and foreign policy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/s-jaishankar-unga-speech-terrorism-global-south-4f-crisis-india-development-3003882-2026-09-26",
-      "headline": "Terrorism, global conflicts, 4F crisis, India's development story: Jaishankar at UNGAAt the UN General Assembly, S Jaishankar addressed terrorism, regional conflicts and Global South pressures. He coupled India's security position with calls for peace, accountability and development support."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/maharajganj-family-court-clash-video-husband-wife-hearing-police-case-3003603-2026-09-26",
-      "headline": "Video: Man pulls wife's hair, tries to choke her in UP court premises, gets slappedA viral video shows a physical clash between a couple and relatives at Maharajganj Family Court on September 24. Police registered a case against two accused and arrested both."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-badminton-scheduling-pv-sindhu-hs-prannoy-reaction-3003923-2026-09-27",
-      "headline": "Badminton at midnight: Shuttlers battle cruel scheduling, mediocre arrangementsAsian Games 2026: PV Sindhu's midnight match was the latest flashpoint in a gruelling badminton schedule at the Games. India's HS Prannoy called the event \"mediocre\" and raised concerns over recovery, travel and accommodation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/gyanesh-kumar-ecs-meet-amid-sir-dissent-row-issue-clarification-on-cabinet-secretary-letter-form-6-3003614-2026-09-26",
-      "headline": "Gyanesh Kumar, ECs meet amid SIR dissent row, issue point-by-point clarificationThis was the first meeting of CEC Gyanesh Kumar with Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi since reports emerged of their dissent over decisions related to the Special Intensive Revision (SIR) of electoral rolls."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-hindu-jeweller-niranjan-sutradhar-found-dead-in-floating-drum-3003697-2026-09-26",
-      "headline": "Hindu jeweller's body found in floating blue drum in Bangladesh, murder suspectedPolice recovered Niranjan Chandra Sutradhar's body from a floating drum near a Mymensingh sluice gate. Investigators say he may have been killed before the body was dumped, and no motive has been established."
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/ganga-expressway-crash-bjp-mla-chandrapal-singh-lodhi-injured-unnao-sonik-toll-plaza-waterlogging-3003918-2026-09-27",
+      "headline": "BJP MLA's SUV spins out of control, rams pole on UP highway; he survivesBJP MLA Chandrapal Singh Lodhi and another person were injured after their SUV crashed on the Ganga Expressway in UP's Bulandshahr. The accident came as heavy rain left parts of the expressway, including Unnao's Sonik toll plaza, badly waterlogged."
     },
     {
       "sentiment": "positive",
@@ -266,23 +281,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/acharya-pramod-krishnam-alleges-babbar-khalsa-death-threat-over-guru-gobind-singh-statue-3003921-2026-09-27",
-      "headline": "Acharya Pramod Krishnam alleges Babbar Khalsa threat over Kalki Dham constructionAcharya Pramod Krishnam said he received a threatening WhatsApp audio from a man claiming Babbar Khalsa links. He said the threat was tied to his plan to install Guru Gobind Singh's statue at Kalki Dham."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jaishankar-unga-commercial-ships-seafarers-international-waterways-unacceptable-3003866-2026-09-26",
-      "headline": "Targeting commercial ships, seafarers unacceptable: Jaishankar at UNGAAt the UN General Assembly, S Jaishankar said targeting commercial ships and seafarers in international waters was unacceptable. He said widening conflicts were endangering civilians, trade, energy supplies and prospects for peace."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/betul-student-death-pratiksha-verma-collapses-at-ganesh-immersion-procession-3003922-2026-09-27",
-      "headline": "17-year-old student dies at Ganesh procession in MP, family alleges loud DJ sound17-year-old BSc student died after collapsing during a Ganesh immersion procession at JH College in Madhya Pradesh's Betul. Her family alleged loud DJ sound triggered her condition. Police said she had a childhood heart condition and the postmortem will establish the exact cause of death."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/dr-aadarsh-mishras-research-journey-from-lucknow-to-oxford-and-royal-society-fellowship-3003709-2026-09-26",
-      "headline": "23 papers by 19, Oxford in his 20s: How Aadarsh Mishra built a life in researchDr Aadarsh Mishra went from a curious schoolboy in Lucknow to research in India, Cardiff University and Oxford. His journey included financial struggles, losing his father, working part-time in the UK and health challenges. Now a Royal Asiatic Society Fellow, he hopes his research can eventually help patients and improve healthcare."
+      "url": "https://www.indiatoday.in/india/story/at-unga-jaishankar-says-governments-that-engage-in-cross-border-terrorism-must-be-called-out-3003863-2026-09-26",
+      "headline": "Serial practitioner of terrorism: S Jaishankar tears into Pakistan at UNExternal Affairs Minister S Jaishankar at the UNGA reiterated India's zero tolerance approach towards terrorism, asserting its right to defend itself against terror attacks. He also backed a two-state solution for West Asia and flagged challenges facing the Global South."
     },
     {
       "sentiment": "positive",
@@ -291,8 +291,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/india-us-ties-us-becomes-largest-lpg-exporter-to-india-ptag-3003775-2026-09-26",
-      "headline": "US becomes top LPG supplier as India-US ties widen across sectorsA senior US official said India-US ties have widened across energy, defence and diplomacy. The remarks signal Washington's growing focus on India and South Asia beyond crisis-driven engagement."
+      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-pg-death-woman-found-hanging-mother-accuses-live-in-partner-3003762-2026-09-26",
+      "headline": "Woman, 22, found hanging in Gurugram PG, mother accuses live-in partner of murderA 22-year-old woman was found hanging at a Gurugram PG, and her mother accused her live-in partner of murder. Police said the case appeared to be a suicide at first glance but are investigating the family's complaint and post-mortem findings."
     },
     {
       "sentiment": "positive",
@@ -301,35 +301,40 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/surat-railway-station-woman-gives-birth-inside-traffic-police-chowki-3003880-2026-09-26",
-      "headline": "Sudden labour pains, baby born inside traffic police chowki outside Surat stationA pregnant woman travelling with her family went into sudden labour outside Surat Railway Station and delivered a baby inside a traffic police chowki. The unexpected birth prompted traffic personnel and medical staff to step in before mother and child were taken to hospital."
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-karthik-unnikrishnan-triple-jump-destiny-sixth-place-finish-3003815-2026-09-27",
+      "headline": "In a battle with destiny: At 33, fate beats Karthik Unnikrishnan at Asian GamesAt 33, Karthik Unnikrishnan finally made his Asian Games debut, only to see rain, injury, and another difficult day on the runway get in his way. Here's the story of how an athlete's life is shaped when destiny refuses to lose."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-east-coast-noreaster-power-outages-flight-cancellations-emergencies-3003909-2026-09-27",
-      "headline": "400+ flights cancelled as powerful nor'easter hits US East CoastA powerful nor'easter swept the US East Coast, cutting power and disrupting flights. Emergency declarations and weather warnings signalled further flooding, rain and strong winds."
+      "url": "https://www.indiatoday.in/india/kerala/story/rahul-gandhi-gyanesh-kumar-jiji-thomson-bjp-ticket-row-3003736-2026-09-26",
+      "headline": "Ex-Keralam chief secy says Gyanesh Kumar offered him BJP ticket in 2019, Rahul reactsThe claim comes amid a row over reported objections by two Election Commissioners to decisions concerning the Special Intensive Revision (SIR) of electoral rolls."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/maharajganj-family-court-clash-video-husband-wife-hearing-police-case-3003603-2026-09-26",
+      "headline": "Video: Man pulls wife's hair, tries to choke her in UP court premises, gets slappedA viral video shows a physical clash between a couple and relatives at Maharajganj Family Court on September 24. Police registered a case against two accused and arrested both."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/election-commission-says-nationwide-sir-order-had-unanimous-approval-of-all-three-commissioners-3003699-2026-09-26",
-      "headline": "EC says nationwide SIR order had unanimous approval of all 3 commissionersIn a statement approved by the full Commission, the EC also said the changes made to Form 6, used for inclusion of names in the voters' list, had been upheld by the Supreme Court."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/captain-amarinder-singh-bjp-punjab-polls-party-ignores-his-advice-3003309-2026-09-26",
-      "headline": "BJP doesn't consult me: Capt Amarinder Singh on why he's upset with his partySpeaking to Aaj Tak, India Today's sister channel, the two-time Punjab Chief Minister said some BJP office-bearers handling the state's affairs had not even been in state politics for a year. Despite this, he said, the party does not consider his opinion even though he has observed Punjab and its affairs for nearly 60 years."
+      "url": "https://www.indiatoday.in/science/story/imd-weather-forecast-september-uttarakhand-heavy-rain-thunderstorm-delhi-ncr-3003542-2026-09-26",
+      "headline": "More rain coming: Delhi-NCR, Uttarakhand, and UP to get drenched todayHeavy rain and thunderstorms are expected across parts of north India on Sunday, with Uttarakhand facing the most intense spell. Read latest forecast here."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-karthik-unnikrishnan-triple-jump-destiny-sixth-place-finish-3003815-2026-09-27",
+      "headline": "In a battle with destiny: At 33, fate beats Karthik Unnikrishnan at Asian Games At 33, Karthik Unnikrishnan finally made his Asian Games debut, only to see rain, injury, and another difficult day on the runway get in his way. Here's the story of how an athlete's life is shaped when destiny refuses to lose."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/india-vs-panama-football-friendly-bengaluru-traffic-logistics-performance-1-1-draw-3003893-2026-09-27",
-      "headline": "2 hours in traffic: Christiansen admits Bengaluru travel, logistics affected Panama against India Panama coach Thomas Christiansen pointed to Bengaluru's traffic, travel and limited preparation after his side's 1-1 draw with India, while also accepting responsibility for a transitional team that struggled to cope with the hosts' intensity."
+      "headline": "Panama coach blames Bengaluru traffic, poor logistics for 1-1 draw against India Panama coach Thomas Christiansen pointed to Bengaluru's traffic, travel and limited preparation after his side's 1-1 draw with India, while also accepting responsibility for a transitional team that struggled to cope with the hosts' intensity."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-27-events-archery-athletics-shooting-squash-medals-3003835-2026-09-26",
-      "headline": "Live: Manju Rani eyeing marathon race walk medal, archers in action Asian Games Live, September 27: India faces a packed day at the Asian Games, with early medal opportunities in marathon race walk and dressage before Manu Bhaker leads the shooting action. Harjinder Kaur features in the weightlifting final, while Abhay Singh and Anahat Singh headline the squash finals. The evening brings a host of athletics medal events."
+      "headline": "Live: Sindhu loses, India finish with 0 badminton medals in individual events Asian Games Live, September 27: India's badminton campaign ends at the Asian Games 2026. PV Sindhu loses to Chen Yu Fei on a day where India lost 4 quarter-final matches. Later in the day, Anahat Singh and Abhay Singh are playing their individual squash finals. Stay tuned."
     },
     {
       "sentiment": "positive",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-india-athletics-anju-bobby-george-jyothi-yarraji-praveen-chithravel-tajinder-3003760-2026-09-26",
-      "headline": "3 medals won, but Anju Bobby George rues missed chances on mixed athletics day India won three athletics medals on Saturday, but injuries to Jyothi Yarraji and Praveen Chithravel, along with near misses for Vishal TK and Parul Chaudhary, made it a mixed day."
+      "headline": "3 medals won, but Anju Bobby George rues missed chances on mixed athletics dayIndia won three athletics medals on Saturday, but injuries to Jyothi Yarraji and Praveen Chithravel, along with near misses for Vishal TK and Parul Chaudhary, made it a mixed day."
     },
     {
       "sentiment": "positive",
@@ -470,11 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-injury-miss-new-zealand-series-fresh-shin-injury-3003252-2026-09-25",
       "headline": "Hardik Pandya out of New Zealand series due to fresh injuryHardik Pandya has suffered a fresh injury to his right shin and is set to miss the white-ball tour of New Zealand, extending his absence from the Indian team into its fifth month. The all-rounder has endured multiple setbacks in the recent months."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/suruchi-singh-kamaljeet-bas-mujhe-apne-game-pe-focus-karna-hai-ytvd-3003219-2026-09-25",
-      "headline": "Suruchi Singh & Kamaljeet: 'Bas Mujhe Apne Game Pe Focus Karna Hai'Indian shooters Suruchi Singh and Kamaljeet spoke exclusively after winning India's first shooting gold medal at the Asian Games in the 10-meter mixed air pistol event. Discussing their mindset during the final, Suruchi shared, \"Bas mujhe apne game pe focus karna hai,\" while Kamaljeet explained his drive to deliver his personal best. Kamaljeet also reflected on his sporting transition, revealing that he pursued athletics during childhood but turned to shooting following an injury, which later enabled him to enter the Indian Army through the sports quota."
     }
   ],
   "education": [
@@ -569,7 +569,7 @@
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
