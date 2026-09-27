@@ -1,6 +1,11 @@
 {
   "business": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/bank-strike-deferred-after-meeting-between-bank-body-and-unions-tonight-3004405-2026-09-27",
+      "headline": "3-day bank strike deferred after talks, panel to examine all Saturdays as holidaysThe joint committee will consider declaring the remaining Saturdays bank holidays, examine alternatives and consult stakeholders, including customers."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/why-are-motor-insurance-commissions-so-high-irdai-wants-changes-3003060-2026-09-26",
       "headline": "Why are motor insurance commissions so high? IRDAI wants changesMotor insurance may be easy to sell, but the commissions involved have caught IRDAI's attention. The regulator now wants more transparency and choice for customers. Is the way you buy insurance about to change?"
@@ -94,14 +99,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/market/story/nse-share-price-opening-at-rs-1800-on-bse-debut-stock-rise-5-perent-3001723-2026-09-24",
       "headline": "NSE shares jump 5% after listing at Rs 1,800NSE listed at Rs 1,800 on the BSE and climbed to Rs 1,878 in debut trade. The listing followed a 5.71-times-subscribed IPO and put investor focus on valuation and trading-driven earnings."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/why-is-market-down-sensex-nifty-fall-crash-financial-stocks-decline-crude-oil-iran-us-tensions-3001696-2026-09-24",
-      "headline": "Sensex crashed over 1,200 points: Why stock market fell today?The Sensex closed at 73,580.54, down 1,247.71 points or 1.67%. The index had opened at 74,272.40. The Nifty 50 ended at 23,063.10, down 383.70 points or 1.64%, after opening at 23,221.80."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/causing-unnecessary-confusion-dulquer-salmaan-calls-out-fake-x-account-3004383-2026-09-28",
+      "headline": "Causing unnecessary confusion: Dulquer Salmaan calls out fake X account Actor Dulquer Salmaan warned fans against an impostor account operating under his name on X, urging followers not to fall for the profile's activity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/anurag-kashyap-slams-kolkata-film-institute-violence-srfti-clash-stole-votes-for-this-in-bengal-3004402-2026-09-27",
+      "headline": "Stole votes for this in Bengal: Anurag Kashyap slams Kolkata film institute violence Reacting to reported campus violence at Kolkata's Satyajit Ray Film & Television Institute, filmmaker Anurag Kashyap shared the student union's official statement. He condemned alleged physical assaults on students and linked the confrontation to political criticism in West Bengal."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/daayra-prithviraj-sukumaran-on-films-on-violence-against-women-crime-to-assume-audience-isnt-ready-3004307-2026-09-27",
@@ -186,28 +196,23 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/parineeti-chopra-recalls-sobbing-for-three-hours-after-leaving-her-baby-for-work-mom-guilt-exclusive-3003721-2026-09-26",
       "headline": "Parineeti Chopra recalls sobbing for three hours after leaving her baby for work Actor Parineeti Chopra has recalled sobbing for three hours the first time she left her baby to return to work. In an exclusive interview with India Today, she said motherhood has deepened her understanding of guilt, social pressure and the emotions in Shaque: Trust No One."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ranbir-kapoor-ramayana-mumbai-event-delayed-by-5-hours-media-told-jana-hai-toh-jao-3003679-2026-09-26",
-      "headline": "Ramayana Mumbai event delayed by 4 hours, media told 'jana hai toh chale jao' Media representatives staged a walkout at actor Ranbir Kapoor's Ramayana event in Mumbai after a four-hour delay caused by guest MrBeast missing a private flight."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/no-big-names-showed-up-raza-murad-questions-low-turnout-at-mushtaq-khans-funeral-3003600-2026-09-26",
-      "headline": "No big names showed up: Raza Murad questions low turnout at Mushtaq Khan's funeral Veteran actor Raza Murad expressed disappointment over film industry stars failing to attend the funeral of late actor Mushtaq Khan. Highlighting that \"no big face\" came to offer a final salute, Murad added that fame and wealth are fleeting."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/students-protesting-outside-lovely-professional-university-clash-with-police-vehicles-set-on-fire-3004320-2026-09-27",
-      "headline": "Stones thrown, police vehicles torched as LPU protest over rape turns violent againStudents protesting an alleged sexual assault at Punjab's LPU clashed with police and set vehicles on fire. Police have filed a rape case and formed an SIT; the university denies the claim."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/bank-strike-deferred-after-meeting-between-bank-body-and-unions-tonight-3004405-2026-09-27",
+      "headline": "3-day bank strike deferred after talks, panel to examine all Saturdays as holidaysThe joint committee will consider declaring the remaining Saturdays bank holidays, examine alternatives and consult stakeholders, including customers."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-15000-odi-runs-india-vs-west-indies-sachin-tendulkar-fastest-3004326-2026-09-27",
       "headline": "Virat Kohli completes 15,000 ODI runs, breaks Sachin Tendulkar's recordVirat Kohli has become only the second batter to reach 15,000 ODI runs, getting there 74 innings faster than Sachin Tendulkar. He reached the landmark in 46 balls against West Indies in Thiruvananthapuram."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/students-protesting-outside-lovely-professional-university-clash-with-police-vehicles-set-on-fire-3004320-2026-09-27",
+      "headline": "Stones thrown, police vehicles torched as LPU protest over rape turns violent againStudents protesting an alleged sexual assault at Punjab's LPU clashed with police and set vehicles on fire. Police have filed a rape case and formed an SIT; the university denies the claim."
     },
     {
       "sentiment": "negative",
@@ -216,18 +221,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/humayun-kabir-suvendu-adhikari-remark-rejinagar-bypoll-row-3004228-2026-09-27",
-      "headline": "May Allah book his ticket: Humayun Kabir wishes Suvendu Adhikari ahead of bypollAJUP founder Humayun Kabir sparked a row by saying he would pray for Chief Minister Suvendu Adhikari's early departure ahead of the Rejinagar bypoll. The BJP and Health Minister Shardwat Mukhopadhyay condemned the comment, turning it into a fresh campaign flashpoint."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vinod-kambli-health-update-thane-care-centre-treatment-video-3004056-2026-09-27",
       "headline": "Vinod Kambli struggles to speak coherently in video from elderly care centerVinod Kambli said he is undergoing treatment at a Thane elderly care centre and praised its facilities. His latest video reassured fans after months of concern over his recurring health troubles."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-live-score-1st-odi-rohit-sharma-virat-kohli-thiruvananthapuram-3004034-2026-09-27",
-      "headline": "1st ODI live: Virat Kohli, Shubman Gill power India to 8-wicket win, 1-0 series leadIndia (IND) vs West Indies (WI) live score, 1st ODI in Thiruvananthapuram: Virat Kohli's unbeaten 139 and Shubman Gill's 110 powered India to a comprehensive 8-wicket win in the first ODI. With the win, they also took a 1-0 lead in the 3-match series."
+      "url": "https://www.indiatoday.in/world/story/us-president-un-envoy-mike-waltz-explains-why-trump-rejected-fresh-iran-truce-proposal-3004440-2026-09-28",
+      "headline": "Why Trump rejected fresh truce proposal by Iran? His UN envoy explainsDonald Trump rejected Iran's latest proposal after Tehran sought sanctions relief and other concessions before talks. Even so, both sides said diplomacy remains possible as mediators push for another round."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/faridabad-borewell-rescue-girl-trapped-in-sihi-village-ndrf-joins-operation-3004419-2026-09-28",
+      "headline": "3-year-old girl falls into open borewell in Haryana's Faridabad, rescue underwayA three-year-old girl fell into an open borewell in Faridabad's Sihi village on Sunday, setting off a rescue operation. Police, fire brigade and NDRF teams supplied oxygen and dug around the shaft as the effort stretched for hours."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/humayun-kabir-suvendu-adhikari-remark-rejinagar-bypoll-row-3004228-2026-09-27",
+      "headline": "May Allah book his ticket: Humayun Kabir wishes Suvendu Adhikari ahead of bypollAJUP founder Humayun Kabir sparked a row by saying he would pray for Chief Minister Suvendu Adhikari's early departure ahead of the Rejinagar bypoll. The BJP and Health Minister Shardwat Mukhopadhyay condemned the comment, turning it into a fresh campaign flashpoint."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/nitin-gupta-iit-jee-air-1-returned-india-mosquito-brain-research-iit-kanpur-3004098-2026-09-27",
+      "headline": "JEE AIR 1 returned to IIT Kanpur inspired by Swades, now studies brain of a mosquitoNitin Gupta, IIT-JEE 2000 AIR 1, returned to IIT Kanpur in 2014 after training in the US and shifted from computer science to neuroscience. His work now uses insect brains and digital mental health tools to probe how nervous systems turn information into behaviour."
     },
     {
       "sentiment": "positive",
@@ -240,24 +255,9 @@
       "headline": "An SC community that doesn't want to be a Scheduled Caste anymoreIn India, which wants to be counted among developed nations, there is a rush among communities to be counted as backwards, because of caste-based reservation benefits. A post on X after the IIT Bombay suicide sent me researching about Devendrakula Vellalar, an SC community in Tamil Nadu that is demanding it be removed from the Scheduled Caste list. Here's what I found out about the unique demand of the DKV."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/nitin-gupta-iit-jee-air-1-returned-india-mosquito-brain-research-iit-kanpur-3004098-2026-09-27",
-      "headline": "JEE AIR 1 returned to IIT Kanpur inspired by Swades, now studies brain of a mosquitoNitin Gupta, IIT-JEE 2000 AIR 1, returned to IIT Kanpur in 2014 after training in the US and shifted from computer science to neuroscience. His work now uses insect brains and digital mental health tools to probe how nervous systems turn information into behaviour."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/indigo-guwahati-bengaluru-flight-suffers-tail-strike-during-second-landing-approach-3004359-2026-09-27",
-      "headline": "IndiGo flight suffers tail strike during landing in Bengaluru, aircraft groundedAn IndiGo flight from Guwahati suffered a tail strike during its second landing approach at Bengaluru airport. The aircraft landed safely, all passengers disembarked, and an alternate aircraft was arranged for the Bengaluru-Coimbatore leg."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/111-mps-mlas-switched-parties-in-4-years-bjp-got-29-npf-32-ncpi-tmc-says-adr-itspc-3002654-2026-09-27",
-      "headline": "111 sitting MPs, MLAs switched parties in 4 years, 26% of them joined BJP: ADRBetween 2022 and 2026, 111 sitting MPs and MLAs changed the parties they were elected from. The BJP took in 26% of them, second only to the Naga People's Front, revealed an analysis by the Association for Democratic Reforms (ADR)."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/cornell-university-lawsuit-ex-student-alleges-drugging-and-rape-by-chi-phi-members-3004042-2026-09-27",
-      "headline": "Drugged and raped by 7 'frat bros' for hours: Ex-student sues Cornell UniversityA former Cornell student has sued the university and seven Chi Phi members, alleging she was drugged and raped at the fraternity house in October 2024. Her attorney said only two of the seven accused were expelled, while others received lesser punishments, including suspensions and essay-writing."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/pakistan-azerbaijani-woman-on-business-trip-allegedly-drugged-gang-raped-in-lahore-3004438-2026-09-28",
+      "headline": "Azerbaijani woman on business trip allegedly drugged, gang-raped in LahoreA 20-year-old Azerbaijani woman has alleged that three men assaulted her in a Lahore flat after taking her from a DHA cafe. Police have identified the main accused, recovered the suspected vehicle and launched raids."
     },
     {
       "sentiment": "positive",
@@ -266,18 +266,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ambala-building-collapse-kills-2-5-hospitalised-15-20-feared-trapped-as-ndrf-sdrf-lead-rescue-efforts-3004312-2026-09-27",
-      "headline": "4 killed as 3-storey under-construction building collapses in Haryana, 13 rescuedA three-storey under-construction building collapsed in a Haryana village, killing four people and injuring several others. Rescue teams are searching the debris as more people are feared trapped, though the exact number has not been confirmed yet."
+      "url": "https://www.indiatoday.in/india/story/111-mps-mlas-switched-parties-in-4-years-bjp-got-29-npf-32-ncpi-tmc-says-adr-itspc-3002654-2026-09-27",
+      "headline": "111 sitting MPs, MLAs switched parties in 4 years, 26% of them joined BJP: ADRBetween 2022 and 2026, 111 sitting MPs and MLAs changed the parties they were elected from. The BJP took in 26% of them, second only to the Naga People's Front, revealed an analysis by the Association for Democratic Reforms (ADR)."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-september-28-schedule-manu-bhaker-avinash-sable-india-vs-afghanistan-cricket-3004400-2026-09-27",
+      "headline": "September 28 schedule: Manu Bhaker, Avinash Sable and cricket in focusManu Bhaker gets another chance after a frustrating start, Avinash Sable begins his title defence and India's men face Afghanistan in the cricket quarter-final. After a mixed September 27, another packed day awaits the Indian contingent."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mammootty-targeted-over-tilak-actor-harisree-yousuf-calls-critic-frog-in-a-well-3004277-2026-09-27",
-      "headline": "Mammootty criticised over tilak, Malayalam actor Harisree Yousuf slams criticMalayalam actor-comedian Harisree Yousuf defended veteran actor Mammootty after a social media user objected to a tilak applied during the actor's National Awards visit to Gujarat. Addressing the backlash, Yousuf urged critics to stop viewing traditional hospitality through a narrow religious lens."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/guwahati/story/gauhati-university-student-death-police-probe-asif-ali-suicide-claim-azara-3004344-2026-09-27",
-      "headline": "We warned about their relation: Accused's parents seek justice for Guwahati studentA Gauhati University student was found unconscious at an Azara homestay and later died at hospital. Police have arrested Asif Ali but say his suicide claim will be tested against evidence."
+      "url": "https://www.indiatoday.in/india/story/indigo-guwahati-bengaluru-flight-suffers-tail-strike-during-second-landing-approach-3004359-2026-09-27",
+      "headline": "IndiGo flight suffers tail strike during landing in Bengaluru, aircraft groundedAn IndiGo flight from Guwahati suffered a tail strike during its second landing approach at Bengaluru airport. The aircraft landed safely, all passengers disembarked, and an alternate aircraft was arranged for the Bengaluru-Coimbatore leg."
     },
     {
       "sentiment": "positive",
@@ -291,13 +291,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-day-8-results-india-athletics-medals-squash-badminton-squash-3004321-2026-09-27",
-      "headline": "Day 8: Anahat Singh wins historic silver, athletics stars shine in NagoyaIndia enjoyed a medal-rich day at the Asian Games, with athletics producing five medals and squash adding two silvers. However, badminton endured a disappointing exit without an individual medal for the first time in 12 years, while Indian shooters remained in contention across key qualification events."
+      "url": "https://www.indiatoday.in/world/us-news/story/cornell-university-lawsuit-ex-student-alleges-drugging-and-rape-by-chi-phi-members-3004042-2026-09-27",
+      "headline": "Drugged and raped by 7 'frat bros' for hours: Ex-student sues Cornell UniversityA former Cornell student has sued the university and seven Chi Phi members, alleging she was drugged and raped at the fraternity house in October 2024. Her attorney said only two of the seven accused were expelled, while others received lesser punishments, including suspensions and essay-writing."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/vijay-tvk-minister-aadhav-arjuna-violated-mcc-by-referring-to-veeramani-pocso-case-alleges-dmk-mp-3003996-2026-09-27",
-      "headline": "DMK MP seeks EC action against Vijay, TVK minister over Pocso case remarksJ Constandine Ravindran has alleged that CM C Joseph Vijay and his minister, Aadhav Arjuna, repeatedly made mention of the R Veeramani Pocso case in 'complete disregard' of a Madras High Court order during an election rally."
+      "url": "https://www.indiatoday.in/india/story/ambala-building-collapse-kills-2-5-hospitalised-15-20-feared-trapped-as-ndrf-sdrf-lead-rescue-efforts-3004312-2026-09-27",
+      "headline": "4 killed as 3-storey under-construction building collapses in Haryana, 13 rescuedA three-storey under-construction building collapsed in a Haryana village, killing four people and injuring several others. Rescue teams are searching the debris as more people are feared trapped, though the exact number has not been confirmed yet."
     },
     {
       "sentiment": "positive",
@@ -306,13 +306,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/ahmedabad/story/ahmedabad-man-accuses-wife-in-laws-of-tantric-rituals-extortion-case-filed-against-6-3004354-2026-09-27",
-      "headline": "Ahmedabad man accuses wife, in-laws of tantric rituals, extorting money; case against 6A 26-year-old man in Ahmedabad has accused his wife, in-laws and three others of harassment, extortion and tantric rituals. Police have booked six people and are investigating claims linked to the marriage and alleged threats."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mammootty-targeted-over-tilak-actor-harisree-yousuf-calls-critic-frog-in-a-well-3004277-2026-09-27",
+      "headline": "Mammootty criticised over tilak, Malayalam actor Harisree Yousuf slams criticMalayalam actor-comedian Harisree Yousuf defended veteran actor Mammootty after a social media user objected to a tilak applied during the actor's National Awards visit to Gujarat. Addressing the backlash, Yousuf urged critics to stop viewing traditional hospitality through a narrow religious lens."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/sonam-wangchuk-backs-october-2-protest-cec-accountability-election-commission-row-ptag-3004106-2026-09-27",
-      "headline": "Sonam Wangchuk backs CJP's October 2 protest seeking Gyanesh Kumar accountabilitySonam Wangchuk has backed the Cockroach Janta Party's October 2 protest seeking accountability from the Chief Election Commissioner. His support comes amid a widening row over the Election Commission's handling of electoral roll revision and voter notices."
+      "url": "https://www.indiatoday.in/cities/guwahati/story/gauhati-university-student-death-police-probe-asif-ali-suicide-claim-azara-3004344-2026-09-27",
+      "headline": "We warned about their relation: Accused's parents seek justice for Guwahati studentA Gauhati University student was found unconscious at an Azara homestay and later died at hospital. Police have arrested Asif Ali but say his suicide claim will be tested against evidence."
     },
     {
       "sentiment": "positive",
@@ -321,6 +321,31 @@
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-lovlina-borgohain-gold-hunt-cwg-silver-journey-exclusive-3004411-2026-09-28",
+      "headline": "Lovlina's next fight is for Asian Games gold, but the journey matters more Lovlina Borgohain has unfinished business at the Asian Games. After a difficult phase following the Paris Olympics and a silver medal in Glasgow, the Tokyo Olympic bronze medallist is chasing gold in Nagoya, this time in the 75kg category"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-139-india-vs-west-indies-1st-odi-india-stat-pack-records-3004418-2026-09-28",
+      "headline": "Virat Kohli equals Sunil Gavaskar's historic record with 55th ODI century: Stat Pack Virat Kohli's unbeaten 139 powered India to an eight-wicket win over the West Indies in the first ODI. His 151-run partnership with Shubman Gill set up a dominant chase as India took a 1-0 lead in the series."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-asian-games-2026-cricket-quarter-final-live-streaming-3004412-2026-09-27",
+      "headline": "India vs Afghanistan: When and where to watch Asian Games cricket quarterfinal India begin their Asian Games 2026 men's cricket campaign in the quarter-finals against Afghanistan as they look to defend their gold medal. Afghanistan reached the last eight as Group A runners-up after beating Japan, losing to Nepal and benefiting from the Nepal-Japan washout."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-september-28-schedule-manu-bhaker-avinash-sable-india-vs-afghanistan-cricket-3004400-2026-09-27",
+      "headline": "September 28 schedule: Manu Bhaker, Avinash Sable and cricket in focus Manu Bhaker gets another chance after a frustrating start, Avinash Sable begins his title defence and India's men face Afghanistan in the cricket quarter-final. After a mixed September 27, another packed day awaits the Indian contingent."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-india-vs-west-indies-1st-odi-reaction-thiruvananthapuram-3004392-2026-09-27",
+      "headline": "After 55 ODI centuries, Virat Kohli embraces challenge of unlocking his new version Virat Kohli marked his return to ODI cricket with an unbeaten 139 against West Indies, reaching his 55th ODI century and 15,000 runs. With the 2027 ODI World Cup set to be his last, Kohli is embracing the challenge of raising his intensity and unlocking a new version of his game."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-india-vs-west-indies-thiruvananthapuram-1st-odi-match-report-shubman-gill-3004369-2026-09-27",
@@ -354,22 +379,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-vs-afghanistan-cricket-shreyas-iyer-embraces-quarter-final-pressure-3004167-2026-09-27",
-      "headline": "Shreyas Iyer welcomes pressure as India face Afghanistan in quarterfinal Shreyas Iyer said India would embrace expectations ahead of the Asian Games quarter-final against Afghanistan despite a rain-hit build-up. His remarks underlined the team's focus on adapting quickly and refusing to use the weather as an excuse."
+      "headline": "Shreyas Iyer welcomes pressure as India face Afghanistan in quarterfinalShreyas Iyer said India would embrace expectations ahead of the Asian Games quarter-final against Afghanistan despite a rain-hit build-up. His remarks underlined the team's focus on adapting quickly and refusing to use the weather as an excuse."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-abhay-singh-squash-silver-cm-vijay-reward-3004130-2026-09-27",
-      "headline": "CM Vijay announces Rs 50 lakh for Abhay Singh after Asian Games silver Tamil Nadu CM C Joseph Vijay congratulated Abhay Singh after his men's singles squash silver at the 2026 Asian Games and announced a Rs 50 lakh cash incentive. Abhay joins G Kamalini, Vithya Ramraj, Vishal T K, Joshna Chinappa and Velavan Senthilkumar among Tamil Nadu athletes rewarded for their Asiad performances."
+      "headline": "CM Vijay announces Rs 50 lakh for Abhay Singh after Asian Games silverTamil Nadu CM C Joseph Vijay congratulated Abhay Singh after his men's singles squash silver at the 2026 Asian Games and announced a Rs 50 lakh cash incentive. Abhay joins G Kamalini, Vithya Ramraj, Vishal T K, Joshna Chinappa and Velavan Senthilkumar among Tamil Nadu athletes rewarded for their Asiad performances."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vinod-kambli-health-update-thane-care-centre-treatment-video-3004056-2026-09-27",
-      "headline": "Vinod Kambli struggles to speak coherently in video from elderly care center Vinod Kambli said he is undergoing treatment at a Thane elderly care centre and praised its facilities. His latest video reassured fans after months of concern over his recurring health troubles."
+      "headline": "Vinod Kambli struggles to speak coherently in video from elderly care centerVinod Kambli said he is undergoing treatment at a Thane elderly care centre and praised its facilities. His latest video reassured fans after months of concern over his recurring health troubles."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-live-score-1st-odi-rohit-sharma-virat-kohli-thiruvananthapuram-3004034-2026-09-27",
-      "headline": "1st ODI live: Virat Kohli, Shubman Gill power India to 8-wicket win, 1-0 series lead India (IND) vs West Indies (WI) live score, 1st ODI in Thiruvananthapuram: Virat Kohli's unbeaten 139 and Shubman Gill's 110 powered India to a comprehensive 8-wicket win in the first ODI. With the win, they also took a 1-0 lead in the 3-match series."
+      "headline": "1st ODI Highlights: Virat Kohli, Shubman Gill power India to 8-wicket win, 1-0 series leadIndia (IND) vs West Indies (WI) Highlights, 1st ODI in Thiruvananthapuram: Virat Kohli's unbeaten 139 and Shubman Gill's 110 powered India to a comprehensive 8-wicket win in the first ODI. With the win, they also took a 1-0 lead in the 3-match series."
     },
     {
       "sentiment": "positive",
@@ -445,31 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-mens-cricket-team-bullet-train-nagoya-quarter-final-3003728-2026-09-26",
       "headline": "India men's team takes bullet train to Nagoya, arrives in style for Asian GamesThe Indian men's cricket team arrived in Nagoya in style on Saturday, taking Japan's famous bullet train from Tokyo as they stepped up preparations for their Asian Games 2026 campaign."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-prachi-choudhary-wins-400m-bronze-photo-with-salwa-naser-3003694-2026-09-26",
-      "headline": "Prachi wins maiden 400m bronze, poses with superstar Salwa NaserIndia's Prachi Choudhary won her maiden individual Asian Games medal on Saturday, clocking 53.21 seconds for bronze in the women's 400m final before sharing a frame with Bahrain's Olympic medallist Salwa Naser, who won gold in a Games-record 49.20 seconds."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bcci-muthoot-fincorp-title-sponsor-india-home-cricket-march-2028-3003692-2026-09-26",
-      "headline": "BCCI announces Muthoot FinCorp as title sponsor in deal until March 2028Muthoot FinCorp has been named title sponsor for India home cricket until March 2028. The deal covers international matches, domestic tournaments and age-group teams across the BCCI calendar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/tajinderpal-toor-misses-gold-hat-trick-wins-shot-put-silver-asian-games-3003667-2026-09-26",
-      "headline": "Tajinderpal Toor misses historic hat-trick, finishes with silver in men's shot putTajinderpal Singh Toor's bid for a historic hat-trick of Asian Games gold medals ended with a silver as the Indian shot putter battled wet conditions in the men's final on Saturday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/india-beat-iran-39-35-to-win-mens-kabaddi-gold-at-asian-games-2026-complete-double-ytvd-3003590-2026-09-26",
-      "headline": "India Beat Iran 39-35 To Win Men's Kabaddi Gold At Asian Games 2026, Complete DoubleThe Indian men's kabaddi team clinched the gold medal at the Asian Games 2026 after defeating Iran 39-35 in the final, completing a golden double alongside the Indian women's team. India trailed 17-18 at the end of the first half before collecting their composure in the second half, overturning the deficit by exploiting Iran's weaknesses and holding onto the lead. The victory marks India's fourth gold in the last five editions of the Asian Games, taking the country's total gold medal tally to four."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/wi-vs-ind-sitanshu-kotak-rohit-gill-yashasvi-jaiswal-india-odi-openers-3003561-2026-09-26",
-      "headline": "Rohit-Gill to open for India, batting coach urges Jaiswal to keep working hardBatting coach Sitanshu Kotak hinted that Rohit Sharma and Shubman Gill remain India's first-choice opening pair, but insisted that Yashasvi Jaiswal should not see the decision as \"unfair\" treatment."
     }
   ],
   "education": [
