@@ -2,6 +2,56 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/sensex-ends-over-1100-points-lower-nifty-below-23000-reliance-hdfc-bank-sbi-among-top-losers-3004788-2026-09-28",
+      "headline": "Sensex ends over 1,100 points lower, Nifty below 23,000; Reliance, HDFC Bank, SBI among top losersSensex ends over 1,100 points lower, Nifty below 23,000; Reliance, HDFC Bank, SBI among top losers"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/why-china-left-us-soybeans-out-of-its-latest-tariff-cut-list-3004586-2026-09-28",
+      "headline": "Why China left US soybeans out of its latest tariff cut listChina's commerce ministry issued a list of products that will get tariff cuts on Monday. It includes corn, wheat, sorghum, vegetable oils and meals, meat, dairy products and other agricultural goods. US soybeans, however, are not on the list."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/upi-mdr-charge-legal-basis-who-is-earning-supreme-court-asks-government-rbi-explain-3004649-2026-09-28",
+      "headline": "On what legal basis, who earns? SC asks government to explain UPI MDR chargeThe court asked the authorities to explain the legal basis for charging MDR on UPI transactions. It also sought clarity on the role of the RBI and NPCI under the new framework."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-tumbles-1000-points-why-markets-are-falling-despite-strong-growth-3004638-2026-09-28",
+      "headline": "Booming economy, bleeding markets: Why strong growth isn't rewarding investorsIt's not been a great year for investors on Dalal Street, despite India's strong economic growth. So why has the market remained on a losing run for so long? We explain why GDP growth alone has not been enough to arrest the bloodbath on Dalal Street."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epf-wage-ceiling-raised-to-rs-25000-why-new-wage-rules-matter-3004606-2026-09-28",
+      "headline": "EPF wage ceiling raised to Rs 25,000: Why new wage rules matterThe government has raised the EPF wage ceiling from Rs 15,000 to Rs 25,000 a month, bringing more workers under mandatory coverage. But the impact goes beyond the higher limit, with the new definition of wages also playing a key role."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/real-estate/story/home-sales-fall-6-in-top-9-cities-pune-chennai-among-worst-hit-3004560-2026-09-28",
+      "headline": "Home sales fall 6% in top 9 cities; Pune, Chennai among worst hitHomebuyers remained cautious in the July-September quarter, with sales across nine major cities declining 6%. Pune and Chennai recorded some of the steepest falls."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/why-bank-strike-deferred-iba-ufbu-meeting-agreement-5-day-working-banking-week-saturday-holidays-3004535-2026-09-28",
+      "headline": "Why was the 3-day bank strike deferred? What bank customers need to know nowThe nationwide bank strike planned for September 28 to 30 was deferred after the IBA and UFBU reached an understanding. The move shifts the dispute to fresh talks on Saturday holidays, the PLI scheme and other pending issues."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/why-market-falling-today-sensex-nifty-crash-reason-bse-down-nse-below-23000-crude-oil-fii-selling-3004512-2026-09-28",
+      "headline": "Dalal Street bleeds as Sensex crashes 1,100 points, investors lose Rs 6 lakh croreAt 10:46 am, the Sensex was down by 1010.84 points, or 1.37%, at 72,884.90, while the Nifty 50 fell 315.75 points, or 1.36%, to 22,842.75."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/market-fall-opening-sensex-falls-500-points-nifty-below-23000-hdfc-bank-down-1-3004495-2026-09-28",
+      "headline": "Sensex, Nifty open lower as rising crude, global risks hit sentimentThe Sensex was at 73,188.04 at 9:25 am, down 707.70 points or 0.96%. The index opened at 73,734.83. The Nifty 50 was at 22,914.45, down 226.05 points or 0.98%, after opening at 23,064.90."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/are-banks-open-today-bank-strike-deferred-union-demand-5-day-working-pil-3004485-2026-09-28",
+      "headline": "Are banks open or closed today? Here's what customers need to knowThe strike was scheduled from September 28 to September 30. However, a September 27 circular issued by the (United Forum of Bank Unions) UFBU said an understanding had been reached with the IBA and that the proposed strike and agitation programmes would be deferred."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/bank-strike-deferred-after-meeting-between-bank-body-and-unions-tonight-3004405-2026-09-27",
       "headline": "3-day bank strike deferred after talks, panel to examine all Saturdays as holidaysBank unions deferred their three-day nationwide strike after the IBA agreed to form a high-level panel to examine the five-day banking week demand. Bank branches will open as usual today."
     },
@@ -49,235 +99,200 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/property-purchase-from-nri-gets-simpler-from-october-1-what-buyers-need-to-know-3002608-2026-09-25",
       "headline": "Property purchase from NRI gets simpler from October 1: What buyers need to knowBuying a property from an NRI can mean extra paperwork. From October 1, 2026, that process is set to become simpler for resident buyers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/zerodhas-nithin-kamath-flags-regulatory-risk-for-fintech-and-broking-firms-irdai-draft-3002528-2026-09-25",
-      "headline": "Zerodha's Nithin Kamath flags regulatory risk for fintech and broking firmsNithin Kamath said the latest IRDAI draft was a reminder of the regulatory risks faced by businesses operating in tightly regulated sectors."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-100-points-higher-nifty-nears-23100-it-stocks-drag-3002454-2026-09-25",
-      "headline": "Sensex opens 100 points higher, Nifty nears 23,100; IT stocks dragBy 9:41 am, the Sensex was at 73,627.12, up 46.58 points or 0.06%, while the Nifty was at 23,067.50, up 4.40 points or 0.02%."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-sensex-nifty-today-oil-bond-yields-irdai-reform-market-outlook-trade-setup-3002431-2026-09-25",
-      "headline": "Sensex, Nifty opening: Will the stock market fall again today?While early indicators point to a flat opening, elevated crude oil prices, high global bond yields and continued pressure on financial stocks could keep investors cautious."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/tata-sons-noel-tata-chandrasekaran-reappointment-valid-governance-row-3002307-2026-09-24",
-      "headline": "Tata Sons rejects Noel Tata's objections, holds Chandrasekaran's reappointment validTata Sons has told Noel Tata that N Chandrasekaran's reappointment was approved validly under its rules. The standoff has widened into a larger battle over governance, voting rights and the group's listing plans."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/market-crash-irdai-commission-reform-sensex-ends-1248-points-lower-nifty-below-23100-pb-fintech-down-34-3001934-2026-09-24",
-      "headline": "Sensex ends 1,248 points lower, Nifty below 23,100; PB Fintech down 34%The Sensex closed at 73,580.54, down 1,247.71 points or 1.67%. The index had opened at 74,272.40. The Nifty 50 ended at 23,063.10, down 383.70 points or 1.64%, after opening at 23,221.80."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/india-gdp-growth-2026-global-agencies-raise-fy27-forecasts-after-q1-fitch-moodys-3001751-2026-09-24",
-      "headline": "India's GDP numbers sparked debate at home. Here's how the world reactedIndia's 7.8% GDP growth for the April-June quarter has led major global institutions to raise their FY27 forecasts. The upgrades have come even as debate continues at home over the new GDP series and the durability of current momentum."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/pb-fintech-share-price-crash-today-policybazaar-parent-falls-on-irdai-commission-proposal-3001829-2026-09-24",
-      "headline": "PB Fintech shares crash 30%: Why did Policybazaar parent fall so sharply today?At 12:57 pm, PB Fintech shares were trading at Rs 1,320.10, down Rs 566.20, or 30.02%, according to the market data. The stock's sharp decline came as the Sensex and Nifty also fell more than 1%, with financial and NBFC stocks among the biggest losers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/tata-sons-agm-quorum-issue-chandrasekaran-reappointment-nclt-srtt-tata-trust-3001766-2026-09-24",
-      "headline": "Tata Sons plans AGM within a month, but Tata Trust restrictions may pose a hurdleTata Sons is preparing to reconvene its AGM within a month amid a continuing quorum dispute linked to Sir Ratan Tata Trust restrictions. The standoff keeps N Chandrasekaran's reappointment pending and could push the company towards the NCLT."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/government-cuts-import-duty-on-palm-sunflower-soyabean-oil-amid-sharp-rise-in-retail-prices-3001740-2026-09-24",
-      "headline": "Govt cuts import duty on crude, refined edible oils amid rise in retail pricesThe basic customs duty (BCD) on crude soybean oil and crude palm oil has been reduced to 5% from 10%, while the duty on crude sunflower oil has been cut to zero from 10%."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/nse-share-price-opening-at-rs-1800-on-bse-debut-stock-rise-5-perent-3001723-2026-09-24",
-      "headline": "NSE shares jump 5% after listing at Rs 1,800NSE listed at Rs 1,800 on the BSE and climbed to Rs 1,878 in debut trade. The listing followed a 5.71-times-subscribed IPO and put investor focus on valuation and trading-driven earnings."
     }
   ],
   "entertainment": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/sarpatta-parambarai-round-2-starts-shoot-arya-returns-in-pa-ranjith-prequel-3004789-2026-09-28",
+      "headline": "Sarpatta Parambarai Round 2 goes on floors as director Pa Ranjith begins prequel Director Pa Ranjith has begun work on Sarpatta Parambarai Round 2, with actor Arya announcing the shoot on X. The poster and the actor's note suggest the new film will explore the origin of the boxing clan."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/bigg-boss-20-rhiti-tiwari-row-manoj-tiwari-denies-influencing-her-entry-salman-khan-3004764-2026-09-28",
+      "headline": "Manoj Tiwari reacts to claims he used influence for daughter Rhiti's Bigg Boss entry Actor-politician Manoj Tiwari has denied using his influence to get his daughter, Rhiti Tiwari, into Bigg Boss 20. His remarks came after Rhiti's clashes in the house sparked questions about privilege and conduct."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/drishyam-3-vs-drishyam-2-advance-booking-ajay-devgn-film-leaves-predecessor-far-behind-box-office-3004645-2026-09-28",
+      "headline": "Drishyam 3 vs Drishyam 2 advance booking: Ajay's film leaves predecessor far behind Drishyam 3: The Conclusion has grossed Rs 9.38 crore in pre-sales across two show dates, comfortably outpacing the advance booking benchmark of Drishyam 2. Driven by Maharashtra, NCR, and high night-show occupancy, the suspense thriller is now targeting an opening day nett of Rs 20\u201322 crore."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dorothy-karthik-subbaraj-film-backlash-queer-transgender-portrayal-3004636-2026-09-28",
+      "headline": "Why Karthik Subbaraj's Dorothy became a flashpoint over queer representation Director Karthik Subbaraj's Dorothy drew online backlash after its theatrical release over its queer and transgender themes. The reaction widened into a debate on representation, hypocrisy and how the South Indian film industry handles LGBTQ+ stories."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-marathi-fame-divya-shinde-arrested-in-rs-5-lakh-extortion-assault-case-3004732-2026-09-28",
+      "headline": "Bigg Boss Marathi fame Divya Shinde arrested in Rs 5 lakh extortion, assault case Bigg Boss Marathi 6 actor Divya Shinde has been arrested in Pune over an alleged Rs 5 lakh extortion bid linked to a retired doctor. Police are investigating claims of assault, threats and forced entry in relation to the case."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/income-tax-searches-mumbai-rakul-preet-singh-vashu-bhagnani-panorama-studios-jackky-bhagnani-3004697-2026-09-28",
+      "headline": "Rakul Preet, Vashu Bhagnani, Panorama Studios under Income Tax lens over film funds The Income Tax Department has launched searches at 12 Mumbai locations linked to Rakul Preet Singh, Vashu Bhagnani and Panorama Studios. The action is reportedly tied to suspected financial irregularities involving overseas money linked to film projects, though no findings have been made public yet."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/sivakarthikeyan-venkat-prabhu-shelved-film-director-says-no-fallout-3004696-2026-09-28",
+      "headline": "Director Venkat Prabhu breaks silence on rift with Sivakarthikeyan over shelved film Director Venkat Prabhu has clarified that there is no fallout with Sivakarthikeyan over their shelved film. His note followed speculation triggered by his father Gangai Amaran's remarks about the delayed project."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/ayushmann-khurrana-indias-got-latent-kullu-adnan-sami-joke-udta-teer-samay-raina-3004644-2026-09-28",
+      "headline": "Adnan Sami reacts to Latent joke on Ayushmann's Pakistani spy-turned-Indian patriot Singer Adnan Sami has reacted to the moment when comedian Kullu brought up his name as Ayushmann Khurrana described his Udta Teer character on India's Got Latent. The quip came as Ayushmann explained the film's Pakistani spy-turned-Indian patriot premise and left the panel in splits."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/rise-fall-2-siwet-tomar-evicted-after-physical-altercation-with-shehzad-poonawalla-3004671-2026-09-28",
+      "headline": "Swara Bhasker offers to quit Rise & Fall 2 after Siwet's eviction over Shehzad fight Siwet Tomar was evicted from Rise & Fall 2 after a physical clash with Shehzad Poonawalla during the Ultimate Ruler race. The fight also triggered walkouts by Swara Bhasker and Karan Patel, who blamed provocation for the escalation."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/the-vvaan-chhath-puja-scenes-sharda-sinha-song-winning-bihari-hearts-3004629-2026-09-28",
+      "headline": "The Vvaan's Chhath scenes are winning Bihari hearts. Here's what feels so real The Vvaan's Chhath Puja sequence has drawn strong emotional reactions from viewers online. Audiences say the rituals, visuals and Sharda Sinha's song make it feel personal and rooted."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/music/story/sounds-ai-generated-why-even-swifties-arent-sold-on-taylor-swifts-patient-zero-3004621-2026-09-28",
+      "headline": "Sounds AI-generated: Why even Swifties aren't sold on Taylor Swift's Patient Zero Taylor Swift's new song Patient Zero has prompted fans and critics to argue over its merits. The split reaction has made it one of the most debated releases of her Showgirl era, because even Swifties don't seem a hundred per cent sold."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/disha-patanis-sister-khushboo-urges-girls-to-use-air-pistols-after-jamui-minor-harassment-case-3004573-2026-09-28",
+      "headline": "Disha Patani's sister Khushboo urges girls to use air pistols after Jamui incident Actor Disha Patani's sister, former Indian Army officer Khushboo Patani, has urged women to learn self-defence using compressed-gas air pistols. Demonstrating the equipment in a social media video, she advised proper shooting range training following the sexual assault case in Bihar's Jamui district."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/salman-khan-bigg-boss-20-nepotism-remarks-rhiti-tiwari-draw-praise-3004593-2026-09-28",
+      "headline": "Salman Khan takes on nepotism on BB 20 after addressing Katrina's postpartum trolls On Weekend Ka Vaar, Salman Khan took up a new topic beyond the usual contestant conflicts, addressing the nepotism debate while speaking to Rhiti Tiwari, daughter of Manoj Tiwari. His latest discussion adds to the wider issues he has been highlighting on Bigg Boss 20."
+    },
+    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/allu-sirish-hyderabad-temple-loud-music-complaint-police-action-3004478-2026-09-28",
-      "headline": "Actor Allu Sirish seeks police action over temple music till 3 am Actor Allu Sirish urged Hyderabad City Police to act on loud music played by a Hanuman temple in Hyderabad's Vinobha Nagar till 2 or 3 am. He said residents, including elders, children and working professionals have been disturbed for days despite repeated complaints."
+      "url": "https://www.indiatoday.in/movies/hollywood/story/colleen-hoover-calls-anne-hathaway-casting-in-verity-a-pinch-me-moment-3004575-2026-09-28",
+      "headline": "Colleen Hoover calls Anne Hathaway's casting in Verity a 'pinch-me' moment Author Colleen Hoover has praised actor Anne Hathaway's turn as Verity Crawford ahead of the film's India release. The casting also carries a personal meaning for Hoover, who said it still feels surreal at home."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-ssunita-ahuja-old-spotted-together-at-mumbai-airport-amid-marriage-rumours-3004462-2026-09-28",
-      "headline": "Govinda-Ssunita's old airport video resurfaces amid his affair rumours with co-star An old video of Govinda and Ssunita Ahuja at the airport has resurfaced, intensifying speculation about their marriage and his alleged affair with co-star Komal Rani Swarnkar. Both Govinda and Komal have not confirmed any relationship, while Ssunita's recent remarks hint at betrayal."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/karthik-subbaraj-dorothy-transgender-representation-watch-film-before-judging-3004554-2026-09-28",
+      "headline": "There's hatred, but it started conversation: Dorothy maker on transphobic criticism Director Karthik Subbaraj has pushed back against social media criticism over transgender representation in Dorothy. He said the conversation should begin after audiences watch the film and move beyond online outrage."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/roadies-rebirth-pits-ogs-against-newgs-when-where-to-watch-rannvijays-show-3004456-2026-09-28",
-      "headline": "Roadies Rebirth pits OGs against NewGs: When, where to watch Rannvijay's show Roadies Rebirth will return with Rannvijay Singha as host and a new OGs vs NewGs format. The season also marks the show's first simultaneous rollout on Netflix, JioHotstar and MTV."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/nayanthara-vignesh-shivan-twin-sons-uyir-ulag-turn-four-with-a-roaring-birthday-bash-photos-3004541-2026-09-28",
+      "headline": "Pics: Nayanthara-Vignesh's twin sons turn four with a roaring birthday bash Nayanthara and Vignesh Shivan celebrated twins Uyir and Ulag's fourth birthday with a lavish jungle-themed party. Take a look at the adorable family moments, themed cakes and decorations from the celebrations."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/ritesh-pal-wins-indias-best-dancer-season-5-takes-home-rs-15-lakh-3004455-2026-09-28",
-      "headline": "Ritesh Pal wins India's Best Dancer Season 5, takes home Rs 15 lakh Ritesh Pal from Raipur won India's Best Dancer Season 5 with choreographer Pratik Utekar. The win capped a season that pushed the duo beyond their contemporary roots and earned him Rs 15 lakh."
+      "url": "https://www.indiatoday.in/entertainment/music/story/2026-mtv-vmas-winners-madonna-leads-with-seven-awards-bts-best-group-taylor-swift-wins-big-3004544-2026-09-28",
+      "headline": "VMAs 2026: Madonna scores 7, Taylor Swift lands top honours, BTS sweep 3 awards Madonna, BTS and Taylor Swift were among the top winners at the 2026 MTV Video Music Awards in Los Angeles. The night also featured milestone honours, a long-awaited Madonna performance and tribute sets for music icons."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-20-episode-22-salman-khan-demands-prison-sentence-for-fake-ai-video-creators-3004441-2026-09-28",
-      "headline": "BB 20 Episode 22: Salman Khan demands prison sentence for fake AI video creators Hosting Bigg Boss 20 Weekend Ka Vaar, Salman Khan demanded strict legal action and prison sentences for individuals generating fake videos using artificial intelligence. The episode also saw actor Isha Rikhi's eviction while Rhiti Tiwari later broke down in the house."
+      "url": "https://www.indiatoday.in/entertainment/music/story/taylor-swift-patient-zero-music-video-dakota-johnson-colin-farrell-fan-reaction-3004503-2026-09-28",
+      "headline": "Taylor Swift goes gothic with Patient Zero; Dakota, Colin caught in love triangle Pop star Taylor Swift's Patient Zero video is out. Starring Dakota Johnson and Colin Farrell, the self-directed video turns a love triangle into a haunting ghost story."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/causing-unnecessary-confusion-dulquer-salmaan-calls-out-fake-x-account-3004383-2026-09-28",
-      "headline": "Causing unnecessary confusion: Dulquer Salmaan calls out fake X account Actor Dulquer Salmaan warned fans against an impostor account operating under his name on X, urging followers not to fall for the profile's activity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/anurag-kashyap-slams-kolkata-film-institute-violence-srfti-clash-stole-votes-for-this-in-bengal-3004402-2026-09-27",
-      "headline": "Stole votes for this in Bengal: Anurag Kashyap slams Kolkata film institute violence Reacting to reported campus violence at Kolkata's Satyajit Ray Film & Television Institute, filmmaker Anurag Kashyap shared the student union's official statement. He condemned alleged physical assaults on students and linked the confrontation to political criticism in West Bengal."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/daayra-prithviraj-sukumaran-on-films-on-violence-against-women-crime-to-assume-audience-isnt-ready-3004307-2026-09-27",
-      "headline": "Crime to assume audience isn't ready: Prithviraj on films on violence against women Actor Prithviraj Sukumaran said audiences should decide how they receive films based on darker social themes relating to rape cases. In an exclusive interview with India Today, the actor called it a \"crime\" to assume viewers are not ready for realistic cinema on the subject."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sanjay-gupta-slams-posters-of-ranbir-ranveer-vicky-over-anti-smoking-ads-3004227-2026-09-27",
-      "headline": "Sanjay Gupta slams posters of Ranbir, Ranveer, Vicky over anti-smoking ads Filmmaker Sanjay Gupta questioned movie posters featuring Ranbir Kapoor, Ranveer Singh, and Vicky Kaushal smoking. His remarks revived debate over anti-smoking disclaimers amid tightened substance-use rules for cinema."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/mammootty-targeted-over-tilak-actor-harisree-yousuf-calls-critic-frog-in-a-well-3004277-2026-09-27",
-      "headline": "Mammootty criticised over tilak, Malayalam actor Harisree Yousuf slams critic Malayalam actor-comedian Harisree Yousuf defended veteran actor Mammootty after a social media user objected to a tilak applied during the actor's National Awards visit to Gujarat. Addressing the backlash, Yousuf urged critics to stop viewing traditional hospitality through a narrow religious lens."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/fatima-sana-shaikh-praises-salman-khan-for-shutting-down-trolls-on-bigg-boss-20-3004118-2026-09-27",
-      "headline": "Fatima Sana Shaikh praises Salman Khan for shutting down trolls on Bigg Boss 20 A new promo for Bigg Boss 20 shows actor Fatima Sana Shaikh praising host Salman Khan for shutting down online trolls. Her remarks highlighted the significant impact of public figures taking a stand against cyberbullying."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kashmera-shah-defends-ssunita-questions-rani-swarnakars-claims-about-govinda-3004125-2026-09-27",
-      "headline": "Kashmera Shah defends Ssunita, questions Rani Swarnakar's claims about Govinda Actor Kashmera Shah has stepped in to defend Ssunita Ahuja following a social media post containing severe accusations by Rani Swarnkar. Reaffirming her solidarity, the actor mentioned that she will firmly stand by her family."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/karan-wahi-rules-out-bigg-boss-20-wild-card-entry-says-not-coming-this-year-3004131-2026-09-27",
-      "headline": "Karan Wahi rules out Bigg Boss 20 wild card entry, says not coming this year Karan Wahi has denied entering Bigg Boss 20 as a wildcard contestant. The actor cleared the air around his viral UNO card post."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/ajay-devgn-silences-kapil-sharma-goa-joke-with-an-alcohol-jibe-drishyam-the-conclusion-the-great-indian-kapil-show-3004113-2026-09-27",
-      "headline": "Ajay Devgn silences Kapil Sharma's Goa joke with an alcohol jibe Ajay Devgn took a sharp alcohol jibe at Kapil Sharma during The Great Indian Kapil Show Season 5 while promoting Drishyam: The Conclusion. The actor turned Kapil's Goa joke into a pointed comeback, leaving the comedian to explain his side."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/kriti-sanon-marks-daughter-day-by-flagging-women-safety-now-let-that-sink-in-3004071-2026-09-27",
-      "headline": "Now let that sink in: Kriti Sanon marks Daughter's Day by flagging women's safety On Daughter's Day, Kriti Sanon used Instagram to spotlight the daily safety fears women face in public spaces. The actor's post came amid outrage over the Jamui assault case and renewed debate over patriarchy, moral policing and public priorities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/salman-khan-schools-rhiti-tiwari-on-bigg-boss-20-you-are-manoj-tiwari-daughter-not-dolly-bindra-3004052-2026-09-27",
-      "headline": "You are Manoj Tiwari's daughter, not Dolly Bindra: Salman schools Rhiti on BB 20 Salman Khan pulled up Rhiti Tiwari on Weekend Ka Vaar over her language, threat to Qazi Touqeer and remarks against Uditi Singh during the diss battle. He said her allegations and conduct had crossed a line, while also questioning her claim of being a rockstar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/rise-fall-2-viral-clip-tej-pratap-swara-bhasker-jai-sanatan-radhe-radhe-chant-3004008-2026-09-27",
-      "headline": "Did Tej Pratap roast Swara Bhasker? 'Jai Sanatan' moment on Rise & Fall 2 goes viral The first episode of Rise & Fall 2 saw Swara Bhasker asking Tej Pratap Yadav to introduce her to his father, Lalu Prasad, by the end of the show. Soon after, Tej Pratap was seen chanting \"Radhe Radhe\" and \"Jai Sanatan\" with co-contestants Shehzad Poonawalla, Manish Kashyap and Siwet Tomar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/the-vvaan-box-office-collection-day-2-sidharth-malhotra-tamannaah-bhatia-film-picks-up-steam-3003975-2026-09-27",
-      "headline": "The Vvaan box office Day 2: Sidharth Malhotra, Tamannaah's film picks up steam Sidharth Malhotra and Tamannaah's The Vvaan - Force of the Forest saw a rise in box office occupancy on Day 2, with stronger footfall in night shows. The film gained momentum across key cities amid competition from Nani's The Paradise and Hanuman Ansh."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-paradise-box-office-collection-day-3-nani-film-tops-rs-100-crore-worldwide-3003950-2026-09-27",
-      "headline": "The Paradise box office Day 3: Nani's film tops Rs 100 crore worldwide Nani's The Paradise crossed Rs 100 crore worldwide by Day 3 after a strong opening. The film's run remains driven by the Telugu market as Saturday collections held steady."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/mahakavya-shri-ramayan-katha-viral-spectacles-image-makers-say-promo-art-3004522-2026-09-28",
+      "headline": "Mahakavya Shri Ramayan Katha makers react to viral 'spectacles' image The makers of Mahakavya Shri Ramayan Katha \u2013 Shri Ram Ki said a viral image showing a vanar in spectacles is promotional artwork, not a scene from the film. As criticism mounted online, the team and actor Anjali Arora urged audiences to watch the theatrical version before passing judgement."
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/assam/story/cjp-ashutosh-ranka-dares-himanta-biswa-sarma-detention-guwahati-assam-cockroaches-just-getting-started-3004481-2026-09-28",
-      "headline": "Assam cockroaches just getting started: CJP leader dares Himanta after detentionAshutosh Ranka accused Assam Police of illegally detaining him and CJP volunteers in Guwahati. After his release, he said the action would intensify the party's campaign across the Northeast."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-bombay-sahil-wakode-death-investigation-last-call-exam-stress-and-cheating-claim-probed-3004656-2026-09-28",
+      "headline": "IIT-B's Sahil Wakode said he was caught cheating on their last call: Friend to copsFriends of IIT Bombay student Sahil Wakode told the Crime Branch that he had expressed regret over cheating in an exam shortly before his death, according to the police probe."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/benjamin-netanyahu-abu-dhabi-meeting-sheikh-mohammed-haaretz-warning-row-3004449-2026-09-28",
-      "headline": "Netanyahu meets UAE President in Abu Dhabi amid Oct 7 warning controversyBenjamin Netanyahu visited Abu Dhabi and met UAE President Sheikh Mohammed bin Zayed Al Nahyan on Sunday. The meeting comes as scrutiny intensifies over a report about a pre-October 7 warning and Israel-UAE communication."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/education-today/news/story/supreme-court-asks-cbse-to-give-class-6-same-third-language-exemption-as-class-7-3004748-2026-09-28",
+      "headline": "Supreme Court asks CBSE to exempt Class 6 students from mandatory third languageThe Supreme Court has asked CBSE to exempt Class 6 students from the mandatory third-language policy, extending the relief already given to Class 7 students. The court said the policy should be implemented from April 1, 2027."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/kerala/story/rahul-gandhi-apology-row-rajeev-chandrasekhar-seeks-apology-to-pm-modi-election-commission-ptag-3004527-2026-09-28",
+      "headline": "Rajeev Chandrasekhar presses for Rahul Gandhi's apology over SIR dissent rowKerala BJP chief Rajeev Chandrasekhar renewed his demand that Rahul Gandhi apologise to Prime Minister Narendra Modi and the Election Commission over his remarks on the dissent between election commissioners over the SIR exercise."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-28-events-athletics-tennis-boxing-medals-3004428-2026-09-28",
-      "headline": "Live: Balhara assures Kurash medal, IND vs AFG cricket tie under rain threatAsian Games Live Updates, September 28: Manu Bhaker will be in focus as she looks to qualify for the final of the 25m air pistol women's individual round and also help India secure a medal in the team final. The Indian men's cricket team will begin their title defence Afghanistan but there is a serious rain threat in Nagoya, which could force the match to get abandoned."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lpu-suspends-regular-classes-for-10-days-amid-campus-unrest-midterms-postponed-3004448-2026-09-28",
-      "headline": "Punjab's LPU suspends classes for 10 days amid protests, midterms postponedLovely Professional University in Punjab's Phagwara suspended classes and postponed exams after violent protests over an alleged rape on campus. Police have registered an FIR and formed an SIT as the university denies the allegation and asks students not to spread unverified claims."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-139-india-vs-west-indies-1st-odi-india-stat-pack-records-3004418-2026-09-28",
-      "headline": "Virat Kohli equals Sunil Gavaskar's historic record with 55th ODI century: Stat PackVirat Kohli's unbeaten 139 powered India to an eight-wicket win over the West Indies in the first ODI. His 151-run partnership with Shubman Gill set up a dominant chase as India took a 1-0 lead in the series."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agarwal-murder-case-witness-says-chetan-chaudhary-pushed-him-off-pune-lohagad-fort-3004458-2026-09-28",
-      "headline": "Witness saw Ketan Agrawal being pushed off cliff, was threatened with same fateThe witness approached the police five days after the incident, on June 23, and got his statement recorded, sources said. He was visiting Lohagad fort with his friend's family."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/hathras-double-murder-ex-serviceman-wife-found-dead-home-cctv-footage-examined-3004468-2026-09-28",
-      "headline": "Ex-Army man, wife found in pool of blood with throats slit inside UP homeThe victims were identified as Shamsuddin and his wife Saddo. The incident came to light on Sunday morning when neighbours became suspicious after the main door of the house remained unopened."
+      "headline": "Live: Vithya Ramraj wins 400m hurdles bronze, men's javelin final up nextAsian Games Live Updates, September 28: Priya Ghanghas kicks off the second half of the day with the women's boxing 60kg quarter-final. Later in the day, a host of track and field athletes will be participating in their medal events."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/parvesh-verma-sahib-singh-slap-video-earlier-mcd-worker-assault-case-3004413-2026-09-28",
-      "headline": "Man slapped by Delhi Minister was out on bail for beating up civic body workerA road inspection in Tilak Nagar ended in a confrontation after Minister Parvesh Verma slapped Sahib Singh, an aide of MLA Jarnail Singh. The incident has revived attention on an earlier assault case in which Sahib Singh was arrested and later granted bail."
+      "url": "https://www.indiatoday.in/india/story/punjab-lpu-university-violence-news-chitkara-ghost-rumours-girls-hostel-assault-claim-protests-itspc-3004650-2026-09-28",
+      "headline": "Girls hostels, ghost, rumours: Pattern in violence at Punjab varsities 140 km apartA ghost scare and claims of missing girls at Chitkara University, followed by rape-and-suicide allegations at LPU, sparked violent protests on successive nights at the Punjab campuses around 140 km apart. Claims on social media and women's safety are common in both incidents. Punjab Police has rejected any links between the two."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-lovlina-borgohain-gold-hunt-cwg-silver-journey-exclusive-3004411-2026-09-28",
-      "headline": "Lovlina's next fight is for Asian Games gold, but the journey matters moreLovlina Borgohain has unfinished business at the Asian Games. After a difficult phase following the Paris Olympics and a silver medal in Glasgow, the Tokyo Olympic bronze medallist is chasing gold in Nagoya, this time in the 75kg category"
+      "url": "https://www.indiatoday.in/technology/news/story/government-changes-mobile-recharge-rules-here-is-what-jio-airtel-and-vi-users-need-to-know-3004078-2026-09-28",
+      "headline": "Govt changes mobile recharge rules. What Jio, Airtel and Vi users must knowTRAI has issued new consumer protection rules requiring telecom operators to offer more voice-and-SMS-only recharge vouchers. The amendment is aimed at giving low-income and non-data users cheaper, shorter-validity and monthly renewal options."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sunday-special/story/iit-bombay-sahil-wakode-devendrakula-vellalars-sc-delisting-tamil-nadu-scheduled-caste-list-bjp-3003746-2026-09-27",
-      "headline": "An SC community that doesn't want to be a Scheduled Caste anymoreIn India, which wants to be counted among developed nations, there is a rush among communities to be counted as backwards, because of caste-based reservation benefits. A post on X after the IIT Bombay suicide sent me researching about Devendrakula Vellalar, an SC community in Tamil Nadu that is demanding it be removed from the Scheduled Caste list. Here's what I found out about the unique demand of the DKV."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/ujjain-mosque-demolition-clash-road-widening-project-stones-thrown-madhya-pradesh-3004553-2026-09-28",
+      "headline": "Clashes, lathicharge, tear gas used: Ujjain on the boil over mosque demolitionMore than 2,000 police personnel were deployed in the area, with barricades placed within 500 metres of the religious structure to restrict movement."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/bank-strike-deferred-after-meeting-between-bank-body-and-unions-tonight-3004405-2026-09-27",
-      "headline": "3-day bank strike deferred after talks, panel to examine all Saturdays as holidaysBank unions deferred their three-day nationwide strike after the IBA agreed to form a high-level panel to examine the five-day banking week demand. Bank branches will open as usual today."
+      "url": "https://www.indiatoday.in/india/law-news/story/upi-mdr-charge-legal-basis-who-is-earning-supreme-court-asks-government-rbi-explain-3004649-2026-09-28",
+      "headline": "On what legal basis, who earns? SC asks government to explain UPI MDR chargeThe court asked the authorities to explain the legal basis for charging MDR on UPI transactions. It also sought clarity on the role of the RBI and NPCI under the new framework."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/we-did-not-come-to-new-york-to-sell-a-war-came-to-forge-peace-says-irans-araghchi-3004452-2026-09-28",
-      "headline": "Iran's Araghchi says ready to forge peace with US, but prepared for doomsday tooIran has said it remains open to diplomacy after Donald Trump rejected Tehran's proposal to reopen the Strait of Hormuz and pause the fighting. The exchange has kept talks alive even as oil flows, regional security and the nuclear dispute stay under pressure."
+      "url": "https://www.indiatoday.in/entertainment/ott/story/rise-fall-2-siwet-tomar-evicted-after-physical-altercation-with-shehzad-poonawalla-3004671-2026-09-28",
+      "headline": "Swara Bhasker offers to quit Rise & Fall 2 after Siwet's eviction over Shehzad fightSiwet Tomar was evicted from Rise & Fall 2 after a physical clash with Shehzad Poonawalla during the Ultimate Ruler race. The fight also triggered walkouts by Swara Bhasker and Karan Patel, who blamed provocation for the escalation."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/why-market-falling-today-sensex-nifty-crash-reason-bse-down-nse-below-23000-crude-oil-fii-selling-3004512-2026-09-28",
+      "headline": "Dalal Street bleeds as Sensex crashes 1,100 points, investors lose Rs 6 lakh croreAt 10:46 am, the Sensex was down by 1010.84 points, or 1.37%, at 72,884.90, while the Nifty 50 fell 315.75 points, or 1.36%, to 22,842.75."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/sensex-ends-over-1100-points-lower-nifty-below-23000-reliance-hdfc-bank-sbi-among-top-losers-3004788-2026-09-28",
+      "headline": "Sensex ends over 1,100 points lower, Nifty below 23,000; Reliance, HDFC Bank, SBI among top losersSensex ends over 1,100 points lower, Nifty below 23,000; Reliance, HDFC Bank, SBI among top losers"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/iit-medical-schools-mbbs-physician-engineers-kharagpur-iit-madras-kanpur-physician-engineers-kamakoti-3004465-2026-09-28",
-      "headline": "Three IITs are entering medicine. The doctors they want do not exist yetIIT Kharagpur, IIT Madras and IIT Kanpur are all building medical schools, but their directors say they are not chasing more doctors. They want physician-engineers, a hybrid professional India does not yet produce."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vinod-kambli-health-update-thane-care-centre-treatment-video-3004056-2026-09-27",
-      "headline": "Vinod Kambli struggles to speak coherently in video from elderly care centerVinod Kambli said he is undergoing treatment at a Thane elderly care centre and praised its facilities. His latest video reassured fans after months of concern over his recurring health troubles."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/hapur-snack-shop-money-dispute-viral-street-brawl-dehra-3004443-2026-09-28",
-      "headline": "Video: Lathis, bricks and frying spoon; UP's Hapur samosa shop brawl turns violentA money dispute at a snack shop in UP's Hapur erupted into a street brawl between two groups. Viral footage has prompted police to identify those involved and promise strict action. This reminds of the infamous brawl in 2021 in UP's Baghpat where two groups of chat owners clashed with each other the video of which went viral."
+      "headline": "Three IITs are building medical schools. The real target is not more doctorsIIT Kharagpur, IIT Madras and IIT Kanpur are all building medical schools, but their directors say they are not chasing more doctors. They want physician-engineers, a hybrid professional India does not yet produce."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/gujarat/story/gujarat-political-parties-firs-income-tax-alleges-rs-1869-crore-donations-rs-560-crore-tax-evasion-3004461-2026-09-28",
-      "headline": "Rs 1,869 crore donations, Rs 560 crore tax evasion: Case against 3 Gujarat partiesThe parties named in the cases are the Bharatiya National Janata Dal (BNJD), registered in Gandhinagar, and the Garib Kalyan Party and Swatantrata Abhivyakti Party, both registered in Ahmedabad."
+      "url": "https://www.indiatoday.in/world/story/nepal-landslide-video-mountain-collapses-heavy-rain-kills-24-3004640-2026-09-28",
+      "headline": "Video: Mountainside vanishes in seconds in Nepal landslide as heavy rain kills 24Several districts, including Manang, Myagdi, Baglung, Parbat and Palpa, have been badly affected, while parts of the southern Terai region are facing waterlogging and erosion."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-gold-ring-scheme-for-newborns-launched-by-cm-c-joseph-vijay-bjp-flags-dairy-crisis-3004630-2026-09-28",
+      "headline": "Vijay launches gold ring scheme for babies in Tamil Nadu, BJP flags milk crisisChief Minister C Joseph Vijay launched a gold ring scheme for newborns in Madurai. The rollout drew BJP criticism, with Tamilisai Soundararajan saying children need quality milk more urgently than gold."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/delhi-court-judge-message-pocso-survivor-minor-compensation-rape-accused-jail-3004711-2026-09-28",
+      "headline": "Beta, now live your life: Delhi judge's message to 10-year-old rape survivorThe Delhi High Court has directed that a trial judge's message be delivered to a 10-year-old POCSO survivor along with Rs 10.50 lakh compensation. The order came after the judge told the minor that the accused would \"remain in the cage for the rest of his life\"."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/boeing-737-max-software-autopilot-issue-96-planes-operated-air-india-express-akasa-air-impact-3004491-2026-09-28",
+      "headline": "96 planes in India at risk? What Boeing's 737 MAX autopilot glitch meansBoeing has identified a software glitch affecting automated flight guidance on some 737 MAX aircraft, potentially affecting 96 planes operated by Air India Express and Akasa Air. The company said it is working on a permanent fix on the issue."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-womans-goa-trip-becomes-blessing-in-disguise-for-stranger-who-lost-it-all-3004700-2026-09-28",
+      "headline": "Bengaluru woman's Goa trip becomes blessing in disguise for stranger who lost it allA stranger's heartbreaking story changed the course of a Bengaluru-based woman's Goa holiday. She offered him a meal, her contact and help to find work, leaving him visibly emotional."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/pune/story/ketan-agarwal-murder-case-witness-says-chetan-chaudhary-pushed-him-off-pune-lohagad-fort-3004458-2026-09-28",
+      "headline": "Witness saw Ketan Agarwal being pushed off cliff, was threatened with same fateThe witness approached the police on June 23, five days after the incident, and got his statement recorded, sources said. He was visiting Lohagad Fort with his friend's family."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/australia-anthony-albanese-praise-pm-modi-middle-east-war-unga-new-york-itspc-3004592-2026-09-28",
+      "headline": "Modi achieved what no one in world's history could: Aussie PM cheers India's energy featAustralian PM Anthony Albanese praised PM Narendra Modi in New York on the sidelines of the UN General Assembly session. The 63-year-old Aussie PM highlighted PM Modi's vision for expanding energy access and achieving it across the country."
     },
     {
       "sentiment": "positive",
@@ -286,45 +301,65 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/govinda-ssunita-ahuja-old-spotted-together-at-mumbai-airport-amid-marriage-rumours-3004462-2026-09-28",
-      "headline": "Govinda-Ssunita's old airport video resurfaces amid his affair rumours with co-starAn old video of Govinda and Ssunita Ahuja at the airport has resurfaced, intensifying speculation about their marriage and his alleged affair with co-star Komal Rani Swarnkar. Both Govinda and Komal have not confirmed any relationship, while Ssunita's recent remarks hint at betrayal."
+      "url": "https://www.indiatoday.in/entertainment/music/story/sounds-ai-generated-why-even-swifties-arent-sold-on-taylor-swifts-patient-zero-3004621-2026-09-28",
+      "headline": "Sounds AI-generated: Why even Swifties aren't sold on Taylor Swift's Patient ZeroTaylor Swift's new song Patient Zero has prompted fans and critics to argue over its merits. The split reaction has made it one of the most debated releases of her Showgirl era, because even Swifties don't seem a hundred per cent sold."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-traffic-now-starts-at-home-residents-stuck-for-30-minutes-to-get-out-3004195-2026-09-27",
-      "headline": "Bengaluru traffic now starts at home, residents stuck for 30 minutes to get outAn Instagram video showed cars queued inside a Bengaluru housing society before they could reach the main road. The clip drew disbelief from social media users online."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/cornell-university-lawsuit-ex-student-alleges-drugging-and-rape-by-chi-phi-members-3004042-2026-09-27",
-      "headline": "Drugged and raped by 7 'frat bros' for hours: Ex-student sues Cornell UniversityAn ex-Cornell University student has sued the university and seven Chi Phi members, alleging she was drugged and raped at the fraternity house in October 2024. Her attorney said five of the accused received lesser penalties, including suspensions and essay-writing, while the remaining two were expelled."
+      "url": "https://www.indiatoday.in/technology/news/story/muse-messes-up-makes-facebook-deal-and-shares-youtubers-address-with-strangers-then-apologises-3004595-2026-09-28",
+      "headline": "Muse messes up, shares YouTuber's address with strangers, then apologisesMeta's Muse AI agent is freaking some users out with its capabilities. One user claims it arranged a Facebook Marketplace deal and meet-up with strangers without keeping him in the loop."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/nitin-gupta-iit-jee-air-1-returned-india-mosquito-brain-research-iit-kanpur-3004098-2026-09-27",
-      "headline": "JEE AIR 1 returned to IIT Kanpur inspired by Swades, now studies brain of a mosquitoNitin Gupta, IIT-JEE 2000 AIR 1, returned to IIT Kanpur in 2014 after training in the US and shifted from computer science to neuroscience. His work now uses insect brains and digital mental health tools to probe how nervous systems turn information into behaviour."
+      "url": "https://www.indiatoday.in/science/story/coldest-september-night-since-2001-is-winter-arriving-early-due-to-el-nino-3004561-2026-09-28",
+      "headline": "Coldest September night since 2001: Is winter arriving early due to El Nino?Delhi recorded its lowest September minimum since 2001 after widespread rain and cloud cover. Forecasters said the cool spell was temporary and not linked to early winter or El Nino."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/swiss-voters-reject-neutrality-proposal-over-russia-sanctions-ptag-3004403-2026-09-27",
-      "headline": "Switzerland rejects stricter neutrality rules limiting Nato cooperationSwiss voters rejected a proposal to tighten the country's neutrality rules, preserving the government's flexibility on sanctions and security cooperation. The referendum came amid a debate over Switzerland's sanctions on Russia and its cooperation with NATO."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/israel-revokes-dutch-diplomats-status-over-netherlands-west-bank-settlement-ban-3004439-2026-09-28",
-      "headline": "Israel revokes diplomatic status of Dutch envoys over West Bank settlement sanctionsIsrael has revoked the diplomatic status of Dutch diplomats representing the Netherlands with the Palestinian Authority in Ramallah after the Netherlands brought in a ban on settlement goods. The move sharpens a wider dispute as more countries impose restrictions linked to Israeli settlements."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-president-un-envoy-mike-waltz-explains-why-trump-rejected-fresh-iran-truce-proposal-3004440-2026-09-28",
-      "headline": "Why Trump rejected fresh truce proposal by Iran? His UN envoy explainsDonald Trump rejected Iran's latest proposal after Tehran sought sanctions relief and other concessions before talks. Even so, both sides said diplomacy remains possible as mediators push for another round."
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epf-wage-ceiling-raised-to-rs-25000-why-new-wage-rules-matter-3004606-2026-09-28",
+      "headline": "EPF wage ceiling raised to Rs 25,000: Why new wage rules matterThe government has raised the EPF wage ceiling from Rs 15,000 to Rs 25,000 a month, bringing more workers under mandatory coverage. But the impact goes beyond the higher limit, with the new definition of wages also playing a key role."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-esha-singh-25m-pistol-silver-shoot-offs-xiao-jiaruixuan-3004763-2026-09-28",
+      "headline": "Esha Singh survives 4 shoot-offs to win pistol silver at Asian Games Esha Singh won silver in the women's 25m pistol event at the Asian Games after surviving four shoot-offs before losing the final tie-breaker to China's Xiao Jiaruixuan. The medal came after Esha qualified eighth and fought her way into the gold-medal contest."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/pincky-balhara-asian-games-kurash-bronze-nagoya-3004703-2026-09-28",
+      "headline": "Pincky Balhara becomes India's Kurash legend with bronze medal in Nagoya Pincky Balhara has put Kurash back on the map, eight years after her historic performance in the 2018 Asian Games in Jakarta. With her second Asian Games medal, Pincky has cemented her status as a legend of the game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-cricket-result-india-beat-afghanistan-rain-3004694-2026-09-28",
+      "headline": "Heartbreak for Afghanistan. Rain seals cricket team's fate once again Afghanistan suffered another heartbreak at the Asian Games. They were knocked out of the tournament after their men's criket quarter-final against India was washed out in Nagoya."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-tejaswin-shankar-decathlon-bronze-pissed-lost-silver-nagoya-3004683-2026-09-28",
+      "headline": "Tejaswin Shankar 'pissed' after Asian Games bronze despite leading decathlon Tejaswin Shankar said he was deeply disappointed after settling for decathlon bronze at the Asian Games. His reaction underlined the missed medal chance and the need for rest, recovery and better workload management."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/kang-yeon-seo-jyothi-surekha-asian-games-archery-compound-individual-3004689-2026-09-28",
+      "headline": "Who is Kang Yeon-seo? 14-year-old archer stuns defending champion Jyothi Surekha 14-year-old Kang Yeon-seo knocked out defending champion Jyothi Surekha Vennam in the round of 16 of the women's compound individual event. Her record-perfect 150 announced a teenage contender for the gold medal at the Asian Games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/video/ladakh-festival-begins-historic-womens-polo-match-spotlights-empowerment-ytvd-3004676-2026-09-28",
+      "headline": "Ladakh Festival Begins: Historic Women's Polo Match Spotlights Empowerment The three-day Ladakh Festival commenced with cultural celebrations showcasing the region's heritage. A key highlight on the opening day was an exhibition women's polo match organised by the Ladakh Authority. The match took place at Ladakh's historic horse polo ground, where polo was played during the era of Maharaja Gulab Singh and Maharaja Ranbir Singh. Featuring female riders from various parts of the country playing by centuries-old rules, the match drew visitors, including international tourists from Dubai, who praised the players' passion and highlighted the event as a significant step towards women's empowerment."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-womens-25m-pistol-shooting-frame-hit-explained-3004528-2026-09-28",
+      "headline": "Frame hit costs India women's 25m pistol medal at Asian Games. What is it? Asian Games: India finished fifth in the women's 25m pistol team event in yet another disappointing show. One of Rahi Sarnobat's shot was registered as 0 after she registered a frame-hit in the rapid series."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-shubman-gill-india-vs-west-indies-cricket-odi-world-cup-3004477-2026-09-28",
-      "headline": "In Virat Kohli we trust: Gill leaves batter alone as India begin World Cup prep Virat Kohli smashed an unbeaten 139 off 88 balls as India chased down 296 against West Indies in the 1st ODI. Captain Shubman Gill said India trust Kohli enough to let him bat the way he wants."
+      "headline": "Let him play however he wants: Shubman Gill on Kohli as India begin World Cup prep Virat Kohli smashed an unbeaten 139 off 88 balls as India chased down 296 against West Indies in the 1st ODI. Captain Shubman Gill said India trust Kohli enough to let him bat the way he wants."
     },
     {
       "sentiment": "negative",
@@ -334,7 +369,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-28-events-athletics-tennis-boxing-medals-3004428-2026-09-28",
-      "headline": "Live: Balhara assures Kurash medal, IND vs AFG cricket tie under rain threat Asian Games Live Updates, September 28: Manu Bhaker will be in focus as she looks to qualify for the final of the 25m air pistol women's individual round and also help India secure a medal in the team final. The Indian men's cricket team will begin their title defence Afghanistan but there is a serious rain threat in Nagoya, which could force the match to get abandoned."
+      "headline": "Live: India in 4x100m mixed relay final, men's javelin final up next Asian Games Live Updates, September 28: Priya Ghanghas kicks off the second half of the day with the women's boxing 60kg quarter-final. Later in the day, a host of track and field athletes will be participating in their medal events."
     },
     {
       "sentiment": "positive",
@@ -344,37 +379,37 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-lovlina-borgohain-gold-hunt-cwg-silver-journey-exclusive-3004411-2026-09-28",
-      "headline": "Lovlina's next fight is for Asian Games gold, but the journey matters more Lovlina Borgohain has unfinished business at the Asian Games. After a difficult phase following the Paris Olympics and a silver medal in Glasgow, the Tokyo Olympic bronze medallist is chasing gold in Nagoya, this time in the 75kg category"
+      "headline": "Lovlina's next fight is for Asian Games gold, but the journey matters moreLovlina Borgohain has unfinished business at the Asian Games. After a difficult phase following the Paris Olympics and a silver medal in Glasgow, the Tokyo Olympic bronze medallist is chasing gold in Nagoya, this time in the 75kg category"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-139-india-vs-west-indies-1st-odi-india-stat-pack-records-3004418-2026-09-28",
-      "headline": "Virat Kohli equals Sunil Gavaskar's historic record with 55th ODI century: Stat Pack Virat Kohli's unbeaten 139 powered India to an eight-wicket win over the West Indies in the first ODI. His 151-run partnership with Shubman Gill set up a dominant chase as India took a 1-0 lead in the series."
+      "headline": "Virat Kohli equals Sunil Gavaskar's historic record with 55th ODI century: Stat PackVirat Kohli's unbeaten 139 powered India to an eight-wicket win over the West Indies in the first ODI. His 151-run partnership with Shubman Gill set up a dominant chase as India took a 1-0 lead in the series."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-afghanistan-asian-games-2026-cricket-quarter-final-live-streaming-3004412-2026-09-27",
-      "headline": "India vs Afghanistan: When and where to watch Asian Games cricket quarterfinal India begin their Asian Games 2026 men's cricket campaign in the quarter-finals against Afghanistan as they look to defend their gold medal. Afghanistan reached the last eight as Group A runners-up after beating Japan, losing to Nepal and benefiting from the Nepal-Japan washout."
+      "headline": "India vs Afghanistan: When and where to watch Asian Games cricket quarterfinalIndia begin their Asian Games 2026 men's cricket campaign in the quarter-finals against Afghanistan as they look to defend their gold medal. Afghanistan reached the last eight as Group A runners-up after beating Japan, losing to Nepal and benefiting from the Nepal-Japan washout."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-september-28-schedule-manu-bhaker-avinash-sable-india-vs-afghanistan-cricket-3004400-2026-09-27",
-      "headline": "September 28 schedule: Manu Bhaker, Avinash Sable and cricket in focus Manu Bhaker gets another chance after a frustrating start, Avinash Sable begins his title defence and India's men face Afghanistan in the cricket quarter-final. After a mixed September 27, another packed day awaits the Indian contingent."
+      "headline": "September 28 schedule: Manu Bhaker, Avinash Sable and cricket in focusManu Bhaker gets another chance after a frustrating start, Avinash Sable begins his title defence and India's men face Afghanistan in the cricket quarter-final. After a mixed September 27, another packed day awaits the Indian contingent."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-india-vs-west-indies-1st-odi-reaction-thiruvananthapuram-3004392-2026-09-27",
-      "headline": "After 55 ODI centuries, Virat Kohli embraces challenge of unlocking his new version Virat Kohli marked his return to ODI cricket with an unbeaten 139 against West Indies, reaching his 55th ODI century and 15,000 runs. With the 2027 ODI World Cup set to be his last, Kohli is embracing the challenge of raising his intensity and unlocking a new version of his game."
+      "headline": "After 55 ODI centuries, Virat Kohli embraces challenge of unlocking his new versionVirat Kohli marked his return to ODI cricket with an unbeaten 139 against West Indies, reaching his 55th ODI century and 15,000 runs. With the 2027 ODI World Cup set to be his last, Kohli is embracing the challenge of raising his intensity and unlocking a new version of his game."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-india-vs-west-indies-thiruvananthapuram-1st-odi-match-report-shubman-gill-3004369-2026-09-27",
-      "headline": "Virat Kohli turns sixer King as India crush West Indies in Trivandrum Virat Kohli unleashed a stunning 139 with a record nine sixes as Shubman Gill's century and Kuldeep Yadav's four-wicket haul powered India to an emphatic eight-wicket win. Kohli's explosive knock also saw him complete 15,000 ODI runs and underline his enduring class."
+      "headline": "Virat Kohli turns sixer King as India crush West Indies in TrivandrumVirat Kohli unleashed a stunning 139 with a record nine sixes as Shubman Gill's century and Kuldeep Yadav's four-wicket haul powered India to an emphatic eight-wicket win. Kohli's explosive knock also saw him complete 15,000 ODI runs and underline his enduring class."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-day-8-results-india-athletics-medals-squash-badminton-squash-3004321-2026-09-27",
-      "headline": "Day 8: Anahat Singh wins historic silver, athletics stars shine in Nagoya India enjoyed a medal-rich day at the Asian Games, with athletics producing five medals and squash adding two silvers. However, badminton endured a disappointing exit without an individual medal for the first time in 12 years, while Indian shooters remained in contention across key qualification events."
+      "headline": "Day 8: Anahat Singh wins historic silver, athletics stars shine in NagoyaIndia enjoyed a medal-rich day at the Asian Games, with athletics producing five medals and squash adding two silvers. However, badminton endured a disappointing exit without an individual medal for the first time in 12 years, while Indian shooters remained in contention across key qualification events."
     },
     {
       "sentiment": "positive",
@@ -435,41 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/india-vs-panama-football-friendly-bengaluru-traffic-logistics-performance-1-1-draw-3003893-2026-09-27",
       "headline": "Panama coach blames Bengaluru traffic, poor logistics for 1-1 draw against IndiaPanama coach Thomas Christiansen pointed to Bengaluru's traffic, travel and limited preparation after his side's 1-1 draw with India, while also accepting responsibility for a transitional team that struggled to cope with the hosts' intensity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-27-events-archery-athletics-shooting-squash-medals-3003835-2026-09-26",
-      "headline": "Highlights: Medal rush for India in track and field, Sarvesh wins silver in high jumpAsian Games Highlights, September 27: Ancy Sojan bags silver in women's long jump. Tejaswin Shankar has won his second Asian Games decathlon medal, sealing bronze in Aichi-Nagoya. Sarvesh Kushare is in action in men's high jump final. Earlier in the day, Anahat Singh and Abhay Singh won silver medals in singles squash. However, badminton stars, including PV Sindhu, lost their quarterfinals to draw a blank in the individual events."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-1st-odi-preview-predicted-xi-team-news-live-streaming-3003787-2026-09-27",
-      "headline": "Ro-Ko return as India enter final stretch of World Cup preparations with WI ODIsRohit Sharma and Virat Kohli are back in the ODI mix as India begin their World Cup preparations with a three-match series against West Indies. For India, it is about getting combinations right and giving their key players valuable game time, while West Indies have the World Cup Qualifier looming after missing out on direct qualification."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-badminton-scheduling-pv-sindhu-hs-prannoy-reaction-3003923-2026-09-27",
-      "headline": "Badminton at midnight: Shuttlers battle cruel scheduling, mediocre arrangementsAsian Games 2026: PV Sindhu's midnight match was the latest flashpoint in a gruelling badminton schedule at the Games. India's HS Prannoy called the event \"mediocre\" and raised concerns over recovery, travel and accommodation."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/george-russell-wins-azerbaijan-gp-verstappen-hadjar-3003898-2026-09-26",
-      "headline": "Russell holds off Verstappen to win Azerbaijan GP, cuts Antonelli gap to AntonelliGeorge Russell claimed a dominant Azerbaijan GP victory, holding off Max Verstappen after late pressure to secure Mercedes' third win of the season. Isack Hadjar finished third, while Kimi Antonelli recovered to fifth after starting 16th."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-shai-hope-embrace-challenge-odi-series-3003867-2026-09-26",
-      "headline": "IND vs WI: Captain Shai Hope urges West Indies to relish India challengeWest Indies captain Shai Hope has urged his team to embrace the challenge of facing India in their own backyard as they prepare for a three-match ODI series starting Sunday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/chess-olympiad-2026-india-men-beat-uzbekistan-women-draw-china-3003858-2026-09-26",
-      "headline": "Chess Olympiad: Indian men drub Uzbekistan-2, women draw with ChinaIndia's men secured a 3.5-0.5 win over Uzbekistan-2 in the penultimate round of the Chess Olympiad, keeping them in sole second place. The women's team drew 2-2 with China, leaving their medal hopes alive heading into the final round."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-september-26-india-schedule-squash-athletics-medal-events-manu-bhaker-anahat-singh-3003816-2026-09-26",
-      "headline": "Asian Games, September 27 schedule: Anahat eyes squash Gold, Manu seeks redemptionIndia's September 27 Asian Games schedule features a packed day of medal action, with squash finals, athletics events and key contests across sports. Anahat Singh and Abhay Singh headline the squash finals as India targets more medals."
     }
   ],
   "education": [
@@ -499,7 +499,7 @@
       "headline": "Fresh plea in Supreme Court to recall NEET results, reconduct examsA fresh petition has been filed in the Supreme Court\u00a0to recall the National Entrance cum Eligibility Test - Under Graduate (NEET-UG) 2024 results and re-conduct fresh examination after\u00a0discrepancies in the declared results.\r\n\r\n"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/education/story/nta-issues-clarification-after-neet-2024-controversy-cheating-in-exam-high-cut-off-2550063-2024-06-07",
       "headline": "NTA issues clarification after NEET result controversy over toppers, high cut-offIn a detailed statement, the National Testing Agency (NTA) said that the increase in cut-off and number of toppers in the NEET-UG reflect the competitive nature of the exam and maintained that the test's integrity has not been compromised."
     },
