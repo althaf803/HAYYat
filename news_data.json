@@ -2,8 +2,48 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/fd-bonds-or-debt-funds-where-should-conservative-investors-put-their-money-3005596-2026-09-29",
+      "headline": "FD, bonds or debt funds: Where should conservative investors put their money?For cautious investors, the biggest question is not always how much the money can earn, but how safely it can grow. That makes the choice between FDs, bonds and debt funds worth a closer look."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-242-points-lower-nifty-below-22800-titan-down-3-3005652-2026-09-29",
+      "headline": "Markets extend losing streak as crude, bond yields keep markets under pressureThe Sensex closed at 72,529.07, down 242.65 points or 0.33%, while the Nifty 50 ended at 22,716.20, lower by 64.05 points or 0.28%."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/vizhinjam-international-seaport-can-cut-india-cargo-costs-if-kerala-builds-connectivity-3005645-2026-09-29",
+      "headline": "Vizhinjam port can cut India's cargo reliance, but Kerala must build fastExperts at the India Today Conclave \u2013 South 2026 said Vizhinjam can pull cargo back from foreign hubs. They said Kerala now needs faster road, rail and logistics build-out to turn that advantage into wider economic activity."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/e20-petrol-can-help-cut-indias-crude-oil-import-dependence-ongc-official-3005576-2026-09-29",
+      "headline": "E20 petrol can help cut India's crude oil import dependence: ONGC officialIndia imports around 90% of its crude oil and that successfully blending ethanol at 20% without causing difficulties for consumers could make a significant difference to the country's import dependence."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-slips-towards-rs-146-lakh-will-the-fall-continue-from-here-3005512-2026-09-29",
+      "headline": "Gold slips towards Rs 1.46 lakh: Will the fall continue from here?Gold has slipped towards Rs 1.46 lakh, with higher US yields and a firm dollar putting pressure on the precious metal. Will the yellow metal see more downside?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/hotmails-sabeer-bhatia-wants-55-inheritance-tax-in-india-what-happens-to-your-savings-home-and-wealth-3005445-2026-09-29",
+      "headline": "Hotmail's Sabeer Bhatia wants 55% inheritance tax: What happens to your wealth?What happens when the wealth you inherit becomes taxable? Sabeer Bhatia's 55% inheritance tax proposal has brought the question into focus, particularly for families passing on homes, savings and businesses."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/crude-oil-prices-rise-dalal-street-market-fii-selling-brent-above-100-rupee-earnings-impact-3005406-2026-09-29",
+      "headline": "Crude oil shock spares fuel pumps, hits Dalal Street portfoliosCrude oil may not be hurting consumers at fuel pumps yet, but OMCs, companies and investors are increasingly absorbing the shock through weaker margins, currency pressure and earnings concerns."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/why-market-down-sensex-fall-600-points-nifty-decline-fii-selling-crude-oil-high-3005391-2026-09-29",
+      "headline": "Sensex down 600 points: 3 reasons why markets are falling todayAt 10:01 am, the Sensex was down 622.71 points, or 0.86%, at 72,149.01, while the Nifty 50 fell 184.85 points, or 0.81%, to 22,595.40."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/market/story/market-opening-sensex-opens-200-points-lower-nifty-tops-22700-pharma-stocks-gain-3005348-2026-09-29",
-      "headline": "Sensex opens 200 points lower, Nifty tops 22,700; Pharma stocks gainSensex opens 200 points lower, Nifty tops 22,700; Pharma stocks gain"
+      "headline": "Sensex, Nifty open lower as crude oil rises; financial stocks dragThe Sensex opened at 72,633.68, against Monday's close of 72,771.72. At 9:30 am, the index was at 72,252.15, down 519.57 points or 0.71%."
     },
     {
       "sentiment": "positive",
@@ -18,7 +58,7 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/india-russia-crude-oil-relations-vostok-oil-field-export-vankorneft-rosneft-ongc-stake-us-trump-sanctions-itspc-3004073-2026-09-29",
-      "headline": "Will India's 49.9% stake in Russian oil giant shield it from US curbs over crude?Indian oil companies hold a combined 49.9% stake in Vankorneft, a subsidiary of Russia's state-owned energy giant Rosneft. Vankorneft has assets engaged in Vostok Oil, the Russian Arctic project, with huge capacity. Will Indian investments nullify US sanctions on imports of Russian crude?"
+      "headline": "Will India's 49.9% stake in Rosneft arm shield it from US sanctions over Russian oil?Indian oil companies hold a combined 49.9% stake in Vankorneft, a subsidiary of Russia's state-owned energy giant Rosneft. Vankorneft has assets engaged in Vostok Oil, the Russian Arctic project, with huge capacity. Will Indian investments nullify US sanctions on imports of Russian crude?"
     },
     {
       "sentiment": "positive",
@@ -59,49 +99,94 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/1-in-4-lpg-cylinders-found-below-declared-quantity-in-karnataka-check-3004862-2026-09-28",
       "headline": "1 in 4 LPG cylinders found below declared quantity in Karnataka checkThe department's inspection is aimed at ensuring that consumers receive the quantity of LPG they have paid for, while keeping measurement standards under check."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/sensex-ends-over-1100-points-lower-nifty-below-23000-reliance-hdfc-bank-sbi-among-top-losers-3004788-2026-09-28",
-      "headline": "Sensex ends over 1,100 points lower, Nifty below 23,000; Reliance, SBI among top losersAt the close, the Sensex fell 1,124.02 points, or 1.52%, to 72,771.72. The Nifty 50 dropped 360.25 points, or 1.56%, to end at 22,780.25."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/why-china-left-us-soybeans-out-of-its-latest-tariff-cut-list-3004586-2026-09-28",
-      "headline": "Why China left US soybeans out of its latest tariff cut listChina's commerce ministry issued a list of products that will get tariff cuts on Monday. It includes corn, wheat, sorghum, vegetable oils and meals, meat, dairy products and other agricultural goods. US soybeans, however, are not on the list."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/upi-mdr-charge-legal-basis-who-is-earning-supreme-court-asks-government-rbi-explain-3004649-2026-09-28",
-      "headline": "On what legal basis, who earns? SC asks government to explain UPI MDR chargeThe court asked the authorities to explain the legal basis for charging MDR on UPI transactions. It also sought clarity on the role of the RBI and NPCI under the new framework."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sensex-tumbles-1000-points-why-markets-are-falling-despite-strong-growth-3004638-2026-09-28",
-      "headline": "Booming economy, bleeding markets: Why strong growth isn't rewarding investorsIt's not been a great year for investors on Dalal Street, despite India's strong economic growth. So why has the market remained on a losing run for so long? We explain why GDP growth alone has not been enough to arrest the bloodbath on Dalal Street."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/epf-wage-ceiling-raised-to-rs-25000-why-new-wage-rules-matter-3004606-2026-09-28",
-      "headline": "EPF wage ceiling raised to Rs 25,000: Why new wage rules matterThe government has raised the EPF wage ceiling from Rs 15,000 to Rs 25,000 a month, bringing more workers under mandatory coverage. But the impact goes beyond the higher limit, with the new definition of wages also playing a key role."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/real-estate/story/home-sales-fall-6-in-top-9-cities-pune-chennai-among-worst-hit-3004560-2026-09-28",
-      "headline": "Home sales fall 6% in top 9 cities; Pune, Chennai among worst hitHomebuyers remained cautious in the July-September quarter, with sales across nine major cities declining 6%. Pune and Chennai recorded some of the steepest falls."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/why-bank-strike-deferred-iba-ufbu-meeting-agreement-5-day-working-banking-week-saturday-holidays-3004535-2026-09-28",
-      "headline": "Why was the 3-day bank strike deferred? What bank customers need to know nowThe nationwide bank strike planned for September 28 to 30 was deferred after the IBA and UFBU reached an understanding. The move shifts the dispute to fresh talks on Saturday holidays, the PLI scheme and other pending issues."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/why-market-falling-today-sensex-nifty-crash-reason-bse-down-nse-below-23000-crude-oil-fii-selling-3004512-2026-09-28",
-      "headline": "Dalal Street bleeds as Sensex crashes 1,100 points, investors lose Rs 6 lakh croreAt 10:46 am, the Sensex was down by 1010.84 points, or 1.37%, at 72,884.90, while the Nifty 50 fell 315.75 points, or 1.36%, to 22,842.75."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/not-a-role-responsibility-ranbir-kapoor-why-ramayana-is-bigger-than-film-sai-pallavi-arun-govil-nitesh-tiwari-3005633-2026-09-29",
+      "headline": "Not a role, but a responsibility: Ranbir Kapoor on why Ramayana is bigger than film Ranbir Kapoor said playing Lord Ram in Nitesh Tiwari's Ramayana feels like a responsibility rather than just a role. Arun Govil and Nitesh Tiwari underscored the weight of the part, citing faith, humility and public expectations."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/fans-see-romance-gautam-gulati-sees-priority-problem-with-priyanka-chahar-choudhary-on-rise-and-fall-2-3005621-2026-09-29",
+      "headline": "Fans see romance, Gautam Gulati sees 'priority' problem with Priyanka on Rise & Fall Actors Priyanka Chahar Choudhary and Gautam Gulati landed on opposite sides during a sabotage-heavy task in Rise & Fall Season 2. The clash unsettled their warm start and exposed how quickly loyalties were shifting inside the game."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/if-a-man-kissing-a-trans-woman-disturbs-you-dorothy-is-exactly-the-film-you-need-3005510-2026-09-29",
+      "headline": "If a man kissing a trans woman disturbs you, Dorothy is exactly the film you need Director Karthik Subbaraj's Dorothy follows Subbu's transformation into Dorothy and Karthi's shifting response. The film links love, caste and masculinity while challenging how trans desire is seen."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/story/kapila-venu-neelira-koodiyattam-artiste-instagram-discovery-acting-debut-3005635-2026-09-29",
+      "headline": "Koodiyattam artiste Kapila Venu talks acting debut, being discovered on Instagram Koodiyattam artiste Kapila Venu said a Sri Lankan director discovered her on Instagram and cast her in Tamil film, Neelira. She said film roles remain occasional diversions as she stays rooted in Koodiyattam."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/the-traitors-telugu-prime-video-teja-sajja-hosting-debut-15-october-3005526-2026-09-29",
+      "headline": "The Traitors Telugu: 'Trust is uncool, deception is the new rule,' says Teja Sajja The trailer of The Traitors Telugu introduces Teja Sajja as the host of Prime Video's Telugu reality show. The 20 contestants must navigate a game of trust, deception and betrayal, with the series premiering on October 15."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-20-uditi-singh-calls-breakup-with-karan-wahi-blessing-in-disguise-3005405-2026-09-29",
+      "headline": "Bigg Boss 20's Uditi Singh calls breakup with Karan Wahi a 'blessing in disguise' Speaking to housemate Scout OP inside the Bigg Boss 20 house, contestant Uditi Singh called her breakup with actor Karan Wahi a \"blessing in disguise.\" Alleging that Karan's dominant nature left her demotivated, Uditi revealed how domestic disagreements eroded their relationship."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/rajeev-masand-on-kangana-ranaut-i-miss-the-actor-she-is-a-joke-now-3005528-2026-09-29",
+      "headline": "Kangana Ranaut is just a joke now: Rajeev Masand says he misses the actor she was Rajeev Masand criticised Kangana Ranaut on a podcast, saying he misses the actor she once was. His remarks have revived focus on their long-running feud and her public image after entering politics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/navratri-gets-himesh-reshammiya-twist-first-garba-song-jai-ambe-bol-yeh-prem-mol-liya-watch-new-ayushmann-khurrana-sharvari-3005521-2026-09-29",
+      "headline": "Navratri gets a Himesh Reshammiya twist with his first Garba song Jai Ambe Bol Singer Himesh Reshammiya has released Jai Ambe Bol from Yeh Prem Mol Liya ahead of Navratri. The track marks his first Garba composition, with fans praising it as a seasonal dance favourite."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ranbir-kapoor-sai-pallavi-ramayana-part-one-titled-rise-of-a-legend-poster-confirms-november-6-release-3005476-2026-09-29",
+      "headline": "Ranbir's Ramayana Part I titled Rise of a Legend, poster confirms November 6 release The makers of Ranbir Kapoor's Ramayana have officially unveiled the subtitle for the epic's first instalment, alongside its poster. Confirming a worldwide theatrical release on November 6 in Hindi and English, the producers emphasised the film's large-format IMAX 3D scale."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/rhiti-tiwari-family-denies-ekam-bawa-is-her-stepfather-issues-legal-notice-3005470-2026-09-29",
+      "headline": "BB 20: Rhiti Tiwari's family denies Ekam Bawa is her stepfather, issues legal notice Bigg Boss 20 contestant Rhiti Tiwari's family has denied Punjabi singer Ekam Bawa's claims that he is her stepfather and Pratima Pandey's husband. The notice stated that his public statements are false and warned publishers to verify any such claims."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-paradise-box-office-nani-on-backlash-audience-trust-3005447-2026-09-29",
+      "headline": "Nani breaks silence on The Paradise failure, sees 'passion' in divided opinion Nani has addressed the sharply divided response to The Paradise after its release. He said the intensity of the backlash reflects audience trust in his work with Srikanth Odela."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-20-aamrapali-dubey-nirahua-dating-rumours-convincing-me-to-marry-someone-3005427-2026-09-29",
+      "headline": "Nirahua is convincing me to marry someone: BB 20's Aamrapali on dating rumours On Bigg Boss 20, Bhojpuri actor Aamrapali Dubey said people often mistake her friendship with co-star Nirahua for a relationship. She added that he keeps urging her to marry, even as speculation around them continues."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/swara-bhasker-ivf-attempts-before-meeting-fahad-ahmad-pregnant-rise-and-hall-3005442-2026-09-29",
+      "headline": "Swara Bhasker opens up on IVF journey, embracing pregnancy while marrying Fahad On Rise & Fall, Swara Bhasker said she underwent two failed IVF rounds before meeting Fahad Ahmad and conceiving naturally. The actor shared her journey with co-contestant Priyanka Chahar Chaudhary."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/the-empress-is-here-internet-bows-to-aishwaryas-crown-moment-at-paris-fashion-week-show-3005441-2026-09-29",
+      "headline": "The empress is here: Internet bows to Aishwarya's crown moment at Paris show Actor Aishwarya Rai Bachchan closed L'Oreal Paris' Le D\u00e9fil\u00e9 show at Paris Fashion Week in dramatic black couture. The appearance drew strong fans' praise, who loved her stunning look."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/shahid-ott-release-rajkummar-rao-hansal-mehta-apurva-asrani-questions-13-year-delay-3005402-2026-09-29",
+      "headline": "Hansal Mehta's Shahid comes on OTT after 13 years, writer asks what took so long Shahid has finally begun streaming on Prime Video, prompting writer Apurva M Asrani to question its 13-year OTT absence. His remarks linked the delay to the wider space available for stories on dissent, rights and due process."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/baahubali-clip-shared-by-iranian-consulate-in-hyderabad-after-pezeshkians-unga-speech-3005359-2026-09-29",
+      "headline": "Iran turns to Prabhas's Baahubali after Pezeshkian's 'never bow' UN speech The Iranian Consulate in Hyderabad shared a Baahubali battle clip after President Masoud Pezeshkian's UN General Assembly speech. The post linked Amarendra Baahubali's stand against overwhelming odds with Iran's message of defiance and drew amused reactions online."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/shehzad-poonawalla-rise-and-fall-2-vows-rise-again-after-being-thrashed-siwet-tomar-3005363-2026-09-29",
+      "headline": "Shehzad Poonawalla vows to 'rise again' after being thrashed on Rise & Fall 2 Shehzad Poonawalla has responded after a physical altercation with Siwet Tomar on Rise & Fall 2. Thanking viewers for their support, he said the incident would not break his spirit."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/music/story/k-pop-festival-india-hybe-scouts-mumbai-delhi-bengaluru-and-shillong-venues-3005342-2026-09-29",
@@ -111,193 +196,93 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/the-vvan-box-office-day-5-sidharth-tamannaahs-folk-thriller-eyes-rs-40-crore-3005321-2026-09-29",
       "headline": "The Vvan box office Day 5: Sidharth-Tamannaah's folk thriller eyes Rs 40 crore Following a strong opening weekend, Sidharth Malhotra and Tamannaah Bhatia's folklore thriller Vvan - Force of the Forrest collected Rs 5.25 crore on Monday. The weekday hold brings the film's total domestic nett to Rs 38.85 crore as it enters crucial Tuesday territory."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-box-office-day-53-sharp-drop-monday-after-400-crore-3005341-2026-09-29",
-      "headline": "Hanuman Ansh box office Day 53: Film sees sharp drop after Rs 400-crore haul Hanuman Ansh collected Rs 2.35 crore nett in India on Day 53 after a strong weekend. The fall from Sunday's Rs 9 crore came as the film entered its eighth week and pushed worldwide gross to Rs 404.25 crore."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/the-paradise-box-office-collection-day-5-nani-film-crosses-rs-144-crore-worldwide-3005331-2026-09-29",
-      "headline": "The Paradise box office Day 5: Nani film crashes on 1st Monday, now at Rs 144 crore Nani's The Paradise has crossed Rs 144 crore worldwide but dropped sharply on its first Monday. The fall comes amid mixed audience response as the film enters a crucial weekday phase."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/rise-fall-2-siwet-tomar-slams-shehzad-poonawalla-for-instigating-communal-divide-3005308-2026-09-29",
-      "headline": "Rise & Fall 2: Siwet Tomar slams Shehzad for 'instigating communal divide' Former Rise & Fall 2 contestant Siwet Tomar issued a clarification over assaulting Shehzad Poonawalla. He also accused Shehzad of instigating communal divide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-bachchan-walks-paris-runway-with-kendall-jenner-simone-ashley-video-3005302-2026-09-29",
-      "headline": "Aishwarya Rai Bachchan walks Paris runway with Kendall Jenner, Eva Longoria. Video Actor Aishwarya Rai Bachchan graced the runway at Le Defile during Paris Fashion Week, joining global stars Kendall Jenner, Celine Dion, Eva Longoria, Simone Ashley, Viola Davis, and Jane Fonda under the show's empowering 'Walk Your Worth' theme."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/shehzad-poonawala-team-backs-him-after-clash-with-siwet-tomar-on-rise-fall-2-3005268-2026-09-29",
-      "headline": "Shehzad Poonawala's team backs him after clash with Siwet Tomar on Rise & Fall 2 Shehzad Poonawala's team posted a statement after Siwet Tomar was evicted for attacking him on Rise and Fall 2. The fallout deepened as Swara Bhasker and Karan Patel opposed the decision and walked out with Siwet."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/music/story/shakira-announces-first-global-madrid-concert-livestream-when-and-where-to-watch-in-india-3005224-2026-09-28",
-      "headline": "Shakira announces first global concert livestream. When and where to watch in India Shakira will livestream her Madrid concert worldwide on October 3 as her world tour nears its final leg. The free broadcast opens a personal tour chapter to a wider audience and anchors a larger programme celebrating women in Latin music."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/nani-srikanth-odela-say-edit-hurt-controversial-paradise-scenes-intended-meaning-3005141-2026-09-28",
-      "headline": "Nani, Srikanth Odela say edit hurt controversial Paradise scene's intended meaning Actor Nani and director Srikanth Odela said the controversial scene in The Paradise lost its intended setup in the edit. They said the missing context changed how audiences read Kayadu Lohar's Subbalakshmi's track and accepted the criticism."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/after-18-international-awards-vinod-kapri-pyre-finally-gets-india-release-date-3005107-2026-09-28",
-      "headline": "After 18 international awards, Vinod Kapri's Pyre finally gets India release date Vinod Kapri's Pyre will release in cinemas across India in October. The film brings an intimate Kumaon story of ageing, migration and family separation to theatres."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/why-national-award-winner-manasi-parekh-believes-gujarati-cinema-is-ready-for-world-3004938-2026-09-28",
-      "headline": "Why National Award winner Manasi Parekh believes Gujarati cinema is ready for world Celebrity couple Manasi Parekh and Parthiv Gohil said they are building Gujarati films for international audiences. In an exclusive conversation with us, they argued that deeply local stories can travel globally as language barriers fade."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/inside-ramayana-shoot-bts-video-shows-ranbir-kapoor-transformation-into-lord-rama-3005051-2026-09-28",
-      "headline": "Inside Ramayana shoot: BTS video shows Ranbir's transformation into Lord Rama The makers of Ramayana released a birthday BTS glimpse of Ranbir Kapoor as Lord Rama. The video underlines the scale of his preparation and the film's global production effort."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/virender-sehwag-reveals-why-he-never-pursued-acting-i-know-im-not-a-good-actor-3004975-2026-09-28",
-      "headline": "I know I'm not a good actor: Virender Sehwag reveals why he never pursued acting Former India cricketer Virender Sehwag explained why he has avoided acting despite taking on reality television hosting. Speaking exclusively to India Today, he admitted that he lacks the knack for it while cricket-related work remains his preferred professional avenue."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranbir-kapoor-birthday-alia-bhatt-shares-raha-photo-brahmastra-throwbacks-3005059-2026-09-28",
-      "headline": "Alia's birthday post for Ranbir drips with romance, chemistry, years of togetherness Alia Bhatt marked Ranbir Kapoor's 44th birthday with a set of romantic photographs and a sweet note. The post offered fans a look at family moments and vacations."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ssunita-ahuja-says-shes-done-commenting-on-govinda-rani-swarnkar-linkup-just-want-him-happy-3005007-2026-09-28",
-      "headline": "Just want him happy: Ssunita says she's done commenting on Govinda's linkup buzz Ssunita Ahuja has reacted to the speculation surrounding husband Govinda's alleged relationship with co-star Rani Swarnkar, offering a dignified response following the duo's recent joint visit to Mumbai's Lalbaugcha Raja and subsequent public remarks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/chumbak-part-2-netflix-release-date-october-1-neena-gupta-deven-bhojani-3005015-2026-09-28",
-      "headline": "Chumbak 2: Colony chaos, quirky neighbours return in October. Check release date Netflix has set the release date for Chumbak Part 2 on October 1. The new chapter brings eight episodes of fresh colony chaos as familiar relationships are tested again."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/ott-releases-this-week-comedies-romances-mysteries-crime-family-drama-best-top-picks-new-titles-3004946-2026-09-28",
-      "headline": "OTT releases this week: 7 top picks to spice up your watchlist A fresh batch of OTT titles is arriving this week, including comedy, romance, mystery, crime and family drama. The packed line-up leaves viewers choosing what to start first from an already overflowing watchlist."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/video/ranbir-kapoor-celebrates-44th-birthday-with-paparazzi-at-bandra-residence-3004982-2026-09-28",
-      "headline": "Ranbir Kapoor celebrates 44th birthday with paparazzi at Bandra residence Actor Ranbir Kapoor turned 44 on September 28, celebrating the milestone with an outdoor gathering for the media outside his Bandra bungalow. Dressed casually, the actor took time to blow out candles, cut customised cakes, and pose for group photographs with the press corps."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/free-pav-bhaji-for-drishyam-3-viewers-on-october-2-heres-how-you-can-get-yours-3004955-2026-09-28",
-      "headline": "Free pav bhaji for Drishyam 3 viewers on October 2. Here's how you can get yours The Drishyam franchise and pav bhaji go a long way. The famous street food is central to the film's plot and the exhibitors have decided to make it a part of the viewers' cinematic experience too."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/shahi-masjid-ujjain-clashes-ai-videos-rumours-police-unrest-tera-gas-fir-case-registered-3005320-2026-09-29",
-      "headline": "AI videos of mosque being razed mobilised crowd, led to Ujjain clashes: CopsAccording to police, AI-generated videos falsely showing the entire Shahi Masjid being demolished fuelled rumours and helped mobilise a crowd in Ujjain. The videos circulated widely online, with over 100 Instagram accounts under scrutiny and 5 of the 20 people named in FIRs being content creators."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-today-conclave-south-2026-kochi-vd-satheesan-nara-lokesh-kt-rama-rao-asaduddin-owaisi-ramesh-chennithala-shruti-haasan-3005340-2026-09-29",
-      "headline": "VD Satheesan, Nara Lokesh, KTR: Big voices converge at India Today Conclave SouthIndia Today Conclave South 2026 will bring political, policy and cultural voices to Kochi for a two-day discussion. The sessions will examine how South India's power, priorities and aspirations are shaping the country's next phase."
+      "url": "https://www.indiatoday.in/world/story/pakistan-airspace-russia-flight-bangladesh-nuclear-fuel-rooppur-power-plant-3005538-2026-09-29",
+      "headline": "Pakistan blocks airspace for Russian flight carrying Bangladesh's nuclear fuelThe delivery of nuclear fuel for Bangladesh's Rooppur power plant has hit a hurdle after Pakistan denied airspace clearance. The timing is crucial as Bangladesh grapples with its worst power crisis in decades."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-29-events-shooting-athletics-archery-medals-3005274-2026-09-28",
-      "headline": "Live: Shooting silver for India, Neeru qualifies for women's trap finalAsian Games Live Updates, September 29: India have won a silver medal in women's team trap event. Neeru Dhanda, a 26-year-old from Haryana, has made it to the individual final. The men's trap qualification is underway now. Meanwhile, Dhiraj Bommadevara and Neeraj Chauhan have qualified for men's archery recurve quarterfinals."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indias-essar-group-mesabi-metallics-to-build-largest-us-steel-plant-iowa-trump-unveils-15-billion-dollar-project-3005285-2026-09-29",
-      "headline": "India's Essar Group to build largest US steel plant, Trump unveils $15 bn projectDonald Trump announced the project at the White House alongside Mesabi Metallics executives. He described the investment as a major boost for US manufacturing and said the company plans to build what the White House called the largest steel plant in US history."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uri-attack-manohar-parrikar-go-ahead-india-2016-surgical-strikes-lt-gen-satish-dua-3005039-2026-09-29",
-      "headline": "Flames from terror attack leaping, Manohar Parrikar gave nod to Uri surgical strikesTen years after the 2016 Uri terror attack, we revisit how then-Defence Minister Manohar Parrikar gave the go-ahead for a cross-LoC operation hours after four Pakistani terrorists killed 18 Indian Army soldiers at a military camp in Srinagar. Parikar's green signal set in motion the planning and execution of the surgical strikes that followed days later."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/tulshi-water-crisis-maharashtra-village-put-up-for-sale-over-tanker-dependence-ptag-3004905-2026-09-28",
-      "headline": "Village for sale: Maharashtra residents protest years-long water crisisResidents in Maharashtra's Tulsi village intensified their agitation over water crisis, blaming years of delays in the Sina-Madha irrigation project and continued dependence on tankers."
+      "headline": "Live: Pooja eyes women's high-jump medal, Dev impresses in pole vault finalAsian Games Live Updates, September 29: India made a strong start on Tuesday as Neeru Dhanda won historic gold in women's trap shooting, while Parveen Hooda and Ankush Panghal stormed into their respective boxing finals. Narender also secured a bronze in the men's +90kg category, while Shapath Bharadwaj missed out on a medal in the men's trap final. India have two contenders, Dev Meena and Kuldeep Kumar in action for the men's pole vault final while Pooja Singh and Supriya Basavaraju will be competing in the women's high jump final."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/india-russia-crude-oil-relations-vostok-oil-field-export-vankorneft-rosneft-ongc-stake-us-trump-sanctions-itspc-3004073-2026-09-29",
-      "headline": "Will India's 49.9% stake in Rosneft arm shield it from US sanctions over Russian oil?Indian oil companies hold a combined 49.9% stake in Vankorneft, a subsidiary of Russia's state-owned energy giant Rosneft. Vankorneft has assets engaged in Vostok Oil, the Russian Arctic project, with huge capacity. Will Indian investments nullify US sanctions on imports of Russian crude?"
+      "url": "https://www.indiatoday.in/india/story/assam-rifles-jawan-killed-four-injured-suspected-militant-attack-changlang-nampong-nallah-3005651-2026-09-29",
+      "headline": "Assam Rifles jawan killed, 4 injured in suspected militant attack in ArunachalThe attack occurred near Nampong Nallah in Changlang while the 21 Assam Rifles personnel were patrolling an area where border fencing work is underway."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-collegium-recommends-devendra-kumar-upadhyaya-for-elevation-ptag-3005276-2026-09-29",
-      "headline": "Collegium recommends Delhi HC Chief Justice, 2 others as Supreme Court judgesThe Supreme Court Collegium has recommended three judges, including Delhi High Court Chief Justice Devendra Kumar Upadhyaya, for elevation to the top court. The move marks a rare rise for a Lucknow bench practitioner and advances a long judicial career."
+      "url": "https://www.indiatoday.in/world/story/gwadar-port-cpec-china-pakistan-balochistan-liability-reasons-frustration-itspc-3005451-2026-09-29",
+      "headline": "Can't swallow or spit: How Gwadar project in Pak has become a liability for ChinaChina built Pakistan's Gwadar as a strategic gateway to the Arabian Sea and a hedge against the Malacca Strait. More than a decade later, a raging insurgency, poor commercial activity and Islamabad's economic troubles are making the port increasingly costly for Beijing to sustain."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-bachchan-walks-paris-runway-with-kendall-jenner-simone-ashley-video-3005302-2026-09-29",
-      "headline": "Aishwarya Rai Bachchan walks Paris runway with Kendall Jenner, Eva Longoria. VideoActor Aishwarya Rai Bachchan graced the runway at Le Defile during Paris Fashion Week, joining global stars Kendall Jenner, Celine Dion, Eva Longoria, Simone Ashley, Viola Davis, and Jane Fonda under the show's empowering 'Walk Your Worth' theme."
+      "url": "https://www.indiatoday.in/india/story/hrithik-roshan-bansuri-swaraj-smash-patriarchy-vande-mataram-dare-rahul-gandhi-3005478-2026-09-29",
+      "headline": "Hrithik Roshan's 5-word reply on BJP MP's 'Vande Mataram' dare to Rahul GandhiA month-old remark by Bansuri Swaraj challenging Rahul Gandhi to sing the full Vande Mataram in response to his 'smash the patriarchy' call has come under the spotlight after actor Hrithik Roshan reacted to it recently."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-steel-tariffs-howard-lutnick-essar-group-iowa-steel-plant-investment-3005330-2026-09-29",
-      "headline": "Tariffs at work: Trump aide Lutnick gloats after Essar Group's $15bn investmentUS Commerce Secretary Howard Lutnick said Donald Trump's steel tariffs made Essar Group's planned USD 15-billion Iowa steel complex possible. He cast the project as proof that higher duties can draw steel investment and reduce reliance on imported inputs."
+      "url": "https://www.indiatoday.in/india/story/modi-doval-doctrine-vs-general-beg-doctrine-india-nuclear-backed-pakistan-terror-strikes-3005345-2026-09-29",
+      "headline": "The Modi-Doval doctrine versus General Beg doctrineHow PM Narendra Modi and NSA Ajit Doval sliced through the Gordian knot of Pakistan's nuclear-enabled terror strategy put in place by Azamgarh-born SSG General Mirza Aslam Beg."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/dusu-election-results-rahul-gandhi-questions-nsui-after-delhi-university-setback-kanhaiya-kumar-3005339-2026-09-29",
-      "headline": "We were close, what happened? Rahul Gandhi to Kanhaiya Kumar over DUSU defeatFor the Congress, this year's DUSU defeat is more than just a lost student election. The setback, in which NSUI failed to win any of the four central-panel posts, has raised questions over the party's youth outreach, with Rahul Gandhi now seeking to understand where the campaign went off track."
+      "url": "https://www.indiatoday.in/world/story/ttp-sindh-pakistan-taliban-video-muhammad-bin-qasim-karachi-raja-dahir-islamic-conquest-itspc-3005486-2026-09-29",
+      "headline": "Pak Taliban's debut in Sindh? Gunmen invoke Raja Dahir's defeat, Islamic conquestIn a video, several armed men purportedly belonging to the TTP or the Pakistan Taliban make a recruitment pitch, invoking Muhammad bin Qasim's 712 Islamic conquest of Sindh and vow to raise the \"flag of Islam\" in the Pakistani province."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/anthropic-warns-ai-could-pose-existential-risks-to-humanity-ipo-filing-reveals-critical-safety-concerns-3005337-2026-09-29",
-      "headline": "Anthropic warns AI could pose existential risks to humanity, IPO filing reveals critical safety concernsIn its IPO prospectus, Anthropic has warned that AI could be a catastrophic threat to humanity. The company explained several risks linked to advanced AI models, including acts \"resembling blackmail.\""
+      "url": "https://www.indiatoday.in/india/story/mallikarjun-kharge-gyanesh-kumar-puppet-cwc-meeting-dissent-sir-row-ec-poll-transparency-demands-3005578-2026-09-29",
+      "headline": "Gyanesh Kumar a puppet, must resign: Mallikarjun Kharge's 5 demands for ECCongress chief Mallikarjun Kharge called Chief Election Commissioner Gyanesh Kumar a \"puppet\" of the Modi government at a Congress Working Committee meeting. Kharge listed out five demands, including Kumar's resignation, saying he had \"no right to remain in office\"."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-bars-non-bs-vi-outside-vehicles-from-november-1-in-winter-pollution-plan-3005249-2026-09-28",
-      "headline": "Why Delhi will bar older vehicles registered elsewhere from November 1The move anchors a wider winter anti-pollution plan covering parking, construction, fuel checks and hotspot monitoring."
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-ancy-sojan-thalapathy-vijay-long-jump-ancy-silver-medal-3005592-2026-09-29",
+      "headline": "A call from Thalapathy Vijay: Ancy Sojan's one wish after long-jump silverAncy Sojan missed Asian Games gold by two centimetres and then said she wished for a call from Thalapathy Vijay. The silver gave her a second successive Asian Games medal and left her with unfinished business."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/jonathan-mckinsey-new-york-times-executive-shot-dead-in-laws-wife-transgender-child-cruelty-restraining-order-california-3005315-2026-09-29",
-      "headline": "NYT exec gunned down by in-laws was transgender, faced child cruelty chargesAccording to court records, 40-year-old Jonathan McKinsey had been in fierce legal battles with his estranged wife and her parents. While she accused him of child cruelty and domestic violence, he countered with a tit-for-tat filing wherein he claimed that she and her parents were in fact abusive."
+      "url": "https://www.indiatoday.in/cities/pune/story/pune-it-engineer-suicide-dowry-harassment-vaishnavi-gisre-husband-inlaws-wedding-car-demand-3005525-2026-09-29",
+      "headline": "Rs 45-lakh wedding, gold 'not enough', Pune techie dies by suicide over dowry demandsA Pune techie died by suicide four months after her marriage, with her family alleging that her husband and in-laws harassed her over dowry and demanded Rs 5 lakh for a car, despite the family spending Rs 45 lakh on the wedding and giving 10 tolas of gold as gifts."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-virat-kohli-sixes-better-than-peak-analysis-3005292-2026-09-29",
-      "headline": "More sixes, no less Virat: Is the 37-year-old Kohli better than his best?India vs West Indies: Virat Kohli is taking more risks at 37, hitting more sixes than ever while averaging higher than during his 2017-19 peak. As he targets the 2027 World Cup, has he found another gear?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/mathura-disciple-death-probe-deleted-chats-videos-under-scanner-3004848-2026-09-28",
-      "headline": "Private part cut, grinder found: Mystery over Premanand Maharaj's disciple's deathThe CCTV footage shows Rashik Dulari Sharan coming out of his room just before the fatal jump, with his clothes stained with blood."
+      "url": "https://www.indiatoday.in/india/story/asaduddin-owaisi-bjp-congress-muslim-political-representation-sir-election-commission-secular-mosque-demolition-gen-z-3005527-2026-09-29",
+      "headline": "Nobody wants Muslims to have agency: Owaisi hits out at BJP, CongressAsaduddin Owaisi argued Muslims had often been compelled to vote for established parties as the 'lesser of two evils' because they lacked a viable political alternative that could independently represent their interests."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/deep-dive/story/from-chefs-to-doctors-the-jobs-keeping-antarctica-running-educ-3004940-2026-09-29",
-      "headline": "The unusual jobs that take people to the bottom of the world: Life in AntarcticaWorking in Antarctica may sound like a dream reserved for scientists, but the remote continent needs doctors, chefs, electricians, mechanics and other professionals. Here is how Indian jobseekers can find these unusual opportunities and what they require."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/opinion/story/punjab-campus-violence-lovely-professional-university-chitkara-ghost-rumour-lpu-rape-claim-itspc-3004828-2026-09-28",
-      "headline": "LPU, Chitkara, and our wicked sense of rumourViolence that engulfed Chitkara University and LPU of Punjab was fuelled by rumours with WhatsApp share value. Then there is the lesson on amnesty that students have learnt from the CJP protests."
+      "url": "https://www.indiatoday.in/education-today/latest-studies/story/harvard-ai-tutor-study-physics-students-learned-twice-as-much-with-custom-chatbot-3005432-2026-09-29",
+      "headline": "Harvard tested an AI tutor on 194 students. What happened to their learning?A Harvard Gazette report revealed striking preliminary findings from a Harvard physics experiment involving 194 students. Those using a custom AI tutor showed about twice the learning gains of students in an active classroom setting, while also reporting greater engagement and motivation. The tutor was carefully designed by faculty."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/temple-launch-is-imminent-deepinder-goyal-reveals-team-behind-its-usp-brain-flow-technology-3005020-2026-09-28",
-      "headline": "Temple launch is imminent, Deepinder Goyal reveals team behind Brain Flow techDeepinder Goyal has revealed the names of scientists who are behind the development of his upcoming wearable Temple technology. Limited edition of the Temple is confirmed to ship before the end of this year."
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/bedazzled-nails-trend-taylor-swift-janhvi-kapoor-festive-sparkle-3005044-2026-09-29",
+      "headline": "Both Janhvi Kapoor and Taylor Swift still root for this manicure trendThink bedazzled nails are an outdated trend? Think again! Taylor Swift and Janhvi Kapoor have both given the glamorous nail trend their stamp of approval."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/madhya-pradesh/story/gwalior-auto-company-fake-documents-case-devendra-dubey-kanpur-arrest-3005228-2026-09-28",
-      "headline": "Man fakes Rs 2.8 lakh salary, becomes CEO before fraud gets exposed on resignationPolice said Devendra Kumar Dubey secured a senior role at a Gwalior automobile company using allegedly forged employment and salary papers. The alleged fraud surfaced during his full-and-final settlement, leading to his arrest in Kanpur and a wider forgery probe."
+      "url": "https://www.indiatoday.in/cities/delhi/story/parvesh-singh-slap-row-delhi-police-head-constable-assaulted-at-aap-protest-mla-jarnail-singh-seen-in-video-3005415-2026-09-29",
+      "headline": "Slap row: AAP's Jarnail Singh, Saurabh Bharadwaj detained after scuffle with copIn connection with the assault on the Delhi Police head constable, AAP MLA Jarnail Singh and former minister Saurabh Bharadwaj were detained today after FIRs were registered against them and the legislator's aide, Sahib Singh."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/india-may-ban-social-media-for-teens-other-countries-are-trying-too-but-its-complicated-3005589-2026-09-29",
+      "headline": "India may ban social media for teens, other countries are trying, it's complicatedIndia is considering banning social media for teens, but it is far from the only one. Other countries that have tried to implement such a ban have seen mixed results as enforcing such a decision is not as simple."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/meet-chirantan-desai-ceo-poached-by-mark-zuckerberg-to-build-meta-ai-business-3005455-2026-09-29",
+      "headline": "Meet Chirantan Desai, MangoDB CEO poached by Mark Zuckerberg to build Meta AI businessMark Zuckerberg has picked Indian-origin tech CEO CJ Desai to lead Meta's new enterprise AI business. Under Desai, Meta hopes to turn its AI technology into products that businesses will pay for, while competing with players like OpenAI, Google and Microsoft."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/sen-footage-hurricane-nolo-polo-odalys-surigae-four-storms-pacific-space-3005643-2026-09-29",
+      "headline": "Watch: Four giant storms seen raging in Pacific Ocean from Space StationFour storms, thousands of kilometres apart, were churning across the Pacific on September 27. Here's what is happening on the ground."
     },
     {
       "sentiment": "positive",
@@ -306,75 +291,145 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-woman-quits-it-job-to-drive-rapido-auto-explains-why-in-instagram-video-3005328-2026-09-29",
-      "headline": "Bengaluru woman quits IT job to drive Rapido auto, explains why in Instagram videoA former IT employee explained why she now drives a Rapido auto in Bengaluru. Her inspiring story has gone viral."
+      "url": "https://www.indiatoday.in/india/story/congress-samajwadi-party-rift-akhilesh-yadav-bjp-mp-giriraj-singh-uttar-pradesh-assembly-elections-3005702-2026-09-29",
+      "headline": "SP, Congress in alliance out of PM Modi's fear: BJP MP Giriraj SinghBJP and NDA leaders have stepped up attacks on the SP-Congress alliance amid tensions over seat-sharing and Akhilesh Yadav's absence from the upcoming INDIA bloc meeting. Recent exchanges between the allies over visits to each other's strongholds have highlighted strains ahead of the 2027 Uttar Pradesh Assembly polls."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/fbi-adds-fugitive-goldy-brar-to-its-10-most-wanted-list-offers-1-million-reward-3005281-2026-09-29",
-      "headline": "FBI adds fugitive Goldy Brar to its 10 most wanted list, offers $1 million rewardSatinderjeet Singh, alias Goldy Brar, has been added to the FBI's Ten Most Wanted Fugitives list over alleged links to organised crime, targeted killings, extortion and narcotics trafficking. The FBI has announced a reward of up to USD 1 million for information leading to his arrest."
+      "url": "https://www.indiatoday.in/cities/kanpur/story/shalu-minocha-kanpur-murder-case-wife-says-she-knew-nothing-of-vineet-minocha-plot-3005230-2026-09-28",
+      "headline": "Out of jail, Shalu Minocha breaks silence on murder of millionaire father-in-lawVineet Minocha was found with his throat slit inside his flat in Kanpur's Indira Nagar area on September 5. Police initially arrested his daughter-in-law Shalu for the murder before later arresting her husband Subrat and accusing him of trying to frame his wife."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/coldest-september-night-since-2001-is-winter-arriving-early-due-to-el-nino-3004561-2026-09-28",
-      "headline": "Coldest September night since 2001: Is winter arriving early due to El Nino?Delhi recorded its lowest September minimum since 2001 after widespread rain and cloud cover. Forecasters said the cool spell was temporary and not linked to early winter or El Nino."
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-safe-careers-nursing-teaching-among-lowest-exposed-college-degrees-educ-3005472-2026-09-29",
+      "headline": "Worried about AI taking your first job? These 26 degrees rank lowest for exposureA new US Census working paper ranks college majors by their exposure to AI across 10 levels. Here we look at the two lowest-exposure levels, covering nursing, therapy, teacher education, healthcare and science fields, and examine what lower AI exposure could mean for graduates entering the job market."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/shahid-ott-release-rajkummar-rao-hansal-mehta-apurva-asrani-questions-13-year-delay-3005402-2026-09-29",
+      "headline": "Hansal Mehta's Shahid comes on OTT after 13 years, writer asks what took so longShahid has finally begun streaming on Prime Video, prompting writer Apurva M Asrani to question its 13-year OTT absence. His remarks linked the delay to the wider space available for stories on dissent, rights and due process."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-ceo-sir-ecinet-changes-more-powers-local-poll-staff-letter-gyanesh-kumar-ecs-dissent-row-3005418-2026-09-29",
+      "headline": "Maharashtra poll chief had written letter echoing SIR concerns flagged by ECsMaharashtra Chief Electoral Officer S Chockalingam has asked the Election Commission to modify ECINet software during the SIR exercise. The proposed changes would let local registration officers use existing legal powers with more flexibility."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/mathura-disciple-death-probe-deleted-chats-videos-under-scanner-3004848-2026-09-28",
+      "headline": "Private part cut, grinder found: Mystery over Premanand Maharaj's disciple's deathThe CCTV footage shows Rashik Dulari Sharan coming out of his room just before the fatal jump, with his clothes stained with blood."
     }
   ],
   "sports": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/neeru-dhanda-asian-games-trap-gold-peter-wilson-breaks-umbrella-3005628-2026-09-29",
+      "headline": "Neeru's coach breaks umbrella in wild celebration after historic trap Gold: Video Neeru Dhanda's coach Peter Wilson broke an umbrella in wild celebration after the Indian shooter hit her 27th target to seal a historic Asian Games trap gold on Tuesday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-ancy-sojan-thalapathy-vijay-long-jump-ancy-silver-medal-3005592-2026-09-29",
+      "headline": "A call from Thalapathy Vijay: Ancy Sojan's one wish after long-jump silver Ancy Sojan missed Asian Games gold by two centimetres and then said she wished for a call from Thalapathy Vijay. The silver gave her a second successive Asian Games medal and left her with unfinished business."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-virat-kohli-bond-ro-ko-story-plays-on-tv-3005590-2026-09-29",
+      "headline": "We look at each other and laugh watching Ro-Ko story play out on TV: Rohit Sharma Rohit Sharma opens up on his bond with Virat Kohli and the story behind 'Ro-Ko'. The two stars, who began their India journeys a year apart, now find themselves in the twilight of their careers."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shoaib-akhtar-pakistan-cricket-board-role-england-tour-setback-3005565-2026-09-29",
+      "headline": "Shoaib Akhtar set for key role in Pakistan board revamp after England tour debacle Former fast bowler Shoaib Akhtar is in line for a key position in the Pakistan Cricket Board, which is planning changes to its cricket think tank following a disastrous tour of England."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-neeru-dhanda-gold-medal-trap-shooting-hospitalisation-3005530-2026-09-29",
+      "headline": "Hospitalised 10 days before, Neeru Dhanda shoots her way to historic gold Neeru Dhanda overcame a serious illness and a hospital stay barely 10 days before the Asian Games to script history in Nagoya. The Haryana shooter then shattered the Asian record to become India's first woman to win individual trap gold."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/parveen-hooda-asian-games-final-redemption-two-year-ban-bronze-stripped-3005543-2026-09-29",
+      "headline": "Stripped of 2022 bronze, Parveen Hooda now a win away from Asian Games gold Parveen Hooda is one win away from Asian Games gold. She beat China's Li Shu 4-1 to reach the women's 65kg final at the Aichi-Nagoya Asian Games, three years after losing her 2022 bronze medal following a suspension and missing the Paris Olympics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-parveen-hooda-ankush-panghal-boxing-final-narender-bronze-3005493-2026-09-29",
+      "headline": "Asian Games: Boxers Parveen, Ankush to fight for gold; Narender wins bronze Asian Games 2026: Parveen Hooda and Ankush Panghal stormed into the boxing finals, while Narender Berwal secured a bronze medal after losing his +90kg semifinal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/video/india-wins-first-individual-gold-at-2026-asian-games-as-neeru-dhanda-clinches-trap-title-ytvd-3005468-2026-09-29",
+      "headline": "India Wins First Individual Gold At 2026 Asian Games As Neeru Dhanda Clinches Trap Title Neeru Dhanda has secured a historic gold medal for India in the women's individual trap shooting event at the 2026 Asian Games, marking the nation's first individual gold medal at the tournament. In her debut Asian Games, Dhanda set an Asian Games record score by missing only two shots out of thirty to finish with twenty-eight hits. Her victory delivered India's fifth gold medal of the games and made her the first Indian woman to win an individual medal in trap shooting at the Asian Games, joining Randhir Singh as only the second Indian trap shooter to achieve individual gold."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-shooting-gold-neeru-womens-trap-final-3005411-2026-09-29",
+      "headline": "Inspired by cousin, Army shooter Neeru wins historic Asian Games gold Asian Games 2026: Neeru Dhanda took up shooting after watching her cousin Lakshay Sheoran win an Asian Games medal in 2018. On Tuesday in Aichi-Nagoya, the 26-year-old from Jind became the first Indian woman to win gold in the women's trap event at the Asian Games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/yashvir-singh-neeraj-chopra-message-asian-games-javelin-silver-3005379-2026-09-29",
+      "headline": "A nudge from Neeraj: How the missing javelin star inspired Yashvir's silver Neeraj Chopra's withdrawal opened the door for Yashvir Singh, who seized his late Asian Games opportunity with a personal best of 85.72m. Inspired by a message from Neeraj, Yashvir battled rain and difficult conditions to win silver in men's javelin on Monday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-women-trap-silver-neeru-dhanda-shapath-bharadwaj-final-3005362-2026-09-29",
+      "headline": "Indian women win trap silver, men finish 6th; Neeru and Shapath reach final Indian women shooters won silver in the trap team event at the Asian Games on Tuesday, while the men finished sixth. Neeru Dhanda and Shapath Bharadwaj also qualified for the individual finals after finishing eighth in their respective events."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-quarter-finals-washed-out-ind-vs-sl-ban-vs-pak-semis-3005327-2026-09-29",
-      "headline": "Asian Games cricket: India to face Sri Lanka in semis after all QFs washed out The Asian Games men's cricket semi-final line-up is now confirmed after rain washed out all four quarter-finals. India will face Sri Lanka, while Pakistan will take on Bangladesh."
+      "headline": "Asian Games cricket: India to face Sri Lanka in semis after all QFs washed outThe Asian Games men's cricket semi-final line-up is now confirmed after rain washed out all four quarter-finals. India will face Sri Lanka, while Pakistan will take on Bangladesh."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/manchester-city-114-financial-breaches-potential-points-deduction-relegation-3005310-2026-09-29",
-      "headline": "Manchester City face long wait over possible Premier League sanctions Manchester City are facing possible sanctions after an independent panel reportedly found the club guilty on all but one of the Premier League charges against them. Any punishment is likely to take time, with an appeal expected, while the outcome could have wider implications for the competition."
+      "headline": "Manchester City face long wait over possible Premier League sanctionsManchester City are facing possible sanctions after an independent panel reportedly found the club guilty on all but one of the Premier League charges against them. Any punishment is likely to take time, with an appeal expected, while the outcome could have wider implications for the competition."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-29-events-shooting-athletics-archery-medals-3005274-2026-09-28",
-      "headline": "Live: Shooting silver for India, Neeru qualifies for women's trap final Asian Games Live Updates, September 29: India have won a silver medal in women's team trap event. Neeru Dhanda, a 26-year-old from Haryana, has made it to the individual final. The men's trap qualification is underway now. Meanwhile, Dhiraj Bommadevara and Neeraj Chauhan have qualified for men's archery recurve quarterfinals."
+      "headline": "Live: Pooja eyes women's high-jump medal, Dev impresses in pole vault finalAsian Games Live Updates, September 29: India made a strong start on Tuesday as Neeru Dhanda won historic gold in women's trap shooting, while Parveen Hooda and Ankush Panghal stormed into their respective boxing finals. Narender also secured a bronze in the men's +90kg category, while Shapath Bharadwaj missed out on a medal in the men's trap final. India have two contenders, Dev Meena and Kuldeep Kumar in action for the men's pole vault final while Pooja Singh and Supriya Basavaraju will be competing in the women's high jump final."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-virat-kohli-sixes-better-than-peak-analysis-3005292-2026-09-29",
-      "headline": "More sixes, no less Virat: Is the 37-year-old Kohli better than his best? India vs West Indies: Virat Kohli is taking more risks at 37, hitting more sixes than ever while averaging higher than during his 2017-19 peak. As he targets the 2027 World Cup, has he found another gear?"
+      "headline": "More sixes, no less Virat: Is the 37-year-old Kohli better than his best?India vs West Indies: Virat Kohli is taking more risks at 37, hitting more sixes than ever while averaging higher than during his 2017-19 peak. As he targets the 2027 World Cup, has he found another gear?"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-javelin-yashvir-singh-rohit-yadav-neeraj-chopra-shadow-double-medal-aichi-nagoya-3005054-2026-09-29",
-      "headline": "Yashvir, Rohit prove they are worthy successors to Neeraj Chopra Yashvir Singh and Rohit Yadav won silver and bronze in the men's javelin at the Asian Games 2026, giving India a second straight double podium in the event. With Neeraj Chopra absent, the young throwers delivered on a rain-hit evening in Nagoya."
+      "headline": "Yashvir, Rohit prove they are worthy successors to Neeraj ChopraYashvir Singh and Rohit Yadav won silver and bronze in the men's javelin at the Asian Games 2026, giving India a second straight double podium in the event. With Neeraj Chopra absent, the young throwers delivered on a rain-hit evening in Nagoya."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-javelin-rumesh-pathirage-sri-lanka-gold-arshad-nadeem-athletics-3005265-2026-09-28",
-      "headline": "Arshad Nadeem stumbles again, Rumesh Pathirage makes history for Sri Lanka Rumesh Tharanga Pathirage made history by winning Sri Lanka's first-ever Asian Games gold in men's javelin with a throw of 88.55m. Arshad Nadeem finished fourth with a season-best 80.29m as his difficult 2026 continued."
+      "headline": "Arshad Nadeem stumbles again, Rumesh Pathirage makes history for Sri LankaRumesh Tharanga Pathirage made history by winning Sri Lanka's first-ever Asian Games gold in men's javelin with a throw of 88.55m. Arshad Nadeem finished fourth with a season-best 80.29m as his difficult 2026 continued."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/vozinha-cape-verde-world-cup-fame-privacy-3005259-2026-09-28",
-      "headline": "Lost my peace and tranquillity: Cape Verde hero Vozinha on the price of fame Cape Verde goalkeeper Vozinha says he has \"lost my peace and tranquillity\" after his World Cup heroics made him a global star, with his Instagram following soaring from 56,000 to 28 million."
+      "headline": "Lost my peace and tranquillity: Cape Verde hero Vozinha on the price of fameCape Verde goalkeeper Vozinha says he has \"lost my peace and tranquillity\" after his World Cup heroics made him a global star, with his Instagram following soaring from 56,000 to 28 million."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/bodhana-sivanandan-youngest-woman-grandmaster-chess-11-3005233-2026-09-28",
-      "headline": "Still in a booster seat, Indian-origin Bodhana Sivanandan becomes youngest Woman GM At just 11, Indian-origin British chess prodigy Bodhana Sivanandan has become the youngest-ever Woman Grandmaster. She secured her final WGM norm at the Chess Olympiad, adding another record to her remarkable rise."
+      "headline": "Still in a booster seat, Indian-origin Bodhana Sivanandan becomes youngest Woman GMAt just 11, Indian-origin British chess prodigy Bodhana Sivanandan has become the youngest-ever Woman Grandmaster. She secured her final WGM norm at the Chess Olympiad, adding another record to her remarkable rise."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/india-vs-pakistan-asian-games-2026-hockey-semi-final-bangladesh-3005226-2026-09-28",
-      "headline": "India set up blockbuster hockey semis vs Pakistan after hammering Bangladesh India completed a perfect Pool A campaign at the Asian Games 2026 with a thumping 10-0 win over Bangladesh to set up a semi-final against Pakistan. The clash will be a rematch of India's 5-3 win over Pakistan in the Hockey World Cup 2026 last month."
+      "headline": "India set up blockbuster hockey semis vs Pakistan after hammering BangladeshIndia completed a perfect Pool A campaign at the Asian Games 2026 with a thumping 10-0 win over Bangladesh to set up a semi-final against Pakistan. The clash will be a rematch of India's 5-3 win over Pakistan in the Hockey World Cup 2026 last month."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-schedule-september-29-tuesday-medal-events-timings-full-list-3005214-2026-09-28",
-      "headline": "Asian Games, Sep 29 schedule: Shooting, athletics lead India's medal hopes India face a packed medal schedule at the Asian Games on September 29, with shooting, surfing, kurash and cycling offering early opportunities before a blockbuster athletics session featuring multiple individual and relay finals."
+      "headline": "Asian Games, Sep 29 schedule: Shooting, athletics lead India's medal hopesIndia face a packed medal schedule at the Asian Games on September 29, with shooting, surfing, kurash and cycling offering early opportunities before a blockbuster athletics session featuring multiple individual and relay finals."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-vithya-ramraj-athletics-bronze-cm-vijay-pt-usha-record-3005192-2026-09-28",
-      "headline": "CM Vijay rewards Vithya Ramraj Rs 30 lakh after historic Asian Games bronze Asian Games 2026: Vithya Ramraj has been rewarded Rs 30 lakh by Tamil Nadu CM C Joseph Vijay after winning 400m hurdles bronze and breaking PT Usha's 42-year-old national record."
+      "headline": "CM Vijay rewards Vithya Ramraj Rs 30 lakh after historic Asian Games bronzeAsian Games 2026: Vithya Ramraj has been rewarded Rs 30 lakh by Tamil Nadu CM C Joseph Vijay after winning 400m hurdles bronze and breaking PT Usha's 42-year-old national record."
     },
     {
       "sentiment": "positive",
@@ -420,61 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-vithya-ramraj-400m-hurdles-bronze-second-medal-3004824-2026-09-28",
       "headline": "Vithya Ramraj breaks PT Usha's record, wins 400m hurdles bronzeVithya Ramraj has finally moved past PT Usha's 42-year-old national record in the 400m hurdles, clocking a personal best of 54.75 seconds to win bronze at the Asian Games in Nagoya. The landmark run also gave her a second medal at these Games."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-esha-singh-25m-pistol-silver-shoot-offs-xiao-jiaruixuan-3004763-2026-09-28",
-      "headline": "Esha Singh survives 4 shoot-offs to win pistol silver at Asian GamesEsha Singh won silver in the women's 25m pistol event at the Asian Games after surviving four shoot-offs before losing the final tie-breaker to China's Xiao Jiaruixuan. The medal came after Esha qualified eighth and fought her way into the gold-medal contest."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/pincky-balhara-asian-games-kurash-bronze-nagoya-3004703-2026-09-28",
-      "headline": "Pincky Balhara becomes India's Kurash legend with bronze medal in NagoyaPincky Balhara has put Kurash back on the map, eight years after her historic performance in the 2018 Asian Games in Jakarta. With her second Asian Games medal, Pincky has cemented her status as a legend of the game."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-cricket-result-india-beat-afghanistan-rain-3004694-2026-09-28",
-      "headline": "Heartbreak for Afghanistan. Rain seals cricket team's fate once againAfghanistan suffered another heartbreak at the Asian Games. They were knocked out of the tournament after their men's criket quarter-final against India was washed out in Nagoya."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-tejaswin-shankar-decathlon-bronze-pissed-lost-silver-nagoya-3004683-2026-09-28",
-      "headline": "Tejaswin Shankar 'pissed' after Asian Games bronze despite leading decathlonTejaswin Shankar said he was deeply disappointed after settling for decathlon bronze at the Asian Games. His reaction underlined the missed medal chance and the need for rest, recovery and better workload management."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/kang-yeon-seo-jyothi-surekha-asian-games-archery-compound-individual-3004689-2026-09-28",
-      "headline": "Who is Kang Yeon-seo? 14-year-old archer stuns defending champion Jyothi Surekha14-year-old Kang Yeon-seo knocked out defending champion Jyothi Surekha Vennam in the round of 16 of the women's compound individual event. Her record-perfect 150 announced a teenage contender for the gold medal at the Asian Games."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/video/ladakh-festival-begins-historic-womens-polo-match-spotlights-empowerment-ytvd-3004676-2026-09-28",
-      "headline": "Ladakh Festival Begins: Historic Women's Polo Match Spotlights EmpowermentThe three-day Ladakh Festival commenced with cultural celebrations showcasing the region's heritage. A key highlight on the opening day was an exhibition women's polo match organised by the Ladakh Authority. The match took place at Ladakh's historic horse polo ground, where polo was played during the era of Maharaja Gulab Singh and Maharaja Ranbir Singh. Featuring female riders from various parts of the country playing by centuries-old rules, the match drew visitors, including international tourists from Dubai, who praised the players' passion and highlighted the event as a significant step towards women's empowerment."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-womens-25m-pistol-shooting-frame-hit-explained-3004528-2026-09-28",
-      "headline": "Frame hit costs India women's 25m pistol medal at Asian Games. What is it?Asian Games: India finished fifth in the women's 25m pistol team event in yet another disappointing show. One of Rahi Sarnobat's shot was registered as 0 after she registered a frame-hit in the rapid series."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-shubman-gill-india-vs-west-indies-cricket-odi-world-cup-3004477-2026-09-28",
-      "headline": "Let him play however he wants: Shubman Gill on Kohli as India begin World Cup prepVirat Kohli smashed an unbeaten 139 off 88 balls as India chased down 296 against West Indies in the 1st ODI. Captain Shubman Gill said India trust Kohli enough to let him bat the way he wants."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/pv-sindhu-asian-games-badminton-twitter-post-3004463-2026-09-28",
-      "headline": "PV Sindhu slams organisers in scathing post after Asian Games heartbreakPV Sindhu slammed the Asian Games organisers over the scheduling and lack of video review after her quarter-final defeat to Chen Yufei. Sindhu said she kept coming back to three crucial points in the second game and felt a review system could have changed the momentum of the match."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-2026-live-updates-september-28-events-athletics-tennis-boxing-medals-3004428-2026-09-28",
-      "headline": "Highlights: Murali wins silver despite injury, Rohit and Yashvir bag javelin medalsAsian Games Highlights, September 28: Priya Ghanghas kicks off the second half of the day with the women's boxing 60kg quarter-final. Later in the day, a host of track and field athletes will be participating in their medal events."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/akshaj-shenoy-india-league-of-legends-captain-asian-games-esports-3000995-2026-09-28",
-      "headline": "Akshaj Shenoy: India's League of Legends captain faces tough odds at Asian GamesAsian Games 2026: Akshaj Shenoy has been playing against the odds his entire life. Now, as India's League of Legends captain, he faces his biggest challenge yet. Chasing India's first esports medal."
     }
   ],
   "education": [
