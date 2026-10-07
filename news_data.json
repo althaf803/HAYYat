@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/paytm-payments-bank-rbi-second-schedule-ppbl-removed-from-scheduled-banks-list-3012046-2026-10-07",
+      "headline": "RBI removes Paytm Payments Bank from Scheduled List after license cancellationThe RBI has removed Paytm Payments Bank from the Second Schedule of the RBI Act. The step follows the cancellation of its licence and years of regulatory action."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/small-upi-fee-unlikely-to-hit-transaction-volumes-says-rbi-governor-3011611-2026-10-07",
       "headline": "Small UPI fee unlikely to hit transaction volumes, says RBI GovernorSpeaking after the RBI's October monetary policy review on Wednesday, Malhotra said the central bank does not expect a significant fall in UPI transaction volumes after the introduction of a limited merchant discount rate (MDR)."
     },
@@ -94,14 +99,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/tata-sons-ipo-tata-trusts-trustees-clash-over-restructuring-plan-noel-venu-vijay-3010795-2026-10-06",
       "headline": "Tata Trusts rift: Noel, 3 trustees challenge Venu, Vijay over Tata Sons listingFour Tata Trusts trustees have accused Venu Srinivasan and Vijay Singh of departing from the group's long-held opposition to listing Tata Sons. The exchange has intensified a wider dispute over restructuring, governance and how the controlling shareholder should influence the holding company's future."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/why-insurance-brokers-are-opposing-irdais-proposed-commission-reforms-3010778-2026-10-06",
-      "headline": "Why insurance brokers are opposing IRDAI's proposed commission reformsThe IRDAI proposed the changes in a discussion paper released in late September. Stakeholders have been asked to submit their feedback by October 25."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/income-tax-raids-at-namit-malhotras-office-home-a-month-before-ramayana-release-3012038-2026-10-07",
+      "headline": "Income Tax raids at Namit Malhotra's office, home a month before Ramayana release The Income Tax Department searched Ramayana producer Namit Malhotra's office, Prime Focus production house, and his home in Mumbai on Wednesday. His film Ramayana: Part 1 will release next month."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/hanuman-ansh-composer-dhirendra-mulkalwar-says-visit-to-kainchi-dham-led-him-to-film-3011953-2026-10-07",
+      "headline": "Hanuman Ansh composer Dhirendra Mulkalwar says Kainchi Dham led him to film Dhirendra Mulkalwar says scoring Hanuman Ansh felt miraculous after his long-awaited visit to Kainchi Dham. The film's success and the emergence of Siyavar Ramchandra Ki Jai have deepened that personal connection."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/ask-vijay-for-support-ajith-kumar-seeks-fans-support-ahead-of-race-gets-trolled-3011903-2026-10-07",
@@ -186,23 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/television/story/archana-gautam-mumbai-cafe-theft-oye-churros-cctv-cash-counter-robbery-3011383-2026-10-07",
       "headline": "Bigg Boss 16's Archana Gautam's Mumbai cafe robbed, actor shares CCTV footage Archana Gautam has alleged that a man robbed her Mumbai caf\u00e9 and took away the cash counter. She has shared CCTV footage, filed an FIR and urged people to stay alert."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/chiranjeevi-srikanth-odela-film-delayed-nani-says-talks-pending-after-the-paradise-3011386-2026-10-07",
-      "headline": "Chiranjeevi-Srikanth Odela film delayed? Producer Nani shares an update Nani said the Chiranjeevi-Srikanth Odela film has not moved forward as expected after The Paradise took longer to complete. His remarks indicate the team is yet to discuss a revised timeline as Chiranjeevi has finished other films."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/jailer-2-has-rajinikanth-hrithik-mohanlal-and-shivanna-but-where-is-the-buzz-3011134-2026-10-07",
-      "headline": "Jailer 2 has Rajinikanth, Hrithik, Mohanlal and Shivanna. But where is the buzz? Jailer 2 is only eight days away from its grand release, but the buzz surrounding the film doesn't match the hype of Jailer (2025). The Rajinikanth world is here, but are makers doing enough to take it back to its audiences?"
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-ktr-nepo-jibe-election-commission-protest-telangana-gyanesh-kumar-revanth-reddy-3011600-2026-10-07",
-      "headline": "Rahul Gandhi backing vote chor, says KTR as Congress leads vote chori protestEven as Rahul Gandhi alleged \"vote chori\" and led a protest in Delhi, BRS leader KT Rama Rao alleged that the Congress leader had placed a \"vote chor\" in Telangana. He used the \"nepo kid\" taunt at Rahul Gandhi."
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-makes-another-nobel-peace-prize-pitch-with-eight-wars-claim-and-iran-hint-3012064-2026-10-08",
+      "headline": "Not bragging, I settled 8 wars: Trump makes another Nobel Peace Prize pitchDonald Trump is making another pitch for the Nobel Peace Prize, saying he has settled 8 wars and insisting he is not bragging. The US president has repeatedly claimed his diplomatic efforts deserve the award."
     },
     {
       "sentiment": "positive",
@@ -211,8 +211,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pm-modi-efforts-undermine-bring-him-down-former-serbia-president-3011761-2026-10-07",
-      "headline": "Trying to tear him down: Ex-Serbian president flags bid to undermine PM ModiFormer Serbian president Aleksandar Vucic credited PM Modi with elevating India's standing on the global stage even as he flagged efforts to 'undermine' him and 'tear him down'."
+      "url": "https://www.indiatoday.in/world/story/trump-does-not-think-mysterious-death-in-russian-plague-lab-was-bioweapon-incident-3012056-2026-10-08",
+      "headline": "Don't think it was a bioweapon: Trump on mysterious death in Russian plague labThe 28-year-old laboratory worker, Darya Shipilova, died last week after developing pneumonia of unknown origin while working at the Irkutsk Anti-Plague Research Institute in Siberia. US President Donald Trump, however, says Washington does not believe the case is linked to a biological weapon."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-ktr-nepo-jibe-election-commission-protest-telangana-gyanesh-kumar-revanth-reddy-3011600-2026-10-07",
+      "headline": "Rahul Gandhi backing vote chor, says KTR as Congress leads vote chori protestEven as Rahul Gandhi alleged \"vote chori\" and led a protest in Delhi, BRS leader KT Rama Rao alleged that the Congress leader had placed a \"vote chor\" in Telangana. He used the \"nepo kid\" taunt at Rahul Gandhi."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/swiss-president-guy-parmelin-visit-narendra-modi-indian-cheese-gift-konark-gulmarg-yeoor-3011792-2026-10-07",
+      "headline": "Gifting the Swiss Desi Cheese and ChutzpahIndia has gifted cheese to Switzerland. Under the packaging sits a 4,500-year-old argument about what you are allowed to do to milk."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/story/gym-brawl-in-ups-baghpat-caught-on-cctv-fight-spills-onto-street-police-register-case-3012063-2026-10-08",
+      "headline": "Inside gym, then on street: CCTV captures UP's Baghpat men in violent brawlAn argument between two groups of men at a gym in Baghpat escalated into a violent clash inside the facility and then outside on the street. CCTV footage of both fights went viral, and police have registered a case and begun action."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-surprise-protests-congress-street-fight-modi-government-3012031-2026-10-07",
+      "headline": "Rahul Gandhi's 'guerrilla politics': Surprise moves, small teams and attacks on govtRahul Gandhi has increasingly used sudden protests, marches and unannounced appearances to confront the Modi government. The approach is shaping a more combative political image as Congress leans on him for street mobilisation."
     },
     {
       "sentiment": "negative",
@@ -221,33 +241,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/mohsin-naqvi-shehbaz-sharif-swipe-pakistan-civil-military-power-asim-munir-imran-khan-3011446-2026-10-07",
-      "headline": "Some absent for a month: Munir's aide Naqvi lectures after PM Sharif's foreign tripPakistan Interior Minister and Asim Munir's aide, Mohsin Naqvi, lectured leaders on accountability, saying some leaders were absent from their offices for a month. Pakistan PM Shehbaz Sharif, who returned from a weeks-long trip to the US and the UK, was in the audience. Naqvi's remarks, and his apparent contrast with an unnamed tireless official, come as Pakistan's balance of power tilts further towards Asim Munir and away from the civilian government."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/jyotiraditya-scindia-opposition-vote-chori-sir-modi-northeast-growth-push-3011971-2026-10-07",
-      "headline": "Win elections, no SIR; lose, then vote chori: Scindia attacks Rahul Gandhi, PriyankaUnion Minister Jyotiraditya Scindia hit out at Rahul Gandhi and the Opposition over their \"vote chori\" allegations and protests against the Election Commission, saying political leaders must put \"India first\" rather than \"kursi first.\" He also questioned Rahul's conduct during the protests and said there should be a process for political opposition."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/month-after-satya-niketan-pg-collapse-3-storey-building-collapses-in-delhis-seemapuri-people-feared-trapped-3011658-2026-10-07",
-      "headline": "3, including child, killed after 4-storey building collapses in DelhiAccording to the Delhi Fire Service (DFS), a call regarding the incident was received at around 3:15 pm. Four fire department vehicles were immediately rushed to the spot in Seemapuri, where rescue operations were launched."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/indore/story/indore-road-collapse-narmada-pipeline-leak-pardeshipura-3011963-2026-10-07",
-      "headline": "Video: Leaking water pipeline causes Indore road to collapse, leaves craterA road in Indore's Pardeshipura area collapsed after a leaking Narmada pipeline weakened the soil beneath it. The incident has renewed scrutiny of underground line maintenance after similar road damage elsewhere in the city."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/swiss-president-guy-parmelin-visit-narendra-modi-indian-cheese-gift-konark-gulmarg-yeoor-3011792-2026-10-07",
-      "headline": "Gifting the Swiss Desi Cheese and ChutzpahIndia has gifted cheese to Switzerland. Under the packaging sits a 4,500-year-old argument about what you are allowed to do to milk."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-priyanka-gandhi-detained-again-opposition-protest-gyanesh-kumar-3011910-2026-10-07",
-      "headline": "Pics: Rahul, Priyanka dragged, detained twice in 2 days as anti-CEC stir intensifiesRahul and Priyanka Gandhi were detained twice in two days during anti-CEC protests, with dramatic visuals showing them being carried away by police. From Rahul climbing barricades to an eight-hour sit-in and a second showdown near Jantar Mantar, the Opposition's campaign intensified."
+      "url": "https://www.indiatoday.in/india/story/pm-narendra-modi-10-policy-decisions-25-years-seva-head-of-government-gujarat-cm-pm-itspc-3011469-2026-10-07",
+      "headline": "From Jyotigram to JAM and Sindoor. Modi's 10 big decisions in 25 years of sewaAs Prime Minister Narendra Modi marks 25 years as the head of governments in Gujarat and at the Centre, it's worth revisiting 10 major decisions from his political journey. Together, they offer a glimpse into how his governments sought to reshape governance, the economy, constitutional politics and the country's security response."
     },
     {
       "sentiment": "positive",
@@ -256,13 +251,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-narendra-modi-10-policy-decisions-25-years-seva-head-of-government-gujarat-cm-pm-itspc-3011469-2026-10-07",
-      "headline": "From Jyotigram to JAM and Sindoor. Modi's 10 big decisions in 25 years of sewaAs Prime Minister Narendra Modi marks 25 years as the head of governments in Gujarat and at the Centre, it's worth revisiting 10 major decisions from his political journey. Together, they offer a glimpse into how his governments sought to reshape governance, the economy, constitutional politics and the country's security response."
+      "url": "https://www.indiatoday.in/india/story/indigo-patna-lucknow-flight-hit-by-lightning-at-17000-feet-damages-planes-nose-lands-safely-in-lucknow-3012010-2026-10-07",
+      "headline": "Lightning hits IndiGo flight, damages jet's nose; plane lands safely in LucknowAn IndiGo flight from Patna to Lucknow was struck by lightning at 17,000 feet, damaging its nose. The pilot safely landed the aircraft with 104 passengers."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/flydubai-incident-envoy-reuven-azar-islamist-terror-wave-israel-india-pakistan-hamas-3011601-2026-10-07",
-      "headline": "New terror wave coming: Israeli envoy warns India, Israel after flydubai horrorIsraeli envoy to India Reuven Azar, in an exclusive interview with India Today, warned of a new radical Islamist terror attack wave and how Hamas was spreading its activities beyond the Middle East."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/delhi-police-constable-ankit-kasana-assault-during-rahul-gandhi-detention-3012009-2026-10-07",
+      "headline": "Delhi cop alleges protesters tore uniform, bit him during Rahul Gandhi's detentionA Delhi Police constable alleged that 30-35 protesters assaulted him, tore his uniform and bit and scratched him while police were detaining Rahul Gandhi during the Opposition's protest near Jantar Mantar."
     },
     {
       "sentiment": "positive",
@@ -276,8 +271,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/mumbai-woman-night-walk-in-her-housing-society-led-to-advice-on-home-loan-trap-3011786-2026-10-07",
-      "headline": "Mumbai woman's night walk in her housing society led to advice on 'home loan trap'A Mumbai woman questioned whether residents who had spent heavily on their homes actually had enough time to use the amenities they were paying for."
+      "url": "https://www.indiatoday.in/india/maharashtra/story/pune-milk-adulteration-maharashtra-fda-detergent-nonylphenol-ethoxylate-3012062-2026-10-08",
+      "headline": "Detergent, chemical found in milk as Maharashtra FDA cracks adulteration networkThe Maharashtra FDA and Pune Rural Police say they have uncovered an organised milk adulteration network in Pune district after raids and laboratory tests. The probe has traced alleged links from adulterating substances to dairies, collection centres and processors as the crackdown widens."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/paytm-payments-bank-rbi-second-schedule-ppbl-removed-from-scheduled-banks-list-3012046-2026-10-07",
+      "headline": "RBI removes Paytm Payments Bank from Scheduled List after license cancellationThe RBI has removed Paytm Payments Bank from the Second Schedule of the RBI Act. The step follows the cancellation of its licence and years of regulatory action."
     },
     {
       "sentiment": "positive",
@@ -286,13 +286,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-delhi-protest-bjp-alleges-push-on-woman-police-officer-pushing-ptag-3011856-2026-10-07",
-      "headline": "Rahul Gandhi tried to push woman cop during anti-CEC protest in Delhi, claims BJPThe BJP alleged that Rahul Gandhi deliberately pushed and inappropriately touched a woman police officer during the protest, calling his conduct 'disgraceful' and demanding an apology."
+      "url": "https://www.indiatoday.in/world/story/pm-modi-efforts-undermine-bring-him-down-former-serbia-president-3011761-2026-10-07",
+      "headline": "Trying to tear him down: Ex-Serbian president flags bid to undermine PM ModiFormer Serbian president Aleksandar Vucic credited PM Modi with elevating India's standing on the global stage even as he flagged efforts to 'undermine' him and 'tear him down'."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/bhuvneshwar-kumar-india-comeback-mohammed-shami-hope-india-recall-3011912-2026-10-07",
-      "headline": "Bhuvneshwar Kumar did it. Can Mohammed Shami script his own India comeback?Bhuvneshwar Kumar's return to India's T20I squad has revived debate around Mohammed Shami's comeback prospects. While Bhuvneshwar forced his way back with two outstanding IPL seasons, Shami's case rests largely on his consistency in domestic cricket."
+      "url": "https://www.indiatoday.in/india/story/jyotiraditya-scindia-opposition-vote-chori-sir-modi-northeast-growth-push-3011971-2026-10-07",
+      "headline": "Win elections, no SIR; lose, then vote chori: Scindia attacks Rahul Gandhi, PriyankaUnion Minister Jyotiraditya Scindia hit out at Rahul Gandhi and the Opposition over their \"vote chori\" allegations and protests against the Election Commission, saying political leaders must put \"India first\" rather than \"kursi first.\" He also questioned Rahul's conduct during the protests and said there should be a process for political opposition."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/month-after-satya-niketan-pg-collapse-3-storey-building-collapses-in-delhis-seemapuri-people-feared-trapped-3011658-2026-10-07",
+      "headline": "3, including child, killed after 4-storey building collapses in DelhiAccording to the Delhi Fire Service (DFS), a call regarding the incident was received at around 3:15 pm. Four fire department vehicles were immediately rushed to the spot in Seemapuri, where rescue operations were launched."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/shehzad-poonawalla-folding-swara-bhasker-saree-on-rise-fall-2-wasnt-on-fans-bingo-card-3011854-2026-10-07",
+      "headline": "Shehzad Poonawalla folding Swara's saree on Rise & Fall 2 wasn't on fans' bingo cardA new Rise & Fall Season 2 clip has viewers talking. It shows Shehzad Poonawalla helping Swara Bhasker fold her saree, giving fans another glimpse of their unexpected bond."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/travel/story/drishyam-house-north-goa-villa-film-location-3011594-2026-10-07",
+      "headline": "Drishyam's iconic house is real. Here's where it isThe 100-year-old villa in North Goa, which was used as the Salgaonkar home, is getting attention again ahead of Drishyam: The Conclusion."
     },
     {
       "sentiment": "negative",
@@ -301,26 +316,31 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/travel/story/drishyam-house-north-goa-villa-film-location-3011594-2026-10-07",
-      "headline": "The Goa house from Drishyam is real. And it's now a tourist spotThe 100-year-old villa in North Goa, which was used as the Salgaonkar home, is getting attention again ahead of Drishyam: The Conclusion."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/mithun-chakraborty-appointed-bengal-govt-advisor-to-hold-cabinet-rank-in-information-cultural-affairs-dept-3011829-2026-10-07",
-      "headline": "Mithun Chakraborty named Bengal govt advisor, to hold Cabinet rank in key ministryThe appointment comes as the BJP government seeks to strengthen its focus on Bengal's cultural and film sectors. The announcement was made by Adhikari during an event linked to the centenary celebrations of legendary Bengali actor Uttam Kumar."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/crew-12-dragon-undocking-iss-splashdown-jessica-meir-jack-hathaway-nasa-esa-3011661-2026-10-07",
-      "headline": "Watch: Four astronauts undock from Space Station for fiery return to EarthNasa's Crew-12 astronauts have undocked from the ISS after 237 days in orbit and are heading back to Earth aboard a SpaceX Dragon spacecraft. Here's all you need to know."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/sonipat-woman-alleges-husband-hid-identity-johnny-javed-khan-first-marriage-3010768-2026-10-06",
-      "headline": "Instagram friendship, Hindu wedding, then woman finds husband was MuslimA Haryana woman has claimed that her husband concealed his identity and first marriage and later subjected her and her children to harassment, threats and pressure to convert."
+      "url": "https://www.indiatoday.in/cities/indore/story/indore-road-collapse-narmada-pipeline-leak-pardeshipura-3011963-2026-10-07",
+      "headline": "Video: Leaking water pipeline causes Indore road to collapse, leaves craterA road in Indore's Pardeshipura area collapsed after a leaking Narmada pipeline weakened the soil beneath it. The incident has renewed scrutiny of underground line maintenance after similar road damage elsewhere in the city."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/mikel-arteta-signs-new-arsenal-contract-until-2030-premier-league-title-win-3012025-2026-10-07",
+      "headline": "Arteta signs new Arsenal deal until 2030 after Premier League title triumph Arsenal manager Mikel Arteta has signed a new contract until June 2030 after guiding the club to their first Premier League title in 22 years last season, extending the Spaniard's tenure at the helm as the English champions look to build on their remarkable turnaround under his leadership."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sa20-mi-legend-kieron-pollard-joins-joburg-super-kings-3012017-2026-10-07",
+      "headline": "16 years after losing Pollard in auction, Super Kings finally sign MI legend Kieron Pollard will wear the Super Kings yellow in the SA20 after Joburg Super Kings bought the former Mumbai Indians star for R1.5 million at the Season 5 auction. The move comes 16 years after Chennai Super Kings tried to sign Pollard at the 2010 IPL auction."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/inside-sourav-gangulys-plan-to-revive-rishabh-pants-ipl-career-3012006-2026-10-07",
+      "headline": "Inside Sourav Ganguly's plan to revive Rishabh Pant's IPL career Delhi Capitals head coach Sourav Ganguly has a clear plan for Rishabh Pant: put him back in the middle order. Could it revive Pant's Indian Premier League career?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-shreyas-iyer-t20i-hundred-abhishek-nayar-help-rohit-rahul-3011985-2026-10-07",
+      "headline": "After Rohit Sharma and KL Rahul, Abhishek Nayar helps Shreyas Iyer find his rhythm Shreyas Iyer's maiden T20I hundred came after a timely conversation with former India batting coach Abhishek Nayar, who spent nearly two hours with him working on technical issues that had been troubling the batter since the Asian Games."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/para-shooters-allege-corruption-in-asian-games-selection-3011984-2026-10-07",
@@ -359,22 +379,22 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/u23-world-championships-indian-wrestlers-us-visa-refused-age-unemployment-3011738-2026-10-07",
-      "headline": "USA refuses visas to Indian wrestlers ahead of World Championships. Here's why The US has refused visas to nine Indian wrestlers ahead of the U23 World Wrestling Championships in Las Vegas. The WFI said the athletes were refused over their age and employment status."
+      "headline": "USA refuses visas to Indian wrestlers ahead of World Championships. Here's whyThe US has refused visas to nine Indian wrestlers ahead of the U23 World Wrestling Championships in Las Vegas. The WFI said the athletes were refused over their age and employment status."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-india-league-crisis-salima-tete-savita-punia-sports-ministry-revival-3011734-2026-10-07",
-      "headline": "Save Hockey India League: Salima, Savita's plea gets Sports Ministry response Indian hockey stars Salima Tete and Savita Punia's emotional plea to save the Hockey India League has received a response, with the Sports Ministry forming a seven-member committee to work on reviving the crisis-hit competition."
+      "headline": "Save Hockey India League: Salima, Savita's plea gets Sports Ministry responseIndian hockey stars Salima Tete and Savita Punia's emotional plea to save the Hockey India League has received a response, with the Sports Ministry forming a seven-member committee to work on reviving the crisis-hit competition."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/isl-livestreaming-channel-youtube-sony-liv-3011569-2026-10-07",
-      "headline": "ISL takes YouTube route to expand football base. Matches to be streamed for free The Indian Super League will stream all 163 matches of the 2026-27 season for free on YouTube. The move is aimed towards removing the subscription barrier as it looks to expand its digital audience. The league returns on October 10."
+      "headline": "ISL takes YouTube route to expand football base. Matches to be streamed for freeThe Indian Super League will stream all 163 matches of the 2026-27 season for free on YouTube. The move is aimed towards removing the subscription barrier as it looks to expand its digital audience. The league returns on October 10."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/rohit-sharma-virat-kohli-ro-ko-ad-jiostar-sri-lanka-odi-series-3011572-2026-10-07",
-      "headline": "Everyone had fun with Ro-Ko. Now Rohit and Kohli join the joke in hilarious TV ad Rohit Sharma and Virat Kohli turn the 'Ro-Ko' tag into a joke of their own in a hilarious new ad, embracing the nickname ahead of India's upcoming ODI series against Sri Lanka."
+      "headline": "Everyone had fun with Ro-Ko. Now Rohit and Kohli join the joke in hilarious TV adRohit Sharma and Virat Kohli turn the 'Ro-Ko' tag into a joke of their own in a hilarious new ad, embracing the nickname ahead of India's upcoming ODI series against Sri Lanka."
     },
     {
       "sentiment": "positive",
@@ -397,9 +417,9 @@
       "headline": "Gautam Gambhir has a message for Agarkar's critics in farewell note for selectorIndia coach Gautam Gambhir sent a heartfelt message to the outgoing Ajit Agarkar as the former pacer left his role as the chief selector of the Indian men's cricket team. Agarkar's tenure came to end on October 4."
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/story/baseless-team-virat-kohli-denies-falahari-maharajs-took-rs-5-crore-to-visit-premanands-ashram-claim-3011413-2026-10-07",
-      "headline": "Baseless: Team Virat Kohli denies he took Rs 5 crore to visit Premanand's ashramDifferences reportedly emerged between Smriti Mandhana and Harmanpreet Kaur, with the Indian women's team captaincy said to be at the centre of the rift."
+      "headline": "Baseless: Team Virat Kohli denies he took Rs 5 crore to visit Premanand's ashramVirat Kohli's spokesperson has rejected claims that the cricketer was paid Rs 5 crore to visit Premanand Maharaj's ashram, calling the allegation false and baseless and saying his visits are driven by faith and reverence."
     },
     {
       "sentiment": "positive",
@@ -455,26 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/vvs-laxman-attend-bcci-senior-selection-meetings-coe-communication-3011207-2026-10-06",
       "headline": "VVS Laxman to attend all senior selection meetings for better communication: BCCIVVS Laxman will attend all senior selection committee meetings from now on as the BCCI looks to tighten communication between the selectors and the Centre of Excellence (CoE), secretary Devajit Saikia confirmed on Tuesday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-west-indies-1st-t20i-report-shreyas-iyer-hundred-naman-dhir-dream-debut-3011165-2026-10-06",
-      "headline": "Iyer's maiden T20I century, Dhir's dream debut power India to crushing win over WICaptain Shreyas Iyer smashed his maiden T20I century as India chased down 172 with eight wickets in hand to crush the West Indies in the first T20I and take a 1-0 lead in the five-match series. Iyer's unbeaten 102 off 43 balls came after India had slipped to 35 for 2."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/india-vs-uruguay-6-1-anirudh-thapa-kolkata-report-maxi-rodriguez-3011166-2026-10-06",
-      "headline": "Anirudh Thapa's historic goal cannot save India from Uruguay's 6-1 routIndia endured a difficult night in Kolkata, losing 6-1 to Uruguay despite Anirudh Thapa's historic goal. After a heavy defeat to Brazil, the result and the sparse turnout at Salt Lake Stadium raised fresh questions about the state of Indian football."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-squad-new-zealand-a-kl-rahul-jaiswal-pant-jurel-captain-3011155-2026-10-06",
-      "headline": "Rahul, Jaiswal, Pant among 11 Test players picked for India A tour of New ZealandKL Rahul, Yashasvi Jaiswal and Rishabh Pant headline a strong 15-member India A squad for the three-match unofficial Test series against New Zealand A, with as many as 11 players in the group having Test experience."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/naman-dhir-t20i-debut-three-wicket-haul-india-vs-west-indies-3011096-2026-10-06",
-      "headline": "Naman stars on T20I debut with three-wicket haul, joins Ojha, Axar in elite listNaman Dhir made an immediate impact on his T20I debut, picking up three wickets as India bowled West Indies out for 171 in the first T20I in Lucknow. Dhir joined Pragyan Ojha and Axar Patel as the only Indian spinners to take three or more wickets on T20I debut."
     }
   ],
   "education": [
