@@ -2,6 +2,21 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/rbi-repo-rate-highest-ever-16-percent-2000-why-central-bank-raised-rates-reason-oil-rupee-fii-pressure-3011259-2026-10-07",
+      "headline": "RBI repo rate hit 16% in 2000: Why did the central bank raise it so much?The RBI is expected to increase the repo rate to 5.5%. While the expected hike this time is relatively small, the RBI has taken much more aggressive steps in the past. The central bank's policy rate touched 16% in August 2000, a level far above anything seen in recent decades."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/irdais-big-insurance-reset-explained-why-its-new-proposal-has-sparked-a-war-of-words-3010939-2026-10-07",
+      "headline": "IRDAI's big insurance reset and the war of words it has triggeredA cheaper commission. A tougher regulator. Happier customers or fewer people willing to sell insurance? IRDAI's proposed reset has set off a fight over what really needs fixing in the insurance business."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/story/rbi-mpc-today-how-high-has-repo-rate-gone-in-india-3011021-2026-10-07",
+      "headline": "RBI MPC today: How high has the repo rate gone in India?The current expected move looks modest compared with what the central bank did during a period of intense currency and external-sector pressure in 2000."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/what-if-rbi-hikes-repo-rate-by-25-bps-check-impact-on-your-home-loan-emi-interest-3010918-2026-10-06",
       "headline": "What if RBI hikes repo rate by 25 bps? Check impact on your home loan EMI, interestWith inflation risks rising, experts expect the RBI to consider a 25-bps repo rate hike. But how much could this add to your home loan EMI and interest cost?"
     },
@@ -84,24 +99,24 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/will-rbi-hike-repo-rate-what-it-could-mean-for-homebuyers-and-property-prices-3010136-2026-10-05",
       "headline": "Will RBI hike repo rate? What it could mean for homebuyers and property pricesThe meeting comes at a time when crude oil prices and global bond yields are rising, while inflation risks are also increasing. Economists are increasingly expecting a 25-basis-point hike in the repo rate."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rbi-mpc-october-2026-repo-rate-5-50-hike-experts-expect-3009950-2026-10-05",
-      "headline": "RBI MPC begins amid rising bets on a repo rate hike to 5.5%: What experts expectThe RBI's Monetary Policy Committee has begun its October meeting with markets weighing a possible 25-basis-point repo rate hike to 5.50%. Rising crude prices, firm global yields and sticky inflation have left experts split over whether the move will begin a wider tightening cycle."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/sebi-derivatives-settlement-rule-vwap-closing-auction-expiry-day-volatility-3009928-2026-10-05",
-      "headline": "Sebi may pause closing auction rule for derivatives after expiry-day swingsSebi is likely to stop using the closing auction to settle derivatives and shift to a 30-minute volume-weighted average price (VWAP). The review follows sharp expiry-day swings, though the auction may continue for less-liquid cash-market stocks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-472-points-higher-nifty-above-22500-itc-up-4-it-stocks-down-3009872-2026-10-05",
-      "headline": "Sensex ends 472 points higher, Nifty above 22,500; ITC up 4%The Sensex ended at 72,382.47, up 472.77 points or 0.66%. The index opened at 72,340.95 and touched an intraday high of 72,631.93. The Nifty 50 closed at 22,555.75, up 133.80 points or 0.60%. It opened at 22,532.40 and touched a high of 22,621.80."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/television/story/vijayendra-kumeria-divorce-preeti-bhatia-separated-2022-decree-2025-3011282-2026-10-07",
+      "headline": "Naagin 4 actor Vijayendra ends 14-year marriage with Preeti Bhatia, confirms divorce Actor Vijayendra Kumeria has confirmed his divorce from Preeti Bhatia after years of speculation. He said they separated in 2022, received the decree in 2025 and are co-parenting their daughter."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/drishyam-3-box-office-collection-day-5-ajay-devgn-film-crosses-rs-200-crore-in-india-350-global-3011278-2026-10-07",
+      "headline": "Drishyam 3 box office Day 5: Ajay's golden run nears Rs 350 crore globally Ajay Devgn's Drishyam 3: The Conclusion has crossed the Rs 200-crore mark (nett) in India in five days. The strong weekday hold and overseas run have pushed its worldwide gross to Rs 341.30 crore."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/drishyam-3-loopholes-glaring-errors-in-vijay-salgaonkars-story-you-cant-overlook-3011138-2026-10-07",
+      "headline": "Drishyam 3 loopholes: Glaring errors in Vijay Salgaonkar's story you can't overlook Drishyam: The Conclusion follows Vijay Salgaonkar as he outmanoeuvres a fresh police push and a courtroom challenge. The film lands major twists but leaves several forensic and procedural questions unresolved. And consider this your spoiler alert."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ajay-devgn-eats-raw-fish-with-bare-hands-on-bear-grylls-survival-show-watch-3011261-2026-10-07",
@@ -181,48 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/ishqa-ishqa-trailer-helly-shah-satyajeet-dubey-prime-video-release-date-3010774-2026-10-06",
       "headline": "Ishqa Ishqa trailer: Helly Shah's Arohi will remind you of Obsession's Nikki The trailer of Ishqa Ishqa follows Kabir, Arohi and Suhani as a one-year dare reshapes their bond. It sets up a tense clash between love, possession and the possibility of moving on."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/television/story/bigg-boss-20-qazi-touqeer-eliminated-amid-health-struggles-singers-team-shares-note-3010708-2026-10-06",
-      "headline": "BB 20: Qazi Touqeer eliminated amid health struggles? Singer's team shares note Qazi Touqeer's team has confirmed that the Bigg Boss 20 contestant has been running a fever but is still inside the house after being checked by a doctor. The update came after social media posts sparked rumours that he had dengue and was quitting the show."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-dinner-bjp-youth-leader-pm-sai-prasad-praises-actors-warmth-and-simplicity-3010682-2026-10-06",
-      "headline": "Salman Khan hosts BJP youth leader for dinner, praised for warmth and simplicity Salman Khan recently hosted BJP youth leader PM Sai Prasad and his wife for a warm and memorable dinner at his Mumbai home, earning praise for his hospitality and simplicity. The post grabbed attention for offering a rare glimpse of the actor at home."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/rise-and-fall-season-2-gautam-gulati-shehzad-poonawalla-final-ultimate-ruler-3010675-2026-10-06",
-      "headline": "Rise & Fall 2: Gautam Gulati, Shehzad Poonawalla in fierce battle for Ultimate Ruler Gautam Gulati and Shehzad Poonawalla emerged as the final contenders for Ultimate Ruler after a string of eliminations in the Tower."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/story/captain-smit-machchhar-flydubai-attack-israeli-dentist-saves-pilot-mid-air-ptag-3011191-2026-10-06",
-      "headline": "Don't sleep, we need you: Dentist reveals 45-minute fight to save Smit MachchharAn Israeli dentist treated Captain Smit Machchhar for 45 minutes after his co-pilot stabbed him on the flydubai Dubai-Tel Aviv flight. The account highlights how passengers and crew helped avert a disaster and keep the pilot alive."
+      "headline": "Don't sleep, we need you: Dentist recounts 45-minute fight to save Smit MachchharAn Israeli dentist treated Captain Smit Machchhar for 45 minutes after his co-pilot stabbed him on the flydubai Dubai-Tel Aviv flight. The account highlights how passengers and crew helped avert a disaster and keep the pilot alive."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/delhi/story/earthquake-tremors-felt-in-delhi-ncr-3011173-2026-10-06",
-      "headline": "4.9-magnitude earthquake hits Uttarakhand, tremors felt in Delhi-NCRA 4.9-magnitude earthquake struck Uttarakhand on Tuesday night, with tremors felt across Delhi-NCR and other parts of North India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pneumonic-plague-russia-case-should-india-worry-after-siberia-lab-death-us-marco-rubio-itspc-3010813-2026-10-06",
-      "headline": "US is watching Russia plague scare. Should India be on alert too?A suspected pneumonic plague case in Russia has triggered quarantine measures in the country, and the US is watching the development closely. Here is what the case from Siberia means, how pneumonic plague spreads, and whether India should be worried."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/inside-story-how-mayawati-forgave-akash-anand-and-opened-the-door-to-his-bsp-return-3011273-2026-10-07",
-      "headline": "Inside story: How Mayawati forgave Akash Anand and cleared his BSP returnMayawati has reinstated Akash Anand as BSP national coordinator after his public apology. The move signals a possible larger role for him in Uttar Pradesh as the party prepares for the 2027 Assembly election."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/cec-gyanesh-kumar-protests-aazadi-slogans-france-protest-riots-politics-victimhood-satire-india-3010610-2026-10-06",
-      "headline": "Social media has exposed the lies of democracyThe earlier generations were hungry, so they wanted ration card, PAN card, Aadhaar card. But this generation wants the freedoms of the West and progress at the rate of China."
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-international-retirement-match-argentina-vs-benin-3011283-2026-10-07",
+      "headline": "Messi's Argentina farewell: A night of fireworks, tears and one final goalLionel Messi's Argentina farewell against Benin at the Monumental was a night of fireworks, tears and celebration. Messi scored from the spot as Argentina bid farewell to their iconic No. 10 in an emotional final appearance on home soil."
     },
     {
       "sentiment": "positive",
@@ -231,73 +216,28 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/missing-45-acres-in-siddipet-telangana-to-issue-notices-to-kcr-family-3011267-2026-10-07",
-      "headline": "Telangana to issue notices to KCR family in Siddipet's missing 45-acre probeRevanth Reddy ordered notices to K Chandrashekar Rao and his family over land records linked to the Erravalli survey gap. The move comes as the government widens its scrutiny of missing acreage and Dharani-linked land irregularities."
+      "url": "https://www.indiatoday.in/india/story/election-commission-says-no-appointment-request-came-before-rahul-gandhi-protest-3011200-2026-10-06",
+      "headline": "Rahul Gandhi says 300 MPs wanted meeting, EC says no appointment sought till 4 pmUnder a procedure introduced in 2025, political parties must seek an appointment through a duly authorised representative. Meetings are held at a mutually agreed time, it said, adding that all parties had been informed of the procedure."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/sariska-tiger-reserve-tiger-in-thanagazi-alwar-jaipur-road-closed-video-3011270-2026-10-07",
-      "headline": "Tiger strays out of Rajasthan's Sariska, spotted on Alwar-Jaipur road by motoristsA tiger from the Sariska Tiger Reserve in Rajasthan entered a town in Alwar on Tuesday night and moved through busy areas. The sighting halted traffic, prompted road diversions and put nearby residents and villages on alert."
+      "url": "https://www.indiatoday.in/world/story/saudi-arabia-pakistan-houthis-mecca-defence-pact-yemen-war-itspc-3010738-2026-10-07",
+      "headline": "Can Pakistan help Saudi Arabia defeat Iran-backed Houthis in an all-out war?With the activation of the Mecca pact, Saudi Arabia now has the military support of Pakistan and Turkey by its side. But can the combined force defeat the Houthis? Years of Saudi-led warfare and US-British strikes suggest otherwise. Here's what experts say victory in Yemen would actually mean."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ajay-devgn-eats-raw-fish-with-bare-hands-on-bear-grylls-survival-show-watch-3011261-2026-10-07",
-      "headline": "Ajay Devgn eats raw fish with bare hands on Bear Grylls survival show. WatchA throwback clip of Ajay Devgn eating raw fish with his bare hands during a high-seas adventure with Bear Grylls has resurfaced online. The unscripted moment captures the actor stepping far out of his comfort zone to tackle a difficult survival challenge."
+      "url": "https://www.indiatoday.in/world/story/indian-crew-rescued-after-black-sea-tanker-fire-sparked-by-unmanned-vessel-attack-3011277-2026-10-07",
+      "headline": "All 23 Indian crew rescued after tanker set ablaze off Russia's Black Sea coastAll 23 Indian crew members were rescued after the Aframax Rio caught fire off Russia's Black Sea coast following an unmanned vessel attack. There were no injuries, while firefighters battled the blaze and authorities closed nearby beaches during the operation."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/university-college-birmingham-15-million-hospitality-investment-cube-hotel-student-training-3002621-2026-09-25",
-      "headline": "UCB Acquires Former The Cube Hotel in \u00a315m Hospitality Education Investment ProgrammeThe acquisition of the former The Cube Hotel and Marco Pierre White restaurant marks the first stage of UCB's wider hospitality investment programme. The site is being redeveloped into a 52-bedroom hotel and restaurant in one of Birmingham's most distinctive landmarks."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/mathura-tank-tragedy-four-sanskrit-school-students-die-after-inhaling-poisonous-gas-3011266-2026-10-07",
-      "headline": "Poisonous gas kills 4 students inside 12-foot-deep water tank in UP's MathuraFive students from a Sanskrit school entered a water tank in Vrindavan after a foul smell was noticed, and four died after suspected gas inhalation. The tragedy triggered panic, drew district officials to the site and prompted condolences and aid assurances from the state government."
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-portugal-fallout-coach-jorge-jesus-row-future-full-statement-3011257-2026-10-07",
+      "headline": "Ronaldo reveals full story behind Portugal fallout, training camp exit and futureCristiano Ronaldo has revealed the full story behind his Portugal fallout, detailing his dispute with the coach, broken promises, training camp exit, apology, possible punishment and his commitment to return and compete for the national team."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/punjab/story/sangrur-farmers-protest-bku-ugrahan-blocks-dc-office-over-13-demands-3011258-2026-10-07",
-      "headline": "Why drones for stubble? Farmers question Punjab govt in Sangrur protestFarmers led by BKU Ekta Ugrahan continued their Sangrur protest in Punjab, blocking all three DC office gates over 13 demands. Farmer leader Joginder Ugrahan questioned Punjab's drone surveillance plans for stubble, demanding effective stubble management instead of monitoring farmers' fields through drones."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/cars/story/honda-elevate-facelift-launched-at-rs-1180-lakh-gets-new-design-and-features-3011015-2026-10-06",
-      "headline": "Honda Elevate facelift launched at Rs 11.80 lakh, gets new design and featuresHonda Cars India has launched the updated Elevate at a starting price of Rs 11.80 lakh (ex-showroom). The updated SUV gets refreshed designed and more features."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/uttarakhand-earthquake-m4-9-tremors-chamoli-faults-trigger-3011193-2026-10-06",
-      "headline": "Uttarakhand earthquake: What could have triggered 4.9-magnitude tremors?A preliminary magnitude 4.9 earthquake struck Uttarakhand late on Tuesday, with tremors felt across parts of north India. Scientists say the region's complex Himalayan fault network is under scrutiny, but the trigger cannot be confirmed until the NCS completes its analysis."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/school-bound-child-in-sagar-locked-inside-car-after-father-steps-out-rescued-safely-3011272-2026-10-07",
-      "headline": "Child accidentally locks himself inside car, rescued by locals in MP's SagarA child was accidentally locked inside a car in Sagar's Tehsil area while his father had stepped away briefly. The safe rescue by locals underscored the risks of leaving children unattended in vehicles."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-priyanka-sting-energy-drink-sir-protest-election-commission-gyanesh-kumar-akashvani-bhawan-delhi-3010994-2026-10-06",
-      "headline": "Amid SIR protest, Rahul Gandhi tries Sting operation on sister Priyanka, she sniffs itCongress leader Rahul Gandhi turned to a Rs 20 Sting energy drink after hours of protesting under the Delhi sun, then offered it to sister Priyanka Gandhi Vadra. The Wayanad MP sniffed the bright-red drink and gave it a skip. The internet didn't let the sibling moment pass, one way or the other."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/jee-advanced-2026-results-women-qualifiers-reach-10107-highest-in-6-years-3010552-2026-10-06",
-      "headline": "Over 10,000 women qualify for JEE Advanced 2026, highest in 6 yearsWomen have reached their highest qualification rate in six years in JEE Advanced 2026. The number of female qualifiers has also crossed the 10,000 mark for the first time. It had recorded a sharp rise in SC and ST qualification rates, while."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-congress-to-honour-indian-pilot-smit-machchhar-who-foiled-flydubai-terror-attack-3011098-2026-10-06",
-      "headline": "US Congress moves to honour Indian pilot Smit Machchhar who foiled flydubai attackUS lawmakers have introduced a bipartisan resolution honouring Captain Smit Machchhar, the crew and passengers of flydubai Flight 1073 after the September 30 attack. The move comes as investigators in multiple countries examine the attacker's background and possible extremist links."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/dmk-questions-hindi-on-medicine-covers-in-tamil-nadu-government-hospitals-3011219-2026-10-06",
-      "headline": "DMK flags Hindi on medicine covers, claims 3-language policy in Tamil NaduDMK leader TRB Rajaa shared photos of medicine covers from government hospitals and questioned why Hindi was being used alongside Tamil and English."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/trump-approval-rating-hispanic-voters-turn-against-republicans-poll-shows-democrats-ahead-before-midterms-3011260-2026-10-07",
-      "headline": "Trump approval stays low as Hispanic voters turn to Democrats ahead of midtermsA poll shows Donald Trump stuck at a career-low approval rating as Hispanic voters move away from Republicans before the midterms. The findings underline fresh pressure on Republicans as Democrats hold the edge and cost of living dominates voter concerns."
+      "url": "https://www.indiatoday.in/technology/news/story/meet-19-year-old-zain-javaid-and-his-gen-z-team-building-the-mac-mini-of-ai-agents-3010670-2026-10-06",
+      "headline": "Meet 19-year-old Zain Javaid and his Gen-Z team building the Mac Mini of AI agentsNineteen-year-old tech founder Zain Javaid and his Gen-Z team, including Gautam Sharda, are building a $3,499 personal AI computer like the Mac Mini, designed to run agents, understand users and work in the background."
     },
     {
       "sentiment": "positive",
@@ -306,21 +246,91 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/impact-feature/story/university-college-birmingham-15-million-hospitality-investment-cube-hotel-student-training-3002621-2026-09-25",
+      "headline": "UCB Acquires Former The Cube Hotel in \u00a315m Hospitality Education Investment ProgrammeThe acquisition of the former The Cube Hotel and Marco Pierre White restaurant marks the first stage of UCB's wider hospitality investment programme. The site is being redeveloped into a 52-bedroom hotel and restaurant in one of Birmingham's most distinctive landmarks."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/rbi-repo-rate-highest-ever-16-percent-2000-why-central-bank-raised-rates-reason-oil-rupee-fii-pressure-3011259-2026-10-07",
+      "headline": "RBI repo rate hit 16% in 2000: Why did the central bank raise it so much?The RBI is expected to increase the repo rate to 5.5%. While the expected hike this time is relatively small, the RBI has taken much more aggressive steps in the past. The central bank's policy rate touched 16% in August 2000, a level far above anything seen in recent decades."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/fort-hood-shooter-nidal-hasan-execution-approved-by-trump-for-firing-squad-ptag-3010392-2026-10-06",
+      "headline": "Trump approves firing-squad execution of 2009 Fort Hood shooter Nidal HasanDonald Trump has approved the execution of Army Major Nidal Malik Hasan by firing squad for the 2009 shooting rampage at Fort Hood, Texas, in which 13 people were killed and more than 30 injured. The US military has not carried out the death penalty since 1961."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/opinion/story/cec-gyanesh-kumar-protests-aazadi-slogans-france-protest-riots-politics-victimhood-satire-india-3010610-2026-10-06",
+      "headline": "Social media has exposed the lies of democracyThe earlier generations were hungry, so they wanted ration card, PAN card, Aadhaar card. But this generation wants the freedoms of the West and progress at the rate of China."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/mecca-pact-activated-pakistan-turkey-rapid-troop-deployment-saudi-arabia-3010381-2026-10-06",
+      "headline": "Mecca Pact activated: Pakistan, Turkey to rapidly deploy troops to Saudi ArabiaSaudi Arabia, Pakistan and Turkey have moved to operationalise the Mecca Pact with rapid force deployment arrangements. The step comes amid persistent security threats to the kingdom from the Houthis and signals a tighter collective defence posture."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-siberia-pneumonia-plague-case-microbes-stronger-smarter-putin-talks-us-russia-3011284-2026-10-07",
+      "headline": "Microbes now stronger, smarter: Trump on Russia plague scare, to speak with PutinAs Russia probes a possible pneumonia plague case at a Siberian research institute, Trump warned that microbes have become \"stronger and smarter\", likening them to an army. The US President also said he has a call scheduled with Russian President Vladimir Putin to discuss the issue."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/tennessee-execution-survivor-christa-pike-regains-consciousness-speaks-after-botched-lethal-injection-3011279-2026-10-07",
+      "headline": "Shackled to hospital bed after botched execution, US death row inmate wakes upChrista Pike has regained consciousness after surviving Tennessee's failed lethal injection attempt. The case now heads to court as her lawyers seek to preserve evidence and challenge the state's conduct."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/drishyam-3-loopholes-glaring-errors-in-vijay-salgaonkars-story-you-cant-overlook-3011138-2026-10-07",
+      "headline": "Drishyam 3 loopholes: Glaring errors in Vijay Salgaonkar's story you can't overlookDrishyam: The Conclusion follows Vijay Salgaonkar as he outmanoeuvres a fresh police push and a courtroom challenge. The film lands major twists but leaves several forensic and procedural questions unresolved. And consider this your spoiler alert."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bhuvneshwar-kumar-india-comeback-ajit-agarkar-exit-new-zealand-t20i-series-3011215-2026-10-06",
       "headline": "Bhuvneshwar Kumar back in Indian team: Did Ajit Agarkar's exit make the difference?Bhuvneshwar Kumar is back in the India T20I squad after nearly four years, with his return coming after Ajit Agarkar's exit from the selection panel. The veteran seamer's impressive IPL form has earned him another chance in the absence of Jasprit Bumrah."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/we-are-not-only-going-to-counter-but-destroy-them-rahul-gandhi-to-bjp-during-india-bloc-protest-3010714-2026-10-06",
-      "headline": "Rahul Gandhi, Priyanka detained as anti-CEC protest turns into police standoffRahul Gandhi and Priyanka Gandhi Vadra were detained after a nine-hour standoff with Delhi Police at Akashvani Bhawan, where opposition leaders protested demanding a meeting with the Election Commission and CEC Gyanesh Kumar's resignation."
+      "url": "https://www.indiatoday.in/world/us-news/story/us-congress-to-honour-indian-pilot-smit-machchhar-who-foiled-flydubai-terror-attack-3011098-2026-10-06",
+      "headline": "US Congress moves to honour Indian pilot Smit Machchhar who foiled flydubai attackUS lawmakers have introduced a bipartisan resolution honouring Captain Smit Machchhar, the crew and passengers of flydubai Flight 1073 after the September 30 attack. The move comes as investigators in multiple countries examine the attacker's background and possible extremist links."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/air-marshal-ashutosh-dixit-appointed-new-chief-of-air-force-replacing-amar-preet-singh-3010963-2026-10-06",
-      "headline": "Air Marshal Ashutosh Dixit to be new Air Force chief, replacing AP SinghBefore becoming Vice Chief of the Air Staff, he served as Air Officer Commanding-in-Chief of Central Air Command and later as Chief of Integrated Defence Staff to the Chairman, Chiefs of Staff Committee."
+      "url": "https://www.indiatoday.in/india/delhi/story/earthquake-tremors-felt-in-delhi-ncr-3011173-2026-10-06",
+      "headline": "4.9-magnitude earthquake hits Uttarakhand, tremors felt in Delhi-NCRA 4.9-magnitude earthquake struck Uttarakhand on Tuesday night, with tremors felt across Delhi-NCR and other parts of North India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-priyanka-sting-energy-drink-sir-protest-election-commission-gyanesh-kumar-akashvani-bhawan-delhi-3010994-2026-10-06",
+      "headline": "Amid SIR protest, Rahul Gandhi tries Sting operation on sister Priyanka, she sniffs itCongress leader Rahul Gandhi turned to a Rs 20 Sting energy drink after hours of protesting under the Delhi sun, then offered it to sister Priyanka Gandhi Vadra. The Wayanad MP sniffed the bright-red drink and gave it a skip. The internet didn't let the sibling moment pass, one way or the other."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pneumonic-plague-russia-case-should-india-worry-after-siberia-lab-death-us-marco-rubio-itspc-3010813-2026-10-06",
+      "headline": "US is watching Russia plague scare. Should India be on alert too?A suspected pneumonic plague case in Russia has triggered quarantine measures in the country, and the US is watching the development closely. Here is what the case from Siberia means, how pneumonic plague spreads, and whether India should be worried."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/dehradun-elderly-couple-house-help-killed-home-plumber-argument-triple-murder-3011121-2026-10-06",
+      "headline": "Plumber kills elderly couple, house help over Rs 300 payment dispute in DehradunA plumber was arrested on charges of stabbing an elderly couple and a house help to death during an argument over a Rs 300 payment at their Dehradun home."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/maharashtra/story/maharashtra-fda-suspends-8-eateries-seizes-chemically-ripened-bananas-gutkha-and-adulterated-milk-ptag-3010997-2026-10-06",
+      "headline": "Maharashtra FDA seizes 1,400 kg chemically ripened bananas, 8 eateries face actionMaharashtra FDA cracked down on food safety violations, suspending eight eatery licences, seizing 1,394 kg of chemically ripened bananas and banned products and destroying 16,730 litres of detergent-adulterated milk."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/lionel-messi-international-retirement-match-argentina-vs-benin-3011283-2026-10-07",
+      "headline": "Messi's Argentina farewell: A night of fireworks, tears and one final goal Lionel Messi's Argentina farewell against Benin at the Monumental was a night of fireworks, tears and celebration. Messi scored from the spot as Argentina bid farewell to their iconic No. 10 in an emotional final appearance on home soil."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/bhuvneshwar-kumar-dinesh-karthik-india-comeback-bcci-selectors-agarkar-3011262-2026-10-07",
+      "headline": "It took courage to pick him: Karthik hails Bhuvneshwar's India return Dinesh Karthik praised the selectors for showing courage in recalling Bhuvneshwar Kumar after four years away from India duty. Karthik said Bhuvi's performances and rare skill set made him deserving of another chance in the national team."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-portugal-fallout-coach-jorge-jesus-row-future-full-statement-3011257-2026-10-07",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-named-new-india-womens-captain-replaces-harmanpreet-3011111-2026-10-06",
-      "headline": "Smriti Mandhana replaces Harmanpreet Kaur as India women's team captain Smriti Mandhana has been appointed the new captain of the India women's cricket team, replacing Harmanpreet Kaur. The 29-year-old will take charge as India's full-time white-ball captain after gaining leadership experience with the national team and Royal Challengers Bengaluru."
+      "headline": "Smriti Mandhana replaces Harmanpreet Kaur as India women's team captainSmriti Mandhana has been appointed the new captain of the India women's cricket team, replacing Harmanpreet Kaur. The 29-year-old will take charge as India's full-time white-ball captain after gaining leadership experience with the national team and Royal Challengers Bengaluru."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/new-zealand-vs-india-bhuvneshwar-kumar-return-india-16-man-squad-for-t20i-series-3011103-2026-10-06",
-      "headline": "Bhuvneshwar returns to Indian team after 4 years, Bumrah rested for T20Is Bhuvneshwar Kumar has earned an India recall after nearly four years, with the veteran pacer named in the squad for the five-match T20I series against New Zealand. His return comes after two impressive IPL seasons, while Jasprit Bumrah has been rested for the T20I leg as India manage his workload ahead of the ODI and Test assignments."
+      "headline": "Bhuvneshwar returns to Indian team after 4 years, Bumrah rested for T20IsBhuvneshwar Kumar has earned an India recall after nearly four years, with the veteran pacer named in the squad for the five-match T20I series against New Zealand. His return comes after two impressive IPL seasons, while Jasprit Bumrah has been rested for the T20I leg as India manage his workload ahead of the ODI and Test assignments."
     },
     {
       "sentiment": "positive",
@@ -465,16 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-games/story/asian-games-india-medal-analysis-review-sports-ministry-3010461-2026-10-06",
       "headline": "85 medals at Asian Games 2026: Five big questions from India's campaignIndia's second-best Asian Games medal haul showed a wider base and a younger pipeline, but also exposed gaps in gold conversion, talent identification, investment and participation that India must address."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-games/story/hockey-india-womens-team-gold-lalremsiami-lalthantluangi-mizoram-government-3010451-2026-10-06",
-      "headline": "Mizoram amps up cash prize for Asian Games heroes Lalremsiami, LalthantluangiMizoram has raised its cash reward to Rs 40 lakh each for Asian Games gold medallists Lalremsiami and Lalthantluangi. After initially announcing a cash prize of Rs. 25 Lakh, the government added another 15 for the hockey heroes."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/daniil-medvedev-china-open-default-fan-incident-novak-djokovic-3010425-2026-10-06",
-      "headline": "Terribly sorry: Medvedev apologises after hitting fan with ball at China OpenDaniil Medvedev apologised after a ball he struck hit a fan during his China Open semi-final against Novak Djokovic. The default ended his run in the tournament and cost him ranking points and prize money."
     }
   ],
   "education": [
