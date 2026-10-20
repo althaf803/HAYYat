@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-yash-ravana-rise-of-asura-shiv-tandav-dussehra-reveal-ranbir-kapoor-3021643-2026-10-20",
+      "headline": "Ramayana: Yash unleashes Ravana's fury in Shiv Tandav Stotram on Dussehra. Watch Ramayana's makers unveiled Yash as Ravana in a Dussehra musical unit. The Shiva-themed sequence captures his intense transformation ahead of the film's November 5 release."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/yami-gautam-aanand-l-rai-nayyi-navelli-add-star-power-to-delhis-grand-dussehra-celebrations-luv-kush-ram-leela-3021583-2026-10-20",
       "headline": "Yami Gautam, Aanand L Rai add star power to Delhi's grand Dussehra celebrations Actor Yami Gautam Dhar and director Aanand L Rai joined Vice President C P Radhakrishnan at the Red Fort Dussehra celebrations. This year's 'Respect for Women' theme saw Yami's participation underscore the message of women's empowerment."
     },
@@ -191,18 +196,13 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/deadpool-ryan-reynolds-to-attend-ranbir-kapoor-ramayana-los-angeles-premiere-in-indian-attire-3021220-2026-10-20",
       "headline": "Ryan Reynolds to attend Ranbir Kapoor's Ramayana LA premiere in Indian attire? Hollywood actor Ryan Reynolds is reportedly set to attend actor Ranbir Kapoor's Ramayana: Rise of a Legend premiere in Los Angeles. The special screening will feature a Diwali theme and traditional red Indian attire."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/sai-pallavi-singing-a-soulful-bhajan-ramayana-event-was-not-on-fans-2026-card-internet-reacts-3021230-2026-10-20",
-      "headline": "Sai Pallavi singing a soulful bhajan was not on fans' 2026 card, internet reacts Sai Pallavi sang a traditional bhajan at the film's Hyderabad pre-release event. The performance added a serene spiritual moment to the high-energy promotional evening."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/shooters-recced-salman-khans-residence-but-found-police-deployed-there-before-targeting-tiger-shroff-3021621-2026-10-20",
-      "headline": "Salman Khan was the target; shooters recced actor's home before attacking Tiger ShroffThree accused shooters allegedly targeted Salman Khan first but abandoned the plan after finding police deployed outside his residence, a police source said. They later targeted Tiger Shroff, after learning about his regular visits to a Juhu football ground and believing he had less security."
+      "url": "https://www.indiatoday.in/world/story/iran-us-talks-asim-munir-tehran-demands-nuclear-enrichment-3021648-2026-10-21",
+      "headline": "No uranium will leave Iran: Tehran tells Asim Munir amid US talks deadlockIran told Pakistan army chief Asim Munir that no enriched uranium would leave the country and ruled out talks with the US until Washington met Tehran's demands. The conditions include ending the US blockade, lifting oil sanctions and halting regional hostilities."
     },
     {
       "sentiment": "negative",
@@ -210,14 +210,14 @@
       "headline": "Killed for kiss in mosque? Secret Saudi execution of Bangladeshis sparks outrageThere is massive outrage over the way two Bangladeshi migrant workers have been executed by Saudi Arabia. They were executed for \"immoral acts\" in a Mecca mosque, said Saudi media. But the opacity surrounding the execution process, including the lack of details of their crimes, and Dhaka being informed only after they were killed, have led to a backlash."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delhi-police-arrest-4-including-2-women-from-haryana-for-supplying-weapons-to-tiger-shroffs-shooters-3021631-2026-10-20",
-      "headline": "Tiger Shroff firing case: 2 women among 4 arrested for supplying weapons to shootersThe two women, identified as Radha and Babita, were allegedly working as couriers for the Lawrence Bishnoi gang. They reportedly travelled by train to Mumbai with weapons and handed them over to a handler linked to the gang. The two were arrested by the Special Cell while returning by train, police said."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/delhi-police-crime-branch-second-case-cjp-leaders-das-ranka-saurav-ashutosh-3021649-2026-10-21",
+      "headline": "Delhi Police transfers second CJP leaders' case to Crime BranchDelhi Police transferred a second case against jailed CJP co-convenors Saurav Das and Ashutosh Ranka to the Crime Branch. The move puts two cases against the leaders under the specialised unit's investigation."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/mecca-defence-pact-10-year-exit-bar-pakistan-saudi-arabia-turkey-3021552-2026-10-20",
-      "headline": "Mecca defence pact text reveals 10-year exit restriction as Houthis test allianceTurkish President Recep Tayyip Erdogan, Saudi Crown Prince Mohammed bin Salman and Pakistani Prime Minister Shehbaz Sharif signed the agreement in Mecca on August 7."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delhi-police-arrest-4-including-2-women-from-haryana-for-supplying-weapons-to-tiger-shroffs-shooters-3021631-2026-10-20",
+      "headline": "4 more arrested in Tiger Shroff firing case, including 2 women, for supplying weaponsThe two women, identified as Radha and Babita, were allegedly working as couriers for the Lawrence Bishnoi gang. They reportedly travelled by train to Mumbai with weapons and handed them over to a handler linked to the gang. The two were arrested by the Special Cell while returning by train, police said."
     },
     {
       "sentiment": "positive",
@@ -226,8 +226,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bhavnagar-postal-employee-suicide-konkankada-viral-video-police-probe-3021525-2026-10-20",
-      "headline": "Man questions domestic violence law before 1,700-ft cliff jump amid marital discordA 24-year-old Gujarat post office employee died by suicide after jumping off a 1,700-feet cliff in Maharashtra. In a nearly 13-minute viral video, Vishwrajsinh Mayursinh Gohil alleged harassment over a domestic violence case filed by his wife, questioned laws under Section 498A and claimed the police were not seeking evidence. Police have launched an investigation."
+      "url": "https://www.indiatoday.in/world/story/mecca-defence-pact-10-year-exit-bar-pakistan-saudi-arabia-turkey-3021552-2026-10-20",
+      "headline": "Mecca defence pact text reveals 10-year exit restriction as Houthis test allianceTurkish President Recep Tayyip Erdogan, Saudi Crown Prince Mohammed bin Salman and Pakistani Prime Minister Shehbaz Sharif signed the agreement in Mecca on August 7."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/calcutta-high-court-rejects-cpim-jadavpur-bookstall-permit-plea-3021584-2026-10-20",
+      "headline": "No permission, no protection: HC rejects CPI(M)'s plea to stop bookstall removalThe Calcutta High Court dismissed the CPI(M)'s plea for protection against the removal of its Durga Puja bookstall near Kolkata's Jadavpur Coffee House, ruling that the party lacked the required permission. The order comes amid attacks on CPI(M) bookstalls across Bengal, which drew criticism from state Finance Minister Swapan Dasgupta and differing responses from BJP leaders."
     },
     {
       "sentiment": "positive",
@@ -236,28 +241,23 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/video-minors-seen-waving-firearms-swords-during-vijayadashami-procession-in-up-siddharthnagar-mp-mla-present-3021568-2026-10-20",
+      "headline": "Minors wave firearms, swords at Vijayadashami procession in UP's SiddharthnagarMinors and young people waved firearms and swords during a Vijayadashami procession in Shohratgarh. Their display in the presence of police and public representatives raised child-safety concerns."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/india-us-ties-jaishankar-rubio-early-trade-deal-counter-terror-cooperation-3021617-2026-10-20",
+      "headline": "Zero tolerance on terror: Jaishankar thanks US for Tahawwur Rana extraditionJaishankar, the chief guest at the Freedom 250 reception hosted by US Ambassador Sergio Gor in Mumbai, also thanked US Secretary of State Marco Rubio for laying a wreath at the Taj Hotel's 26/11 memorial earlier in the day."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/cjp-protest-news-abhijeet-dipke-dussehra-2026-message-ashutosh-ranka-saurav-das-itspc-3021462-2026-10-20",
       "headline": "Pause now, protest later? Why Dipke is asking for a break to CJP stirA visibly emotional Abhijeet Dipke, founder and convenor of the Cockroach Janta Party (CJP), shared a message on Dussehra, asking supporters to spend the festival time with family. This is obviously a call for a pause in protests. There could be several reasons why the CJP is halting its protests for now."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/video-minors-seen-waving-firearms-swords-during-vijayadashami-procession-in-up-siddharthnagar-mp-mla-present-3021568-2026-10-20",
-      "headline": "Minors wave firearms, swords at Vijayadashami procession in UP's SiddharthnagarMinors and young people waved firearms and swords during a Vijayadashami procession in Shohratgarh. Their display in the presence of police and public representatives raised child-safety concerns."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/ntk-candidate-karthika-arrested-dharapuram-road-blockade-seeman-dmk-react-3021493-2026-10-20",
-      "headline": "NTK candidate arrested over blockade during CM Vijay roadshow, DMK condemns actionKarthika, who contested the recently concluded Dharapuram Assembly by-election, was named in an FIR registered on the day of the protest. Police arrested her early Tuesday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/qualcomm-to-cut-jobs-globally-after-employee-reviews-ceo-sends-memo-to-staff-3021444-2026-10-20",
-      "headline": "Qualcomm to cut jobs globally after employee reviews, CEO sends memo to staffQualcomm is preparing to cut jobs worldwide from November as its smartphone chip business faces challenges. The company has not revealed how many employees will be affected."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/shooters-planned-to-target-another-bollywood-star-before-choosing-tiger-shroff-police-sources-3021505-2026-10-20",
-      "headline": "Shooters planned to target another Bollywood star before choosing Tiger: SourcesAccording to sources, the accused could not pursue their original target after arriving in Mumbai. The shooters allegedly chose Shroff because he moved around in public with less security, making him an easier target, they said."
+      "url": "https://www.indiatoday.in/india/story/bhavnagar-postal-employee-suicide-konkankada-viral-video-police-probe-3021525-2026-10-20",
+      "headline": "Man questions domestic violence law before 1,700-ft cliff jump amid marital discordA 24-year-old Gujarat post office employee died by suicide after jumping off a 1,700-feet cliff in Maharashtra. In a nearly 13-minute viral video, Vishwrajsinh Mayursinh Gohil alleged harassment over a domestic violence case filed by his wife, questioned laws under Section 498A and claimed the police were not seeking evidence. Police have launched an investigation."
     },
     {
       "sentiment": "positive",
@@ -266,18 +266,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-vietnam-trip-bjp-video-sir-protests-3021162-2026-10-20",
-      "headline": "BJP mocks Rahul Gandhi for Vietnam trip amid SIR protests, Congress hits backThe BJP mocked Rahul Gandhi over his Vietnam visit, sharing a video showing him on a flight. The jibe came amid INDIA bloc protests against the Special Intensive Revision (SIR) of electoral rolls."
+      "url": "https://www.indiatoday.in/india/story/india-us-trade-deal-market-access-tariff-uncertainty-3021640-2026-10-20",
+      "headline": "Why are India and the US still waiting to announce a trade deal?Marco Rubio said India and the US were close to finalising a trade agreement. Market access differences and shifting tariff rules raise questions about its durability."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/calcutta-high-court-rejects-cpim-jadavpur-bookstall-permit-plea-3021584-2026-10-20",
-      "headline": "No permission, no protection: HC rejects CPI(M)'s plea to stop bookstall removalThe Calcutta High Court rejected the CPI(M)'s plea for protection against the removal of its Durga Puja bookstall near Kolkata's Jadavpur Coffee House. Justice Partha Pratim Roy ruled that the party could not seek judicial relief without proving it had permission to operate the stall, which the court noted had not been granted."
+      "url": "https://www.indiatoday.in/india/story/shooters-recced-salman-khans-residence-but-found-police-deployed-there-before-targeting-tiger-shroff-3021621-2026-10-20",
+      "headline": "Salman Khan was the target, shooters recced actor's home before attacking Tiger ShroffThree accused shooters allegedly targeted Salman Khan first but abandoned the plan after finding police deployed outside his residence, a police source said. They later targeted Tiger Shroff, after learning about his regular visits to a Juhu football ground and believing he had less security."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-zimbabwe-harmanpreet-kaur-3rd-womens-t20i-shafali-verma-raipur-report-3021610-2026-10-20",
-      "headline": "Vintage Harmanpreet takes centre stage as India complete 3-0 series sweep in RaipurIndia crushed Zimbabwe by 92 runs in the third T20I to complete a 3-0 series sweep in Raipur. Shafali Verma smashed 69 before Harmanpreet Kaur's unbeaten 91 powered India to 216/7, marking the former captain's emphatic return to form."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/ntk-candidate-karthika-arrested-dharapuram-road-blockade-seeman-dmk-react-3021493-2026-10-20",
+      "headline": "NTK candidate arrested over blockade during CM Vijay roadshow, DMK condemns actionKarthika, who contested the recently concluded Dharapuram Assembly by-election, was named in an FIR registered on the day of the protest. Police arrested her early Tuesday."
     },
     {
       "sentiment": "positive",
@@ -286,18 +286,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sonu-nigam-apology-krv-ends-protest-kannada-pahalgam-remark-3021154-2026-10-20",
-      "headline": "Don't mind saying sorry 1,000 times: Sonu Nigam to Kannadigas over Pahalgam remarkSonu Nigam has issued a heartfelt apology to the people of Karnataka for his insensitive remark comparing the demand for Kannada songs to the Pahalgam terror attack, seeking to mend ties. Following his apology, pro-Kannada group Karnataka Rakshana Vedike has called off its protest, hoping to move past the controversy and continue enjoying his music."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/kerala/story/case-to-be-filed-against-parents-after-two-year-old-dies-malnutrition-alappuzha-keralam-minister-3021414-2026-10-20",
-      "headline": "Keralam govt to file case against parents after 2-year-old dies of malnutritionA two-year-old boy allegedly died of malnutrition at his home in Keralam's Alappuzha, prompting action against his parents. The death has intensified scrutiny of child protection measures for vulnerable families."
+      "url": "https://www.indiatoday.in/jobs/story/qualcomm-to-cut-jobs-globally-after-employee-reviews-ceo-sends-memo-to-staff-3021444-2026-10-20",
+      "headline": "Qualcomm to cut jobs globally after employee reviews, CEO sends memo to staffQualcomm is preparing to cut jobs worldwide from November as its smartphone chip business faces challenges. The company has not revealed how many employees will be affected."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/yusuf-patha-vadodara-plot-gujarat-bjp-government-clears-disputed-land-possession-after-his-tmc-exit-3021148-2026-10-20",
-      "headline": "Months after Yusuf Pathan's TMC exit, Gujarat allots him disputed Vadodara plotYusuf Pathan and 19 other parliamentarians staged a rebellion against the Mamata Banerjee-led TMC by breaking away from the party and merging with the NCPI earlier this year."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-vietnam-trip-bjp-video-sir-protests-3021162-2026-10-20",
+      "headline": "BJP mocks Rahul Gandhi for Vietnam trip amid SIR protests, Congress hits backThe BJP mocked Rahul Gandhi over his Vietnam visit, sharing a video showing him on a flight. The jibe came amid INDIA bloc protests against the Special Intensive Revision (SIR) of electoral rolls."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-zimbabwe-harmanpreet-kaur-3rd-womens-t20i-shafali-verma-raipur-report-3021610-2026-10-20",
+      "headline": "Vintage Harmanpreet takes centre stage as India complete 3-0 series sweep in RaipurIndia crushed Zimbabwe by 92 runs in the third T20I to complete a 3-0 series sweep in Raipur. Shafali Verma smashed 69 before Harmanpreet Kaur's unbeaten 91 powered India to 216/7, marking the former captain's emphatic return to form."
     },
     {
       "sentiment": "positive",
@@ -305,9 +305,9 @@
       "headline": "Tiger Shroff's team warns of legal action over fake news after firing incidentActor Tiger Shroff's team denied issuing any statements or videos attributed to him over the recent firing incident. It urged media outlets and social media users to rely only on verified information."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/sena-ubt-leaders-sanjay-raut-priyanka-chaturvedi-clash-over-albania-student-protests-differ-over-lessons-for-india-3021222-2026-10-20",
-      "headline": "Albania unrest sparks UBT clash: Raut says India should learn, Chaturvedi countersSanjay Raut and Priyanka Chaturvedi publicly differed over whether India should learn from Albania's student-led protests. Their exchange exposed contrasting views within Shiv Sena (UBT) on violent unrest and democratic institutions."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sonu-nigam-apology-krv-ends-protest-kannada-pahalgam-remark-3021154-2026-10-20",
+      "headline": "Don't mind saying sorry 1,000 times: Sonu Nigam to Kannadigas over Pahalgam remarkSonu Nigam has issued a heartfelt apology to the people of Karnataka for his insensitive remark comparing the demand for Kannada songs to the Pahalgam terror attack, seeking to mend ties. Following his apology, pro-Kannada group Karnataka Rakshana Vedike has called off its protest, hoping to move past the controversy and continue enjoying his music."
     },
     {
       "sentiment": "positive",
@@ -315,9 +315,9 @@
       "headline": "The desert, the canal, and the don: Biography of gangster Lawrence BishnoiGangster Lawrence Bishnoi has achieved what once took the D-Company decades to build: a transnational brand of absolute dread. He is the voice that coordinates international assassinations from the confines of a high-security cell and allegedly issues death threats to superstars via shooters."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/mohammed-shami-reaction-india-comeback-hopes-fitness-ranji-trophy-bengal-3021362-2026-10-20",
-      "headline": "I am still at my peak, why will I give up India hopes, asks Mohammed ShamiMohammed Shami questioned criticism of his short bowling spells in domestic cricket, insisted he was still at his peak and said he had not given up hope of playing for India again."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/kerala/story/case-to-be-filed-against-parents-after-two-year-old-dies-malnutrition-alappuzha-keralam-minister-3021414-2026-10-20",
+      "headline": "Keralam govt to file case against parents after 2-year-old dies of malnutritionA two-year-old boy allegedly died of malnutrition at his home in Keralam's Alappuzha, prompting action against his parents. The death has intensified scrutiny of child protection measures for vulnerable families."
     }
   ],
   "sports": [
@@ -554,12 +554,12 @@
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
