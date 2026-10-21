@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ranbir-kapoor-apologises-dussehra-slip-rockstar-lyric-ramayana-chennai-event-3022322-2026-10-21",
+      "headline": "Ranbir Kapoor apologises for Dussehra gaffe, says he had a slip of the tongue Actor Ranbir Kapoor apologised for misstating Dussehra's message at an event in Kolkata. Addressing the goof-up, he clarified what he intended to say and quoted a self-deprecating line from Rockstar to express regret."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/rashmika-mandanna-skin-show-boundaries-vijay-deverakonda-peddi-controversy-janhvi-kapoor-koffee-with-karan-9-karan-johar-3022295-2026-10-21",
       "headline": "After Janhvi's Peddi row, Rashmika-Vijay talk consent, setting boundaries on KWK Rashmika Mandanna and Vijay Deverakonda discussed costume boundaries on Koffee With Karan 9. Their remarks highlighted pressures on women actors amid the Peddi controversy."
     },
@@ -191,18 +196,13 @@
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/jailer-2-canada-screenings-halted-missing-kdms-rajinikanth-box-office-3021884-2026-10-21",
       "headline": "Rajinikanth's Jailer 2 screenings halted in Canada over technical issue Jailer 2 has crossed Rs 540 crore worldwide within a week of release. However, York Cinemas in Canada has halted screenings, citing missing KDMs from the film's North American distributors."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/tiger-shroff-likes-heropanti-meme-zindagi-bhar-ke-liye-gayab-ho-jata-days-after-juhu-firing-3021864-2026-10-21",
-      "headline": "Zindagi bhar ke liye\u2026: Tiger Shroff likes Heropanti meme days after Juhu firing Actor Tiger Shroff liked a Heropanti Instagram post days after the firing on his car in Juhu. The interaction is his first known social media activity since the October 18 incident."
     }
   ],
   "general news": [
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/pakistanis-indians-canada-ai-fake-identities-passports-bank-credit-card-fraud-dolphin-anty-nccia-itspc-3021947-2026-10-21",
-      "headline": "4 Indians in Canada, 3 in Pakistan gang up, dupe banks with AI identitiesThree Pakistanis teamed up with four Indians based in Canada to defraud Canadian banks using AI-generated passports and photographs, officials in Pakistan said. The racket was exposed by Pakistan's cybercrime agency, which said the suspects created fake identities, opened bank accounts remotely and exhausted credit card limits before discarding the cards."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/shooters-in-tiger-shroff-firing-case-had-also-conducted-recce-at-ranbir-kapoors-residence-police-sources-3022343-2026-10-21",
+      "headline": "Tiger Shroff firing accused also recceed Ranbir Kapoor's home: SourcesMumbai Police said shooters accused in the Tiger Shroff firing case had also conducted a recce of Ranbir Kapoor's Bandra residence, as the probe into the alleged Bishnoi gang-linked conspiracy widened."
     },
     {
       "sentiment": "positive",
@@ -211,13 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/what-is-emudhra-and-why-internet-is-having-a-meltdown-over-this-indian-company-right-now-3021776-2026-10-21",
-      "headline": "eMudhra fiasco explained: Why is internet having meltdown over this Indian company?Researchers have discovered that eight digital certificate keys issued by Indian cybersecurity company eMudhra were so shockingly weak that they could be cracked easily. Google, Apple and other tech giants have now blocked them. However, the internet is now having a meltdown over how this happened in the first place."
+      "url": "https://www.indiatoday.in/world/story/meta-ordered-to-pay-25-billion-in-facebook-data-privacy-case-linked-to-trumps-2016-campaign-3022347-2026-10-21",
+      "headline": "Meta ordered to pay $25 billion in data misuse case linked to Trump's 2016 campaignCambridge Analytica, now defunct, worked for Donald Trump's successful 2016 presidential campaign. The firm obtained personal information from millions of Facebook accounts for voter profiling and targeting."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/parakala-prabhakar-sir-protest-cjp-abhijeet-dipke-prakash-raj-3022077-2026-10-21",
-      "headline": "Har gali mein Jantar Mantar: Parakala Prabhakar to join Dipke at anti-SIR protestNoted economist Parakala Prabhakar will share the stage with Cockroach Janta Party (CJP) founder Abhijeet Dipke and actor-activist Prakash Raj in a nationwide protest against the SIR exercise on October 23."
+      "url": "https://www.indiatoday.in/world/us-news/story/ilhan-omar-citizenship-probe-trump-deportation-threat-us-midterms-somali-us-obama-itspc-3021876-2026-10-21",
+      "headline": "US authorities seize Ilhan Omar's DNA sample, Trump says she can be deportedUS authorities have reportedly obtained Somalia-born Congresswoman Ilhan Omar's DNA and seized her passport as part of an investigation into her citizenship, even as President Donald Trump threatens her with jail or deportation. With the November 3 midterm elections days away, the probe has intensified Trump's long-running feud with the Minnesota Democrat."
     },
     {
       "sentiment": "positive",
@@ -226,18 +226,18 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/pakistanis-indians-canada-ai-fake-identities-passports-bank-credit-card-fraud-dolphin-anty-nccia-itspc-3021947-2026-10-21",
+      "headline": "4 Indians in Canada, 3 in Pakistan gang up, dupe banks with AI identitiesThree Pakistanis teamed up with four Indians based in Canada to defraud Canadian banks using AI-generated passports and photographs, officials in Pakistan said. The racket was exposed by Pakistan's cybercrime agency, which said the suspects created fake identities, opened bank accounts remotely and exhausted credit card limits before discarding the cards."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/marco-rubio-reliance-jamnagar-refinery-mukesh-ambani-us-india-energy-ties-sergio-gor-3022095-2026-10-21",
       "headline": "Marco Rubio visits Reliance's Jamnagar refinery, meets Mukesh Ambani and familyUS Secretary of State Marco Rubio visited Reliance's Jamnagar refinery, Vantara animal-rescue centre and green-energy complex, where Mukesh Ambani and his family welcomed him."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/ilhan-omar-citizenship-probe-trump-deportation-threat-us-midterms-somali-us-obama-itspc-3021876-2026-10-21",
-      "headline": "US authorities seize Ilhan Omar's DNA sample, Trump says she can be deportedUS authorities have reportedly obtained Somalia-born Congresswoman Ilhan Omar's DNA and seized her passport as part of an investigation into her citizenship, even as President Donald Trump threatens her with jail or deportation. With the November 3 midterm elections days away, the probe has intensified Trump's long-running feud with the Minnesota Democrat."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bihar-liquor-ban-hajipur-grp-personnel-jailed-garib-rath-express-seizure-3022289-2026-10-21",
-      "headline": "Bihar's alcohol ban irony: 2 rail cops caught hiding 27 litres of seized liquorTwo Bihar railway police personnel, a GRP head constable and a woman Home Guard, were arrested for allegedly hiding 27 litres of liquor seized from the Garib Rath Express at Hajipur Junction. CCTV footage reportedly showed them carrying the bags off the train. Police are probing who brought the liquor aboard."
+      "url": "https://www.indiatoday.in/india/story/parakala-prabhakar-sir-protest-cjp-abhijeet-dipke-prakash-raj-3022077-2026-10-21",
+      "headline": "Har gali mein Jantar Mantar: Parakala Prabhakar to join Dipke at anti-SIR protestNoted economist Parakala Prabhakar will share the stage with Cockroach Janta Party (CJP) founder Abhijeet Dipke and actor-activist Prakash Raj in a nationwide protest against the SIR exercise on October 23."
     },
     {
       "sentiment": "positive",
@@ -246,28 +246,13 @@
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/marco-rubio-india-visit-refining-superpower-jamnagar-refinery-capacity-venezuela-crude-oil-itspc-3021872-2026-10-21",
-      "headline": "Rubio calls India a refining superpower. How a crude-importer became top refinerFrom a small refinery in Assam's Digboi to the world's largest refining complex in Jamnagar, India's oil-refining industry has grown by leaps and bounds. US Secretary of State, Marco Rubio, is calling India a refining superpower. This is how a crude-importing nation became a top refiner."
+      "url": "https://www.indiatoday.in/india/story/bihar-liquor-ban-hajipur-grp-personnel-jailed-garib-rath-express-seizure-3022289-2026-10-21",
+      "headline": "Bihar's alcohol ban irony: 2 rail cops caught hiding 27 litres of seized liquorTwo Bihar railway police personnel, a GRP head constable and a woman Home Guard, were arrested for allegedly hiding 27 litres of liquor seized from the Garib Rath Express at Hajipur Junction. CCTV footage reportedly showed them carrying the bags off the train. Police are probing who brought the liquor aboard."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/shashi-tharoor-reply-rahul-gandhi-vietnam-trip-bjp-keralam-kerala-congress-itspc-3022106-2026-10-21",
       "headline": "Not a travel agent: Shashi Tharoor sidesteps questions on Rahul's Vietnam tripLok Sabha LoP Rahul Gandhi's alleged Vietnam trip has given the BJP fresh ammunition to question his absence amid the protests by opposition parties against the Election Commission in Delhi. When asked to explain his colleague's foreign travel, Congress MP Shashi Tharoor had a one-line response that said it all."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/ips-officer-ankita-sharma-ak-47-assault-riflre-firing-shastra-puja-safety-row-kjs-dhillon-ias-itspc-3021999-2026-10-21",
-      "headline": "IPS Lady Singham fires AK-47 at Dussehra event, Army veterans blast herIPS officer Ankita Sharma, the Superintendent of Police of Chhattisgarh's Rajnandgaon, fired an assault rifle during Shastra Puja on Dussehra. The video, which went viral, has prompted retired Indian Army officers to question the officer's safety protocols, conduct and accountability."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/monkey-accused-of-biting-over-12-people-captured-in-haryana-slapped-by-crowd-3022163-2026-10-21",
-      "headline": "Rs 51,000 reward, 10-day hunt: Monkey that bit over a dozen finally caught in HaryanaA crowd followed a man carrying a captured monkey in Haryana's Palwal, with some people slapping the animal. The capture followed reported attacks, more than a dozen bites and a Rs 51,000 reward."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/fssai-issues-notices-nestle-abbott-india-zydus-wellness-infant-formula-complan-advertisement-claims-3022237-2026-10-21",
-      "headline": "FSSAI seeks proof from Nestle, Abbott and Zydus over infant formula, ad claimsFSSAI has issued notices to Nestle India, Abbott Healthcare and others over infant formula claims and alleged illegal promotions on social media. It has also sought scientific evidence from Zydus Wellness to substantiate Complan's growth, immunity and cognitive benefit claims."
     },
     {
       "sentiment": "negative",
@@ -276,8 +261,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/blind-photography-iit-madras-how-blind-people-take-photos-sound-listening-hemachandran-karah-3021929-2026-10-21",
-      "headline": "How blind people at IIT Madras learn to take photosIIT Madras's Accessibility Research Centre runs workshops where blind people compose photographs using sound, touch and the science of light. Dr Hemachandran Karah explains the art of listening, and why music and mathematics matter to every scientist."
+      "url": "https://www.indiatoday.in/trending-news/story/monkey-accused-of-biting-over-12-people-captured-in-haryana-slapped-by-crowd-3022163-2026-10-21",
+      "headline": "Rs 51,000 reward, 10-day hunt: Monkey that bit over a dozen finally caught in HaryanaA crowd followed a man carrying a captured monkey in Haryana's Palwal, with some people slapping the animal. The capture followed reported attacks, more than a dozen bites and a Rs 51,000 reward."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/ips-officer-ankita-sharma-ak-47-assault-riflre-firing-shastra-puja-safety-row-kjs-dhillon-ias-itspc-3021999-2026-10-21",
+      "headline": "IPS Lady Singham fires AK-47 at Dussehra event, Army veterans blast herIPS officer Ankita Sharma, the Superintendent of Police of Chhattisgarh's Rajnandgaon, fired an assault rifle during Shastra Puja on Dussehra. The video, which went viral, has prompted retired Indian Army officers to question the officer's safety protocols, conduct and accountability."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/fssai-issues-notices-nestle-abbott-india-zydus-wellness-infant-formula-complan-advertisement-claims-3022237-2026-10-21",
+      "headline": "FSSAI seeks proof from Nestle, Abbott and Zydus over infant formula, ad claimsFSSAI has issued notices to Nestle India, Abbott Healthcare and others over infant formula claims and alleged illegal promotions on social media. It has also sought scientific evidence from Zydus Wellness to substantiate Complan's growth, immunity and cognitive benefit claims."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/vladimir-putin-ready-to-resume-ukraine-volodymyr-zelenskyy-peace-talks-with-us-and-kyiv-next-month-abu-dhabi-3022212-2026-10-21",
+      "headline": "Ukraine war to end soon? Putin ready to resume peace talks with US, Kyiv next monthPutin told US envoy Steve Witkoff that Moscow was prepared in principle to resume trilateral talks with Ukraine next month. The proposal could revive negotiations after a pause since February, with Abu Dhabi a possible venue."
     },
     {
       "sentiment": "positive",
@@ -291,18 +291,23 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/blind-photography-iit-madras-how-blind-people-take-photos-sound-listening-hemachandran-karah-3021929-2026-10-21",
+      "headline": "How blind people at IIT Madras learn to take photosIIT Madras's Accessibility Research Centre runs workshops where blind people compose photographs using sound, touch and the science of light. Dr Hemachandran Karah explains the art of listening, and why music and mathematics matter to every scientist."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/opinion/story/mumbai-now-looks-like-sasta-new-york-it-reveals-wrong-indian-way-of-doing-things-3021978-2026-10-21",
       "headline": "Mumbai now looks like sasta New York, it reveals wrong Indian way of doing thingsMumbai, in the last five years, has seen a construction boom that has changed its skyline. With skyscrapers dotting its coast, it now looks like New York and Hong Kong. But its beautiful skyline also hides something, a grimier and messy city that lives on the ground."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/vladimir-putin-ready-to-resume-ukraine-volodymyr-zelenskyy-peace-talks-with-us-and-kyiv-next-month-abu-dhabi-3022212-2026-10-21",
-      "headline": "Ukraine war to end soon? Putin ready to resume peace talks with US, Kyiv next monthPutin told US envoy Steve Witkoff that Moscow was prepared in principle to resume trilateral talks with Ukraine next month. The proposal could revive negotiations after a pause since February, with Abu Dhabi a possible venue."
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/performance-focused-layoffs-how-are-they-different-from-regular-job-cuts-educ-3021726-2026-10-21",
+      "headline": "When appraisals lead to layoffs: How performance-focused job cuts workPerformance-focused layoffs, highlighted by Qualcomm's planned job cuts, link workforce reductions to employee productivity and appraisals. The story explains how they differ from conventional layoffs, why the practice isn't new, and what it means for job security."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/deep-dive/story/performance-focused-layoffs-how-are-they-different-from-regular-job-cuts-educ-3021726-2026-10-21",
-      "headline": "When appraisals lead to layoffs: How performance-focused job cuts workPerformance-focused layoffs, highlighted by Qualcomm's planned job cuts, link workforce reductions to employee productivity and appraisals. The story explains how they differ from conventional layoffs, why the practice isn't new, and what it means for job security."
+      "url": "https://www.indiatoday.in/technology/news/story/what-is-emudhra-and-why-internet-is-having-a-meltdown-over-this-indian-company-right-now-3021776-2026-10-21",
+      "headline": "eMudhra fiasco explained: Why is internet having meltdown over this Indian company?Researchers have discovered that eight digital certificate keys issued by Indian cybersecurity company eMudhra were so shockingly weak that they could be cracked easily. Google, Apple and other tech giants have now blocked them. However, the internet is now having a meltdown over how this happened in the first place."
     },
     {
       "sentiment": "positive",
@@ -313,14 +318,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/science/story/pink-looking-dolphin-oman-species-mystery-biodiversity-3021825-2026-10-21",
       "headline": "Is that a pink dolphin? Rare sighting surprises beachgoers in OmanWhy do some dolphins appear pink? A viral sighting off Oman's coast has renewed interest in the science behind their unusual colouring."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ranbir-kapoor-verbal-slip-up-about-good-and-evil-at-ramayana-kolkata-event-baffles-internet-3022138-2026-10-21",
-      "headline": "Ranbir Kapoor's verbal slip-up about good and evil at Ramayana event baffles internetActor Ranbir Kapoor discussed Dussehra at a Ramayana promotional event in Kolkata. His awkward phrasing about goodness prevailing over evil confused social media users."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-denies-england-ashes-comeback-report-durham-county-focus-3022345-2026-10-21",
+      "headline": "Stokes rubbishes England comeback report, calls Ashes story completely misleading Ben Stokes has rubbished a report linking his Durham County Championship commitments to a potential England comeback for the 2027 Ashes, calling the story \"completely misleading\"."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/james-anderson-retirement-lancashire-deny-2027-contract-3022332-2026-10-21",
+      "headline": "James Anderson, 44, set to retire from cricket after Lancashire contract snub James Anderson is set to retire from professional cricket at 44 after Lancashire reportedly decided against offering him a new contract for the 2027 season. The England great claimed 50 County Championship wickets in 2026 and could end a career spanning more than two decades."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-para-games/story/asian-para-games-2026-india-oct-22-schedule-athletics-archery-swimming-3022319-2026-10-21",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-para-games/story/dilip-gavit-wins-asian-para-games-100m-t47-gold-indian-one-two-3022090-2026-10-21",
-      "headline": "400m champion to 100m Gold: Dilip Gavit's bold switch pays off at Asian Para Games Asian Para Games: Dilip Gavit clocked 10.69 seconds to win the 100m T47 gold in Nagoya on Wednesday, backing up his Commonwealth Games triumph after switching from the 400m."
+      "headline": "400m champion to 100m Gold: Dilip Gavit's bold switch pays off at Asian Para GamesAsian Para Games: Dilip Gavit clocked 10.69 seconds to win the 100m T47 gold in Nagoya on Wednesday, backing up his Commonwealth Games triumph after switching from the 400m."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bhuvneshwar-kumar-new-ball-threat-new-zealand-t20i-series-mitchell-santner-3022067-2026-10-21",
-      "headline": "Mitchell Santner wary of Bhuvneshwar Kumar threat in T20I series: He will love it NZ vs IND: Mitchell Santner believes Bhuvneshwar Kumar could be a major threat to New Zealand in the upcoming T20I series, highlighting the Indian pacer's ability to swing the ball even on flat pitches."
+      "headline": "Mitchell Santner wary of Bhuvneshwar Kumar threat in T20I series: He will love itNZ vs IND: Mitchell Santner believes Bhuvneshwar Kumar could be a major threat to New Zealand in the upcoming T20I series, highlighting the Indian pacer's ability to swing the ball even on flat pitches."
     },
     {
       "sentiment": "positive",
@@ -460,16 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-para-games/story/asian-para-games-pranav-soorma-gold-likens-virat-kohli-wicket-3021539-2026-10-20",
       "headline": "Asian Para Games: Soorma likens his discus throw gold to Virat Kohli's rare wicketPranav Soorma compared his Asian Para Games gold medal to Virat Kohli occasionally taking a wicket with the ball. The Indian para-athlete set a new Asian record with a throw of 11.66 metres to win gold in the men's discus throw on Tuesday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-para-games/story/asian-para-games-2026-nishad-kumar-india-five-athletics-golds-3021521-2026-10-20",
-      "headline": "Asian Para Games: Nishad leads India's gold rush as athletics delivers five goldsNishad Kumar led India's gold rush at the Asian Para Games 2026, completing a golden double with a Games-record high jump. Deepthi Jeevanji, Simran and Indian throwers powered a five-gold athletics haul as India's medal tally climbed to 35."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ranji-trophy-sai-kishore-hat-trick-tamil-nadu-win-bengal-up-sarfaraz-khan-3021506-2026-10-20",
-      "headline": "Sai Kishore stars in TN's innings win; Sarfaraz's 154 puts Mumbai in commandSai Kishore claimed a hat-trick and finished with 10 wickets in the match as Tamil Nadu crushed Uttarakhand by an innings and 66 runs in the Ranji Trophy on Tuesday. Bengal and Uttar Pradesh also registered wins, while Sarfaraz Khan's 154 put Mumbai in a strong position against Himachal Pradesh."
     }
   ],
   "education": [
@@ -559,12 +559,12 @@
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
