@@ -104,6 +104,11 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/anupam-kher-backs-daler-mehndi-subodh-uniyal-onstage-alcohol-allegation-3021653-2026-10-21",
+      "headline": "Anupam Kher defends Daler Mehndi after Uttarakhand Minister's on-stage rebuke Veteran actor Anupam Kher defended singer Daler Mehndi after Uttarakhand Minister Subodh Uniyal confronted him on stage. The actor questioned the public rebuke and urged the entertainment industry to support Mehndi."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-yash-ravana-rise-of-asura-shiv-tandav-dussehra-reveal-ranbir-kapoor-3021643-2026-10-20",
       "headline": "Ramayana: Yash unleashes Ravana's fury in Shiv Tandav Stotram on Dussehra. Watch Ramayana's makers unveiled Yash as Ravana in a Dussehra musical unit. The Shiva-themed sequence captures his intense transformation ahead of the film's November 5 release."
     },
@@ -191,24 +196,9 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/ravi-kishan-lord-ram-ayodhya-ramlila-teachings-viral-3021233-2026-10-20",
       "headline": "Ravi Kishan plays Lord Ram in Ramleela, urges youth to follow his teachings BJP MP and actor Ravi Kishan, portraying Lord Ram in Ramleela for the first time, urged youth to embrace spirituality and learn from the teachings of Lord Ram, Lord Krishna and Lord Shiva."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/deadpool-ryan-reynolds-to-attend-ranbir-kapoor-ramayana-los-angeles-premiere-in-indian-attire-3021220-2026-10-20",
-      "headline": "Ryan Reynolds to attend Ranbir Kapoor's Ramayana LA premiere in Indian attire? Hollywood actor Ryan Reynolds is reportedly set to attend actor Ranbir Kapoor's Ramayana: Rise of a Legend premiere in Los Angeles. The special screening will feature a Diwali theme and traditional red Indian attire."
     }
   ],
   "general news": [
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/iran-us-talks-asim-munir-tehran-demands-nuclear-enrichment-3021648-2026-10-21",
-      "headline": "No uranium will leave Iran: Tehran tells Asim Munir amid US talks deadlockIran told Pakistan army chief Asim Munir that no enriched uranium would leave the country and ruled out talks with the US until Washington met Tehran's demands. The conditions include ending the US blockade, lifting oil sanctions and halting regional hostilities."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/saudi-arabia-execution-bangladesh-jeddah-consulate-dhaka-diplomacy-anojan-sivarasa-death-sentence-itspc-3021206-2026-10-20",
-      "headline": "Killed for kiss in mosque? Secret Saudi execution of Bangladeshis sparks outrageThere is massive outrage over the way two Bangladeshi migrant workers have been executed by Saudi Arabia. They were executed for \"immoral acts\" in a Mecca mosque, said Saudi media. But the opacity surrounding the execution process, including the lack of details of their crimes, and Dhaka being informed only after they were killed, have led to a backlash."
-    },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/delhi-police-crime-branch-second-case-cjp-leaders-das-ranka-saurav-ashutosh-3021649-2026-10-21",
@@ -216,8 +206,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/delhi-police-arrest-4-including-2-women-from-haryana-for-supplying-weapons-to-tiger-shroffs-shooters-3021631-2026-10-20",
-      "headline": "4 more arrested in Tiger Shroff firing case, including 2 women, for supplying weaponsThe two women, identified as Radha and Babita, were allegedly working as couriers for the Lawrence Bishnoi gang. They reportedly travelled by train to Mumbai with weapons and handed them over to a handler linked to the gang. The two were arrested by the Special Cell while returning by train, police said."
+      "url": "https://www.indiatoday.in/world/story/iran-us-talks-asim-munir-tehran-demands-nuclear-enrichment-3021648-2026-10-21",
+      "headline": "No uranium will leave Iran, Tehran tells Asim Munir amid US talks deadlockIran told Pakistan army chief Asim Munir that no enriched uranium would leave the country and ruled out talks with the US until Washington met Tehran's demands. The conditions include ending the US blockade, lifting oil sanctions and halting regional hostilities."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/calcutta-high-court-rejects-cpim-jadavpur-bookstall-permit-plea-3021584-2026-10-20",
+      "headline": "No permission, no protection: HC rejects CPI(M)'s plea to stop bookstall removalThe Calcutta High Court dismissed the CPI(M)'s plea for protection against the removal of its Durga Puja bookstall near Kolkata's Jadavpur Coffee House, ruling that the party lacked the required permission. The order comes amid attacks on CPI(M) bookstalls across Bengal, which drew criticism from state Finance Minister Swapan Dasgupta and differing responses from BJP leaders."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/saudi-arabia-execution-bangladesh-jeddah-consulate-dhaka-diplomacy-anojan-sivarasa-death-sentence-itspc-3021206-2026-10-20",
+      "headline": "Killed for kiss in mosque? Secret Saudi execution of Bangladeshis sparks outrageThere is massive outrage over the way two Bangladeshi migrant workers have been executed by Saudi Arabia. They were executed for \"immoral acts\" in a Mecca mosque, said Saudi media. But the opacity surrounding the execution process, including the lack of details of their crimes, and Dhaka being informed only after they were killed, have led to a backlash."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/tiger-shroff-shooting-lawrence-bishnoi-gang-crime-mumbai-underworld-1990-fears-itspc-3021100-2026-10-21",
+      "headline": "Tiger Shroff's escape revives 90s Bollywood nightmares. Is Mumbai's underworld back?Mumbai's underworld, particularly in the 1990s, was synonymous with Bollywood extortion, contract killings and fear. Today, the old gangs might have evolved in terms of how they function in Mumbai, but has the threat really disappeared? The shooting involving actor Tiger Shroff raises the question if the Lawrence Bishnoi gang is trying to revive those dark days."
     },
     {
       "sentiment": "positive",
@@ -226,18 +231,28 @@
     },
     {
       "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/italy-protest-crackdown-five-year-jail-terms-parental-liability-milan-troops-3021651-2026-10-21",
+      "headline": "Vandalism is criminality: Meloni makes parents liable for children's vandalismItaly has approved tougher penalties for violent demonstrations and ordered 500 troops into Milan. The crackdown comes amid unrest and wider protests over rising living costs."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/punjab/story/parwinder-singh-jhotta-murder-cbi-mansa-probe-drug-links-police-role-punjab-amit-shah-3021652-2026-10-21",
+      "headline": "CBI takes over Punjab's anti-drug activist Parwinder Jhotta's murder probeA CBI team reached Punjab's Mansa to investigate anti-drug activist Parwinder Singh Jhotta's murder. The probe follows Amit Shah's assurance and will examine alleged drug links and possible police assistance."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/trending-news/story/us-woman-wont-switch-seats-so-couple-can-sit-together-faces-3-hours-of-tears-3021226-2026-10-20",
+      "headline": "US woman refuses to switch seats so couple can sit together, faces 3 hours of tearsA US woman refused to surrender her aisle seat so a passenger could sit beside her husband. The ensuing tears revived debate over whether travellers should accommodate seat-swap requests."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/delhi-police-arrest-4-including-2-women-from-haryana-for-supplying-weapons-to-tiger-shroffs-shooters-3021631-2026-10-20",
+      "headline": "4 more arrested in Tiger Shroff firing case, including 2 women, for supplying weaponsThe two women, identified as Radha and Babita, were allegedly working as couriers for the Lawrence Bishnoi gang. They reportedly travelled by train to Mumbai with weapons and handed them over to a handler linked to the gang. The two were arrested by the Special Cell while returning by train, police said."
+    },
+    {
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/world/story/mecca-defence-pact-10-year-exit-bar-pakistan-saudi-arabia-turkey-3021552-2026-10-20",
       "headline": "Mecca defence pact text reveals 10-year exit restriction as Houthis test allianceTurkish President Recep Tayyip Erdogan, Saudi Crown Prince Mohammed bin Salman and Pakistani Prime Minister Shehbaz Sharif signed the agreement in Mecca on August 7."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/calcutta-high-court-rejects-cpim-jadavpur-bookstall-permit-plea-3021584-2026-10-20",
-      "headline": "No permission, no protection: HC rejects CPI(M)'s plea to stop bookstall removalThe Calcutta High Court dismissed the CPI(M)'s plea for protection against the removal of its Durga Puja bookstall near Kolkata's Jadavpur Coffee House, ruling that the party lacked the required permission. The order comes amid attacks on CPI(M) bookstalls across Bengal, which drew criticism from state Finance Minister Swapan Dasgupta and differing responses from BJP leaders."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pm-invokes-ram-rajya-on-dussehra-says-governance-must-ensure-equal-justice-and-opportunities-for-all-3021495-2026-10-20",
-      "headline": "Need to defeat enemies, fight attempts to divide India: PM's Dussehra messagePrime Minister Narendra Modi attended Vijayadashami celebrations at Delhi's Indraprastha Ramleela Ground, highlighting the victory of good over evil, Lord Ram's ideals, India's self-reliance and the government's commitment to the welfare of the poor and deprived."
     },
     {
       "sentiment": "negative",
@@ -245,24 +260,19 @@
       "headline": "Minors wave firearms, swords at Vijayadashami procession in UP's SiddharthnagarMinors and young people waved firearms and swords during a Vijayadashami procession in Shohratgarh. Their display in the presence of police and public representatives raised child-safety concerns."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/india-us-ties-jaishankar-rubio-early-trade-deal-counter-terror-cooperation-3021617-2026-10-20",
-      "headline": "Zero tolerance on terror: Jaishankar thanks US for Tahawwur Rana extraditionJaishankar, the chief guest at the Freedom 250 reception hosted by US Ambassador Sergio Gor in Mumbai, also thanked US Secretary of State Marco Rubio for laying a wreath at the Taj Hotel's 26/11 memorial earlier in the day."
-    },
-    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/story/cjp-protest-news-abhijeet-dipke-dussehra-2026-message-ashutosh-ranka-saurav-das-itspc-3021462-2026-10-20",
       "headline": "Pause now, protest later? Why Dipke is asking for a break to CJP stirA visibly emotional Abhijeet Dipke, founder and convenor of the Cockroach Janta Party (CJP), shared a message on Dussehra, asking supporters to spend the festival time with family. This is obviously a call for a pause in protests. There could be several reasons why the CJP is halting its protests for now."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/bhavnagar-postal-employee-suicide-konkankada-viral-video-police-probe-3021525-2026-10-20",
-      "headline": "Man questions domestic violence law before 1,700-ft cliff jump amid marital discordA 24-year-old Gujarat post office employee died by suicide after jumping off a 1,700-feet cliff in Maharashtra. In a nearly 13-minute viral video, Vishwrajsinh Mayursinh Gohil alleged harassment over a domestic violence case filed by his wife, questioned laws under Section 498A and claimed the police were not seeking evidence. Police have launched an investigation."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pm-invokes-ram-rajya-on-dussehra-says-governance-must-ensure-equal-justice-and-opportunities-for-all-3021495-2026-10-20",
+      "headline": "Need to defeat enemies, fight attempts to divide India: PM's Dussehra messagePrime Minister Narendra Modi attended Vijayadashami celebrations at Delhi's Indraprastha Ramleela Ground, highlighting the victory of good over evil, Lord Ram's ideals, India's self-reliance and the government's commitment to the welfare of the poor and deprived."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-ranveer-singh-name-second-daughter-devi-dua-3021441-2026-10-20",
-      "headline": "Deepika Padukone and Ranveer Singh name second daughter DeviActors Deepika Padukone and Ranveer Singh have named their second daughter Devi. The couple, who are already parents to their elder daughter, Dua, shared the happy news on social media."
+      "url": "https://www.indiatoday.in/india/story/india-us-ties-jaishankar-rubio-early-trade-deal-counter-terror-cooperation-3021617-2026-10-20",
+      "headline": "Zero tolerance on terror: Jaishankar thanks US for Tahawwur Rana extraditionJaishankar, the chief guest at the Freedom 250 reception hosted by US Ambassador Sergio Gor in Mumbai, also thanked US Secretary of State Marco Rubio for laying a wreath at the Taj Hotel's 26/11 memorial earlier in the day."
     },
     {
       "sentiment": "positive",
@@ -275,19 +285,19 @@
       "headline": "Salman Khan was the target, shooters recced actor's home before attacking Tiger ShroffThree accused shooters allegedly targeted Salman Khan first but abandoned the plan after finding police deployed outside his residence, a police source said. They later targeted Tiger Shroff, after learning about his regular visits to a Juhu football ground and believing he had less security."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/model-shraddha-dubey-prime-accused-in-shiva-sharma-murder-case-arrested-in-nagpur-3021337-2026-10-20",
+      "headline": "Model Shraddha Dubey, prime accused in Shiva Sharma murder case, arrested in NagpurBefore Dubey's arrest, Lucknow Police had announced a reward for information leading to the arrest of her and two other accused, her sister Rashmi and Tanvir Ali alias Danish. The reward, initially set at Rs 25,000 each, was subsequently increased to Rs 50,000."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/deepika-padukone-ranveer-singh-name-second-daughter-devi-dua-3021441-2026-10-20",
+      "headline": "Deepika Padukone and Ranveer Singh name second daughter DeviActors Deepika Padukone and Ranveer Singh have named their second daughter Devi. The couple, who are already parents to their elder daughter, Dua, shared the happy news on social media."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/india/tamil-nadu/story/ntk-candidate-karthika-arrested-dharapuram-road-blockade-seeman-dmk-react-3021493-2026-10-20",
       "headline": "NTK candidate arrested over blockade during CM Vijay roadshow, DMK condemns actionKarthika, who contested the recently concluded Dharapuram Assembly by-election, was named in an FIR registered on the day of the protest. Police arrested her early Tuesday."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/tiger-shroff-car-firing-umesh-chauhan-mistook-gunshot-for-tyre-burst-3021333-2026-10-20",
-      "headline": "Thought it was heart attack: Man shot while filming Tiger Shroff recounts ordealHe was treated at Cooper Hospital in Juhu before being shifted to KEM Hospital in Parel around midnight for specialist care. Chauhan said that Shroff's mother visited him on Tuesday and assured him of assistance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/story/qualcomm-to-cut-jobs-globally-after-employee-reviews-ceo-sends-memo-to-staff-3021444-2026-10-20",
-      "headline": "Qualcomm to cut jobs globally after employee reviews, CEO sends memo to staffQualcomm is preparing to cut jobs worldwide from November as its smartphone chip business faces challenges. The company has not revealed how many employees will be affected."
     },
     {
       "sentiment": "positive",
@@ -296,31 +306,31 @@
     },
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/cjp-approaches-delhi-hc-for-urgent-night-hearing-seeks-release-of-saurav-das-ashutosh-ranka-3021451-2026-10-20",
+      "headline": "CJP seeks urgent hearing in Delhi HC for release of jailed leaders Saurav Das, Ashutosh RankaThe SEM, South-West District, cited an imminent apprehension of a fresh breach of peace while extending their custody. It said Das and Ranka had deliberately breached bonds furnished on October 11 and immediately committed a breach of peace."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-zimbabwe-harmanpreet-kaur-3rd-womens-t20i-shafali-verma-raipur-report-3021610-2026-10-20",
       "headline": "Vintage Harmanpreet takes centre stage as India complete 3-0 series sweep in RaipurIndia crushed Zimbabwe by 92 runs in the third T20I to complete a 3-0 series sweep in Raipur. Shafali Verma smashed 69 before Harmanpreet Kaur's unbeaten 91 powered India to 216/7, marking the former captain's emphatic return to form."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/tiger-shroffs-team-warns-of-legal-action-over-fake-news-after-firing-incident-3021500-2026-10-20",
-      "headline": "Tiger Shroff's team warns of legal action over fake news after firing incidentActor Tiger Shroff's team denied issuing any statements or videos attributed to him over the recent firing incident. It urged media outlets and social media users to rely only on verified information."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sonu-nigam-apology-krv-ends-protest-kannada-pahalgam-remark-3021154-2026-10-20",
-      "headline": "Don't mind saying sorry 1,000 times: Sonu Nigam to Kannadigas over Pahalgam remarkSonu Nigam has issued a heartfelt apology to the people of Karnataka for his insensitive remark comparing the demand for Kannada songs to the Pahalgam terror attack, seeking to mend ties. Following his apology, pro-Kannada group Karnataka Rakshana Vedike has called off its protest, hoping to move past the controversy and continue enjoying his music."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/lawrence-bishnoi-profile-transnational-gang-tiger-shroff-killings-canada-salman-khan-blackbuck-3021191-2026-10-20",
-      "headline": "The desert, the canal, and the don: Biography of gangster Lawrence BishnoiGangster Lawrence Bishnoi has achieved what once took the D-Company decades to build: a transnational brand of absolute dread. He is the voice that coordinates international assassinations from the confines of a high-security cell and allegedly issues death threats to superstars via shooters."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/kerala/story/case-to-be-filed-against-parents-after-two-year-old-dies-malnutrition-alappuzha-keralam-minister-3021414-2026-10-20",
-      "headline": "Keralam govt to file case against parents after 2-year-old dies of malnutritionA two-year-old boy allegedly died of malnutrition at his home in Keralam's Alappuzha, prompting action against his parents. The death has intensified scrutiny of child protection measures for vulnerable families."
+      "url": "https://www.indiatoday.in/cities/mumbai/story/tiger-shroff-car-firing-umesh-chauhan-mistook-gunshot-for-tyre-burst-3021333-2026-10-20",
+      "headline": "Thought it was heart attack: Man shot while filming Tiger Shroff recounts ordealHe was treated at Cooper Hospital in Juhu before being shifted to KEM Hospital in Parel around midnight for specialist care. Chauhan said that Shroff's mother visited him on Tuesday and assured him of assistance."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/asian-para-games/story/asian-para-games-2026-live-updates-october-21-athletics-archery-swimming-aichi-nagoya-japan-3021633-2026-10-20",
+      "headline": "Asian Para Games 2026 Live: Sheetal Devi, Ayush Verma lead India's medal charge Asian Para Games 2026 Live: India's medal hunt continues on October 21, with para-archer Sheetal Devi back in focus and Ayush Verma aiming to make an impact in shot put as India looks to build on its medal tally."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/harmanpreet-kaur-pressure-captaincy-indw-vs-zimw-3rd-t20i-raipur-3021638-2026-10-21",
+      "headline": "Harmanpreet Kaur fights back tears as she rediscovers joy in batting Harmanpreet Kaur came close to tears while revealing how WV Raman encouraged her to play on her own terms. Her unbeaten 91 off 41 balls against Zimbabwe marked a timely return to form as the former India captain rediscovered the joy of batting."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/french-open-2026-asmita-chaliha-tanvi-sharma-satwik-chirag-results-3021642-2026-10-20",
@@ -369,12 +379,12 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ranji-trophy-sai-kishore-hat-trick-tamil-nadu-win-bengal-up-sarfaraz-khan-3021506-2026-10-20",
-      "headline": "Sai Kishore stars in TN's innings win; Sarfaraz's 154 puts Mumbai in command Sai Kishore claimed a hat-trick and finished with 10 wickets in the match as Tamil Nadu crushed Uttarakhand by an innings and 66 runs in the Ranji Trophy on Tuesday. Bengal and Uttar Pradesh also registered wins, while Sarfaraz Khan's 154 put Mumbai in a strong position against Himachal Pradesh."
+      "headline": "Sai Kishore stars in TN's innings win; Sarfaraz's 154 puts Mumbai in commandSai Kishore claimed a hat-trick and finished with 10 wickets in the match as Tamil Nadu crushed Uttarakhand by an innings and 66 runs in the Ranji Trophy on Tuesday. Bengal and Uttar Pradesh also registered wins, while Sarfaraz Khan's 154 put Mumbai in a strong position against Himachal Pradesh."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-zimbabwe-3rd-womens-t20i-live-score-raipur-smriti-mandhana-3021467-2026-10-20",
-      "headline": "Highlights: India win by 92 runs to complete 3-0 series sweep India (IND) vs Zimbabwe (ZIM) Highlights, 3rd Women's T20I: Zimbabwe showed signs of potential, stepping up to the challenge in a massive run chase, but it wasn't meant to be as it was India's sheer quality that came out on top."
+      "headline": "Highlights: India win by 92 runs to complete 3-0 series sweepIndia (IND) vs Zimbabwe (ZIM) Highlights, 3rd Women's T20I: Zimbabwe showed signs of potential, stepping up to the challenge in a massive run chase, but it wasn't meant to be as it was India's sheer quality that came out on top."
     },
     {
       "sentiment": "positive",
@@ -455,16 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sanju-samson-books-entire-theatre-rajinikanth-jailer-2-3021092-2026-10-19",
       "headline": "Sanju Samson's Rajinikanth fandom goes next level, books entire theatre for Jailer 2Sanju Samson took his admiration for Rajinikanth to another level by booking an entire theatre to watch Jailer 2 with his wife and friends. The India wicketkeeper also revealed that Tamil-speaking members of the team's support staff would join the screening."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/chinmay-sutar-400-ranji-trophy-mizoram-father-call-3021087-2026-10-19",
-      "headline": "The call that mattered most after Chinmay Sutar's historic 400 in Ranji TrophyChinmay Sutar made history with an unbeaten 400 for Mizoram against Nagaland in the Ranji Trophy. But after his record-breaking knock, the 29-year-old's first call was to father Rajesh, whose support helped him through years of missed opportunities and setbacks."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-30-day-suspension-portugal-training-camp-exit-jorge-jesus-3021075-2026-10-19",
-      "headline": "Cristiano Ronaldo handed 30-day suspension by Portugal after training camp exitCristiano Ronaldo has been handed a 30-day suspension by the Portuguese FA after leaving the national team camp following a reported dispute with coach Jorge Jesus. The 41-year-old was also fined 255 euros but remains available for selection after his ban."
     }
   ],
   "education": [
@@ -559,7 +559,7 @@
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
