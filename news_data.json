@@ -2,6 +2,11 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/nasdaq-falls-meta-tesla-earnings-ai-spending-concerns-3023127-2026-10-22",
+      "headline": "Nasdaq plunges over 2% as AI spending concerns rattle investors, Meta slides 5%The Nasdaq fell more than 2% as Meta and Tesla failed to ease AI spending concerns. The sell-off highlighted investor anxiety over costly infrastructure and uncertain returns."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/real-estate/story/from-rental-income-to-golden-visas-why-are-indians-buying-property-abroad-3022851-2026-10-22",
       "headline": "From rental income to golden visas: Why are Indians buying property abroad?Indian buyers are considering property markets across several countries and regions. These include the United Arab Emirates (UAE), Greece, Thailand, Portugal, Australia, the United States, the United Kingdom, Bali in Indonesia, Canada and Malaysia."
     },
@@ -94,14 +99,19 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/why-is-gujarat-urging-factories-to-cut-power-usage-3021960-2026-10-21",
       "headline": "Why is Gujarat urging factories to cut power usage?India's total coal stocks at power plants have fallen by around 5% since the beginning of October. Meanwhile, daily peak electricity demand has been 45 gigawatts (GW) to 50 GW higher than a year earlier, the report mentioned."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/50-of-indias-new-credit-card-users-are-gen-z-whats-driving-the-trend-3021903-2026-10-21",
-      "headline": "50% of India's new credit card users are Gen Z: What's driving the trend?Among Gen Z consumers aged 24 to 30 who obtained their first credit card in 2024, 31% already had at least two open credit accounts, the study says."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/entertainment/television/story/rakhi-sawant-warrant-cancelled-jhansi-court-rakhi-ka-insaaf-suicide-case-3023123-2026-10-22",
+      "headline": "Rakhi Sawant gets relief in 2010 suicide case as court cancels warrant A Jhansi court cancelled the non-bailable warrant against actor Rakhi Sawant. The 2010 suicide-linked case will continue through further judicial proceedings."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/jolly-llb-prequel-arshad-warsi-returns-as-jagdish-tyagi-fourth-film-saurabh-shukla-umesh-shukla-akshay-kumar-3023100-2026-10-22",
+      "headline": "Arshad Warsi to reprise Jolly in Jolly LLB 4, shoot to wrap by January 2027 Actor Arshad Warsi will reprise Jagdish Tyagi in the fourth Jolly LLB film, directed by Umesh Shukla. The reported prequel will return the franchise to its original lawyer's earlier journey."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/sourav-ganguly-personality-rights-plea-delhi-high-court-refuses-stay-doosra-release-3023053-2026-10-22",
@@ -186,16 +196,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/free-jailer-2-tickets-power-cut-selfies-aiadmk-councillor-tiruppur-3022547-2026-10-22",
       "headline": "Free Jailer 2 tickets in Tamil Nadu? AIADMK councillor has one condition An AIADMK councillor in Tiruppur offered free Jailer 2 tickets to residents who shared selfies taken during power cuts. The initiative saw 125 people receive tickets as the party marked its 55th founding anniversary."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/i-dont-read-namaz-have-no-association-with-religion-shabana-azmi-on-faith-3022500-2026-10-22",
-      "headline": "I don't read namaz, have no association with religion: Shabana Azmi on faith Veteran actor Shabana Azmi discussed her Muslim identity and non-practising relationship with religion. She said faith is private, and the state should not interfere."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/tiger-shroff-firing-case-manoj-bajpayee-seeks-swift-probe-after-10-arrests-3022519-2026-10-22",
-      "headline": "Manoj Bajpayee wants authorities to 'set example' in Tiger Shroff firing case Manoj Bajpayee called for a swift investigation into the firing incident involving Tiger Shroff. He said firm action should set an example and deter similar acts."
     }
   ],
   "general news": [
@@ -206,8 +206,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/law-news/story/neha-bora-delhi-high-court-plea-rs-10000-peace-bond-notice-3022710-2026-10-22",
-      "headline": "No role in CJP protest call: Neha Bora to Delhi HC on peace bond after detentionAISA chief Neha Bora denied inciting violence over the CJP protest in the Delhi High Court, as the Centre accused her of repeated violations and opposed her claims on regime change. Bora challenged a notice demanding a Rs 10,000 bond to maintain peace, with the court reserving its order for Friday."
+      "url": "https://www.indiatoday.in/india/story/cabinet-secretariat-declines-action-on-election-commissioners-sukhbir-singh-sandhu-vivek-joshi-complaints-against-maneesh-garg-eci-work-allocation-row-3022986-2026-10-22",
+      "headline": "Cabinet Secretariat declines to act on complaints against senior EC officer: RTITwo Election Commissioners separately asked the Cabinet Secretary to act over a senior officer's conduct. The Secretariat held back, citing the Commission's constitutional independence and absence of a collective communication."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pm-modi-mocks-congress-over-failed-product-rahul-gandhi-launch-accuses-party-of-defaming-india-abroad-3023059-2026-10-22",
+      "headline": "How long will Congress launch its 'failed product'? PM Modi's dig at Rahul GandhiPrime Minister Narendra Modi took a swipe at the Congress over its repeated attempts to launch Rahul Gandhi politically, asking how long the party would continue to push its 'failed product'. He also accused the Congress of tarnishing India's global image and seeking foreign interference in the country's affairs."
     },
     {
       "sentiment": "positive",
@@ -216,28 +221,23 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/emudhra-exits-tls-certificate-business-blames-social-media-trolling-for-move-3022943-2026-10-22",
-      "headline": "eMudhra gets out of TLS certificate business, blames social media trolling for moveeMudhra has decided to exit the global SSL/TLS certificate business, citing rising costs, declining returns and social media scrutiny following a recent security incident. The company said its other digital trust and enterprise services remain unaffected."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/opinion/story/sharjeel-imam-umar-khalid-case-ibn-khaldun-bharati-real-name-delhi-riots-2020-opinion-itspc-3022100-2026-10-22",
       "headline": "Sharjeel, Liberals, Dog Whistle PoduInterfaith coexistence is under severe stress the world over. India maintains a balance, however clumsily. A benaqaab Sharjeel Imam and an Ibn Khaldun Bharati in naqaab help maintain that balance."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/saudi-execution-bangladesh-reason-death-penalty-mecca-madina-news-pakistan-propoganda-itspc-3022149-2026-10-22",
-      "headline": "Indian man filmed them: Sinister posts spread after Saudi executes Bangladeshi coupleSaudi Arabia's execution of two Bangladeshis has fuelled online speculation, with unverified posts first shared by Pakistani individuals accusing an Indian man of involvement. But key details of the case remain undisclosed, raising questions about Riyadh's secrecy and Dhaka's failure to intervene before the executions."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/story/7-magnitude-earthquake-strikes-tibet-months-after-deadly-flash-floods-in-the-region-3023004-2026-10-22",
-      "headline": "7-magnitude earthquake strikes Tibet months after deadly flash floods in the regionThe quake comes weeks after devastating floods along Nepal's mountainous border with China, including the Bhotekoshi and Trishuli river floods on August 26, which left more than 1,400 people dead and thousands missing."
+      "url": "https://www.indiatoday.in/world/us-news/story/lindsey-graham-allegations-three-men-the-closetocracy-documentary-3023137-2026-10-22",
+      "headline": "Trump ally Lindsey Graham accused of hiring 3 male escorts, including minorA bombshell documentary by The Young Turks features three men who allege that late Republican Senator Lindsey Graham paid them for sex. One man claims he was 17 when he encountered Graham in 2001. The film also examines the contrast between the allegations and Graham's longstanding opposition to LGBTQ+ rights."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-governor-anandiben-patel-tells-men-honour-marriage-promises-girlfriends-become-financially-independent-3022945-2026-10-22",
-      "headline": "Girlfriend fine, but honour promise of marriage: UP Governor Anandiben Patel to menUttar Pradesh Governor Anandiben Patel urged young people to honour marriage promises and become financially independent. Her remarks highlighted relationship accountability, family responsibilities and society's role in preventing abandonment."
+      "url": "https://www.indiatoday.in/elections/assembly/story/congress-sp-seat-sharing-talks-170-seat-list-uttar-pradesh-elections-3023146-2026-10-23",
+      "headline": "Congress shares list of 170 seats with Samajwadi Party for UP pollsThe Congress has shared a list of around 170 seats with the Samajwadi Party for negotiations. Both parties are prepared for compromises as they pursue their shared objective of defeating the BJP."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/up-aligarh-audi-incident-man-run-over-after-honking-dispute-3023136-2026-10-22",
+      "headline": "Man crushed to death by ex-BJP leader's Audi after argument over honking in UPA man died after an Audi allegedly struck his motorcycle and ran over him following a honking dispute in Aligarh. Police seized the car and began examining CCTV footage as the family alleged a deliberate attack."
     },
     {
       "sentiment": "positive",
@@ -246,18 +246,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-pm-pitch-revanth-reddy-backward-class-welfare-telangana-congress-ptag-3022868-2026-10-22",
-      "headline": "Revanth Reddy pitches Rahul Gandhi for PM, links bid to backward-class welfareTelangana Chief Minister A Revanth Reddy urged voters to support Rahul Gandhi for prime minister. His appeal tied national leadership to backward-class justice and Telangana's broader empowerment agenda."
+      "url": "https://www.indiatoday.in/technology/news/story/emudhra-exits-tls-certificate-business-blames-social-media-trolling-for-move-3022943-2026-10-22",
+      "headline": "eMudhra gets out of TLS certificate business, blames social media trolling for moveeMudhra has decided to exit the global SSL/TLS certificate business, citing rising costs, declining returns and social media scrutiny following a recent security incident. The company said its other digital trust and enterprise services remain unaffected."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/saudi-arabia-14-indias-yacht-attack-houthis-claim-rescued-red-sea-middle-east-war-itspc-3022760-2026-10-22",
-      "headline": "Reckless act: Saudi Arabia targeted yacht with 14 Indians, claim HouthisYemen's Houthi rebels claimed Saudi Arabia targeted a yacht carrying 14 Indians near Zuqar Island, calling the act 'reckless'. The Iran-backed militia said Yemeni forces rescued those aboard even as it has escalated attacks on Saudi infrastructure."
+      "url": "https://www.indiatoday.in/world/story/donald-trump-drops-atlantic-ocean-renaming-idea-after-sundar-pichai-warning-ptag-3022992-2026-10-22",
+      "headline": "Trump drops Atlantic Ocean renaming idea after Sundar Pichai's warningUS President Donald Trump said he considered renaming the Atlantic Ocean but dropped the idea after Google CEO Sundar Pichai warned of international backlash. Trump also floated renaming rivers and New Mexico after earlier changes involving the Gulf of America."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/k-annamalai-bjp-criticism-manufactured-enemies-12-years-power-tamil-nadu-3022487-2026-10-22",
-      "headline": "Annamalai attacks BJP-led Centre: Needs to manufacture enemy even after 12 yearsK Annamalai, former president of the Tamil Nadu BJP, has attacked the BJP-led central government over police action against protesters in Delhi. Annamalai said despite being in power for 12 years, the BJP felt the need to manufacture enemies."
+      "url": "https://www.indiatoday.in/india/law-news/story/neha-bora-delhi-high-court-plea-rs-10000-peace-bond-notice-3022710-2026-10-22",
+      "headline": "No role in CJP protest call: Neha Bora to Delhi HC on peace bond after detentionAISA chief Neha Bora denied inciting violence over the CJP protest in the Delhi High Court, as the Centre accused her of repeated violations and opposed her claims on regime change. Bora challenged a notice demanding a Rs 10,000 bond to maintain peace, with the court reserving its order for Friday."
     },
     {
       "sentiment": "positive",
@@ -265,9 +265,19 @@
       "headline": "Is your partner the problem, or is it your Instagram feed?A recent dating app survey examines how relationship Reels influence modern Indian daters. It highlights misplaced comparisons and how social media provied advice without much context of real-life relations."
     },
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/iit-kanpur-grad-praneeta-pujari-helped-plan-apple-watch-and-iphone-now-building-ai-agents-to-end-chronic-illness-3022565-2026-10-22",
+      "headline": "IIT Kanpur grad resigns from Apple after 6 years, now building own AI health startupAn IIT Kanpur alumna who helped plan the Apple Watch has left Apple to build her own healthcare platform. Meet Praneeta Pujari and her own startup, UniqueHuman, which aims to help people manage chronic conditions and spot possible flare-ups before symptoms get worse."
+    },
+    {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-influencer-v-harish-suicide-case-chennai-jason-samuel-arrest-ceo-3022979-2026-10-22",
-      "headline": "Chennai YouTuber Harish suicide: Tech CEO arrested over Rs 3-crore demandHarish's father alleged that Samuel demanded Rs 3 crore, threatened his family and triggered online harassment by questioning the influencer's financial advisory credentials."
+      "url": "https://www.indiatoday.in/sports/asian-para-games/story/asian-para-games-2026-india-oct-23-schedule-para-athletics-badminton-archery-3023113-2026-10-22",
+      "headline": "Oct 23 schedule: India eye record medal haul with final flourishIndia are just 21 medals away from securing their best-ever haul at the Para Asian Games and will be hoping for one final flourish on Friday, October 22. Sumit Antil, Navdeep Singh and Dharambir Nain will be in action as athletics, shooting, badminton and archery will be expected to lead India's medal rush."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/saudi-execution-bangladesh-reason-death-penalty-mecca-madina-news-pakistan-propoganda-itspc-3022149-2026-10-22",
+      "headline": "Indian man filmed them: Sinister posts spread after Saudi executes Bangladeshi coupleSaudi Arabia's execution of two Bangladeshis has fuelled online speculation, with unverified posts first shared by Pakistani individuals accusing an Indian man of involvement. But key details of the case remain undisclosed, raising questions about Riyadh's secrecy and Dhaka's failure to intervene before the executions."
     },
     {
       "sentiment": "positive",
@@ -276,28 +286,18 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-power-cuts-electricity-workers-indefinite-strike-against-power-distribution-privatisation-haryana-chaos-3022960-2026-10-22",
-      "headline": "Gurugram plunges into darkness as power workers strike against privatisationPower cuts hit several parts of Gurugram as electricity workers launched an indefinite strike against privatisation. Residential sectors and industrial units were affected, with unions opposing a 25-year distribution licence granted to private company Eleven Power in Haryana."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/450-people-get-anti-rabies-shots-after-consuming-charanamrit-made-from-milk-of-cow-suspected-of-having-rabies-gorakhpur-uttar-pradesh-3022701-2026-10-22",
-      "headline": "Cow dies of dog bite, 450 who had prasad from its milk get anti-rabies shots in UPAround 450 people in Gorakhpur received anti-rabies vaccinations after consuming charanamrit made from the milk of a cow suspected of having rabies, which died on Tuesday."
+      "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-vs-england-second-highest-odi-chase-harry-brook-liyanage-rathnayake-rawalpindi-3023065-2026-10-22",
+      "headline": "Sri Lanka pull off 2nd-highest ODI chase to stun England as Brook heroics in vainSri Lanka pulled off the second-highest run chase in ODI cricket as they stunned England to secure a 2-wicket win in Rawalpindi in the tri-series."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/nz-vs-ind-1st-t20i-naman-dhir-finisher-hardik-pandya-christchurch-3022883-2026-10-22",
-      "headline": "India's next Hardik Pandya? Naman Dhir announces himself in ChristchurchNaman Dhir came up trumps once again with some sensational hitting, to help India secure a record chase in Christchurch for India. With his temperament and work ethic in place, Naman is slowly giving India an option for the finisher role and giving India hope beyond Hardik Pandya."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/netanyahu-invites-pm-modi-to-light-torch-with-indian-pilot-smit-machchhar-on-israels-independence-day-3022918-2026-10-22",
-      "headline": "Netanyahu invites PM to light torch with Smit Machchhar on Israel Independence DayIsraeli Prime Minister Benjamin Netanyahu invited PM Narendra Modi to light a ceremonial torch with Indian pilot Captain Smit Machchhar at Israel's Independence Day celebrations."
+      "url": "https://www.indiatoday.in/world/story/us-banks-restrict-ai-agents-unauthorised-customer-account-access-3023087-2026-10-22",
+      "headline": "AI agents are sneaking into US bank accounts as banks scramble to stop themMajor US banks are restricting third-party AI agents from accessing customer accounts. The move reflects concerns over unauthorised transactions and actions beyond users' instructions."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/science/story/no-relief-toxic-air-over-delhi-ncr-could-stay-for-five-days-study-finds-3022936-2026-10-22",
-      "headline": "No relief: Toxic air over Delhi-NCR could stay for five days, study findsA study found that unfavourable weather could keep Delhi-NCR's pollution elevated for five days. The findings underline the need for sustained emission cuts alongside weather-sensitive pollution controls."
+      "url": "https://www.indiatoday.in/india/story/daler-mehndi-row-pushkar-dhami-mika-singh-subodh-uniyal-apology-dialogue-3023145-2026-10-23",
+      "headline": "Daler Mehndi row: CM Dhami speaks to Mika Singh, says misunderstanding can be resolvedPushkar Singh Dhami spoke to Mika Singh after Subodh Uniyal publicly reprimanded Daler Mehndi during a performance. The chief minister urged an amicable resolution as calls mounted for the minister to apologise."
     },
     {
       "sentiment": "positive",
@@ -306,21 +306,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/asian-para-games/story/sheetal-devi-asian-para-games-medals-la-2028-olympics-dream-3022957-2026-10-22",
-      "headline": "Sheetal Devi flaunts Asiad medals in touching video, reveals Olympic dreamSheetal Devi displayed her Asian Para Games medals after defending her individual gold and winning mixed-team gold. The 19-year-old archer laid out her goal of being considered alongside the able-bodied stars and being at the LA Olympics 2028."
+      "url": "https://www.indiatoday.in/india/story/uttar-pradesh-governor-anandiben-patel-tells-men-honour-marriage-promises-girlfriends-become-financially-independent-3022945-2026-10-22",
+      "headline": "Girlfriend fine, but honour promise of marriage: UP Governor Anandiben Patel to menUttar Pradesh Governor Anandiben Patel urged young people to honour marriage promises and become financially independent. Her remarks highlighted relationship accountability, family responsibilities and society's role in preventing abandonment."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/emudhra-co-founder-blames-script-error-for-weak-crypto-keys-claims-no-damage-done-3022826-2026-10-22",
-      "headline": "eMudhra co-founder blames script error for weak crypto keys, claims no damage doneeMudhra, an Indian certificate authority, is in the middle of a major cyber security fiasco after it was found the company used generic numbers as crypto keys for 8 of its certificates. Now, eMudhra cofounder blames it all on a \"script error\" even though he acknowledges the company could have been more careful."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-pm-pitch-revanth-reddy-backward-class-welfare-telangana-congress-ptag-3022868-2026-10-22",
+      "headline": "Revanth Reddy pitches Rahul Gandhi for PM, links bid to backward-class welfareTelangana Chief Minister A Revanth Reddy urged voters to support Rahul Gandhi for prime minister. His appeal tied national leadership to backward-class justice and Telangana's broader empowerment agenda."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/first-human-death-from-shamonda-virus-what-is-it-and-should-you-be-worried-3022781-2026-10-22",
-      "headline": "First human death from Shamonda virus: What is it, and should you be worried?France has reported the first documented human Shamonda virus infection after an immunocompromised patient died. Authorities are investigating the virus's role while reporting no identified risk to the general population."
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/k-annamalai-bjp-criticism-manufactured-enemies-12-years-power-tamil-nadu-3022487-2026-10-22",
+      "headline": "Annamalai attacks BJP-led Centre: Needs to manufacture enemy even after 12 yearsK Annamalai, former president of the Tamil Nadu BJP, has attacked the BJP-led central government over police action against protesters in Delhi. Annamalai said despite being in power for 12 years, the BJP felt the need to manufacture enemies."
     }
   ],
   "sports": [
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/asian-para-games/story/asian-para-games-2026-india-oct-23-schedule-para-athletics-badminton-archery-3023113-2026-10-22",
+      "headline": "Oct 23 schedule: India eye record medal haul with final flourish India are just 21 medals away from securing their best-ever haul at the Para Asian Games and will be hoping for one final flourish on Friday, October 22. Sumit Antil, Navdeep Singh and Dharambir Nain will be in action as athletics, shooting, badminton and archery will be expected to lead India's medal rush."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/sri-lanka-vs-england-second-highest-odi-chase-harry-brook-liyanage-rathnayake-rawalpindi-3023065-2026-10-22",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/harry-brook-fastest-odi-double-century-breaks-shubman-gill-record-rawalpindi-3022882-2026-10-22",
-      "headline": "Harry Brook hits 202, breaks Shubman Gill's record for fastest ODI double century Harry Brook struck 202 off 116 balls against Sri Lanka in Rawalpindi, becoming England's first men's ODI double-centurion. His 114-ball milestone surpassed Shubman Gill's record and powered England to 429 for four in 50 overs."
+      "headline": "Harry Brook hits 202, breaks Shubman Gill's record for fastest ODI double centuryHarry Brook struck 202 off 116 balls against Sri Lanka in Rawalpindi, becoming England's first men's ODI double-centurion. His 114-ball milestone surpassed Shubman Gill's record and powered England to 429 for four in 50 overs."
     },
     {
       "sentiment": "positive",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/asian-para-games/story/asian-para-games-2026-india-oct-22-schedule-athletics-archery-swimming-3022319-2026-10-21",
       "headline": "Schedule for October 22: India bank on archery, athletics, swimmingIndia will target another strong medal haul at the Asian Para Games 2026 on October 22, with key opportunities in para archery, athletics and swimming. Sheetal Devi, Swati Chaudhary and Parveen Kumar headline the medal contenders, while Indian shuttlers will compete in several semifinals."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-australia-second-test-travis-head-resists-follow-on-gqeberha-3022277-2026-10-21",
-      "headline": "Travis Head wages lone battle, but South Africa smell victory in Gqeberha TestSA vs AUS, 2nd Test: Travis Head's unbeaten 87 kept Australia fighting, but South Africa remained in control after bowling the visitors out for 99 and enforcing the follow-on in the second Test in Gqeberha."
     }
   ],
   "education": [
@@ -559,12 +559,12 @@
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/19850615-biec-employees-left-jobless-as-bihar-cm-bindeshwari-dubey-scraps-council-770120-2013-12-15",
       "headline": "Confusion reignsBindeshwari Dubey Government, despite its oft-repeated announcements of steps to improve the state's education system, suddenly scrapped the Bihar Intermediate Education Council set up in 1980 by the Jagannath Mishra government through an ordinance."
     },
