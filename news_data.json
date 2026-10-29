@@ -103,6 +103,26 @@
   ],
   "entertainment": [
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/ashoke-pandit-slams-naseeruddin-shah-over-dimagi-naxal-remark-consult-psychiatrist-3028119-2026-10-30",
+      "headline": "Consult psychiatrist: Ashoke Pandit slams Naseeruddin Shah over Dimagi Naxal remark Producer Ashoke Pandit criticised veteran actor Naseeruddin Shah over his 'dimagi naxal' remark following the actor's support for protesting Jamia students. He attributed Shah's comments to ideological frustration and urged him to seek psychiatric help."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/priyanka-chopra-says-nick-jonas-adjusted-tour-dates-for-karwa-chauth-no-one-like-him-3028061-2026-10-29",
+      "headline": "No one like him: Priyanka Chopra on Nick Jonas adjusting tour dates for Karwa Chauth Actor Priyanka Chopra said husband Nick Jonas arranged his tour to return home for Karwa Chauth. The gesture allowed the couple and daughter Malti Marie to celebrate together."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/megaverse-netflix-unveils-first-poster-as-chiranjeevi-turns-talk-show-host-3028009-2026-10-29",
+      "headline": "Megaverse: Netflix unveils first poster as Chiranjeevi turns talk show host Veteran Telugu actor Chiranjeevi is set to make his OTT talk show debut with Netflix's upcoming series, Megaverse. The show will explore the legacy of Telugu cinema, featuring interviews with prominent industry figures alongside personal anecdotes from the veteran actor."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/entertainment/ott/story/netflix-renews-the-diplomat-for-season-5-after-season-4-cliffhanger-keri-russell-3027955-2026-10-29",
+      "headline": "Netflix renews The Diplomat for Season 5 after Season 4's cliffhanger Creator Debora Cahn's political thriller series The Diplomat has been renewed for a fifth season following the release of its fourth instalment. The streaming platform confirmed the update alongside a promotional image featuring actor Keri Russell."
+    },
+    {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/celebrities/story/incredible-feeling-anupam-kher-proud-of-ramayanas-los-angeles-premiere-reviews-3027867-2026-10-29",
       "headline": "Incredible feeling: Anupam Kher proud of Ramayana's early reviews Veteran actor Anupam Kher celebrated the early reactions to Ramayana: Rise of a Legend, following its Los Angeles premiere. He said the epic's international scale and his Jatayu role filled him with pride."
@@ -176,48 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-advance-booking-overseas-sales-2-58-million-india-rs-15-56-crore-3027410-2026-10-29",
       "headline": "Ramayana's overseas box-office charge beats India pre-sales, crosses Rs 24 crore Ramayana: Part One has recorded $2.58 million (Rs 24.5 crore) overseas and Rs 15.56 crore gross in Indian advance bookings. North America and the Hindi version lead their respective pre-sales markets."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/tiger-shroff-resume-shooting-after-diwali-tighter-security-lag-jaa-gale-3027418-2026-10-29",
-      "headline": "Tiger Shroff to resume work after Diwali, security tightened after firing incident Tiger Shroff is expected to resume shooting for Lag Jaa Gale after Diwali under tightened security. His movements and schedule will remain confidential following the Juhu firing incident."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoor-dating-advice-veer-pahariya-cheeky-dig-ex-tara-sutaria-ap-dhillon-concert-koffee-with-karan-3027395-2026-10-29",
-      "headline": "A joke or a low blow? Internet tears into Janhvi Kapoor over Veer-Tara concert jibe On Koffee With Karan, Janhvi Kapoor's 'never take her to a concert' jibe at Veer Pahariya has drawn sharp backlash, with the internet slamming her for putting another woman down. Many called out the remark, widely seen as a dig at Tara Sutaria."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/pyre-review-vinod-kapri-uttarakhand-drama-ageing-migration-love-3027388-2026-10-29",
-      "headline": "Pyre review: Vinod Kapri's film reminds you why we need someone to grow old withRelease Date:Fri Oct 30, 2026 Pyre movie review: Vinod Kapri's Pyre follows an elderly couple growing old in an emptying Uttarakhand village. Their tender bond exposes the isolation, migration and hardships shaping life in remote communities."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/parineeti-chopra-jennifer-winget-react-viral-shaque-cake-cutting-video-3027396-2026-10-29",
-      "headline": "The joke's on you: Parineeti Chopra, Jennifer Winget laugh off rift rumours Parineeti Chopra and Jennifer Winget addressed speculation sparked by a viral cake-cutting video. Both actors dismissed negativity and reaffirmed their warm bond as co-stars."
     }
   ],
   "general news": [
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/qatar-israel-election-doha-denies-interference-funding-allegations-likud-yashar-benjamin-netanyahu-itspc-3027864-2026-10-29",
-      "headline": "Don't make Qatar a scapegoat: Doha denies bribing Arab voters amid Israel poll probeQatar has denied allegations of meddling in Israel's elections by allegedly funnelling money to influence Arab voters, accusing Israeli politicians of running a disinformation campaign. The denial comes amid a Shin Bet probe into suspected foreign interference, as Netanyahu's bloc leads but remains short of a majority."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/glacial-lake-outburst-reported-in-bhutan-assam-bengal-district-on-possible-flood-alert-sankosh-river-3028135-2026-10-30",
+      "headline": "Glacial lake outburst in Bhutan; Assam, Bengal districts on flood alertA reported glacial lake outburst in Bhutan prompted evacuation warnings downstream in West Bengal. Authorities are assessing the discharge while monitoring the Sankosh River for a possible surge."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/banks-must-compensate-digital-fraud-victims-for-losses-if-due-diligence-fails-supreme-court-3027675-2026-10-29",
-      "headline": "Banks must compensate digital fraud victims for losses if due diligence fails: SCThe Chief Justice questioned banks' failure to flag unusual transactions and stressed it is their duty to protect victims of digital fraud."
+      "url": "https://www.indiatoday.in/education-today/story/jamia-agrees-to-hold-student-elections-by-august-2027-asks-protesters-to-call-off-hunger-strike-3028055-2026-10-29",
+      "headline": "Jamia students end hunger strike after university assures union polls by Aug 2027Students' elections will be conducted within six weeks of the commencement of the academic session, scheduled to begin on July 16, 2027."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/israel-elections-vote-counting-completed-netanyahus-bloc-is-short-of-majority-with-53-seats-3028144-2026-10-30",
+      "headline": "100% of votes counted in Israel polls, Netanyahu's bloc is short of majorityThe outcome leaves no political bloc with the 61 seats needed for a parliamentary majority, setting the stage for potentially difficult coalition negotiations. Netanyahu's Likud emerged as the largest party, winning 27 seats, but its position does not guarantee that he can form the next government."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-regime-change-afp-journalist-qadaruddin-shishir-muhammad-yunus-sheikh-hasina-ouster-itspc-3027603-2026-10-29",
-      "headline": "Bangladesh regime change: AFP journalist contacted Yunus even before Hasina's exitAn AFP journalist secretly helped student protesters establish contact with Muhammad Yunus even before PM Sheikh Hasina fled Bangladesh on August 5, 2024. The revelation by Yunus's former press secretary, himself an ex-AFP journalist, raises fresh questions about how the Nobel laureate was approached to lead a post-Hasina government following the regime change in Bangladesh."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/indigo-ticket-fare-hike-fuel-costs-loss-rs-1879-crore-ceo-willie-walsh-3027833-2026-10-29",
-      "headline": "IndiGo has no choice but to raise fares amid rising fuel costs: CEO Willie WalshIndiGo reported a loss of Rs 1,879 crore in the September quarter and its CEO, Willie Walsh, said the airline has no choice but to increase ticket prices."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/vadodara-woman-two-children-suicide-notes-debt-financial-stress-found-police-probe-3028036-2026-10-29",
+      "headline": "Vadodara woman and 2 children die by suicide, notes citing Rs 33 lakh debt foundA 47-year-old woman and her two children, aged 24 and 22, were found dead at their home in Vadodara. Police recovered three suicide notes that mention financial transactions and a debt of Rs 33 lakh."
     },
     {
       "sentiment": "positive",
@@ -225,19 +225,19 @@
       "headline": "Much ado about Sai Pallavi as Sita: India's ugly beauty standards laid bareThe backlash against Sai Pallavi's casting in Ramayana goes beyond a disagreement over looks. It exposes India's obsession with conventional beauty, our attachment to familiar screen images and the thin line between criticism and abuse."
     },
     {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/4-killed-12-injured-after-an-italian-military-helicopter-carrying-eu-mission-crashes-in-bosnia-3028147-2026-10-30",
+      "headline": "4 killed in Italian helicopter crash during EU peacekeeping operation in BosniaAn Italian CH-47 Chinook helicopter crashed during routine training near Brcko in Bosnia and Herzegovina on Thursday, killing four personnel and injuring 11. EUFOR said the injured were stable and an investigation was underway."
+    },
+    {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pakistan-iran-defence-talks-fazlur-rehman-mocks-khawaja-asif-asim-munir-role-itspc-3027535-2026-10-29",
-      "headline": "Koi sharam hoti hai: Pak leader mocks Defence Minister over Iran talks, MunirPakistani opposition leader Maulana Fazlur Rehman took a swipe at Defence Minister Khawaja Asif in Parliament over defence talks in Iran. The Pashtun cleric-turned-politician mocked Asif and raised questions over the role of Pakistan's military in foreign policy."
+      "url": "https://www.indiatoday.in/world/story/qatar-israel-election-doha-denies-interference-funding-allegations-likud-yashar-benjamin-netanyahu-itspc-3027864-2026-10-29",
+      "headline": "Don't make Qatar a scapegoat: Doha denies bribing Arab voters amid Israel poll probeQatar has denied allegations of meddling in Israel's elections by allegedly funnelling money to influence Arab voters, accusing Israeli politicians of running a disinformation campaign. The denial comes amid a Shin Bet probe into suspected foreign interference, as Netanyahu's bloc leads but remains short of a majority."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/up-mlc-election-results-2026-op-rajbhar-educated-voters-sp-bjp-varanasi-lucknow-graduates-seats-suheldev-bharatiya-samaj-party-3027803-2026-10-29",
-      "headline": "Educated people's votes, not common public's: UP minister on BJP's Varanasi MLC lossUttar Pradesh minister Om Prakash Rajbhar said the MLC poll results reflected the mandate of educated voters, after the SP defeated the BJP in the Varanasi and Lucknow Graduates' constituencies, winning five of the 11 seats against the BJP's six."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/india-vs-china-live-score-asian-hockey-champions-trophy-jalandhar-3027782-2026-10-29",
-      "headline": "IND vs CHN Live: IND (4-2) CHN, Harmanpreet, Sukhjeet put India in commandIndia vs China, Asian Champions Trophy live updates: Braces from Harmanpreet Singh and Sukhjeet Singh have put India in command of the contest in Jalandhar at the moment."
+      "headline": "Votes of educated people, not common public: UP minister on BJP's Varanasi seat lossUttar Pradesh minister Om Prakash Rajbhar said the MLC poll results reflected the mandate of educated voters, after the SP defeated the BJP in the Varanasi and Lucknow Graduates' constituencies, winning five of the 11 seats against the BJP's six."
     },
     {
       "sentiment": "positive",
@@ -251,13 +251,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/to-live-longer-surprise-your-brain-and-stay-curious-says-dr-gnanasekaran-longevity-3027831-2026-10-29",
-      "headline": "To live longer, surprise your brain and stay curious, says Dr GnanasekaranLongevity is not about expensive supplements or unproven treatments, but getting the basics right. At the India Today HealthWealth Summit, Dr Navin Gnanasekaran, head of radiology at Apollo Hospitals, explains how learning new skills, playing racket sports and staying curious can help people age better."
+      "url": "https://www.indiatoday.in/cities/other-cities/story/karwa-chauth-dispute-shivpuri-man-police-complaint-wife-refuses-fast-madhya-pradesh-3028134-2026-10-30",
+      "headline": "Wife skips Karwa Chauth fast, MP man threatens divorce, files police complaintA man approached police in Madhya Pradesh's Shivpuri after his wife refused to observe Karwa Chauth. Officers plan to counsel the couple and prevent the dispute from escalating."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/google-alphabet-shares-crash-ai-spending-quarterly-results-3027921-2026-10-29",
-      "headline": "Google shares crash 13% as AI spending spooks investorsGoogle's parent Alphabet's shares plunged more than 13% after quarterly revenue and profit missed Wall Street expectations. Surging AI expenditure and negative free cash flow intensified investor concerns."
+      "url": "https://www.indiatoday.in/world/story/xi-jinping-wields-axe-again-33-senior-chinese-officials-purged-ahead-of-his-fourth-term-3028150-2026-10-30",
+      "headline": "Xi Jinping wields axe again, 33 senior officials purged ahead of his 4th termChina's Communist Party expelled 33 senior officials as Xi Jinping elevated a key military ally. With senior military commanders among those expelled, the latest crackdown has reinforced Xi's drive to bring the party and armed forces under tighter control before the leadership reshuffle."
     },
     {
       "sentiment": "negative",
@@ -265,44 +265,39 @@
       "headline": "2 men sleep on Mumbai local's first-class seats, Railways reacts to complaintA passenger filmed two men sleeping in a Mumbai local's first-class compartment and sought RPF action."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/ghaziabad-murder-attempt-cctv-sequence-of-events-stabbing-man-wife-lover-police-arrested-3027697-2026-10-29",
-      "headline": "On cam: Woman leaves husband at home, gym trainer enters, flees after stabbing himCCTV footage shows a woman driving out of her husband's Ghaziabad home and her lover, a gym trainer, entering her home minutes later and fleeing after stabbing her husband while he was sleeping. Police have arrested both the woman and her lover for the October 26 incident."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/noida/story/greater-noida-bba-student-dies-19th-floor-fall-police-investigation-pristine-avenue-3027969-2026-10-29",
+      "headline": "Wanted to become actor, joined BBA for family; 18-year-old jumps to death in NoidaAditya Arora wanted to pursue acting, but enrolled in BBA to meet his family's expectations. He died by suicide, with police yet to confirm whether his aspirations were linked to his death."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-metro-extends-train-services-till-midnight-plans-extra-trips-on-october-30-for-diljit-dosanjhs-concert-3027879-2026-10-29",
-      "headline": "Delhi Metro to extend services till midnight on Oct 30 for Diljit Dosanjh's concertThe DMRC will run additional Metro trains and extend services till midnight on October 30 (Friday) for Diljit Dosanjh's concert at Jawaharlal Nehru Stadium. Additional staff and security arrangements will also be deployed at JLN Stadium Metro Station to manage the rush."
+      "url": "https://www.indiatoday.in/world/story/pakistan-iran-defence-talks-fazlur-rehman-mocks-khawaja-asif-asim-munir-role-itspc-3027535-2026-10-29",
+      "headline": "Koi sharam hoti hai: Pak leader mocks Defence Minister over Iran talks, MunirPakistani opposition leader Maulana Fazlur Rehman took a swipe at Defence Minister Khawaja Asif in Parliament over defence talks in Iran. The Pashtun cleric-turned-politician mocked Asif and raised questions over the role of Pakistan's military in foreign policy."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-whatsapp-message-smriti-mandhana-india-womens-world-cup-win-3027777-2026-10-29",
-      "headline": "MS Dhoni's WhatsApp message: How Smriti shared his wishes with World Cup teamMS Dhoni messaged Smriti Mandhana, asking her to convey his congratulations to India's 2025 World Cup-winning team. He said the triumph could reshape women's cricket and inspire girls to pursue the sport professionally."
+      "url": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-suspected-chinese-intelligence-asset-us-concerns-3027809-2026-10-29",
+      "headline": "Nvidia CEO Jensen Huang targeted in alleged Chinese espionage plot: ReportUS intelligence scrutinised Jensen Huang's interactions with Alice Huang, a suspected Chinese asset. The contact raised concerns over possible access to sensitive AI chip and policy information."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/janhvi-kapoor-dating-advice-veer-pahariya-cheeky-dig-ex-tara-sutaria-ap-dhillon-concert-koffee-with-karan-3027395-2026-10-29",
-      "headline": "A joke or a low blow? Internet tears into Janhvi Kapoor over Veer-Tara concert jibeOn Koffee With Karan, Janhvi Kapoor's 'never take her to a concert' jibe at Veer Pahariya has drawn sharp backlash, with the internet slamming her for putting another woman down. Many called out the remark, widely seen as a dig at Tara Sutaria."
+      "url": "https://www.indiatoday.in/health/story/swami-ramdev-diet-yoga-routine-one-meal-daily-health-claims-3027671-2026-10-29",
+      "headline": "I run as fast as a horse: Baba Ramdev on his fitness and diet secretsYoga guru Baba Ramdev discussed his diet, exercise and health claims with India Today's Shweta Singh at the Health Wealth Summit 2026. The discussion underscored prevention but also the need for medical assessment of serious conditions."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/bharatiya-antariksh-station-to-have-two-robotic-arms-new-details-revealed-3027778-2026-10-29",
-      "headline": "Bharatiya Antariksh Station to have two robotic arms: New details revealedISRO has revealed plans for internal and external robotic arms aboard the Bharatiya Antariksh Station. The systems will support orbital operations, structural inspections, maintenance and future expansion."
+      "url": "https://www.indiatoday.in/india/story/banks-must-compensate-digital-fraud-victims-for-losses-if-due-diligence-fails-supreme-court-3027675-2026-10-29",
+      "headline": "Banks must compensate digital fraud victims for losses if due diligence fails: SCThe Chief Justice questioned banks' failure to flag unusual transactions and stressed it is their duty to protect victims of digital fraud."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/cbse-class-10-subject-changes-2027-28-environmental-education-removed-new-rules-explained-3027858-2026-10-29",
-      "headline": "CBSE drops Class 10 environmental education: New subject choices explainedCBSE has clarified subject and assessment rules for Class 9 students entering Class 10 in 2027-28. The revised scheme makes vocational education compulsory and sets board examination and passing requirements. Here are all students and parents need to know."
+      "url": "https://www.indiatoday.in/health/story/forget-the-cake-take-the-stairs-dr-s-k-sarin-advice-on-celebrating-birthdays-differently-3028091-2026-10-29",
+      "headline": "Forget the cake, take the stairs: Dr S K Sarin's advice on celebrating birthdays differentlyDr S K Sarin, chief of ILBS, New Delhi, urged people to mark birthdays by climbing five or six floors. His advice frames everyday milestones as prompts for consistent, healthier habits."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/health/story/childhood-cholesterol-test-age-10-inherited-heart-disease-risk-3027534-2026-10-29",
-      "headline": "Every child should get a cholesterol test at age 10, says cardiologist Ashok SethSpeaking at India Today's HealthWealth Summit, India's top doctors pointed out that children need cholesterol and echocardiogram tests to assess heart disease risk at an early stage. They said many youngsters who die are found to have unknown heart conditions since childhood."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/sam-altman-calls-mba-students-his-chronic-disappointment-over-career-choices-3027600-2026-10-29",
-      "headline": "Sam Altman's 'chronic disappointment' with MBA students and their career choicesOpenAI CEO Sam Altman has called his frustration with MBA students his 'chronic disappointment', arguing that many chase career paths that were popular five years ago. As AI reshapes jobs and industries, he believes the technology could open new opportunities for entrepreneurs and young professionals willing to try something different."
+      "url": "https://www.indiatoday.in/business/story/indigo-ticket-fare-hike-fuel-costs-loss-rs-1879-crore-ceo-willie-walsh-3027833-2026-10-29",
+      "headline": "IndiGo has no choice but to raise fares amid rising fuel costs: CEO Willie WalshIndiGo reported a loss of Rs 1,879 crore in the September quarter and its CEO, Willie Walsh, said the airline has no choice but to increase ticket prices."
     },
     {
       "sentiment": "positive",
@@ -310,17 +305,67 @@
       "headline": "Air force officer linked to Hasina-fleeing clip found dead just ahead of her returnThe body of a former Bangladesh Air Force officer alleged to have shot the video of Sheikh Hasina fleeing the country in August 2024 has been found floating on a Dhaka river. His family has alleged murder and harassment over the shooting footage."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-police-detain-professor-a-kalaiyarasan-fake-instagram-account-ptag-3027590-2026-10-29",
-      "headline": "Tamil Nadu professor detained over Insta post, freed after account found fakeTamil Nadu Police detained economist A Kalaiyarasan over an abusive Instagram comment before confirming impersonation. The episode triggered opposition allegations of intimidation and demands for accountability."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-regime-change-afp-journalist-qadaruddin-shishir-muhammad-yunus-sheikh-hasina-ouster-itspc-3027603-2026-10-29",
+      "headline": "Bangladesh regime change: AFP journalist contacted Yunus even before Hasina's exitAn AFP journalist secretly helped student protesters establish contact with Muhammad Yunus even before PM Sheikh Hasina fled Bangladesh on August 5, 2024. The revelation by Yunus's former press secretary, himself an ex-AFP journalist, raises fresh questions about how the Nobel laureate was approached to lead a post-Hasina government following the regime change in Bangladesh."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/smit-machchhar-skull-fracture-axe-attack-brain-surgery-40-percent-death-risk-neurosurgeons-itspc-3027450-2026-10-29",
-      "headline": "40% mortality risk or disability: How Smit Machchhar cheated death after skull fractureThe scars on Captain Smit Machchhar's head reveal that the axe attack by the FlyDubai co-pilot was life-threatening, say neurosurgeons. They explain how a fractured skull, a major brain vein and the risk of massive blood loss made Machchhar's surgery potentially life-threatening."
+      "url": "https://www.indiatoday.in/health/story/to-live-longer-surprise-your-brain-and-stay-curious-says-dr-gnanasekaran-longevity-3027831-2026-10-29",
+      "headline": "To live longer, surprise your brain and stay curious, says Dr GnanasekaranLongevity is not about expensive supplements or unproven treatments, but getting the basics right. At the India Today HealthWealth Summit, Dr Navin Gnanasekaran, head of radiology at Apollo Hospitals, explains how learning new skills, playing racket sports and staying curious can help people age better."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/kaushambi-father-performs-pind-daan-death-rites-for-living-daughter-3028034-2026-10-29",
+      "headline": "UP girl elopes with lover, mother dies; furious father performs pind daan for herA father in Uttar Pradesh's Kaushambi district performed pind daan and held a thirteenth-day death ceremony for his living daughter after she left home with her boyfriend. He alleges the shock led to his wife's death and has decided to disinherit his daughter. She had been scheduled to marry on November 25."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-4th-t20i-preview-predicted-xi-pitch-report-weather-ishan-sooryavanshi-3027973-2026-10-30",
+      "headline": "Sooryavanshi or Samson? India face selection call if Ishan Kishan returns New Zealand vs India, 4th T20I: With Ishan Kishan nearing a return from injury, India face a selection dilemma ahead of the fourth T20I against New Zealand: stick with teenage sensation Vaibhav Sooryavanshi or give Sanju Samson another chance at the top of the order?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/hylo-open-2026-pv-sindhu-lakshya-sen-quarter-finals-malvika-isharani-exit-3028121-2026-10-29",
+      "headline": "Hylo Open: Sindhu, Lakshya advance to quarterfinals; Isharani, Malvika exit PV Sindhu and Lakshya Sen advanced to the quarter-finals of the Hylo Open Super 500 in Saarbr\u00fccken on Thursday, with Sindhu registering a dominant straight-game win and Sen beating compatriot Kiran George in three games."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-australia-3rd-test-day-3-report-starc-inglis-hundred-3028086-2026-10-29",
+      "headline": "3rd Test: Inglis hundred, Starc brilliance puts Australia in control Josh Inglis' second Test century and strikes from Mitchell Starc and Nathan Lyon put Australia in control of the third Test, leaving South Africa at 140 for four with a lead of just 40 runs at stumps on Day 3 in Cape Town."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/video/healthwealth-summit-arjun-bhati-raj-rani-nikita-kumari-fitness-diet-3028065-2026-10-29",
+      "headline": "We eat desi food: Asian Games gold medallists bust fitness myths At the India Today HealthWealth Summit, Asian Games gold medallists Raj Rani and Nikita Kumari revealed how traditional Indian food, from dal, roti and desi ghee to protein-rich meals, fits into an athlete's diet. Golfer Arjun Bhati highlighted the importance of meeting individual nutritional needs and explained why mental preparation is just as important as physical training."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/world-weightlifting-championships-mirabai-withdraws-gyaneshwari-8th-3028043-2026-10-29",
+      "headline": "World Championships: Mirabai withdraws due to back issue, Gyaneshwari finishes 8th India's Gyaneshwari Yadav finished eighth in the women's 53kg event at the IWF World Weightlifting Championships on Thursday, while Mirabai Chanu withdrew from the competition due to a back issue."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/manchester-united-michael-carrick-backs-bruno-fernandes-captain-future-3028011-2026-10-29",
+      "headline": "Carrick backs Fernandes as captain, needs no assurances on his future at United Manchester United manager Michael Carrick has backed Bruno Fernandes to remain his captain and insisted he needs no assurances over his own future ahead of Saturday's trip to Chelsea."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/arjun-bhati-virat-kohli-tiger-woods-fitness-inspiration-3028020-2026-10-29",
+      "headline": "Arjun Bhati calls Kohli India's fitness icon, recalls advice from cricketing legend Indian amateur golfer Arjun Bhati reveals how Virat Kohli's advice on health and fitness shaped his outlook, while golf legend Tiger Woods inspired him to raise his standards and pursue fitness as an essential part of sporting success."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-rohit-sharma-tilak-varma-mumbai-indians-captaincy-hardik-pandya-future-3028002-2026-10-29",
+      "headline": "IPL 2027: Rohit, Tilak in MI captaincy race as Hardik's future remains uncertain Mumbai Indians face a major leadership call ahead of IPL 2027, with Rohit Sharma and Tilak Varma emerging as potential captaincy options as Hardik Pandya's future at the franchise remains uncertain."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ryan-rickelton-fan-banner-mother-single-newlands-online-debate-3027966-2026-10-29",
+      "headline": "Fan asks Ryan Rickelton if his mom is single, sparks debate over cheeky banner A fan's cheeky banner asking South Africa's Ryan Rickelton if his mother was single caught television cameras at Newlands during the third Test against Australia, sparking laughter and debate on social media."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/ronaldo-reaction-beats-messi-boat-fan-vote-football-belongs-fans-3027914-2026-10-29",
@@ -334,47 +379,47 @@
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/other-sports/story/manisha-bhanwala-world-wrestling-championships-59kg-final-3027844-2026-10-29",
-      "headline": "Wrestling Worlds: Manisha stuns home favourite, one win away from historic Gold Manisha Bhanwala defeated home favourite Altyn Shagayeva 10-0 to enter the women's 59kg World Championships final. She has become the third Indian female wrestler to reach the final after Kajal and Neelam."
+      "headline": "Wrestling Worlds: Manisha stuns home favourite, one win away from historic GoldManisha Bhanwala defeated home favourite Altyn Shagayeva 10-0 to enter the women's 59kg World Championships final. She has become the third Indian female wrestler to reach the final after Kajal and Neelam."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ranji-trophy-mumbai-crush-haryana-bengal-thrash-kerala-3027845-2026-10-29",
-      "headline": "Ranji Trophy: Mumbai, Bengal extend perfect starts with crushing wins Tanush Kotian's career-best 8/81 powered Mumbai to a 10-wicket win over Haryana, while Pradipta Pramanik claimed his maiden 10-wicket match haul in first-class cricket as Bengal thrashed Kerala by 287 runs in the Ranji Trophy on Thursday."
+      "headline": "Ranji Trophy: Mumbai, Bengal extend perfect starts with crushing winsTanush Kotian's career-best 8/81 powered Mumbai to a 10-wicket win over Haryana, while Pradipta Pramanik claimed his maiden 10-wicket match haul in first-class cricket as Bengal thrashed Kerala by 287 runs in the Ranji Trophy on Thursday."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/sujeet-kalkal-wrestling-worlds-loss-24-match-winning-streak-3027814-2026-10-29",
-      "headline": "Sujeet Kalkal's unbeaten run ends at Wrestling Worlds after Asian Games high Sujeet Kalkal's 24-match winning streak came to an end at the Wrestling World Championships on Thursday, days after the Indian wrestler admitted that the celebrations following his Asian Games gold had disrupted his preparation for the tournament."
+      "headline": "Sujeet Kalkal's unbeaten run ends at Wrestling Worlds after Asian Games highSujeet Kalkal's 24-match winning streak came to an end at the Wrestling World Championships on Thursday, days after the Indian wrestler admitted that the celebrations following his Asian Games gold had disrupted his preparation for the tournament."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/india-vs-china-live-score-asian-hockey-champions-trophy-jalandhar-3027782-2026-10-29",
-      "headline": "IND vs CHN Live: IND (4-2) CHN, Harmanpreet, Sukhjeet put India in command India vs China, Asian Champions Trophy live updates: Braces from Harmanpreet Singh and Sukhjeet Singh have put India in command of the contest in Jalandhar at the moment."
+      "headline": "ACT 2026: India cruise past China 5-2 as Harmanpreet, Sukhjeet shineIndia vs China, Asian Champions Trophy: India continued their winning run at the Asian Champions Trophy with a 5-2 victory over China in Jalandhar. Harmanpreet Singh and Sukhjeet Singh scored braces, while Jugraj Singh added one as India returned to the top of the table ahead of a crucial clash against unbeaten Japan."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-whatsapp-message-smriti-mandhana-india-womens-world-cup-win-3027777-2026-10-29",
-      "headline": "MS Dhoni's WhatsApp message: How Smriti shared his wishes with World Cup team MS Dhoni messaged Smriti Mandhana, asking her to convey his congratulations to India's 2025 World Cup-winning team. He said the triumph could reshape women's cricket and inspire girls to pursue the sport professionally."
+      "headline": "MS Dhoni's WhatsApp message: How Smriti shared his wishes with World Cup teamMS Dhoni messaged Smriti Mandhana, asking her to convey his congratulations to India's 2025 World Cup-winning team. He said the triumph could reshape women's cricket and inspire girls to pursue the sport professionally."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/chinmay-sutar-ranji-trophy-record-400-century-mizoram-meghalaya-3027735-2026-10-29",
-      "headline": "Ranji Trophy run machine: Chinmay Sutar follows historic 400 with century Chinmay Sutar continued his sensational start to the Ranji Trophy season, following his record-breaking 400 with a 125 against Meghalaya. The 29-year-old has now scored 659 runs in his first four first-class innings."
+      "headline": "Ranji Trophy run machine: Chinmay Sutar follows historic 400 with centuryChinmay Sutar continued his sensational start to the Ranji Trophy season, following his record-breaking 400 with a 125 against Meghalaya. The 29-year-old has now scored 659 runs in his first four first-class innings."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/aita-ai-coach-indian-tennis-player-rankings-opponent-records-3027740-2026-10-29",
-      "headline": "How AI-based coaching could change the game for Indian tennis players The All India Tennis Association (AITA) has launched AI Coach, a beta-stage digital tool that brings player rankings, ranking points and head-to-head records together on one platform, helping Indian tennis players access information about their opponents as they prepare for matches."
+      "headline": "How AI-based coaching could change the game for Indian tennis playersThe All India Tennis Association (AITA) has launched AI Coach, a beta-stage digital tool that brings player rankings, ranking points and head-to-head records together on one platform, helping Indian tennis players access information about their opponents as they prepare for matches."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/bcci-devajit-saikia-wpl-expansion-more-teams-3027694-2026-10-29",
-      "headline": "WPL expansion on BCCI agenda as Devajit Saikia hints at adding more teams BCCI secretary Devajit Saikia has hinted at expanding the Women's Premier League, with discussions on adding more teams likely to begin next year. Saikia also highlighted the league's growing influence on women's cricket in India."
+      "headline": "WPL expansion on BCCI agenda as Devajit Saikia hints at adding more teamsBCCI secretary Devajit Saikia has hinted at expanding the Women's Premier League, with discussions on adding more teams likely to begin next year. Saikia also highlighted the league's growing influence on women's cricket in India."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/tanisha-singh-unsold-wpl-auction-record-delhi-womens-t20-3027662-2026-10-29",
-      "headline": "Unsold at WPL auction, Tanisha Singh helps Delhi rewrite T20 record books Unsold at the WPL auction, Tanisha Singh hit back with a stunning 119 off 47 balls as Delhi smashed the highest-ever total in women's domestic T20 cricket, scoring 262 for 6 against Hyderabad in the Senior Women's T20 Trophy."
+      "headline": "Unsold at WPL auction, Tanisha Singh helps Delhi rewrite T20 record booksUnsold at the WPL auction, Tanisha Singh hit back with a stunning 119 off 47 balls as Delhi smashed the highest-ever total in women's domestic T20 cricket, scoring 262 for 6 against Hyderabad in the Senior Women's T20 Trophy."
     },
     {
       "sentiment": "positive",
@@ -420,51 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/south-korea-hockey-revival-jungbin-lim-yong-bok-kim-google-translate-3027372-2026-10-29",
       "headline": "Google Translate, war cries and Korea's quest for a hockey renaissanceSouth Korea were once Asian hockey giants, but a difficult transition has left them fighting to reclaim lost glory. From Google Translate-assisted interviews to rousing war cries, coach Jungbin Lim and captain Yong Bok Kim share their vision for a comeback."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/kumar-sangakkara-ryanair-staff-discrimination-dublin-airport-3027379-2026-10-29",
-      "headline": "Kumar Sangakkara accuses Ryanair staff of discrimination and threatening behaviourKumar Sangakkara has spoken out against his experience with Ryanair at Dublin Airport, alleging discriminatory and threatening behaviour by gate personnel while travelling with his family. The Sri Lankan great called the treatment \"shocking\" and \"unacceptable\", with fellow Sri Lankan Sanjiva Weerawarana also sharing his own experiences of discrimination."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-t20i-lockie-ferguson-matt-henry-ruled-out-injuries-3027371-2026-10-29",
-      "headline": "New Zealand dealt double blow as pace duo ruled out of T20I series vs IndiaNew Zealand have suffered a double injury blow, with Lockie Ferguson and Matt Henry ruled out of the remainder of the T20I series against India. With India leading 3-0, the hosts have called up Matt Fisher as they look to avoid a series whitewash."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/kajal-dhochak-wrestling-world-championships-silver-profile-3027365-2026-10-29",
-      "headline": "Sachin-like hunger, a world medal at 18: Meet wrestling prodigy Kajal DhochakAt 18, Kajal Dhochak has become India's first heavyweight World Championships medallist. Driven by a hunger for improvement that reminds her chief coach of Sachin Tendulkar, she now has her sights set on Olympic glory."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/neelam-sirohi-wrestling-world-championships-silver-medal-journey-cycling-coach-exclusive-3027356-2026-10-29",
-      "headline": "Neelam Sirohi: UP's very own stubborn wrestler who took on the world's bestNeelam Sirohi was determined to wrestle from the start, cycling 20km every day to train in Delhi despite her father's initial reluctance. Years later, that same stubbornness took her to the World Championship final, where she won silver."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/liverpool-vs-chelsea-carabao-cup-penalty-shootout-xabi-alonso-least-important-3027352-2026-10-29",
-      "headline": "Liverpool knock Chelsea as Alonso calls Carabao Cup least importantLiverpool knocked Chelsea out of the Carabao Cup after a 6-5 penalty shootout win at Anfield, with Wesley Fofana missing the decisive spot-kick. Chelsea boss Xabi Alonso called the competition his side's least important priority, insisting the Premier League remains the main focus."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/uma-kashvi-youngest-wpl-auction-buy-delhi-capitals-coach-interview-3027292-2026-10-29",
-      "headline": "A 15-year-old in the WPL too: Meet Uma Kashvi, Delhi Capitals' latest sensationUma Kashvi became the youngest player ever to be bought at a WPL auction after Delhi Capitals signed the 15-year-old Karnataka cricketer for Rs 10 lakh. Speaking to India Today, her coach Arjun Dev spoke about her extraordinary talent, maturity and potential to shine at the highest level."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-beats-messi-boat-award-top-ballon-d-or-3027316-2026-10-29",
-      "headline": "Cristiano Ronaldo beats Messi to claim award for best in Ballon d'Or historyCristiano Ronaldo has beaten Lionel Messi and football's greats to win the inaugural B.O.A.T. award, launched by UEFA and France Football to recognise the greatest season by a Ballon d'Or winner."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ajinkya-rahane-india-tour-of-australia-virat-kohli-36-captaincy-bluff-3027308-2026-10-29",
-      "headline": "The bluff worked: How Ajinkya Rahane rallied India after 36 all out in AustraliaAjinkya Rahane has revealed how his bluff helped India regain confidence after being bowled out for 36 in Adelaide during the 2020-21 Australia tour. Nervous after taking over from Virat Kohli, Rahane led an injury-hit India to a historic 2-1 series victory."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/neymar-handed-2-match-ban-for-covering-his-mouth-in-a-brazilian-league-game-3027290-2026-10-28",
-      "headline": "Neymar handed two-match ban for covering his mouth in a Brazilian league gameNeymar was suspended for two matches on Wednesday for covering his mouth while arguing with an opponent during a Brazilian league game. Brazil's sports tribunal handed down the suspension for the incident involving the Brazil forward in a Santos game against Bahia last weekend."
     }
   ],
   "education": [
@@ -554,7 +554,7 @@
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
     },
     {
-      "sentiment": "positive",
+      "sentiment": "negative",
       "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
