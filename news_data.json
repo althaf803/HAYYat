@@ -104,6 +104,16 @@
   "entertainment": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-abhishek-bachchan-joint-appearance-manish-malhotra-diwali-party-3033389-2026-11-06",
+      "headline": "Aishwarya-Abhishek make a picture-perfect case for old-school romance at Diwali party Aishwarya Rai Bachchan blushed as Abhishek Bachchan held her hand while posing for the paparazzi at fashion designer Manish Malhotra's Diwali bash. The couple's sweet moments bring old-school romance to the star-studded evening."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-collection-day-1-ranbir-kapoor-yash-film-falls-short-of-adipurush-3033384-2026-11-06",
+      "headline": "Ramayana box office Day 1: Ranbir-Yash's film falls short of Adipurush Ramayana secured the second-biggest Hindi opening of 2026, beating several major Bollywood releases. However, Ranbir Kapoor and Yash's film failed to surpass Prabhas' Adipurush that released in 2023."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/entertainment/ott/story/true-detective-to-brothers-woody-harrelson-matthew-mcconaughey-on-friendship-chaos-3033362-2026-11-06",
       "headline": "True Detective to Brothers: Woody Harrelson-Matthew McConaughey on friendship, chaos Actors Woody Harrelson and Matthew McConaughey have reunited in Brothers as fictionalised versions of themselves. The scripted comedy tests how their longstanding friendship and unpredictable chemistry translates on screen."
     },
@@ -186,38 +196,18 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-makers-release-hanuman-chalisa-as-sunny-deol-post-credit-scene-goes-viral-diljit-dosanjh-song-3032811-2026-11-05",
       "headline": "Ramayana makers release Hanuman Chalisa as Sunny Deol's post-credit scene goes viral A Ramayana Part 1 post-credits clip shows Sunny Deol entering as Lord Hanuman. The concealed-face reveal has generated online buzz around his role in the two-part epic."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/soni-razdan-shuts-down-religion-angle-after-troll-drags-ranbir-kapoor-into-firecracker-row-3032756-2026-11-05",
-      "headline": "Soni Razdan shuts down religion angle after troll drags Ranbir into firecracker row Soni Razdan responded to an X user who dragged her son-in-law Ranbir Kapoor's portrayal of Lord Ram into the debate and linked her anti-cracker stand to religion. She clarified that her message was about air pollution, children's health and collective responsibility, not religion."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/karisma-kapoor-reacts-to-kareena-mira-rajput-crossover-on-kwk-9-whats-going-on-3032742-2026-11-05",
-      "headline": "What's going on?: Karisma Kapoor reacts to Kareena-Mira Rajput crossover on KWK 9 Actor Kareena Kapoor Khan called her sister, actor Karisma Kapoor mid-show to discuss her recent crossover with Mira Rajput on Koffee With Karan Season 9. Karisma's startled reaction brought an amusing twist to the unexpected pairing."
     }
   ],
   "general news": [
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/india-born-nithya-raman-defeats-karen-bass-in-a-stunning-los-angeles-mayoral-upset-3033375-2026-11-06",
-      "headline": "India-born Nithya Raman wins Los Angeles mayoral race, defeats Karen BassIndia-born Nithya Raman has defeated incumbent Karen Bass in the Los Angeles mayoral race, marking a major political shift. Backed by the Democratic Socialists of America, Raman campaigned on tackling homelessness, improving civic services and reforming policing."
-    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/us-news/story/americans-paid-for-trumps-tariffs-on-india-then-they-made-republicans-pay-in-midterm-elections-3033369-2026-11-06",
       "headline": "Americans paid for Trump's tariffs on India. Then they made Republicans pay in pollsDonald Trump's gamble on a tariff war was sold to Americans as a way to make foreign countries pay and protect the US market. But the policy became a liability for his party, with voters punishing Republicans in the midterms over rising prices and the cost of living. Surveys and research say American consumers and businesses absorbed almost all of the tariff burden."
     },
     {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/indian-origin-naresh-bhatt-man-in-us-admits-chopping-wife-mamta-body-in-2024-denies-killing-her-3033305-2026-11-05",
-      "headline": "Used saw: Indian-origin man in US admits chopping wife's body, denies killing herNaresh Bhatt admitted in court that he used a saw to cut his wife Mamta's body apart, trying to separate her legs before attempting to conceal and dispose of her remains. He denied killing her, saying she had died by suicide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/drdo-pralay-quasi-ballistic-missile-flight-test-odisha-3033237-2026-11-05",
-      "headline": "500-km range, 1,000-kg payload: India test-fires quasi-ballistic missile PralayAll test objectives were successfully met, with data captured by various range instruments deployed by the Integrated Test Range (ITR), Chandipur, confirming the missile's performance."
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/story/delhi-green-crackers-illegal-firecrackers-fake-qr-codes-late-night-sales-sadar-bazar-patakha-market-itspc-3032896-2026-11-06",
+      "headline": "Green crackers? Fake QR codes, illegal sales flourish in DelhiDays ahead of Diwali, India Today Digital finds firecrackers being sold in Delhi's Sadar Bazar with QR codes that fail to establish their green certification, raising questions about compliance and enforcement of the Supreme Court order."
     },
     {
       "sentiment": "positive",
@@ -226,8 +216,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/badminton/story/tanvi-patri-youth-olympics-badminton-silver-dakar-zhang-yi-xin-history-3033364-2026-11-06",
-      "headline": "Tanvi Patri, 15, becomes first Indian woman to win Youth Olympics badminton silverTanvi Patri fought back from 10-19 down and saved five match points before falling agonisingly short against China's Zhang Yi Xin in the Youth Olympics badminton final. The 15-year-old Odisha won silver after her Chinese opponent made a stunning comeback from being a game down."
+      "url": "https://www.indiatoday.in/history-of-it/story/india-pakistan-war-1947-jammu-and-kashmir-battle-of-badgam-major-somnath-sharma-pvc-story-itspc-3033183-2026-11-06",
+      "headline": "How Major Sharma saved Kashmir from invading Pakistanis by keeping last hope aliveMajor Somnath Sharma and his 100 soldiers stopped 500 militia men commanded by Pakistan Army officers from capturing the Srinagar airport in November 1947. Despite his arm in a cast and being asked to rest, Major Sharma led from the front and saved Jammu and Kashmir from falling into Pakistan's hands. He laid down his life and became the first recipient of the Param Vir Chakra."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-collection-day-1-ranbir-kapoor-yash-film-falls-short-of-adipurush-3033384-2026-11-06",
+      "headline": "Ramayana box office Day 1: Ranbir-Yash's film falls short of AdipurushRamayana secured the second-biggest Hindi opening of 2026, beating several major Bollywood releases. However, Ranbir Kapoor and Yash's film failed to surpass Prabhas' Adipurush that released in 2023."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/deepinder-goyal-says-temple-not-a-scam-have-spent-over-rs-188-crore-building-it-3033401-2026-11-06",
+      "headline": "Deepinder Goyal says Temple not a scam, have spent over Rs 188 crore building itDeepinder Goyal is hitting back at doctors calling his Rs 85,000 Temple wearable a scam. He says he has invested $20 million of his own money into the project and insists its science will stand up to scrutiny. However, some doctors are still not convinced."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/us-news/story/indian-origin-naresh-bhatt-man-in-us-admits-chopping-wife-mamta-body-in-2024-denies-killing-her-3033305-2026-11-05",
+      "headline": "I was powerless: Indian man in US recounts how he used saw to chop up wife's bodyNaresh Bhatt admitted in court that he used a saw to cut his wife Mamta's body apart, trying to separate her legs before attempting to conceal and dispose of her remains. He denied killing her, saying she had died by suicide."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/science/story/green-crackers-testing-csir-neeri-pollution-noise-emissions-certification-3033387-2026-11-06",
+      "headline": "How a cracker earns its green label: Inside the lab that tests Diwali smokeBefore a cracker can be called green, scientists burst it inside a sealed chamber in Nagpur. Here is how they measure its smoke, gases and noise."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-abhishek-bachchan-joint-appearance-manish-malhotra-diwali-party-3033389-2026-11-06",
+      "headline": "Aishwarya-Abhishek make a picture-perfect case for old-school romance at Diwali partyAishwarya Rai Bachchan blushed as Abhishek Bachchan held her hand while posing for the paparazzi at fashion designer Manish Malhotra's Diwali bash. The couple's sweet moments bring old-school romance to the star-studded evening."
     },
     {
       "sentiment": "positive",
@@ -236,23 +251,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/youth-congress-200-leaders-suspended-rahul-gandhi-rally-funeral-wedding-illness-bjp-itspc-3032925-2026-11-05",
-      "headline": "Missed Rahul rally for funeral: Punished Youth Congress leader slams Neha Bora embraceOver 200 Youth Congress office-bearers have been suspended for missing Rahul Gandhi's November 1 vote chori rally in New Delhi. Some cited family emergencies for skipping the event, others criticised the platforming of AISA chief Neha Bora. The action has given the BJP fresh ammunition to attack Rahul Gandhi."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/nita-ambani-fuchsia-saree-manish-malhotra-diwali-party-jewels-bag-3033365-2026-11-06",
-      "headline": "Nita Ambani's Diwali party look is all things pink and precious jewelsNita Ambani attended Manish Malhotra's Mumbai Diwali party in a fuchsia satin saree. Her ornate jewellery and Pichwai-inspired handbag stole the show."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/man-carrying-rs-14-crore-in-cash-arrested-at-kharagpur-railway-station-3033377-2026-11-06",
-      "headline": "Man arrested with Rs 1.4 crore unaccounted cash at Kharagpur railway stationRailway police arrested Rahul Soni after finding Rs 1.40 crore in his luggage at Kharagpur station. He could not provide documents proving the cash's legitimate source."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/impact-feature/story/kansai-nerolac-paints-presents-har-din-diwali-offering-a-chance-to-win-a-gold-coin-every-day-this-festive-season-3028351-2026-10-30",
-      "headline": "Kansai Nerolac Paints presents 'Har Din Diwali', offering a chance to win a gold coin every day this festive seasonThe Har Din Diwali campaign is active across key markets in the east, north, west and central regions of India."
+      "url": "https://www.indiatoday.in/world/story/israel-election-deadlock-benjamin-netanyahus-allies-divided-gadi-eisenkot-gains-backing-coalition-test-3033405-2026-11-06",
+      "headline": "Netanyahu's allies divided, Eisenkot gains backing as Israel faces coalition testIsraeli President Isaac Herzog will choose between Gadi Eisenkot and Benjamin Netanyahu to form the next government. Competing political vetoes leave neither leader with a clear route to a parliamentary majority."
     },
     {
       "sentiment": "positive",
@@ -261,18 +261,8 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-ravanas-10-heads-are-at-war-with-each-other-and-yash-makes-it-fascinating-3032823-2026-11-05",
-      "headline": "Ramayana: Ravana's 10 heads are at war with each other and Yash makes it fascinatingNitesh Tiwari's Ramayana recasts Ravana's ten heads as nine competing inner voices. Yash's portrayal turns the familiar spectacle into a study of power, conflict and arrogance."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/karnataka/story/kumaradhara-river-crocodile-attack-woman-rescued-kukke-subrahmanya-3033355-2026-11-06",
-      "headline": "Crocodile bites woman who jumped into river to kill self, screams lead to her rescueDistressed over personal matters, the woman jumped into the river near the Kumaradhara bridge at Kukke Subrahmanya on Wednesday night. After a crocodile bit her, staff at a nearby lodge heard her cries and alerted police. Personnel, assisted by local residents, pulled her out and took her to a hospital for first aid."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/nagpur-mans-fiery-face-off-with-ias-officer-over-appointment-requirement-goes-viral-3032814-2026-11-05",
-      "headline": "You are a public servant: Nagpur man confronts IAS officer over appointment ruleA man from Nagpur challenged an IAS officer over requiring an appointment to meet him. The exchange unfolded amid a campaign for workers' higher wages, dignity and justice."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-u19-vs-nepal-u19-asia-cup-2026-when-and-where-to-watch-live-streaming-squads-3032975-2026-11-06",
+      "headline": "IND vs NEP, U19 Asia Cup: Star kids Sehwag, Dravid look to make their own markAaryavir Sehwag and Anvay Dravid arrive at the U19 Asia Cup carrying famous surnames and impressive domestic form. As India begin their campaign against Nepal, the youngsters will look to make their own mark."
     },
     {
       "sentiment": "positive",
@@ -281,23 +271,33 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/auto/cars/story/volkswagen-virtus-facelift-exterior-design-revealed-likely-to-get-8-speed-automatic-3033138-2026-11-05",
-      "headline": "Volkswagen Virtus facelift exterior design revealed, likely to get 8-speed automaticVolkswagen has revealed the updated Virtus, showcasing a refreshed exterior design inspired by triangular geometry. The facelift brings styling revisions to the sedan, which was first launched in India in June 2022."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/cities/other-cities/story/mathura-horror-video-mother-daughter-dragged-on-car-bonnet-over-money-dispute-two-arrested-3033349-2026-11-05",
-      "headline": "Caught on cam: 2 UP women dragged on car's bonnet after money dispute; 2 arrestedTwo women were carried on a speeding car bonnet after a money dispute in Mathura. CCTV footage prompted concern as police arrested two accused and pursued legal proceedings."
+      "headline": "UP horror caught on camera, woman and daughter cling on speeding car's bonnetTwo women were carried on a speeding car bonnet after a money dispute in Mathura. CCTV footage prompted concern as police arrested two accused and pursued legal proceedings."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/50-magnitude-quake-rattles-chinas-xinjiang-region-says-national-center-for-seismology-3033347-2026-11-05",
-      "headline": "5.0 magnitude quake rattles China's Xinjiang regionA magnitude 5.0 earthquake struck China's Xinjiang region at 10:26 pm IST on Thursday, November 5, the National Centre for Seismology said."
+      "url": "https://www.indiatoday.in/world/story/india-born-nithya-raman-defeats-karen-bass-in-a-stunning-los-angeles-mayoral-upset-3033375-2026-11-06",
+      "headline": "India-born Nithya Raman wins Los Angeles mayoral race, defeats Karen BassIndia-born Nithya Raman has defeated incumbent Karen Bass in the Los Angeles mayoral race, marking a major political shift. Backed by the Democratic Socialists of America, Raman campaigned on tackling homelessness, improving civic services and reforming policing."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/saudi-arabia-houthi-conflict-rebels-seek-usd-51-billion-and-recognition-as-yemen-rulers-to-end-war-3033063-2026-11-05",
-      "headline": "$51 billion for peace? Houthis' hefty terms for ceasefire with Saudi ArabiaThe Houthis demanded USD 51 billion and recognition as Yemen's rulers after Saudi Arabia sought to halt renewed attacks. The ultimatum deepens Riyadh's military dilemma as the rebels advance towards Aden and target vital infrastructure."
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/nita-ambani-fuchsia-saree-manish-malhotra-diwali-party-jewels-bag-3033365-2026-11-06",
+      "headline": "Nita Ambani's Diwali party look is all things pink and precious jewelsNita Ambani attended Manish Malhotra's Mumbai Diwali party in a fuchsia satin saree. Her ornate jewellery and Pichwai-inspired handbag stole the show."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-air-quality-deteriorates-very-poor-severe-smog-diwali-pollution-forecast-aqi-rohini-ncr-noida-ghaziabad-3033392-2026-11-06",
+      "headline": "Delhi AQI nears severe at 387, half of monitoring stations in red before DiwaliDelhi's air quality remained 'very poor' for the fifth straight day on Friday, with AQI rising to 387 and 28 monitoring stations recording 'severe' levels, as the capital braces for further deterioration ahead of Diwali."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/udaipur-creta-theft-cctv-car-disappears-lakhs-cash-stolen-3033390-2026-11-06",
+      "headline": "Video: Real-life Money Heist in Udaipur as thieves trick surveillance to steal carA Hyundai Creta containing lakhs in cash was stolen outside a Udaipur house while CCTV recorded its disappearance. The footage failed to show the thieves, prompting a police investigation and demands for stronger night patrols."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/the-softer-layoff-why-voluntary-exits-are-becoming-big-techs-preferred-route-educ-3033036-2026-11-06",
+      "headline": "The softer layoff: Why voluntary exits are becoming Big Tech's preferred routeBig Tech companies are increasingly offering voluntary exit packages instead of conventional layoffs. But behind the generous payouts lies a difficult question: are employees choosing to leave freely or responding to growing workplace uncertainty?"
     },
     {
       "sentiment": "positive",
@@ -306,21 +306,26 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/ramayana-part-1-review-ranbirs-rama-yashs-ravana-in-a-spellbinding-epic-for-the-ages-3032286-2026-11-05",
-      "headline": "Ramayana review: Ranbir's Rama, Yash's Ravana in a spellbinding epic for the agesRelease Date:Thu Nov 05, 2026Ramayana movie review: Nitesh Tiwari retells the Ramayana with Ranbir Kapoor, Sai Pallavi and Yash on a vast cinematic canvas. The spectacle succeeds through emotional depth and stirring music, despite uneven artificial imagery."
+      "url": "https://www.indiatoday.in/india/story/kisan-tak-bharat-agriculture-conference-2026-new-delhi-3033168-2026-11-06",
+      "headline": "Smart Kisan, Viksit Bharat: India Today Kisan Tak announces mega agriculture summitThe India Today Group's Kisan Tak Bharat Agriculture Conference 2026 will bring together around 2,000 farmers, policymakers and global agriculture experts in New Delhi on November 11-12 to discuss farm productivity, sustainability, farmers' incomes and opportunities in international markets."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/isro-chief-russia-support-india-space-programme-3032992-2026-11-05",
-      "headline": "Isro chief unveils Yuri Gagarin statue, thanks Russia for supporting space programmeFrom India's first satellite to Rakesh Sharma's spaceflight, Russia played an important role in the country's early space ambitions. Here's what the Isro chief said."
+      "url": "https://www.indiatoday.in/world/us-news/story/elon-musk-political-spending-scrutiny-democrats-us-midterm-sweep-3033383-2026-11-06",
+      "headline": "Elon Musk could face congressional scrutiny after Democrats' midterm sweepDemocrats swept Congress and Texas despite Elon Musk's massive Republican spending. The victories could intensify scrutiny of his government role, contracts and businesses."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/buxar-officer-begging-bowl-protest-eight-months-unpaid-salary-3032737-2026-11-05",
-      "headline": "Bihar officer protests 8-month salary delay by holding begging bowl outside officeBuxar rural development officer Alpita Singh protested with a begging bowl over eight months' unpaid salary. Viral photographs prompted the district administration to question the Brahmpur BDO and initiate action."
+      "url": "https://www.indiatoday.in/world/story/california-governor-gavin-newsom-to-commute-death-sentences-of-all-548-inmates-on-death-row-3033379-2026-11-06",
+      "headline": "California Governor to commute death sentences of all 548 death row inmatesGavin Newsom announced plans to commute the death sentences of all 548 inmates in California. The proposed clemency would be the largest such action in the United States."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-u19-vs-nepal-u19-asia-cup-2026-when-and-where-to-watch-live-streaming-squads-3032975-2026-11-06",
+      "headline": "IND vs NEP, U19 Asia Cup: Star kids Sehwag, Dravid look to make their own mark Aaryavir Sehwag and Anvay Dravid arrive at the U19 Asia Cup carrying famous surnames and impressive domestic form. As India begin their campaign against Nepal, the youngsters will look to make their own mark."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/tanvi-patri-youth-olympics-badminton-silver-dakar-zhang-yi-xin-history-3033364-2026-11-06",
@@ -374,7 +379,7 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-tour-of-bangladesh-back-january-window-bcci-explore-3033112-2026-11-05",
-      "headline": "India's tour of Bangladesh could be back, January window being explored Team India could finally tour Bangladesh in January 2027 for three ODIs and three T20Is after two postponements. The Indian government will have the final say, while the proposed tour could force a reshuffle of India's January schedule."
+      "headline": "India's tour of Bangladesh could be back, January window being exploredTeam India could finally tour Bangladesh in January 2027 for three ODIs and three T20Is after two postponements. The Indian government will have the final say, while the proposed tour could force a reshuffle of India's January schedule."
     },
     {
       "sentiment": "positive",
@@ -465,11 +470,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-birthday-38-stats-greatest-batter-productivity-3032591-2026-11-05",
       "headline": "10 days in office, 626 runs: At 38, Virat Kohli is still the employee of the yearHe has played just 10 ODIs this year, but the runs keep coming. With an average close to 70 and a strike rate above 120, Kohli is making the most of his limited international appearances, leaving even seasoned observers spellbound."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-1st-odi-auckland-fast-bowlers-gurnoor-brar-anshul-kamboj-3032394-2026-11-05",
-      "headline": "Shubman promises, pacers deliver: Rookie fast bowlers impress in Auckland1st ODI, India vs New Zealand: Gurnoor Brar brought pace, bounce and a touch of Virat Kohli-like aggression as India's young fast bowlers troubled New Zealand in Auckland, with Anshul Kamboj complementing him with a clever display of seam bowling."
     }
   ],
   "education": [
