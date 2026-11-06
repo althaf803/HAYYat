@@ -2,6 +2,71 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/pakistan-debt-doubles-usd-135-billion-china-biggest-creditor-imf-report-3033771-2026-11-06",
+      "headline": "Pakistan's foreign debt doubles in 10 years, China tops list of lendersPakistan's external debt rose nearly 97% in a decade to $135.1 billion, with China its biggest individual creditor. Costlier private loans and shorter repayment periods continue to pressure the country's finances."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/market-rally-sensex-ends-1718-points-higher-nifty-crosses-25000-icici-bank-up-5-3033699-2026-11-06",
+      "headline": "Sensex, Nifty rally as Dalal Street defies global market routThe Sensex jumped 1,718.01 points, or 2.17%, to close at 81,028.02. The Nifty climbed 493.75 points, or 2.01%, to settle at 25,030.35, reclaiming the 25,000 mark."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/binance-hack-how-15-dollar-ethereum-fee-usd-2-5-billion-crypto-transfer-3033664-2026-11-06",
+      "headline": "Binance hack: How hackers moved billions in crypto with a $15 transactionHackers used Ethereum's EIP-7702 feature to move stolen funds from Binance. The delegated permission remained active after the exchange detected the breach."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/real-estate/story/home-sales-jump-12-but-why-are-buyers-flocking-to-these-3-cities-3033644-2026-11-06",
+      "headline": "Home sales jump 12%, but why are buyers flocking to these 3 cities?India's top seven cities recorded a 12% rise in home sales in Q3 2026. Yet, the bigger story lies in three markets that continue to account for the bulk of residential demand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/diwali-cleaning-goes-beyond-your-home-5-money-checks-you-shouldnt-skip-3033603-2026-11-06",
+      "headline": "Diwali cleaning goes beyond your home: 5 money checks you shouldn't skipDiwali is all about fresh beginnings, but when was the last time you gave your finances a fresh start? Here are five money checks worth making this festive season."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/dhanteras-2026-gold-silver-prices-22k-24k-city-wise-rates-buy-skip-invest-3033584-2026-11-06",
+      "headline": "Dhanteras 2026: Gold and silver prices fall. Check city-wise ratesGold and silver prices declined on Dhanteras as buyers checked city-wise rates. The correction offered festive relief, though retail costs still depend on charges and taxes."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-rally-foreign-investors-fiis-return-asia-ai-stock-sell-off-3033525-2026-11-06",
+      "headline": "A market meltdown in Asia, a Diwali party on Dalal StreetWhile Asia is nursing an AI hangover, Dalal Street is celebrating Diwali early. Foreign investors are back with their wallets open, earnings are adding to the cheer and large-caps are stealing the show. But is this party just getting started, or could the global gloom spoil the fun?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/diwali-cheer-missing-for-crypto-investors-as-bitcoin-crashed-over-6-whats-next-3033552-2026-11-06",
+      "headline": "Diwali cheer missing for crypto investors as Bitcoin crashed over 6%: What's next?The festive mood seems to have taken a hit for crypto investors, with Bitcoin crashing over 6% in 24 hours. Is this a temporary correction or a sign of more trouble ahead?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-jewellery-ornaments-bullion-coin-dhanteras-prices-risks-investment-outlook-itspc-3033251-2026-11-06",
+      "headline": "Gold or silver this Dhanteras? What people should know before buyingGold has had a roller-coaster ride this year, with prices seeing a correction but higher than last Dhanteras. Is gold still worth buying for the long run, or should you consider silver? Here's what you need to know before buying gold or silver this Dhanteras."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/why-sensex-nifty-rising-while-global-markets-wall-street-kospi-nikkei-crash-ai-selloff-3033474-2026-11-06",
+      "headline": "Sensex jumped 1,700 points: Why Dalal Street rose while global markets bled?At around 2:13 pm, the Sensex was trading at 80,340.67, up 1,030.66 points or 1.30%, while the Nifty was up 256.45 points or 1.05% at 24,793.05."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-today-sensex-gains-nifty-slips-wall-street-rout-fii-buying-3033455-2026-11-06",
+      "headline": "Sensex holds firm despite Wall Street crash, Nifty slips below 24,550The BSE Sensex was trading at 79,444.15, up 134.14 points or 0.17%, at 9:28 am. The NSE Nifty 50 was at 24,508.95, down 27.65 points or 0.11%, at 9:29 am."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-today-wall-street-selloff-ai-fear-impact-sensex-nifty-gift-nifty-trade-setup-3033429-2026-11-06",
+      "headline": "Stock market today: Will Wall Street's sell-off break Dalal Street's rally?GIFT Nifty was trading at 24,430.50, down 169 points or 0.69%, at 8:21 am on Friday. The index's movement suggested that the Nifty could open lower, potentially giving back some of the gains recorded in the previous session."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/business/market/story/wall-street-selloff-nasdaq-nvidia-ai-spending-fears-spacex-korea-asian-markets-crash-3033418-2026-11-06",
+      "headline": "Wall Street suffers worst crash since 2020 as AI fears spark massive sell-offWall Street stocks plunged as fears over AI spending battered technology shares. The rout exposed broader doubts over valuations, policy shifts and future earnings."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/union-cabinet-clears-rs-14500-crore-funding-for-battery-pumped-hydro-storage-projects-3033368-2026-11-06",
       "headline": "Cabinet approves Rs 14,500 crore scheme to boost grid-scale energy storage systemsThe Union Cabinet has approved Rs 14,500 crore in viability gap funding for 92 GWh of grid-scale energy storage. The scheme seeks to improve renewable integration, domestic manufacturing and long-term energy security."
     },
@@ -34,185 +99,155 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/ipo/story/maxwell-engineering-solutions-sme-ipo-subscribed-536-times-rs-20369-crore-bids-3032764-2026-11-05",
       "headline": "Vadodara firm's SME IPO subscribed 536 times, attracts Rs 20,369 crore in bidsMaxwell Engineering Solutions' IPO was subscribed 536.80 times when bidding closed on November 3, 2026. The issue received bids for 128.91 crore shares against 24.01 lakh shares on offer, according to the final subscription data."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/pensioners-dont-miss-this-deadline-submit-jeevan-pramaan-by-november-30-3032773-2026-11-05",
-      "headline": "Pensioners, don't miss this deadline: Submit Jeevan Pramaan by November 30Jeevan Pramaan serves as proof that a pensioner is alive and helps ensure the continued disbursement of pension benefits."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/a-gold-ring-a-lightweight-necklace-a-coin-how-indians-are-buying-gold-this-dhanteras-3032715-2026-11-05",
-      "headline": "A gold ring, a lightweight necklace, a coin: How Indians are buying gold this DhanterasSome want gold they can wear every day, others prefer something they can tuck away for the future. How are Indians choosing to bring home gold this Dhanteras?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/regional-airlines-seek-revised-atf-price-stabilisation-fund-relief-aviation-3032662-2026-11-05",
-      "headline": "Regional airlines seek revised ATF relief as fuel costs force flight cutsRegional airlines have urged the government to revive the ATF Price Stabilisation Fund with revised terms. They say soaring fuel costs and restrictive conditions are forcing operators to reduce flights."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/us-midterm-results-cheaper-oil-fii-flows-help-indian-stock-market-rise-investor-wealth-jump-3032642-2026-11-05",
-      "headline": "From cheaper oil to FII flows: How US midterm results could help Dalal StreetUS midterm results may reshape trade policy constraints and global market conditions. Any Dalal Street benefit depends on sustained oil, currency and yield trends."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/why-stock-market-up-today-sensex-jumps-1400-points-crude-oil-fall-fii-buying-us-midterm-elections-3032643-2026-11-05",
-      "headline": "Markets light up ahead of Diwali as Sensex jumps 2,000 points, Rs 7 lakh crore addedAt 1:56 pm, the BSE Sensex was trading at 79,350.52, up 2,049.12 points or 2.65%, while the NSE Nifty 50 stood at 24,545.15, gaining 584.55 points or 2.44%. The Sensex had touched an intraday high of 79,465.03, while the Nifty hit a high of 24,579.90."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-sensex-opens-1400-points-higher-nifty-above-24300-indigo-up-5-us-midterm-election-3032634-2026-11-05",
-      "headline": "Investors gain Rs 6 lakh crore as Dalal Street cheers US midterm results, oil slideThe Sensex gained nearly 1,600 points in early trade, while the Nifty crossed 24,400, as falling crude prices, renewed foreign fund inflows and a Wall Street rally following the US midterm results lifted investor sentiment."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/us-midterm-elections-wall-street-rally-crude-oil-prices-fall-below-usd-95-3032621-2026-11-05",
-      "headline": "Why did Wall Street rally and oil prices fall after US midterm elections?Wall Street rallied and crude prices fell after Democrats swept both chambers of Congress. Investors expect the political shift to encourage de-escalation of the Iran conflict."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/amul-hikes-ghee-and-butter-prices-check-new-rates-3032214-2026-11-04",
-      "headline": "Amul hikes ghee and butter prices: Check new ratesAccording to the revised maximum retail prices (MRP), a 1-kg carton of Amul ghee now costs Rs 680, compared with Rs 640 earlier. The 500-gram pouch of pure ghee has also become costlier, with its price rising from Rs 325 to Rs 345."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/global-markets-rise-as-democrats-win-us-midterms-asian-shares-trade-mixed-3032202-2026-11-04",
-      "headline": "Global markets rise as Democrats win US midterms; Asian shares trade mixedMarkets generally favour a balance of power between Republicans and Democrats in Washington, as this reduces the chances of major policy changes that could affect the economy."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/cabinet-approves-rs-2814-crore-critical-minerals-processing-scheme-lithium-nickel-plants-3032151-2026-11-04",
-      "headline": "Cabinet approves Rs 2,814-crore scheme to boost critical mineral processingThe Union Cabinet approved a Rs 2,814-crore scheme to promote domestic processing of critical minerals, with subsidies for four lithium and nickel plants to reduce import dependence and strengthen India's mineral supply chain."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/stock-market-closing-bell-sensex-ends-383-points-higher-nifty-nears-24000-titan-up-4-3032119-2026-11-04",
-      "headline": "Sensex, Nifty rebound after volatile session as IT stocks cap gainsThe BSE Sensex settled at 77,301.40, rising 383.55 points or 0.50%. The NSE Nifty 50 closed at 23,960.60, gaining 149.75 points or 0.63%."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/silver-rallies-4-ahead-of-diwali-buy-now-or-wait-for-prices-to-cool-3032090-2026-11-04",
-      "headline": "Silver rallies 4% ahead of Diwali: Buy now or wait for prices to cool?Silver prices are climbing just as festive buying gathers pace. Should you lock in your purchase now, or hold off in the hope of getting a better deal?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/commodities/story/gold-price-today-mcx-jumps-dhanteras-buying-key-resistance-3032057-2026-11-04",
-      "headline": "Dhanteras 2026: Gold nears Rs 1.45 lakh, should buyers wait for a dip or buy?The price of gold on the Multi Commodity Exchange (MCX) rose by Rs 3,309, or 2.37%, to Rs 1,42,761, as of 2.13 pm, recovering after a sharp correction from its record high earlier this year."
     }
   ],
   "entertainment": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-abhishek-bachchan-joint-appearance-manish-malhotra-diwali-party-3033389-2026-11-06",
-      "headline": "Aishwarya-Abhishek make a picture-perfect case for old-school romance at Diwali party Aishwarya Rai Bachchan blushed as Abhishek Bachchan held her hand while posing for the paparazzi at fashion designer Manish Malhotra's Diwali bash. The couple's sweet moments bring old-school romance to the star-studded evening."
+      "url": "https://www.indiatoday.in/entertainment/ott/story/shehzad-poonawalla-calls-tej-pratap-a-clown-rules-out-close-friendship-rise-and-fall-2-3033785-2026-11-06",
+      "headline": "Exclusive: Shehzad Poonawalla calls Tej Pratap a 'clown', rules out close friendship Shehzad Poonawalla called Tej Pratap Yadav the \"clown of Indian politics\" after winning Rise & Fall Season 2. In an exclusive interview, he said they are unlikely to stay in regular touch but would help him if he seeks advice."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-collection-day-1-ranbir-kapoor-yash-film-falls-short-of-adipurush-3033384-2026-11-06",
-      "headline": "Ramayana box office Day 1: Ranbir-Yash's film falls short of Adipurush Ramayana secured the second-biggest Hindi opening of 2026, beating several major Bollywood releases. However, Ranbir Kapoor and Yash's film failed to surpass Prabhas' Adipurush that released in 2023."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/mahesh-bhatt-emotional-ramayana-ranbir-kapoor-yash-sai-pallavi-3033718-2026-11-06",
+      "headline": "I came out in tears: Mahesh Bhatt gets emotional after watching Ramayana Mahesh Bhatt watched Ramayana among regular cinemagoers after skipping its star-studded premiere. The film revived childhood memories, moved him to tears and deepened his pride in Indian cinema."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/entertainment/ott/story/true-detective-to-brothers-woody-harrelson-matthew-mcconaughey-on-friendship-chaos-3033362-2026-11-06",
-      "headline": "True Detective to Brothers: Woody Harrelson-Matthew McConaughey on friendship, chaos Actors Woody Harrelson and Matthew McConaughey have reunited in Brothers as fictionalised versions of themselves. The scripted comedy tests how their longstanding friendship and unpredictable chemistry translates on screen."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-says-no-government-pressure-on-changing-maatrubhumi-script-3033722-2026-11-06",
+      "headline": "All nonsense: Salman says govt never pressured him to change Maatrubhumi script Salman Khan broke his silence on the reports suggesting that the government pressurised the Maatrubhumi team to change the film's script because of its alleged anti-China stand. He said the makers independently developed a version centred on soldiers and their families on both sides."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-ravie-dubey-responds-as-sunil-lahri-approves-him-as-lakshman-great-fortune-3033204-2026-11-06",
-      "headline": "Great fortune: Ravie Dubey responds as Sunil Lahri approves him as Lakshman Actor Ravie Dubey has reacted after veteran actor Sunil Lahri approved his casting as Lakshman in Nitesh Tiwari's Ramayana: Rise of a Legend. Lahri portrayed the same character in Ramanand Sagar's television series, Ramayan (1987)."
+      "url": "https://www.indiatoday.in/movies/reviews/story/mookuthi-amman-2-review-nayanthara-film-is-a-god-sized-disappointment-3033669-2026-11-06",
+      "headline": "Mookuthi Amman 2 review: Nayanthara's film is a god-sized disappointmentRelease Date:Fri Nov 06, 2026 Mookuthi Amman 2 movie review: Director Sundar C's film, starring Nayanthara, Duniya Vijay and Regena Cassandrra, is an outdated devotional drama devoid of any emotion or devotion."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-trisha-attend-wedding-reception-ys-anil-reddy-daughter-chennai-see-photos-video-3033316-2026-11-05",
-      "headline": "Pics: Vijay, Trisha attend wedding reception of Jagan's cousin's daughter in Chennai Tamil Nadu CM Vijay and his friend and actor Trisha Krishnan attended YS Anil Reddy's daughter's wedding reception in Chennai. Their joint appearance drew attention as political leaders and family members joined the celebration."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/farah-khan-on-insecure-young-actors-praises-srk-salman-khan-big-b-no-faith-in-directors-3033667-2026-11-06",
+      "headline": "No faith in directors: Farah Khan on insecure young actors; praises SRK, Salman Khan Director-choreographer Farah Khan has stated that the era of superstars is over. She criticised young actors for micromanaging creative decisions while contrasting their lack of trust with the discipline of actors Shah Rukh Khan and Salman Khan."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/neena-gupta-birthday-wish-for-masaba-is-proud-mothers-love-letter-to-daughter-3033221-2026-11-05",
-      "headline": "Neena Gupta's birthday wish for Masaba is a proud mother's love letter to daughter Actor Neena Gupta shared an emotional belated birthday message for her daughter Masaba. The message highlighted the affection at the heart of their bond."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ranveer-singh-pralay-shoot-disrupts-matches-at-azad-maidan-mumbai-cricket-association-reacts-3033608-2026-11-06",
+      "headline": "Cricket body says Pralay's Azad Maidan shoot disrupting matches, Hansal Mehta reacts The Mumbai Cricket Association has objected to the Maharashtra Sports Department permitting a film shoot for Ranveer Singh's Pralay at Azad Maidan. The decision forced the postponement of official interschool cricket matches, sparking concerns over the commercial exploitation of grassroots grounds."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/maatrubhumi-trailer-cleared-after-months-of-delay-makers-eye-december-release-3033140-2026-11-05",
-      "headline": "Maatrubhumi trailer cleared after months of delay, makers eye December release The official trailer for Salman Khan's upcoming film Maatrubhumi: May War Rest In Peace was cleared by the Central Board of Film Certification (CBFC) on November 4, 2026. The war drama is directed by Apoorva Lakhia."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-maatrubhumi-november-20-release-date-3033620-2026-11-06",
+      "headline": "Salman Khan's Maatrubhumi pushed again, to release in theatres on December 4 Salman Khan's film Maatrubhumi has been postponed again and is now set to release in theatres on December 4. The movie highlights the bravery and sacrifice of Indian soldiers during the Galwan Valley clash and aims to present a heartfelt family story beyond just a war drama."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/bombay-high-court-grants-interim-relief-to-ananya-panday-against-ai-deepfakes-3033090-2026-11-05",
-      "headline": "Bombay High Court grants interim relief to Ananya Panday against AI deepfakes The Bombay High Court granted actor Ananya Panday interim relief against AI deepfakes and unauthorised photo use. The order protects the Hindi film actor's personality and privacy rights."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/renu-desai-pawan-kalyan-divorce-lord-ram-exile-comparison-3033599-2026-11-06",
+      "headline": "Pawan Kalyan's ex-wife Renu Desai compares life after divorce to Lord Ram's exile Renu Desai discussed how her identity remains linked to former husband Pawan Kalyan. Her remarks highlighted her independent career, social media criticism and animal welfare work."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/cant-wait-for-part-2-raghav-juyal-fierce-meghnath-in-ramayana-rise-of-a-legend-gets-fans-talking-3033071-2026-11-05",
-      "headline": "Can't wait for Part 2: Raghav Juyal's fierce Meghnath in Ramayana gets fans talking Raghav Juyal makes a brief appearance as Meghnath in Ramayana Part 1. His commanding cameo has left fans eager for his larger role in the 2028 sequel."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/suriya-scene-wins-over-x-viewers-with-surprise-cameo-twists-gripping-experience-3033556-2026-11-06",
+      "headline": "Gripping experience: Suriya's Scene wins over X viewers with surprise cameo, twists Actor Suriya's action-comedy Scene received widespread praise from social media viewers following its theatrical release. Audiences highlighted the film's sharp blend of dark humour, investigative twists, and a major surprise star cameo."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sunny-deol-remembers-dharmendra-on-visit-to-lonavala-farmhouse-missing-you-papa-3032987-2026-11-05",
-      "headline": "Missing you papa: Sunny Deol remembers Dharmendra on visit to Lonavala farmhouse Actor Sunny Deol visited Dharmendra's farmhouse with his son, actor Rajveer Deol and shared a video. He shared an emotional tribute capturing life at his father's beloved farmhouse."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-collection-rs-155-crore-worldwide-opening-biggest-pre-diwali-day-1-for-india-3033565-2026-11-06",
+      "headline": "Rs 155 crore worldwide opening for Ramayana, biggest pre-Diwali Day 1 for India Ramayana opened with a worldwide gross of Rs 155 crore on November 5. The tally set a new pre-Diwali benchmark as its extended-weekend test began."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/ibrahim-ali-khan-calls-kareena-kapoor-coolest-stepmother-hails-saif-ali-khan-as-hero-3033004-2026-11-05",
-      "headline": "Ibrahim calls Kareena 'coolest stepmom', Saif credits her for making family stronger Ibrahim and Sara Ali Khan had plenty to say about their father, Saif Ali Khan, and Kareena Kapoor on Koffee With Karan. While Ibrahim called Kareena the 'coolest stepmother', Sara reminisced about growing up watching Kareena as Poo."
+      "url": "https://www.indiatoday.in/entertainment/music/story/diljit-dosanjh-latin-grammys-2026-first-punjabi-artsits-to-perform-las-vegas-3033533-2026-11-06",
+      "headline": "Another first for Diljit Dosanjh: Punjabi star to perform at Latin Grammys 2026 Diljit Dosanjh is set to perform alongside Karol G, Bizarrap and other artistes at the 2026 Latin Grammy Awards. His inclusion marks another international platform for Indian and Punjabi music."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/actor-regena-cassandra-questions-bias-alleges-karan-johar-didnt-promote-her-in-kesari-2-3032907-2026-11-05",
-      "headline": "Actor Regena Cassandra questions bias, alleges KJo didn't promote her in Kesari 2 Actor Regena Cassandra criticised regional framing while alleging Dharma Productions sidelined her during Kesari Chapter 2 promotions. Her remarks highlighted concerns about female objectification, actors' agency and the North-South divide."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ravie-dubeys-lakshman-the-heart-humour-and-fire-of-ramayana-3033497-2026-11-06",
+      "headline": "Ravie Dubey's Lakshman: The heart, humour and fire of Ramayana Ravie Dubey makes his big-screen debut as Lakshman in Nitesh Tiwari's Ramayana: Rise of a Legend. His fiery and humorous performance stands out alongside Ranbir Kapoor, Yash and Sai Pallavi."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-part-i-ending-explained-rama-heartbreak-and-a-promise-of-an-epic-showdown-lord-hanuman-ravana-battle-3032928-2026-11-05",
-      "headline": "Ramayana Part I ending explained: A heartbreak and a promise of an epic showdown Jatayu's heroic last stand, Ravana's abduction of Sita and Rama's vow of vengeance set the stage for an epic showdown. Here's where Nitesh Tiwari's Ramayana: Rise of Legend ends Part I and what makes the wait for Part II exciting."
+      "url": "https://www.indiatoday.in/entertainment/ott/story/shehzad-poonawalla-wins-rise-fall-2-pledges-prize-money-for-flood-relief-3033484-2026-11-06",
+      "headline": "Shehzad Poonawalla wins Rise & Fall 2, pledges prize money for flood relief Shehzad Poonawalla defeated Priyanka Chahar Choudhary to win Rise & Fall Season 2. His clash-filled campaign ended with a Rs 35 lakh prize pledged towards flood relief."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ravana-rs-1-crore-throne-made-of-melted-gold-ramayana-art-director-reveals-all-ranbir-sai-pallavi-yash-3032872-2026-11-05",
-      "headline": "Ravana's Rs 1 crore throne made of melted gold: Ramayana art director reveals all Art director Ramesh revealed how more than 150 sets were built for director Nitesh Tiwari's Ramayana: Rise of a Legend. He highlighted the craftsmanship and scale behind the film's elaborate visual world."
+      "url": "https://www.indiatoday.in/movies/reviews/story/scene-movie-review-suriya-jithu-madhavan-nazriya-naslen-serial-killer-thriller-3033500-2026-11-06",
+      "headline": "Scene review: A killer, a crazy cop and Suriya having the time of his life Scene movie review: The Jithu Madhavan directorial, starring Suriya, Nazriya and Naslen, is a serial killer film that is as funny and clever as it can get. While it starts on a subdued note, it blows your mind as it progresses."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-shares-ranbir-kapoor-raha-ramayana-bts-pictures-3032917-2026-11-05",
-      "headline": "Alia shares Ranbir's warmest Ramayana moment with a little Raha break. Pics Alia Bhatt shared a glimpse of Ranbir Kapoor's time on the sets of Ramayana, posting two behind-the-scenes pictures of the actor with their daughter, Raha. She also shared a heartfelt note praising her husband for giving his all to the film while making sure he had enough love and time for their daughter."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-ott-release-heres-where-to-catch-ranbir-yashs-epic-after-theatrical-run-3033501-2026-11-06",
+      "headline": "Ramayana OTT release: Here's where to catch Ranbir-Yash's epic after theatrical run Ranbir Kapoor and Yash-starrer Ramayana: Part I has found its OTT home, with the platform revealed in the film's opening credits. While the digital streaming partner is now confirmed, the makers are yet to announce the OTT release date."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-ravanas-10-heads-are-at-war-with-each-other-and-yash-makes-it-fascinating-3032823-2026-11-05",
-      "headline": "Ramayana: Ravana's 10 heads are at war with each other and Yash makes it fascinating Nitesh Tiwari's Ramayana recasts Ravana's ten heads as nine competing inner voices. Yash's portrayal turns the familiar spectacle into a study of power, conflict and arrogance."
+      "url": "https://www.indiatoday.in/entertainment/ott/story/off-campus-season-2-release-date-allie-dean-prime-video-april-2027-3033388-2026-11-06",
+      "headline": "Off Campus Season 2 gets release date, Allie and Dean lead new romance Off Campus is returning for Season 2 early next year with Allie and Dean's romance at the centre. Hannah and Garrett will also return in the new season."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/keerthy-suresh-reveals-challenges-at-home-over-interfaith-relationship-with-antony-thattil-3032858-2026-11-05",
-      "headline": "Keerthy Suresh reveals challenges at home over interfaith relationship with Antony Keerthy Suresh said her family took time to accept her relationship with Antony Thattil. Her account highlights the challenges surrounding their interfaith romance before the 2024 wedding."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/suhana-khan-sings-king-song-tu-mil-jaaye-shah-rukh-khan-reacts-ed-sheeran-fast-lyrics-3033465-2026-11-06",
+      "headline": "Suhana sings along to Ed Sheeran's King song, SRK wonders how she remembers lyrics Suhana Khan sang along to Tu Mil Jaaye in her Diwali transition reel. Shah Rukh Khan marvelled at her recall of Ed Sheeran's fast-paced lyrics."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/suhail-nayyar-sugriva-nitesh-tiwari-ramayana-part-2-3032815-2026-11-05",
-      "headline": "Meet Suhail Nayyar, the actor playing Sugriva in Ramayana Part 2 Suhail Nayyar has been cast as Sugriva in Nitesh Tiwari's Ramayana Part 2. He says empathy anchors the character's bond with Lord Rama and his preparation."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-glorify-ravana-arc-overshadows-rama-ravanayana-debate-nitesh-tiwari-film-3032875-2026-11-06",
+      "headline": "Does Ramayana glorify Ravana? The uncomfortable question internet is asking Namit Malhotra's Ramayana has sparked debate over Ravana receiving greater dramatic attention than Rama, deepening its antagonist while leaving parts of its titular hero's emotional journey underdeveloped."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-makers-release-hanuman-chalisa-as-sunny-deol-post-credit-scene-goes-viral-diljit-dosanjh-song-3032811-2026-11-05",
-      "headline": "Ramayana makers release Hanuman Chalisa as Sunny Deol's post-credit scene goes viral A Ramayana Part 1 post-credits clip shows Sunny Deol entering as Lord Hanuman. The concealed-face reveal has generated online buzz around his role in the two-part epic."
+      "url": "https://www.indiatoday.in/movies/celebrities/story/diljit-dosanjh-hanuman-chalisa-ramayana-forgiveness-pronunciation-mistakes-3033430-2026-11-06",
+      "headline": "Diljit sings Hanuman Chalisa for Ramayana, seeks forgiveness for possible mistakes Diljit Dosanjh has described singing the Hanuman Chalisa for Ramayana: Rise of a Legend as a major opportunity. He expressed humility over the performance and sought forgiveness for any pronunciation mistakes."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/americans-paid-for-trumps-tariffs-on-india-then-they-made-republicans-pay-in-midterm-elections-3033369-2026-11-06",
-      "headline": "Americans paid for Trump's tariffs on India. Then they made Republicans pay in pollsDonald Trump's gamble on a tariff war was sold to Americans as a way to make foreign countries pay and protect the US market. But the policy became a liability for his party, with voters punishing Republicans in the midterms over rising prices and the cost of living. Surveys and research say American consumers and businesses absorbed almost all of the tariff burden."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/delhi-green-crackers-illegal-firecrackers-fake-qr-codes-late-night-sales-sadar-bazar-patakha-market-itspc-3032896-2026-11-06",
-      "headline": "Green crackers? Fake QR codes, illegal sales flourish in DelhiDays ahead of Diwali, India Today Digital finds firecrackers being sold in Delhi's Sadar Bazar with QR codes that fail to establish their green certification, raising questions about compliance and enforcement of the Supreme Court order."
+      "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-petrol-ethanol-tests-31-percent-consumer-compensation-3033736-2026-11-06",
+      "headline": "Karnataka finds up to 31.2% ethanol in E20 petrol, seeks consumer compensationKarnataka has alleged that petrol samples from multiple oil companies contained up to 31.2% ethanol, exceeding the E20 benchmark. After testing 63 samples across the state, the government sought a Centre-backed compensation fund for motorists, citing potential losses from reduced mileage and higher vehicle maintenance costs."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-trisha-attend-wedding-reception-ys-anil-reddy-daughter-chennai-see-photos-video-3033316-2026-11-05",
-      "headline": "Pics: Vijay, Trisha attend wedding reception of Jagan's cousin's daughter in ChennaiTamil Nadu CM Vijay and his friend and actor Trisha Krishnan attended YS Anil Reddy's daughter's wedding reception in Chennai. Their joint appearance drew attention as political leaders and family members joined the celebration."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-says-no-government-pressure-on-changing-maatrubhumi-script-3033722-2026-11-06",
+      "headline": "All nonsense: Salman says govt never pressured him to change Maatrubhumi scriptSalman Khan broke his silence on the reports suggesting that the government pressurised the Maatrubhumi team to change the film's script because of its alleged anti-China stand. He said the makers independently developed a version centred on soldiers and their families on both sides."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/law-news/story/culture-of-diwali-gifts-adds-to-vehicular-pollution-supreme-court-remarks-during-delhi-air-pollution-hearing-3033547-2026-11-06",
+      "headline": "Status-driven Diwali gifting fuelling Delhi vehicular pollution: SC talks toughThe Supreme Court said a 'cultural shift' was needed to curb the annual pollution menace in Delhi as the overall AQI in the national capital came within touching distance of the severe category."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/delhi/story/grap-iii-air-pollution-measures-invoked-in-delhi-ncr-as-air-quality-worsens-days-ahead-of-diwali-3033772-2026-11-06",
+      "headline": "GRAP-III invoked in Delhi-NCR as air quality worsens ahead of DiwaliThe CAQM has invoked Stage III of the Graded Response Action Plan (GRAP) across Delhi-NCR as a precautionary measure amid worsening air quality, days ahead of Diwali. The restrictions aim to curb rising pollution levels."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/technology/news/story/deepinder-goyal-calls-himself-delusional-for-building-temple-wearable-to-develop-20-generations-3033779-2026-11-06",
+      "headline": "Temple AI can hear you without a mic, but is room-deaf: Deepinder Goyal's big revealDeepinder Goyal wants to take Temple all the way to its 20th generation. The entrepreneur has revealed plans for the wearable, which combines microphone-free AI interaction with health tracking and personal life-logging features. The first version, Temple 01, is expected to ship in early 2027."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-mass-murder-cab-driver-accused-killing-family-members-dumped-seven-bodies-across-city-3033427-2026-11-06",
+      "headline": "Wife, her mother, brothers, their wives and a child: Bengaluru cabbie kills 7A Bengaluru cab driver has confessed to killing seven members of his family, including his wife and a child, police have said. Only one body, of a seven-year-old boy, has been recovered so far, with a search on for the other remains."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/pakistan-balochi-liberation-army-bla-balochistan-commander-rahman-gul-bashir-zaib-removed-itspc-3032768-2026-11-06",
+      "headline": "BLA ousts Dhurandhar who rattled Pak. Female fighters linked to fall?The Baloch Liberation Army (BLA) has announced that its Commander-in-Chief, Bashir Zeb, has been removed from the top post of the insurgent outfit. But why was Zeb, who rattled the Pakistani establishment and even drew comparisons with Dhurandhar's Hamza Ali Mazari, sacked? Did the use of the BLA's use of women suicide bombers play a role in his removal?"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/eci-electoral-roll-revision-excluded-voters-resubmit-forms-six-states-delhi-3033731-2026-11-06",
+      "headline": "ECI opens fresh window for electors missing from SIR draft rolls in 7 statesThe ECI has given electors excluded from draft voter rolls in six states and Delhi another opportunity to seek inclusion in the final lists. The move includes fresh enumeration forms, public notices and BLO-led outreach to trace eligible voters."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/suhana-khan-sings-king-song-tu-mil-jaaye-shah-rukh-khan-reacts-ed-sheeran-fast-lyrics-3033465-2026-11-06",
+      "headline": "Suhana sings along to Ed Sheeran's King song, SRK wonders how she remembers lyricsSuhana Khan sang along to Tu Mil Jaaye in her Diwali transition reel. Shah Rukh Khan marvelled at her recall of Ed Sheeran's fast-paced lyrics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/uscirf-punjab-news-ludhiana-alamgir-gurudwara-news-religious-vigilantism-fake-news-itspc-3033536-2026-11-06",
+      "headline": "US body sees vigilantism in gurdwara violence in India when there's noneThe USCIRF, an American federal body tasked with monitoring religious freedom worldwide, has sought to portray Sikh places of worship in India as targets of religious vigilantism. However, investigations into the gurdwara incidents show they were either local disputes or orchestrated, with no established evidence of the attacks being religiously motivated."
     },
     {
       "sentiment": "positive",
@@ -221,88 +256,53 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-collection-day-1-ranbir-kapoor-yash-film-falls-short-of-adipurush-3033384-2026-11-06",
-      "headline": "Ramayana box office Day 1: Ranbir-Yash's film falls short of AdipurushRamayana secured the second-biggest Hindi opening of 2026, beating several major Bollywood releases. However, Ranbir Kapoor and Yash's film failed to surpass Prabhas' Adipurush that released in 2023."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/deepinder-goyal-says-temple-not-a-scam-have-spent-over-rs-188-crore-building-it-3033401-2026-11-06",
-      "headline": "Deepinder Goyal says Temple not a scam, have spent over Rs 188 crore building itDeepinder Goyal is hitting back at doctors calling his Rs 85,000 Temple wearable a scam. He says he has invested $20 million of his own money into the project and insists its science will stand up to scrutiny. However, some doctors are still not convinced."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/world/us-news/story/indian-origin-naresh-bhatt-man-in-us-admits-chopping-wife-mamta-body-in-2024-denies-killing-her-3033305-2026-11-05",
-      "headline": "I was powerless: Indian man in US recounts how he used saw to chop up wife's bodyNaresh Bhatt admitted in court that he used a saw to cut his wife Mamta's body apart, trying to separate her legs before attempting to conceal and dispose of her remains. He denied killing her, saying she had died by suicide."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/green-crackers-testing-csir-neeri-pollution-noise-emissions-certification-3033387-2026-11-06",
-      "headline": "How a cracker earns its green label: Inside the lab that tests Diwali smokeBefore a cracker can be called green, scientists burst it inside a sealed chamber in Nagpur. Here is how they measure its smoke, gases and noise."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/aishwarya-rai-abhishek-bachchan-joint-appearance-manish-malhotra-diwali-party-3033389-2026-11-06",
-      "headline": "Aishwarya-Abhishek make a picture-perfect case for old-school romance at Diwali partyAishwarya Rai Bachchan blushed as Abhishek Bachchan held her hand while posing for the paparazzi at fashion designer Manish Malhotra's Diwali bash. The couple's sweet moments bring old-school romance to the star-studded evening."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/story/mumbai-airport-shifts-12-international-airlines-to-navi-mumbai-for-terminal-1-revamp-3033376-2026-11-06",
-      "headline": "Mumbai Airport shifts 12 international airlines to Navi Mumbai from March 2027CSMIA has completed Summer 2027 slot allocations, with 12 international airlines set to move affected flights to NMIA from late March 2027. The transition will enable phased reconstruction of Terminal 1 while preserving historical airline slots."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/israel-election-deadlock-benjamin-netanyahus-allies-divided-gadi-eisenkot-gains-backing-coalition-test-3033405-2026-11-06",
-      "headline": "Netanyahu's allies divided, Eisenkot gains backing as Israel faces coalition testIsraeli President Isaac Herzog will choose between Gadi Eisenkot and Benjamin Netanyahu to form the next government. Competing political vetoes leave neither leader with a clear route to a parliamentary majority."
-    },
-    {
-      "sentiment": "positive",
       "url": "https://www.indiatoday.in/impact-feature/story/a-business-school-built-around-the-real-world-3027474-2026-10-29",
       "headline": "A Business School Built Around the Real WorldEstablished in 2024, the school draws on the 189-year legacy of Madras Christian College, founded in 1837, while developing a management programme for a changing business landscape."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-u19-vs-nepal-u19-asia-cup-2026-when-and-where-to-watch-live-streaming-squads-3032975-2026-11-06",
-      "headline": "IND vs NEP, U19 Asia Cup: Star kids Sehwag, Dravid look to make their own markAaryavir Sehwag and Anvay Dravid arrive at the U19 Asia Cup carrying famous surnames and impressive domestic form. As India begin their campaign against Nepal, the youngsters will look to make their own mark."
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ravie-dubeys-lakshman-the-heart-humour-and-fire-of-ramayana-3033497-2026-11-06",
+      "headline": "Ravie Dubey's Lakshman: The heart, humour and fire of RamayanaRavie Dubey makes his big-screen debut as Lakshman in Nitesh Tiwari's Ramayana: Rise of a Legend. His fiery and humorous performance stands out alongside Ranbir Kapoor, Yash and Sai Pallavi."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/election-commission-it-chief-seema-khanna-reporting-line-clarified-3033344-2026-11-05",
-      "headline": "No change in IT chief's supervision: EC official after work order revisionThe EC has clarified that DG (IT) Seema Khanna continued under a senior deputy election commissioner's supervision after the deputy election commissioner's transfer. The senior DEC, designated as the latter's link officer, took over his allocated responsibilities. A July 28 order directing Khanna to report directly to the EC was never implemented."
+      "url": "https://www.indiatoday.in/business/story/pakistan-debt-doubles-usd-135-billion-china-biggest-creditor-imf-report-3033771-2026-11-06",
+      "headline": "Pakistan's foreign debt doubles in 10 years, China tops list of lendersPakistan's external debt rose nearly 97% in a decade to $135.1 billion, with China its biggest individual creditor. Costlier private loans and shorter repayment periods continue to pressure the country's finances."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/mathura-horror-video-mother-daughter-dragged-on-car-bonnet-over-money-dispute-two-arrested-3033349-2026-11-05",
-      "headline": "UP horror caught on camera, woman and daughter cling on speeding car's bonnetTwo women were carried on a speeding car bonnet after a money dispute in Mathura. CCTV footage prompted concern as police arrested two accused and pursued legal proceedings."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/india-born-nithya-raman-defeats-karen-bass-in-a-stunning-los-angeles-mayoral-upset-3033375-2026-11-06",
-      "headline": "India-born Nithya Raman wins Los Angeles mayoral race, defeats Karen BassIndia-born Nithya Raman has defeated incumbent Karen Bass in the Los Angeles mayoral race, marking a major political shift. Backed by the Democratic Socialists of America, Raman campaigned on tackling homelessness, improving civic services and reforming policing."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/nita-ambani-fuchsia-saree-manish-malhotra-diwali-party-jewels-bag-3033365-2026-11-06",
-      "headline": "Nita Ambani's Diwali party look is all things pink and precious jewelsNita Ambani attended Manish Malhotra's Mumbai Diwali party in a fuchsia satin saree. Her ornate jewellery and Pichwai-inspired handbag stole the show."
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/telangana-student-sreeja-reddy-missing-in-boston-police-search-3033635-2026-11-06",
+      "headline": "Telangana student, 23, goes missing while returning from birthday party in USBoston police are searching for Telangana student Koya Sreeja Reddy, missing since November 2. Her family in Nalgonda has appealed for help as authorities seek public information."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-air-quality-deteriorates-very-poor-severe-smog-diwali-pollution-forecast-aqi-rohini-ncr-noida-ghaziabad-3033392-2026-11-06",
-      "headline": "Delhi AQI nears severe at 387, half of monitoring stations in red before DiwaliDelhi's air quality remained 'very poor' for the fifth straight day on Friday, with AQI rising to 387 and 28 monitoring stations recording 'severe' levels, as the capital braces for further deterioration ahead of Diwali."
+      "url": "https://www.indiatoday.in/world/story/pakistan-drone-strikes-pok-rawalakot-protesters-killed-gaza-idf-comparison-jaac-itspc-3033527-2026-11-06",
+      "headline": "POK like Gaza, Pak forces like IDF: Kashmiris fume as drone strike kills 7Pakistanis are comparing their security forces to the Israel Defence Forces (IDF) and Pakistan-occupied Kashmir (POK) to Gaza after drone strikes on civilians reportedly killed seven civilians. Videos shared on social media by Pakistani and Kashmiri journalists and activists show burning homes and protesters mourning the dead."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/udaipur-creta-theft-cctv-car-disappears-lakhs-cash-stolen-3033390-2026-11-06",
-      "headline": "Video: Real-life Money Heist in Udaipur as thieves trick surveillance to steal carA Hyundai Creta containing lakhs in cash was stolen outside a Udaipur house while CCTV recorded its disappearance. The footage failed to show the thieves, prompting a police investigation and demands for stronger night patrols."
+      "url": "https://www.indiatoday.in/trending-news/story/noida-office-staffer-impromptu-dance-makes-diwali-extra-special-for-employees-3033558-2026-11-06",
+      "headline": "Noida office staffer's impromptu dance makes Diwali extra special for employeesAn elderly staff member turned a Noida office Diwali celebration into a lively affair when he broke into an impromptu dance to Ishq Tera Tadpaave."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/jobs/deep-dive/story/the-softer-layoff-why-voluntary-exits-are-becoming-big-techs-preferred-route-educ-3033036-2026-11-06",
-      "headline": "The softer layoff: Why voluntary exits are becoming Big Tech's preferred routeBig Tech companies are increasingly offering voluntary exit packages instead of conventional layoffs. But behind the generous payouts lies a difficult question: are employees choosing to leave freely or responding to growing workplace uncertainty?"
+      "url": "https://www.indiatoday.in/movies/reviews/story/scene-movie-review-suriya-jithu-madhavan-nazriya-naslen-serial-killer-thriller-3033500-2026-11-06",
+      "headline": "Scene review: A killer, a crazy cop and Suriya having the time of his lifeScene movie review: The Jithu Madhavan directorial, starring Suriya, Nazriya and Naslen, is a serial killer film that is as funny and clever as it can get. While it starts on a subdued note, it blows your mind as it progresses."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/trending-news/story/woman-bollywood-dance-for-foreign-guest-at-office-fuels-debate-on-professionalism-3032743-2026-11-05",
-      "headline": "Woman's Bollywood dance for foreign guest at office fuels debate on professionalismA video of a woman performing a Bollywood dance for a foreign guest at her workplace has drawn mixed reactions online."
+      "url": "https://www.indiatoday.in/trending-news/story/pune-woman-laid-off-by-canva-on-maternity-leave-shares-how-severance-package-will-help-3033471-2026-11-06",
+      "headline": "Pune woman laid off by Canva on maternity leave shares how severance will helpPune-based Shraddha Khule, who joined Canva in 2023, spoke about the benefits in a video titled \"This is what Canva is offering us as our severance package\" after her layoff."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/bomb-threat-at-amitabh-bachchans-home-bombay-high-court-and-bombay-stock-exchange-city-on-alert-3033626-2026-11-06",
+      "headline": "Bomb threat at Amitabh Bachchan's home, Bombay HC, Stock Exchange; city on alertMumbai is on high alert after a threatening email warned of bomb attacks at multiple locations, including Bollywood megastar Amitabh Bachchan's bungalow Jalsa, the Bombay High Court, the Bombay Stock Exchange and the Worli Racecourse."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-glorify-ravana-arc-overshadows-rama-ravanayana-debate-nitesh-tiwari-film-3032875-2026-11-06",
+      "headline": "Does Ramayana glorify Ravana? The uncomfortable question internet is askingNamit Malhotra's Ramayana has sparked debate over Ravana receiving greater dramatic attention than Rama, deepening its antagonist while leaving parts of its titular hero's emotional journey underdeveloped."
     },
     {
       "sentiment": "positive",
@@ -311,70 +311,125 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/elon-musk-political-spending-scrutiny-democrats-us-midterm-sweep-3033383-2026-11-06",
-      "headline": "Elon Musk could face congressional scrutiny after Democrats' midterm sweepDemocrats swept Congress and Texas despite Elon Musk's massive Republican spending. The victories could intensify scrutiny of his government role, contracts and businesses."
+      "url": "https://www.indiatoday.in/technology/news/story/deepinder-goyal-says-temple-not-a-scam-have-spent-over-rs-188-crore-building-it-3033401-2026-11-06",
+      "headline": "We stand by our science: Deepinder Goyal responds to doctors calling Temple a scamDeepinder Goyal is hitting back at doctors calling his Rs 85,000 Temple wearable a scam. He says he has invested $20 million of his own money into the project and insists its science will stand up to scrutiny. However, some doctors are still not convinced."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/california-governor-gavin-newsom-to-commute-death-sentences-of-all-548-inmates-on-death-row-3033379-2026-11-06",
-      "headline": "California Governor to commute death sentences of all 548 death row inmatesGavin Newsom announced plans to commute the death sentences of all 548 inmates in California. The proposed clemency would be the largest such action in the United States."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/vijay-trisha-attend-wedding-reception-ys-anil-reddy-daughter-chennai-see-photos-video-3033316-2026-11-05",
+      "headline": "Pics: Vijay, Trisha attend wedding reception of Jagan's cousin's daughter in ChennaiTamil Nadu CM Vijay and his friend and actor Trisha Krishnan attended YS Anil Reddy's daughter's wedding reception in Chennai. Their joint appearance drew attention as political leaders and family members joined the celebration."
     }
   ],
   "sports": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/u19-asia-cup-aaryavir-sehwag-unbeaten-70-india-nepal-10-wicket-win-3033769-2026-11-06",
+      "headline": "Aaryavir Sehwag flaunts class and style as India rout Nepal Aaryavir Sehwag struck an unbeaten 70 off 52 balls as India Under-19 thrashed Nepal by 10 wickets in their U19 Asia Cup opener, setting up a high-profile clash against Pakistan on Sunday."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/ryan-mendes-rape-allegation-dismissed-cape-verde-world-cup-3033753-2026-11-06",
+      "headline": "Ryan Mendes cleared of rape allegations, accuser faces false statement charge New Zealand police have dismissed a rape allegation against Cape Verde captain Ryan Mendes, with the 40-year-old accuser charged with making a false statement. The development comes after Mendes faced international scrutiny following Cape Verde's World Cup qualification."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/pm-narendra-modi-meets-suryakumar-yadav-t20-world-cup-medal-diwali-3033706-2026-11-06",
+      "headline": "PM Modi meets Suryakumar Yadav ahead of Diwali, holds T20 World Cup medal Prime Minister Narendra Modi met Suryakumar Yadav and his family in New Delhi during Diwali celebrations. The meeting featured a special moment as PM Modi held the Indian captain's 2026 T20 World Cup gold medal."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/blair-tickner-wife-sarah-cancer-battle-new-zealand-cricket-outlook-3033616-2026-11-06",
+      "headline": "Wife's cancer battle put cricket in perspective for New Zealand's Blair Tickner After his wife's battle with leukaemia, New Zealand pacer Blair Tickner has found a different perspective on cricket. Ahead of the second ODI against India, he spoke about family, pressure and learning to enjoy the game again."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-rohit-sharma-india-vsnew-zealand-fielding-edge-short-boundaries-3033517-2026-11-06",
+      "headline": "Why Virat Kohli, Rohit Sharma have an edge in New Zealand's fielding challenge New Zealand's compact grounds leave fielders with little time to react, but Virat Kohli and Rohit Sharma have experience on their side. India's fielding coach Subhadeep Ghosh explains how anticipation sets the veterans apart."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-nepal-u19-asia-cup-live-score-updates-aryavir-sehwag-anvay-dravid-al-amerat-3033467-2026-11-06",
+      "headline": "IND vs NEP Live: Aaryavir Sehwag rips through Nepal to give India big win India (IND) vs Nepal (NEP) U19 Asia Cup Live score and updates: Aaryavir Sehwag announced himself in style, smashing an unbeaten 69 off 51 balls as India cruised to a 10-wicket win over Nepal in their U19 Asia Cup opener. Captain Lakshya Raichandani also scored an unbeaten fifty as India chased down 129 in just 19.1 overs."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/badminton/story/tanvi-patri-badminton-youth-olympics-china-coaching-father-3033454-2026-11-06",
+      "headline": "Love-all in China, moulded in India: The making of Tanvi Patri At 15, Tanvi Patri has won Youth Olympics silver and announced herself on the international stage. But her journey began in China, where her father introduced her to badminton. Five years after returning to India, she is beginning to show the world what an academy in Bengaluru had seen in her all along."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mike-hussey-australia-consultant-coach-2027-ashes-odi-world-cup-la-olympics-3033457-2026-11-06",
+      "headline": "Mike Hussey takes up expanded Australia role ahead of Ashes, 2027 World Cup Mike Hussey will take on a wider role with the Australian team, combining consultancy duties ahead of the 2027 Ashes and ODI World Cup with T20 advisory work. His experience will also support preparations for the 2028 Los Angeles Olympics."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-devon-conway-concussion-ruled-out-injury-crisis-3033445-2026-11-06",
+      "headline": "New Zealand's injury crisis deepens as Devon Conway ruled out of India ODIs New Zealand's injury troubles have worsened with Devon Conway ruled out of the remaining India ODIs. Already without Rachin Ravindra and Mark Chapman, Mitchell Santner's side face another selection headache after losing the series opener."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/cristiano-ronaldo-retirement-lionel-messi-farewell-international-football-argentina-portugal-3033199-2026-11-06",
+      "headline": "Messi's farewell, Ronaldo's fallout. Did football get it right? Lionel Messi got the grand farewell, Cristiano Ronaldo walked away amid a fallout with his coach. Two of football's greatest icons have reached the end of their international journeys, but their contrasting exits leave one big question about the goodbyes they deserved."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/hockey/story/india-hockey-transition-asian-champions-trophy-la-2028-criag-fulton-harmanpreet-singh-3033423-2026-11-06",
+      "headline": "Transition, evolution and LA 2028: India cannot afford to bask in ACT glory India have conquered Asia once again, but the Asian Champions Trophy triumph is only the beginning. With transition, tougher tests against the world's best and the road to LA 2028 ahead, the Indian men's hockey team cannot afford to rest on its laurels."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-u19-vs-nepal-u19-asia-cup-2026-when-and-where-to-watch-live-streaming-squads-3032975-2026-11-06",
-      "headline": "IND vs NEP, U19 Asia Cup: Star kids Sehwag, Dravid look to make their own mark Aaryavir Sehwag and Anvay Dravid arrive at the U19 Asia Cup carrying famous surnames and impressive domestic form. As India begin their campaign against Nepal, the youngsters will look to make their own mark."
+      "headline": "IND vs NEP, U19 Asia Cup: Star kids Sehwag, Dravid look to make their own markAaryavir Sehwag and Anvay Dravid arrive at the U19 Asia Cup carrying famous surnames and impressive domestic form. As India begin their campaign against Nepal, the youngsters will look to make their own mark."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/badminton/story/tanvi-patri-youth-olympics-badminton-silver-dakar-zhang-yi-xin-history-3033364-2026-11-06",
-      "headline": "Tanvi Patri, 15, becomes first Indian woman to win Youth Olympics badminton silver Tanvi Patri fought back from 10-19 down and saved five match points before falling agonisingly short against China's Zhang Yi Xin in the Youth Olympics badminton final. The 15-year-old Odisha won silver after her Chinese opponent made a stunning comeback from being a game down."
+      "headline": "Tanvi Patri, 15, becomes first Indian woman to win Youth Olympics badminton silverTanvi Patri fought back from 10-19 down and saved five match points before falling agonisingly short against China's Zhang Yi Xin in the Youth Olympics badminton final. The 15-year-old Odisha won silver after her Chinese opponent made a stunning comeback from being a game down."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/mahesh-bhupathi-sania-mirza-elected-aita-executive-committee-3033320-2026-11-05",
-      "headline": "Mahesh Bhupathi, Sania Mirza elected to AITA Executive Committee Indian tennis legends Mahesh Bhupathi and Sania Mirza have been elected to the AITA Executive Committee, bringing greater representation of former players into the sport's administration. The duo aims to use their experience to strengthen Indian tennis and improve the support system for emerging players."
+      "headline": "Mahesh Bhupathi, Sania Mirza elected to AITA Executive CommitteeIndian tennis legends Mahesh Bhupathi and Sania Mirza have been elected to the AITA Executive Committee, bringing greater representation of former players into the sport's administration. The duo aims to use their experience to strengthen Indian tennis and improve the support system for emerging players."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/jaypal-malviya-issf-worlds-silver-india-first-la-2028-shooting-quota-3033306-2026-11-05",
-      "headline": "Jaypal Malviya secures India's first shooting quota for LA Olympics 2028 Jaypal Malviya won silver in the men's 10m air pistol event at the ISSF World Championships in Doha, securing India's first shooting quota for the 2028 Los Angeles Olympics. Manu Bhaker and Suruchi Inder Singh missed out on individual quota places after finishing fifth and sixth, respectively."
+      "headline": "Jaypal Malviya secures India's first shooting quota for LA Olympics 2028Jaypal Malviya won silver in the men's 10m air pistol event at the ISSF World Championships in Doha, securing India's first shooting quota for the 2028 Los Angeles Olympics. Manu Bhaker and Suruchi Inder Singh missed out on individual quota places after finishing fifth and sixth, respectively."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/chennai-open-maaya-rajeshwaran-revathi-quarter-final-vaishnavi-adkar-exits-3033278-2026-11-05",
-      "headline": "Maaya Rajeshwaran India's last singles hope as Vaishnavi Adkar bows out Maaya Rajeshwaran emerged as India's last remaining singles hope at the Chennai Open after national number one Vaishnavi Adkar suffered a 3-6, 0-6 defeat to Russia's Anastasia Zakharova in the Round of 16."
+      "headline": "Maaya Rajeshwaran India's last singles hope as Vaishnavi Adkar bows outMaaya Rajeshwaran emerged as India's last remaining singles hope at the Chennai Open after national number one Vaishnavi Adkar suffered a 3-6, 0-6 defeat to Russia's Anastasia Zakharova in the Round of 16."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/delhi-air-quality-stadium-renovation-move-india-vs-sri-lanka-1st-odi-to-vizag-ytvd-3033267-2026-11-05",
-      "headline": "Delhi Air Quality, Stadium Renovation Move India vs Sri Lanka 1st ODI to Vizag The first One Day International between India and Sri Lanka, scheduled for December 13, has been moved from Delhi to Visakhapatnam. The venue change follows a formal request by the Delhi and District Cricket Association to the Board of Control for Cricket in India. Authorities cited planned renovation work at the Arun Jaitley Stadium alongside potential weather disruptions in the national capital during December as reasons for relocating the fixture. The development comes amid recurring concerns regarding worsening winter air quality in Delhi, which has previously impacted sporting events."
+      "headline": "Delhi Air Quality, Stadium Renovation Move India vs Sri Lanka 1st ODI to VizagThe first One Day International between India and Sri Lanka, scheduled for December 13, has been moved from Delhi to Visakhapatnam. The venue change follows a formal request by the Delhi and District Cricket Association to the Board of Control for Cricket in India. Authorities cited planned renovation work at the Arun Jaitley Stadium alongside potential weather disruptions in the national capital during December as reasons for relocating the fixture. The development comes amid recurring concerns regarding worsening winter air quality in Delhi, which has previously impacted sporting events."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/yastika-bhatia-slammed-run-out-brisbane-heat-charli-knott-3033256-2026-11-05",
-      "headline": "Absolutely criminal: Yastika Bhatia slammed after WBBL run-out mix-up Yastika Bhatia was criticised for a costly run-out mix-up with Charli Knott during Brisbane Heat's WBBL clash against Adelaide Strikers, with a commentator calling the incident \"absolutely criminal\"."
+      "headline": "Absolutely criminal: Yastika Bhatia slammed after WBBL run-out mix-upYastika Bhatia was criticised for a costly run-out mix-up with Charli Knott during Brisbane Heat's WBBL clash against Adelaide Strikers, with a commentator calling the incident \"absolutely criminal\"."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/india-vs-sri-lanka-first-odi-moved-out-of-delhi-to-visakhapatnam-amid-aqi-worries-ytvd-3033176-2026-11-05",
-      "headline": "India Vs Sri Lanka First ODI Moved Out Of Delhi To Visakhapatnam Amid AQI Worries The Board of Control for Cricket in India has shifted the first One Day International between India and Sri Lanka from Delhi to Visakhapatnam. Scheduled for 13 December, the match was relocated following a request from the Delhi and District Cricket Association, which cited potential weather disruptions, severe air pollution, and proposed renovation work at Arun Jaitley Stadium. Delhi has faced past disruptions during winter fixtures involving visiting teams such as Sri Lanka and Bangladesh due to toxic air quality index levels."
+      "headline": "India Vs Sri Lanka First ODI Moved Out Of Delhi To Visakhapatnam Amid AQI WorriesThe Board of Control for Cricket in India has shifted the first One Day International between India and Sri Lanka from Delhi to Visakhapatnam. Scheduled for 13 December, the match was relocated following a request from the Delhi and District Cricket Association, which cited potential weather disruptions, severe air pollution, and proposed renovation work at Arun Jaitley Stadium. Delhi has faced past disruptions during winter fixtures involving visiting teams such as Sri Lanka and Bangladesh due to toxic air quality index levels."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/other-sports/story/issf-world-championships-manu-bhaker-suruchi-miss-la-2028-quotas-3033151-2026-11-05",
-      "headline": "Manu Bhaker, Suruchi Inder Singh falter as India's wait for Olympic quota continues Manu Bhaker and Suruchi Inder Singh missed out on individual medals and Olympic quota places in the women's 10m air pistol event at the ISSF World Championships. India, however, secured team silver, with Manu, Suruchi and Sainyam combining for 1,738 points."
+      "headline": "Manu Bhaker, Suruchi Inder Singh falter as India's wait for Olympic quota continuesManu Bhaker and Suruchi Inder Singh missed out on individual medals and Olympic quota places in the women's 10m air pistol event at the ISSF World Championships. India, however, secured team silver, with Manu, Suruchi and Sainyam combining for 1,738 points."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/india-vs-pakistan-saff-championship-2026-match-report-bhat-brace-3033142-2026-11-05",
-      "headline": "SAFF Championship: Title-holders India beat Pakistan to begin campaign in style India began their SAFF Championship 2026 title defence with a 3-2 win over Pakistan in Dhaka. Suhail Ahmad Bhat scored twice as the defending champions survived a late fightback after surrendering their three-goal advantage."
+      "headline": "SAFF Championship: Title-holders India beat Pakistan to begin campaign in styleIndia began their SAFF Championship 2026 title defence with a 3-2 win over Pakistan in Dhaka. Suhail Ahmad Bhat scored twice as the defending champions survived a late fightback after surrendering their three-goal advantage."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/hockey/story/hockey-india-transition-plan-la-olympics-2028-rp-singh-retirement-core-group-3033130-2026-11-05",
-      "headline": "4 or more retirements on the cards? Inside Indian hockey's transition for LA28 Hockey India is preparing for a major transition ahead of the LA Olympics 2028. Chairman of selectors RP Singh explains the retirement plans, performance-based selection policy, flexible core group and opportunities for young players."
+      "headline": "4 or more retirements on the cards? Inside Indian hockey's transition for LA28Hockey India is preparing for a major transition ahead of the LA Olympics 2028. Chairman of selectors RP Singh explains the retirement plans, performance-based selection policy, flexible core group and opportunities for young players."
     },
     {
       "sentiment": "positive",
@@ -420,56 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-comeback-mumbai-senior-womens-t20-trophy-south-africa-tour-3032905-2026-11-05",
       "headline": "Jemimah Rodrigues shakes off injury rust, rediscovers form before South Africa tourJemimah Rodrigues has made an encouraging return from a three-month hamstring injury layoff, scoring 84 runs in two matches for Mumbai in the Senior Women's T20 Trophy. The India batter will look to build on her comeback performances and regain match sharpness ahead of the upcoming multi-format tour of South Africa."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/harry-kane-bayern-munich-contract-europe-highest-paid-footballer-3032851-2026-11-05",
-      "headline": "Ballon d'Or winner Harry Kane becomes Europe's highest-paid footballerHarry Kane has extended his Bayern Munich contract until 2029, with the new deal reportedly making him Europe's highest-paid footballer. The extension follows a landmark season in which he won the Ballon d'Or."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/hardik-pandya-ipl-captaincy-ambati-rayudu-mumbai-indians-punjab-kings-trade-3032837-2026-11-05",
-      "headline": "Hardik Pandya should give up IPL captaincy, focus on enjoying cricket: RayuduAmbati Rayudu has urged Hardik Pandya to relinquish IPL captaincy and prioritise enjoying his cricket amid Mumbai Indians-Punjab Kings trade discussions. He believes a season without leadership duties could restore his comfort, confidence and focus."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/cesc-fabregas-como-9-1-lens-champions-league-record-win-reaction-3032850-2026-11-05",
-      "headline": "Como hit nine in historic UCL rout, Fabregas asks players to stay humbleComo produced a historic 9-1 away win over RC Lens to move up to fourth in the Champions League table. But Cesc Fabregas has warned his young side against getting carried away, insisting that the hard work must continue."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-trade-csk-srh-khaleel-ahmed-liam-livingstone-nathan-ellis-jack-edwards-3032833-2026-11-05",
-      "headline": "IPL: CSK and SRH in 4-player trade deal, swap Liam Livingstone and Khaleel AhmedCSK and SRH have completed a four-player trade ahead of IPL 2027. Liam Livingstone and Jack Edwards move to Chennai, while Khaleel Ahmed and Nathan Ellis join Hyderabad in a deal that reshapes the pace-bowling and all-rounder options at both franchises."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-greatest-white-ball-cricketer-test-cricket-ravi-shastri-3032731-2026-11-05",
-      "headline": "Virat Kohli is white-ball cricket's greatest, still good enough for Tests: Ravi ShastriRavi Shastri hailed Kohli as the greatest white-ball player of all time after his commanding Auckland knock, while insisting the former India captain still has the fitness and ability to excel in Test cricket."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/tennis/story/chennai-open-maaya-rajeshwaran-first-indian-since-sania-mirza-wta-quarterfinals-3032670-2026-11-05",
-      "headline": "After matching Sania's milestone, Maaya wants to keep her feet on the groundMaaya Rajeshwaran Revathi beat Weronika Falkowska in straight sets to reach the Chennai Open quarterfinals. The 17-year-old became the first Indian woman since Sania Mirza in 2012 to make a WTA singles last eight."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/formula-one/story/kimi-antonelli-f1-title-toto-wolff-mercedes-emotional-email-3032638-2026-11-05",
-      "headline": "Mercedes boss's email to staff after Antonelli's F1 title is a tribute to teamworkMercedes team principal Toto Wolff wrote to employees after Kimi Antonelli's historic F1 title triumph, reflecting on the collective effort behind the achievement and the gamble of replacing Lewis Hamilton with a teenager."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/football/story/jesus-owono-statement-jesus-de-miguel-death-fc-andorra-tenerife-collision-3032617-2026-11-05",
-      "headline": "Goalkeeper speaks out after fatal collision, deactivates Insta over online abuseFC Andorra goalkeeper Jesus Owono has spoken for the first time after his collision with a Tenerife forward proved fatal, describing the loss as the most difficult period of his life. His teammate Lautaro Spatz has defended him amid online abuse directed at the goalkeeper."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/hockey/story/india-vs-japan-asian-champions-trophy-final-mohali-preview-team-news-live-streaming-3032601-2026-11-05",
-      "headline": "India have conquered all, but Japan eye silencing Mohali crowd in ACT finalIndia face Japan in the Asian Champions Trophy 2026 final in Mohali as Harmanpreet Singh's men chase another title. Japan, the only side to trouble India in the league stage, will look to upset the hosts and silence the home crowd."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-birthday-38-stats-greatest-batter-productivity-3032591-2026-11-05",
-      "headline": "10 days in office, 626 runs: At 38, Virat Kohli is still the employee of the yearHe has played just 10 ODIs this year, but the runs keep coming. With an average close to 70 and a strike rate above 120, Kohli is making the most of his limited international appearances, leaving even seasoned observers spellbound."
     }
   ],
   "education": [
@@ -559,7 +564,7 @@
       "headline": "Coaching | Kota factory, season 2While online ed-tech companies eye the brick-and-mortar world of coaching centres in the city, traditional institutes are extending their digital arms to remain on top of the game"
     },
     {
-      "sentiment": "negative",
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/magazine/education/story/20220711-india-today-education-conclave-2022-all-bets-on-edutech-1968836-2022-07-01",
       "headline": "India Today Education Conclave 2022: All bets on edutechThe India Today Education Conclave 2022 touched on topics like early childhood care, universal education, the NEP and India\u2019s edutech boom"
     },
