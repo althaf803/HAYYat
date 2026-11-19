@@ -2,6 +2,16 @@
   "business": [
     {
       "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/anthropic-ipo-raises-81-billion-surpasses-spacex-largest-listing-3041994-2026-11-19",
+      "headline": "Anthropic IPO raises over $81 billion in largest offering ever, tops SpaceXAnthropic raised $81.3 billion after pricing its enlarged IPO above the targeted range. The record listing highlights strong AI demand despite mounting spending, competition and safety concerns."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/nvidia-pay-review-december-jensen-huang-resignation-ceo-search-3041987-2026-11-19",
+      "headline": "Nvidia's interim CEO urges staff to move forward, announces early pay reviewsNvidia has moved its annual employee pay reviews from March to December, interim CEO Colette Kress announced at an all-hands meeting. The decision comes amid leadership uncertainty, calls for Jensen Huang's return and a 37% decline in Nvidia shares."
+    },
+    {
+      "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/your-american-dream-may-get-harder-trump-proposes-tougher-green-card-rules-3041620-2026-11-18",
       "headline": "Your American dream may get harder: Trump proposes tougher green card rulesThe US Labour Department proposed the changes on Monday, marking the latest move by President Donald Trump's administration to tighten legal immigration rules and make it harder for foreign workers to secure permanent residency in the country."
     },
@@ -89,19 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-why-railway-employees-want-2-more-days-to-present-their-demands-3040553-2026-11-17",
       "headline": "8th Pay Commission: Why Railway employees seek more time for staff demandsFrom salary hikes and allowances to pension changes, Railway employees have several demands before the 8th Pay Commission. But will the Commission give them more time to put forward their concerns?"
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/business/story/explained-what-led-to-intels-29-stock-plunge-and-why-shareholders-are-suing-3040496-2026-11-17",
-      "headline": "Explained: What led to Intel's 29% stock plunge and why shareholders are suingIntel lost nearly $140 billion in market value in a single trading session in October. Now, investors allege that Intel failed to disclose the extent of its PC business troubles even as it raised $23 billion through a share sale."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/he-quit-a-high-paying-us-job-to-build-in-india-now-his-first-batch-is-sold-out-3040466-2026-11-17",
-      "headline": "Quit US job, backed India's manufacturing dream. Now, his product is sold outFrom leaving a high-paying US job to building a product for the Indian market, Anand Balakrishnan's entrepreneurial journey is gathering pace. The moulds are ready, the first batch is sold out, and production in India is the next big step."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/celebrities/story/sooraj-barjatya-yeh-prem-mol-liya-dhurandhar-box-office-comparison-3041990-2026-11-19",
+      "headline": "Every film has its place: Sooraj Barjatya on Dhurandhar, why it isn't a competition Director Sooraj Barjatya addressed comparisons with Ranveer Singh's Dhurandhar at the Yeh Prem Mol Liya trailer launch. Starring Ayushmann Khurrana and Sharvari, Yeh Prem Mol Liya is slated to release on November 27."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-advice-for-sajid-nadiadwalas-son-subhaan-airah-bose-as-he-debuts-in-bollywood-aisi-deewangi-dekhi-nahin-kahin-3041802-2026-11-18",
@@ -191,58 +196,28 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/prince-william-joins-karan-johar-at-dharma-office-kareena-kapoor-saif-ali-khan-welcome-him-video-3036595-2026-11-18",
       "headline": "Prince William's Bole Chudiyan moment with KJo, Saif-Kareena at Dharma office Prince William, the Prince of Wales, visited Karan Johar's Dharma Productions office in Mumbai, where he was welcomed by Karan, Kareena Kapoor Khan and Saif Ali Khan."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/robert-pattinson-james-bond-cut-mira-nair-vanity-fair-debut-harry-potter-batman-itspc-3041320-2026-11-18",
-      "headline": "Indian filmmaker launched 007 Robert Pattinson, but his scene was cut out Before the Harry Potter series and Twilight franchise made him a global star and James Bond became his next big role, Robert Pattinson had a small part in Mira Nair's Vanity Fair (2004). The scene was eventually cut, but in a 2009 interview, the British actor spoke about his Indian connection."
     }
   ],
   "general news": [
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/us-news/story/chatgpt-claude-gemini-grok-gave-blueprints-for-mass-casualty-terror-attacks-us-watchdog-says-3041860-2026-11-18",
-      "headline": "ChatGPT, Gemini, Claude, Grok gave terror attack blueprints in US watchdog testUS investigators bypassed safety guardrails of ChatGPT, Claude, Gemini and Grok, obtaining detailed plans for mass-casualty attacks and infrastructure sabotage within just 12 hours."
+      "url": "https://www.indiatoday.in/business/story/anthropic-ipo-raises-81-billion-surpasses-spacex-largest-listing-3041994-2026-11-19",
+      "headline": "Anthropic IPO raises over $81 billion in largest offering ever, tops SpaceXAnthropic raised $81.3 billion after pricing its enlarged IPO above the targeted range. The record listing highlights strong AI demand despite mounting spending, competition and safety concerns."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-iran-war-news-operation-epic-fury-us-navy-tomahawk-missile-acting-navy-secretary-hung-cao-itspc-3041374-2026-11-18",
-      "headline": "US used expired missiles in Iran war, rewrote Tomahawk op codeStale bread can be made edible again, but what about expired missiles? Hung Cao's remarks have raised questions about the US Navy's use of ageing Tomahawks against Iran amid a growing munitions crunch."
+      "url": "https://www.indiatoday.in/cities/story/cisf-personnel-foil-forced-entry-attempt-at-delhi-airports-terminal-3-3041966-2026-11-19",
+      "headline": "CISF foils forceful entry attempt at Delhi Airport's Terminal 3CISF personnel and a Quick Response Team intercepted an individual attempting to force entry into Delhi airport's Terminal 3. The swift action prevented unauthorised access and underscored the force's operational preparedness."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/gorakhpur-pda-rath-yatra-boy-jcb-death-bjp-protest-akhilesh-yadav-uttar-pradesg-3041909-2026-11-18",
-      "headline": "UP BJP leader's son, 14, dies after bulldozer hit him during Akhilesh Yadav's rallyA Class 10 student and son of a BJP leader died after being hit by a speeding bulldizer during Akhilesh Yadav's PDA Rath Yatra in Gorakhpur."
+      "url": "https://www.indiatoday.in/world/story/nvidias-former-number-3-jay-puri-drawn-into-usd-2-billion-china-chip-scandal-cenly-chen-3041969-2026-11-19",
+      "headline": "Nvidia's former No. 3 Jay Puri drawn into $2.5 billion China chip scandalThe row surrounding Cenly Chen stems from a complaint filed against Super Micro Computer in October 2026. The complaint alleged that Chen, who served as the company's chief growth officer, played a key role in managing Super Micro's acquisition of Nvidia GPUs and deciding how those processors would be distributed among its customers."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-political-uniqueness-columbia-university-event-new-york-us-visit-pm-modi-competition-3041490-2026-11-18",
-      "headline": "Walk 4,000 km to compete with me: Rahul cites PM Modi on distinct political identitySpeaking in the US, Congress MP Rahul Gandhi cited his 4,000-km Bharat Jodo Yatra to explain why creating a distinct political identity matters more than competing with others. He described Prime Minister Narendra Modi as fundamentally different from other politicians."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/lifestyle/fashion/story/kate-middleton-red-anarkali-mahima-mahajan-plastic-free-earthshot-look-exclusive-3041348-2026-11-18",
-      "headline": "Just 30 minutes to go\u2026: Designer Mahima Mahajan unpacks story of Kate's anarkaliIn an exclusive interaction with India Today Digital, Delhi-based designer Mahima Mahajan shares the behind-the-scenes story of Kate Middleton's red anarkali moment at the Earthshot Prize Awards ceremony in Mumbai."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/south-mumbai-fda-crackdown-chetana-bayroute-cafe-ideal-nine-eateries-licences-thane-suspended-3041901-2026-11-18",
-      "headline": "Mumbai's Chetana, Bayroute, Cafe Ideal among 9 eateries shut after FDA crackdownThe Maharashtra FDA has suspended the licences of 12 eateries in south Mumbai and Thane after inspections found serious hygiene and food safety violations. The action covers nine restaurants in south Mumbai and three establishments in Thane."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/assembly/story/up-electoral-rolls-akhilesh-yadav-challenges-yogi-adityanath-127-crore-hindu-voter-deletion-claim-3041952-2026-11-18",
-      "headline": "Turn bulldozer towards EC: Akhilesh takes dig at Yogi over voter deletion rowYadav questioned the source of Adityanath's figures and alleged that the SIR was being used to target backward classes, Dalits and minorities. The SP chief also accused the BJP of attempting to manipulate electoral rolls by adding voters from other states."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/pope-leo-xiv-apostolic-journey-south-america-scorpio-pickup-truck-4x4-anand-mahindra-peru-itspc-3041775-2026-11-18",
-      "headline": "Pope Leo XIV drove Scorpio pickup as bishop in Peru. The 4x4 is still roaringLong before he became Pope, Leo XIV was navigating the treacherous mountain roads of Peru in a Made-in-India Mahindra Scorpio Pik up pickup truck. The unlikely story of how an Indian 4X4 became the trusted companion of a future pontiff has now emerged through a post shared by Mahindra And Mahindra Chairperson Anand Mahindra."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/yash-four-films-rs-3000-crore-worldwide-box-office-in-10-years-3041275-2026-11-18",
-      "headline": "Three films, Rs 3,000 crore, 6 years: Yash's box-office empire in less than a decadeRocking Star Yash has crossed Rs 3,000 crore in cumulative worldwide collections with four films in less than a decade. The feat underscores his pan-India reach and focus on large-scale stories."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-live-score-1st-test-day-1-ind-nz-match-shubman-gill-3041936-2026-11-18",
+      "headline": "1st Test, Day 1 Live Score: Bumrah runs riot as New Zealand batters crumbleIndia (IND) vs New Zealand (NZ) 1st Test, Day 1 Live Score: NZ (95/5 in 34 ov), Jasprit Bumrah is ripping through New Zealand, with the Basin Reserve offering plenty of assistance. The Indian quick has three wickets already, and the hosts are struggling to find answers as the visitors tighten their grip on the contest."
     },
     {
       "sentiment": "positive",
@@ -251,13 +226,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/shiv-sena-shaina-nc-tears-bal-thackeray-photo-sonia-gandhi-book-protest-3041607-2026-11-18",
-      "headline": "Sena leader tears Bal Thackeray's pic at Sonia Gandhi's book protest, stirs rowShiv Sena leader Shaina NC triggered a major controversy on Wednesday when she accidentally ripped a photo featuring Sena founder Bal Thackeray. The incident happened as the Sena was protesting against Sonia Gandhi's recently released memoir."
+      "url": "https://www.indiatoday.in/world/story/islam-population-overtake-christianity-largest-religion-2035-pew-ptag-3041810-2026-11-18",
+      "headline": "Islam set to become world's largest religion by 2035, Hindu share projected to declinePew projects Islam will surpass Christianity as the world's largest religion by 2035. Higher fertility, rather than conversion, is driving the global demographic shift."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-pollution-crackdown-30742-non-bs-vi-vehicles-turned-back-ptag-3041825-2026-11-18",
-      "headline": "Delhi fines 25,610 vehicles for no PUC, turns back 30,742 non-BS-VI vehiclesDelhi's pollution crackdown in November has seen 25,610 vehicles fined for lacking valid pollution certificates and 30,742 non-BS-VI vehicles turned back, with penalties totalling Rs 5.42 crore."
+      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-columbia-speech-5-big-points-new-york-china-bharat-jodo-yatra-democracy-itspc-3041791-2026-11-19",
+      "headline": "China model, left-right binary not for India: Rahul Gandhi at Columbia | 5 big pointsFrom democracy and unemployment to China's manufacturing model and the lessons from the Bharat Jodo Yatra, Rahul Gandhi covered a wide range of topics at his Columbia University address. Here are five key points from his New York speech and what they reveal about his political and economic vision for India."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/david-warner-backs-cameron-bancroft-sandpapergate-pat-cummins-pressure-3041988-2026-11-19",
+      "headline": "Warner backs Bancroft as fresh Sandpapergate storm puts Cummins under pressureDavid Warner has backed Cameron Bancroft's account of the 2018 ball-tampering scandal, saying his former opening partner deserved to get the truth off his chest after carrying the burden for years"
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/nvidia-pay-review-december-jensen-huang-resignation-ceo-search-3041987-2026-11-19",
+      "headline": "Nvidia's interim CEO urges staff to move forward, announces early pay reviewsNvidia has moved its annual employee pay reviews from March to December, interim CEO Colette Kress announced at an all-hands meeting. The decision comes amid leadership uncertainty, calls for Jensen Huang's return and a 37% decline in Nvidia shares."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/lifestyle/fashion/story/kate-middleton-red-anarkali-mahima-mahajan-plastic-free-earthshot-look-exclusive-3041348-2026-11-18",
+      "headline": "Just 30 minutes to go\u2026: Designer Mahima Mahajan unpacks story of Kate's anarkaliIn an exclusive interaction with India Today Digital, Delhi-based designer Mahima Mahajan shares the behind-the-scenes story of Kate Middleton's red anarkali moment at the Earthshot Prize Awards ceremony in Mumbai."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-iran-war-news-operation-epic-fury-us-navy-tomahawk-missile-acting-navy-secretary-hung-cao-itspc-3041374-2026-11-18",
+      "headline": "US used expired missiles in Iran war, rewrote Tomahawk op codeStale bread can be made edible again, but what about expired missiles? Hung Cao's remarks have raised questions about the US Navy's use of ageing Tomahawks against Iran amid a growing munitions crunch."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-unhappy-with-vances-iran-war-stand-sees-rubio-as-2028-contender-report-3041982-2026-11-19",
+      "headline": "Vance's Iran war criticism irks Trump, Rubio emerges as his favourite: ReportDonald Trump has privately faulted JD Vance's criticism of the Iran war while praising Marco Rubio's defence of it. The tensions sharpen scrutiny of Republican divisions and the party's 2028 succession contest."
     },
     {
       "sentiment": "positive",
@@ -266,48 +266,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/science/story/voyager-1-reaches-one-light-day-25-9-billion-kilometres-from-earth-carl-sagan-pale-blue-dot-itspc-3041628-2026-11-18",
-      "headline": "Voyager 1 punctures man's ego. From 26 billion kms awayThe Voyager 1 became the first man-made object to travel to a distance of one light day. While it shows human endeavour, it also shows the vastness of the universe and what a speck man is on a Pale Blue Dot."
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-auto-taxi-fare-hike-bike-taxi-ban-transport-unions-plan-november-19-ramlila-maidan-protest-3041559-2026-11-18",
+      "headline": "Delhi auto, taxi unions to protest today over fares, bike-taxi banBhartiya Mazdoor Sangh-linked transport unions will demonstrate at Delhi's Ramlila Maidan on Thursday. The mobilisation intensifies pressure for fare revisions, welfare measures and regulatory changes."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/china-urban-automation-robot-waiters-pilotless-air-taxis-electric-cars-3041896-2026-11-18",
-      "headline": "From robot waiters to pilotless air taxis: China's push to automate urban lifeChina is demonstrating robot-run services, automated EV factories and pilotless aircraft in Shenzhen and Guangzhou. The displays underline its effort to combine AI, robotics and electric mobility across urban life."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/islam-population-overtake-christianity-largest-religion-2035-pew-ptag-3041810-2026-11-18",
-      "headline": "Islam set to become world's largest religion by 2035, Hindu share projected to declinePew projects Islam will surpass Christianity as the world's largest religion by 2035. Higher fertility, rather than conversion, is driving the global demographic shift."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dhanush-thanks-tamil-nadu-cm-vijay-om-6-am-show-permission-3041745-2026-11-18",
-      "headline": "Dhanush thanks CM Vijay for 6 am OM shows, urges fans to celebrate responsiblyDhanush thanked Tamil Nadu Chief Minister Vijay for permitting the film's 6 am show. His safety appeal to fans underscored responsible celebrations and support for theatres."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/samajwadi-party-leader-azam-khan-released-from-dasna-jail-after-interim-bail-in-jauhar-university-money-laundering-case-ghaziabad-ptag-3041744-2026-11-18",
-      "headline": "SP leader Azam Khan walks out of Dasna jail on interim bail in money laundering caseSamajwadi Party leader Azam Khan walked out of Dasna jail after securing interim bail. The relief comes in the money laundering case linked to his Mohammed Ali Jauhar University."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/awa-tribe-seeks-food-outsiders-encroach-brazil-amazon-rainforest-land-3041780-2026-11-18",
-      "headline": "In rare encounter, Brazil's isolated Awa tribe seeks food as outsiders breach landAround 20 members of Brazil's uncontacted Awa tribe approached a village seeking food, in a rare encounter that has raised alarm over loggers, ranchers and other outsiders encroaching on their shrinking Amazon forest home."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/jobs/story/qualcomm-layoffs-ceo-cites-performance-employees-allege-favouritism-3041886-2026-11-18",
-      "headline": "47% of Qualcomm employees allege favouritism as CEO defends layoffsQualcomm CEO Cristiano Amon described the large-scale layoffs as a performance-focused reduction. Employee responses analysed by Blind instead identified favouritism as the leading perceived factor."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/yeh-prem-mol-liya-trailer-review-ayushmann-khurrana-sharvari-romance-takes-on-patriarchy-rajshri-style-3041706-2026-11-18",
-      "headline": "Yeh Prem Mol Liya trailer: Romance takes on patriarchy, Rajshri style!Yeh Prem Mol Liya trailer review: The film brings Ayushmann Khurrana and Sharvari together in an unconventional marital arrangement. Sooraj Barjatya's family drama questions why women alone must leave home after marriage."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/jain-diksha-udaipur-family-leaves-rs-15-crore-surat-textile-business-3041052-2026-11-17",
-      "headline": "Udaipur family of four gives up Rs 15-crore business, embraces Jain monkhoodDilip Bhai Bhogar was planning to expand his textile business further when he met a Jain acharya. The encounter deepened his interest in Jainism and drew him towards monastic life."
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-1st-test-sunil-gavaskar-reacts-mohammed-siraj-dropped-3041978-2026-11-19",
+      "headline": "Siraj never let India down, surprise he has been dropped in New Zealand: GavaskarNZ vs IND, 1st Test: India's decision to drop Mohammed Siraj and Ravindra Jadeja from the Wellington Test has sparked debate, with Sunil Gavaskar questioning the calls and Scott Styris backing Anshul Kamboj's inclusion in the pace attack."
     },
     {
       "sentiment": "positive",
@@ -316,11 +281,71 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/celebrities/story/sharad-kapoor-hadnt-bathed-in-2-years-was-almost-dead-actors-friend-on-his-living-conditions-3041367-2026-11-18",
-      "headline": "Hadn't bathed in 2 years, was almost dead: Actor Sharad Kapoor's friend on his stateSharad Kapoor's friend Hema Chaudhary recalled finding the actor in a distressing condition while rescuing dogs in his neighbourhood. She also spoke about his mental state and his claims of having signed Hollywood projects."
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/dhanush-thanks-tamil-nadu-cm-vijay-om-6-am-show-permission-3041745-2026-11-18",
+      "headline": "Dhanush thanks CM Vijay for 6 am OM shows, urges fans to celebrate responsiblyDhanush thanked Tamil Nadu Chief Minister Vijay for permitting the film's 6 am show. His safety appeal to fans underscored responsible celebrations and support for theatres."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/magnus-carlsen-forfeits-games-bibisara-total-chess-controversy-3041984-2026-11-19",
+      "headline": "Carlsen forfeits games against Bibisara, sparks controversy at Total ChessWorld No.1 Magnus Carlsen sparked controversy at the Total Chess World Championship Tour Pilot after forfeiting his Fast Classic games against Bibisara Assaubayeva on consecutive days, despite his opponent waiting for him in the playing hall."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/world/story/ecuadorian-fishermen-sue-trump-administration-us-drone-strike-fishing-boat-3041983-2026-11-19",
+      "headline": "Mistaken for drug smugglers: Ecuadorian fishermen sue Trump over alleged US strikeEcuadorian fishermen have sued the Trump administration over an alleged US attack and subsequent detention. The case marks the second legal challenge to military strikes on suspected drug-smuggling boats."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/south-mumbai-fda-crackdown-chetana-bayroute-cafe-ideal-nine-eateries-licences-thane-suspended-3041901-2026-11-18",
+      "headline": "Mumbai's Chetana, Bayroute, Cafe Ideal among 9 eateries shut after FDA crackdownThe Maharashtra FDA has suspended the licences of 12 eateries in south Mumbai and Thane after inspections found serious hygiene and food safety violations. The action covers nine restaurants in south Mumbai and three establishments in Thane."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/gorakhpur-pda-rath-yatra-boy-jcb-death-bjp-protest-akhilesh-yadav-uttar-pradesg-3041909-2026-11-18",
+      "headline": "UP BJP leader's son, 14, dies after bulldozer hit him during Akhilesh Yadav's rallyA Class 10 student and son of a BJP leader died after being hit by a speeding bulldizer during Akhilesh Yadav's PDA Rath Yatra in Gorakhpur."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/jain-diksha-udaipur-family-leaves-rs-15-crore-surat-textile-business-3041052-2026-11-17",
+      "headline": "Udaipur family of four gives up Rs 15-crore business, embraces Jain monkhoodDilip Bhai Bhogar was planning to expand his textile business further when he met a Jain acharya. The encounter deepened his interest in Jainism and drew him towards monastic life."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/us-venezuela-restore-military-ties-training-intelligence-pact-3041976-2026-11-19",
+      "headline": "Months after Maduro's capture, US moves to rebuild military ties with VenezuelaPete Hegseth announced a US-Venezuela agreement covering military training and intelligence sharing. The pact expands Washington's influence as Venezuela faces continuing political uncertainty."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/andaman-and-nicobar-islands/story/andaman-nicobar-prison-law-replaces-colonial-acts-rehabilitation-3041968-2026-11-19",
+      "headline": "From Kala Pani to prison reforms: Andaman gets new jail law after 132 yearsThe Andaman and Nicobar Islands will introduce a regulation replacing three decades-old prison laws. The framework shifts jail administration towards rehabilitation, dignity, welfare and social reintegration."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/total-chess-pilot-erigaisi-armageddon-praggnanandhaa-vaishali-3041992-2026-11-19",
+      "headline": "Arjun Erigaisi wins Armageddon, Praggnanandhaa avoids Vaishali clash Arjun Erigaisi came through an Armageddon thriller against Jorden van Foreest to secure a win at the Total Chess World Championship Tour Pilot, while R Praggnanandhaa staged a comeback against Nodirbek Abdusattorov to avoid a possible meeting with his sister R Vaishali."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/david-warner-backs-cameron-bancroft-sandpapergate-pat-cummins-pressure-3041988-2026-11-19",
+      "headline": "Warner backs Bancroft as fresh Sandpapergate storm puts Cummins under pressure David Warner has backed Cameron Bancroft's account of the 2018 ball-tampering scandal, saying his former opening partner deserved to get the truth off his chest after carrying the burden for years"
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/magnus-carlsen-forfeits-games-bibisara-total-chess-controversy-3041984-2026-11-19",
+      "headline": "Carlsen forfeits games against Bibisara, sparks controversy at Total Chess World No.1 Magnus Carlsen sparked controversy at the Total Chess World Championship Tour Pilot after forfeiting his Fast Classic games against Bibisara Assaubayeva on consecutive days, despite his opponent waiting for him in the playing hall."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-nz-1st-test-sunil-gavaskar-reacts-mohammed-siraj-dropped-3041978-2026-11-19",
+      "headline": "Siraj never let India down, surprise he has been dropped in New Zealand: Gavaskar NZ vs IND, 1st Test: India's decision to drop Mohammed Siraj and Ravindra Jadeja from the Wellington Test has sparked debate, with Sunil Gavaskar questioning the calls and Scott Styris backing Anshul Kamboj's inclusion in the pace attack."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-live-score-1st-test-day-1-ind-nz-match-shubman-gill-3041936-2026-11-18",
+      "headline": "1st Test, Day 1 Live Score: Bumrah runs riot as New Zealand batters crumble India (IND) vs New Zealand (NZ) 1st Test, Day 1 Live Score: NZ (95/5 in 34 ov), Jasprit Bumrah is ripping through New Zealand, with the Basin Reserve offering plenty of assistance. The Indian quick has three wickets already, and the hosts are struggling to find answers as the visitors tighten their grip on the contest."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/tennis/story/alexander-zverev-lawsuit-brenda-patea-settlement-breach-atp-finals-3041953-2026-11-18",
@@ -354,27 +379,27 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-form-mike-hesson-pakistan-sri-lanka-second-test-3041751-2026-11-18",
-      "headline": "Pakistan coach snaps at journalist over Babar Azam questions: I've had enough Pakistan head coach Mike Hesson snapped at a journalist over repeated questions about Babar Azam's form, insisting that the team was not worried about the star batter. Babar has scored 92 runs in three innings against Sri Lanka, while Pakistan strengthened their position in the second Test in Rawalpindi."
+      "headline": "Pakistan coach snaps at journalist over Babar Azam questions: I've had enoughPakistan head coach Mike Hesson snapped at a journalist over repeated questions about Babar Azam's form, insisting that the team was not worried about the star batter. Babar has scored 92 runs in three innings against Sri Lanka, while Pakistan strengthened their position in the second Test in Rawalpindi."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/nz-vs-ind-1st-test-preview-livestreaming-details-predicted-xis-wellington-weather-forecast-3041702-2026-11-18",
-      "headline": "1st Test Preview: After humiliation at home, Gambhir eyes payback in New Zealand NZ vs IND 1st Test Preview: India face New Zealand in the first Test after the 2024 home whitewash, with a 17-year series drought to end and WTC final hopes to revive. Can Shubman Gill's new-look side handle the Basin Reserve challenge under Gautam Gambhir?"
+      "headline": "1st Test Preview: After humiliation at home, Gambhir eyes payback in New ZealandNZ vs IND 1st Test Preview: India face New Zealand in the first Test after the 2024 home whitewash, with a 17-year series drought to end and WTC final hopes to revive. Can Shubman Gill's new-look side handle the Basin Reserve challenge under Gautam Gambhir?"
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/shreyanka-patil-fifty-india-comeback-karnataka-delhi-senior-womens-t20-trophy-3041545-2026-11-18",
-      "headline": "Shreyanka Patil smashes 20-ball fifty vs Delhi, sends strong message to India selectors Shreyanka Patil smashed her maiden T20 half-century off just 20 balls, finishing with a blistering 71 off 29 deliveries against Delhi on Wednesday in the Senior Women's T20 Trophy."
+      "headline": "Shreyanka Patil smashes 20-ball fifty vs Delhi, sends strong message to India selectorsShreyanka Patil smashed her maiden T20 half-century off just 20 balls, finishing with a blistering 71 off 29 deliveries against Delhi on Wednesday in the Senior Women's T20 Trophy."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/juan-mata-retirement-age-38-man-utd-chelsea-spain-world-cup-winner-3041549-2026-11-18",
-      "headline": "Juan Mata retires at 38: Former Man Utd, Chelsea star ends glittering career Former Manchester United and Chelsea midfielder Juan Mata has announced his retirement at 38. The Spain World Cup winner bows out after a trophy-laden career that included Champions League, Europa League and domestic league titles."
+      "headline": "Juan Mata retires at 38: Former Man Utd, Chelsea star ends glittering careerFormer Manchester United and Chelsea midfielder Juan Mata has announced his retirement at 38. The Spain World Cup winner bows out after a trophy-laden career that included Champions League, Europa League and domestic league titles."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/cameron-bancroft-sandpapergate-breaks-silence-scapegoat-australia-cricket-3041422-2026-11-18",
-      "headline": "Cameron Bancroft breaks silence on Sandpapergate, says he was made a scapegoat Cameron Bancroft has broken his silence on Sandpapergate, claiming the entire Australian team knew about the use of sandpaper and that he was made the scapegoat after being caught during the 2018 Cape Town Test."
+      "headline": "Cameron Bancroft breaks silence on Sandpapergate, says he was made a scapegoatCameron Bancroft has broken his silence on Sandpapergate, claiming the entire Australian team knew about the use of sandpaper and that he was made the scapegoat after being caught during the 2018 Cape Town Test."
     },
     {
       "sentiment": "positive",
@@ -440,31 +465,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pakistan-vs-sri-lanka-2nd-test-pacers-bowl-visitors-out-for-98-day-1-3041143-2026-11-17",
       "headline": "2nd Test: Pakistan take control on Day 1 after pacers dismantle Sri LankaPakistan bowled Sri Lanka out for just 98 on Day 1 of the second Test, with Mohammad Abbas, Razaullah and Aamir Jamal taking three wickets each. The hosts finished on 121-3, taking a 23-run lead at stumps."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/travis-head-abhishek-sharma-travishek-era-ends-srh-ipl-2027-3041136-2026-11-17",
-      "headline": "Travishek era ends: Abhishek Sharma pays tribute to outgoing SRH teammateAbhishek Sharma paid an emotional tribute to Travis Head after Sunrisers Hyderabad released the Australian ahead of IPL 2027. The move brings an end to the explosive Travishek opening partnership that produced record-breaking numbers."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-kieron-pollard-ipl-2010-final-tactical-masterstroke-mi-coach-3041107-2026-11-17",
-      "headline": "Pollard pays tribute to Dhoni, recalls a masterstroke that defined his geniusKieron Pollard revisits MS Dhoni's tactical masterstroke in the 2010 IPL final, recalling how an unusual field placement caught him off guard. The former MI star also opens up on his new coaching role and why his on-field battles with Dhoni are over."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/axar-patel-ipl-trade-delhi-capitals-rejected-approaches-sourav-ganguly-3041091-2026-11-17",
-      "headline": "Irreplaceable Axar Patel attracted IPL trade interest: DC coach Sourav GangulyDelhi Capitals coach Sourav Ganguly has called Axar Patel irreplaceable, revealing that multiple IPL franchises showed interest in trading the all-rounder. Ganguly also explained why DC rejected the approaches and backed Axar to lead the team in IPL 2027."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/football/story/india-beat-pakistan-win-record-10th-saff-championship-title-record-3041088-2026-11-17",
-      "headline": "India's second-string side conquers Pakistan to seal third consecutive SAFF titleIndia's second-string side beat Pakistan 2-1 to win a record-extending 10th SAFF Championship title. Suhail Ahmad Bhat and Sandip Nandi scored after the break as India overturned a half-time deficit to complete a third consecutive triumph."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-retention-full-list-players-released-retained-remaining-purse-3041045-2026-11-17",
-      "headline": "IPL 2027: Full list of players retained, released and remaining purse of teamsMS Dhoni retires, while Mitchell Starc, Travis Head, Trent Boult and Shimron Hetmyer headline the big releases on IPL retention day on Tuesday, November 17. Here's the complete list of players retained and released by all 10 teams, along with their remaining auction purses."
     }
   ],
   "education": [
