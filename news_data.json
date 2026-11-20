@@ -1,6 +1,21 @@
 {
   "business": [
     {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/guidance-tamil-nadu-dismisses-mass-resignation-rumours-says-staff-exits-were-routine-3043638-2026-11-21",
+      "headline": "Guidance Tamil Nadu rejects mass resignation rumours, says exits were routineGuidance Tamil Nadu denied media reports that many employees resigned in July 2026. The agency also reaffirmed the state's investment appeal and highlighted engagement with French companies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/air-india-jeddah-flights-suspended-until-november-24-3043611-2026-11-20",
+      "headline": "Air India extends Jeddah flight suspension till November 24 amid security concernsAir India and Air India Express extended their Jeddah flight suspension until 24 November 2026. Eligible passengers can reschedule without charge or seek full refunds, while Riyadh and Dammam services remain halted."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/business/story/gold-hits-one-year-low-silver-down-rs-246-lakh-from-peak-on-us-rate-fears-3043576-2026-11-20",
+      "headline": "Gold hits one-year low, silver down Rs 2.46 lakh from peak on US rate fearsGold fell to a one-year low while silver extended its steep decline from record levels. A stronger dollar, elevated bond yields and US rate-rise expectations intensified pressure."
+    },
+    {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/business/story/anthropic-shares-slide-10-after-blockbuster-stock-market-debut-3043408-2026-11-20",
       "headline": "Anthropic shares slide 10% after blockbuster stock market debutThe much-awaited listing failed to lift investor confidence in the AI sector, as concerns over heavy spending and uncertain returns continued to weigh on global markets."
@@ -84,24 +99,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/business/story/epfo-eases-pf-withdrawal-rules-only-10-balance-now-needs-to-be-retained-3042313-2026-11-19",
       "headline": "EPFO eases PF withdrawal rules: Only 10% balance now needs to be retainedEPFO has eased withdrawal provisions, allowing eligible members to access up to 90% before turning 55. The revised framework expands financial flexibility while retaining eligibility limits and retirement safeguards."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/market/story/dalal-street-cheers-sensex-gains-990-points-nifty-ends-above-25500-3042287-2026-11-19",
-      "headline": "Dalal Street cheers: Sensex gains 990 points, Nifty ends above 25,500The BSE Sensex climbed 989.94 points, or 1.21%, to close at 83,021.75. The NSE Nifty 50 advanced 286.35 points, or 1.14%, to settle at 25,514.30."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/rs-12-lakh-tax-relief-but-where-are-the-salary-hikes-modi-asks-business-leaders-3042228-2026-11-19",
-      "headline": "Rs 12 lakh tax relief, but where are the salary hikes? Modi asks business leadersAddressing FICCI leaders in New Delhi, Prime Minister Modi urged companies to expand globally and leverage policy measures and free-trade agreements."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/business/story/gta-6-at-80-what-are-gamers-getting-for-the-price-3042200-2026-11-19",
-      "headline": "GTA 6 at $80: What are gamers getting for the price?For a franchise with more than 470 million units sold worldwide, expectations are understandably high. But beyond the hype, here is what players get at different price points."
     }
   ],
   "entertainment": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/taylor-swift-michael-b-jordan-james-cameron-full-list-of-dadasaheb-phalke-awards-2026-winners-3043559-2026-11-20",
+      "headline": "Taylor Swift to James Cameron: Full list of Dadasaheb Phalke Awards 2026 winners Taylor Swift, Kamal Haasan, Paul Thomas Anderson and Samay Raina have received major honours at the Dadasaheb Phalke Awards 2026. The winners reflect the platform's recognition of music, comedy, cinema, television and digital entertainment."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/bollywood/story/salman-khan-has-a-sarcastic-message-for-maatrubhumi-trailer-ai-vfx-critics-thanks-trolls-3043479-2026-11-20",
@@ -191,14 +196,14 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/movies/regional-cinema/story/arjun-sarja-complaint-aishwarya-umapathy-marital-discord-reports-alcoholic-claims-3042809-2026-11-20",
       "headline": "Arjun slams alcoholic claims, marital discord reports about daughter Aishwarya Arjun Sarja has filed a formal complaint over reports targeting his daughter Aishwarya Sarja. He said public scrutiny cannot justify baseless allegations or attacks on a woman's dignity."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/reviews/story/shankarabharanna-review-shine-shetty-sumanth-bhat-kannada-horror-comedy-3042795-2026-11-20",
-      "headline": "Shankarabharanna review: A little horror, a lot of humour and one mysterious busRelease Date:Fri Nov 20, 2026 Shankarabharanna movie review: Sumanth Bhat's Shankarabharanna starts as a quirky coastal horror comedy before evolving into an engaging mystery. Shine Shetty leads a film that finds its feet in a compelling final stretch."
     }
   ],
   "general news": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-india-gdp-growth-lower-us-interest-rates-federal-reserve-3043636-2026-11-21",
+      "headline": "Trump praises India's low interest rates, slams US central bank for being politicalDonald Trump cited India's low interest rates and 7 per cent growth while criticising the US Federal Reserve. He claimed lower borrowing costs could lift US growth to as much as 20 per cent."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/world/indians-abroad/story/indian-national-nikhil-gupta-sentenced-to-over-19-years-in-us-jail-in-pannun-murder-plot-3043582-2026-11-20",
@@ -206,38 +211,13 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/pahalgam-terror-attack-china-gopro-camera-details-nia-probe-terrorists-kashmir-3043505-2026-11-20",
-      "headline": "China yet to share details on GoPro camera linked to Pahalgam terror attack: NIAThe NIA is yet to hear from China on its request to trace a GoPro camera linked to the Pahalgam terror attack in April 2025, which killed 26 people. The agency is probing how the US-made device, shipped to a Chinese distributor, reached the terrorists who carried out the massacre."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-live-score-1st-test-day-3-ind-nz-match-wellington-3043627-2026-11-20",
+      "headline": "1st Test, Day 3 Live: Rahul, Padikkal keep India ticking with 50-run standIndia (IND) vs New Zealand (NZ) 1st Test, Day 3 Live Score: KL Rahul and Devdutt Padikkal have stitched together a solid 50-run partnership for the second wicket, keeping India's innings on track. The pair have settled in after the early breakthrough and are building a steady stand."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/sco-civilisational-dialogue-forum-pakistan-minister-culture-mutual-understanding-3043491-2026-11-20",
       "headline": "Hope this visit ends complaints: Pak minister, in Delhi for SCO meet, on India tiesPakistan Minister Musadik Masood Malik, during his rare visit to India, called for greater dialogue and mutual understanding among countries, saying interactions were essential for regional peace and progress."
-    },
-    {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-blind-cricket-team-pakistan-asia-cup-controversy-explained-3043257-2026-11-20",
-      "headline": "India blind cricket team boycotts ceremony after Pak awarded rain-hit Asia Cup finalIndia's blind cricket team has threatened to boycott future matches against Pakistan after the latter were awarded the Men's Asia Cup title despite the final being washed out. CABI has challenged the decision, alleging a misinterpretation of playing conditions."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/history-of-it/story/jaipur-299-years-bengali-brahmin-vidyadhar-bhattacharya-pink-city-history-sawai-jai-singh-itspc-3042590-2026-11-20",
-      "headline": "How a Bengali Brahmin helped river-less Jaipur rise from sand. How it turned pinkJaipur, one of India's earliest planned cities of the Common Era, entered its 300th year of existence this week. It was founded by Maharaja Sawai Jai Singh II in 1727. This is how a Bengali Brahmin helped turn a sandy, rocky plain without a perennial river into a planned capital, and how the city turned pink."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/story/rajasthan-panchayat-samiti-zila-parishad-election-results-congress-bjp-aap-3043315-2026-11-20",
-      "headline": "Congress bounces back in Rajasthan panchayat polls, BJP stumbles in rural belt Live UpdatesRajasthan panchayat polls: The Congress dealt a massive midterm setback to the BJP ahead of the 2028 Assembly elections, securing decisive victories in the zila parishad and panchayat samiti elections."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/technology/news/story/jensen-huang-told-employee-he-will-pee-on-his-brain-and-rip-off-top-of-their-head-3043387-2026-11-20",
-      "headline": "Jensen Huang told employee he will pee on his brain and rip off top of their headA New York Times investigation has detailed Nvidia co-founder Jensen Huang's alleged use of threats, insults and public humiliation to push employees, including a disturbing remark about ripping off an employee's head and peeing on their brain."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/us-f22-raptor-lockheed-martin-america-air-force-usaf-1990s-memory-cards-256-mb-pilot-mission-loading-5th-generation-fighter-jet-itspc-3042924-2026-11-20",
-      "headline": "America's 5th-gen F-22 Raptors use out-dated 256 MB memory cards. US can't find themThe F-22 Raptor can evade enemy radar and take on some of the world's most advanced fighters. But keeping its mission data systems running means finding memory cards from a bygone technological era. The US Air Force is now looking for companies that can still supply them."
     },
     {
       "sentiment": "positive",
@@ -246,43 +226,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/cities/delhi/story/fan-travels-from-chennai-to-delhi-to-propose-marriage-to-social-media-influencer-beaten-to-death-by-her-family-and-neighbours-two-arrested-3043459-2026-11-20",
-      "headline": "Delhi influencer's father arrested after killing techie who came to propose marriageA techie from Uttar Pradesh died after being assaulted over his reported marriage proposal to a Delhi influencer. The influencer's father and a neighbour were arrested as police searched for other accused."
+      "url": "https://www.indiatoday.in/business/story/guidance-tamil-nadu-dismisses-mass-resignation-rumours-says-staff-exits-were-routine-3043638-2026-11-21",
+      "headline": "Guidance Tamil Nadu rejects mass resignation rumours, says exits were routineGuidance Tamil Nadu denied media reports that many employees resigned in July 2026. The agency also reaffirmed the state's investment appeal and highlighted engagement with French companies."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/trump-wants-ex-nvidia-ceo-jensen-huang-to-get-2nd-chance-says-he-discussed-it-with-xi-during-china-meeting-3043631-2026-11-21",
+      "headline": "Xi agrees Jensen is a brilliant man, Trump says ex-Nvidia CEO deserves 2nd chanceCalling Jensen Huang \"a good man\", Donald Trump acknowledged his reported \"bad decisions\" but said he wanted to see him return to the chipmaker he founded."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/josh-hazlewood-backs-pat-cummins-sandpapergate-australia-test-exit-3043645-2026-11-21",
+      "headline": "Sandpapergate: Hazlewood threatens Test exit if Cummins loses Australia captaincyJosh Hazlewood has backed Pat Cummins amid the fresh Sandpapergate storm, hitting back at the criticism of Australia's Test captain and refusing to rule out a Test exit if Cummins is removed from the leadership role."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/italy-strike-workers-students-flood-streets-in-protest-against-giorgia-meloni-policies-3043295-2026-11-20",
+      "headline": "Students throw firecrackers at Italy's education ministry as protests escalateThe protests turned tense in Rome when a group of students threw firecrackers and glass bottles at the Education Ministry building, which was guarded by police. The demonstrators had marched to the ministry on Viale Trastevere, where they also hurled helmets and a road sign while raising slogans against Education Minister Giuseppe Valditara."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/india-rafale-jets-count-flightglobal-report-operation-sindoor-pakistan-3043104-2026-11-20",
-      "headline": "4 of India's 36 Rafale jets missing, suggests report, ex-IAF vice-chief junks itA report by a British aviation magazine listing 32 active Rafale fighter jets with the Indian Air Force (IAF) was debunked by a former IAF vice chief who served during Operation Sindoor. Several other factors also debunk the figures."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/education-today/news/story/iit-placements-and-salaries-why-engineering-graduates-are-struggling-after-college-3043071-2026-11-20",
-      "headline": "From a Rs 23 LPA offer to Rs 70,000 a month: IIT Bombay grad shares job struggleAn IIT Bombay graduate who landed a Rs 23 LPA job now says he earns Rs 60,000-70,000 a month after a startup shut down. Other IITians report layoffs, uncertain internships and career detours. As families invest years and lakhs in JEE preparation, what does an IIT degree guarantee today?"
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/world/story/bali-ganesha-sculpture-guinness-world-record-tallest-supported-rattan-structure-balinese-itspc-3043059-2026-11-20",
-      "headline": "50-foot Ganesha statue in Bali makes it to Guinness World RecordsA giant Lord Ganesha sculpture has found a place in Bali, Indonesia, and it is making headlines for more than its religious significance. Standing around 50 feet tall, the artwork has earned a Guinness World Records recognition for its unique craftsmanship."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/elections/story/rajasthan-panchayat-election-result-2026-live-updates-counting-of-votes-district-wise-winners-bjp-congress-3042880-2026-11-20",
-      "headline": "Live: Rajasthan rural poll win a lesson for BJP's double engine rule, says KhargeRajasthan Panchayat Election Results Live Updates: The battle for political supremacy in Rajasthan's rural landscape is taking shape as votes are counted in the panchayat elections. The Congress has taken a massive lead in both Zila Parishad and Panchayat Samiti seats, putting the BJP on the back foot in the initial trends. The results assume significance as Rajasthan heads towards Assembly elections in 2028. With the BJP in power and the Congress occupying the Opposition benches, the panchayat polls are being seen as a litmus test of the two parties' grassroots strength and their connect with voters, particularly in rural areas. The outcome could offer clues to the political mood in the state ahead of the next Assembly battle. Stick to our live blog at IndiaToday.in as we bring you all the latest, minute-by-minute updates from the Rajasthan panchayat elections."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/india/story/amitabh-kant-interview-career-setbacks-startup-india-lessons-for-youth-keralam-kozhikode-3043321-2026-11-20",
-      "headline": "Amitabh Kant once considered quitting IAS over political pushback in KeralamAmitabh Kant revealed that he nearly quit the IAS after being denied a posting in Keralam for 11 months following a political backlash over his anti-encroachment drive, but said his most satisfying moment in public service also came from the state."
+      "url": "https://www.indiatoday.in/india/story/gurpatwant-singh-pannun-lawsuit-india-rejects-us-court-delhi-summon-ajit-doval-3043551-2026-11-20",
+      "headline": "Baseless: India on US summons to Ajit Doval, ex-RAW chief over Pannun's lawsuitKhalistani terrorist Gurpatwant Singh Pannun is seeking damages over an alleged plot to kill him, which he claims Doval orchestrated with RAW's involvement."
     },
     {
       "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/south/story/telangana-youth-congress-protest-instagram-account-restrictions-strom-meta-office-over-leaders-account-suspensions-workers-face-police-action-in-hyderabad-3043539-2026-11-20",
-      "headline": "Meta suspends Youth Congress leaders' accounts, workers storm its Hyderabad officeYouth Congress workers entered Meta's Hyderabad office to protest restrictions on leaders' Instagram accounts. They alleged political censorship and set a seven-day deadline for restoration."
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-blind-cricket-team-pakistan-asia-cup-controversy-explained-3043257-2026-11-20",
+      "headline": "India blind cricket team boycotts ceremony after Pak awarded rain-hit Asia Cup finalIndia's blind cricket team has threatened to boycott future matches against Pakistan after the latter were awarded the Men's Asia Cup title despite the final being washed out. CABI has challenged the decision, alleging a misinterpretation of playing conditions."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/story/taylor-swift-michael-b-jordan-james-cameron-full-list-of-dadasaheb-phalke-awards-2026-winners-3043559-2026-11-20",
-      "headline": "Taylor Swift to James Cameron: Full list of Dadasaheb Phalke Awards 2026 winnersTaylor Swift, Kamal Haasan, Paul Thomas Anderson and Samay Raina have received major honours at the Dadasaheb Phalke Awards 2026. The winners reflect the platform's recognition of music, comedy, cinema, television and digital entertainment."
+      "url": "https://www.indiatoday.in/elections/story/rajasthan-panchayat-samiti-zila-parishad-election-results-congress-bjp-aap-3043315-2026-11-20",
+      "headline": "Congress bounces back in Rajasthan panchayat polls, BJP stumbles in rural beltRajasthan panchayat polls: The Congress dealt a massive midterm setback to the BJP ahead of the 2028 Assembly elections, securing decisive victories in the zila parishad and panchayat samiti elections."
     },
     {
       "sentiment": "positive",
@@ -291,13 +266,38 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-a-beat-nepal-win-rising-stars-asia-cup-tilak-varma-3043515-2026-11-20",
-      "headline": "26-all out: India A warm up for Pakistan A clash with Nepal demolitionRising Stars Asia Cup: India A thrashed Nepal by 306 runs in Doha, recovering from an early batting collapse through centuries from Kumar Kushagra and Tilak Varma. Harshit Rana and Prince Yadav then shared nine wickets as Nepal were bowled out for 26, giving India A a big confidence boost ahead of Sunday's clash against Pakistan A."
+      "url": "https://www.indiatoday.in/world/story/vance-sidesteps-trump-demand-to-defend-iran-strikes-wont-say-hed-repeat-them-3043643-2026-11-21",
+      "headline": "Vance ducks Trump pressure to defend Iran strikes, won't say he'd repeat themJD Vance declined to say whether he would authorise President Donald Trump's Iran strikes again. His response exposed a delicate balance between loyalty to Trump and his opposition to the war."
     },
     {
-      "sentiment": "negative",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-israel-gaza-remarks-congress-supporters-backlash-itspc-3043249-2026-11-20",
-      "headline": "Rahul Gandhi's Gaza-Israel remark has his support base fumingSpeaking in the US, Congress leader Rahul Gandhi defended India's strategic ties with Israel while condemning the Jewish state's actions in Gaza. However, his remarks defending India's ties with Israel, have drawn criticism from sections of Congress supporters and his backers."
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-retirement-csk-team-mentor-zaheer-khan-ipl-2027-3043572-2026-11-20",
+      "headline": "Hope MS Dhoni makes my job easier: Zaheer Khan welcomes new CSK mentorZaheer Khan admitted that MS Dhoni's decision to step away from playing for CSK has left him with mixed emotions but is excited about having the legendary captain as a mentor. Dhoni announced his IPL retirement on Instagram, using the same song that accompanied his international retirement in 2020."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/sonia-gandhi-italy-home-museum-sikh-businessman-sukhdev-singh-kang-plans-3043623-2026-11-20",
+      "headline": "Sikh businessman who owns Sonia Gandhi's Italy home wants to turn it into museumSukhdev Singh Kang, a Sikh businessman based in Italy, who bought Sonia Gandhi's childhood home in 2020, wants to convert the six-room property into a museum showcasing her early life."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/movies/story/taylor-swift-michael-b-jordan-james-cameron-full-list-of-dadasaheb-phalke-awards-2026-winners-3043559-2026-11-20",
+      "headline": "Taylor Swift to James Cameron: Full list of Dadasaheb Phalke Awards 2026 winnersTaylor Swift, Kamal Haasan, Paul Thomas Anderson and Samay Raina have received major honours at the Dadasaheb Phalke Awards 2026. The winners reflect the platform's recognition of music, comedy, cinema, television and digital entertainment."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/india/story/pakistan-minister-musadik-malik-evidence-terrorism-mechanism-sco-forum-3043553-2026-11-20",
+      "headline": "Pak minister asked why Islamabad isn't acting against terror. Here's what he saidPakistan Minister Musadik Masood Malik avoided directly addressing questions about Islamabad's failure to act against cross-border terror networks, instead calling for an evidence-based mechanism involving India and Pakistan to resolve terrorism-related concerns."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/history-of-it/story/jaipur-299-years-bengali-brahmin-vidyadhar-bhattacharya-pink-city-history-sawai-jai-singh-itspc-3042590-2026-11-20",
+      "headline": "How a Bengali Brahmin helped river-less Jaipur rise from sand. How it turned pinkJaipur, one of India's earliest planned cities of the Common Era, entered its 300th year of existence this week. It was founded by Maharaja Sawai Jai Singh II in 1727. This is how a Bengali Brahmin helped turn a sandy, rocky plain without a perennial river into a planned capital, and how the city turned pink."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-iran-fake-deal-nuclear-weapons-strait-of-hormuz-3043640-2026-11-21",
+      "headline": "They've been bullsh***ing people: Trump fumes at Iran over stalled peace dealIn a fresh attack on the Iranian leadership, Trump claimed that the Islamic Republic had been misleading the international community for decades and said the US was determined to prevent it from acquiring nuclear weapons."
     },
     {
       "sentiment": "positive",
@@ -306,21 +306,51 @@
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/movies/regional-cinema/story/anirudh-ravichander-kavya-maran-wedding-photos-thank-you-note-rajinikanth-mk-stalin-3042985-2026-11-20",
-      "headline": "Hearts are full: Anirudh-Kavya thank fans, share loved-up pics with thank-you noteMusic composer Anirudh Ravichander shared a heartfelt thank-you note and new pictures from his wedding with entrepreneur Kavya Maran. The photographs featured special moments with family and friends, including Rajinikanth and MK Stalin."
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-placements-and-salaries-why-engineering-graduates-are-struggling-after-college-3043071-2026-11-20",
+      "headline": "From a Rs 23 LPA offer to Rs 70,000 a month: IIT Bombay grad shares job struggleAn IIT Bombay graduate who landed a Rs 23 LPA job now says he earns Rs 60,000-70,000 a month after a startup shut down. Other IITians report layoffs, uncertain internships and career detours. As families invest years and lakhs in JEE preparation, what does an IIT degree guarantee today?"
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/opinion/story/potassium-enriched-salt-india-tata-salt-lite-low-sodium-salt-blood-pressure-kidney-3043089-2026-11-20",
-      "headline": "We were told to eat less salt. Nobody told us to change the saltIndians eat nearly double the salt the World Health Organization advises. A heart-friendlier packet exists, but it mostly sits on city shelves."
+      "url": "https://www.indiatoday.in/world/story/araghchi-says-enriched-uranium-must-stay-in-iran-but-sees-scope-for-deal-with-us-3043646-2026-11-21",
+      "headline": "Araghchi says Iran open to fair US deal, rules out moving enriched uraniumIran is exchanging messages with the United States through mediators while seeking a diplomatic settlement. Tehran says progress depends on credible American assurances and respect for its nuclear red lines."
     },
     {
       "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/aaryavir-sehwag-virat-kohli-inspiration-virender-sehwag-u19-asia-cup-3043428-2026-11-20",
-      "headline": "Not Virender Sehwag 2.0: Virat Kohli fan Aaryavir out to forge his own pathAaryavir Sehwag idolises Virat Kohli and channelled the former India captain during his U19 Asia Cup triumph. After scoring 361 runs to finish as the tournament's top scorer, the youngster opened up on his batting approach and desire to build his own identity away from his father's shadow."
+      "url": "https://www.indiatoday.in/world/story/us-f22-raptor-lockheed-martin-america-air-force-usaf-1990s-memory-cards-256-mb-pilot-mission-loading-5th-generation-fighter-jet-itspc-3042924-2026-11-20",
+      "headline": "America's 5th-gen F-22 Raptors use out-dated 256 MB memory cards. US can't find themThe F-22 Raptor can evade enemy radar and take on some of the world's most advanced fighters. But keeping its mission data systems running means finding memory cards from a bygone technological era. The US Air Force is now looking for companies that can still supply them."
     }
   ],
   "sports": [
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/josh-hazlewood-backs-pat-cummins-sandpapergate-australia-test-exit-3043645-2026-11-21",
+      "headline": "Sandpapergate: Hazlewood threatens Test exit if Cummins loses Australia captaincy Josh Hazlewood has backed Pat Cummins amid the fresh Sandpapergate storm, hitting back at the criticism of Australia's Test captain and refusing to rule out a Test exit if Cummins is removed from the leadership role."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/harry-kane-injury-bayern-munich-ankle-ligament-tear-michael-olise-3043644-2026-11-21",
+      "headline": "Harry Kane ruled out for 2026 with injury, Bayern confirm long absence Bayern Munich have confirmed Harry Kane will miss several months with an ankle ligament tear. His absence deepens Vincent Kompany's selection concerns during a demanding domestic and European campaign."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/football/story/mauricio-pochettino-manchester-united-transfer-say-bruno-fernandes-captain-3043642-2026-11-21",
+      "headline": "Pochettino wants Manchester United transfer say, backs Bruno Fernandes as captain Mauricio Pochettino has made his first big statement as Manchester United head coach, making it clear that he wants a say in transfer decisions while confirming that Bruno Fernandes will continue as club captain. The Argentine has signed a deal until 2029."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-live-score-1st-test-day-3-ind-nz-match-wellington-3043627-2026-11-20",
+      "headline": "1st Test, Day 3 Live: Rahul, Padikkal keep India ticking with 50-run stand India (IND) vs New Zealand (NZ) 1st Test, Day 3 Live Score: KL Rahul and Devdutt Padikkal have stitched together a solid 50-run partnership for the second wicket, keeping India's innings on track. The pair have settled in after the early breakthrough and are building a steady stand."
+    },
+    {
+      "sentiment": "positive",
+      "url": "https://www.indiatoday.in/sports/cricket/story/shreyanka-patil-response-karnataka-maiden-senior-womens-t20-trophy-title-3043620-2026-11-20",
+      "headline": "Shreyanka Patil's cold response after Karnataka's T20 title win: My bat has spoken Shreyanka Patil had a sharp response to those who questioned her batting after helping Karnataka win their maiden Senior Women's T20 Trophy Elite title. The all-rounder backed up her words with 22 wickets and 154 runs in a record-breaking campaign."
+    },
+    {
+      "sentiment": "negative",
+      "url": "https://www.indiatoday.in/sports/cricket/story/sarfaraz-khan-gautam-gambhir-support-dressing-room-leak-allegations-3043602-2026-11-20",
+      "headline": "Sarfaraz Khan recalls Gautam Gambhir's support in dressing room leak row Sarfaraz Khan has revealed how Gautam Gambhir stood by him after allegations of leaking dressing-room information following the 2024-25 Border-Gavaskar Trophy. Gambhir called him twice, advised him to stay away from politics and also reassured his father during the difficult period."
+    },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-retirement-csk-team-mentor-zaheer-khan-ipl-2027-3043572-2026-11-20",
@@ -349,37 +379,37 @@
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/kl-rahul-yashasvi-jaiswal-historic-test-partnership-new-zealand-3043277-2026-11-20",
-      "headline": "Practice makes them perfect: Rahul and Jaiswal's historic partnership no fluke Wellington Test, NZ vs IND: KL Rahul and Yashasvi Jaiswal's 130-run stand was no coincidence. A month of red-ball preparation in New Zealand helped India's Test specialists get accustomed to local conditions before the series began."
+      "headline": "Practice makes them perfect: Rahul and Jaiswal's historic partnership no flukeWellington Test, NZ vs IND: KL Rahul and Yashasvi Jaiswal's 130-run stand was no coincidence. A month of red-ball preparation in New Zealand helped India's Test specialists get accustomed to local conditions before the series began."
     },
     {
       "sentiment": "negative",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-blind-cricket-team-pakistan-asia-cup-controversy-explained-3043257-2026-11-20",
-      "headline": "India blind cricket team boycotts ceremony after Pak awarded rain-hit Asia Cup final India's blind cricket team has threatened to boycott future matches against Pakistan after the latter were awarded the Men's Asia Cup title despite the final being washed out. CABI has challenged the decision, alleging a misinterpretation of playing conditions."
+      "headline": "India blind cricket team boycotts ceremony after Pak awarded rain-hit Asia Cup finalIndia's blind cricket team has threatened to boycott future matches against Pakistan after the latter were awarded the Men's Asia Cup title despite the final being washed out. CABI has challenged the decision, alleging a misinterpretation of playing conditions."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/pochettino-manchester-united-training-drone-footage-leak-apology-liverpool-3043222-2026-11-20",
-      "headline": "Drone operator who leaked Pochettino's 1st Man United training deletes video A drone operator has apologised for filming Mauricio Pochettino's first Manchester United training session and removed the footage from YouTube. He admitted the recording was unethical ahead of United's crucial Premier League clash against Liverpool."
+      "headline": "Drone operator who leaked Pochettino's 1st Man United training deletes videoA drone operator has apologised for filming Mauricio Pochettino's first Manchester United training session and removed the footage from YouTube. He admitted the recording was unethical ahead of United's crucial Premier League clash against Liverpool."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/video/congress-mp-links-mohammed-sirajs-test-exclusion-to-religion-sparks-political-controversy-ytvd-3043167-2026-11-20",
-      "headline": "Congress MP Imran Masood links Mohammed Siraj's Test exclusion to religion, sparking political debate Congress MP Imran Masood linked Mohammed Siraj's Test exclusion to religion, leading to political debate. BJP accused Congress of vote-bank politics. Siraj's omission and Anshul Kamboj's selection remain under scrutiny."
+      "headline": "Congress MP Imran Masood links Mohammed Siraj's Test exclusion to religion, sparking political debateCongress MP Imran Masood linked Mohammed Siraj's Test exclusion to religion, leading to political debate. BJP accused Congress of vote-bank politics. Siraj's omission and Anshul Kamboj's selection remain under scrutiny."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/india/story/mohammed-siraj-test-exclusion-imran-masood-congress-religious-bias-bjp-nalin-kohli-new-zealand-itspc-3042957-2026-11-20",
-      "headline": "Siraj dropped from India team, Cong MP alleges religious bias, BJP says silly point Ace pacer Mohammed Siraj's exclusion from India's Test playing XI against New Zealand has turned into a political controversy. Congress MP Imran Masood alleged religious discrimination for Siraj's exclusion. The BJP junked Masood's claims as 'silly', and India team management said all decisions were based on playing conditions."
+      "headline": "Siraj dropped from India team, Cong MP alleges religious bias, BJP says silly pointAce pacer Mohammed Siraj's exclusion from India's Test playing XI against New Zealand has turned into a political controversy. Congress MP Imran Masood alleged religious discrimination for Siraj's exclusion. The BJP junked Masood's claims as 'silly', and India team management said all decisions were based on playing conditions."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/pat-cummins-captaincy-cricket-australia-backing-sandpapergate-claims-3043081-2026-11-20",
-      "headline": "Captain Cummins won't leave the crease despite raging Sandpapergate storm Pat Cummins has told Cricket Australia he wants to continue as Test captain, with the board preparing to publicly reaffirm its support. Cameron Bancroft's fresh claims have reignited Sandpapergate, putting Cummins' leadership under renewed scrutiny."
+      "headline": "Captain Cummins won't leave the crease despite raging Sandpapergate stormPat Cummins has told Cricket Australia he wants to continue as Test captain, with the board preparing to publicly reaffirm its support. Cameron Bancroft's fresh claims have reignited Sandpapergate, putting Cummins' leadership under renewed scrutiny."
     },
     {
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/cricket/story/india-a-vs-nepal-live-score-rising-stars-asia-cup-2026-ind-a-nep-match-3043062-2026-11-20",
-      "headline": "IND A vs NEP Live Score: India crush Nepal by 306 runs, get ready for PAK clashIndia A (IND A) vs Nepal (NEP) Live Cricket Score: Prince Yadav and Harshit Rana have wrecked the Nepal batting order. Harshit has got four wickets while Prince picked up a sensational five-wicket haul as India close in on a sensational win."
+      "headline": "IND A vs NEP Highlights: India crush Nepal by 306 runs, get ready for PAK clashIndia A (IND A) vs Nepal (NEP) Live Cricket Score: Prince Yadav and Harshit Rana have wrecked the Nepal batting order. Harshit has got four wickets while Prince picked up a sensational five-wicket haul as India close in on a sensational win."
     },
     {
       "sentiment": "positive",
@@ -445,36 +475,6 @@
       "sentiment": "positive",
       "url": "https://www.indiatoday.in/sports/football/story/manchester-united-drone-footage-leaks-pochettino-training-session-3042808-2026-11-20",
       "headline": "Man United's Pochettino era begins with chaos after drone leaks training clipMauricio Pochettino's Manchester United reign has barely begun, but the club is already dealing with fresh unwanted attention after a drone operator filmed his first training session at Carrington."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/aljamain-sterling-ufc-title-volkanovski-kevin-vallejos-interview-qatar-3042604-2026-11-20",
-      "headline": "Funk Master wants another dance: Sterling eyes UFC gold, Volkanovski showdownAljamain Sterling is chasing another UFC title after conquering the bantamweight division. Ahead of his UFC Qatar fight against Kevin Vallejos, the Funk Master discusses his championship ambitions, a potential Alexander Volkanovski showdown, and his evolving game."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/nz-vs-ind-glenn-phillips-century-all-three-formats-record-wellington-test-3042804-2026-11-20",
-      "headline": "Glenn Phillips' century adds to India's misery, earns him a place in record booksNZ vs IND: Glenn Phillips continued his remarkable run against India, completing a Test century in Wellington to go with his ODI and T20I hundreds earlier this year. His latest effort also put him in a rare club of all-format centurions against India."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/other-sports/story/magnus-carlsen-prioritises-fast-classic-forfeits-rapid-games-3042802-2026-11-20",
-      "headline": "Carlsen puts Fast Classic first, forfeits two rapid games against ArtemievMagnus Carlsen was willing to concede eight points to Vladislav Artemiev rather than spend his energy on two rapid games at the Total Chess World Championship Tour Pilot. The World No. 1 forfeited both games on Thursday, choosing to focus on their Fast Classic contest instead."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ms-dhoni-ipl-retirement-csk-career-mentor-venkatesh-prasad-3042798-2026-11-20",
-      "headline": "MS Dhoni's CSK journey far from over, has much more to offer as mentor: PrasadFormer India pacer Venkatesh Prasad believes MS Dhoni has plenty more to offer Chennai Super Kings after bringing an end to his 18-year IPL playing career. With Dhoni taking up the role of CSK mentor, Prasad feels his experience and understanding of the game will be invaluable to the team's youngsters."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-new-zealand-live-score-1st-test-day-2-ind-nz-match-wellington-3042778-2026-11-19",
-      "headline": "1st Test, Day 2 Live: Jaiswal, Rahul fifties lead India's responseIndia (IND) vs New Zealand (NZ) 1st Test, Day 2 Live Score: India had a good day with both bat and ball in the first Test against New Zealand. After bowling the hosts out for 368, India reached 159 for 1 at stumps, with Yashasvi Jaiswal and KL Rahul scoring half-centuries. They are still 209 runs behind, but the strong opening stand has put India in a good position, especially with the pitch getting better for batting."
-    },
-    {
-      "sentiment": "positive",
-      "url": "https://www.indiatoday.in/sports/cricket/story/quetta-gladiators-sale-nadeem-omar-psl-ipl-commercial-gap-3042754-2026-11-19",
-      "headline": "PSL can't compete with IPL: Pakistan league owner mulls selling Quetta franchiseQuetta Gladiators owner Nadeem Omar is considering selling the Pakistan Super League franchise, admitting that the league cannot compete commercially with the Indian Premier League."
     }
   ],
   "education": [
