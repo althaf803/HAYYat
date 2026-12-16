@@ -54,7 +54,7 @@
 
 ---
 
-## 📂 Repository Structure
+## 📂Repository Structure
 
 ```sh
 └── HAYYat/
